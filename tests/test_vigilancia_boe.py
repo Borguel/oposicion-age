@@ -259,20 +259,107 @@ def test_detectar_cambios_leyes_vigiladas_no_hace_nada_si_la_ley_no_cambio(db):
     assert all("metadatos" in c.args[0] for c in mock_get.call_args_list)
 
 
-def test_leyes_laborales_y_de_emisiones_estan_vigiladas_con_vigilar_desde():
-    # RD-ley 39/2026 (Estatuto de los Trabajadores, Ley 3/2023) y 41/2026
-    # (Ley 1/2005): ninguna estaba en LEYES_VIGILADAS, así que la web no
-    # habría avisado sola. "vigilar_desde" evita que la primera ejecución
-    # recorra todos los artículos de cada ley.
+def test_leyes_laborales_estan_vigiladas_con_vigilar_desde():
+    # RD-ley 39/2026 (Estatuto de los Trabajadores, Ley 3/2023): ninguna
+    # estaba en LEYES_VIGILADAS, así que la web no habría avisado sola.
+    # "vigilar_desde" evita que la primera ejecución recorra todos los
+    # artículos de cada ley. Los temas son los que de verdad contienen cada
+    # norma según la copia del temario (no hay ET en AGE bloque_04/tema_08).
     nuevas = {
-        "BOE-A-2015-11430": {("AGE", "bloque_04", "tema_08"), ("GACE", "bloque_05", "tema_07"), ("GACE", "bloque_05", "tema_08")},
-        "BOE-A-2023-5366": {("GACE", "bloque_03", "tema_05")},
-        "BOE-A-2005-3941": {("GACE", "bloque_03", "tema_03")},
+        "BOE-A-2015-11430": {("GACE", "bloque_05", "tema_07"), ("GACE", "bloque_05", "tema_08")},
+        "BOE-A-2023-5365": {("GACE", "bloque_03", "tema_05")},
     }
     for boe_id, temas in nuevas.items():
         config = vigilancia_boe.LEYES_VIGILADAS[boe_id]
         assert set(config["bloque_tema"]) == temas
         assert config["vigilar_desde"] == "2026-11-01"
+
+
+def test_leyes_vigiladas_no_tiene_ids_repetidos():
+    # Un id repetido en el literal del diccionario pisa en silencio a la
+    # entrada anterior (ya pasó: perdió "auto_aplicar" de la Ley 3/2023).
+    import ast
+    import inspect
+    arbol = ast.parse(inspect.getsource(vigilancia_boe))
+    for nodo in ast.walk(arbol):
+        if isinstance(nodo, ast.Assign) and any(getattr(t, "id", "") == "LEYES_VIGILADAS" for t in nodo.targets):
+            claves = [k.value for k in nodo.value.keys]
+            repetidas = {c for c in claves if claves.count(c) > 1}
+            assert not repetidas, repetidas
+            return
+    raise AssertionError("no se encontró LEYES_VIGILADAS")
+
+
+def test_la_ley_3_2023_y_la_4_2023_no_se_confunden():
+    # Error real (1-dic-2026): "Ley 3/2023, de Empleo" estaba con el id de la
+    # Ley 4/2023 (LGTBI). Los ids salen de los códigos electrónicos del BOE.
+    leyes = vigilancia_boe.LEYES_VIGILADAS
+    assert "3/2023" in leyes["BOE-A-2023-5365"]["nombre"]
+    assert "4/2023" in leyes["BOE-A-2023-5366"]["nombre"]
+    assert not leyes["BOE-A-2023-5366"].get("auto_aplicar")
+
+
+def test_la_ley_1_2005_ya_no_se_vigila_porque_no_esta_en_el_temario():
+    assert "BOE-A-2005-3941" not in vigilancia_boe.LEYES_VIGILADAS
+
+
+def test_las_leyes_ampliadas_no_se_aplican_solas_y_solo_miran_cambios_nuevos():
+    con_auto = {"BOE-A-2015-11430", "BOE-A-2023-5365"}
+    antiguas = {
+        "BOE-A-2015-11719", "BOE-A-2015-10566", "BOE-A-2015-10565", "BOE-A-2017-12902", "BOE-A-2013-12887",
+        "BOE-A-1981-10325", "BOE-A-1979-23709", "BOE-A-1997-25336", "BOE-A-1985-12666", "BOE-A-1985-5392",
+        "BOE-A-2000-544", "BOE-A-2018-16673", "BOE-A-2007-6115", "BOE-A-2004-21760", "BOE-A-1954-15431",
+        "BOE-A-2003-20254", "BOE-A-1998-16718", "BOE-A-2007-19814", "BOE-A-1985-151", "BOE-A-2000-12140",
+        "BOE-A-2012-5730", "BOE-A-1982-11584",
+    }
+    for boe_id, config in vigilancia_boe.LEYES_VIGILADAS.items():
+        if boe_id in antiguas | {"BOE-A-2015-11430", "BOE-A-2023-5365"}:
+            continue
+        assert boe_id not in con_auto
+        assert not config.get("auto_aplicar"), boe_id
+        assert config["vigilar_desde"] == "2026-12-01", boe_id
+    # Algunas ampliaciones concretas, comprobadas contra el contenido real del temario.
+    leyes = vigilancia_boe.LEYES_VIGILADAS
+    assert ("AUXILIAR", "bloque_01", "tema_15") in leyes["BOE-A-2003-21614"]["bloque_tema"]  # Ley 47/2003
+    assert ("GACE", "bloque_03", "tema_03") in leyes["BOE-A-2007-21490"]["bloque_tema"]  # Ley 42/2007
+    assert ("GACE", "bloque_05", "tema_09") in leyes["BOE-A-2003-7527"]["bloque_tema"]  # RD 375/2003
+    assert ("GACE", "bloque_05", "tema_09") not in leyes["BOE-A-2000-12140"]["bloque_tema"]
+
+
+def test_el_titulo_del_boe_debe_coincidir_con_la_entrada():
+    f = vigilancia_boe.titulo_boe_coincide_con_entrada
+    assert f("Ley 3/2023, de 28 de febrero, de Empleo", "Ley 3/2023, de Empleo") is True
+    assert f("Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans", "Ley 3/2023, de Empleo") is False
+    assert f(None, "Ley 3/2023, de Empleo") is True  # sin título no se puede juzgar
+    assert f("Ley de 16 de diciembre de 1954 sobre expropiación forzosa", "Ley de Expropiación Forzosa, de 16 de diciembre de 1954") is True
+    assert f("Orden HAP/1949/2014, de 13 de octubre", "Orden HAP/1949/2014, Punto de Acceso General") is True
+
+
+def test_una_entrada_con_el_id_equivocado_no_se_vigila_y_se_avisa(db):
+    boe_id = "BOE-A-2023-5366"
+    ley = {"nombre": "Ley 3/2023, de Empleo", "vigilar_desde": "2026-11-01", "bloque_tema": [("GACE", "bloque_03", "tema_05")]}
+    llamadas = []
+
+    def _get(url, headers=None, timeout=None):
+        llamadas.append(url)
+        if "metadatos" in url:
+            return _fake_response({"data": {"metadatos": {
+                "titulo": "Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans",
+                "fecha_actualizacion": "2026-11-20",
+            }}})
+        raise AssertionError(f"URL inesperada: {url}")
+
+    vigilancia_boe.PROBLEMAS_EJECUCION.clear()
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {boe_id: ley}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get), \
+         patch("generador_diff_temario.generar_propuesta_cambio") as mock_generar:
+        creadas = vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+
+    assert creadas == 0
+    mock_generar.assert_not_called()
+    assert all("metadatos" in u for u in llamadas)
+    assert any("revisar LEYES_VIGILADAS" in p for p in vigilancia_boe.PROBLEMAS_EJECUCION)
+    vigilancia_boe.PROBLEMAS_EJECUCION.clear()
 
 
 def _ley_nueva_con_bloques(db, boe_id="BOE-A-2015-11430"):
@@ -922,7 +1009,7 @@ def test_repetir_primera_pasada_ignora_una_fecha_vista_guardada_por_un_intento_f
 
 
 def test_el_estatuto_y_la_ley_de_empleo_repiten_su_primera_pasada():
-    nuevas = {"BOE-A-2015-11430", "BOE-A-2023-5366"}
+    nuevas = {"BOE-A-2015-11430", "BOE-A-2023-5365"}
     con_repeticion = {b for b, c in vigilancia_boe.LEYES_VIGILADAS.items() if c.get("repetir_primera_pasada")}
     assert con_repeticion == nuevas
 

@@ -252,7 +252,7 @@ def test_si_el_texto_no_se_puede_aplicar_sola_la_propuesta_queda_pendiente(db):
 def test_solo_el_estatuto_y_la_ley_de_empleo_se_aplican_solos():
     # La Ley 1/2005 se quitó: casó su art. 47 con el de la Ley 42/2007 del temario.
     con_auto = {boe_id for boe_id, c in vigilancia_boe.LEYES_VIGILADAS.items() if c.get("auto_aplicar")}
-    assert con_auto == {"BOE-A-2015-11430", "BOE-A-2023-5366"}
+    assert con_auto == {"BOE-A-2015-11430", "BOE-A-2023-5365"}
 
 
 def test_una_propuesta_que_cambia_el_encabezado_del_articulo_no_se_aplica_sola(db):
