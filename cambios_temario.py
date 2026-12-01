@@ -9,10 +9,13 @@ en ambos casos con exactamente las mismas garantías: todo el ciclo
 lectura-decide-escribe en una única transacción de Firestore, y el cambio
 de texto solo se hace si el texto a sustituir sigue apareciendo literal en
 el fragmento."""
+import logging
 from datetime import datetime
 
 from oposiciones import coleccion_temario, oposicion_valida
 from utils import ejecutar_en_transaccion
+
+logger = logging.getLogger(__name__)
 
 
 def revisar_propuesta(db, cid, estado, *, revisor_uid, revisor_email, automatico=False):
@@ -85,4 +88,21 @@ def revisar_propuesta(db, cid, estado, *, revisor_uid, revisor_email, automatico
         transaction.set(ref, campos, merge=True)
         return {"ok": True, "resumen": d.get("resumen", "")}
 
-    return ejecutar_en_transaccion(db, _procesar)
+    resultado = ejecutar_en_transaccion(db, _procesar)
+    if resultado.get("ok") and estado == "aprobado":
+        _marcar_preguntas_de_la_ficha(db, cid)
+    return resultado
+
+
+def _marcar_preguntas_de_la_ficha(db, cid):
+    """Tras aplicar un cambio de temario, deja "a revisar" las preguntas de
+    IA ya generadas a partir de ese mismo artículo (best-effort)."""
+    try:
+        from banco_preguntas_ia import marcar_preguntas_a_revisar
+
+        d = db.collection("cambios_temario_propuestos").document(cid).get().to_dict() or {}
+        ficha = f"{d.get('bloque_id')}-{d.get('tema_id')}-{d.get('subbloque_id')}"
+        motivo = f"Cambió {d.get('articulo') or 'un artículo'} de {d.get('ley_nombre') or 'la norma'}"
+        marcar_preguntas_a_revisar(db, d.get("oposicion"), ficha, d.get("articulo"), motivo)
+    except Exception:
+        logger.warning("No se pudieron marcar las preguntas afectadas por la propuesta %s", cid, exc_info=True)

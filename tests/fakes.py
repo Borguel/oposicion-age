@@ -32,6 +32,8 @@ def _cumple_filtro(datos, filtro):
         return actual == valor
     if operador == ">":
         return actual is not None and actual > valor
+    if operador == "array_contains":
+        return isinstance(actual, (list, tuple)) and valor in actual
     raise NotImplementedError(f"Operador de filtro no soportado en el fake: {operador}")
 
 

@@ -365,3 +365,28 @@ def test_la_propuesta_guarda_el_contexto_para_preguntar_a_claude_y_el_listado_lo
     assert c["articulo"] == "Artículo 14 nuevo."
     assert c["subbloque_titulo"] == "Estatuto de los Trabajadores"
     assert c["texto_vigente_boe"] == "Artículo 14 nuevo."
+
+
+def test_aprobar_un_cambio_marca_a_revisar_las_preguntas_de_ese_articulo(db):
+    from banco_preguntas_ia import guardar_pregunta_generada, preguntas_a_revisar
+
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
+    ficha = "bloque_05-tema_07-c1"
+    fuente = lambda art: [{"norma": "ET", "articulo": art, "ficha": ficha}]  # noqa: E731
+    base = {"opciones": {"A": "a", "B": "b", "C": "c", "D": "d"}, "respuesta_correcta": "A", "explicacion": "x",
+            "tema_id": "bloque_05-tema_07", "tipo_pregunta": "memoria_literal"}
+    guardar_pregunta_generada(db, "GACE", {**base, "pregunta": "¿Periodo de prueba?", "fuentes": fuente("Artículo 14")})
+    guardar_pregunta_generada(db, "GACE", {**base, "pregunta": "¿Otro artículo?", "fuentes": fuente("Artículo 20")})
+    db.sembrar(("cambios_temario_propuestos", "p9"), {
+        "estado": "pendiente", "oposicion": "GACE", "bloque_id": "bloque_05", "tema_id": "tema_07", "subbloque_id": "c1",
+        "ley_nombre": "Estatuto de los Trabajadores", "articulo": "Artículo 14. Duración.",
+        "texto_eliminar": "seis meses", "texto_anadir": "un mes", "resumen": "r",
+    })
+
+    from cambios_temario import revisar_propuesta
+    r = revisar_propuesta(db, "p9", "aprobado", revisor_uid="u", revisor_email="a@x.com")
+
+    assert r.get("ok") is True
+    marcadas = preguntas_a_revisar(db)
+    assert [p["pregunta"] for p in marcadas] == ["¿Periodo de prueba?"]
+    assert "Artículo 14" in marcadas[0]["motivo"]

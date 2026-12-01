@@ -85,3 +85,29 @@ def test_el_correo_distingue_todo_en_orden_de_hay_cosas_que_mirar():
     algo = _enviar(["Revisa X", "Revisa Y"])
     assert "2 cosas que mirar" in algo["subject"] and "Revisa X" in algo["htmlContent"]
     assert "Dato &lt;b&gt;" in algo["htmlContent"]  # escapado
+
+
+def _pregunta_marcada(db):
+    from banco_preguntas_ia import guardar_pregunta_generada, marcar_preguntas_a_revisar
+
+    guardar_pregunta_generada(db, "GACE", {
+        "pregunta": "¿Cuál es el periodo de prueba?", "opciones": {"A": "a", "B": "b", "C": "c", "D": "d"},
+        "respuesta_correcta": "A", "explicacion": "x", "tema_id": "t", "tipo_pregunta": "memoria_literal",
+        "fuentes": [{"norma": "ET", "articulo": "Artículo 14", "ficha": "bloque_05-tema_07-c1"}],
+    })
+    marcar_preguntas_a_revisar(db, "GACE", "bloque_05-tema_07-c1", "Artículo 14", "Cambió el Artículo 14 del ET")
+
+
+def test_las_preguntas_marcadas_a_revisar_salen_en_el_informe_semanal(db):
+    _pregunta_marcada(db)
+    accionables, _ = informe_semanal.construir_informe(db)
+    assert any("pregunta(s) del banco de IA" in a and "1 pregunta" in a for a in accionables)
+
+
+def test_las_preguntas_marcadas_a_revisar_salen_en_pendientes(db):
+    from exportar_temario import _md_pendientes
+
+    _pregunta_marcada(db)
+    md = _md_pendientes(db)[0]
+    assert "Preguntas de IA a revisar (su artículo cambió): 1" in md
+    assert "¿Cuál es el periodo de prueba?" in md

@@ -662,6 +662,12 @@ def _verificar_y_aceptar_pregunta(pregunta_candidata, anclas, tema_id, tipo_preg
         preguntas_ya_aceptadas.add(clave_dedup)
     pregunta_candidata["tema_id"] = tema_id
     pregunta_candidata.setdefault("tipo_pregunta", tipo_pregunta)
+    # De qué norma, artículo y ficha del temario sale la pregunta: permite
+    # marcarla "a revisar" si luego cambia ese artículo (banco_preguntas_ia).
+    pregunta_candidata["fuentes"] = [
+        {"norma": a.get("norma"), "articulo": a.get("articulo"), "ficha": a.get("etiqueta_subbloque")}
+        for a in anclas
+    ]
     return barajar_opciones_pregunta(pregunta_candidata)
 
 

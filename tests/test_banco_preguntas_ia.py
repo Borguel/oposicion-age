@@ -43,3 +43,50 @@ def test_guardar_pregunta_generada_no_propaga_errores_de_firestore():
     # No debe lanzar -- es almacenamiento auxiliar, no debe romper la
     # generación del test del usuario si Firestore falla.
     guardar_pregunta_generada(db_roto, "AGE", {"pregunta": "x"})
+
+
+def _pregunta_con_fuente(texto, articulo, ficha="bloque_05-tema_07-c1"):
+    return {
+        "pregunta": texto,
+        "opciones": {"A": "a", "B": "b", "C": "c", "D": "d"},
+        "respuesta_correcta": "A", "explicacion": "x", "tema_id": "bloque_05-tema_07", "tipo_pregunta": "memoria_literal",
+        "fuentes": [{"norma": "Estatuto de los Trabajadores", "articulo": articulo, "ficha": ficha}],
+    }
+
+
+def test_la_pregunta_guarda_de_que_norma_articulo_y_ficha_sale(db):
+    from banco_preguntas_ia import guardar_pregunta_generada
+
+    guardar_pregunta_generada(db, "GACE", _pregunta_con_fuente("¿Plazo?", "Artículo 14"))
+    (g,) = [d.to_dict() for d in db.collection("banco_preguntas_ia_GACE").stream()]
+    assert g["fuentes"] == [{"norma": "Estatuto de los Trabajadores", "articulo": "Artículo 14", "ficha": "bloque_05-tema_07-c1"}]
+    assert g["fichas_origen"] == ["bloque_05-tema_07-c1"]
+
+
+def test_solo_se_marcan_las_preguntas_del_articulo_que_cambio(db):
+    from banco_preguntas_ia import guardar_pregunta_generada, marcar_preguntas_a_revisar, preguntas_a_revisar
+
+    guardar_pregunta_generada(db, "GACE", _pregunta_con_fuente("¿Art 14?", "Artículo 14"))
+    guardar_pregunta_generada(db, "GACE", _pregunta_con_fuente("¿Art 15?", "Artículo 15"))
+    guardar_pregunta_generada(db, "GACE", _pregunta_con_fuente("¿Sin número?", None))
+    guardar_pregunta_generada(db, "GACE", _pregunta_con_fuente("¿Otra ficha?", "Artículo 14", ficha="bloque_05-tema_08-c9"))
+
+    marcadas = marcar_preguntas_a_revisar(db, "GACE", "bloque_05-tema_07-c1", "Artículo 14. Duración.", "Cambió el art. 14")
+
+    assert marcadas == 2  # la del art. 14 y la que no tiene artículo identificado
+    textos = {p["pregunta"] for p in preguntas_a_revisar(db)}
+    assert textos == {"¿Art 14?", "¿Sin número?"}
+    # No se desactivan ni se borran: siguen en el banco.
+    assert len(list(db.collection("banco_preguntas_ia_GACE").stream())) == 4
+    # Marcar dos veces no duplica.
+    assert marcar_preguntas_a_revisar(db, "GACE", "bloque_05-tema_07-c1", "Artículo 14.", "otra vez") == 0
+
+
+def test_marcar_preguntas_no_propaga_errores():
+    from unittest.mock import MagicMock
+
+    from banco_preguntas_ia import marcar_preguntas_a_revisar
+
+    db = MagicMock()
+    db.collection.side_effect = RuntimeError("firestore caído")
+    assert marcar_preguntas_a_revisar(db, "GACE", "x", "Artículo 1", "m") == 0

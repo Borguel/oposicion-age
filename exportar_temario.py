@@ -220,6 +220,21 @@ def _md_pendientes(db):
             lineas += ["", "**Texto vigente oficial del artículo (BOE):**", "", "```", _limpio(d["texto_vigente_boe"], _MAX_TEXTO_PENDIENTE), "```"]
         lineas.append("")
 
+    try:
+        from banco_preguntas_ia import preguntas_a_revisar
+
+        marcadas = preguntas_a_revisar(db, limite=0)
+    except Exception:
+        marcadas = []
+    lineas.append(f"## Preguntas de IA a revisar (su artículo cambió): {len(marcadas)}\n")
+    if not marcadas:
+        lineas.append("_Ninguna._\n")
+    for p in marcadas[:40]:
+        lineas.append(f"- [{p['oposicion']}] {_limpio(p.get('pregunta'), 200)} — {p.get('motivo', '')} (id `{p['id']}`, marcada {str(p.get('fecha', ''))[:10]})")
+    if len(marcadas) > 40:
+        lineas.append(f"- … y {len(marcadas) - 40} más")
+    lineas.append("")
+
     avisos = [(doc.id, doc.to_dict() or {}) for doc in db.collection("avisos_oficiales").where("estado", "==", "pendiente").stream()]
     lineas.append(f"## Avisos oficiales pendientes de publicar: {len(avisos)}\n")
     if not avisos:

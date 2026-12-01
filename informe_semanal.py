@@ -62,6 +62,16 @@ def construir_informe(db):
         accionables.append(f"{len(pendientes)} cambio(s) de temario pendientes de aprobar (panel → Vigilancia BOE → Cambios de temario).")
     datos.append(f"Cambios de temario aplicados solos esta semana: {aplicadas_solas}.")
 
+    # --- Preguntas de IA que salen de artículos que han cambiado
+    try:
+        from banco_preguntas_ia import preguntas_a_revisar
+
+        n_preguntas = len(preguntas_a_revisar(db, limite=0))
+        if n_preguntas:
+            accionables.append(f"{n_preguntas} pregunta(s) del banco de IA salen de artículos cuyo texto cambió. Dime «revisa las preguntas marcadas» y las miramos juntos (no se han desactivado: siguen saliendo en los tests hasta que se decida).")
+    except Exception:
+        logger.warning("No se pudo contar las preguntas a revisar", exc_info=True)
+
     # --- Avisos oficiales
     n_avisos = sum(1 for _ in db.collection("avisos_oficiales").where("estado", "==", "pendiente").stream())
     if n_avisos:
