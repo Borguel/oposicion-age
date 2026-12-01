@@ -856,3 +856,61 @@ class TestDetectarAvisosInap:
 
         avisos = list(db.collection("avisos_oficiales").stream())
         assert avisos[0].to_dict()["titulo"] == "Resultado de búsqueda en inap.es"
+
+
+def _get_con_bloques_que_fallan(fecha_ley, ids, llamadas):
+    def _get(url, headers=None, timeout=None):
+        if "metadatos" in url:
+            return _fake_response(_metadatos(fecha_ley))
+        if "texto/indice" in url:
+            return _fake_response(_indice(ids))
+        if "texto/bloque" in url:
+            llamadas.append(url.rsplit("/", 1)[1])
+            return _respuesta_http_error(400)
+        raise AssertionError(f"URL inesperada: {url}")
+    return _get
+
+
+def test_si_los_articulos_no_se_pueden_leer_se_corta_y_no_se_da_la_ley_por_vista(db):
+    boe_id, ley = _ley_nueva_con_bloques(db)
+    ids = [f"a{n}" for n in range(1, 60)]
+    llamadas = []
+
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {boe_id: ley}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques_que_fallan("2026-11-19", ids, llamadas)), \
+         patch("generador_diff_temario.generar_propuesta_cambio") as mock_generar:
+        creadas = vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+
+    assert creadas == 0
+    mock_generar.assert_not_called()
+    # No se piden los 59 artículos: tras los fallos seguidos se corta.
+    assert len(llamadas) == vigilancia_boe._FALLOS_SEGUIDOS_MAX_BLOQUES
+    # Sin fecha vista guardada: la próxima ejecución lo reintenta entero.
+    estado = db.leer(("config", "vigilancia_boe")) or {}
+    assert boe_id not in (estado.get("leyes_fecha_vista") or {})
+
+
+def test_repetir_primera_pasada_ignora_una_fecha_vista_guardada_por_un_intento_fallido(db):
+    boe_id, ley = _ley_nueva_con_bloques(db)
+    ley = {**ley, "repetir_primera_pasada": True}
+    db.sembrar(("config", "vigilancia_boe"), {"leyes_fecha_vista": {boe_id: "2026-11-19"}})
+    llamadas = []
+    versiones = {"a14": ("2026-11-19", "Artículo 14 nuevo."), "a15": ("2015-10-24", "Artículo 15 antiguo.")}
+
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {boe_id: ley}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques("2026-11-19", versiones, llamadas)), \
+         patch("generador_diff_temario.generar_propuesta_cambio", return_value=_PROPUESTA_PRUEBA) as mock_generar:
+        creadas = vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+        # Segunda ejecución: la pasada ya se hizo, vuelve a mandar la fecha vista.
+        creadas_2 = vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+
+    assert creadas == 1
+    assert mock_generar.call_args.args[0] == "Artículo 14 nuevo."
+    assert creadas_2 == 0
+    assert boe_id in db.leer(("config", "vigilancia_boe"))["primera_pasada_hecha"]
+
+
+def test_las_tres_leyes_nuevas_repiten_su_primera_pasada():
+    nuevas = {"BOE-A-2015-11430", "BOE-A-2023-5366", "BOE-A-2005-3941"}
+    con_repeticion = {b for b, c in vigilancia_boe.LEYES_VIGILADAS.items() if c.get("repetir_primera_pasada")}
+    assert con_repeticion == nuevas

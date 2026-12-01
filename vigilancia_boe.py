@@ -60,6 +60,9 @@ _PATRON_ID_BLOQUE_ARTICULO = re.compile(r"^a\d")
 
 _BASE_URL = "https://www.boe.es/datosabiertos/api"
 _TIMEOUT_SEGUNDOS = 15
+# Artículos seguidos que pueden fallar antes de dar por caída la lectura de
+# una ley (ver detectar_cambios_leyes_vigiladas).
+_FALLOS_SEGUIDOS_MAX_BLOQUES = 5
 
 # Leyes troncales vigiladas para detectar cambios en el temario. Lista
 # curada a mano a propósito (no hay forma fiable de deducir automáticamente
@@ -275,6 +278,7 @@ LEYES_VIGILADAS = {
     # existe o está vacío, verificar_bloque_temas_referenciados lo avisa.
     "BOE-A-2015-11430": {
         "auto_aplicar": True,
+        "repetir_primera_pasada": True,  # la del 1-dic-2026 no pudo leer los artículos (HTTP 400)
         "nombre": "Real Decreto Legislativo 2/2015, texto refundido de la Ley del Estatuto de los Trabajadores",
         "vigilar_desde": "2026-11-01",
         "bloque_tema": [
@@ -284,6 +288,7 @@ LEYES_VIGILADAS = {
     },
     "BOE-A-2023-5366": {
         "auto_aplicar": True,
+        "repetir_primera_pasada": True,  # la del 1-dic-2026 no pudo leer los artículos (HTTP 400)
         "nombre": "Ley 3/2023, de Empleo",
         "vigilar_desde": "2026-11-01",
         "bloque_tema": [
@@ -292,6 +297,7 @@ LEYES_VIGILADAS = {
     },
     "BOE-A-2005-3941": {
         "auto_aplicar": True,
+        "repetir_primera_pasada": True,  # la del 1-dic-2026 no pudo leer los artículos (HTTP 400)
         "nombre": "Ley 1/2005, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero",
         "vigilar_desde": "2026-11-01",
         "bloque_tema": [
@@ -672,7 +678,13 @@ def _get_json(url):
                 )
                 time.sleep(espera)
                 continue
-            logger.warning("Fallo llamando a la API del BOE: %s", url, exc_info=True)
+            # Sin traceback: para un 4xx el traceback no aporta nada y el
+            # cuerpo de la respuesta del BOE sí suele explicar el motivo
+            # (se vio un 400 en bloques de artículo sin causa conocida).
+            cuerpo = ""
+            if e.response is not None:
+                cuerpo = " ".join((e.response.text or "").split())[:300]
+            logger.warning("Fallo llamando a la API del BOE (HTTP %s): %s -- %s", codigo, url, cuerpo)
             return None
         except Exception:
             logger.warning("Fallo llamando a la API del BOE: %s", url, exc_info=True)
@@ -729,10 +741,11 @@ def obtener_bloque_texto_ley(boe_id, id_bloque):
     """Texto (con su historial de versiones) de un bloque/artículo concreto
     de una ley. Cada versión trae su fecha_publicacion y el texto vigente
     desde esa fecha -- la versión más reciente es el "texto nuevo" a
-    proponer para el temario."""
+    proponer para el temario. Devuelve None si la consulta falló (distinto
+    de [] = consulta correcta sin versiones)."""
     dato = _get_json(f"{_BASE_URL}/legislacion-consolidada/id/{boe_id}/texto/bloque/{id_bloque}")
     if dato is None:
-        return []
+        return None
     versiones = _buscar_lista(dato, "version")
     return sorted(versiones, key=lambda v: _buscar_clave(v, "fecha_publicacion") or "", reverse=True)
 
@@ -1010,6 +1023,7 @@ def detectar_cambios_leyes_vigiladas(db):
     ref_estado = _doc_estado(db)
     estado = ref_estado.get().to_dict() or {}
     fechas_vistas = estado.get("leyes_fecha_vista") or {}
+    primeras_pasadas_hechas = list(estado.get("primera_pasada_hecha") or [])
 
     propuestas_creadas = 0
     aplicadas_automaticamente = []
@@ -1020,7 +1034,12 @@ def detectar_cambios_leyes_vigiladas(db):
         if not metadatos or not metadatos.get("fecha_actualizacion"):
             continue
         fecha_actual = metadatos["fecha_actualizacion"]
-        fecha_vista = fechas_vistas.get(boe_id)
+        # "repetir_primera_pasada": una ejecución anterior pudo dar la ley
+        # por vista sin haber podido leer sus artículos (la API fallaba).
+        # Hasta que una pasada completa funcione, se ignora la fecha vista
+        # guardada y se vuelve a aplicar "vigilar_desde".
+        repetir_primera_pasada = bool(config_ley.get("repetir_primera_pasada")) and boe_id not in primeras_pasadas_hechas
+        fecha_vista = None if repetir_primera_pasada else fechas_vistas.get(boe_id)
         if fecha_vista and fecha_actual <= fecha_vista:
             continue  # sin cambios desde la última vez
         # "vigilar_desde" (opcional): para una ley recién añadida a
@@ -1032,14 +1051,34 @@ def detectar_cambios_leyes_vigiladas(db):
         vigilar_desde = "" if fecha_vista else _fecha_aaaammdd(config_ley.get("vigilar_desde"))
         if vigilar_desde and _fecha_aaaammdd(fecha_actual) <= vigilar_desde:
             fechas_vistas_actualizadas[boe_id] = fecha_actual
+            if repetir_primera_pasada:
+                primeras_pasadas_hechas.append(boe_id)
             continue  # la ley no se ha tocado desde esa fecha
 
         bloques_indice = obtener_indice_texto_ley(boe_id)
+        fallos_seguidos = 0
+        lectura_fallida = not bloques_indice
         for bloque in bloques_indice:
             id_bloque = _buscar_clave(bloque, "id")
             if not id_bloque or not _PATRON_ID_BLOQUE_ARTICULO.match(id_bloque):
                 continue  # disposición u otro bloque que no es un artículo -- ver nota arriba
             versiones = obtener_bloque_texto_ley(boe_id, id_bloque)
+            if versiones is None:
+                # La consulta falló. Si fallan varias seguidas, la API no
+                # está sirviendo los artículos de esta ley: se corta (en
+                # vez de pedir cientos de artículos que van a fallar) y no
+                # se da la ley por vista, para reintentarla en la
+                # siguiente ejecución sin perder los cambios.
+                fallos_seguidos += 1
+                if fallos_seguidos >= _FALLOS_SEGUIDOS_MAX_BLOQUES:
+                    logger.warning(
+                        "Vigilancia BOE: %s artículos seguidos de %s sin poder leerse, se aborta esta ley y se reintenta en la próxima ejecución",
+                        fallos_seguidos, boe_id,
+                    )
+                    lectura_fallida = True
+                    break
+                continue
+            fallos_seguidos = 0
             if not versiones:
                 continue
             ultima_version = versiones[0]
@@ -1086,10 +1125,16 @@ def detectar_cambios_leyes_vigiladas(db):
                 if config_ley.get("auto_aplicar") and _aplicar_propuesta_automaticamente(db, ref_propuesta.id):
                     aplicadas_automaticamente.append(datos_propuesta)
 
+        if lectura_fallida:
+            continue  # sin marcar como vista: se reintenta en la próxima ejecución
         fechas_vistas_actualizadas[boe_id] = fecha_actual
+        if repetir_primera_pasada:
+            primeras_pasadas_hechas.append(boe_id)
 
     if fechas_vistas_actualizadas != fechas_vistas:
         ref_estado.set({"leyes_fecha_vista": fechas_vistas_actualizadas}, merge=True)
+    if primeras_pasadas_hechas != list(estado.get("primera_pasada_hecha") or []):
+        ref_estado.set({"primera_pasada_hecha": primeras_pasadas_hechas}, merge=True)
     if aplicadas_automaticamente:
         destinatario = os.getenv("ADMIN_ALERT_EMAIL") or os.getenv("BREVO_FROM_EMAIL", "dominatuopo@gmail.com")
         enviar_email_alerta_cambios_temario_aplicados(destinatario, aplicadas_automaticamente)
