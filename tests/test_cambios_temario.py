@@ -284,3 +284,16 @@ def test_un_articulo_que_cambia_en_la_ley_pero_no_esta_en_el_temario_se_resume_c
     assert creadas == 0
     _, cambios, resto = mock_email.call_args.args
     assert cambios == [] and [r["resultado"] for r in resto] == ["sin_coincidencia"]
+
+
+def test_la_propuesta_guarda_el_contexto_para_preguntar_a_claude_y_el_listado_lo_devuelve(db, client):
+    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+    _ejecutar_vigilancia(db, _ley(auto_aplicar=False))
+
+    with _como_admin():
+        d = client.get("/admin/api/cambios-temario?estado=pendiente", headers=_AUTH).get_json()
+
+    (c,) = d["cambios"]
+    assert c["articulo"] == "Artículo 14 nuevo."
+    assert c["subbloque_titulo"] == "Personal laboral"
+    assert c["texto_vigente_boe"] == "Artículo 14 nuevo."

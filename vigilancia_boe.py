@@ -64,6 +64,8 @@ _TIMEOUT_SEGUNDOS = 15
 # Artículos seguidos que pueden fallar antes de dar por caída la lectura de
 # una ley (ver detectar_cambios_leyes_vigiladas).
 _FALLOS_SEGUIDOS_MAX_BLOQUES = 5
+# Tope del texto oficial del artículo que se guarda con cada propuesta.
+_MAX_CHARS_TEXTO_VIGENTE_GUARDADO = 8000
 
 # Leyes troncales vigiladas para detectar cambios en el temario. Lista
 # curada a mano a propósito (no hay forma fiable de deducir automáticamente
@@ -1178,6 +1180,13 @@ def detectar_cambios_leyes_vigiladas(db):
                     "texto_eliminar": propuesta["texto_eliminar"],
                     "texto_anadir": propuesta["texto_anadir"],
                     "estado": "pendiente",
+                    # Contexto para revisar el cambio sin ir al BOE (botón
+                    # "Preguntar a Claude" del panel): artículo, fragmento
+                    # del temario y el texto vigente oficial completo.
+                    "articulo": titulo_articulo,
+                    "id_bloque": id_bloque,
+                    "subbloque_titulo": next((sb["titulo"] for sb in subbloques if sb["chunk_id"] == propuesta["chunk_id_afectado"]), ""),
+                    "texto_vigente_boe": texto_nuevo[:_MAX_CHARS_TEXTO_VIGENTE_GUARDADO],
                 }
                 requiere_revision = bool(propuesta.get("requiere_revision"))
                 if requiere_revision:

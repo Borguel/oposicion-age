@@ -2645,6 +2645,68 @@ function _diffHtml(texto_eliminar, texto_anadir) {
     </div>`;
 }
 
+// Texto completo para pegar en un chat con Claude y que revise el cambio de
+// temario (el dueño no es jurista: pide un veredicto claro y en lenguaje
+// sencillo). Incluye el texto oficial del artículo cuando la propuesta lo
+// guardó, para poder compararlo sin ir al BOE.
+function _textoParaClaude(c) {
+  const lineas = [];
+  lineas.push("Necesito que revises, como experto en oposiciones de la Administración General del Estado (AGE, GACE y Auxiliar) y en derecho, un cambio propuesto para el temario de mi web «Domina tu Opo». No soy jurista: dime claramente si debo APROBAR, DESCARTAR o REVISAR el cambio, y por qué, en lenguaje sencillo.");
+  lineas.push("");
+  lineas.push("DATOS DEL CAMBIO");
+  lineas.push(`- Oposición: ${c.oposicion || "-"}`);
+  lineas.push(`- Tema del temario: ${c.bloque_id || ""}/${c.tema_id || ""}${c.subbloque_titulo ? ` (fragmento: ${c.subbloque_titulo})` : ""}`);
+  lineas.push(`- Ley: ${c.ley_nombre || "-"}${c.boe_id ? ` (${c.boe_id}) https://www.boe.es/buscar/act.php?id=${c.boe_id}` : ""}`);
+  if (c.articulo) lineas.push(`- Artículo del BOE: ${c.articulo}`);
+  lineas.push(`- Estado actual del cambio: ${c.estado}${c.automatico ? " (lo aplicó sola la vigilancia del BOE)" : ""}`);
+  lineas.push(`- Resumen que hizo la IA: ${c.resumen || "-"}`);
+  if (c.requiere_revision) lineas.push("- AVISO: el encabezado del artículo cambia (otro número o título). Puede ser un artículo de OTRA ley con el mismo número.");
+  lineas.push("");
+  lineas.push("TEXTO ACTUAL DEL TEMARIO (se eliminaría):");
+  lineas.push(c.texto_eliminar || "(vacío)");
+  lineas.push("");
+  lineas.push("TEXTO NUEVO (lo que se pondría en su lugar):");
+  lineas.push(c.texto_anadir || "(vacío)");
+  lineas.push("");
+  if (c.texto_vigente_boe) {
+    lineas.push("TEXTO VIGENTE OFICIAL DEL ARTÍCULO (según el BOE, para comparar):");
+    lineas.push(c.texto_vigente_boe);
+  } else {
+    lineas.push("(No se guardó el texto oficial completo del artículo en este cambio: compáralo con el BOE si puedes, o dime qué necesitas que te pegue.)");
+  }
+  lineas.push("");
+  lineas.push("QUÉ QUIERO QUE COMPRUEBES");
+  lineas.push("1. ¿El texto actual y el nuevo son de la misma ley y del mismo artículo? (cuidado con artículos de otra ley que tengan el mismo número).");
+  lineas.push("2. ¿El texto nuevo coincide fielmente con el texto vigente oficial? ¿Falta algo o sobra algo?");
+  lineas.push("3. ¿Tiene sentido para el temario de esta oposición y de este tema?");
+  lineas.push("4. ¿Debería actualizarse algo más relacionado (otros apartados u otros artículos)?");
+  if (c.estado === "aprobado") lineas.push("5. Este cambio YA está aplicado en la web: dime si debo mantenerlo o revertirlo.");
+  lineas.push("");
+  lineas.push("Respóndeme con: VEREDICTO (APROBAR / DESCARTAR / REVISAR), los motivos, y, si hay que corregir algo, el texto corregido listo para copiar y pegar en el panel.");
+  return lineas.join("\n");
+}
+
+async function _copiarAlPortapapeles(texto) {
+  try {
+    await navigator.clipboard.writeText(texto);
+    return true;
+  } catch (_) {
+    // Sin permiso de portapapeles (p. ej. contexto no seguro): alternativa clásica.
+    const ta = document.createElement("textarea");
+    ta.value = texto;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (_) { ok = false; }
+    ta.remove();
+    return ok;
+  }
+}
+
+let _cambiosTemarioCache = [];
+
 async function cargarCambiosTemario() {
   const cont = document.getElementById("boe-lista");
   if (!cont) return;
@@ -2657,6 +2719,7 @@ async function cargarCambiosTemario() {
     cont.innerHTML = `<p class="admin-vacio">No hay cambios de temario en este estado. ${icono("check", 14)}</p>`;
     return;
   }
+  _cambiosTemarioCache = d.cambios;
   const clase = (e) => e === "aprobado" ? "admin-estado-revisado" : (e === "descartado" || e === "revertido") ? "admin-estado-descartado" : "admin-estado-pendiente";
   cont.innerHTML = d.cambios.map((c) => `
     <div class="admin-reporte">
@@ -2675,8 +2738,15 @@ async function cargarCambiosTemario() {
         ${c.estado === "pendiente" ? `<button class="age-btn age-btn-primary" data-aprobar="${escapeHtml(c.id)}">Aprobar cambio</button>` : ""}
         ${c.estado === "pendiente" ? `<button class="age-btn age-btn-outline" data-descartar-cambio="${escapeHtml(c.id)}">Ignorar</button>` : ""}
         ${c.estado === "aprobado" ? `<button class="age-btn age-btn-outline" data-revertir-cambio="${escapeHtml(c.id)}" title="Restaura el texto anterior del fragmento">Revertir</button>` : ""}
+        <button class="age-btn age-btn-outline" data-preguntar-claude="${escapeHtml(c.id)}" title="Copia un texto completo con este cambio para pegarlo en un chat con Claude y que te diga si está bien">Preguntar a Claude</button>
       </div>
     </div>`).join("");
+  cont.querySelectorAll("[data-preguntar-claude]").forEach((b) => b.addEventListener("click", async () => {
+    const c = _cambiosTemarioCache.find((x) => x.id === b.dataset.preguntarClaude);
+    if (!c) return;
+    const ok = await _copiarAlPortapapeles(_textoParaClaude(c));
+    toast(ok ? "Copiado. Pégalo en un chat con Claude y te dirá si el cambio está bien." : "No se pudo copiar.", ok ? "ok" : "error");
+  }));
   cont.querySelectorAll("[data-aprobar]").forEach((b) => b.addEventListener("click", () => cambiarEstadoCambioTemario(b.dataset.aprobar, "aprobado")));
   cont.querySelectorAll("[data-descartar-cambio]").forEach((b) => b.addEventListener("click", () => cambiarEstadoCambioTemario(b.dataset.descartarCambio, "descartado")));
   cont.querySelectorAll("[data-revertir-cambio]").forEach((b) => b.addEventListener("click", async () => {
