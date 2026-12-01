@@ -19,6 +19,7 @@ from email_utils import (
     enviar_email_alerta_coste_ia,
     enviar_email_alerta_avisos_oficiales_pendientes,
     enviar_email_alerta_admin,
+    enviar_email_informe_semanal,
 )
 from marketing_utils import sincronizar_contacto as sincronizar_contacto_marketing
 from oposiciones import OPOSICIONES
@@ -34,6 +35,7 @@ from vigilancia_boe import (
 )
 from blueprints.pagos import reconciliar_suscripciones_con_stripe
 from exportar_temario import generar_export
+from informe_semanal import construir_informe, registrar_evento
 
 logger = logging.getLogger(__name__)
 bp = Blueprint("tareas_programadas", __name__)
@@ -489,6 +491,7 @@ def reconciliar_stripe():
     revisadas, corregidas = reconciliar_suscripciones_con_stripe(db)
 
     logger.info("Reconciliación con Stripe: %s revisadas, %s corregidas", revisadas, corregidas)
+    registrar_evento(db, "stripe_corregidas", corregidas)
     if corregidas:
         # Una corrección significa que se perdió un webhook de Stripe (o hubo
         # un fallo de sincronización): conviene que el dueño lo sepa, no que
@@ -515,3 +518,22 @@ def exportar_temario():
     respuesta = jsonify(resultado)
     respuesta.headers["Cache-Control"] = "no-store"
     return respuesta
+
+
+@bp.route("/tareas/informe-semanal", methods=["POST"])
+def informe_semanal():
+    """Informe semanal por correo al dueño: lo que haya que mirar y cuatro
+    datos de la semana, o un "todo en orden" corto (ver informe_semanal.py).
+    Una sola vez por día aunque se relance el workflow."""
+    if not _clave_cron_valida():
+        return jsonify({"error": "No autorizado"}), 401
+    ya_hecho, marcar_hecho, _, _ = _guardia_diaria("informe_semanal")
+    if ya_hecho:
+        return jsonify({"mensaje": "Ya enviado hoy"}), 200
+
+    accionables, datos = construir_informe(db)
+    destinatario = os.getenv("ADMIN_ALERT_EMAIL") or os.getenv("BREVO_FROM_EMAIL", "dominatuopo@gmail.com")
+    enviar_email_informe_semanal(destinatario, accionables, datos)
+    marcar_hecho()
+    logger.info("Informe semanal enviado: %s cosas que mirar", len(accionables))
+    return jsonify({"accionables": len(accionables), "datos": len(datos)})

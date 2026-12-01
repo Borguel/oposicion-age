@@ -1026,6 +1026,33 @@ def enviar_email_alerta_cambios_temario_aplicados(destinatario, cambios, resto=N
     _enviar(destinatario, "alerta de cambios de temario aplicados", asunto=asunto, html=html)
 
 
+def enviar_email_informe_semanal(destinatario, accionables, datos):
+    """Informe semanal al dueño (ver informe_semanal.py). Con `accionables`
+    vacío es un "todo en orden" corto; si no, primero lo que hay que mirar."""
+    frontend_url = os.getenv("FRONTEND_URL", "http://localhost:8080")
+    lista_datos = "".join(f"<li>{escape(d)}</li>" for d in datos)
+    if accionables:
+        items = "".join(f"<li>{escape(a)}</li>" for a in accionables)
+        cuerpo = f"""
+      <p style="margin:0;"><strong>Hay {len(accionables)} cosa{'s' if len(accionables) != 1 else ''} que mirar esta semana:</strong></p>
+      <ul style="margin:10px 0 18px; padding-left:20px;">{items}</ul>
+      <p style="margin:0;"><strong>Datos de la semana</strong></p>
+      <ul style="margin:10px 0; padding-left:20px; color:{_COLOR_INK_SOFT};">{lista_datos}</ul>
+      {_boton("Abrir el panel de administración", f"{frontend_url}/admin/")}
+    """
+        asunto = f"📋 Informe semanal: {len(accionables)} cosa{'s' if len(accionables) != 1 else ''} que mirar"
+        emoji = "📋"
+    else:
+        cuerpo = f"""
+      <p style="margin:0;"><strong>Todo en orden.</strong> No hay nada que revisar esta semana.</p>
+      <ul style="margin:10px 0; padding-left:20px; color:{_COLOR_INK_SOFT};">{lista_datos}</ul>
+    """
+        asunto = "✅ Informe semanal: todo en orden"
+        emoji = "✅"
+    html = _plantilla_html("Informe semanal de Domina tu Opo", cuerpo, emoji=emoji)
+    _enviar(destinatario, "informe semanal", asunto=asunto, html=html)
+
+
 def enviar_email_alerta_admin(destinatario, titulo, lineas, emoji="⚠️"):
     """Aviso interno genérico al dueño (fallos de tareas automáticas que no
     deben pasar desapercibidas). `lineas`: frases ya redactadas."""

@@ -1,0 +1,23 @@
+name: Informe semanal por correo
+
+# Cada lunes: un correo al dueño con lo que haya que mirar (cambios de temario
+# pendientes, avisos del BOE, problemas de la vigilancia, gasto de IA,
+# correcciones de Stripe...) o un "todo en orden" corto. Ver informe_semanal.py.
+on:
+  schedule:
+    - cron: "30 7 * * 1"
+  workflow_dispatch:
+
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    steps:
+      # Render (plan gratuito) duerme el backend: la primera llamada puede
+      # tardar en conectar. curl reintenta ante errores transitorios.
+      - name: Llamar al backend
+        run: |
+          curl -sS -X POST "${{ vars.BACKEND_URL || 'https://oposicion-age.onrender.com' }}/tareas/informe-semanal" \
+            -H "X-Cron-Key: ${{ secrets.CRON_SECRET_KEY }}" \
+            --fail-with-body \
+            --connect-timeout 120 --max-time 600 \
+            --retry 4 --retry-delay 45
