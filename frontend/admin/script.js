@@ -2594,6 +2594,7 @@ async function renderBoe() {
           <option value="pendiente">Pendientes</option>
           <option value="${vistaBoe === "cambios" ? "aprobado" : "publicado"}">${vistaBoe === "cambios" ? "Aprobados" : "Publicados"}</option>
           <option value="descartado">Descartados</option>
+          ${vistaBoe === "cambios" ? '<option value="revertido">Revertidos</option>' : ""}
           <option value="todos">Todos</option>
         </select>
       </label>
@@ -2656,11 +2657,12 @@ async function cargarCambiosTemario() {
     cont.innerHTML = `<p class="admin-vacio">No hay cambios de temario en este estado. ${icono("check", 14)}</p>`;
     return;
   }
-  const clase = (e) => e === "aprobado" ? "admin-estado-revisado" : e === "descartado" ? "admin-estado-descartado" : "admin-estado-pendiente";
+  const clase = (e) => e === "aprobado" ? "admin-estado-revisado" : (e === "descartado" || e === "revertido") ? "admin-estado-descartado" : "admin-estado-pendiente";
   cont.innerHTML = d.cambios.map((c) => `
     <div class="admin-reporte">
       <div class="admin-reporte-cab">
         <span class="admin-reporte-estado ${clase(c.estado)}">${escapeHtml(c.estado)}</span>
+        ${c.automatico ? '<span class="admin-reporte-estado admin-estado-auto" title="Lo aplicó la vigilancia del BOE sola, sin esperar a tu aprobación">aplicado automáticamente</span>' : ""}
         ${c.boe_id ? `<span class="admin-reporte-meta boe-ref">Ref: ${escapeHtml(c.boe_id)}</span>` : ""}
         <span class="admin-reporte-meta">${escapeHtml(c.oposicion || "-")} · ${escapeHtml(c.bloque_id || "")}/${escapeHtml(c.tema_id || "")} · ${escapeHtml(fechaCorta(c.fecha_deteccion))}</span>
       </div>
@@ -2669,17 +2671,27 @@ async function cargarCambiosTemario() {
       ${_diffHtml(c.texto_eliminar, c.texto_anadir)}
       ${c.revisado_por_email ? `<p class="admin-reporte-meta boe-revisado">Aplicado por: ${escapeHtml(c.revisado_por_email)} · Fecha: ${escapeHtml(fechaCorta(c.fecha_revision))}</p>` : ""}
       <div class="boe-card-acciones">
-        ${c.estado !== "aprobado" ? `<button class="age-btn age-btn-primary" data-aprobar="${escapeHtml(c.id)}">Aprobar cambio</button>` : ""}
-        ${c.estado !== "descartado" ? `<button class="age-btn age-btn-outline" data-descartar-cambio="${escapeHtml(c.id)}">Ignorar</button>` : ""}
+        ${c.estado === "pendiente" ? `<button class="age-btn age-btn-primary" data-aprobar="${escapeHtml(c.id)}">Aprobar cambio</button>` : ""}
+        ${c.estado === "pendiente" ? `<button class="age-btn age-btn-outline" data-descartar-cambio="${escapeHtml(c.id)}">Ignorar</button>` : ""}
+        ${c.estado === "aprobado" ? `<button class="age-btn age-btn-outline" data-revertir-cambio="${escapeHtml(c.id)}" title="Restaura el texto anterior del fragmento">Revertir</button>` : ""}
       </div>
     </div>`).join("");
   cont.querySelectorAll("[data-aprobar]").forEach((b) => b.addEventListener("click", () => cambiarEstadoCambioTemario(b.dataset.aprobar, "aprobado")));
   cont.querySelectorAll("[data-descartar-cambio]").forEach((b) => b.addEventListener("click", () => cambiarEstadoCambioTemario(b.dataset.descartarCambio, "descartado")));
+  cont.querySelectorAll("[data-revertir-cambio]").forEach((b) => b.addEventListener("click", async () => {
+    if (!(await confirmarAdmin("¿Revertir este cambio? El fragmento del temario volverá al texto anterior."))) return;
+    cambiarEstadoCambioTemario(b.dataset.revertirCambio, "revertido");
+  }));
 }
 
 async function cambiarEstadoCambioTemario(id, estado) {
   const r = await api("PATCH", `/admin/api/cambios-temario/${id}`, { estado });
-  if (r) { toast(estado === "aprobado" ? "Cambio aplicado al temario." : "Propuesta descartada."); cargarCambiosTemario(); }
+  if (r) {
+    toast(estado === "aprobado" ? "Cambio aplicado al temario."
+      : estado === "revertido" ? "Cambio revertido: el fragmento vuelve a su texto anterior."
+      : "Propuesta descartada.");
+    cargarCambiosTemario();
+  }
 }
 
 let _cambiosPendientesCache = 0;

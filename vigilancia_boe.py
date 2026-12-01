@@ -44,6 +44,7 @@ from urllib.parse import urlparse
 import requests
 
 from deepseek_utils import call_deepseek_api, buscar_web_deepseek
+from email_utils import enviar_email_alerta_cambios_temario_aplicados
 from oposiciones import OPOSICIONES
 
 logger = logging.getLogger(__name__)
@@ -258,7 +259,12 @@ LEYES_VIGILADAS = {
     # (Ley 1/2005, derechos de emisión), que ninguna entrada de arriba
     # cubría. "vigilar_desde": primera ejecución solo sobre lo cambiado
     # desde esa fecha (ver detectar_cambios_leyes_vigiladas), no sobre
-    # todos los artículos de la ley.
+    # todos los artículos de la ley. "auto_aplicar": a petición del dueño,
+    # las propuestas de estas 3 leyes se aplican solas al temario (con la
+    # misma verificación de IA y la misma comprobación de texto literal que
+    # una aprobación manual), se le avisa por correo con el antes/después y
+    # se pueden revertir desde el panel; el resto de leyes siguen dejando
+    # la propuesta pendiente de aprobación manual.
     # El Estatuto de los Trabajadores (§ 60, inclusión parcial) y la Ley
     # 3/2023 (§ 24) figuran en el código oficial BOE-443 de GACE con esas
     # mismas referencias BOE-A. La Ley 1/2005 NO está en ese código (no es
@@ -268,6 +274,7 @@ LEYES_VIGILADAS = {
     # (cargar_temario_boe.py, vigilancia más arriba): si algún tema no
     # existe o está vacío, verificar_bloque_temas_referenciados lo avisa.
     "BOE-A-2015-11430": {
+        "auto_aplicar": True,
         "nombre": "Real Decreto Legislativo 2/2015, texto refundido de la Ley del Estatuto de los Trabajadores",
         "vigilar_desde": "2026-11-01",
         "bloque_tema": [
@@ -276,6 +283,7 @@ LEYES_VIGILADAS = {
         ],
     },
     "BOE-A-2023-5366": {
+        "auto_aplicar": True,
         "nombre": "Ley 3/2023, de Empleo",
         "vigilar_desde": "2026-11-01",
         "bloque_tema": [
@@ -283,6 +291,7 @@ LEYES_VIGILADAS = {
         ],
     },
     "BOE-A-2005-3941": {
+        "auto_aplicar": True,
         "nombre": "Ley 1/2005, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero",
         "vigilar_desde": "2026-11-01",
         "bloque_tema": [
@@ -967,6 +976,27 @@ def _fecha_aaaammdd(fecha):
     return re.sub(r"\D", "", str(fecha or ""))[:8]
 
 
+def _aplicar_propuesta_automaticamente(db, propuesta_id):
+    """Aplica al temario una propuesta recién creada de una ley con
+    "auto_aplicar" -- misma comprobación y misma transacción que una
+    aprobación manual desde el panel (cambios_temario.revisar_propuesta).
+    Si no se puede (p. ej. dos propuestas sobre el mismo fragmento y la
+    primera ya cambió el texto), la propuesta se queda "pendiente" para
+    revisarla a mano -- nunca se fuerza. Devuelve True si se aplicó."""
+    from cambios_temario import revisar_propuesta
+    from utils import _limpiar_cache_temario
+
+    resultado = revisar_propuesta(
+        db, propuesta_id, "aprobado",
+        revisor_uid="vigilancia_boe", revisor_email="automático (vigilancia BOE)", automatico=True,
+    )
+    if "error" in resultado:
+        logger.info("Propuesta %s no se pudo aplicar sola, queda pendiente: %s", propuesta_id, resultado["error"])
+        return False
+    _limpiar_cache_temario()
+    return True
+
+
 def detectar_cambios_leyes_vigiladas(db):
     """Por cada ley en LEYES_VIGILADAS, comprueba si el BOE la ha
     modificado desde la última vez; si es así, por cada artículo cambiado
@@ -982,6 +1012,7 @@ def detectar_cambios_leyes_vigiladas(db):
     fechas_vistas = estado.get("leyes_fecha_vista") or {}
 
     propuestas_creadas = 0
+    aplicadas_automaticamente = []
     fechas_vistas_actualizadas = dict(fechas_vistas)
 
     for boe_id, config_ley in LEYES_VIGILADAS.items():
@@ -1036,7 +1067,8 @@ def detectar_cambios_leyes_vigiladas(db):
                     continue
                 if _existe_propuesta_pendiente_reciente(db, boe_id, propuesta["chunk_id_afectado"]):
                     continue
-                db.collection("cambios_temario_propuestos").document().set({
+                ref_propuesta = db.collection("cambios_temario_propuestos").document()
+                datos_propuesta = {
                     "oposicion": oposicion,
                     "bloque_id": bloque_id,
                     "tema_id": tema_id,
@@ -1048,14 +1080,23 @@ def detectar_cambios_leyes_vigiladas(db):
                     "texto_eliminar": propuesta["texto_eliminar"],
                     "texto_anadir": propuesta["texto_anadir"],
                     "estado": "pendiente",
-                })
+                }
+                ref_propuesta.set(datos_propuesta)
                 propuestas_creadas += 1
+                if config_ley.get("auto_aplicar") and _aplicar_propuesta_automaticamente(db, ref_propuesta.id):
+                    aplicadas_automaticamente.append(datos_propuesta)
 
         fechas_vistas_actualizadas[boe_id] = fecha_actual
 
     if fechas_vistas_actualizadas != fechas_vistas:
         ref_estado.set({"leyes_fecha_vista": fechas_vistas_actualizadas}, merge=True)
-    logger.info("Vigilancia BOE (cambios de temario): %s propuestas nuevas creadas", propuestas_creadas)
+    if aplicadas_automaticamente:
+        destinatario = os.getenv("ADMIN_ALERT_EMAIL") or os.getenv("BREVO_FROM_EMAIL", "dominatuopo@gmail.com")
+        enviar_email_alerta_cambios_temario_aplicados(destinatario, aplicadas_automaticamente)
+    logger.info(
+        "Vigilancia BOE (cambios de temario): %s propuestas nuevas creadas (%s aplicadas automáticamente)",
+        propuestas_creadas, len(aplicadas_automaticamente),
+    )
     return propuestas_creadas
 
 

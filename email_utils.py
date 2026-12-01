@@ -908,6 +908,51 @@ def enviar_email_alerta_avisos_oficiales_pendientes(destinatario, total, total_b
             asunto=f"📋 {aviso_texto} pendiente{'s' if plural else ''} de revisar", html=html)
 
 
+def enviar_email_alerta_cambios_temario_aplicados(destinatario, cambios):
+    """Aviso interno (no es un email de marca para un usuario) de que la
+    vigilancia del BOE ha APLICADO SOLA cambios en el temario -- las leyes
+    marcadas con "auto_aplicar" en vigilancia_boe.LEYES_VIGILADAS no esperan
+    a que nadie apruebe la propuesta (ver cambios_temario.revisar_propuesta).
+    Como nadie los ha visto antes, este correo enseña cada cambio (texto
+    antes y después) y cómo deshacerlo, para poder comprobarlos sin entrar
+    al panel a buscarlos. `cambios`: lista de dicts con ley_nombre,
+    oposicion, bloque_id, tema_id, resumen, texto_eliminar, texto_anadir."""
+    frontend_url = os.getenv("FRONTEND_URL", "http://localhost:8080")
+    plural = len(cambios) != 1
+    n_texto = f"{len(cambios)} cambio{'s' if plural else ''} de temario"
+
+    def _caja(titulo, texto, color):
+        return (
+            f'<p style="margin:10px 0 4px; font-size:12.5px; font-weight:700; color:{_COLOR_INK_SOFT};">{titulo}</p>'
+            f'<p style="margin:0; padding:10px 12px; background:{color}; border-radius:8px; font-size:13.5px; '
+            f'white-space:pre-wrap;">{escape((texto or "")[:700])}</p>'
+        )
+
+    bloques = ""
+    for c in cambios:
+        bloques += f"""
+      <div style="margin:18px 0; padding:14px 16px; border:1px solid #e5e7eb; border-radius:10px;">
+        <p style="margin:0; font-weight:700;">{escape(c.get("ley_nombre") or "")}</p>
+        <p style="margin:2px 0 6px; font-size:12.5px; color:{_COLOR_INK_SOFT};">{escape(c.get("oposicion") or "")}
+          · {escape(c.get("bloque_id") or "")}/{escape(c.get("tema_id") or "")}</p>
+        <p style="margin:0;">{escape(c.get("resumen") or "")}</p>
+        {_caja("Antes", c.get("texto_eliminar"), "#fdecea")}
+        {_caja("Ahora", c.get("texto_anadir"), "#e8f5e9")}
+      </div>"""
+
+    cuerpo = f"""
+      <p style="margin:0;">La vigilancia del BOE ha aplicado automáticamente <strong>{n_texto}</strong>
+      (leyes marcadas para aplicarse sin esperar tu aprobación). Ya se ven en la web:</p>
+      {bloques}
+      <p>Si algo no es correcto, entra en el panel de administración → Vigilancia BOE → Cambios de
+      temario → Aprobados, y pulsa <strong>Revertir</strong> en ese cambio: restaura el texto anterior.</p>
+      {_boton("Abrir el panel de administración", f"{frontend_url}/admin/")}
+    """
+    html = _plantilla_html(f"Temario actualizado automáticamente ({len(cambios)})", cuerpo, emoji="📚")
+    _enviar(destinatario, "alerta de cambios de temario aplicados",
+            asunto=f"📚 {n_texto.capitalize()} aplicado{'s' if plural else ''} automáticamente", html=html)
+
+
 def enviar_email_alerta_coste_ia(destinatario, gasto_hoy, media_historica):
     """Aviso interno (no es un email de marca para un usuario) de que el
     gasto en IA de hoy se ha disparado respecto a la media reciente --

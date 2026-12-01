@@ -456,3 +456,25 @@ def test_pregunta_sin_cambios_usa_plantilla_de_brevo_si_esta_configurada(monkeyp
     payload = mock_post.call_args.kwargs["json"]
     assert payload["templateId"] == 33
     assert "subject" not in payload
+
+
+def test_alerta_cambios_temario_aplicados_enseña_antes_y_despues_y_como_revertir(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.setenv("FRONTEND_URL", "https://dominatuopo.com")
+    cambios = [{
+        "ley_nombre": "Estatuto de los Trabajadores", "oposicion": "GACE", "bloque_id": "bloque_05", "tema_id": "tema_07",
+        "resumen": "Cambia el periodo de prueba.", "texto_eliminar": "seis meses <b>", "texto_anadir": "un mes",
+    }]
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_alerta_cambios_temario_aplicados("admin@example.com", cambios)
+
+    payload = mock_post.call_args.kwargs["json"]
+    assert payload["to"] == [{"email": "admin@example.com"}]
+    assert "1 cambio de temario" in payload["subject"]
+    html = payload["htmlContent"]
+    assert "Estatuto de los Trabajadores" in html
+    assert "bloque_05/tema_07" in html
+    assert "seis meses &lt;b&gt;" in html  # escapado
+    assert "un mes" in html
+    assert "Revertir" in html
+    assert "https://dominatuopo.com/admin/" in html

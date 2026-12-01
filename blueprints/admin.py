@@ -29,6 +29,7 @@ from auth_utils import requiere_admin, requiere_permiso, PERMISOS_VALIDOS
 from planes import prueba_activa, acceso_temporal_activo, resolver_plan_efectivo, resumen_prueba_cuenta, ESTADOS_SUSCRIPCION_ACTIVA
 from promociones import leer_promocion, promocion_vigente, PLANES_PROMOCIONABLES
 from banco_fallos import _id_pregunta
+from cambios_temario import revisar_propuesta
 from coste_ia import resumen_coste_usuario
 from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, coleccion_temario, coleccion_examenes_oficiales, oposicion_valida
 from blueprints.pagos import MOTIVOS_BAJA_VALIDOS
@@ -2765,7 +2766,9 @@ def errores_ia_actualizar(eid):
 # ============================================================
 # Cambios de temario propuestos por la vigilancia del BOE (ver
 # vigilancia_boe.py + generador_diff_temario.py) -- nunca se aplican solos,
-# alguien con permiso "temario" tiene que aprobarlos aquí.
+# alguien con permiso "temario" tiene que aprobarlos aquí, SALVO los de las
+# leyes con "auto_aplicar" en LEYES_VIGILADAS, que la vigilancia aplica sola
+# (quedan "aprobado" con automatico=True y se pueden revertir desde aquí).
 # ============================================================
 @bp.route("/admin/api/cambios-temario", methods=["GET"])
 @requiere_permiso("temario")
@@ -2792,6 +2795,7 @@ def cambios_temario_listar():
             "fecha_deteccion": d.get("fecha_deteccion", ""),
             "revisado_por_email": d.get("revisado_por_email", ""),
             "fecha_revision": d.get("fecha_revision", ""),
+            "automatico": bool(d.get("automatico")),
         })
     cambios.sort(key=lambda c: c.get("fecha_deteccion", ""), reverse=True)
     return jsonify({"cambios": cambios})
@@ -2802,63 +2806,16 @@ def cambios_temario_listar():
 def cambios_temario_actualizar(cid):
     data = request.get_json(silent=True) or {}
     estado = data.get("estado")
-    if estado not in ("pendiente", "aprobado", "descartado"):
+    if estado not in ("pendiente", "aprobado", "descartado", "revertido"):
         return jsonify({"error": "Estado no válido"}), 400
-    ref = db.collection("cambios_temario_propuestos").document(cid)
 
-    # Todo el ciclo lectura-decide-escribe en una única transacción de
-    # Firestore (bug real, ronda de auditoría #4): dos admins aprobando la
-    # MISMA propuesta casi a la vez (o un doble clic) podían leer los dos
-    # "pendiente" antes de que ninguno escribiera, y aplicar el cambio de
-    # texto del chunk DOS veces -- la segunda vez ya sobre un texto que la
-    # primera petición ya había modificado. Releer el estado DENTRO de la
-    # transacción y exigir que siga siendo "pendiente" cierra la ventana.
-    def _procesar(transaction):
-        doc = ref.get(transaction=transaction)
-        if not doc.exists:
-            return {"error": "Propuesta no encontrada", "status": 404}
-        d = doc.to_dict() or {}
-        if d.get("estado") != "pendiente":
-            return {"error": "Esta propuesta ya ha sido revisada por otra petición.", "status": 409}
-
-        if estado == "aprobado":
-            if not oposicion_valida(d.get("oposicion")):
-                return {"error": "Oposición no válida en la propuesta", "status": 400}
-            chunk_ref = (
-                db.collection(coleccion_temario(d["oposicion"])).document(d["bloque_id"])
-                .collection("temas").document(d["tema_id"])
-                .collection("subbloques").document(d["subbloque_id"])
-            )
-            chunk_doc = chunk_ref.get(transaction=transaction)
-            if not chunk_doc.exists:
-                return {"error": "El chunk de temario ya no existe", "status": 409}
-            texto_actual = (chunk_doc.to_dict() or {}).get("texto", "")
-            texto_eliminar = d.get("texto_eliminar", "")
-            if texto_eliminar not in texto_actual:
-                # El chunk cambió desde que se detectó la propuesta (alguien
-                # lo editó a mano, u otra propuesta ya se aplicó antes) --
-                # aplicar a ciegas podría corromper el texto o no hacer
-                # nada; mejor pedir revisión manual que arriesgarse.
-                return {
-                    "error": "El texto a eliminar ya no coincide con el chunk actual (puede haber cambiado "
-                             "desde que se detectó). Revisa y edita el chunk manualmente desde Temario.",
-                    "status": 409,
-                }
-            nuevo_texto = texto_actual.replace(texto_eliminar, d.get("texto_anadir", ""), 1)
-            transaction.update(chunk_ref, {"texto": nuevo_texto})
-
-        transaction.set(ref, {
-            "estado": estado,
-            "revisado_por": g.uid,
-            "revisado_por_email": g.email,
-            "fecha_revision": datetime.utcnow().isoformat(),
-        }, merge=True)
-        return {"ok": True, "resumen": d.get("resumen", "")}
-
-    resultado = ejecutar_en_transaccion(db, _procesar)
+    # Toda la lógica (transacción, comprobación de que el texto sigue siendo
+    # el esperado) vive en cambios_temario.py, compartida con la vigilancia
+    # del BOE, que aplica sola las propuestas de las leyes con "auto_aplicar".
+    resultado = revisar_propuesta(db, cid, estado, revisor_uid=g.uid, revisor_email=g.email)
     if "error" in resultado:
         return jsonify({"error": resultado["error"]}), resultado["status"]
-    if estado == "aprobado":
+    if estado in ("aprobado", "revertido"):
         _limpiar_cache_temario()
     _registrar_auditoria("cambio_temario_" + estado, cid, resultado.get("resumen", ""))
     return jsonify({"mensaje": "Propuesta actualizada"})

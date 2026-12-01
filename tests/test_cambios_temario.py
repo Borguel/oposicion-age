@@ -1,0 +1,249 @@
+"""Aplicar / descartar / revertir propuestas de cambio de temario
+(cambios_temario.py), el endpoint del panel que lo usa y la aplicación
+automática de la vigilancia del BOE para las leyes con "auto_aplicar"."""
+from contextlib import contextmanager
+from unittest.mock import patch
+
+import cambios_temario
+import vigilancia_boe
+from oposiciones import coleccion_temario
+
+_AUTH = {"Authorization": "Bearer x"}
+_CHUNK = (coleccion_temario("GACE"), "bloque_05", "temas", "tema_07", "subbloques", "c1")
+_TEXTO_ANTES = "El periodo de prueba no podrá exceder de seis meses."
+
+
+@contextmanager
+def _como_admin():
+    with patch("auth_utils.firebase_auth.verify_id_token", return_value={"uid": "admin1", "email": "a@x.com", "admin": True}):
+        yield
+
+
+def _sembrar(db, estado="pendiente", **extra):
+    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+    db.sembrar(("cambios_temario_propuestos", "p1"), {
+        "oposicion": "GACE", "bloque_id": "bloque_05", "tema_id": "tema_07", "subbloque_id": "c1",
+        "ley_nombre": "Estatuto de los Trabajadores", "boe_id": "BOE-A-2015-11430",
+        "resumen": "Cambia el periodo de prueba.", "texto_eliminar": "seis meses", "texto_anadir": "un mes",
+        "estado": estado, **extra,
+    })
+
+
+def _revisar(db, estado, **kw):
+    return cambios_temario.revisar_propuesta(db, "p1", estado, revisor_uid="u1", revisor_email="u1@x.com", **kw)
+
+
+# ------------------------------------------------------- revisar_propuesta
+
+
+def test_aprobar_sustituye_el_texto_y_deja_constancia(db):
+    _sembrar(db)
+
+    r = _revisar(db, "aprobado")
+
+    assert r["ok"] is True
+    assert db.leer(_CHUNK)["texto"] == "El periodo de prueba no podrá exceder de un mes."
+    p = db.leer(("cambios_temario_propuestos", "p1"))
+    assert p["estado"] == "aprobado"
+    assert p["revisado_por_email"] == "u1@x.com"
+    assert "automatico" not in p
+
+
+def test_aprobar_automaticamente_marca_la_propuesta_como_automatica(db):
+    _sembrar(db)
+
+    _revisar(db, "aprobado", automatico=True)
+
+    assert db.leer(("cambios_temario_propuestos", "p1"))["automatico"] is True
+
+
+def test_aprobar_si_el_texto_ya_no_coincide_no_toca_nada(db):
+    _sembrar(db)
+    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": "Texto editado a mano."})
+
+    r = _revisar(db, "aprobado")
+
+    assert r["status"] == 409
+    assert db.leer(_CHUNK)["texto"] == "Texto editado a mano."
+    assert db.leer(("cambios_temario_propuestos", "p1"))["estado"] == "pendiente"
+
+
+def test_una_propuesta_ya_revisada_no_se_vuelve_a_aplicar(db):
+    _sembrar(db)
+    _revisar(db, "aprobado")
+
+    r = _revisar(db, "aprobado")
+
+    assert r["status"] == 409
+    assert db.leer(_CHUNK)["texto"] == "El periodo de prueba no podrá exceder de un mes."
+
+
+def test_propuesta_inexistente_404(db):
+    assert _revisar(db, "aprobado")["status"] == 404
+
+
+def test_descartar_no_toca_el_texto(db):
+    _sembrar(db)
+
+    r = _revisar(db, "descartado")
+
+    assert r["ok"] is True
+    assert db.leer(_CHUNK)["texto"] == _TEXTO_ANTES
+    assert db.leer(("cambios_temario_propuestos", "p1"))["estado"] == "descartado"
+
+
+def test_revertir_restaura_el_texto_anterior(db):
+    _sembrar(db)
+    _revisar(db, "aprobado", automatico=True)
+
+    r = _revisar(db, "revertido")
+
+    assert r["ok"] is True
+    assert db.leer(_CHUNK)["texto"] == _TEXTO_ANTES
+    assert db.leer(("cambios_temario_propuestos", "p1"))["estado"] == "revertido"
+
+
+def test_revertir_solo_vale_para_cambios_aprobados(db):
+    _sembrar(db)  # pendiente
+
+    r = _revisar(db, "revertido")
+
+    assert r["status"] == 409
+    assert db.leer(_CHUNK)["texto"] == _TEXTO_ANTES
+
+
+def test_revertir_dos_veces_no_vuelve_a_tocar_el_texto(db):
+    _sembrar(db)
+    _revisar(db, "aprobado")
+    _revisar(db, "revertido")
+
+    r = _revisar(db, "revertido")
+
+    assert r["status"] == 409
+    assert db.leer(_CHUNK)["texto"] == _TEXTO_ANTES
+
+
+def test_revertir_si_el_fragmento_se_edito_despues_pide_revision_manual(db):
+    _sembrar(db)
+    _revisar(db, "aprobado")
+    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": "Reescrito entero a mano."})
+
+    r = _revisar(db, "revertido")
+
+    assert r["status"] == 409
+    assert db.leer(_CHUNK)["texto"] == "Reescrito entero a mano."
+    assert db.leer(("cambios_temario_propuestos", "p1"))["estado"] == "aprobado"
+
+
+# ----------------------------------------------------------- endpoint admin
+
+
+def test_endpoint_aprobar_y_revertir(db, client):
+    _sembrar(db)
+
+    with _como_admin():
+        aprobar = client.patch("/admin/api/cambios-temario/p1", json={"estado": "aprobado"}, headers=_AUTH)
+        revertir = client.patch("/admin/api/cambios-temario/p1", json={"estado": "revertido"}, headers=_AUTH)
+
+    assert aprobar.status_code == 200
+    assert revertir.status_code == 200
+    assert db.leer(_CHUNK)["texto"] == _TEXTO_ANTES
+    assert db.leer(("cambios_temario_propuestos", "p1"))["estado"] == "revertido"
+
+
+def test_endpoint_rechaza_un_estado_desconocido(db, client):
+    _sembrar(db)
+    with _como_admin():
+        r = client.patch("/admin/api/cambios-temario/p1", json={"estado": "lo-que-sea"}, headers=_AUTH)
+    assert r.status_code == 400
+
+
+def test_el_listado_indica_si_lo_aplico_la_vigilancia(db, client):
+    _sembrar(db, estado="aprobado", automatico=True)
+
+    with _como_admin():
+        d = client.get("/admin/api/cambios-temario?estado=aprobado", headers=_AUTH).get_json()
+
+    assert d["cambios"][0]["automatico"] is True
+
+
+# ------------------------------------------- aplicación automática (vigilancia)
+
+_PROPUESTA = {
+    "chunk_id_afectado": "c1", "resumen": "Cambia el periodo de prueba.",
+    "texto_eliminar": "seis meses", "texto_anadir": "un mes",
+}
+
+
+def _ley(auto_aplicar):
+    ley = {
+        "nombre": "Estatuto de los Trabajadores (prueba)",
+        "vigilar_desde": "2026-11-01",
+        "bloque_tema": [("GACE", "bloque_05", "tema_07")],
+    }
+    if auto_aplicar:
+        ley["auto_aplicar"] = True
+    return ley
+
+
+def _ejecutar_vigilancia(db, ley):
+    from tests.test_vigilancia_boe import _get_con_bloques
+
+    versiones = {"a14": ("2026-11-19", "Artículo 14 nuevo.")}
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {"BOE-A-2015-11430": ley}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques("2026-11-19", versiones, [])), \
+         patch("generador_diff_temario.generar_propuesta_cambio", return_value=_PROPUESTA), \
+         patch("vigilancia_boe.enviar_email_alerta_cambios_temario_aplicados") as mock_email, \
+         patch("utils._limpiar_cache_temario") as mock_cache:
+        creadas = vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+    return creadas, mock_email, mock_cache
+
+
+def _propuestas(db):
+    return [doc.to_dict() for doc in db.collection("cambios_temario_propuestos").stream()]
+
+
+def test_ley_con_auto_aplicar_aplica_el_cambio_y_avisa_por_correo(db):
+    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+
+    creadas, mock_email, mock_cache = _ejecutar_vigilancia(db, _ley(auto_aplicar=True))
+
+    assert creadas == 1
+    assert db.leer(_CHUNK)["texto"] == "El periodo de prueba no podrá exceder de un mes."
+    (p,) = _propuestas(db)
+    assert p["estado"] == "aprobado"
+    assert p["automatico"] is True
+    mock_cache.assert_called_once()
+    destinatario, cambios = mock_email.call_args.args
+    assert destinatario == "test@example.com"
+    assert cambios[0]["texto_eliminar"] == "seis meses"
+    assert cambios[0]["texto_anadir"] == "un mes"
+
+
+def test_ley_sin_auto_aplicar_deja_la_propuesta_pendiente_y_no_avisa(db):
+    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+
+    creadas, mock_email, _ = _ejecutar_vigilancia(db, _ley(auto_aplicar=False))
+
+    assert creadas == 1
+    assert db.leer(_CHUNK)["texto"] == _TEXTO_ANTES
+    assert _propuestas(db)[0]["estado"] == "pendiente"
+    mock_email.assert_not_called()
+
+
+def test_si_el_texto_no_se_puede_aplicar_sola_la_propuesta_queda_pendiente(db):
+    # La propuesta (generada sobre el fragmento) ya no cuadra con el
+    # texto guardado en el momento de aplicarla: nunca se fuerza.
+    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+    with patch("cambios_temario.revisar_propuesta", return_value={"error": "no coincide", "status": 409}):
+        creadas, mock_email, _ = _ejecutar_vigilancia(db, _ley(auto_aplicar=True))
+
+    assert creadas == 1
+    assert _propuestas(db)[0]["estado"] == "pendiente"
+    assert db.leer(_CHUNK)["texto"] == _TEXTO_ANTES
+    mock_email.assert_not_called()
+
+
+def test_solo_las_tres_leyes_nuevas_se_aplican_solas():
+    con_auto = {boe_id for boe_id, c in vigilancia_boe.LEYES_VIGILADAS.items() if c.get("auto_aplicar")}
+    assert con_auto == {"BOE-A-2015-11430", "BOE-A-2023-5366", "BOE-A-2005-3941"}
