@@ -69,3 +69,12 @@ def test_todos_los_posts_del_blog_tienen_marcado_article_con_fecha_de_modificaci
         if '"@type": "Article"' not in t or '"dateModified"' not in t:
             mal.append(p.parent.name)
     assert not mal, mal
+
+
+def test_las_paginas_con_avisos_que_caducan_cargan_el_script_que_los_apaga():
+    mal = []
+    for p in _paginas():
+        t = p.read_text(encoding="utf-8")
+        if "data-visible-hasta" in t and "/assets/caducidad.js" not in t:
+            mal.append(p.relative_to(FRONTEND).as_posix())
+    assert not mal, mal
