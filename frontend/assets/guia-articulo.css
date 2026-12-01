@@ -107,6 +107,29 @@ body { background: var(--age-bg); color: var(--age-ink); margin: 0; }
 .guia-cta-final h2, .cf-cta-final h2 { margin-top: 0; color: #fff; justify-content: center; }
 .guia-cta-final p, .cf-cta-final p { color: rgba(255, 255, 255, 0.75); margin-bottom: 20px; }
 
+/* Contenido extra dentro de la caja oscura final (lista de ventajas + dos
+   botones). Sin esto el texto y el botón outline heredan el color oscuro de
+   la página y no se leen sobre el fondo azul marino. */
+.guia-wrap .guia-cta-final ul, .cf-wrap .cf-cta-final ul {
+  text-align: left;
+  max-width: 560px;
+  margin: 12px auto 22px;
+}
+.guia-wrap .guia-cta-final li, .cf-wrap .cf-cta-final li { color: rgba(255, 255, 255, 0.85); }
+.guia-wrap .guia-cta-final .guia-cta-fila, .cf-wrap .cf-cta-final .cf-cta-fila {
+  justify-content: center;
+  margin-bottom: 0;
+}
+.guia-cta-final .age-btn-outline, .cf-cta-final .age-btn-outline {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.55);
+}
+.guia-cta-final .age-btn-outline:hover, .cf-cta-final .age-btn-outline:hover {
+  color: #fff;
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
 .guia-otras, .cf-otras {
   margin-top: 40px;
   padding-top: 24px;
