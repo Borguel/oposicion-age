@@ -52,6 +52,18 @@
   text-align: left;
   border-bottom: 1px solid var(--age-border);
 }
+/* Variante para tablas con celdas de texto largo (bases de una convocatoria,
+   requisitos...): deja que el texto salte de línea en vez de forzar una sola
+   línea con scroll horizontal. */
+.guia-tabla--texto {
+  white-space: normal;
+}
+.guia-tabla--texto th,
+.guia-tabla--texto td {
+  vertical-align: top;
+  min-width: 110px;
+  padding: 10px 12px;
+}
 .guia-tabla thead th {
   background: var(--age-bg);
   font-weight: 700;
