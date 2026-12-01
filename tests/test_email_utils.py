@@ -497,3 +497,55 @@ def test_resumen_de_la_vigilancia_sin_cambios_aplicados_lista_lo_que_no_se_toco(
     assert "Pendientes de tu aprobación" in html
     assert "Pluriempleo &lt;x&gt;" in html  # escapado
     assert "Revertir" not in html  # no se aplicó nada
+
+
+# ---- Brevo caído: reintento único y error visible (Sentry)
+
+
+def _respuesta_estado(codigo, texto="boom"):
+    r = MagicMock()
+    r.status_code = codigo
+    r.text = texto
+    return r
+
+
+def test_un_5xx_de_brevo_se_reintenta_una_vez_y_si_funciona_no_hay_error(monkeypatch, caplog):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    with patch("email_utils.requests.post", side_effect=[_respuesta_estado(503), _respuesta_estado(201, "ok")]) as mock_post, \
+         patch("email_utils.time.sleep") as mock_sleep, caplog.at_level("ERROR"):
+        email_utils.enviar_email_activar_oposicion("a@example.com", nombre="A")
+
+    assert mock_post.call_count == 2
+    mock_sleep.assert_called_once()
+    assert not [r for r in caplog.records if r.levelname == "ERROR"]
+
+
+def test_si_brevo_sigue_fallando_se_registra_como_error_para_sentry(monkeypatch, caplog):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    with patch("email_utils.requests.post", return_value=_respuesta_estado(500)) as mock_post, \
+         patch("email_utils.time.sleep"), caplog.at_level("ERROR"):
+        email_utils.enviar_email_activar_oposicion("a@example.com", nombre="A")
+
+    assert mock_post.call_count == 2  # un intento + un reintento, no más
+    assert any(r.levelname == "ERROR" and "Error enviando email" in r.getMessage() for r in caplog.records)
+
+
+def test_un_timeout_se_reintenta_y_si_persiste_se_registra_la_excepcion(monkeypatch, caplog):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    with patch("email_utils.requests.post", side_effect=TimeoutError("lento")) as mock_post, \
+         patch("email_utils.time.sleep"), caplog.at_level("ERROR"):
+        email_utils.enviar_email_activar_oposicion("a@example.com", nombre="A")  # no debe lanzar
+
+    assert mock_post.call_count == 2
+    assert any("Excepción enviando email" in r.getMessage() for r in caplog.records)
+
+
+def test_un_4xx_de_brevo_no_se_reintenta_pero_si_se_registra_como_error(monkeypatch, caplog):
+    monkeypatch.setenv("BREVO_API_KEY", "caducada")
+    with patch("email_utils.requests.post", return_value=_respuesta_estado(401, "invalid key")) as mock_post, \
+         patch("email_utils.time.sleep") as mock_sleep, caplog.at_level("ERROR"):
+        email_utils.enviar_email_activar_oposicion("a@example.com", nombre="A")
+
+    assert mock_post.call_count == 1
+    mock_sleep.assert_not_called()
+    assert any(r.levelname == "ERROR" for r in caplog.records)

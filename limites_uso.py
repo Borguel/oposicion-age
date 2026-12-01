@@ -131,6 +131,18 @@ TIPOS_META = [
 ]
 _PLANES = ("basico", "premium")
 
+# Herramientas que NO llaman a la IA (leen de un banco ya cargado o solo
+# cuentan subidas): el tope global de gasto en IA (tope_gasto_ia.py) no
+# debe bloquearlas.
+_TIPOS_SIN_IA = {"test_oficial", "banco_pdf_mensual"}
+
+
+def _tope_global_ia_superado(db, tipos):
+    if all(t in _TIPOS_SIN_IA for t in tipos):
+        return False
+    from tope_gasto_ia import tope_superado
+    return tope_superado(db)
+
 # ---------------------------------------------------------------------------
 # Límites efectivos: los valores de arriba (LIMITES / MAX_PAGINAS_POR_PLAN)
 # son los DEFECTO; el panel admin puede sobrescribirlos guardándolos en
@@ -251,6 +263,9 @@ def verificar_limite_uso(db, uid, plan, tipo):
     sin incrementar todavía el contador (eso se hace en registrar_uso, solo
     si la llamada a la IA se llega a realizar). Devuelve
     (permitido, mensaje_error_o_None, usados, limite)."""
+    if _tope_global_ia_superado(db, (tipo,)):
+        from tope_gasto_ia import MENSAJE_TOPE
+        return False, MENSAJE_TOPE, 0, 0
     config = _config_tool(db, tipo, plan)
     if not config or config[1] <= 0:
         return False, "Tu plan actual no incluye esta herramienta.", 0, 0
@@ -303,6 +318,9 @@ def reservar_uso(db, uid, tipo, plan, cantidad=1):
     llamar a devolver_uso(cantidad) para reembolsarlo, igual que ya hacían
     las rutas de streaming."""
     cantidad = max(1, int(cantidad or 1))
+    if _tope_global_ia_superado(db, (tipo,)):
+        from tope_gasto_ia import MENSAJE_TOPE
+        return False, MENSAJE_TOPE, 0, 0
     config = _config_tool(db, tipo, plan)
     if not config or config[1] <= 0:
         return False, "Tu plan actual no incluye esta herramienta.", 0, 0
@@ -347,6 +365,9 @@ def reservar_uso_multiple(db, uid, tipos, plan, cantidad=1):
     los contadores de TODOS los tipos ya han sido incrementados -- si el
     trabajo posterior falla, reembolsar con devolver_uso para cada tipo."""
     cantidad = max(1, int(cantidad or 1))
+    if _tope_global_ia_superado(db, tuple(tipos)):
+        from tope_gasto_ia import MENSAJE_TOPE
+        return False, MENSAJE_TOPE
     configs = {}
     for tipo in tipos:
         config = _config_tool(db, tipo, plan)

@@ -508,3 +508,79 @@ def test_vigilar_boe_usa_admin_alert_email_si_esta_configurado(client, db):
     mock_alerta.assert_called_once_with("borja@example.com", 3, 1, 2)
 
 
+
+
+# ---- Fallos a medias: un reintento nunca repite el aviso a quien ya lo recibió
+
+
+def _dos_usuarios_en_riesgo(db):
+    for uid in ("u1", "u2"):
+        db.sembrar(("usuarios", uid), {
+            "email": f"{uid}@example.com",
+            "racha": {"racha_actual": 5, "ultima_fecha": _fecha_hace(1)},
+        })
+
+
+def test_si_un_usuario_falla_el_resto_se_procesa_y_la_respuesta_es_500(client, db):
+    _dos_usuarios_en_riesgo(db)
+
+    def _envia(email, racha, nombre=""):
+        if email == "u1@example.com":
+            raise RuntimeError("Brevo caído")
+
+    with patch.dict(os.environ, {"CRON_SECRET_KEY": "secreta"}), \
+         patch("blueprints.tareas_programadas.enviar_email_racha_en_riesgo", side_effect=_envia) as mock_riesgo:
+        resp = client.post("/tareas/recordatorios-racha", headers={"X-Cron-Key": "secreta"})
+
+    assert resp.status_code == 500  # GitHub Actions marca el cron como fallido (y curl reintenta)
+    assert resp.get_json()["usuarios_con_error"] == 1
+    assert mock_riesgo.call_count == 2  # el fallo de u1 no impidió avisar a u2
+    guarda = db.leer(("config", "cron_recordatorios_racha_ultimo_envio"))
+    assert guarda["completo"] is False  # no se da el día por hecho
+    assert guarda["enviados"] == ["u2"]
+
+
+def test_el_reintento_solo_avisa_a_quien_no_lo_recibio(client, db):
+    _dos_usuarios_en_riesgo(db)
+    # Primera ejecución a medias: u2 ya recibió su aviso, u1 falló.
+    db.sembrar(("config", "cron_recordatorios_racha_ultimo_envio"),
+               {"fecha": date.today().isoformat(), "completo": False, "enviados": ["u2"]})
+
+    with patch.dict(os.environ, {"CRON_SECRET_KEY": "secreta"}), \
+         patch("blueprints.tareas_programadas.enviar_email_racha_en_riesgo") as mock_riesgo:
+        resp = client.post("/tareas/recordatorios-racha", headers={"X-Cron-Key": "secreta"})
+
+    assert resp.status_code == 200
+    mock_riesgo.assert_called_once_with("u1@example.com", 5, nombre="")  # u2 NO repite
+    assert db.leer(("config", "cron_recordatorios_racha_ultimo_envio"))["completo"] is True
+
+
+def test_tras_completarse_el_dia_no_se_vuelve_a_ejecutar(client, db):
+    _dos_usuarios_en_riesgo(db)
+    with patch.dict(os.environ, {"CRON_SECRET_KEY": "secreta"}), \
+         patch("blueprints.tareas_programadas.enviar_email_racha_en_riesgo") as mock_riesgo:
+        client.post("/tareas/recordatorios-racha", headers={"X-Cron-Key": "secreta"})
+        segunda = client.post("/tareas/recordatorios-racha", headers={"X-Cron-Key": "secreta"})
+
+    assert mock_riesgo.call_count == 2
+    assert "ya enviado" in segunda.get_json()["mensaje"].lower()
+
+
+def test_activacion_tambien_aisla_el_fallo_de_un_usuario(client, db):
+    for uid in ("a1", "a2"):
+        db.sembrar(("usuarios", uid), {
+            "email": f"{uid}@example.com",
+            "fecha_creacion": (datetime.now() - timedelta(days=2)).isoformat(),
+        })
+
+    def _envia(email, nombre=""):
+        if email == "a1@example.com":
+            raise RuntimeError("fallo")
+
+    with patch.dict(os.environ, {"CRON_SECRET_KEY": "secreta"}), \
+         patch("blueprints.tareas_programadas.enviar_email_activar_oposicion", side_effect=_envia) as mock_envio:
+        resp = client.post("/tareas/recordatorios-activacion", headers={"X-Cron-Key": "secreta"})
+
+    assert resp.status_code == 500
+    assert mock_envio.call_count == 2
+    assert db.leer(("config", "cron_recordatorios_activacion_ultimo_envio"))["enviados"] == ["a2"]

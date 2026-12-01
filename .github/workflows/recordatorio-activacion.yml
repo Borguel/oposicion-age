@@ -10,8 +10,13 @@ jobs:
   enviar-recordatorios:
     runs-on: ubuntu-latest
     steps:
+      # Render (plan gratuito) duerme el backend: la primera llamada puede tardar
+      # en conectar o dar 502/503. curl reintenta solo ante errores transitorios
+      # (timeouts, 408/429/500/502/503/504), así que un mal momento no pierde el día.
       - name: Llamar al backend
         run: |
           curl -sS -X POST "${{ vars.BACKEND_URL || 'https://oposicion-age.onrender.com' }}/tareas/recordatorios-activacion" \
             -H "X-Cron-Key: ${{ secrets.CRON_SECRET_KEY }}" \
-            --fail-with-body
+            --fail-with-body \
+            --connect-timeout 120 --max-time 1200 \
+            --retry 4 --retry-delay 45

@@ -38,11 +38,11 @@ import os
 import random
 import re
 import time
-import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from urllib.parse import urlparse
 
 import requests
+from defusedxml import ElementTree as ET  # XML del BOE: sin entidades externas ni expansión de entidades
 
 from deepseek_utils import call_deepseek_api, buscar_web_deepseek
 from email_utils import enviar_email_alerta_cambios_temario_aplicados
@@ -58,6 +58,17 @@ logger = logging.getLogger(__name__)
 # generador_preguntas_verificado._PATRON_ARTICULO), así que no hace falta
 # pedirlas: se descartan aquí, antes de llamar a la API por cada una.
 _PATRON_ID_BLOQUE_ARTICULO = re.compile(r"^a\d")
+
+# Problemas de la ÚLTIMA ejecución de la vigilancia (API del BOE caída, artículos
+# ilegibles...). El endpoint del cron lo vacía antes de empezar y lo consulta
+# al final para llevar la cuenta de días seguidos con problemas y avisar al
+# dueño: sin esto, un BOE caído se veía igual que "hoy no hay novedades".
+PROBLEMAS_EJECUCION = []
+
+
+def _registrar_problema(texto):
+    PROBLEMAS_EJECUCION.append(texto)
+
 
 _BASE_URL = "https://www.boe.es/datosabiertos/api"
 _TIMEOUT_SEGUNDOS = 15
@@ -883,6 +894,7 @@ def detectar_avisos_oficiales(db):
                 "Vigilancia BOE: no se pudo obtener el sumario de %s tras los reintentos, se reintentará en la próxima ejecución",
                 fecha,
             )
+            _registrar_problema(f"No se pudo consultar el sumario del BOE de {fecha}")
             break
         ultima_fecha_ok = fecha
 
@@ -1082,6 +1094,7 @@ def detectar_cambios_leyes_vigiladas(db):
     for boe_id, config_ley in LEYES_VIGILADAS.items():
         metadatos = obtener_metadatos_ley(boe_id)
         if not metadatos or not metadatos.get("fecha_actualizacion"):
+            _registrar_problema(f"No se pudo consultar el estado de la ley {boe_id}")
             continue
         fecha_actual = metadatos["fecha_actualizacion"]
         # "repetir_primera_pasada": una ejecución anterior pudo dar la ley
@@ -1202,6 +1215,7 @@ def detectar_cambios_leyes_vigiladas(db):
                     _anotar("revisar" if requiere_revision else "pendiente")
 
         if lectura_fallida:
+            _registrar_problema(f"No se pudieron leer los artículos de {boe_id}")
             continue  # sin marcar como vista: se reintenta en la próxima ejecución
         fechas_vistas_actualizadas[boe_id] = fecha_actual
         if repetir_primera_pasada:

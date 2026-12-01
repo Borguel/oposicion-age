@@ -5,18 +5,27 @@ para poder ejecutar los tests sin credenciales reales ni red."""
 import os
 from unittest.mock import MagicMock, patch
 
-os.environ.setdefault("FIREBASE_CREDENTIALS_JSON", "{}")
-os.environ.setdefault("STRIPE_SECRET_KEY", "sk_test_dummy")
-os.environ.setdefault("STRIPE_WEBHOOK_SECRET", "whsec_test_dummy")
-os.environ.setdefault("STRIPE_PRICE_ID_BASICO", "price_basico_test")
-os.environ.setdefault("STRIPE_PRICE_ID_PREMIUM", "price_premium_test")
-os.environ.setdefault("DEEPSEEK_API_KEY", "dummy")
-os.environ.setdefault("OPENAI_API_KEY", "dummy")
-os.environ.setdefault("BREVO_API_KEY", "dummy")
-os.environ.setdefault("BREVO_FROM_EMAIL", "test@example.com")
-os.environ.setdefault("FRONTEND_URL", "http://localhost:8080")
-os.environ.setdefault("API_SECRET_KEY", "")
-os.environ.setdefault("RATELIMIT_ENABLED", "false")
+# Credenciales DUMMY siempre, nunca las reales: durante el despliegue en Render
+# la suite se ejecuta con las variables de entorno REALES del servicio, y con
+# setdefault una clave real de Brevo/DeepSeek/Stripe ganaba a la dummy -- un
+# test que no mockeara una llamada habría enviado un email de verdad o gastado
+# IA. Asignar sin condición hace que ningún test pueda usar credenciales reales.
+os.environ.update({
+    "FIREBASE_CREDENTIALS_JSON": "{}",
+    "STRIPE_SECRET_KEY": "sk_test_dummy",  # nosec B105 (credencial de prueba)
+    "STRIPE_WEBHOOK_SECRET": "whsec_test_dummy",  # nosec B105 (credencial de prueba)
+    "STRIPE_PRICE_ID_BASICO": "price_basico_test",
+    "STRIPE_PRICE_ID_PREMIUM": "price_premium_test",
+    "DEEPSEEK_API_KEY": "dummy",
+    "OPENAI_API_KEY": "dummy",
+    "BREVO_API_KEY": "dummy",
+    "BREVO_FROM_EMAIL": "test@example.com",
+    "FRONTEND_URL": "http://localhost:8080",
+    "API_SECRET_KEY": "",  # nosec B105 (vacío a propósito: sin candado en tests)
+    "RATELIMIT_ENABLED": "false",
+    "IA_TOPE_GASTO_DIARIO_EUR": "30",
+})
+os.environ.pop("ADMIN_ALERT_EMAIL", None)
 
 import pytest
 
@@ -29,6 +38,21 @@ with patch("firebase_admin.credentials.Certificate", return_value=MagicMock()), 
      patch("firebase_admin.initialize_app", return_value=MagicMock()), \
      patch("firebase_admin.firestore.client", return_value=fake_db):
     import app as app_module
+
+
+@pytest.fixture(autouse=True)
+def _sin_red_de_correo(monkeypatch):
+    """Ningún test envía un email de verdad ni espera entre reintentos: la
+    llamada a Brevo se sustituye por un doble que responde 201 (los tests que
+    comprueban el comportamiento de _enviar parchean requests.post ellos
+    mismos, y ese parche manda sobre este)."""
+    import email_utils
+    respuesta = MagicMock()
+    respuesta.status_code = 201
+    respuesta.text = ""
+    monkeypatch.setattr(email_utils.requests, "post", lambda *a, **k: respuesta)
+    monkeypatch.setattr(email_utils, "_ESPERA_REINTENTO_EMAIL_S", 0)
+    yield
 
 
 @pytest.fixture(autouse=True)

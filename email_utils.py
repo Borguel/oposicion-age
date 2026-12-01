@@ -13,6 +13,7 @@ con la misma imagen de marca que el resto de la web (colores y logo de
 theme.css/favicon), para que el envío nunca dependa de haber montado ya las
 plantillas en Brevo."""
 import logging
+import time
 import os
 from html import escape
 import requests
@@ -22,6 +23,7 @@ from planes import DURACION_PRUEBA_DIAS
 logger = logging.getLogger(__name__)
 
 BREVO_API_URL = "https://api.brevo.com/v3/smtp/email"
+_ESPERA_REINTENTO_EMAIL_S = 2
 
 # Paleta de marca (idéntica a las variables --age-* de frontend/assets/theme.css,
 # modo claro -- el correo siempre se manda en claro: no todos los clientes de
@@ -58,12 +60,30 @@ def _enviar(destinatario, motivo, *, asunto=None, html=None, template_id=None, d
         payload["htmlContent"] = html
 
     headers = {"api-key": api_key, "Content-Type": "application/json", "Accept": "application/json"}
-    try:
-        respuesta = requests.post(BREVO_API_URL, headers=headers, json=payload, timeout=10)
-        if respuesta.status_code >= 300:
-            logger.warning("Error enviando email de %s (%s): %s", motivo, respuesta.status_code, respuesta.text[:300])
-    except Exception:
-        logger.exception("Excepción enviando email de %s", motivo)
+    # Un único reintento ante un fallo pasajero (timeout, red, 429 o 5xx de
+    # Brevo): un correo de verificación, de pago o una alerta al dueño no
+    # debe perderse por un parpadeo. Un 4xx (clave caducada, remitente no
+    # verificado...) no se arregla reintentando.
+    for intento in (1, 2):
+        try:
+            respuesta = requests.post(BREVO_API_URL, headers=headers, json=payload, timeout=10)
+        except Exception:
+            if intento == 1:
+                time.sleep(_ESPERA_REINTENTO_EMAIL_S)
+                continue
+            # logger.error/exception llegan a Sentry (event_level=ERROR en
+            # app.py); un simple warning no avisaba a nadie y, si Brevo se
+            # caía o caducaba la clave, todos los emails se perdían en
+            # silencio -- incluidas las alertas al propio dueño.
+            logger.exception("Excepción enviando email de %s", motivo)
+            return
+        if respuesta.status_code < 300:
+            return
+        if intento == 1 and (respuesta.status_code == 429 or respuesta.status_code >= 500):
+            time.sleep(_ESPERA_REINTENTO_EMAIL_S)
+            continue
+        logger.error("Error enviando email de %s (%s): %s", motivo, respuesta.status_code, respuesta.text[:300])
+        return
 
 
 def _url_logo():
@@ -997,6 +1017,45 @@ def enviar_email_alerta_cambios_temario_aplicados(destinatario, cambios, resto=N
     """
     html = _plantilla_html(titulo_html, cuerpo, emoji="📚")
     _enviar(destinatario, "alerta de cambios de temario aplicados", asunto=asunto, html=html)
+
+
+def enviar_email_alerta_admin(destinatario, titulo, lineas, emoji="⚠️"):
+    """Aviso interno genérico al dueño (fallos de tareas automáticas que no
+    deben pasar desapercibidas). `lineas`: frases ya redactadas."""
+    items = "".join(f"<li>{escape(str(linea))}</li>" for linea in lineas)
+    cuerpo = f"""
+      <p style="margin:0;">{escape(titulo)}</p>
+      <ul style="margin:12px 0; padding-left:20px;">{items}</ul>
+      <p>Si no sabes qué hacer, abre una sesión con Claude y dile "revisa la web": tiene el detalle.</p>
+    """
+    html = _plantilla_html(titulo, cuerpo, emoji=emoji)
+    _enviar(destinatario, "alerta al administrador", asunto=f"{emoji} {titulo}", html=html)
+
+
+def enviar_email_alerta_tope_ia(destinatario, gasto_hoy, tope, superado):
+    """Aviso interno de que el gasto GLOBAL de IA de hoy ha cruzado el 80 %
+    (aviso) o el 100 % (las herramientas de IA se pausan hasta mañana) del
+    tope diario -- ver tope_gasto_ia.py."""
+    if superado:
+        cuerpo = f"""
+      <p style="margin:0;">El gasto estimado en IA de hoy ha llegado a <strong>{gasto_hoy:.2f} €</strong>,
+      el tope diario de {tope:.2f} €. <strong>Las herramientas de IA quedan en pausa hasta mañana (UTC)</strong>;
+      los usuarios ven un mensaje de "servicio muy solicitado".</p>
+      <p>Puede ser uso real muy alto o un abuso/bug. Si es uso legítimo, sube
+      <code>IA_TOPE_GASTO_DIARIO_EUR</code> en Render y se reactiva al momento.</p>
+    """
+        asunto = f"🛑 Tope diario de IA alcanzado: {gasto_hoy:.2f} €"
+        titulo = "Tope diario de gasto en IA alcanzado"
+    else:
+        cuerpo = f"""
+      <p style="margin:0;">El gasto estimado en IA de hoy es de <strong>{gasto_hoy:.2f} €</strong>, el 80 % del tope
+      diario de {tope:.2f} €. Si llega al tope, las herramientas de IA se pausarán hasta mañana.</p>
+      <p>Conviene echar un vistazo al panel de administración por si es un abuso o un bug.</p>
+    """
+        asunto = f"⚠️ Gasto de IA al 80 % del tope diario: {gasto_hoy:.2f} €"
+        titulo = "Gasto en IA cerca del tope diario"
+    html = _plantilla_html(titulo, cuerpo, emoji="🛑" if superado else "⚠️")
+    _enviar(destinatario, "alerta de tope de gasto en IA", asunto=asunto, html=html)
 
 
 def enviar_email_alerta_coste_ia(destinatario, gasto_hoy, media_historica):

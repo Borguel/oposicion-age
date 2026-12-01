@@ -168,7 +168,7 @@ class AcumuladorTokens:
                 tin, tout, llamadas = self.tin, self.tout, self.llamadas
             guardar_coste_directo(db, uid, tin, tout, llamadas)
         except Exception:
-            logger.debug("No se pudo volcar el acumulador de tokens (directo)", exc_info=True)
+            logger.warning("No se pudo volcar el acumulador de tokens (directo)", exc_info=True)
 
 
 # Cuántos días de histórico diario se conservan (usuarios/{uid}.coste_ia_dias)
@@ -232,6 +232,11 @@ def _incrementar_mes(db, uid, tin, tout, llamadas):
         })
 
     ejecutar_en_transaccion(db, _sumar)
+    # Contador GLOBAL del día (todos los usuarios) para el tope de gasto y su
+    # aviso al dueño -- ver tope_gasto_ia.py. Best-effort e independiente
+    # del del usuario.
+    from tope_gasto_ia import registrar_gasto_global
+    registrar_gasto_global(db, tin, tout, llamadas)
 
 
 def guardar_coste_directo(db, uid, tin, tout, llamadas):
@@ -243,7 +248,7 @@ def guardar_coste_directo(db, uid, tin, tout, llamadas):
             return
         _incrementar_mes(db, uid, int(tin or 0), int(tout or 0), int(llamadas or 0))
     except Exception:
-        logger.debug("No se pudo guardar el coste de IA (directo)", exc_info=True)
+        logger.warning("No se pudo guardar el coste de IA (directo)", exc_info=True)
 
 
 def flush_coste(db):
@@ -260,7 +265,7 @@ def flush_coste(db):
         g._coste_ia = None  # evitar doble volcado si algo re-entrara
         _incrementar_mes(db, uid, acc["in"], acc["out"], acc["llamadas"])
     except Exception:
-        logger.debug("No se pudo volcar el coste de IA", exc_info=True)
+        logger.warning("No se pudo volcar el coste de IA", exc_info=True)
 
 
 def resumen_coste_usuario(datos):

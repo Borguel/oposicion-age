@@ -142,7 +142,9 @@ def test_incrementar_mes_pasa_de_verdad_por_una_transaccion(db):
     finally:
         db.transaction = transaction_original
 
-    assert len(llamadas) == 1
+    # Una transacción para el contador del usuario y otra para el contador
+    # GLOBAL del día (tope de gasto, ver tope_gasto_ia.py).
+    assert len(llamadas) == 2
 
 
 def test_flush_coste_incrementa_el_mes(client, db):
