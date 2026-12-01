@@ -1,0 +1,241 @@
+# Informe de coherencia del temario
+
+_Generado: 2026-12-01T21:13 UTC_ · 138 temas · 4071 fichas · **218 hallazgos**
+
+## Temas sin fichas (0)
+
+_Sin hallazgos._
+
+## Fichas sin título (0)
+
+_Todas las fichas tienen título._
+
+## Fichas muy cortas (< 150 caracteres) (9)
+
+- `GACE/bloque_01/tema_08` ficha `sub_div_023` — 127 caracteres
+- `GACE/bloque_03/tema_02` ficha `sub_div_014` — 86 caracteres
+- `GACE/bloque_03/tema_10` ficha `sub_div_014` — 141 caracteres
+- `GACE/bloque_04/tema_11` ficha `sub_div_035` — 98 caracteres
+- `GACE/bloque_06/tema_08` ficha `sub_div_050` — 49 caracteres
+- `AUXILIAR/bloque_01/tema_08` ficha `sub_div_019` — 98 caracteres
+- `AUXILIAR/bloque_01/tema_08` ficha `sub_div_076` — 98 caracteres
+- `AUXILIAR/bloque_02/tema_02` ficha `sub_div_008` — 107 caracteres
+- `METRO/bloque_01/tema_02` ficha `sub_div_006` — 44 caracteres
+
+## Texto duplicado en varias fichas (67)
+
+- `AGE/bloque_04/tema_08` ficha `sub_div_044` = `GACE/bloque_05/tema_07` ficha `sub_div_012`
+- `AGE/bloque_06/tema_01` ficha `sub_div_001` = `AUXILIAR/bloque_02/tema_05` ficha `sub_div_001`
+- `AGE/bloque_06/tema_01` ficha `sub_div_002` = `AUXILIAR/bloque_02/tema_05` ficha `sub_div_002`
+- `AGE/bloque_06/tema_01` ficha `sub_div_003` = `AUXILIAR/bloque_02/tema_05` ficha `sub_div_003`
+- `AGE/bloque_06/tema_01` ficha `sub_div_004` = `AUXILIAR/bloque_02/tema_05` ficha `sub_div_004`
+- `AGE/bloque_06/tema_01` ficha `sub_div_005` = `AUXILIAR/bloque_02/tema_05` ficha `sub_div_005`
+- `AGE/bloque_06/tema_01` ficha `sub_div_006` = `AUXILIAR/bloque_02/tema_05` ficha `sub_div_006`
+- `AGE/bloque_06/tema_01` ficha `sub_div_007` = `AUXILIAR/bloque_02/tema_05` ficha `sub_div_007`
+- `AGE/bloque_06/tema_01` ficha `sub_div_008` = `AUXILIAR/bloque_02/tema_05` ficha `sub_div_008`
+- `AGE/bloque_06/tema_02` ficha `sub_div_001` = `AUXILIAR/bloque_02/tema_06` ficha `sub_div_001`
+- `AGE/bloque_06/tema_02` ficha `sub_div_002` = `AUXILIAR/bloque_02/tema_06` ficha `sub_div_002`
+- `AGE/bloque_06/tema_02` ficha `sub_div_003` = `AUXILIAR/bloque_02/tema_06` ficha `sub_div_003`
+- `AGE/bloque_06/tema_02` ficha `sub_div_004` = `AUXILIAR/bloque_02/tema_06` ficha `sub_div_004`
+- `AGE/bloque_06/tema_03` ficha `sub_div_001` = `AUXILIAR/bloque_02/tema_07` ficha `sub_div_001`
+- `AGE/bloque_06/tema_03` ficha `sub_div_002` = `AUXILIAR/bloque_02/tema_07` ficha `sub_div_002`
+- `AGE/bloque_06/tema_03` ficha `sub_div_003` = `AUXILIAR/bloque_02/tema_07` ficha `sub_div_003`
+- `AGE/bloque_06/tema_03` ficha `sub_div_004` = `AUXILIAR/bloque_02/tema_07` ficha `sub_div_004`
+- `AGE/bloque_06/tema_03` ficha `sub_div_005` = `AUXILIAR/bloque_02/tema_07` ficha `sub_div_005`
+- `AGE/bloque_06/tema_03` ficha `sub_div_006` = `AUXILIAR/bloque_02/tema_07` ficha `sub_div_006`
+- `AGE/bloque_06/tema_03` ficha `sub_div_007` = `AUXILIAR/bloque_02/tema_07` ficha `sub_div_007`
+- `AGE/bloque_06/tema_03` ficha `sub_div_008` = `AUXILIAR/bloque_02/tema_07` ficha `sub_div_008`
+- `AGE/bloque_06/tema_03` ficha `sub_div_009` = `AUXILIAR/bloque_02/tema_07` ficha `sub_div_009`
+- `AGE/bloque_06/tema_04` ficha `sub_div_001` = `AUXILIAR/bloque_02/tema_08` ficha `sub_div_001`
+- `AGE/bloque_06/tema_04` ficha `sub_div_002` = `AUXILIAR/bloque_02/tema_08` ficha `sub_div_002`
+- `AGE/bloque_06/tema_04` ficha `sub_div_003` = `AUXILIAR/bloque_02/tema_08` ficha `sub_div_003`
+- `AGE/bloque_06/tema_04` ficha `sub_div_004` = `AUXILIAR/bloque_02/tema_08` ficha `sub_div_004`
+- `AGE/bloque_06/tema_04` ficha `sub_div_005` = `AUXILIAR/bloque_02/tema_08` ficha `sub_div_005`
+- `AGE/bloque_06/tema_04` ficha `sub_div_006` = `AUXILIAR/bloque_02/tema_08` ficha `sub_div_006`
+- `AGE/bloque_06/tema_04` ficha `sub_div_007` = `AUXILIAR/bloque_02/tema_08` ficha `sub_div_007`
+- `AGE/bloque_06/tema_05` ficha `sub_div_001` = `AUXILIAR/bloque_02/tema_09` ficha `sub_div_001`
+- `AGE/bloque_06/tema_05` ficha `sub_div_002` = `AUXILIAR/bloque_02/tema_09` ficha `sub_div_002`
+- `AGE/bloque_06/tema_05` ficha `sub_div_003` = `AUXILIAR/bloque_02/tema_09` ficha `sub_div_003`
+- `AGE/bloque_06/tema_05` ficha `sub_div_004` = `AUXILIAR/bloque_02/tema_09` ficha `sub_div_004`
+- `AGE/bloque_06/tema_05` ficha `sub_div_005` = `AUXILIAR/bloque_02/tema_09` ficha `sub_div_005`
+- `AGE/bloque_06/tema_05` ficha `sub_div_006` = `AUXILIAR/bloque_02/tema_09` ficha `sub_div_006`
+- `AGE/bloque_06/tema_06` ficha `sub_div_001` = `AUXILIAR/bloque_02/tema_10` ficha `sub_div_001`
+- `AGE/bloque_06/tema_06` ficha `sub_div_002` = `AUXILIAR/bloque_02/tema_10` ficha `sub_div_002`
+- `AGE/bloque_06/tema_06` ficha `sub_div_003` = `AUXILIAR/bloque_02/tema_10` ficha `sub_div_003`
+- `AGE/bloque_06/tema_06` ficha `sub_div_004` = `AUXILIAR/bloque_02/tema_10` ficha `sub_div_004`
+- `AGE/bloque_06/tema_07` ficha `sub_div_001` = `AUXILIAR/bloque_02/tema_11` ficha `sub_div_001`
+- `AGE/bloque_06/tema_07` ficha `sub_div_002` = `AUXILIAR/bloque_02/tema_11` ficha `sub_div_002`
+- `AGE/bloque_06/tema_07` ficha `sub_div_003` = `AUXILIAR/bloque_02/tema_11` ficha `sub_div_003`
+- `AGE/bloque_06/tema_07` ficha `sub_div_004` = `AUXILIAR/bloque_02/tema_11` ficha `sub_div_004`
+- `AGE/bloque_06/tema_07` ficha `sub_div_005` = `AUXILIAR/bloque_02/tema_11` ficha `sub_div_005`
+- `AGE/bloque_06/tema_07` ficha `sub_div_006` = `AUXILIAR/bloque_02/tema_11` ficha `sub_div_006`
+- `AGE/bloque_06/tema_07` ficha `sub_div_007` = `AUXILIAR/bloque_02/tema_11` ficha `sub_div_007`
+- `AGE/bloque_06/tema_07` ficha `sub_div_008` = `AUXILIAR/bloque_02/tema_11` ficha `sub_div_008`
+- `AGE/bloque_06/tema_08` ficha `sub_div_001` = `AUXILIAR/bloque_02/tema_12` ficha `sub_div_001`
+- `AGE/bloque_06/tema_08` ficha `sub_div_002` = `AUXILIAR/bloque_02/tema_12` ficha `sub_div_002`
+- `AGE/bloque_06/tema_08` ficha `sub_div_003` = `AUXILIAR/bloque_02/tema_12` ficha `sub_div_003`
+- `AGE/bloque_06/tema_08` ficha `sub_div_004` = `AUXILIAR/bloque_02/tema_12` ficha `sub_div_004`
+- `AGE/bloque_06/tema_08` ficha `sub_div_005` = `AUXILIAR/bloque_02/tema_12` ficha `sub_div_005`
+- `AGE/bloque_06/tema_08` ficha `sub_div_006` = `AUXILIAR/bloque_02/tema_12` ficha `sub_div_006`
+- `AGE/bloque_06/tema_08` ficha `sub_div_007` = `AUXILIAR/bloque_02/tema_12` ficha `sub_div_007`
+- `AGE/bloque_06/tema_08` ficha `sub_div_008` = `AUXILIAR/bloque_02/tema_12` ficha `sub_div_008`
+- `GACE/bloque_01/tema_09` ficha `sub_div_003` = `GACE/bloque_04/tema_07` ficha `sub_div_008`
+- `GACE/bloque_01/tema_09` ficha `sub_div_004` = `GACE/bloque_04/tema_07` ficha `sub_div_009`
+- `GACE/bloque_01/tema_09` ficha `sub_div_005` = `GACE/bloque_04/tema_07` ficha `sub_div_007`
+- `GACE/bloque_03/tema_08` ficha `sub_div_032` = `AUXILIAR/bloque_01/tema_12` ficha `sub_div_030`
+- `GACE/bloque_03/tema_09` ficha `sub_div_072` = `AUXILIAR/bloque_01/tema_16` ficha `sub_div_018`
+- `GACE/bloque_04/tema_01` ficha `sub_div_002` = `AUXILIAR/bloque_01/tema_11` ficha `sub_div_024`
+- `GACE/bloque_04/tema_06` ficha `sub_div_005` = `AUXILIAR/bloque_01/tema_08` ficha `sub_div_088`
+- `GACE/bloque_04/tema_07` ficha `sub_div_020` = `AUXILIAR/bloque_01/tema_11` ficha `sub_div_030`
+- `GACE/bloque_04/tema_11` ficha `sub_div_026` = `AUXILIAR/bloque_01/tema_08` ficha `sub_div_064`
+- `GACE/bloque_04/tema_13` ficha `sub_div_010` = `AUXILIAR/bloque_01/tema_04` ficha `sub_div_031`
+- `GACE/bloque_04/tema_13` ficha `sub_div_016` = `AUXILIAR/bloque_01/tema_04` ficha `sub_div_040`
+- `GACE/bloque_05/tema_10` ficha `sub_div_033` = `AUXILIAR/bloque_01/tema_13` ficha `sub_div_036`
+
+## Fichas con artículos «derogados» (130)
+
+- `AGE/bloque_01/tema_10` ficha `sub_div_02` — 2 mención(es) a «derogado/a»
+- `AGE/bloque_01/tema_10` ficha `sub_div_03` — 2 mención(es) a «derogado/a»
+- `AGE/bloque_01/tema_10` ficha `sub_div_06` — 1 mención(es) a «derogado/a»
+- `AGE/bloque_04/tema_06` ficha `sub_div_026` — 4 mención(es) a «derogado/a»
+- `AGE/bloque_04/tema_06` ficha `sub_div_032` — 1 mención(es) a «derogado/a»
+- `AGE/bloque_04/tema_06` ficha `sub_div_042` — 1 mención(es) a «derogado/a»
+- `AGE/bloque_04/tema_06` ficha `sub_div_046` — 1 mención(es) a «derogado/a»
+- `AGE/bloque_04/tema_07` ficha `sub_div_021` — 2 mención(es) a «derogado/a»
+- `AGE/bloque_04/tema_07` ficha `sub_div_027` — 1 mención(es) a «derogado/a»
+- `AGE/bloque_04/tema_08` ficha `sub_div_059` — 1 mención(es) a «derogado/a»
+- `AGE/bloque_05/tema_01` ficha `sub_div_031` — 1 mención(es) a «derogado/a»
+- `AGE/bloque_05/tema_03` ficha `sub_div_054` — 1 mención(es) a «derogado/a»
+- `AGE/bloque_05/tema_03` ficha `sub_div_065` — 3 mención(es) a «derogado/a»
+- `AGE/bloque_05/tema_05` ficha `sub_div_035` — 1 mención(es) a «derogado/a»
+- `AGE/bloque_05/tema_05` ficha `sub_div_039` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_01` ficha `sub_div_003` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_02` ficha `sub_div_007` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_02` ficha `sub_div_009` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_07` ficha `sub_div_012` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_07` ficha `sub_div_055` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_07` ficha `sub_div_151` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_07` ficha `sub_div_153` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_11` ficha `sub_div_015` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_11` ficha `sub_div_017` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_11` ficha `sub_div_021` — 4 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_11` ficha `sub_div_039` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_11` ficha `sub_div_041` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_11` ficha `sub_div_051` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_01/tema_11` ficha `sub_div_060` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_02/tema_06` ficha `sub_div_069` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_01` ficha `sub_div_026` — 3 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_01` ficha `sub_div_027` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_03` ficha `sub_div_040` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_05` ficha `sub_div_056` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_06` ficha `sub_div_021` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_06` ficha `sub_div_038` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_06` ficha `sub_div_057` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_07` ficha `sub_div_022` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_08` ficha `sub_div_043` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_08` ficha `sub_div_066` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_08` ficha `sub_div_111` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_03/tema_09` ficha `sub_div_100` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_04/tema_05` ficha `sub_div_188` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_04/tema_08` ficha `sub_div_009` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_04/tema_08` ficha `sub_div_016` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_04/tema_08` ficha `sub_div_038` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_02` ficha `sub_div_013` — 3 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_02` ficha `sub_div_017` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_03` ficha `sub_div_004` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_03` ficha `sub_div_010` — 3 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_03` ficha `sub_div_011` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_03` ficha `sub_div_012` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_03` ficha `sub_div_014` — 3 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_03` ficha `sub_div_030` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_03` ficha `sub_div_034` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_03` ficha `sub_div_037` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_03` ficha `sub_div_040` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_03` ficha `sub_div_058` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_04` ficha `sub_div_008` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_04` ficha `sub_div_009` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_04` ficha `sub_div_012` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_04` ficha `sub_div_013` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_04` ficha `sub_div_014` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_05` ficha `sub_div_007` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_05` ficha `sub_div_008` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_06` ficha `sub_div_002` — 3 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_06` ficha `sub_div_015` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_06` ficha `sub_div_024` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_07` ficha `sub_div_001` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_07` ficha `sub_div_002` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_07` ficha `sub_div_030` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_07` ficha `sub_div_044` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_07` ficha `sub_div_048` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_07` ficha `sub_div_049` — 4 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_07` ficha `sub_div_051` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_08` ficha `sub_div_014` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_08` ficha `sub_div_015` — 6 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_08` ficha `sub_div_035` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_10` ficha `sub_div_034` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_05/tema_10` ficha `sub_div_046` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_01` ficha `sub_div_022` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_02` ficha `sub_div_011` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_03` ficha `sub_div_026` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_04` ficha `sub_div_038` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_04` ficha `sub_div_046` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_04` ficha `sub_div_056` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_04` ficha `sub_div_059` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_04` ficha `sub_div_060` — 3 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_04` ficha `sub_div_064` — 2 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_04` ficha `sub_div_077` — 3 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_05` ficha `sub_div_014` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_05` ficha `sub_div_017` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_05` ficha `sub_div_182` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_05` ficha `sub_div_202` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_05` ficha `sub_div_248` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_05` ficha `sub_div_263` — 3 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_05` ficha `sub_div_279` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_06` ficha `sub_div_025` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_06` ficha `sub_div_028` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_06` ficha `sub_div_029` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_08` ficha `sub_div_017` — 1 mención(es) a «derogado/a»
+- `GACE/bloque_06/tema_08` ficha `sub_div_049` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_02` ficha `sub_div_007` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_04` ficha `sub_div_016` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_08` ficha `sub_div_002` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_08` ficha `sub_div_106` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_09` ficha `sub_div_005` — 2 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_09` ficha `sub_div_007` — 2 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_12` ficha `sub_div_039` — 2 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_13` ficha `sub_div_006` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_13` ficha `sub_div_014` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_13` ficha `sub_div_019` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_13` ficha `sub_div_020` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_13` ficha `sub_div_021` — 2 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_13` ficha `sub_div_037` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_13` ficha `sub_div_061` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_13` ficha `sub_div_066` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_13` ficha `sub_div_078` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_13` ficha `sub_div_092` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_15` ficha `sub_div_065` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_01/tema_16` ficha `sub_div_077` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_02/tema_01` ficha `sub_div_002` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_02/tema_01` ficha `sub_div_003` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_02/tema_02` ficha `sub_div_001` — 3 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_02/tema_02` ficha `sub_div_002` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_02/tema_02` ficha `sub_div_005` — 3 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_02/tema_03` ficha `sub_div_007` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_02/tema_04` ficha `sub_div_003` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_02/tema_04` ficha `sub_div_007` — 1 mención(es) a «derogado/a»
+- `AUXILIAR/bloque_02/tema_04` ficha `sub_div_010` — 3 mención(es) a «derogado/a»
+
+## Ley vigilada ↔ contenido real del tema (12)
+
+- Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público  (BOE-A-2015-11719) → `AGE/bloque_04/tema_02`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['1. SELECCIÓN DE PERSONAL', '1. SELECCIÓN DE PERSONAL(CONTINUACION)', '2. ÓRGANOS DE SELECCIÓN', '2. ÓRGANOS DE SELECCIÓN (CONTINUACION)', '2. ÓRGANOS DE SELECCIÓN (CONTINUACION)', '3. DESARROLLO DEL PROCESO SELECTIVO']
+- Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público  (BOE-A-2015-11719) → `AGE/bloque_04/tema_03`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['1. EL PERSONAL FUNCIONARIO AL SERVICIO DE LAS ADMINISTRACIONES PÚBLICAS: FUNCIONARIOS DE CARRERA Y FUNCIONARIOS INTERINOS', '2. LA SELECCIÓN DE LOS FUNCIONARIOS', '2. LA SELECCIÓN DE LOS FUNCIONARIOS. (CONTINUACION)', '2. LA SELECCIÓN DE LOS FUNCIONARIOS. (CONTINUACION)', '2. LA SELECCIÓN DE LOS FUNCIONARIOS. (CONTINUACION)']
+- Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público  (BOE-A-2015-11719) → `AGE/bloque_04/tema_04`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['1. ADQUISICIÓN Y PÉRDIDA DE LA CONDICIÓN DE FUNCIONARIO', '1. ADQUISICIÓN Y PÉRDIDA DE LA CONDICIÓN DE FUNCIONARIO (CONTINUACION)', '1. ADQUISICIÓN Y PÉRDIDA DE LA CONDICIÓN DE FUNCIONARIO (CONTINUACION)', '2. SITUACIONES ADMINISTRATIVAS', '2. SITUACIONES ADMINISTRATIVAS. (CONTINUACION)', '2. SITUACIONES ADMINISTRATIVAS. (CONTINUACION)']
+- Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público  (BOE-A-2015-11719) → `AGE/bloque_04/tema_05`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['1. PROVISIÓN DE\tPUESTOS DE TRABAJO EN LA FUNCIÓN PÚBLICA', '1. PROVISIÓN DE\tPUESTOS DE TRABAJO EN LA FUNCIÓN PÚBLICA (CONTINUACION)', '1. PROVISIÓN DE\tPUESTOS DE TRABAJO EN LA FUNCIÓN PÚBLICA (CONTINUACION)', '1. PROVISIÓN DE\tPUESTOS DE TRABAJO EN LA FUNCIÓN PÚBLICA (CONTINUACION)', '1. PROVISIÓN DE\tPUESTOS DE TRABAJO EN LA FUNCIÓN PÚBLICA (CONTINUACION)', '1. PROVISIÓN DE\tPUESTOS DE TRABAJO EN LA FUNCIÓN PÚBLICA (CONTINUACION)']
+- Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público  (BOE-A-2015-11719) → `GACE/bloque_05/tema_07`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública', 'Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública', 'Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co', 'Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co', 'Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co', 'Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co']
+- Ley 50/1997, del Gobierno (BOE-A-1997-25336) → `AGE/bloque_01/tema_05`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['1. LA ADMINISTRACIÓN GENERAL DEL ESTADO', 'EL PRESIDENTE DEL GOBIERNO', 'EL CONSEJO DE MINISTROS', 'DESIGNACIÓN, CAUSAS DE CESE Y RESPONSABILIDAD DEL GOBIERNO', 'FUNCIONES DEL GOBIERNO', 'RELACIONES ENTRE EL GOBIERNO Y LAS CORTES GENERALES']
+- Ley Orgánica 6/1985, del Poder Judicial (BOE-A-1985-12666) → `AGE/bloque_01/tema_04`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['División automática 1', 'División automática 2', 'División automática 3']
+- Ley 7/1985, Reguladora de las Bases del Régimen Local (LRBRL) (BOE-A-1985-5392) → `AGE/bloque_01/tema_10`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['1. MARCO JURÍDICO', '3. MUNICIPIO', '3. El Alcalde puede delegar el ejercicio de sus atribuciones,', '3.2. Competencias El Municipio', 'El artículo 123 LBRL regula las funciones del Pleno', '3.4.4. Junta de Gobierno local']
+- Ley 37/2007, sobre reutilización de la información del sector público (BOE-A-2007-19814) → `AGE/bloque_01/tema_06`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['GOBIERNO ABIERTO. CONCEPTO Y PRINCIPIOS INFORMADORES', 'IV Plan de Gobierno Abierto 2020-2024', 'LA AGENDA 2030 Y LOS OBJETIVOS DE DESARROLLO SOSTENIBLE', 'Agenda Digital España 2026', 'Ejes estratégicos', 'Ejes transversales']
+- Real Decreto Legislativo 4/2000, texto refundido de la Ley sobre Segur (BOE-A-2000-12140) → `GACE/bloque_05/tema_09`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['Real Decreto 375/2003, de 28 de marzo, por el que se aprueba el Reglamento General del Mutualismo Administrativo', 'Real Decreto 375/2003, de 28 de marzo, por el que se aprueba el Reglamento General del Mutualismo Administrativo', 'Real Decreto 375/2003, de 28 de marzo, por el que se aprueba el Reglamento General del Mutualismo Administrativo', 'Real Decreto 375/2003, de 28 de marzo, por el que se aprueba el Reglamento General del Mutualismo Administrativo', 'Real Decreto 375/2003, de 28 de marzo, por el que se aprueba el Reglamento General del Mutualismo Administrativo', 'Real Decreto 375/2003, de 28 de marzo, por el que se aprueba el Reglamento General del Mutualismo Administrativo']
+- Real Decreto Legislativo 2/2015, texto refundido de la Ley del Estatut (BOE-A-2015-11430) → `AGE/bloque_04/tema_08`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic', 'Real Decreto 366/2007, de 16 de marzo, por el que se establecen las condiciones de accesibilidad y no discriminación de', 'Real Decreto 366/2007, de 16 de marzo, por el que se establecen las condiciones de accesibilidad y no discriminación de', 'Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio', 'Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio', 'Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio']
+- Ley 1/2005, por la que se regula el régimen del comercio de derechos d (BOE-A-2005-3941) → `GACE/bloque_03/tema_03`: **ninguna ficha parece ser de esta ley**. Fichas del tema: ['Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad', 'Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad', 'Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad', 'Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad', 'Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad', 'Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad']
