@@ -186,13 +186,13 @@ def _ley(auto_aplicar):
     return ley
 
 
-def _ejecutar_vigilancia(db, ley):
+def _ejecutar_vigilancia(db, ley, propuesta=_PROPUESTA):
     from tests.test_vigilancia_boe import _get_con_bloques
 
     versiones = {"a14": ("2026-11-19", "Artículo 14 nuevo.")}
     with patch("vigilancia_boe.LEYES_VIGILADAS", {"BOE-A-2015-11430": ley}), \
          patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques("2026-11-19", versiones, [])), \
-         patch("generador_diff_temario.generar_propuesta_cambio", return_value=_PROPUESTA), \
+         patch("generador_diff_temario.generar_propuesta_cambio", return_value=propuesta), \
          patch("vigilancia_boe.enviar_email_alerta_cambios_temario_aplicados") as mock_email, \
          patch("utils._limpiar_cache_temario") as mock_cache:
         creadas = vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
@@ -244,6 +244,28 @@ def test_si_el_texto_no_se_puede_aplicar_sola_la_propuesta_queda_pendiente(db):
     mock_email.assert_not_called()
 
 
-def test_solo_las_tres_leyes_nuevas_se_aplican_solas():
+def test_solo_el_estatuto_y_la_ley_de_empleo_se_aplican_solos():
+    # La Ley 1/2005 se quitó: casó su art. 47 con el de la Ley 42/2007 del temario.
     con_auto = {boe_id for boe_id, c in vigilancia_boe.LEYES_VIGILADAS.items() if c.get("auto_aplicar")}
-    assert con_auto == {"BOE-A-2015-11430", "BOE-A-2023-5366", "BOE-A-2005-3941"}
+    assert con_auto == {"BOE-A-2015-11430", "BOE-A-2023-5366"}
+
+
+def test_una_propuesta_que_cambia_el_encabezado_del_articulo_no_se_aplica_sola(db):
+    # Caso real: el art. 47 de la Ley 1/2005 (verificadores) casado con el
+    # art. 47 de la Ley 42/2007 (Red Natura 2000) del temario.
+    chunk_texto = "Artículo 47.  Coherencia y conectividad de la Red.\nCon el fin de mejorar la coherencia ecológica."
+    db.sembrar(_CHUNK, {"titulo": "Biodiversidad", "texto": chunk_texto})
+    propuesta = {
+        "chunk_id_afectado": "c1", "resumen": "Cambia el artículo 47.",
+        "texto_eliminar": chunk_texto,
+        "texto_anadir": "Artículo 47.  Acreditación de los verificadores.\nLos verificadores deberán estar acreditados.",
+        "requiere_revision": True,
+    }
+    creadas, mock_email, _ = _ejecutar_vigilancia(db, _ley(auto_aplicar=True), propuesta)
+
+    assert creadas == 1
+    assert db.leer(_CHUNK)["texto"] == chunk_texto
+    (p,) = _propuestas(db)
+    assert p["estado"] == "pendiente"
+    assert p["requiere_revision"] is True
+    mock_email.assert_not_called()

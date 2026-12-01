@@ -2663,6 +2663,7 @@ async function cargarCambiosTemario() {
       <div class="admin-reporte-cab">
         <span class="admin-reporte-estado ${clase(c.estado)}">${escapeHtml(c.estado)}</span>
         ${c.automatico ? '<span class="admin-reporte-estado admin-estado-auto" title="Lo aplicó la vigilancia del BOE sola, sin esperar a tu aprobación">aplicado automáticamente</span>' : ""}
+        ${c.requiere_revision ? '<span class="admin-reporte-estado admin-estado-revisar" title="El encabezado del artículo cambia (otro número o título): puede ser un artículo de otra ley con el mismo número. Compruébalo antes de aprobar.">revisar con cuidado: cambia el encabezado del artículo</span>' : ""}
         ${c.boe_id ? `<span class="admin-reporte-meta boe-ref">Ref: ${escapeHtml(c.boe_id)}</span>` : ""}
         <span class="admin-reporte-meta">${escapeHtml(c.oposicion || "-")} · ${escapeHtml(c.bloque_id || "")}/${escapeHtml(c.tema_id || "")} · ${escapeHtml(fechaCorta(c.fecha_deteccion))}</span>
       </div>

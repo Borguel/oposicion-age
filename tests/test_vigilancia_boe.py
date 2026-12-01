@@ -921,8 +921,8 @@ def test_repetir_primera_pasada_ignora_una_fecha_vista_guardada_por_un_intento_f
     assert boe_id in db.leer(("config", "vigilancia_boe"))["primera_pasada_hecha"]
 
 
-def test_las_tres_leyes_nuevas_repiten_su_primera_pasada():
-    nuevas = {"BOE-A-2015-11430", "BOE-A-2023-5366", "BOE-A-2005-3941"}
+def test_el_estatuto_y_la_ley_de_empleo_repiten_su_primera_pasada():
+    nuevas = {"BOE-A-2015-11430", "BOE-A-2023-5366"}
     con_repeticion = {b for b, c in vigilancia_boe.LEYES_VIGILADAS.items() if c.get("repetir_primera_pasada")}
     assert con_repeticion == nuevas
 

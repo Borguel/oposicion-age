@@ -35,6 +35,7 @@ def test_genera_propuesta_valida_cuando_todo_encaja():
         "resumen": "El plazo pasa de quince a veinte días hábiles.",
         "texto_eliminar": "quince días hábiles",
         "texto_anadir": "veinte días hábiles",
+        "requiere_revision": False,
     }
 
 
@@ -70,3 +71,42 @@ def test_sin_subbloques_candidatos_no_llama_a_deepseek():
         propuesta = generar_propuesta_cambio("texto nuevo", [])
     assert propuesta is None
     mock_llamada.assert_not_called()
+
+
+def test_el_nombre_de_la_ley_llega_a_los_dos_prompts():
+    with patch("generador_diff_temario.call_deepseek_api", side_effect=[
+        _respuesta_generacion(), _respuesta_verificacion(True),
+    ]) as mock_api:
+        generar_propuesta_cambio("El plazo es de veinte días hábiles.", SUBBLOQUES, "Ley 1/2005 de prueba")
+    for llamada in mock_api.call_args_list:
+        contenido_usuario = llamada.kwargs["messages"][1]["content"]
+        assert "Ley 1/2005 de prueba" in contenido_usuario
+
+
+def test_si_el_encabezado_del_articulo_cambia_la_propuesta_requiere_revision():
+    # Caso real: art. 47 de la Ley 1/2005 casado con el art. 47 (Red Natura
+    # 2000) de la Ley 42/2007 que recoge el temario.
+    chunk = [{"chunk_id": "c1", "titulo": "Biodiversidad",
+              "texto": "Artículo 47.  Coherencia y conectividad de la Red.\nCon el fin de mejorar la coherencia ecológica."}]
+    with patch("generador_diff_temario.call_deepseek_api", side_effect=[
+        _respuesta_generacion(
+            texto_eliminar="Artículo 47.  Coherencia y conectividad de la Red.",
+            texto_anadir="Artículo 47.  Acreditación de los verificadores.",
+        ),
+        _respuesta_verificacion(True),
+    ]):
+        propuesta = generar_propuesta_cambio("Artículo 47. Acreditación de los verificadores.", chunk)
+    assert propuesta["requiere_revision"] is True
+
+
+def test_si_el_encabezado_no_cambia_no_requiere_revision():
+    chunk = [{"chunk_id": "c1", "titulo": "ET", "texto": "Artículo 14.  Periodo de prueba.\nNo podrá exceder de seis meses."}]
+    with patch("generador_diff_temario.call_deepseek_api", side_effect=[
+        _respuesta_generacion(
+            texto_eliminar="Artículo 14.  Periodo de prueba.\nNo podrá exceder de seis meses.",
+            texto_anadir="Artículo 14. Período de prueba.\nNo podrá exceder de dos meses.",
+        ),
+        _respuesta_verificacion(True),
+    ]):
+        propuesta = generar_propuesta_cambio("Artículo 14. Período de prueba.", chunk)
+    assert propuesta["requiere_revision"] is False

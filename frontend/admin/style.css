@@ -532,6 +532,7 @@
 .admin-estado-descartado { background: var(--age-neutral-bg, #eee); color: var(--age-ink-soft, #666); }
 /* Cambio de temario que aplicó sola la vigilancia del BOE (auto_aplicar). */
 .admin-estado-auto { background: var(--age-primary-soft); color: var(--age-primary-dark, var(--age-primary)); }
+.admin-estado-revisar { background: #fff3cd; color: #7a5200; }
 .admin-reporte-acciones { display: flex; flex-wrap: wrap; gap: 8px; }
 .admin-reporte-oficial { background: var(--age-primary-soft); border-radius: 8px; padding: 10px 12px; margin: 8px 0; font-size: 13.5px; }
 /* Enlaces a la fuente de un aviso oficial (resolución del BOE y/o página

@@ -18,10 +18,44 @@ Si cualquier paso falla, se descarta la propuesta ENTERA (nunca se
 ciclo de vigilancia si la ley sigue detectándose como cambiada."""
 import json
 import logging
+import re
+import unicodedata
 
 from deepseek_utils import call_deepseek_api
 
 logger = logging.getLogger(__name__)
+
+
+# "Artículo 47. Coherencia y conectividad de la Red." / "Artículo 3 bis. X"
+_PATRON_ENCABEZADO_ARTICULO = re.compile(r"Art[ií]culo\s+(\d+(?:\s*(?:bis|ter|quater))?)\s*\.\s*([^\n]*)", re.IGNORECASE)
+
+
+def _normalizar(texto):
+    sin_tildes = unicodedata.normalize("NFD", texto or "")
+    sin_tildes = "".join(c for c in sin_tildes if unicodedata.category(c) != "Mn")
+    return re.sub(r"[\W_]+", " ", sin_tildes.lower()).strip()
+
+
+def _encabezado_articulo(texto):
+    """(número, título normalizado) del primer "Artículo N. Título" del texto,
+    o None si no lo tiene."""
+    m = _PATRON_ENCABEZADO_ARTICULO.search(texto or "")
+    if not m:
+        return None
+    return _normalizar(m.group(1)), _normalizar(m.group(2))
+
+
+def _cambia_el_encabezado(texto_eliminar, texto_anadir):
+    """True si el texto que se quita y el que se pone traen un encabezado de
+    artículo distinto (otro número u otro título). Caso real que motivó
+    esto: el art. 47 de la Ley 1/2005 (acreditación de verificadores) se
+    casó con el art. 47 de la Ley 42/2007 (Red Natura 2000) del temario, y
+    una IA puede equivocarse así sin que el literal-check lo note. Un
+    encabezado distinto no se descarta (puede ser un cambio legítimo) pero
+    exige revisión humana: nunca se aplica solo."""
+    antes = _encabezado_articulo(texto_eliminar)
+    despues = _encabezado_articulo(texto_anadir)
+    return bool(antes and despues and antes != despues)
 
 
 def _bloque_candidatos(subbloques):
@@ -31,7 +65,18 @@ def _bloque_candidatos(subbloques):
     return "\n\n---\n\n".join(partes)
 
 
-def _prompt_generacion(texto_articulo_nuevo, subbloques):
+def _linea_ley(ley_nombre):
+    if not ley_nombre:
+        return ""
+    return (
+        f"LEY A LA QUE PERTENECE ESTE ARTÍCULO: {ley_nombre}\n"
+        "Un chunk solo vale si trata de ESA misma ley. El mismo número de artículo en OTRA ley no es "
+        "una coincidencia: si el chunk habla de otra norma (aunque el número de artículo coincida), "
+        "no lo uses.\n\n"
+    )
+
+
+def _prompt_generacion(texto_articulo_nuevo, subbloques, ley_nombre=None):
     system = (
         "Eres un editor jurídico encargado de mantener al día el temario de una web de preparación de "
         "oposiciones. Te llega el texto VIGENTE (real, tal como lo publica el BOE) de un artículo que "
@@ -52,13 +97,14 @@ def _prompt_generacion(texto_articulo_nuevo, subbloques):
         '{"chunk_id_afectado": "...", "resumen": "...", "texto_eliminar": "...", "texto_anadir": "..."}'
     )
     user = (
+        f"{_linea_ley(ley_nombre)}"
         f"TEXTO VIGENTE (nuevo, según el BOE):\n{texto_articulo_nuevo}\n\n"
         f"CHUNKS CANDIDATOS DEL TEMARIO:\n{_bloque_candidatos(subbloques)}"
     )
     return system, user
 
 
-def _prompt_verificacion(texto_articulo_nuevo, texto_chunk_afectado, propuesta):
+def _prompt_verificacion(texto_articulo_nuevo, texto_chunk_afectado, propuesta, ley_nombre=None):
     system = (
         "Eres un verificador jurídico independiente. Te llega una propuesta de cambio de temario YA "
         "REDACTADA por otro proceso (qué texto eliminar, qué texto añadir), el texto vigente real "
@@ -70,12 +116,15 @@ def _prompt_verificacion(texto_articulo_nuevo, texto_chunk_afectado, propuesta):
         "no está en él.\n"
         "3. El cambio propuesto no refleja fielmente la diferencia real entre el texto antiguo del "
         "chunk y el texto vigente nuevo.\n"
-        "4. El \"resumen\" no describe con precisión el cambio.\n\n"
+        "4. El \"resumen\" no describe con precisión el cambio.\n"
+        "5. El texto actual del chunk trata de OTRA ley distinta de la del texto vigente (aunque coincida "
+        "el número de artículo): en ese caso la propuesta es inválida.\n\n"
         "Devuelve ÚNICAMENTE un JSON con esta forma exacta, sin texto adicional:\n"
         '{"valido": true, "problemas": []}\n'
         "Si encuentras algún problema, \"valido\" debe ser false y \"problemas\" debe listar cada motivo."
     )
     user = (
+        f"{_linea_ley(ley_nombre)}"
         f"TEXTO VIGENTE (nuevo, según el BOE):\n{texto_articulo_nuevo}\n\n"
         f"TEXTO ACTUAL DEL CHUNK:\n{texto_chunk_afectado}\n\n"
         f"PROPUESTA A VERIFICAR:\n{json.dumps(propuesta, ensure_ascii=False)}"
@@ -83,15 +132,18 @@ def _prompt_verificacion(texto_articulo_nuevo, texto_chunk_afectado, propuesta):
     return system, user
 
 
-def generar_propuesta_cambio(texto_articulo_nuevo, subbloques_candidatos):
+def generar_propuesta_cambio(texto_articulo_nuevo, subbloques_candidatos, ley_nombre=None):
     """Devuelve {"chunk_id_afectado", "resumen", "texto_eliminar",
-    "texto_anadir"} si se genera y verifica una propuesta válida, o None si
-    no (nada que localizar, texto no literal, o la verificación la
-    rechaza)."""
+    "texto_anadir", "requiere_revision"} si se genera y verifica una
+    propuesta válida, o None si no (nada que localizar, texto no literal, o
+    la verificación la rechaza). `requiere_revision` es True si el
+    encabezado del artículo cambia entre lo que se quita y lo que se pone
+    (ver _cambia_el_encabezado): una persona debe mirarlo antes de aplicarlo.
+    `ley_nombre` se pasa a la IA para que no case artículos de otra ley."""
     if not texto_articulo_nuevo or not subbloques_candidatos:
         return None
 
-    system_gen, user_gen = _prompt_generacion(texto_articulo_nuevo, subbloques_candidatos)
+    system_gen, user_gen = _prompt_generacion(texto_articulo_nuevo, subbloques_candidatos, ley_nombre)
     generado = call_deepseek_api(
         messages=[{"role": "system", "content": system_gen}, {"role": "user", "content": user_gen}],
         temperature=0.3,
@@ -121,7 +173,7 @@ def generar_propuesta_cambio(texto_articulo_nuevo, subbloques_candidatos):
         logger.info("generar_propuesta_cambio: texto_eliminar propuesto no es literal en el chunk %s, descartado", chunk_id)
         return None
 
-    system_ver, user_ver = _prompt_verificacion(texto_articulo_nuevo, chunk_afectado["texto"], propuesta)
+    system_ver, user_ver = _prompt_verificacion(texto_articulo_nuevo, chunk_afectado["texto"], propuesta, ley_nombre)
     verificacion_raw = call_deepseek_api(
         messages=[{"role": "system", "content": system_ver}, {"role": "user", "content": user_ver}],
         temperature=0.0,
@@ -146,4 +198,5 @@ def generar_propuesta_cambio(texto_articulo_nuevo, subbloques_candidatos):
         "resumen": propuesta["resumen"],
         "texto_eliminar": texto_eliminar,
         "texto_anadir": texto_anadir,
+        "requiere_revision": _cambia_el_encabezado(texto_eliminar, texto_anadir),
     }

@@ -264,11 +264,16 @@ LEYES_VIGILADAS = {
     # cubría. "vigilar_desde": primera ejecución solo sobre lo cambiado
     # desde esa fecha (ver detectar_cambios_leyes_vigiladas), no sobre
     # todos los artículos de la ley. "auto_aplicar": a petición del dueño,
-    # las propuestas de estas 3 leyes se aplican solas al temario (con la
-    # misma verificación de IA y la misma comprobación de texto literal que
-    # una aprobación manual), se le avisa por correo con el antes/después y
-    # se pueden revertir desde el panel; el resto de leyes siguen dejando
-    # la propuesta pendiente de aprobación manual.
+    # las propuestas del Estatuto de los Trabajadores y de la Ley 3/2023 se
+    # aplican solas al temario (con la misma verificación de IA y la misma
+    # comprobación de texto literal que una aprobación manual, y nunca si el
+    # encabezado del artículo cambia: "requiere_revision"), se le avisa por
+    # correo con el antes/después y se pueden revertir desde el panel; el
+    # resto de leyes dejan la propuesta pendiente de aprobación manual.
+    # La Ley 1/2005 NO lleva "auto_aplicar": el 1-dic-2026 casó su art. 47
+    # con el art. 47 (Red Natura 2000) de la Ley 42/2007 que contiene ese
+    # tema del temario -- el tema GACE 3 no recoge el texto de la Ley 1/2005,
+    # así que sus propuestas solo se aplican con revisión manual.
     # El Estatuto de los Trabajadores (§ 60, inclusión parcial) y la Ley
     # 3/2023 (§ 24) figuran en el código oficial BOE-443 de GACE con esas
     # mismas referencias BOE-A. La Ley 1/2005 NO está en ese código (no es
@@ -297,8 +302,6 @@ LEYES_VIGILADAS = {
         ],
     },
     "BOE-A-2005-3941": {
-        "auto_aplicar": True,
-        "repetir_primera_pasada": True,  # la del 1-dic-2026 no pudo leer los artículos (HTTP 400)
         "nombre": "Ley 1/2005, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero",
         "vigilar_desde": "2026-11-01",
         "bloque_tema": [
@@ -1135,7 +1138,7 @@ def detectar_cambios_leyes_vigiladas(db):
                 subbloques = _subbloques_de_tema(db, coleccion_temario(oposicion), bloque_id, tema_id)
                 if not subbloques:
                     continue
-                propuesta = generar_propuesta_cambio(texto_nuevo, subbloques)
+                propuesta = generar_propuesta_cambio(texto_nuevo, subbloques, config_ley["nombre"])
                 if not propuesta:
                     continue
                 if _existe_propuesta_pendiente_reciente(db, boe_id, propuesta["chunk_id_afectado"]):
@@ -1154,9 +1157,14 @@ def detectar_cambios_leyes_vigiladas(db):
                     "texto_anadir": propuesta["texto_anadir"],
                     "estado": "pendiente",
                 }
+                requiere_revision = bool(propuesta.get("requiere_revision"))
+                if requiere_revision:
+                    datos_propuesta["requiere_revision"] = True
                 ref_propuesta.set(datos_propuesta)
                 propuestas_creadas += 1
-                if config_ley.get("auto_aplicar") and _aplicar_propuesta_automaticamente(db, ref_propuesta.id):
+                # Con el encabezado del artículo cambiado (otro número/título)
+                # nunca se aplica sola, aunque la ley tenga "auto_aplicar".
+                if config_ley.get("auto_aplicar") and not requiere_revision and _aplicar_propuesta_automaticamente(db, ref_propuesta.id):
                     aplicadas_automaticamente.append(datos_propuesta)
 
         if lectura_fallida:

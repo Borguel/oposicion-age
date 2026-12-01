@@ -2796,6 +2796,7 @@ def cambios_temario_listar():
             "revisado_por_email": d.get("revisado_por_email", ""),
             "fecha_revision": d.get("fecha_revision", ""),
             "automatico": bool(d.get("automatico")),
+            "requiere_revision": bool(d.get("requiere_revision")),
         })
     cambios.sort(key=lambda c: c.get("fecha_deteccion", ""), reverse=True)
     return jsonify({"cambios": cambios})
