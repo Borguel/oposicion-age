@@ -132,16 +132,25 @@ def _prompt_verificacion(texto_articulo_nuevo, texto_chunk_afectado, propuesta, 
     return system, user
 
 
-def generar_propuesta_cambio(texto_articulo_nuevo, subbloques_candidatos, ley_nombre=None):
+def generar_propuesta_cambio(texto_articulo_nuevo, subbloques_candidatos, ley_nombre=None, descartes=None):
     """Devuelve {"chunk_id_afectado", "resumen", "texto_eliminar",
     "texto_anadir", "requiere_revision"} si se genera y verifica una
     propuesta válida, o None si no (nada que localizar, texto no literal, o
     la verificación la rechaza). `requiere_revision` es True si el
     encabezado del artículo cambia entre lo que se quita y lo que se pone
     (ver _cambia_el_encabezado): una persona debe mirarlo antes de aplicarlo.
-    `ley_nombre` se pasa a la IA para que no case artículos de otra ley."""
-    if not texto_articulo_nuevo or not subbloques_candidatos:
+    `ley_nombre` se pasa a la IA para que no case artículos de otra ley.
+    `descartes`: lista opcional a la que se añade el motivo si devuelve None
+    -- "sin_coincidencia" (ningún fragmento del tema contiene ese artículo:
+    no hay nada que actualizar) o "no_procesado" (la IA o la verificación
+    fallaron o lo rechazaron)."""
+    def _descartar(motivo):
+        if descartes is not None:
+            descartes.append(motivo)
         return None
+
+    if not texto_articulo_nuevo or not subbloques_candidatos:
+        return _descartar("sin_coincidencia")
 
     system_gen, user_gen = _prompt_generacion(texto_articulo_nuevo, subbloques_candidatos, ley_nombre)
     generado = call_deepseek_api(
@@ -151,27 +160,27 @@ def generar_propuesta_cambio(texto_articulo_nuevo, subbloques_candidatos, ley_no
         response_format_json=True,
     )
     if not generado:
-        return None
+        return _descartar("no_procesado")
     try:
         propuesta = json.loads(generado)
     except json.JSONDecodeError:
         logger.warning("generar_propuesta_cambio: respuesta de generación no es JSON válido")
-        return None
+        return _descartar("no_procesado")
 
     chunk_id = propuesta.get("chunk_id_afectado")
     texto_eliminar = propuesta.get("texto_eliminar")
     texto_anadir = propuesta.get("texto_anadir")
     if not chunk_id or not texto_eliminar or not texto_anadir or not propuesta.get("resumen"):
-        return None
+        return _descartar("sin_coincidencia")
 
     chunk_afectado = next((s for s in subbloques_candidatos if s["chunk_id"] == chunk_id), None)
     if not chunk_afectado:
-        return None
+        return _descartar("sin_coincidencia")
     # Guardarraíl determinista: si el LLM no copió el texto literalmente,
     # ni siquiera merece la pena gastar la segunda llamada de verificación.
     if texto_eliminar not in chunk_afectado["texto"]:
         logger.info("generar_propuesta_cambio: texto_eliminar propuesto no es literal en el chunk %s, descartado", chunk_id)
-        return None
+        return _descartar("no_procesado")
 
     system_ver, user_ver = _prompt_verificacion(texto_articulo_nuevo, chunk_afectado["texto"], propuesta, ley_nombre)
     verificacion_raw = call_deepseek_api(
@@ -181,17 +190,17 @@ def generar_propuesta_cambio(texto_articulo_nuevo, subbloques_candidatos, ley_no
         response_format_json=True,
     )
     if not verificacion_raw:
-        return None
+        return _descartar("no_procesado")
     try:
         verificacion = json.loads(verificacion_raw)
     except json.JSONDecodeError:
-        return None
+        return _descartar("no_procesado")
     if verificacion.get("valido") is not True:
         logger.info(
             "generar_propuesta_cambio: propuesta para el chunk %s rechazada en verificación: %s",
             chunk_id, verificacion.get("problemas"),
         )
-        return None
+        return _descartar("no_procesado")
 
     return {
         "chunk_id_afectado": chunk_id,

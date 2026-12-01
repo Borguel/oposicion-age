@@ -214,13 +214,14 @@ def test_ley_con_auto_aplicar_aplica_el_cambio_y_avisa_por_correo(db):
     assert p["estado"] == "aprobado"
     assert p["automatico"] is True
     mock_cache.assert_called_once()
-    destinatario, cambios = mock_email.call_args.args
+    destinatario, cambios, resto = mock_email.call_args.args
     assert destinatario == "test@example.com"
     assert cambios[0]["texto_eliminar"] == "seis meses"
     assert cambios[0]["texto_anadir"] == "un mes"
+    assert resto == []
 
 
-def test_ley_sin_auto_aplicar_deja_la_propuesta_pendiente_y_no_avisa(db):
+def test_ley_sin_auto_aplicar_deja_la_propuesta_pendiente_y_la_lista_en_el_resumen(db):
     db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
 
     creadas, mock_email, _ = _ejecutar_vigilancia(db, _ley(auto_aplicar=False))
@@ -228,7 +229,10 @@ def test_ley_sin_auto_aplicar_deja_la_propuesta_pendiente_y_no_avisa(db):
     assert creadas == 1
     assert db.leer(_CHUNK)["texto"] == _TEXTO_ANTES
     assert _propuestas(db)[0]["estado"] == "pendiente"
-    mock_email.assert_not_called()
+    _, cambios, resto = mock_email.call_args.args
+    assert cambios == []  # nada aplicado solo
+    assert [r["resultado"] for r in resto] == ["pendiente"]
+    assert resto[0]["articulo"] == "Artículo 14 nuevo."
 
 
 def test_si_el_texto_no_se_puede_aplicar_sola_la_propuesta_queda_pendiente(db):
@@ -241,7 +245,8 @@ def test_si_el_texto_no_se_puede_aplicar_sola_la_propuesta_queda_pendiente(db):
     assert creadas == 1
     assert _propuestas(db)[0]["estado"] == "pendiente"
     assert db.leer(_CHUNK)["texto"] == _TEXTO_ANTES
-    mock_email.assert_not_called()
+    _, cambios, resto = mock_email.call_args.args
+    assert cambios == [] and [r["resultado"] for r in resto] == ["pendiente"]
 
 
 def test_solo_el_estatuto_y_la_ley_de_empleo_se_aplican_solos():
@@ -268,4 +273,14 @@ def test_una_propuesta_que_cambia_el_encabezado_del_articulo_no_se_aplica_sola(d
     (p,) = _propuestas(db)
     assert p["estado"] == "pendiente"
     assert p["requiere_revision"] is True
-    mock_email.assert_not_called()
+    _, cambios, resto = mock_email.call_args.args
+    assert cambios == [] and [r["resultado"] for r in resto] == ["revisar"]
+
+
+def test_un_articulo_que_cambia_en_la_ley_pero_no_esta_en_el_temario_se_resume_como_sin_coincidencia(db):
+    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+    creadas, mock_email, _ = _ejecutar_vigilancia(db, _ley(auto_aplicar=True), propuesta=None)
+
+    assert creadas == 0
+    _, cambios, resto = mock_email.call_args.args
+    assert cambios == [] and [r["resultado"] for r in resto] == ["sin_coincidencia"]

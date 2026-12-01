@@ -908,16 +908,24 @@ def enviar_email_alerta_avisos_oficiales_pendientes(destinatario, total, total_b
             asunto=f"📋 {aviso_texto} pendiente{'s' if plural else ''} de revisar", html=html)
 
 
-def enviar_email_alerta_cambios_temario_aplicados(destinatario, cambios):
-    """Aviso interno (no es un email de marca para un usuario) de que la
-    vigilancia del BOE ha APLICADO SOLA cambios en el temario -- las leyes
-    marcadas con "auto_aplicar" en vigilancia_boe.LEYES_VIGILADAS no esperan
-    a que nadie apruebe la propuesta (ver cambios_temario.revisar_propuesta).
-    Como nadie los ha visto antes, este correo enseña cada cambio (texto
-    antes y después) y cómo deshacerlo, para poder comprobarlos sin entrar
-    al panel a buscarlos. `cambios`: lista de dicts con ley_nombre,
-    oposicion, bloque_id, tema_id, resumen, texto_eliminar, texto_anadir."""
+def enviar_email_alerta_cambios_temario_aplicados(destinatario, cambios, resto=None):
+    """Aviso interno (no es un email de marca para un usuario) con el
+    resultado de una revisión de la vigilancia del BOE sobre el temario.
+
+    `cambios`: los que la vigilancia ha APLICADO SOLA (leyes con
+    "auto_aplicar" en vigilancia_boe.LEYES_VIGILADAS, ver
+    cambios_temario.revisar_propuesta): se enseña cada uno con el texto
+    antes y después y cómo deshacerlo, porque nadie los ha visto antes.
+    Lista de dicts con ley_nombre, oposicion, bloque_id, tema_id, resumen,
+    texto_eliminar, texto_anadir.
+
+    `resto`: el resto de artículos modificados que se han revisado y NO se
+    han aplicado, para que el dueño no tenga que ir a comprobarlos a mano:
+    lista de dicts con ley_nombre, tema, articulo, resultado ("pendiente",
+    "revisar", "sin_coincidencia", "tema_vacio" o "no_procesado")."""
     frontend_url = os.getenv("FRONTEND_URL", "http://localhost:8080")
+    cambios = cambios or []
+    resto = resto or []
     plural = len(cambios) != 1
     n_texto = f"{len(cambios)} cambio{'s' if plural else ''} de temario"
 
@@ -940,17 +948,55 @@ def enviar_email_alerta_cambios_temario_aplicados(destinatario, cambios):
         {_caja("Ahora", c.get("texto_anadir"), "#e8f5e9")}
       </div>"""
 
+    secciones_resto = [
+        ("pendiente", "Pendientes de tu aprobación (panel → Vigilancia BOE → Cambios de temario)"),
+        ("revisar", "Pendientes, revísalos con cuidado: el encabezado del artículo cambia (puede ser otra ley)"),
+        ("sin_coincidencia", "Cambiaron en la ley pero su texto no está en esos temas: no hay nada que actualizar"),
+        ("tema_vacio", "El tema del temario no tiene texto con el que comparar"),
+        ("no_procesado", "No se pudieron procesar (la IA falló o no superó la verificación): se reintenta en la próxima ejecución"),
+    ]
+    bloque_resto = ""
+    for clave, titulo in secciones_resto:
+        items = [r for r in resto if r.get("resultado") == clave]
+        if not items:
+            continue
+        lineas = "".join(
+            f'<li>{escape(r.get("articulo") or "")} <span style="color:{_COLOR_INK_SOFT};">— '
+            f'{escape(r.get("ley_nombre") or "")} · {escape(r.get("tema") or "")}</span></li>'
+            for r in items[:30]
+        )
+        mas = f'<li>… y {len(items) - 30} más</li>' if len(items) > 30 else ""
+        bloque_resto += (
+            f'<p style="margin:16px 0 4px; font-weight:700;">{escape(titulo)} ({len(items)})</p>'
+            f'<ul style="margin:0; padding-left:20px; font-size:13.5px;">{lineas}{mas}</ul>'
+        )
+
+    if cambios:
+        intro = (
+            f'<p style="margin:0;">La vigilancia del BOE ha aplicado automáticamente <strong>{n_texto}</strong> '
+            "(leyes marcadas para aplicarse sin esperar tu aprobación). Ya se ven en la web:</p>"
+        )
+        cierre = (
+            "<p>Si algo no es correcto, entra en el panel de administración → Vigilancia BOE → Cambios de "
+            "temario → Aprobados, y pulsa <strong>Revertir</strong> en ese cambio: restaura el texto anterior.</p>"
+        )
+        asunto = f"📚 {n_texto.capitalize()} aplicado{'s' if plural else ''} automáticamente"
+        titulo_html = f"Temario actualizado automáticamente ({len(cambios)})"
+    else:
+        intro = '<p style="margin:0;">Resumen de la última revisión de la vigilancia del BOE sobre el temario. No se ha aplicado ningún cambio solo.</p>'
+        cierre = ""
+        asunto = "📚 Resumen de la vigilancia del BOE sobre el temario"
+        titulo_html = "Resumen de la vigilancia del BOE"
+
     cuerpo = f"""
-      <p style="margin:0;">La vigilancia del BOE ha aplicado automáticamente <strong>{n_texto}</strong>
-      (leyes marcadas para aplicarse sin esperar tu aprobación). Ya se ven en la web:</p>
+      {intro}
       {bloques}
-      <p>Si algo no es correcto, entra en el panel de administración → Vigilancia BOE → Cambios de
-      temario → Aprobados, y pulsa <strong>Revertir</strong> en ese cambio: restaura el texto anterior.</p>
+      {bloque_resto}
+      {cierre}
       {_boton("Abrir el panel de administración", f"{frontend_url}/admin/")}
     """
-    html = _plantilla_html(f"Temario actualizado automáticamente ({len(cambios)})", cuerpo, emoji="📚")
-    _enviar(destinatario, "alerta de cambios de temario aplicados",
-            asunto=f"📚 {n_texto.capitalize()} aplicado{'s' if plural else ''} automáticamente", html=html)
+    html = _plantilla_html(titulo_html, cuerpo, emoji="📚")
+    _enviar(destinatario, "alerta de cambios de temario aplicados", asunto=asunto, html=html)
 
 
 def enviar_email_alerta_coste_ia(destinatario, gasto_hoy, media_historica):

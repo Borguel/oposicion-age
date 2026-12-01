@@ -478,3 +478,22 @@ def test_alerta_cambios_temario_aplicados_enseña_antes_y_despues_y_como_reverti
     assert "un mes" in html
     assert "Revertir" in html
     assert "https://dominatuopo.com/admin/" in html
+
+
+def test_resumen_de_la_vigilancia_sin_cambios_aplicados_lista_lo_que_no_se_toco(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    resto = [
+        {"ley_nombre": "Estatuto de los Trabajadores", "tema": "GACE · bloque_05/tema_07",
+         "articulo": "Artículo 21 bis. Pluriempleo <x>", "resultado": "sin_coincidencia"},
+        {"ley_nombre": "Ley 1/2005", "tema": "GACE · bloque_03/tema_03", "articulo": "Artículo 60.", "resultado": "pendiente"},
+    ]
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_alerta_cambios_temario_aplicados("admin@example.com", [], resto)
+
+    payload = mock_post.call_args.kwargs["json"]
+    assert "Resumen de la vigilancia" in payload["subject"]
+    html = payload["htmlContent"]
+    assert "no hay nada que actualizar" in html
+    assert "Pendientes de tu aprobación" in html
+    assert "Pluriempleo &lt;x&gt;" in html  # escapado
+    assert "Revertir" not in html  # no se aplicó nada

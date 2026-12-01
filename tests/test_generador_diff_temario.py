@@ -110,3 +110,15 @@ def test_si_el_encabezado_no_cambia_no_requiere_revision():
     ]):
         propuesta = generar_propuesta_cambio("Artículo 14. Período de prueba.", chunk)
     assert propuesta["requiere_revision"] is False
+
+
+def test_el_motivo_del_descarte_distingue_sin_coincidencia_de_no_procesado():
+    descartes = []
+    with patch("generador_diff_temario.call_deepseek_api", side_effect=[_respuesta_generacion(chunk_id="")]):
+        assert generar_propuesta_cambio("Artículo 21 bis.", SUBBLOQUES, "ET", descartes) is None
+    assert descartes == ["sin_coincidencia"]
+
+    descartes = []
+    with patch("generador_diff_temario.call_deepseek_api", side_effect=[_respuesta_generacion(), _respuesta_verificacion(False, ["x"])]):
+        assert generar_propuesta_cambio("El plazo es de veinte días hábiles.", SUBBLOQUES, "ET", descartes) is None
+    assert descartes == ["no_procesado"]

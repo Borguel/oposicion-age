@@ -1018,6 +1018,13 @@ def _existe_propuesta_pendiente_reciente(db, boe_id, subbloque_id):
         return False
 
 
+def _titulo_articulo(texto, id_bloque):
+    """Encabezado legible del artículo ("Artículo 14. Periodo de prueba.")
+    para el resumen por correo; si el texto no lo trae, el id del bloque."""
+    primera = next((linea.strip() for linea in (texto or "").splitlines() if linea.strip()), "")
+    return primera[:120] or str(id_bloque)
+
+
 def _fecha_aaaammdd(fecha):
     """Solo los dígitos (YYYYMMDD) de una fecha del BOE, para compararla con
     "vigilar_desde" sin depender de si la API la devuelve como "20261119",
@@ -1064,6 +1071,10 @@ def detectar_cambios_leyes_vigiladas(db):
 
     propuestas_creadas = 0
     aplicadas_automaticamente = []
+    # Resultado de cada artículo modificado x tema revisado (para el resumen
+    # por correo): así el dueño ve en un solo sitio qué se aplicó, qué
+    # espera su revisión y qué cambió en la ley sin afectar al temario.
+    resumen_revision = []
     fechas_vistas_actualizadas = dict(fechas_vistas)
 
     for boe_id, config_ley in LEYES_VIGILADAS.items():
@@ -1134,14 +1145,25 @@ def detectar_cambios_leyes_vigiladas(db):
                 logger.warning("Bloque %s de %s sin texto útil en su última versión, se salta", id_bloque, boe_id)
                 continue
 
+            titulo_articulo = _titulo_articulo(texto_nuevo, id_bloque)
             for oposicion, bloque_id, tema_id in config_ley["bloque_tema"]:
+                def _anotar(resultado):
+                    resumen_revision.append({
+                        "ley_nombre": config_ley["nombre"], "tema": f"{oposicion} · {bloque_id}/{tema_id}",
+                        "articulo": titulo_articulo, "resultado": resultado,
+                    })
+
                 subbloques = _subbloques_de_tema(db, coleccion_temario(oposicion), bloque_id, tema_id)
                 if not subbloques:
+                    _anotar("tema_vacio")
                     continue
-                propuesta = generar_propuesta_cambio(texto_nuevo, subbloques, config_ley["nombre"])
+                descartes = []
+                propuesta = generar_propuesta_cambio(texto_nuevo, subbloques, config_ley["nombre"], descartes)
                 if not propuesta:
+                    _anotar("no_procesado" if "no_procesado" in descartes else "sin_coincidencia")
                     continue
                 if _existe_propuesta_pendiente_reciente(db, boe_id, propuesta["chunk_id_afectado"]):
+                    _anotar("ya_pendiente")
                     continue
                 ref_propuesta = db.collection("cambios_temario_propuestos").document()
                 datos_propuesta = {
@@ -1166,6 +1188,9 @@ def detectar_cambios_leyes_vigiladas(db):
                 # nunca se aplica sola, aunque la ley tenga "auto_aplicar".
                 if config_ley.get("auto_aplicar") and not requiere_revision and _aplicar_propuesta_automaticamente(db, ref_propuesta.id):
                     aplicadas_automaticamente.append(datos_propuesta)
+                    _anotar("aplicado")
+                else:
+                    _anotar("revisar" if requiere_revision else "pendiente")
 
         if lectura_fallida:
             continue  # sin marcar como vista: se reintenta en la próxima ejecución
@@ -1177,9 +1202,10 @@ def detectar_cambios_leyes_vigiladas(db):
         ref_estado.set({"leyes_fecha_vista": fechas_vistas_actualizadas}, merge=True)
     if primeras_pasadas_hechas != list(estado.get("primera_pasada_hecha") or []):
         ref_estado.set({"primera_pasada_hecha": primeras_pasadas_hechas}, merge=True)
-    if aplicadas_automaticamente:
+    resto = [r for r in resumen_revision if r["resultado"] not in ("aplicado", "ya_pendiente")]
+    if aplicadas_automaticamente or resto:
         destinatario = os.getenv("ADMIN_ALERT_EMAIL") or os.getenv("BREVO_FROM_EMAIL", "dominatuopo@gmail.com")
-        enviar_email_alerta_cambios_temario_aplicados(destinatario, aplicadas_automaticamente)
+        enviar_email_alerta_cambios_temario_aplicados(destinatario, aplicadas_automaticamente, resto)
     logger.info(
         "Vigilancia BOE (cambios de temario): %s propuestas nuevas creadas (%s aplicadas automáticamente)",
         propuestas_creadas, len(aplicadas_automaticamente),
