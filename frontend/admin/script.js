@@ -723,6 +723,44 @@ async function renderTemario() {
   if (temaSeleccionado) cargarChunks();
 }
 
+// Texto para pegar en un chat con Claude y que revise una ficha del temario
+// (editada a mano o nueva) antes de guardarla: el dueño no es jurista.
+// `antes` es el texto guardado en la web; `ahora`, el que hay en el cuadro
+// (con o sin cambios sin guardar). Sin `antes`, es una ficha nueva.
+function _textoParaClaudeFicha({ oposicion, bloque, tema, tituloTema, titulo, antes, ahora }) {
+  const nueva = antes === null || antes === undefined;
+  const cambiada = !nueva && (antes || "").trim() !== (ahora || "").trim();
+  const l = [];
+  l.push("Necesito que revises, como experto en oposiciones de la Administración General del Estado (AGE, GACE y Auxiliar) y en derecho, " +
+    (nueva ? "una ficha NUEVA que quiero añadir" : cambiada ? "un cambio que quiero hacer en una ficha" : "una ficha") +
+    " del temario de mi web «Domina tu Opo». No soy jurista: dime claramente si está bien o qué hay que corregir, en lenguaje sencillo.");
+  l.push("");
+  l.push("DATOS");
+  l.push(`- Oposición: ${oposicion || "-"}`);
+  l.push(`- Tema: ${bloque}/${tema}${tituloTema ? ` — ${tituloTema}` : ""}`);
+  l.push(`- Título de la ficha: ${titulo || "(sin título)"}`);
+  l.push("");
+  if (cambiada) {
+    l.push("TEXTO ACTUAL DE LA FICHA (guardado ahora en la web):");
+    l.push(antes || "(vacío)");
+    l.push("");
+    l.push("TEXTO NUEVO (lo que quiero poner en su lugar):");
+    l.push(ahora || "(vacío)");
+  } else {
+    l.push(nueva ? "TEXTO DE LA FICHA NUEVA:" : "TEXTO DE LA FICHA (sin cambios, quiero que compruebes que es correcto y está actualizado):");
+    l.push(ahora || "(vacío)");
+  }
+  l.push("");
+  l.push("QUÉ QUIERO QUE COMPRUEBES");
+  l.push("1. ¿Es jurídicamente correcto y está vigente a día de hoy? Indica si alguna ley citada ha sido modificada o derogada.");
+  l.push("2. ¿Es fiel a la norma (sin inventar ni omitir apartados importantes)? Si puedes, compáralo con el texto oficial del BOE.");
+  l.push("3. ¿Encaja con el tema y con el temario oficial de esta oposición?");
+  if (cambiada) l.push("4. ¿El cambio mejora la ficha o introduce algún error?");
+  l.push("");
+  l.push("Respóndeme con: VEREDICTO (GUARDAR / NO GUARDAR / CORREGIR), los motivos y, si hay que corregir algo, el texto corregido listo para copiar y pegar en el panel.");
+  return l.join("\n");
+}
+
 async function cargarChunks() {
   const cont = document.getElementById("admin-chunks");
   if (!cont || !temaSeleccionado) return;
@@ -736,6 +774,7 @@ async function cargarChunks() {
       <div class="admin-chunk-acciones">
         <button type="button" class="age-btn age-btn-primary admin-mini admin-chunk-guardar">Guardar</button>
         <button type="button" class="age-btn age-btn-outline admin-mini admin-chunk-borrar">Eliminar</button>
+        <button type="button" class="age-btn age-btn-outline admin-mini admin-chunk-claude" title="Copia la ficha para pegarla en un chat con Claude y que te diga si está bien">Preguntar a Claude</button>
       </div>
     </div>`).join("") || '<p class="admin-vacio">Este tema no tiene fichas todavía. Añade la primera abajo.</p>';
   cont.innerHTML = `
@@ -745,7 +784,17 @@ async function cargarChunks() {
       <input class="age-input admin-nuevo-titulo" placeholder="Título de la nueva ficha (opcional)">
       <textarea class="age-input admin-nuevo-texto" rows="4" placeholder="Texto de la nueva ficha…"></textarea>
       <button type="button" class="age-btn age-btn-primary admin-mini" id="admin-add-chunk">+ Añadir ficha</button>
+      <button type="button" class="age-btn age-btn-outline admin-mini" id="admin-add-chunk-claude" title="Copia la ficha para pegarla en un chat con Claude y que te diga si está bien">Preguntar a Claude</button>
     </div>`;
+  const guardados = new Map((d.chunks || []).map((c) => [c.id, c.texto]));
+  const contextoFicha = () => ({
+    oposicion: oposicionActual(), bloque: temaSeleccionado.bloque, tema: temaSeleccionado.tema,
+    tituloTema: (temaSeleccionado.titulo || "").replace(/\s+\d+$/, "").replace(/\s*borrador$/i, "").trim(),
+  });
+  const copiarParaClaude = async (datos) => {
+    const ok = await _copiarAlPortapapeles(_textoParaClaudeFicha({ ...contextoFicha(), ...datos }));
+    toast(ok ? "Copiado. Pégalo en un chat con Claude y te dirá si está bien." : "No se pudo copiar.", ok ? "ok" : "error");
+  };
 
   cont.querySelectorAll(".admin-chunk[data-id]").forEach((div) => {
     const id = div.dataset.id;
@@ -754,11 +803,21 @@ async function cargarChunks() {
         { titulo: div.querySelector(".admin-chunk-titulo").value, texto: div.querySelector(".admin-chunk-texto").value });
       if (r) toast("Ficha guardada.");
     });
+    div.querySelector(".admin-chunk-claude").addEventListener("click", () => copiarParaClaude({
+      titulo: div.querySelector(".admin-chunk-titulo").value,
+      antes: guardados.get(id) ?? "",
+      ahora: div.querySelector(".admin-chunk-texto").value,
+    }));
     div.querySelector(".admin-chunk-borrar").addEventListener("click", async () => {
       if (!(await confirmarAdmin("¿Eliminar esta ficha?", { peligro: true, textoAceptar: "Eliminar" }))) return;
       const r = await api("DELETE", `/admin/api/temario/${oposicionActual()}/${temaSeleccionado.bloque}/${temaSeleccionado.tema}/${id}`);
       if (r) { toast("Ficha eliminada."); cargarChunks(); }
     });
+  });
+  cont.querySelector("#admin-add-chunk-claude").addEventListener("click", () => {
+    const texto = cont.querySelector(".admin-nuevo-texto").value.trim();
+    if (!texto) { toast("Escribe primero el texto de la ficha nueva.", "error"); return; }
+    copiarParaClaude({ titulo: cont.querySelector(".admin-nuevo-titulo").value, antes: null, ahora: texto });
   });
   cont.querySelector("#admin-add-chunk").addEventListener("click", async () => {
     const texto = cont.querySelector(".admin-nuevo-texto").value.trim();
