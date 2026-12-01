@@ -38,6 +38,7 @@ import os
 import random
 import re
 import time
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from urllib.parse import urlparse
 
@@ -661,14 +662,21 @@ _REINTENTOS_TRANSITORIOS_BOE = 3
 _CODIGOS_HTTP_REINTENTABLES_BOE = {502, 503, 504}
 
 
-def _get_json(url):
+def _get_json(url, accept="application/json", parser=None, vacio_si_404=False):
+    """GET a la API del BOE. Por defecto pide y devuelve JSON; `accept` +
+    `parser` permiten otro formato (el endpoint de bloques de texto solo
+    sirve XML: con JSON responde 400 "No soportado ningún mime type de la
+    cabecera Accept"). `vacio_si_404`: un 404 se devuelve como {} (la
+    información no existe, p. ej. no hay BOE ese día) en vez de como fallo."""
     for intento in range(_REINTENTOS_TRANSITORIOS_BOE):
         try:
-            resp = requests.get(url, headers={"Accept": "application/json"}, timeout=_TIMEOUT_SEGUNDOS)
+            resp = requests.get(url, headers={"Accept": accept}, timeout=_TIMEOUT_SEGUNDOS)
             resp.raise_for_status()
-            return resp.json()
+            return parser(resp) if parser else resp.json()
         except requests.exceptions.HTTPError as e:
             codigo = e.response.status_code if e.response is not None else None
+            if codigo == 404 and vacio_si_404:
+                return {}
             si_ultimo_intento = intento == _REINTENTOS_TRANSITORIOS_BOE - 1
             if codigo in _CODIGOS_HTTP_REINTENTABLES_BOE and not si_ultimo_intento:
                 espera = (2 ** intento) + random.uniform(0, 1)
@@ -737,13 +745,33 @@ def obtener_indice_texto_ley(boe_id):
     return _buscar_lista(dato, "bloque")
 
 
+def _versiones_desde_xml(resp):
+    """Respuesta XML de /texto/bloque/{id}: <bloque> con una <version
+    fecha_publicacion="AAAAMMDD" ...> por cada redacción histórica, cuyo
+    contenido son párrafos (<p>, <blockquote>, <table>...). Se devuelve con
+    la misma forma que el resto de la API ya usada aquí: {"version":
+    [{"fecha_publicacion", "texto"}]}."""
+    raiz = ET.fromstring(resp.content)
+    versiones = []
+    for version in raiz.iter("version"):
+        parrafos = (" ".join("".join(hijo.itertext()).split()) for hijo in version)
+        versiones.append({
+            "fecha_publicacion": version.get("fecha_publicacion") or "",
+            "texto": "\n".join(p for p in parrafos if p),
+        })
+    return {"version": versiones}
+
+
 def obtener_bloque_texto_ley(boe_id, id_bloque):
     """Texto (con su historial de versiones) de un bloque/artículo concreto
     de una ley. Cada versión trae su fecha_publicacion y el texto vigente
     desde esa fecha -- la versión más reciente es el "texto nuevo" a
     proponer para el temario. Devuelve None si la consulta falló (distinto
     de [] = consulta correcta sin versiones)."""
-    dato = _get_json(f"{_BASE_URL}/legislacion-consolidada/id/{boe_id}/texto/bloque/{id_bloque}")
+    dato = _get_json(
+        f"{_BASE_URL}/legislacion-consolidada/id/{boe_id}/texto/bloque/{id_bloque}",
+        accept="application/xml", parser=_versiones_desde_xml,
+    )
     if dato is None:
         return None
     versiones = _buscar_lista(dato, "version")
@@ -758,7 +786,13 @@ def obtener_sumario_dia(fecha_aaaammdd):
     _DIAS_MAX_BACKFILL más abajo: si un fallo se tratara igual que "sin
     items", ese día se perdería para siempre en vez de reintentarse en la
     siguiente ejecución)."""
-    dato = _get_json(f"{_BASE_URL}/boe/sumario/{fecha_aaaammdd}")
+    # Un 404 en un día PASADO es "no hubo BOE" (p. ej. los domingos), no un
+    # fallo: tratarlo como fallo dejaba la revisión atascada en ese día para
+    # siempre y no se miraba ningún sumario posterior. Para HOY sí puede
+    # significar "aún no publicado", así que ahí se mantiene como fallo y se
+    # reintenta.
+    es_dia_pasado = fecha_aaaammdd < datetime.utcnow().strftime("%Y%m%d")
+    dato = _get_json(f"{_BASE_URL}/boe/sumario/{fecha_aaaammdd}", vacio_si_404=es_dia_pasado)
     if dato is None:
         return None
     return _buscar_lista(dato, "item")
@@ -1083,7 +1117,7 @@ def detectar_cambios_leyes_vigiladas(db):
                 continue
             ultima_version = versiones[0]
             fecha_version = _buscar_clave(ultima_version, "fecha_publicacion") or ""
-            if fecha_vista and fecha_version <= fecha_vista:
+            if fecha_vista and _fecha_aaaammdd(fecha_version) <= _fecha_aaaammdd(fecha_vista):
                 continue  # este bloque en concreto no cambió, aunque la ley sí
             if vigilar_desde and _fecha_aaaammdd(fecha_version) <= vigilar_desde:
                 continue  # idem, respecto a "vigilar_desde"

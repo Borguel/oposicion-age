@@ -168,8 +168,19 @@ def _indice(ids_bloque):
     return {"data": {"texto": {"bloque": [{"id": i} for i in ids_bloque]}}}
 
 
-def _bloque(fecha_publicacion, texto):
-    return {"data": {"texto": {"version": [{"fecha_publicacion": fecha_publicacion, "texto": texto}]}}}
+def _fake_bloque(fecha_publicacion, texto):
+    # /texto/bloque solo sirve XML (con JSON da 400): una <version> por
+    # redacción histórica, con el texto en párrafos.
+    parrafos = "".join(f"<p class=\"parrafo\">{linea}</p>" for linea in texto.split("\n"))
+    xml = (
+        '<?xml version="1.0" encoding="utf-8"?><response><status><code>200</code></status><data>'
+        f'<bloque id="a1"><version id_norma="BOE-A-1" fecha_publicacion="{fecha_publicacion}">{parrafos}</version></bloque>'
+        "</data></response>"
+    )
+    resp = MagicMock()
+    resp.raise_for_status = MagicMock()
+    resp.content = xml.encode("utf-8")
+    return resp
 
 
 def test_detectar_cambios_leyes_vigiladas_crea_propuesta_pendiente(db):
@@ -198,7 +209,7 @@ def test_detectar_cambios_leyes_vigiladas_crea_propuesta_pendiente(db):
             return _fake_response(_indice(["a1", "dttercera", "ddunica", "dfprimera"]))
         if "texto/bloque" in url:
             llamadas_bloque.append(url)
-            return _fake_response(_bloque("2026-01-10", "El plazo es de veinte días hábiles."))
+            return _fake_bloque("2026-01-10", "El plazo es de veinte días hábiles.")
         raise AssertionError(f"URL inesperada: {url}")
 
     with patch("vigilancia_boe.LEYES_VIGILADAS", {boe_id: ley_trebep}), \
@@ -287,7 +298,7 @@ def _get_con_bloques(fecha_ley, versiones_por_bloque, llamadas):
             id_bloque = url.rsplit("/", 1)[1]
             llamadas.append(id_bloque)
             fecha_version, texto = versiones_por_bloque[id_bloque]
-            return _fake_response(_bloque(fecha_version, texto))
+            return _fake_bloque(fecha_version, texto)
         raise AssertionError(f"URL inesperada: {url}")
     return _get
 
@@ -391,7 +402,7 @@ def test_bloque_con_texto_solo_espacios_se_descarta(db):
         if "texto/indice" in url:
             return _fake_response(_indice(["a1"]))
         if "texto/bloque" in url:
-            return _fake_response(_bloque("2026-01-10", "   \n   "))
+            return _fake_bloque("2026-01-10", "   \n   ")
         raise AssertionError(f"URL inesperada: {url}")
 
     with patch("vigilancia_boe.LEYES_VIGILADAS", {boe_id: ley_trebep}), \
@@ -468,7 +479,7 @@ def test_detectar_cambios_leyes_vigiladas_no_duplica_si_ya_hay_propuesta_pendien
         if "texto/indice" in url:
             return _fake_response(_indice(["a1"]))
         if "texto/bloque" in url:
-            return _fake_response(_bloque("2026-01-10", "El plazo es de veinte días hábiles."))
+            return _fake_bloque("2026-01-10", "El plazo es de veinte días hábiles.")
         raise AssertionError(f"URL inesperada: {url}")
 
     with patch("vigilancia_boe.LEYES_VIGILADAS", {boe_id: ley_trebep}), \
@@ -914,3 +925,32 @@ def test_las_tres_leyes_nuevas_repiten_su_primera_pasada():
     nuevas = {"BOE-A-2015-11430", "BOE-A-2023-5366", "BOE-A-2005-3941"}
     con_repeticion = {b for b, c in vigilancia_boe.LEYES_VIGILADAS.items() if c.get("repetir_primera_pasada")}
     assert con_repeticion == nuevas
+
+
+def test_el_bloque_se_pide_en_xml_y_se_lee_la_version_mas_reciente():
+    xml = (
+        '<response><status><code>200</code></status><data><bloque id="a14">'
+        '<version fecha_publicacion="20151024"><p class="articulo">Artículo 14.</p><p>Texto <i>viejo</i>.</p></version>'
+        '<version fecha_publicacion="20261119"><p class="articulo">Artículo 14.</p><p>Texto  nuevo.</p></version>'
+        "</bloque></data></response>"
+    )
+    resp = MagicMock()
+    resp.raise_for_status = MagicMock()
+    resp.content = xml.encode("utf-8")
+    with patch("vigilancia_boe.requests.get", return_value=resp) as mock_get:
+        versiones = vigilancia_boe.obtener_bloque_texto_ley("BOE-A-2015-11430", "a14")
+
+    assert mock_get.call_args.kwargs["headers"] == {"Accept": "application/xml"}
+    assert versiones[0] == {"fecha_publicacion": "20261119", "texto": "Artículo 14.\nTexto nuevo."}
+    assert versiones[1]["texto"] == "Artículo 14.\nTexto viejo."
+
+
+def test_el_sumario_de_un_dia_pasado_sin_boe_404_no_es_un_fallo():
+    with patch("vigilancia_boe.requests.get", return_value=_respuesta_http_error(404)):
+        assert vigilancia_boe.obtener_sumario_dia("20200105") == []
+
+
+def test_el_sumario_de_hoy_con_404_sigue_siendo_fallo_para_reintentar():
+    hoy = vigilancia_boe.datetime.utcnow().strftime("%Y%m%d")
+    with patch("vigilancia_boe.requests.get", return_value=_respuesta_http_error(404)):
+        assert vigilancia_boe.obtener_sumario_dia(hoy) is None
