@@ -997,3 +997,20 @@ tr.sis-opt .sis-punto { background: #d9a300; }
   .admin-modal { padding: 16px 10px; }
   .admin-modal-caja { padding: 18px 16px; }
 }
+
+/* Historial de ediciones de fichas del temario */
+.admin-subtexto { font-size: 13px; color: var(--age-ink-soft); margin: 4px 0; }
+.admin-texto-largo {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 220px;
+  overflow: auto;
+  padding: 10px 12px;
+  margin: 0 0 10px;
+  border: 1px solid var(--age-border);
+  border-radius: var(--age-radius, 8px);
+  background: var(--age-bg, #fff);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+}

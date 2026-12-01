@@ -147,6 +147,31 @@ def _registrar_auditoria(accion, objetivo="", detalle=""):
         logger.warning("No se pudo registrar en auditoría: %s", accion, exc_info=True)
 
 
+_HISTORIAL_FICHAS_MAX = 40
+
+
+def _guardar_historial_ficha(accion, oposicion, bloque, tema, chunk_id, previo):
+    """Guarda el estado ANTERIOR de una ficha del temario antes de editarla,
+    borrarla o restaurarla, para poder volver atrás desde el panel (antes una
+    edición manual o un borrado no dejaban rastro del texto original).
+    Best-effort: nunca debe hacer fallar la acción principal."""
+    try:
+        db.collection("temario_historial").document().set({
+            "tema_ruta": f"{oposicion}/{bloque}/{tema}",
+            "oposicion": oposicion, "bloque_id": bloque, "tema_id": tema, "chunk_id": chunk_id,
+            "accion": accion,
+            "previo": {
+                "titulo": previo.get("titulo", ""), "texto": previo.get("texto", ""),
+                "fuente": previo.get("fuente", ""), "fecha_ingesta": previo.get("fecha_ingesta", ""),
+            },
+            "por": getattr(g, "uid", ""),
+            "email_admin": getattr(g, "email", ""),
+            "fecha": datetime.utcnow().isoformat(),
+        })
+    except Exception:
+        logger.warning("No se pudo guardar el historial de la ficha %s", chunk_id, exc_info=True)
+
+
 def _parse_fecha(valor):
     if not valor:
         return None
@@ -959,14 +984,18 @@ def temario_editar_chunk(oposicion, bloque, tema, chunk_id):
     coleccion = coleccion_temario(oposicion)
     ref = (db.collection(coleccion).document(bloque).collection("temas").document(tema)
            .collection("subbloques").document(chunk_id))
-    if not ref.get().exists:
+    previo_doc = ref.get()
+    if not previo_doc.exists:
         return jsonify({"error": "Chunk no encontrado"}), 404
+    previo = previo_doc.to_dict() or {}
     actualizacion = {}
     if "texto" in data:
         actualizacion["texto"] = str(data["texto"]).strip()
     if "titulo" in data:
         actualizacion["titulo"] = str(data["titulo"]).strip()
     if actualizacion:
+        if any(previo.get(k, "") != v for k, v in actualizacion.items()):
+            _guardar_historial_ficha("editar", oposicion, bloque, tema, chunk_id, previo)
         ref.update(actualizacion)
         _limpiar_cache_temario()
         _registrar_auditoria("temario_editar_ficha", f"{oposicion}/{bloque}/{tema}/{chunk_id}")
@@ -979,11 +1008,67 @@ def temario_borrar_chunk(oposicion, bloque, tema, chunk_id):
     if not oposicion_valida(oposicion):
         return jsonify({"error": "Oposición no válida"}), 400
     coleccion = coleccion_temario(oposicion)
-    (db.collection(coleccion).document(bloque).collection("temas").document(tema)
-     .collection("subbloques").document(chunk_id).delete())
+    ref = (db.collection(coleccion).document(bloque).collection("temas").document(tema)
+           .collection("subbloques").document(chunk_id))
+    previo_doc = ref.get()
+    if previo_doc.exists:
+        _guardar_historial_ficha("borrar", oposicion, bloque, tema, chunk_id, previo_doc.to_dict() or {})
+    ref.delete()
     _limpiar_cache_temario()
     _registrar_auditoria("temario_borrar_ficha", f"{oposicion}/{bloque}/{tema}/{chunk_id}")
     return jsonify({"mensaje": "Chunk eliminado"})
+
+
+@bp.route("/admin/api/temario/<oposicion>/<bloque>/<tema>/historial", methods=["GET"])
+@requiere_permiso("temario")
+def temario_historial(oposicion, bloque, tema):
+    """Últimas ediciones/borrados manuales de las fichas de un tema, con el
+    texto que había antes, para poder restaurarlas."""
+    if not oposicion_valida(oposicion):
+        return jsonify({"error": "Oposición no válida"}), 400
+    ruta = f"{oposicion}/{bloque}/{tema}"
+    entradas = []
+    for doc in db.collection("temario_historial").where("tema_ruta", "==", ruta).stream():
+        d = doc.to_dict() or {}
+        previo = d.get("previo") or {}
+        entradas.append({
+            "id": doc.id, "chunk_id": d.get("chunk_id", ""), "accion": d.get("accion", ""),
+            "fecha": d.get("fecha", ""), "por": d.get("email_admin", ""),
+            "titulo": previo.get("titulo", ""), "texto": previo.get("texto", ""),
+        })
+    entradas.sort(key=lambda e: e["fecha"], reverse=True)
+    return jsonify({"entradas": entradas[:_HISTORIAL_FICHAS_MAX]})
+
+
+@bp.route("/admin/api/temario/historial/<historial_id>/restaurar", methods=["POST"])
+@requiere_permiso("temario")
+def temario_restaurar_ficha(historial_id):
+    """Devuelve una ficha al texto que tenía antes de una edición o un
+    borrado manual. Si la ficha existe, su texto actual se guarda antes en
+    el historial (la restauración también se puede deshacer)."""
+    doc = db.collection("temario_historial").document(historial_id).get()
+    if not doc.exists:
+        return jsonify({"error": "Entrada de historial no encontrada"}), 404
+    d = doc.to_dict() or {}
+    oposicion, bloque, tema, chunk_id = d.get("oposicion", ""), d.get("bloque_id", ""), d.get("tema_id", ""), d.get("chunk_id", "")
+    if not oposicion_valida(oposicion) or not (bloque and tema and chunk_id):
+        return jsonify({"error": "Entrada de historial no válida"}), 400
+    previo = d.get("previo") or {}
+    ref = (db.collection(coleccion_temario(oposicion)).document(bloque).collection("temas").document(tema)
+           .collection("subbloques").document(chunk_id))
+    actual = ref.get()
+    if actual.exists:
+        _guardar_historial_ficha("restaurar", oposicion, bloque, tema, chunk_id, actual.to_dict() or {})
+        ref.update({"titulo": previo.get("titulo", ""), "texto": previo.get("texto", "")})
+    else:
+        ref.set({
+            "titulo": previo.get("titulo", ""), "texto": previo.get("texto", ""),
+            "fuente": previo.get("fuente", "") or "restaurada (admin)",
+            "fecha_ingesta": previo.get("fecha_ingesta", "") or datetime.utcnow().isoformat(),
+        })
+    _limpiar_cache_temario()
+    _registrar_auditoria("temario_restaurar_ficha", f"{oposicion}/{bloque}/{tema}/{chunk_id}", historial_id)
+    return jsonify({"mensaje": "Ficha restaurada"})
 
 
 @bp.route("/admin/api/temario/<oposicion>/<bloque>/publicado", methods=["PATCH"])

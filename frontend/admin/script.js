@@ -779,6 +779,8 @@ async function cargarChunks() {
     </div>`).join("") || '<p class="admin-vacio">Este tema no tiene fichas todavía. Añade la primera abajo.</p>';
   cont.innerHTML = `
     <h3>${escapeHtml(temaSeleccionado.bloque)} · ${escapeHtml(temaSeleccionado.tema)} — fichas</h3>
+    <p><button type="button" class="age-btn age-btn-outline admin-mini" id="admin-ver-historial" title="Ediciones y borrados manuales de este tema, con el texto que había antes">Historial de cambios del tema</button></p>
+    <div id="admin-historial-tema"></div>
     ${chunks}
     <div class="admin-chunk admin-chunk-nuevo">
       <input class="age-input admin-nuevo-titulo" placeholder="Título de la nueva ficha (opcional)">
@@ -812,6 +814,26 @@ async function cargarChunks() {
       if (!(await confirmarAdmin("¿Eliminar esta ficha?", { peligro: true, textoAceptar: "Eliminar" }))) return;
       const r = await api("DELETE", `/admin/api/temario/${oposicionActual()}/${temaSeleccionado.bloque}/${temaSeleccionado.tema}/${id}`);
       if (r) { toast("Ficha eliminada."); cargarChunks(); }
+    });
+  });
+  cont.querySelector("#admin-ver-historial").addEventListener("click", async () => {
+    const caja = cont.querySelector("#admin-historial-tema");
+    const h = await apiGet(`/admin/api/temario/${oposicionActual()}/${temaSeleccionado.bloque}/${temaSeleccionado.tema}/historial`);
+    if (!h) return;
+    const etiqueta = { editar: "Editada", borrar: "Eliminada", restaurar: "Restaurada" };
+    caja.innerHTML = (h.entradas || []).map((e) => `
+      <div class="admin-chunk" data-hist="${escapeHtml(e.id)}">
+        <p><strong>${escapeHtml(etiqueta[e.accion] || e.accion)}</strong> · ${escapeHtml((e.fecha || "").slice(0, 16).replace("T", " "))} · ${escapeHtml(e.por || "")} · ficha ${escapeHtml(e.chunk_id)}</p>
+        <p class="admin-subtexto">Texto que había ANTES:</p>
+        <pre class="admin-texto-largo">${escapeHtml((e.texto || "").slice(0, 1500))}${(e.texto || "").length > 1500 ? "…" : ""}</pre>
+        <button type="button" class="age-btn age-btn-outline admin-mini admin-hist-restaurar">Volver a este texto</button>
+      </div>`).join("") || '<p class="admin-vacio">Todavía no hay ediciones ni borrados manuales en este tema.</p>';
+    caja.querySelectorAll("[data-hist]").forEach((div) => {
+      div.querySelector(".admin-hist-restaurar").addEventListener("click", async () => {
+        if (!(await confirmarAdmin("¿Volver al texto anterior? El texto actual de la ficha se guarda en el historial.", { textoAceptar: "Restaurar" }))) return;
+        const r = await api("POST", `/admin/api/temario/historial/${div.dataset.hist}/restaurar`);
+        if (r) { toast("Ficha restaurada."); cargarChunks(); }
+      });
     });
   });
   cont.querySelector("#admin-add-chunk-claude").addEventListener("click", () => {

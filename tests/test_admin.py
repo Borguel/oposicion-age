@@ -672,6 +672,46 @@ def test_temario_editar_y_borrar_chunk(client, db):
         assert db.leer(("Temario AGE", "bloque_01", "temas", "tema_01", "subbloques", "sub_1")) is None
 
 
+def test_editar_una_ficha_guarda_el_texto_anterior_y_se_puede_restaurar(client, db):
+    _sembrar_tema(db)
+    ruta = ("Temario AGE", "bloque_01", "temas", "tema_01", "subbloques", "sub_1")
+    with _como():
+        client.put("/admin/api/temario/AGE/bloque_01/tema_01/sub_1", json={"texto": "Texto corregido"}, headers=_AUTH)
+        h = client.get("/admin/api/temario/AGE/bloque_01/tema_01/historial", headers=_AUTH).get_json()["entradas"]
+        assert len(h) == 1 and h[0]["accion"] == "editar" and h[0]["texto"] == "Texto del chunk 1."
+        r = client.post(f"/admin/api/temario/historial/{h[0]['id']}/restaurar", headers=_AUTH)
+        assert r.status_code == 200
+        assert db.leer(ruta)["texto"] == "Texto del chunk 1."
+        # La restauración también queda en el historial (se puede deshacer).
+        h2 = client.get("/admin/api/temario/AGE/bloque_01/tema_01/historial", headers=_AUTH).get_json()["entradas"]
+        assert {e["accion"] for e in h2} == {"editar", "restaurar"}
+
+
+def test_guardar_sin_cambios_no_llena_el_historial(client, db):
+    _sembrar_tema(db)
+    with _como():
+        client.put("/admin/api/temario/AGE/bloque_01/tema_01/sub_1", json={"texto": "Texto del chunk 1."}, headers=_AUTH)
+        h = client.get("/admin/api/temario/AGE/bloque_01/tema_01/historial", headers=_AUTH).get_json()["entradas"]
+        assert h == []
+
+
+def test_borrar_una_ficha_se_puede_recuperar(client, db):
+    _sembrar_tema(db)
+    ruta = ("Temario AGE", "bloque_01", "temas", "tema_01", "subbloques", "sub_1")
+    with _como():
+        client.delete("/admin/api/temario/AGE/bloque_01/tema_01/sub_1", headers=_AUTH)
+        assert db.leer(ruta) is None
+        h = client.get("/admin/api/temario/AGE/bloque_01/tema_01/historial", headers=_AUTH).get_json()["entradas"]
+        assert h[0]["accion"] == "borrar"
+        client.post(f"/admin/api/temario/historial/{h[0]['id']}/restaurar", headers=_AUTH)
+        assert db.leer(ruta)["texto"] == "Texto del chunk 1."
+
+
+def test_restaurar_ficha_inexistente_da_404(client, db):
+    with _como():
+        assert client.post("/admin/api/temario/historial/nada/restaurar", headers=_AUTH).status_code == 404
+
+
 def test_temario_publicar_borrador_oculta_de_navegacion(client, db):
     _sembrar_tema(db)
     sembrar_usuario_activo(db, "u1")
