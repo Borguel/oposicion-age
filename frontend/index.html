@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <script>if(location.hostname==="oposicion-age-1.onrender.com"){location.replace("https://www.dominatuopo.com"+location.pathname+location.search+location.hash);}</script>
+  <script src="/assets/arranque.js"></script>
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
@@ -137,7 +137,6 @@
     }
   }
   </script>
-    <script>try{if(localStorage.getItem("age-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
   <style>
     /* CSS crítico: solo lo necesario para pintar la cabecera (hero) sin
        esperar a la descarga de theme.css completo (50KB), que se carga
@@ -285,8 +284,7 @@
     }
     .age-pill-primary { background: var(--age-primary-soft); color: var(--age-pill-primary-ink); }
   </style>
-  <link rel="preload" href="/assets/theme.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="/assets/theme.css" /></noscript>
+  <link rel="stylesheet" href="/assets/theme.css" />
   <style>
     .home-hero {
       background: var(--age-navy);
@@ -1515,27 +1513,6 @@
 
   <script type="module" src="/assets/auth.js"></script>
   <script type="module" src="/assets/home-hero-anim.js"></script>
-  <script type="module">
-    import { icono } from "/assets/icons.js";
-    import { esperarUsuario } from "/assets/auth.js";
-    document.querySelectorAll("[data-icon]").forEach((el) => {
-      el.innerHTML = icono(el.dataset.icon, Number(el.dataset.iconSize || 24));
-    });
-
-    // La demo de 5 preguntas sin registrarse solo tiene sentido para quien
-    // todavía no tiene cuenta -- quien ya ha iniciado sesión tiene los 7
-    // días de prueba con Premium completo (todas las oposiciones incluidas),
-    // así que mostrarle también la demo anónima es ruido, no una alternativa.
-    // Empieza oculta en el HTML (display:none) para que a quien ya tiene
-    // sesión iniciada nunca le llegue a parpadear en pantalla mientras se
-    // resuelve la autenticación; solo se revela una vez confirmado que es
-    // una visita anónima.
-    esperarUsuario().then((usuario) => {
-      if (!usuario) {
-        const demo = document.querySelector(".home-hero-demo-link");
-        if (demo) demo.style.display = "";
-      }
-    });
-  </script>
+  <script type="module" src="/inicio.js"></script>
 </body>
 </html>
