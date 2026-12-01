@@ -1081,11 +1081,22 @@ def _normalizar_para_comparar(texto):
     return re.sub(r"[^a-z0-9/]+", " ", sin_tildes.lower()).strip()
 
 
+_PATRON_NOMBRE_DE_NORMA = re.compile(
+    r"\b(ley|leyes|real decreto|decreto|orden|reglamento|constitucion|resolucion|directiva|tratado|convenio|acuerdo)\b|\d{1,3}/\d{4}"
+)
+
+
+def _parece_nombre_de_norma(titulo_normalizado):
+    return bool(_PATRON_NOMBRE_DE_NORMA.search(titulo_normalizado))
+
+
 def ficha_coincide_con_ley(titulo_ficha, ley_nombre):
     """¿El título de una ficha del temario (que cargar_temario_boe.py rellena
     con el nombre de la norma) corresponde a la ley vigilada? True / False, o
     None si la ficha no tiene título y no se puede juzgar (fichas creadas a
-    mano). Guarda DETERMINISTA contra el cruce entre leyes con el mismo nº de
+    mano) o si el título es un epígrafe ("1. SELECCIÓN DE PERSONAL") y no el
+    nombre de una norma, como en buena parte del temario de AGE. Guarda
+    DETERMINISTA contra el cruce entre leyes con el mismo nº de
     artículo (caso real: el art. 47 de la Ley 1/2005 se casó con el art. 47
     de la Ley 42/2007): coincide si comparten el número de la norma ("2/2015")
     o al menos dos palabras distintivas de su nombre."""
@@ -1098,7 +1109,11 @@ def ficha_coincide_con_ley(titulo_ficha, ley_nombre):
         return True
     palabras_ley = {w for w in ley.split() if len(w) > 3 and w not in _PALABRAS_VACIAS_NORMA and "/" not in w}
     palabras_titulo = {w for w in titulo.split() if len(w) > 3 and "/" not in w}
-    return len(palabras_ley & palabras_titulo) >= 2
+    if len(palabras_ley & palabras_titulo) >= 2:
+        return True
+    # Sin coincidencia: solo se puede AFIRMAR que es otra norma si el título
+    # parece el nombre de una norma; un epígrafe no dice nada.
+    return False if _parece_nombre_de_norma(titulo) else None
 
 
 # Intentos (días) que se reintenta un artículo que la IA no pudo procesar

@@ -49,8 +49,9 @@ def test_el_informe_detecta_vacios_duplicados_derogados_y_fichas_sin_titulo(db):
 
     assert "Temas sin fichas (1)" in informe and "AGE/bloque_01/tema_01" in informe
     assert "Fichas sin título (1)" in informe
-    assert "Texto duplicado en varias fichas (1)" in informe
-    assert "Fichas con artículos «derogados» (1)" in informe
+    assert "Texto duplicado en varias fichas de la misma oposición (1)" in informe
+    assert "1 fichas mencionan artículos «derogados»" in informe  # solo informativo
+    assert "Fichas con artículos «derogados»" not in informe.split("## Solo informativo")[0]
     assert "Fichas muy cortas" in informe and "ficha `d`" in informe
 
 
@@ -141,3 +142,25 @@ def test_el_escritor_rechaza_rutas_peligrosas(tmp_path, ruta):
     with pytest.raises(ValueError):
         escribir_export_temario.escribir({ruta: "x"}, tmp_path)
     assert not list(Path(tmp_path).iterdir())  # no ha tocado nada
+
+
+def test_el_mismo_texto_en_oposiciones_distintas_no_es_un_hallazgo(db):
+    _sembrar_tema(db, "AGE", "bloque_06", "tema_01", [("a", "Ofimática", _TEXTO_LARGO)])
+    _sembrar_tema(db, "AUXILIAR", "bloque_02", "tema_05", [("a", "Ofimática", _TEXTO_LARGO)])
+
+    informe = exportar_temario.generar_export(db)["archivos"]["INFORME.md"]
+
+    assert "Texto duplicado en varias fichas de la misma oposición (0)" in informe
+    assert "1 textos se repiten entre distintas oposiciones" in informe
+
+
+def test_si_los_titulos_son_epigrafes_el_informe_no_acusa_a_la_ley(db):
+    _sembrar_tema(db, "AGE", "bloque_04", "tema_02", [("c1", "1. SELECCIÓN DE PERSONAL", _TEXTO_LARGO)])
+    leyes = {"BOE-A-2015-11719": {"nombre": "Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público",
+                                  "bloque_tema": [("AGE", "bloque_04", "tema_02")]}}
+
+    with patch.object(exportar_temario, "LEYES_VIGILADAS", leyes):
+        informe = exportar_temario.generar_export(db)["archivos"]["INFORME.md"]
+
+    assert "los títulos son epígrafes, no nombres de norma" in informe
+    assert "ninguna ficha parece ser de esta ley" not in informe

@@ -964,3 +964,4 @@ def test_ficha_coincide_con_ley_por_numero_o_por_palabras_distintivas():
     assert f("Ley 42/2007, del Patrimonio Natural y de la Biodiversidad", et) is False
     assert f("Ley 1/2005, derechos de emisión", "Ley 42/2007, del Patrimonio Natural") is False
     assert f("", et) is None and f(None, et) is None                           # sin título: no se puede juzgar
+    assert f("1. SELECCIÓN DE PERSONAL", et) is None                           # epígrafe, no nombre de norma

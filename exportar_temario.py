@@ -107,6 +107,7 @@ def informe_coherencia(temas):
     """Comprobaciones automáticas del temario. Devuelve (markdown, nº_alertas)."""
     alertas = 0
     secciones = []
+    informativos = []
 
     def seccion(titulo, items, vacio="Sin hallazgos."):
         nonlocal alertas
@@ -125,21 +126,32 @@ def informe_coherencia(temas):
             [donde(t, f) + f" — {len(f['texto'].strip())} caracteres" for t in temas for f in t["fichas"]
              if 0 < len(f["texto"].strip()) < _MIN_CARACTERES_FICHA])
 
+    # Mismo texto en fichas de la MISMA oposición (en distintas oposiciones es
+    # normal: comparten leyes y bloques de ofimática).
     por_hash = {}
+    entre_oposiciones = 0
     for t in temas:
         for f in t["fichas"]:
             if len(f["texto"].strip()) >= _MIN_CARACTERES_FICHA:
-                por_hash.setdefault(_hash(f["texto"]), []).append(donde(t, f))
-    seccion("Texto duplicado en varias fichas", [" = ".join(v) for v in por_hash.values() if len(v) > 1])
+                por_hash.setdefault(_hash(f["texto"]), []).append((t["op"], donde(t, f)))
+    duplicados = []
+    for v in por_hash.values():
+        if len(v) < 2:
+            continue
+        if len({op for op, _ in v}) > 1:
+            entre_oposiciones += 1
+        por_op = {}
+        for op, lugar in v:
+            por_op.setdefault(op, []).append(lugar)
+        duplicados += [" = ".join(lugares) for lugares in por_op.values() if len(lugares) > 1]
+    seccion("Texto duplicado en varias fichas de la misma oposición", duplicados)
+    informativos.append(f"{entre_oposiciones} textos se repiten entre distintas oposiciones (normal: comparten leyes y ofimática).")
 
-    derogados = []
-    for t in temas:
-        for f in t["fichas"]:
-            n = len(_PATRON_DEROGADO.findall(f["texto"]))
-            if n:
-                derogados.append(donde(t, f) + f" — {n} mención(es) a «derogado/a»")
-    seccion("Fichas con artículos «derogados»", derogados,
-            "Ninguna ficha menciona artículos derogados.")
+    n_derogados = sum(1 for t in temas for f in t["fichas"] if _PATRON_DEROGADO.search(f["texto"]))
+    informativos.append(
+        f"{n_derogados} fichas mencionan artículos «derogados»: el texto consolidado del BOE conserva el marcador "
+        "(Derogado) de los artículos derogados, así que es normal y no se cuenta como hallazgo."
+    )
 
     # ¿Cada tema contiene de verdad la ley que la vigilancia le asigna? Es la
     # comprobación que habría evitado el cruce Ley 1/2005 <-> Ley 42/2007.
@@ -154,11 +166,17 @@ def informe_coherencia(temas):
                 continue
             titulos = [f["titulo"] for f in t["fichas"]]
             resultados = [ficha_coincide_con_ley(x, cfg["nombre"]) for x in titulos]
+            distintos = list(dict.fromkeys(x for x in titulos if x))[:6]
             if not titulos:
                 mapeo.append(f"{etiqueta}: el tema no tiene fichas")
-            elif not any(r is True for r in resultados):
-                conocidos = [x for x in titulos if x][:6]
-                mapeo.append(f"{etiqueta}: **ninguna ficha parece ser de esta ley**. Fichas del tema: {conocidos or '(sin títulos)'}")
+            elif any(r is True for r in resultados):
+                continue
+            elif all(r is None for r in resultados):
+                # Títulos que son epígrafes, no nombres de norma: no se puede
+                # decidir por el título; se deja como aviso suave para revisar el texto.
+                mapeo.append(f"{etiqueta}: los títulos son epígrafes, no nombres de norma; comprobar el texto. Títulos: {distintos}")
+            else:
+                mapeo.append(f"{etiqueta}: **ninguna ficha parece ser de esta ley**. Normas del tema: {distintos}")
     seccion("Ley vigilada ↔ contenido real del tema", mapeo, "Todas las leyes vigiladas tienen su ficha en el tema asignado.")
 
     total_fichas = sum(len(t["fichas"]) for t in temas)
@@ -166,7 +184,8 @@ def informe_coherencia(temas):
         f"# Informe de coherencia del temario\n\n_Generado: {datetime.utcnow().isoformat(timespec='minutes')} UTC_ · "
         f"{len(temas)} temas · {total_fichas} fichas · **{alertas} hallazgos**\n\n"
     )
-    return cabecera + "\n".join(secciones), alertas
+    info = "## Solo informativo\n\n" + "\n".join(f"- {i}" for i in informativos) + "\n"
+    return cabecera + "\n".join(secciones) + "\n" + info, alertas
 
 
 def _md_pendientes(db):
