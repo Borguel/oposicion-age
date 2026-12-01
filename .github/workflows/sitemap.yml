@@ -1,0 +1,49 @@
+name: Actualizar sitemap
+
+# Mantiene frontend/sitemap.xml al día sin que nadie tenga que acordarse:
+# cuando cambia una página pública (o cada lunes, por si acaso) se regenera
+# con generar_sitemap.py y, si cambia, se sube a main. El push lo hace
+# GITHUB_TOKEN, así que no vuelve a lanzar este mismo workflow.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "frontend/**/*.html"
+      - "frontend/robots.txt"
+      - "generar_sitemap.py"
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sitemap
+  cancel-in-progress: false
+
+jobs:
+  sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0  # lastmod sale de la fecha del último commit de cada página
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Regenerar sitemap
+        run: python generar_sitemap.py
+      - name: Subir si ha cambiado
+        run: |
+          if git diff --quiet -- frontend/sitemap.xml; then
+            echo "Sitemap sin cambios."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add frontend/sitemap.xml
+          git commit -m "Sitemap: actualización automática"
+          git pull --rebase origin main
+          git push origin HEAD:main

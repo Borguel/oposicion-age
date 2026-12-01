@@ -20,6 +20,7 @@ Disallow: /mis-tests/
 Disallow: /estadisticas/
 Disallow: /test-generator/
 Disallow: /test-personalizado/
+Disallow: /test-psicotecnico/
 Disallow: /test-oficial/
 Disallow: /repetir-test/
 Disallow: /preguntas-falladas/
