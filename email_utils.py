@@ -942,7 +942,8 @@ def enviar_email_alerta_cambios_temario_aplicados(destinatario, cambios, resto=N
     `resto`: el resto de artículos modificados que se han revisado y NO se
     han aplicado, para que el dueño no tenga que ir a comprobarlos a mano:
     lista de dicts con ley_nombre, tema, articulo, resultado ("pendiente",
-    "revisar", "sin_coincidencia", "tema_vacio" o "no_procesado")."""
+    "revisar", "no_procesado" -> se listan; "sin_coincidencia", "tema_vacio"
+    -> solo se cuentan)."""
     frontend_url = os.getenv("FRONTEND_URL", "http://localhost:8080")
     cambios = cambios or []
     resto = resto or []
@@ -970,10 +971,8 @@ def enviar_email_alerta_cambios_temario_aplicados(destinatario, cambios, resto=N
 
     secciones_resto = [
         ("pendiente", "Pendientes de tu aprobación (panel → Vigilancia BOE → Cambios de temario)"),
-        ("revisar", "Pendientes, revísalos con cuidado: el encabezado del artículo cambia (puede ser otra ley)"),
-        ("sin_coincidencia", "Cambiaron en la ley pero su texto no está en esos temas: no hay nada que actualizar"),
-        ("tema_vacio", "El tema del temario no tiene texto con el que comparar"),
-        ("no_procesado", "No se pudieron procesar (la IA falló o no superó la verificación): se reintenta en la próxima ejecución"),
+        ("revisar", "Pendientes, revísalos con cuidado: el encabezado del artículo o el título de la ficha no cuadra (puede ser otra ley)"),
+        ("no_procesado", "No se pudieron procesar (la IA falló o no superó la verificación): se reintenta en los próximos días"),
     ]
     bloque_resto = ""
     for clave, titulo in secciones_resto:
@@ -989,6 +988,14 @@ def enviar_email_alerta_cambios_temario_aplicados(destinatario, cambios, resto=N
         bloque_resto += (
             f'<p style="margin:16px 0 4px; font-weight:700;">{escape(titulo)} ({len(items)})</p>'
             f'<ul style="margin:0; padding-left:20px; font-size:13.5px;">{lineas}{mas}</ul>'
+        )
+    # Lo informativo (cambió en la ley pero no está en el temario, o el tema
+    # está vacío) solo se cuenta: no hay nada que hacer y listarlo era ruido.
+    n_info = sum(1 for r in resto if r.get("resultado") in ("sin_coincidencia", "tema_vacio"))
+    if n_info:
+        bloque_resto += (
+            f'<p style="margin:16px 0 4px; color:{_COLOR_INK_SOFT};">Además, {n_info} '
+            f'artículo{"s" if n_info != 1 else ""} cambiaron en la ley pero no están en el temario: no hay nada que hacer.</p>'
         )
 
     if cambios:

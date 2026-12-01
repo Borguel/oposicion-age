@@ -20,7 +20,7 @@ def _como_admin():
 
 
 def _sembrar(db, estado="pendiente", **extra):
-    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
     db.sembrar(("cambios_temario_propuestos", "p1"), {
         "oposicion": "GACE", "bloque_id": "bloque_05", "tema_id": "tema_07", "subbloque_id": "c1",
         "ley_nombre": "Estatuto de los Trabajadores", "boe_id": "BOE-A-2015-11430",
@@ -59,7 +59,7 @@ def test_aprobar_automaticamente_marca_la_propuesta_como_automatica(db):
 
 def test_aprobar_si_el_texto_ya_no_coincide_no_toca_nada(db):
     _sembrar(db)
-    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": "Texto editado a mano."})
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": "Texto editado a mano."})
 
     r = _revisar(db, "aprobado")
 
@@ -126,7 +126,7 @@ def test_revertir_dos_veces_no_vuelve_a_tocar_el_texto(db):
 def test_revertir_si_el_fragmento_se_edito_despues_pide_revision_manual(db):
     _sembrar(db)
     _revisar(db, "aprobado")
-    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": "Reescrito entero a mano."})
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": "Reescrito entero a mano."})
 
     r = _revisar(db, "revertido")
 
@@ -204,7 +204,7 @@ def _propuestas(db):
 
 
 def test_ley_con_auto_aplicar_aplica_el_cambio_y_avisa_por_correo(db):
-    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
 
     creadas, mock_email, mock_cache = _ejecutar_vigilancia(db, _ley(auto_aplicar=True))
 
@@ -222,7 +222,7 @@ def test_ley_con_auto_aplicar_aplica_el_cambio_y_avisa_por_correo(db):
 
 
 def test_ley_sin_auto_aplicar_deja_la_propuesta_pendiente_y_la_lista_en_el_resumen(db):
-    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
 
     creadas, mock_email, _ = _ejecutar_vigilancia(db, _ley(auto_aplicar=False))
 
@@ -238,7 +238,7 @@ def test_ley_sin_auto_aplicar_deja_la_propuesta_pendiente_y_la_lista_en_el_resum
 def test_si_el_texto_no_se_puede_aplicar_sola_la_propuesta_queda_pendiente(db):
     # La propuesta (generada sobre el fragmento) ya no cuadra con el
     # texto guardado en el momento de aplicarla: nunca se fuerza.
-    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
     with patch("cambios_temario.revisar_propuesta", return_value={"error": "no coincide", "status": 409}):
         creadas, mock_email, _ = _ejecutar_vigilancia(db, _ley(auto_aplicar=True))
 
@@ -277,17 +277,85 @@ def test_una_propuesta_que_cambia_el_encabezado_del_articulo_no_se_aplica_sola(d
     assert cambios == [] and [r["resultado"] for r in resto] == ["revisar"]
 
 
-def test_un_articulo_que_cambia_en_la_ley_pero_no_esta_en_el_temario_se_resume_como_sin_coincidencia(db):
-    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+def test_un_articulo_que_cambia_en_la_ley_pero_no_esta_en_el_temario_no_genera_correo(db):
+    # Es solo informativo (va contado en el informe semanal): no justifica un correo.
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
     creadas, mock_email, _ = _ejecutar_vigilancia(db, _ley(auto_aplicar=True), propuesta=None)
 
     assert creadas == 0
+    mock_email.assert_not_called()
+
+
+def test_una_ficha_cuyo_titulo_no_es_de_la_ley_nunca_se_aplica_sola(db):
+    # Caso real: el art. 47 de la Ley 1/2005 casado con el art. 47 (Red Natura
+    # 2000) de la Ley 42/2007 del temario: aunque el encabezado coincida, el
+    # título de la ficha delata que es otra norma.
+    db.sembrar(_CHUNK, {"titulo": "Ley 42/2007, del Patrimonio Natural y de la Biodiversidad", "texto": _TEXTO_ANTES})
+    creadas, mock_email, _ = _ejecutar_vigilancia(db, _ley(auto_aplicar=True))
+
+    assert creadas == 1
+    assert db.leer(_CHUNK)["texto"] == _TEXTO_ANTES  # no se tocó
+    (p,) = _propuestas(db)
+    assert p["estado"] == "pendiente" and p["requiere_revision"] is True
+    assert "otra norma" in p["motivo_revision"]
     _, cambios, resto = mock_email.call_args.args
-    assert cambios == [] and [r["resultado"] for r in resto] == ["sin_coincidencia"]
+    assert cambios == [] and [r["resultado"] for r in resto] == ["revisar"]
+
+
+def test_un_articulo_no_procesado_se_reintenta_al_dia_siguiente_y_no_se_da_la_ley_por_vista(db):
+    from tests.test_vigilancia_boe import _get_con_bloques
+
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
+    versiones = {"a14": ("2026-11-19", "Artículo 14 nuevo."), "a15": ("2026-11-20", "Artículo 15 nuevo.")}
+    llamadas = []
+
+    def _generar(texto, subbloques, nombre=None, descartes=None):
+        if texto.startswith("Artículo 14") and descartes is not None:
+            descartes.append("no_procesado")  # la IA falló con el 14
+            return None
+        return _PROPUESTA
+
+    ley = _ley(auto_aplicar=False)
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {"BOE-A-2015-11430": ley}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques("2026-11-20", versiones, llamadas)), \
+         patch("generador_diff_temario.generar_propuesta_cambio", side_effect=_generar), \
+         patch("vigilancia_boe.enviar_email_alerta_cambios_temario_aplicados"):
+        vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+        estado = db.leer(("config", "vigilancia_boe"))
+        # Día 1: el 14 falló -> la ley NO se marca como vista y se anota el reintento.
+        assert "BOE-A-2015-11430" not in (estado.get("leyes_fecha_vista") or {})
+        assert estado["reintentos_no_procesado"]["BOE-A-2015-11430"] == {"n": 1, "bloques": ["a14"]}
+
+        llamadas.clear()
+        vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+        # Día 2: solo se vuelve a pedir el artículo pendiente, no el 15.
+        assert llamadas == ["a14"]
+
+
+def test_tras_3_intentos_se_da_por_perdido_y_se_marca_la_ley_como_vista(db):
+    from tests.test_vigilancia_boe import _get_con_bloques
+
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
+    db.sembrar(("config", "vigilancia_boe"),
+               {"reintentos_no_procesado": {"BOE-A-2015-11430": {"n": 2, "bloques": ["a14"]}}})
+
+    def _generar(texto, subbloques, nombre=None, descartes=None):
+        descartes.append("no_procesado")
+        return None
+
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {"BOE-A-2015-11430": _ley(auto_aplicar=False)}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques("2026-11-19", {"a14": ("2026-11-19", "Art 14")}, [])), \
+         patch("generador_diff_temario.generar_propuesta_cambio", side_effect=_generar), \
+         patch("vigilancia_boe.enviar_email_alerta_cambios_temario_aplicados"):
+        vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+
+    estado = db.leer(("config", "vigilancia_boe"))
+    assert estado["leyes_fecha_vista"]["BOE-A-2015-11430"] == "2026-11-19"
+    assert "BOE-A-2015-11430" not in estado["reintentos_no_procesado"]
 
 
 def test_la_propuesta_guarda_el_contexto_para_preguntar_a_claude_y_el_listado_lo_devuelve(db, client):
-    db.sembrar(_CHUNK, {"titulo": "Personal laboral", "texto": _TEXTO_ANTES})
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
     _ejecutar_vigilancia(db, _ley(auto_aplicar=False))
 
     with _como_admin():
@@ -295,5 +363,5 @@ def test_la_propuesta_guarda_el_contexto_para_preguntar_a_claude_y_el_listado_lo
 
     (c,) = d["cambios"]
     assert c["articulo"] == "Artículo 14 nuevo."
-    assert c["subbloque_titulo"] == "Personal laboral"
+    assert c["subbloque_titulo"] == "Estatuto de los Trabajadores"
     assert c["texto_vigente_boe"] == "Artículo 14 nuevo."

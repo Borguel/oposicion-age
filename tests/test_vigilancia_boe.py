@@ -283,7 +283,7 @@ def _ley_nueva_con_bloques(db, boe_id="BOE-A-2015-11430"):
     }
     db.sembrar(
         (coleccion_temario("GACE"), "bloque_05", "temas", "tema_07", "subbloques", "c1"),
-        {"titulo": "Personal laboral", "texto": "El periodo de prueba no podrá exceder de seis meses."},
+        {"titulo": "Estatuto de los Trabajadores", "texto": "El periodo de prueba no podrá exceder de seis meses."},
     )
     return boe_id, ley
 
@@ -954,3 +954,13 @@ def test_el_sumario_de_hoy_con_404_sigue_siendo_fallo_para_reintentar():
     hoy = vigilancia_boe.datetime.utcnow().strftime("%Y%m%d")
     with patch("vigilancia_boe.requests.get", return_value=_respuesta_http_error(404)):
         assert vigilancia_boe.obtener_sumario_dia(hoy) is None
+
+
+def test_ficha_coincide_con_ley_por_numero_o_por_palabras_distintivas():
+    f = vigilancia_boe.ficha_coincide_con_ley
+    et = "Real Decreto Legislativo 2/2015, texto refundido de la Ley del Estatuto de los Trabajadores"
+    assert f("RDL 2/2015 Estatuto de los Trabajadores", et) is True            # mismo número
+    assert f("Estatuto de los Trabajadores (texto consolidado)", et) is True   # palabras distintivas
+    assert f("Ley 42/2007, del Patrimonio Natural y de la Biodiversidad", et) is False
+    assert f("Ley 1/2005, derechos de emisión", "Ley 42/2007, del Patrimonio Natural") is False
+    assert f("", et) is None and f(None, et) is None                           # sin título: no se puede juzgar

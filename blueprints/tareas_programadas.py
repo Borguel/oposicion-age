@@ -33,6 +33,7 @@ from vigilancia_boe import (
     verificar_bloque_temas_referenciados,
 )
 from blueprints.pagos import reconciliar_suscripciones_con_stripe
+from exportar_temario import generar_export
 
 logger = logging.getLogger(__name__)
 bp = Blueprint("tareas_programadas", __name__)
@@ -499,3 +500,18 @@ def reconciliar_stripe():
              "Significa que algún aviso (webhook) de Stripe no llegó o falló. Ya está corregido; si se repite, hay que revisar el webhook."],
         )
     return jsonify({"revisadas": revisadas, "corregidas": corregidas})
+
+
+@bp.route("/tareas/exportar-temario", methods=["POST"])
+def exportar_temario():
+    """Copia legible del temario + informe de coherencia + pendientes de
+    revisión (ver exportar_temario.py). El workflow exportar-temario.yml la
+    guarda cada día en la rama `temario-export` del repositorio: historial,
+    copia de seguridad del temario y vía para que Claude lo revise. Solo
+    lectura sobre Firestore."""
+    if not _clave_cron_valida():
+        return jsonify({"error": "No autorizado"}), 401
+    resultado = generar_export(db)
+    respuesta = jsonify(resultado)
+    respuesta.headers["Cache-Control"] = "no-store"
+    return respuesta

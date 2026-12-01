@@ -1068,6 +1068,44 @@ def _aplicar_propuesta_automaticamente(db, propuesta_id):
     return True
 
 
+_PALABRAS_VACIAS_NORMA = {
+    "ley", "leyes", "real", "decreto", "decretos", "legislativo", "texto", "refundido", "por", "que", "regula",
+    "regimen", "organica", "orden", "sobre", "para", "del", "las", "los", "con", "una", "este", "esta", "disposicion",
+    "disposiciones", "reglamento", "aprueba", "aprueban", "medidas", "urgentes", "general", "estado", "ministerio",
+}
+
+
+def _normalizar_para_comparar(texto):
+    import unicodedata
+    sin_tildes = "".join(c for c in unicodedata.normalize("NFD", texto or "") if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9/]+", " ", sin_tildes.lower()).strip()
+
+
+def ficha_coincide_con_ley(titulo_ficha, ley_nombre):
+    """¿El título de una ficha del temario (que cargar_temario_boe.py rellena
+    con el nombre de la norma) corresponde a la ley vigilada? True / False, o
+    None si la ficha no tiene título y no se puede juzgar (fichas creadas a
+    mano). Guarda DETERMINISTA contra el cruce entre leyes con el mismo nº de
+    artículo (caso real: el art. 47 de la Ley 1/2005 se casó con el art. 47
+    de la Ley 42/2007): coincide si comparten el número de la norma ("2/2015")
+    o al menos dos palabras distintivas de su nombre."""
+    titulo = _normalizar_para_comparar(titulo_ficha)
+    if not titulo:
+        return None
+    ley = _normalizar_para_comparar(ley_nombre)
+    numeros_ley = set(re.findall(r"\d{1,3}/\d{4}", ley))
+    if numeros_ley and numeros_ley & set(re.findall(r"\d{1,3}/\d{4}", titulo)):
+        return True
+    palabras_ley = {w for w in ley.split() if len(w) > 3 and w not in _PALABRAS_VACIAS_NORMA and "/" not in w}
+    palabras_titulo = {w for w in titulo.split() if len(w) > 3 and "/" not in w}
+    return len(palabras_ley & palabras_titulo) >= 2
+
+
+# Intentos (días) que se reintenta un artículo que la IA no pudo procesar
+# antes de darlo por perdido y avisar.
+_MAX_REINTENTOS_NO_PROCESADO = 3
+
+
 def detectar_cambios_leyes_vigiladas(db):
     """Por cada ley en LEYES_VIGILADAS, comprueba si el BOE la ha
     modificado desde la última vez; si es así, por cada artículo cambiado
@@ -1082,6 +1120,7 @@ def detectar_cambios_leyes_vigiladas(db):
     estado = ref_estado.get().to_dict() or {}
     fechas_vistas = estado.get("leyes_fecha_vista") or {}
     primeras_pasadas_hechas = list(estado.get("primera_pasada_hecha") or [])
+    reintentos = {k: dict(v) for k, v in (estado.get("reintentos_no_procesado") or {}).items()}
 
     propuestas_creadas = 0
     aplicadas_automaticamente = []
@@ -1121,10 +1160,17 @@ def detectar_cambios_leyes_vigiladas(db):
         bloques_indice = obtener_indice_texto_ley(boe_id)
         fallos_seguidos = 0
         lectura_fallida = not bloques_indice
+        # Si el día anterior algún artículo de esta ley no se pudo procesar
+        # (la IA falló o no superó la verificación), solo se reintentan ESOS
+        # artículos: los demás ya se trataron (y puede que ya se aplicaran).
+        solo_bloques = set((reintentos.get(boe_id) or {}).get("bloques") or [])
+        bloques_no_procesados = set()
         for bloque in bloques_indice:
             id_bloque = _buscar_clave(bloque, "id")
             if not id_bloque or not _PATRON_ID_BLOQUE_ARTICULO.match(id_bloque):
                 continue  # disposición u otro bloque que no es un artículo -- ver nota arriba
+            if solo_bloques and id_bloque not in solo_bloques:
+                continue
             versiones = obtener_bloque_texto_ley(boe_id, id_bloque)
             if versiones is None:
                 # La consulta falló. Si fallan varias seguidas, la API no
@@ -1175,7 +1221,11 @@ def detectar_cambios_leyes_vigiladas(db):
                 descartes = []
                 propuesta = generar_propuesta_cambio(texto_nuevo, subbloques, config_ley["nombre"], descartes)
                 if not propuesta:
-                    _anotar("no_procesado" if "no_procesado" in descartes else "sin_coincidencia")
+                    if "no_procesado" in descartes:
+                        bloques_no_procesados.add(id_bloque)
+                        _anotar("no_procesado")
+                    else:
+                        _anotar("sin_coincidencia")
                     continue
                 if _existe_propuesta_pendiente_reciente(db, boe_id, propuesta["chunk_id_afectado"]):
                     _anotar("ya_pendiente")
@@ -1202,6 +1252,12 @@ def detectar_cambios_leyes_vigiladas(db):
                     "texto_vigente_boe": texto_nuevo[:_MAX_CHARS_TEXTO_VIGENTE_GUARDADO],
                 }
                 requiere_revision = bool(propuesta.get("requiere_revision"))
+                # Guarda determinista anti-cruces entre leyes: si el título
+                # de la ficha no corresponde a la ley vigilada (mismo nº de
+                # artículo en otra norma), nunca se aplica sola.
+                if ficha_coincide_con_ley(datos_propuesta["subbloque_titulo"], config_ley["nombre"]) is False:
+                    requiere_revision = True
+                    datos_propuesta["motivo_revision"] = "El título de la ficha no parece de esta ley (posible cruce con otra norma)"
                 if requiere_revision:
                     datos_propuesta["requiere_revision"] = True
                 ref_propuesta.set(datos_propuesta)
@@ -1217,6 +1273,18 @@ def detectar_cambios_leyes_vigiladas(db):
         if lectura_fallida:
             _registrar_problema(f"No se pudieron leer los artículos de {boe_id}")
             continue  # sin marcar como vista: se reintenta en la próxima ejecución
+        if bloques_no_procesados:
+            intento = int((reintentos.get(boe_id) or {}).get("n", 0)) + 1
+            if intento < _MAX_REINTENTOS_NO_PROCESADO:
+                # No se da la ley por vista: mañana se reintentan solo estos
+                # artículos (antes el correo decía "se reintenta" pero la ley
+                # se marcaba como vista y no volvía a mirarse nunca).
+                reintentos[boe_id] = {"n": intento, "bloques": sorted(bloques_no_procesados)}
+                continue
+            logger.warning("Vigilancia BOE: %s sigue sin procesarse tras %s intentos (%s), se da por perdido",
+                           boe_id, intento, sorted(bloques_no_procesados))
+            _registrar_problema(f"{boe_id}: {len(bloques_no_procesados)} artículos no se pudieron procesar tras {intento} intentos")
+        reintentos.pop(boe_id, None)
         fechas_vistas_actualizadas[boe_id] = fecha_actual
         if repetir_primera_pasada:
             primeras_pasadas_hechas.append(boe_id)
@@ -1225,8 +1293,15 @@ def detectar_cambios_leyes_vigiladas(db):
         ref_estado.set({"leyes_fecha_vista": fechas_vistas_actualizadas}, merge=True)
     if primeras_pasadas_hechas != list(estado.get("primera_pasada_hecha") or []):
         ref_estado.set({"primera_pasada_hecha": primeras_pasadas_hechas}, merge=True)
+    if reintentos != (estado.get("reintentos_no_procesado") or {}):
+        ref_estado.set({"reintentos_no_procesado": reintentos}, merge=True)
     resto = [r for r in resumen_revision if r["resultado"] not in ("aplicado", "ya_pendiente")]
-    if aplicadas_automaticamente or resto:
+    # Solo se escribe al dueño si hay algo ACCIONABLE (aplicado solo, pendiente
+    # de su revisión, a revisar con cuidado o que no se pudo procesar): los
+    # artículos que cambiaron en la ley pero no están en el temario son solo
+    # informativos (van contados en el informe semanal) y no justifican un correo.
+    accionable = [r for r in resto if r["resultado"] in ("pendiente", "revisar", "no_procesado")]
+    if aplicadas_automaticamente or accionable:
         destinatario = os.getenv("ADMIN_ALERT_EMAIL") or os.getenv("BREVO_FROM_EMAIL", "dominatuopo@gmail.com")
         enviar_email_alerta_cambios_temario_aplicados(destinatario, aplicadas_automaticamente, resto)
     logger.info(
