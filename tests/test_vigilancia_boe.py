@@ -248,6 +248,131 @@ def test_detectar_cambios_leyes_vigiladas_no_hace_nada_si_la_ley_no_cambio(db):
     assert all("metadatos" in c.args[0] for c in mock_get.call_args_list)
 
 
+def test_leyes_laborales_y_de_emisiones_estan_vigiladas_con_vigilar_desde():
+    # RD-ley 39/2026 (Estatuto de los Trabajadores, Ley 3/2023) y 41/2026
+    # (Ley 1/2005): ninguna estaba en LEYES_VIGILADAS, así que la web no
+    # habría avisado sola. "vigilar_desde" evita que la primera ejecución
+    # recorra todos los artículos de cada ley.
+    nuevas = {
+        "BOE-A-2015-11430": {("AGE", "bloque_04", "tema_08"), ("GACE", "bloque_05", "tema_07"), ("GACE", "bloque_05", "tema_08")},
+        "BOE-A-2023-5366": {("GACE", "bloque_03", "tema_05")},
+        "BOE-A-2005-3941": {("GACE", "bloque_03", "tema_03")},
+    }
+    for boe_id, temas in nuevas.items():
+        config = vigilancia_boe.LEYES_VIGILADAS[boe_id]
+        assert set(config["bloque_tema"]) == temas
+        assert config["vigilar_desde"] == "2026-11-01"
+
+
+def _ley_nueva_con_bloques(db, boe_id="BOE-A-2015-11430"):
+    ley = {
+        "nombre": "Estatuto de los Trabajadores (prueba)",
+        "vigilar_desde": "2026-11-01",
+        "bloque_tema": [("GACE", "bloque_05", "tema_07")],
+    }
+    db.sembrar(
+        (coleccion_temario("GACE"), "bloque_05", "temas", "tema_07", "subbloques", "c1"),
+        {"titulo": "Personal laboral", "texto": "El periodo de prueba no podrá exceder de seis meses."},
+    )
+    return boe_id, ley
+
+
+def _get_con_bloques(fecha_ley, versiones_por_bloque, llamadas):
+    def _get(url, headers=None, timeout=None):
+        if "metadatos" in url:
+            return _fake_response(_metadatos(fecha_ley))
+        if "texto/indice" in url:
+            return _fake_response(_indice(list(versiones_por_bloque)))
+        if "texto/bloque" in url:
+            id_bloque = url.rsplit("/", 1)[1]
+            llamadas.append(id_bloque)
+            fecha_version, texto = versiones_por_bloque[id_bloque]
+            return _fake_response(_bloque(fecha_version, texto))
+        raise AssertionError(f"URL inesperada: {url}")
+    return _get
+
+
+_PROPUESTA_PRUEBA = {
+    "chunk_id_afectado": "c1", "resumen": "Cambia el periodo de prueba.",
+    "texto_eliminar": "seis meses", "texto_anadir": "un mes",
+}
+
+
+def test_ley_nueva_con_vigilar_desde_solo_propone_los_articulos_cambiados_desde_esa_fecha(db):
+    boe_id, ley = _ley_nueva_con_bloques(db)
+    llamadas = []
+    versiones = {"a14": ("2026-11-19", "Artículo 14 nuevo."), "a15": ("2015-10-24", "Artículo 15 antiguo.")}
+
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {boe_id: ley}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques("2026-11-19", versiones, llamadas)), \
+         patch("generador_diff_temario.generar_propuesta_cambio", return_value=_PROPUESTA_PRUEBA) as mock_generar:
+        creadas = vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+
+    assert creadas == 1
+    assert mock_generar.call_count == 1  # solo se llamó a la IA por el artículo cambiado
+    assert mock_generar.call_args.args[0] == "Artículo 14 nuevo."
+    assert db.leer(("config", "vigilancia_boe"))["leyes_fecha_vista"][boe_id] == "2026-11-19"
+
+
+def test_ley_nueva_con_vigilar_desde_no_hace_nada_si_no_se_ha_tocado_desde_esa_fecha(db):
+    boe_id, ley = _ley_nueva_con_bloques(db)
+    llamadas = []
+
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {boe_id: ley}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques("2026-05-02", {"a1": ("2026-05-02", "x")}, llamadas)), \
+         patch("generador_diff_temario.generar_propuesta_cambio") as mock_generar:
+        creadas = vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+
+    assert creadas == 0
+    assert llamadas == []  # ni siquiera se pidió el texto de ningún bloque
+    mock_generar.assert_not_called()
+    # Queda anotada como vista: en el futuro solo cuenta lo que cambie después.
+    assert db.leer(("config", "vigilancia_boe"))["leyes_fecha_vista"][boe_id] == "2026-05-02"
+
+
+def test_vigilar_desde_acepta_fechas_del_boe_sin_guiones(db):
+    # El formato de fecha de la API del BOE no está verificado: se compara
+    # solo por dígitos, así que "20261119" funciona igual que "2026-11-19".
+    boe_id, ley = _ley_nueva_con_bloques(db)
+    llamadas = []
+    versiones = {"a14": ("20261119", "Artículo 14 nuevo."), "a15": ("20151024", "Artículo 15 antiguo.")}
+
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {boe_id: ley}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques("20261119T101500Z", versiones, llamadas)), \
+         patch("generador_diff_temario.generar_propuesta_cambio", return_value=_PROPUESTA_PRUEBA) as mock_generar:
+        creadas = vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+
+    assert creadas == 1
+    assert mock_generar.call_args.args[0] == "Artículo 14 nuevo."
+
+
+def test_con_fecha_vista_guardada_manda_esa_y_no_vigilar_desde(db):
+    boe_id, ley = _ley_nueva_con_bloques(db)
+    db.sembrar(("config", "vigilancia_boe"), {"leyes_fecha_vista": {boe_id: "2026-11-25"}})
+    llamadas = []
+    versiones = {"a14": ("2026-11-19", "Artículo 14."), "a21": ("2026-11-30", "Artículo 21 bis.")}
+
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {boe_id: ley}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques("2026-11-30", versiones, llamadas)), \
+         patch("generador_diff_temario.generar_propuesta_cambio", return_value=_PROPUESTA_PRUEBA) as mock_generar:
+        creadas = vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+
+    # El artículo 14 (19-nov) es posterior a vigilar_desde (1-nov) pero ya
+    # estaba visto (25-nov): solo cuenta el 21 bis (30-nov).
+    assert creadas == 1
+    assert mock_generar.call_args.args[0] == "Artículo 21 bis."
+
+
+def test_el_prefiltro_del_sumario_deja_pasar_el_estatuto_de_los_trabajadores_y_los_derechos_de_emision(db):
+    titulos = [
+        "Real Decreto-ley 39/2026, de 17 de noviembre, por el que se modifica el texto refundido de la Ley del Estatuto de los Trabajadores",
+        "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, que regula el régimen del comercio de derechos de emisión de gases de efecto invernadero",
+        "Real Decreto 902/2020, de igualdad retributiva entre mujeres y hombres",
+    ]
+    for titulo in titulos:
+        assert any(p in titulo.lower() for p in vigilancia_boe._PALABRAS_POSIBLE_RELEVANCIA_TEMARIO), titulo
+
+
 def test_bloque_con_texto_solo_espacios_se_descarta(db):
     # or "" en _buscar_clave(...) solo protege contra ausencia/None -- un
     # texto que sea solo espacios/saltos de línea pasaría el filtro

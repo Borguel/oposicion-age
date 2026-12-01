@@ -253,6 +253,42 @@ LEYES_VIGILADAS = {
             ("GACE", "bloque_06", "tema_04"),
         ],
     },
+    # Añadidas el 01/12/2026 tras los RD-ley 39/2026 (Estatuto de los
+    # Trabajadores, Ley 3/2023 de Empleo, igualdad retributiva) y 41/2026
+    # (Ley 1/2005, derechos de emisión), que ninguna entrada de arriba
+    # cubría. "vigilar_desde": primera ejecución solo sobre lo cambiado
+    # desde esa fecha (ver detectar_cambios_leyes_vigiladas), no sobre
+    # todos los artículos de la ley.
+    # El Estatuto de los Trabajadores (§ 60, inclusión parcial) y la Ley
+    # 3/2023 (§ 24) figuran en el código oficial BOE-443 de GACE con esas
+    # mismas referencias BOE-A. La Ley 1/2005 NO está en ese código (no es
+    # parte del listado de normas del ingreso): su referencia viene de su
+    # enlace ELI oficial (boe.es/eli/es/l/2005/03/09/1), no de ese PDF. El
+    # mapeo a temas es el de la numeración del temario de GACE/AGE
+    # (cargar_temario_boe.py, vigilancia más arriba): si algún tema no
+    # existe o está vacío, verificar_bloque_temas_referenciados lo avisa.
+    "BOE-A-2015-11430": {
+        "nombre": "Real Decreto Legislativo 2/2015, texto refundido de la Ley del Estatuto de los Trabajadores",
+        "vigilar_desde": "2026-11-01",
+        "bloque_tema": [
+            ("AGE", "bloque_04", "tema_08"),
+            ("GACE", "bloque_05", "tema_07"), ("GACE", "bloque_05", "tema_08"),
+        ],
+    },
+    "BOE-A-2023-5366": {
+        "nombre": "Ley 3/2023, de Empleo",
+        "vigilar_desde": "2026-11-01",
+        "bloque_tema": [
+            ("GACE", "bloque_03", "tema_05"),
+        ],
+    },
+    "BOE-A-2005-3941": {
+        "nombre": "Ley 1/2005, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero",
+        "vigilar_desde": "2026-11-01",
+        "bloque_tema": [
+            ("GACE", "bloque_03", "tema_03"),
+        ],
+    },
 }
 
 # Nombres oficiales de los 3 cuerpos (ya usados en oposiciones.py), para
@@ -313,6 +349,12 @@ _PALABRAS_POSIBLE_RELEVANCIA_TEMARIO = (
     "administración general del estado", "administración pública", "administraciones públicas",
     "sector público", "estatuto básico", "autoridad independiente", "organismo autónomo",
     "personal al servicio",
+    # Añadidas tras los RD-ley 39 y 41/2026 (nov. 2026): reforman el Estatuto
+    # de los Trabajadores / la Ley 3/2023 de Empleo / la Ley 1/2005 de
+    # derechos de emisión, que están en el temario de GACE y AGE (personal
+    # laboral, políticas de empleo, política ambiental) sin nombrar ningún
+    # cuerpo en su título.
+    "estatuto de los trabajadores", "igualdad retributiva", "derechos de emisión",
 )
 
 # Cuántos días hacia atrás se revisa como máximo si el ciclo diario se ha
@@ -917,6 +959,14 @@ def _existe_propuesta_pendiente_reciente(db, boe_id, subbloque_id):
         return False
 
 
+def _fecha_aaaammdd(fecha):
+    """Solo los dígitos (YYYYMMDD) de una fecha del BOE, para compararla con
+    "vigilar_desde" sin depender de si la API la devuelve como "20261119",
+    "2026-11-19" o con hora (el formato exacto no está verificado byte a
+    byte, ver la nota al principio del módulo)."""
+    return re.sub(r"\D", "", str(fecha or ""))[:8]
+
+
 def detectar_cambios_leyes_vigiladas(db):
     """Por cada ley en LEYES_VIGILADAS, comprueba si el BOE la ha
     modificado desde la última vez; si es así, por cada artículo cambiado
@@ -942,6 +992,16 @@ def detectar_cambios_leyes_vigiladas(db):
         fecha_vista = fechas_vistas.get(boe_id)
         if fecha_vista and fecha_actual <= fecha_vista:
             continue  # sin cambios desde la última vez
+        # "vigilar_desde" (opcional): para una ley recién añadida a
+        # LEYES_VIGILADAS que aún no tiene fecha vista guardada, solo se
+        # miran los cambios posteriores a esa fecha. Sin esto, la primera
+        # ejecución recorría TODOS sus artículos x temas con una llamada a
+        # la IA cada uno, para generar propuestas de cosas que no han
+        # cambiado ahora.
+        vigilar_desde = "" if fecha_vista else _fecha_aaaammdd(config_ley.get("vigilar_desde"))
+        if vigilar_desde and _fecha_aaaammdd(fecha_actual) <= vigilar_desde:
+            fechas_vistas_actualizadas[boe_id] = fecha_actual
+            continue  # la ley no se ha tocado desde esa fecha
 
         bloques_indice = obtener_indice_texto_ley(boe_id)
         for bloque in bloques_indice:
@@ -955,6 +1015,8 @@ def detectar_cambios_leyes_vigiladas(db):
             fecha_version = _buscar_clave(ultima_version, "fecha_publicacion") or ""
             if fecha_vista and fecha_version <= fecha_vista:
                 continue  # este bloque en concreto no cambió, aunque la ley sí
+            if vigilar_desde and _fecha_aaaammdd(fecha_version) <= vigilar_desde:
+                continue  # idem, respecto a "vigilar_desde"
             texto_nuevo = (_buscar_clave(ultima_version, "texto") or "").strip()
             if not texto_nuevo:
                 # or "" solo protege contra ausencia/None -- un texto que
