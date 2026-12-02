@@ -347,12 +347,14 @@ def notificar_usuarios_aviso_oficial(db, aviso):
     tipo_legible = etiqueta_tipo_aviso(aviso)
 
     enviados = 0
+    ya_avisados = set()
     try:
         for doc in db.collection("usuarios").stream():
             datos = doc.to_dict() or {}
             email = datos.get("email")
             if not email:
                 continue
+            ya_avisados.add(email.strip().lower())
             le_afecta = any(
                 op in (datos.get("suscripciones") or {}) or op in (datos.get("estadisticas") or {})
                 for op in oposiciones
@@ -366,4 +368,28 @@ def notificar_usuarios_aviso_oficial(db, aviso):
             enviados += 1
     except Exception:
         logger.warning("Fallo inesperado notificando el aviso oficial de %s", oposiciones, exc_info=True)
+    return enviados + _notificar_suscriptores_de_avisos(db, aviso, oposiciones, nombre_oposicion, tipo_legible, url_inap, ya_avisados)
+
+
+def _notificar_suscriptores_de_avisos(db, aviso, oposiciones, nombre_oposicion, tipo_legible, url_inap, ya_avisados):
+    """Avisa a quien lo pidió sin tener cuenta (suscriptores_avisos.py, con
+    consentimiento confirmado), una sola vez por correo y sin repetir a quien
+    ya es usuario. Cada correo lleva enlace de baja y cabeceras List-Unsubscribe.
+    Nunca lanza excepción."""
+    from suscriptores_avisos import cabeceras_baja_un_clic, enlace_baja, suscriptores_confirmados
+
+    enviados = 0
+    try:
+        for sid, email in suscriptores_confirmados(db, oposiciones):
+            if email.strip().lower() in ya_avisados:
+                continue
+            enviar_email_aviso_oficial(
+                email, aviso.get("titulo", ""), tipo_legible, aviso.get("url_boe", ""), url_inap, nombre_oposicion,
+                enlace_baja=enlace_baja(sid), cabeceras=cabeceras_baja_un_clic(sid),
+            )
+            enviados += 1
+    except Exception:
+        # Sin AVISOS_HMAC_SECRET (SecretoNoConfigurado) o con cualquier otro
+        # fallo: nunca se envía un aviso sin su enlace de baja firmado.
+        logger.warning("Fallo notificando a los suscriptores de avisos de %s", oposiciones, exc_info=True)
     return enviados

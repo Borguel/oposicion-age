@@ -112,6 +112,15 @@ def construir_informe(db):
     if corregidas:
         accionables.append(f"La reconciliación con Stripe corrigió {corregidas} suscripción(es) esta semana: algún webhook falló o se perdió.")
 
+    # --- Suscriptores de avisos de convocatoria
+    try:
+        from suscriptores_avisos import resumen as resumen_avisos
+
+        confirmados, nuevos_avisos = resumen_avisos(db)
+        datos.append(f"Suscriptores de avisos de convocatoria: {confirmados} confirmados (+{nuevos_avisos} esta semana).")
+    except Exception:
+        logger.warning("No se pudo contar los suscriptores de avisos", exc_info=True)
+
     # --- Usuarios nuevos
     try:
         nuevos = sum(1 for _ in db.collection("usuarios").where("fecha_creacion", ">=", hace_7d).stream())

@@ -1,0 +1,47 @@
+/* «Avísame de la próxima convocatoria» (assets/avisame.js). */
+.avisame {
+  margin: 40px 0 8px;
+  padding: 24px;
+  border: 1.5px solid var(--age-border);
+  border-radius: var(--age-radius-lg);
+  background: var(--age-card);
+}
+.guia-wrap .avisame-titulo { margin: 0 0 6px; font-size: 1.2rem; }
+.guia-wrap .avisame-sub { margin: 0 0 16px; color: var(--age-ink-soft); }
+.avisame-form { display: grid; gap: 12px; }
+.avisame-etiqueta { font-size: 14px; font-weight: 600; color: var(--age-ink); padding: 0; }
+.avisame-oposiciones { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; min-width: 0; }
+.avisame-oposiciones legend { margin-bottom: 6px; }
+.avisame-opcion,
+.avisame-consentimiento {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--age-ink);
+  cursor: pointer;
+}
+.avisame-opcion input,
+.avisame-consentimiento input {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  margin: 1px 0 0;
+  accent-color: var(--age-primary);
+}
+.avisame-consentimiento { padding: 12px 14px; border-radius: var(--age-radius-sm); background: var(--age-primary-soft); }
+/* Campo trampa para bots: fuera de pantalla, no display:none (algunos bots lo detectan). */
+.avisame-trampa { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.avisame-boton { justify-self: start; min-height: 44px; }
+.avisame-boton:disabled { opacity: 0.6; cursor: wait; }
+.avisame-estado { margin: 0; min-height: 1.4em; font-size: 14.5px; line-height: 1.5; }
+.avisame-estado[data-tipo="error"] { color: var(--age-danger, #c0392b); }
+.avisame-estado[data-tipo="ok"] { color: var(--age-success, #1e7e46); font-weight: 600; }
+.avisame-info { margin: 16px 0 0; font-size: 12.5px; line-height: 1.6; color: var(--age-ink-soft); }
+.avisame-info em { font-style: normal; font-weight: 600; }
+.guia-wrap .avisame-info a { color: var(--age-ink-soft); text-decoration: underline; }
+@media (max-width: 600px) {
+  .avisame { padding: 18px 16px; }
+  .avisame-boton { justify-self: stretch; }
+}

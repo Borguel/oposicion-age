@@ -62,6 +62,11 @@ services:
         sync: false
       - key: IA_TOPE_GASTO_DIARIO_EUR
         value: "30"
+      # Firma los enlaces de confirmación y de baja de «Avísame de la
+      # convocatoria» (suscriptores_avisos.py). Render lo genera solo; no
+      # cambiarlo una vez en uso (invalidaría los enlaces ya enviados).
+      - key: AVISOS_HMAC_SECRET
+        generateValue: true
       - key: FRONTEND_URL
         sync: false
       - key: STRIPE_SECRET_KEY

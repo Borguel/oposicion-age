@@ -43,7 +43,7 @@ def _remitente():
     }
 
 
-def _enviar(destinatario, motivo, *, asunto=None, html=None, template_id=None, datos=None):
+def _enviar(destinatario, motivo, *, asunto=None, html=None, template_id=None, datos=None, cabeceras=None):
     if not destinatario:
         return
     api_key = os.getenv("BREVO_API_KEY")
@@ -58,6 +58,9 @@ def _enviar(destinatario, motivo, *, asunto=None, html=None, template_id=None, d
     else:
         payload["subject"] = asunto
         payload["htmlContent"] = html
+
+    if cabeceras:
+        payload["headers"] = cabeceras  # p. ej. List-Unsubscribe (baja con un clic)
 
     headers = {"api-key": api_key, "Content-Type": "application/json", "Accept": "application/json"}
     # Un único reintento ante un fallo pasajero (timeout, red, 429 o 5xx de
@@ -605,7 +608,24 @@ def enviar_email_activar_oposicion(destinatario, nombre=""):
     _enviar(destinatario, "activar oposición", asunto="Tu preparación te espera: empieza gratis hoy", html=html)
 
 
-def enviar_email_aviso_oficial(destinatario, titulo, tipo_legible, url_boe, url_inap, oposicion_nombre, nombre=""):
+def enviar_email_confirmar_avisos(destinatario, enlace):
+    """Correo de doble confirmación de «Avísame de la convocatoria»: sin
+    pulsar el botón no se envía ningún aviso. Transaccional (lo ha pedido la
+    propia persona), sin promoción."""
+    cuerpo = f"""
+      <p style="margin:0;">Alguien (esperamos que tú) ha pedido en dominatuopo.com que te avisemos por
+      correo cuando salgan convocatorias, listas de admitidos o fechas de examen de las oposiciones del
+      Estado que eligió.</p>
+      <p>Para empezar a recibir los avisos, confirma que este correo es tuyo:</p>
+      {_boton("Confirmar mi correo", enlace)}
+      {_aviso("El enlace caduca en 48 horas. Si no has sido tú, ignora este correo: no recibirás nada y borraremos la solicitud en pocos días. Responsable: Borja Pérez (Domina tu Opo). Más información en nuestra Política de Privacidad.")}
+    """
+    html = _plantilla_html("Confirma tu correo para recibir los avisos", cuerpo, emoji="📬")
+    _enviar(destinatario, "confirmación de avisos", asunto="Confirma tu correo para recibir los avisos de convocatoria", html=html)
+
+
+def enviar_email_aviso_oficial(destinatario, titulo, tipo_legible, url_boe, url_inap, oposicion_nombre, nombre="",
+                               enlace_baja="", cabeceras=None):
     """Aviso de que se ha publicado algo oficial relevante (convocatoria,
     lista de admitidos, fecha de examen...) para una oposición concreta --
     ver vigilancia_boe.py + publicacion_estatica_boe.py. Se manda solo a
@@ -621,12 +641,19 @@ def enviar_email_aviso_oficial(destinatario, titulo, tipo_legible, url_boe, url_
             "url_boe": url_boe,
             "url_inap": url_inap,
             "oposicion_nombre": oposicion_nombre,
-        })
+            "enlace_baja": enlace_baja,
+        }, cabeceras=cabeceras)
         return
 
     # Sin URL no hay botón que valga -- un href="" solo parece un botón
     # roto ("no deja pinchar en nada"), así que mejor no mostrarlo.
     boton_resolucion = _boton("Ver la resolución oficial", url_boe) if url_boe else ""
+    # Solo para quien pidió los avisos sin tener cuenta (suscriptores_avisos.py):
+    # explica por qué le escribimos y cómo darse de baja (LSSI art. 22).
+    pie_baja = _aviso(
+        f'Recibes este correo porque pediste avisos de convocatoria en dominatuopo.com. '
+        f'<a href="{enlace_baja}" style="color:{_COLOR_INK_SOFT};">Darme de baja</a>.'
+    ) if enlace_baja else ""
     enlace_inap = (
         f'<p style="margin:14px 0 0; font-size:13.5px;"><a href="{url_inap}" style="color:{_COLOR_INK_SOFT};">Ver también en INAP →</a></p>'
         if url_inap else ""
@@ -637,9 +664,10 @@ def enviar_email_aviso_oficial(destinatario, titulo, tipo_legible, url_boe, url_
       <p><strong>{tipo_legible}:</strong> {titulo}</p>
       {boton_resolucion}
       {enlace_inap}
+      {pie_baja}
     """
     html = _plantilla_html(f"{tipo_legible}: {oposicion_nombre}", cuerpo, emoji="📢")
-    _enviar(destinatario, "aviso oficial", asunto=f"{tipo_legible} publicada para {oposicion_nombre}", html=html)
+    _enviar(destinatario, "aviso oficial", asunto=f"{tipo_legible} publicada para {oposicion_nombre}", html=html, cabeceras=cabeceras)
 
 
 # ---------------------------------------------------------------------------

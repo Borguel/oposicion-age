@@ -135,3 +135,56 @@ def sincronizar_contacto(email, *, nombre=None, oposicion=None, estado=None):
             logger.warning("Error sincronizando contacto de marketing (%s): %s", respuesta.status_code, respuesta.text[:300])
     except Exception:
         logger.exception("Excepción sincronizando el contacto de marketing %s", email)
+
+
+# ---------------------------------------------------------------------------
+# Avisos de convocatoria (suscriptores_avisos.py): listas PROPIAS, separadas
+# de las de usuarios registrados, para que una campaña a usuarios nunca llegue
+# a quien solo pidió avisos de convocatoria (ni al revés). Firestore es la
+# fuente de verdad; esto es un espejo best-effort.
+# ---------------------------------------------------------------------------
+LISTA_AVISOS_GENERAL = "Avisos · Convocatorias"
+LISTAS_AVISOS_OPOSICION = {
+    "AGE": "Avisos · AGE (C1)",
+    "GACE": "Avisos · GACE (A2)",
+    "AUXILIAR": "Avisos · Auxiliar (C2)",
+}
+
+
+def anadir_a_listas_avisos(email, oposiciones):
+    if not email:
+        return
+    headers = _headers()
+    if not headers:
+        logger.warning("BREVO_API_KEY no configurada: no se sincroniza el suscriptor de avisos")
+        return
+    try:
+        nombres = [LISTA_AVISOS_GENERAL] + [LISTAS_AVISOS_OPOSICION[o] for o in oposiciones if o in LISTAS_AVISOS_OPOSICION]
+        payload = {"email": email, "updateEnabled": True, "listIds": [_id_lista(n, headers) for n in nombres]}
+        respuesta = requests.post(BREVO_CONTACTS_URL, headers=headers, json=payload, timeout=10)
+        if respuesta.status_code >= 300:
+            logger.warning("Error añadiendo suscriptor de avisos a Brevo (%s): %s", respuesta.status_code, respuesta.text[:300])
+    except Exception:
+        logger.exception("Excepción sincronizando un suscriptor de avisos")
+
+
+def quitar_de_listas_avisos(email):
+    """Baja: lo saca de las listas de avisos. NO se marca como "blacklisted"
+    en Brevo: eso bloquea TAMBIÉN los correos transaccionales (verificación,
+    pagos...) si esa persona es además usuaria de la web."""
+    if not email:
+        return
+    headers = _headers()
+    if not headers:
+        return
+    try:
+        nombres = [LISTA_AVISOS_GENERAL] + list(LISTAS_AVISOS_OPOSICION.values())
+        ids = [_id_lista(n, headers) for n in nombres]
+        respuesta = requests.put(
+            f"{BREVO_CONTACTS_URL}/{requests.utils.quote(email, safe='')}", headers=headers,
+            json={"unlinkListIds": ids}, timeout=10,
+        )
+        if respuesta.status_code >= 300 and respuesta.status_code != 404:
+            logger.warning("Error quitando suscriptor de avisos de Brevo (%s): %s", respuesta.status_code, respuesta.text[:300])
+    except Exception:
+        logger.exception("Excepción dando de baja a un suscriptor de avisos en Brevo")

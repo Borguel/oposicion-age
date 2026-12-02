@@ -22,6 +22,7 @@ os.environ.update({
     "BREVO_FROM_EMAIL": "test@example.com",
     "FRONTEND_URL": "http://localhost:8080",
     "API_SECRET_KEY": "",  # nosec B105 (vacío a propósito: sin candado en tests)
+    "AVISOS_HMAC_SECRET": "secreto-de-pruebas-avisos",  # nosec B105 (credencial de prueba)
     "RATELIMIT_ENABLED": "false",
     "IA_TOPE_GASTO_DIARIO_EUR": "30",
 })

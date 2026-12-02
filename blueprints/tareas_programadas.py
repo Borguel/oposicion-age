@@ -35,6 +35,7 @@ from vigilancia_boe import (
 )
 from blueprints.pagos import reconciliar_suscripciones_con_stripe
 from exportar_temario import generar_export
+from suscriptores_avisos import limpiar_pendientes as limpiar_pendientes_avisos
 from informe_semanal import construir_informe, registrar_evento
 
 logger = logging.getLogger(__name__)
@@ -467,6 +468,8 @@ def vigilar_boe():
     # llamadas al BOE ni a DeepSeek) así que se hace en cada ciclo diario.
     temas_faltantes = verificar_bloque_temas_referenciados(db)
     _actualizar_salud_vigilancia(list(vigilancia_boe.PROBLEMAS_EJECUCION))
+    # Minimización de datos: solicitudes de avisos sin confirmar de >7 días.
+    limpiar_pendientes_avisos(db)
 
     logger.info(
         "Vigilancia BOE: %s avisos oficiales nuevos (%s vía búsqueda INAP), %s propuestas de cambio de temario, %s temas referenciados que ya no existen",

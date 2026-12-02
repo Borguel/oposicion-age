@@ -21,6 +21,7 @@ Disallow: /estadisticas/
 Disallow: /test-generator/
 Disallow: /test-personalizado/
 Disallow: /test-psicotecnico/
+Disallow: /avisos-convocatoria/
 Disallow: /test-oficial/
 Disallow: /repetir-test/
 Disallow: /preguntas-falladas/
