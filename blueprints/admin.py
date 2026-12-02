@@ -3189,6 +3189,54 @@ def bajas_listar():
 
 
 # ============================================================
+# Suscriptores de avisos de convocatoria (visitantes sin cuenta)
+# ============================================================
+@bp.route("/admin/api/suscriptores-avisos", methods=["GET"])
+@requiere_permiso("usuarios")
+def suscriptores_avisos_listar():
+    from suscriptores_avisos import listado_admin
+
+    return jsonify(listado_admin(db))
+
+
+@bp.route("/admin/api/suscriptores-avisos/export", methods=["GET"])
+@requiere_permiso("usuarios")
+def suscriptores_avisos_exportar():
+    """CSV de los suscriptores CONFIRMADOS (los únicos a los que se puede
+    escribir). Queda constancia en la auditoría: son datos personales."""
+    from suscriptores_avisos import listado_admin
+
+    filas = [
+        [f["email"], " ".join(f["oposiciones"]), f["fecha"][:10], f["origen"]]
+        for f in listado_admin(db, limite=100000)["suscriptores"] if f["estado"] == "confirmado"
+    ]
+    _registrar_auditoria("suscriptores_avisos_export", "", f"{len(filas)} filas")
+    return _respuesta_csv(["email", "oposiciones", "fecha_confirmacion", "pagina_de_origen"], filas, "suscriptores_avisos.csv")
+
+
+@bp.route("/admin/api/suscriptores-avisos/<sid>", methods=["DELETE"])
+@requiere_permiso("usuarios")
+def suscriptores_avisos_borrar(sid):
+    """Supresión manual (derecho de supresión pedido por correo): equivale a
+    una baja -- borra el correo en claro y lo saca de las listas de Brevo."""
+    from datetime import datetime as _dt
+
+    from marketing_utils import quitar_de_listas_avisos
+    from suscriptores_avisos import COLECCION
+
+    ref = db.collection(COLECCION).document(sid)
+    d = ref.get().to_dict() or {}
+    if not d:
+        return jsonify({"error": "No encontrado"}), 404
+    email = d.get("email")
+    ref.set({"estado": "baja", "fecha_baja": _dt.utcnow().isoformat()})
+    if email:
+        quitar_de_listas_avisos(email)
+    _registrar_auditoria("suscriptores_avisos_borrar", sid)
+    return jsonify({"mensaje": "Suscriptor eliminado"})
+
+
+# ============================================================
 # Salud del sistema
 # ============================================================
 @bp.route("/admin/api/sistema", methods=["GET"])

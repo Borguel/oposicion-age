@@ -250,3 +250,32 @@ def resumen(db):
         if (doc.to_dict() or {}).get("fecha_confirmacion", "") >= corte:
             nuevos += 1
     return total, nuevos
+
+
+def listado_admin(db, limite=500):
+    """Para el panel de administración. Devuelve contadores y la lista de
+    confirmados y pendientes (con correo). Las bajas solo se cuentan: de
+    ellas no queda el correo, por diseño."""
+    contadores = {"confirmado": 0, "pendiente": 0, "baja": 0}
+    por_oposicion = {op: 0 for op in OPOSICIONES_AVISOS}
+    filas = []
+    for doc in db.collection(COLECCION).stream():
+        d = doc.to_dict() or {}
+        estado = d.get("estado")
+        if estado in contadores:
+            contadores[estado] += 1
+        if estado not in ("confirmado", "pendiente") or not d.get("email"):
+            continue
+        if estado == "confirmado":
+            for op in d.get("oposiciones") or []:
+                if op in por_oposicion:
+                    por_oposicion[op] += 1
+        filas.append({
+            "id": doc.id, "email": d["email"], "estado": estado,
+            "oposiciones": d.get("oposiciones") or d.get("oposiciones_solicitadas") or [],
+            "fecha": d.get("fecha_confirmacion") or d.get("fecha_alta") or "",
+            "origen": (d.get("consentimiento") or {}).get("origen", ""),
+        })
+    filas.sort(key=lambda f: f["fecha"], reverse=True)
+    return {"contadores": contadores, "por_oposicion": por_oposicion, "suscriptores": filas[:limite],
+            "hay_mas": len(filas) > limite}

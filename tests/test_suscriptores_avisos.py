@@ -271,3 +271,65 @@ def test_brevo_alta_y_baja_usan_listas_propias_sin_bloquear_los_correos_transacc
     assert alta[2]["email"] == "a@x.com" and len(alta[2]["listIds"]) == 2
     baja = next(l for l in llamadas if l[0] == "put")
     assert baja[1].endswith("/a%40x.com") and baja[2]["unlinkListIds"] and "emailBlacklisted" not in baja[2]
+
+
+# ------------------------------------------------------------ panel de admin
+
+def _admin_headers():
+    return {"Authorization": "Bearer token-admin"}
+
+
+def _como_admin(permisos=None):
+    from contextlib import contextmanager
+
+    @contextmanager
+    def ctx():
+        datos = {"uid": "a1", "email": "admin@x.com", "admin": True} if permisos is None else {"uid": "m1", "email": "m@x.com", "permisos": permisos}
+        with patch("auth_utils.firebase_auth.verify_id_token", return_value=datos):
+            yield
+    return ctx()
+
+
+def _sembrar_panel(db):
+    db.sembrar((sa.COLECCION, "c1"), {"email": "c1@x.com", "estado": "confirmado", "oposiciones": ["GACE", "AGE"],
+                                      "fecha_confirmacion": "2026-12-02T10:00:00", "fecha_alta": "2026-12-02T09:00:00",
+                                      "consentimiento": {"origen": "/oposicion-gace/"}})
+    db.sembrar((sa.COLECCION, "p1"), {"email": "p1@x.com", "estado": "pendiente", "oposiciones": ["AUXILIAR"], "fecha_alta": "2026-12-01T09:00:00"})
+    db.sembrar((sa.COLECCION, "b1"), {"estado": "baja", "fecha_baja": "2026-12-01T12:00:00"})
+
+
+def test_el_panel_lista_confirmados_y_pendientes_y_solo_cuenta_las_bajas(client, db):
+    _sembrar_panel(db)
+    with _como_admin():
+        d = client.get("/admin/api/suscriptores-avisos", headers=_admin_headers()).get_json()
+    assert d["contadores"] == {"confirmado": 1, "pendiente": 1, "baja": 1}
+    assert d["por_oposicion"] == {"AGE": 1, "GACE": 1, "AUXILIAR": 0}
+    assert [f["email"] for f in d["suscriptores"]] == ["c1@x.com", "p1@x.com"]
+    assert "b1" not in str(d["suscriptores"])
+
+
+def test_el_panel_exige_permiso_de_usuarios(client, db):
+    with _como_admin(permisos=["reportes"]):
+        assert client.get("/admin/api/suscriptores-avisos", headers=_admin_headers()).status_code == 403
+        assert client.get("/admin/api/suscriptores-avisos/export", headers=_admin_headers()).status_code == 403
+    with _como_admin(permisos=["usuarios"]):
+        assert client.get("/admin/api/suscriptores-avisos", headers=_admin_headers()).status_code == 200
+
+
+def test_la_exportacion_incluye_solo_confirmados_y_queda_auditada(client, db):
+    _sembrar_panel(db)
+    with _como_admin():
+        r = client.get("/admin/api/suscriptores-avisos/export", headers=_admin_headers())
+    texto = r.get_data(as_text=True)
+    assert "c1@x.com" in texto and "p1@x.com" not in texto and "GACE AGE" in texto
+    assert any((d or {}).get("accion") == "suscriptores_avisos_export" for d in db.collection("admin_auditoria").stream() for d in [d.to_dict()])
+
+
+def test_borrar_un_suscriptor_borra_el_correo_y_lo_saca_de_brevo(client, db):
+    _sembrar_panel(db)
+    with _como_admin(), patch("marketing_utils.quitar_de_listas_avisos") as quitar:
+        r = client.delete("/admin/api/suscriptores-avisos/c1", headers=_admin_headers())
+        r404 = client.delete("/admin/api/suscriptores-avisos/nope", headers=_admin_headers())
+    assert r.status_code == 200 and r404.status_code == 404
+    assert db.leer((sa.COLECCION, "c1"))["estado"] == "baja" and "email" not in db.leer((sa.COLECCION, "c1"))
+    quitar.assert_called_once_with("c1@x.com")

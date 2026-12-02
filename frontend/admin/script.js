@@ -17,7 +17,7 @@ function inyectarIconosEstaticos() {
 // Qué permiso necesita cada pestaña. Las de 'admin' solo las ve el super-admin.
 const PERMISO_POR_PESTANA = {
   dashboard: "cualquiera", temario: "temario", preguntas: "temario", analitica: "temario", calidad: "temario",
-  usuarios: "usuarios", ingresos: "usuarios", reportes: "reportes", boe: "temario", bajas: "reportes", limites: "admin", auditoria: "admin", sistema: "admin", ranking: "admin",
+  usuarios: "usuarios", ingresos: "usuarios", avisos: "usuarios", reportes: "reportes", boe: "temario", bajas: "reportes", limites: "admin", auditoria: "admin", sistema: "admin", ranking: "admin",
 };
 let _permisos = { admin: false, permisos: [] };
 function puedeVer(pestana) {
@@ -281,7 +281,7 @@ document.addEventListener("keydown", (e) => {
 const GRUPOS = {
   dashboard: { label: "Dashboard", pestanas: ["dashboard"], enPanel: false, enSidebar: false },
   contenido: { label: "Contenido", pestanas: ["temario", "preguntas", "analitica", "calidad"], enPanel: true, enSidebar: true },
-  usuarios: { label: "Usuarios", pestanas: ["usuarios", "ingresos", "bajas", "reportes"], enPanel: true, enSidebar: true },
+  usuarios: { label: "Usuarios", pestanas: ["usuarios", "ingresos", "avisos", "bajas", "reportes"], enPanel: true, enSidebar: true },
   boe: { label: "Vigilancia BOE", pestanas: ["boe"], enPanel: false, enSidebar: false },
   configuracion: { label: "Configuración", pestanas: ["limites", "sistema", "auditoria", "ranking"], enPanel: true, enSidebar: true },
 };
@@ -293,6 +293,7 @@ const RENDERS = {
   calidad: renderCalidadIA,
   usuarios: renderUsuarios,
   ingresos: renderIngresos,
+  avisos: renderSuscriptoresAvisos,
   reportes: renderReportes,
   boe: renderBoe,
   bajas: renderBajas,
@@ -303,12 +304,12 @@ const RENDERS = {
 };
 const TITULO_POR_PESTANA = {
   dashboard: "Dashboard", temario: "Temario", preguntas: "Preguntas", analitica: "Analítica", calidad: "Calidad IA",
-  usuarios: "Usuarios", ingresos: "Ingresos", reportes: "Reportes", boe: "Vigilancia BOE", bajas: "Bajas", limites: "Límites", auditoria: "Auditoría", sistema: "Sistema",
+  usuarios: "Usuarios", ingresos: "Ingresos", avisos: "Suscriptores de avisos", reportes: "Reportes", boe: "Vigilancia BOE", bajas: "Bajas", limites: "Límites", auditoria: "Auditoría", sistema: "Sistema",
   ranking: "Clasificación",
 };
 const LABEL_SUBTAB = {
   temario: "Temario", preguntas: "Preguntas", analitica: "Analítica", calidad: "Calidad IA",
-  usuarios: "Usuarios", ingresos: "Ingresos", bajas: "Bajas", reportes: "Reportes",
+  usuarios: "Usuarios", ingresos: "Ingresos", avisos: "Avisos", bajas: "Bajas", reportes: "Reportes",
   limites: "Límites", sistema: "Sistema", auditoria: "Auditoría", ranking: "Clasificación",
 };
 function grupoDePestana(pestana) {
@@ -1300,6 +1301,49 @@ async function renderBajas() {
     const abrir = () => abrirUsuario(fila.dataset.uid);
     fila.addEventListener("click", abrir);
     fila.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrir(); } });
+  });
+}
+
+// ===== Suscriptores de avisos de convocatoria (visitantes sin cuenta) =====
+async function renderSuscriptoresAvisos() {
+  const panel = document.getElementById("panel-avisos");
+  panel.innerHTML = `<p class="admin-cargando">Cargando…</p>`;
+  const d = await apiGet("/admin/api/suscriptores-avisos");
+  if (!d) { mostrarErrorPanel(panel, renderSuscriptoresAvisos); return; }
+  const c = d.contadores || {};
+  const filas = (d.suscriptores || []).map((f) => `
+    <div class="admin-reporte" data-sid="${escapeHtml(f.id)}">
+      <div class="admin-reporte-cab">
+        <span class="admin-reporte-estado ${f.estado === "confirmado" ? "admin-estado-revisado" : "admin-estado-descartado"}">${f.estado === "confirmado" ? "Confirmado" : "Sin confirmar"}</span>
+        <span class="admin-reporte-meta">${escapeHtml(f.oposiciones.join(", "))} · ${escapeHtml(fechaCorta(f.fecha))}${f.origen ? ` · desde ${escapeHtml(f.origen)}` : ""}</span>
+      </div>
+      <p class="admin-reporte-motivo"><strong>${escapeHtml(f.email)}</strong></p>
+      <button type="button" class="age-btn age-btn-outline admin-mini avisos-borrar">Eliminar</button>
+    </div>`).join("");
+  panel.innerHTML = `
+    <div class="age-card admin-bloque">
+      <h3>Suscriptores de avisos de convocatoria</h3>
+      <p class="admin-reporte-meta">Visitantes que han pedido por correo «avísame de la próxima convocatoria» desde las guías y el blog. Solo reciben avisos oficiales de las oposiciones que eligieron, nunca publicidad. Los sin confirmar no reciben nada y se borran solos a los 7 días.</p>
+      <div class="admin-chips">
+        <span class="admin-chip">Confirmados: ${c.confirmado || 0}</span>
+        <span class="admin-chip">Sin confirmar: ${c.pendiente || 0}</span>
+        <span class="admin-chip">Bajas: ${c.baja || 0}</span>
+        ${Object.entries(d.por_oposicion || {}).map(([op, n]) => `<span class="admin-chip">${escapeHtml(op)}: ${n}</span>`).join("")}
+      </div>
+      <p><button type="button" class="age-btn age-btn-outline admin-mini" id="avisos-exportar">${icono("descargar", 14)} Exportar confirmados (CSV)</button></p>
+    </div>
+    <div class="age-card admin-bloque">
+      <h3>Listado (${(d.suscriptores || []).length}${d.hay_mas ? "+" : ""})</h3>
+      ${filas || '<p class="admin-vacio">Todavía no se ha apuntado nadie.</p>'}
+      ${d.hay_mas ? '<p class="admin-reporte-meta">Se muestran los 500 más recientes; el CSV incluye a todos los confirmados.</p>' : ""}
+    </div>`;
+  panel.querySelector("#avisos-exportar").addEventListener("click", () => descargarCSV("/admin/api/suscriptores-avisos/export", "suscriptores_avisos.csv"));
+  panel.querySelectorAll("[data-sid]").forEach((fila) => {
+    fila.querySelector(".avisos-borrar").addEventListener("click", async () => {
+      if (!(await confirmarAdmin("¿Eliminar a este suscriptor? Se borra su correo y deja de recibir avisos (por ejemplo, si lo ha pedido por correo).", { peligro: true, textoAceptar: "Eliminar" }))) return;
+      const r = await api("DELETE", `/admin/api/suscriptores-avisos/${fila.dataset.sid}`);
+      if (r) { toast("Suscriptor eliminado."); renderSuscriptoresAvisos(); }
+    });
   });
 }
 
