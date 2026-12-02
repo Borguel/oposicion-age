@@ -36,7 +36,7 @@ function montar(contenedor) {
       <p class="avisame-sub">Te escribimos solo cuando salga una convocatoria, una lista de admitidos o una fecha de examen de tu oposición. Sin publicidad.</p>
       <form class="avisame-form" novalidate>
         <label class="avisame-etiqueta" for="avisame-email-${n}">Tu correo electrónico</label>
-        <input id="avisame-email-${n}" class="age-input" type="email" name="email" autocomplete="email" inputmode="email" maxlength="254" required placeholder="nombre@correo.com">
+        <input id="avisame-email-${n}" class="age-input" type="email" name="email" autocomplete="email" inputmode="email" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="254" required placeholder="nombre@correo.com">
         <fieldset class="avisame-oposiciones">
           <legend class="avisame-etiqueta">¿De qué oposición?</legend>
           ${casillas}
@@ -51,8 +51,9 @@ function montar(contenedor) {
         <button type="submit" class="age-btn age-btn-primary avisame-boton">Avisarme</button>
         <p class="avisame-estado" role="status" aria-live="polite"></p>
       </form>
-      <p class="avisame-info">
-        <strong>Información básica sobre protección de datos.</strong>
+      <details class="avisame-info">
+        <summary>Información básica sobre protección de datos</summary>
+        <p>
         <em>Responsable:</em> Borja Pérez (Domina tu Opo).
         <em>Finalidad:</em> enviarte los avisos que pides.
         <em>Legitimación:</em> tu consentimiento, que puedes retirar en cualquier momento.
@@ -60,7 +61,8 @@ function montar(contenedor) {
         <em>Derechos:</em> acceso, rectificación, supresión y demás, escribiendo a
         <a href="mailto:Dominatuopo@gmail.com">Dominatuopo@gmail.com</a>.
         Más información en la <a href="/privacidad/">Política de Privacidad</a>.
-      </p>
+        </p>
+      </details>
     </section>`;
 
   const form = contenedor.querySelector("form");

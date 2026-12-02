@@ -38,7 +38,10 @@
 .avisame-estado { margin: 0; min-height: 1.4em; font-size: 14.5px; line-height: 1.5; }
 .avisame-estado[data-tipo="error"] { color: var(--age-danger, #c0392b); }
 .avisame-estado[data-tipo="ok"] { color: var(--age-success, #1e7e46); font-weight: 600; }
-.avisame-info { margin: 16px 0 0; font-size: 12.5px; line-height: 1.6; color: var(--age-ink-soft); }
+.avisame-info { margin: 14px 0 0; font-size: 12.5px; line-height: 1.6; color: var(--age-ink-soft); }
+.avisame-info summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
+.avisame-info summary:focus-visible { outline: 2px solid var(--age-primary); outline-offset: 2px; border-radius: 4px; }
+.avisame-info p { margin: 6px 0 0; }
 .avisame-info em { font-style: normal; font-weight: 600; }
 .guia-wrap .avisame-info a { color: var(--age-ink-soft); text-decoration: underline; }
 @media (max-width: 600px) {
