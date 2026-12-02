@@ -90,7 +90,7 @@ def normas_afectadas(db, aviso, referencias):
     por_id = {}
     for ref in referencias:
         por_id.setdefault(ref["boe_id"], ref)
-    detectadas_por = "referencias del BOE"
+    detectadas_por = "referencias del BOE" if por_id else "ninguna (el BOE no trae referencias)"
     if not any(i in LEYES_VIGILADAS for i in por_id):
         # Respaldo: sin <analisis> utilizable, se casa por número de norma
         # ("2/2015") en el título/resumen del aviso.
@@ -98,7 +98,7 @@ def normas_afectadas(db, aviso, referencias):
         for boe_id, cfg in LEYES_VIGILADAS.items():
             if numeros & _numeros_de_norma(cfg["nombre"]):
                 por_id.setdefault(boe_id, {"boe_id": boe_id, "relacion": "MENCIONADA", "detalle": ""})
-        detectadas_por = "número de norma en el título"
+                detectadas_por = "número de norma en el título" if not referencias else "referencias del BOE y número de norma en el título"
 
     try:
         vistas = (_doc_estado(db).get().to_dict() or {}).get("leyes_fecha_vista") or {}
