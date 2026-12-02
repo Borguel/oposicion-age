@@ -58,3 +58,10 @@ def test_el_panel_de_avisos_oficiales_tiene_el_boton_preguntar_a_claude_con_los_
     js = (FRONTEND / "admin" / "script.js").read_text(encoding="utf-8")
     assert "_textoParaClaudeAviso" in js and "data-preguntar-aviso" in js
     assert "PUBLICAR / DESCARTAR / EDITAR Y PUBLICAR" in js
+
+
+def test_el_texto_para_claude_incluye_el_analisis_del_temario_y_la_pista_en_la_tarjeta():
+    js = (FRONTEND / "admin" / "script.js").read_text(encoding="utf-8")
+    for clave in ("temario-export", "TEMARIO: MODIFICAR / YA ESTÁ ACTUALIZADO / NO AFECTA", "NORMAS QUE ESTA DISPOSICIÓN MODIFICA",
+                  "vigilancia-boe-estado", "Puede cambiar el temario"):
+        assert clave in js, clave

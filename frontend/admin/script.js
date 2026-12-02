@@ -2841,7 +2841,18 @@ async function cargarCambiosTemario() {
   const pendientes = (d.cambios || []).filter((c) => c.estado === "pendiente").length;
   if (estadoBoe === "pendiente") { _cambiosPendientesCache = pendientes; actualizarBadgeBoe(pendientes + _avisosPendientesCache); _actualizarStatBoe(); }
   if (!(d.cambios || []).length) {
-    cont.innerHTML = `<p class="admin-vacio">No hay cambios de temario en este estado. ${icono("check", 14)}</p>`;
+    let explicacion = "";
+    if (estadoBoe === "pendiente") {
+      const e = await apiGet("/admin/api/vigilancia-boe-estado");
+      const r = e && e.ultima_revision;
+      if (r && r.fecha) {
+        explicacion = `<p class="admin-reporte-meta">Última revisión automática: ${escapeHtml(fechaCorta(r.fecha))} · ${r.consultadas ?? 0} de ${r.leyes_vigiladas ?? e.leyes_vigiladas} leyes consultadas · ${r.con_cambios ?? 0} con cambios nuevos${r.con_problemas ? ` · ${r.con_problemas} con problemas` : ""}.</p>`;
+      } else if (e) {
+        explicacion = `<p class="admin-reporte-meta">Se vigilan ${e.leyes_vigiladas} leyes; todavía no hay registro de ninguna revisión.</p>`;
+      }
+      explicacion += `<p class="admin-reporte-meta">Aquí solo aparece un cambio cuando el BOE actualiza el texto consolidado de una ley vigilada, y eso suele tardar días o semanas después de publicarse la reforma. Los avisos de «posible novedad» (pestaña Avisos oficiales) te avisan antes: usa allí «Preguntar a Claude» para analizar si hay que cambiar el temario.</p>`;
+    }
+    cont.innerHTML = `<p class="admin-vacio">No hay cambios de temario en este estado. ${icono("check", 14)}</p>${explicacion}`;
     return;
   }
   _cambiosTemarioCache = d.cambios;
@@ -2913,6 +2924,7 @@ async function cargarAvisosOficiales() {
       </div>
       <p class="admin-reporte-preg">${escapeHtml(a.titulo)}</p>
       ${a.resumen ? `<p class="admin-reporte-motivo">${escapeHtml(a.resumen)}</p>` : ""}
+      ${a.tipo === "posible_relevancia_temario" ? `<p class="admin-reporte-meta">📚 Puede cambiar el temario, no solo ser un aviso: usa «Preguntar a Claude» para que se analice el texto completo del BOE.</p>` : ""}
       ${(a.url_boe || a.url_inap) ? `<p class="admin-reporte-meta admin-reporte-enlaces">
         ${a.url_boe ? `<a href="${escapeHtml(a.url_boe)}" target="_blank" rel="noopener">Ver la resolución ↗</a>` : ""}
         ${a.url_inap ? `<a href="${escapeHtml(a.url_inap)}" target="_blank" rel="noopener">Ver la página encontrada ↗</a>` : ""}
@@ -2982,13 +2994,30 @@ function _textoParaClaudeAviso(a, ctx) {
   l.push(`- Enlace a la resolución (BOE): ${a.url_boe || "(no hay)"}`);
   l.push(`- Enlace a la página encontrada (INAP u otra): ${a.url_inap || "(no hay)"}`);
   l.push("");
+  const normas = ctx && ctx.normas_afectadas;
+  const vigiladas = (normas && normas.vigiladas) || [];
   if (ctx && ctx.texto_oficial) {
-    l.push("TEXTO OFICIAL DE LA RESOLUCIÓN (según el BOE, recortado):");
+    l.push(`TEXTO OFICIAL ÍNTEGRO DE LA DISPOSICIÓN (según el BOE${ctx.texto_recortado ? "; RECORTADO por su longitud: abre el enlace para el resto" : ""}):`);
     l.push(ctx.texto_oficial);
   } else {
     l.push("(No se pudo obtener el texto oficial desde el panel: si tienes acceso a internet, abre los enlaces de arriba; si no, dime qué necesitas que te pegue.)");
   }
   l.push("");
+  if (normas && (vigiladas.length || (normas.no_vigiladas || []).length)) {
+    l.push(`NORMAS QUE ESTA DISPOSICIÓN MODIFICA O TOCA (detectadas por: ${normas.detectadas_por || "-"})`);
+    vigiladas.forEach((n) => {
+      l.push(`- ${n.nombre} (${n.boe_id})${n.relacion ? ` · ${n.relacion}` : ""}${n.detalle ? ` · ${n.detalle}` : ""}`);
+      l.push(`  · Está VIGILADA por mi web${n.auto_aplicar ? " (con aplicación automática de cambios)" : ""}. Temas del temario donde aparece: ${n.temas.map((t) => `${t.oposicion} ${t.bloque}/${t.tema}`).join(", ")}.`);
+      l.push(`  · Ficheros con el temario actual (rama «temario-export» del repositorio oposicion-age): ${n.temas.map((t) => t.fichero).join(", ")}`);
+      l.push(`  · Texto consolidado en el BOE actualizado el: ${n.fecha_consolidada_boe || "(no consultado)"} · fecha que ya vio mi vigilancia: ${n.fecha_vista_por_la_vigilancia || "(ninguna)"}`);
+      l.push(`  · ${n.diagnostico}`);
+      const est = Object.entries(n.propuestas_por_estado || {}).map(([e, c]) => `${c} ${e}`).join(", ");
+      l.push(`  · Propuestas de cambio de temario ya creadas para esta ley: ${est || "ninguna"}.`);
+      (n.ultimas_propuestas || []).forEach((p) => l.push(`    - ${p.fecha} · ${p.articulo || "(sin artículo)"} · ${p.tema} · ${p.estado}`));
+    });
+    (normas.no_vigiladas || []).forEach((n) => l.push(`- ${n.boe_id}${n.relacion ? ` · ${n.relacion}` : ""}${n.detalle ? ` · ${n.detalle}` : ""} (NO está vigilada por mi web: puede ser una norma que no estudia ninguna de las tres oposiciones, o una que me falta)`));
+    l.push("");
+  }
   if (ctx && (ctx.publicados_recientes || []).length) {
     l.push("AVISOS YA PUBLICADOS PARA ESAS OPOSICIONES (para detectar duplicados):");
     ctx.publicados_recientes.forEach((p) => l.push(`- ${p.fecha_boe || "-"} · ${p.tipo || "-"} · ${p.titulo}`));
@@ -3002,6 +3031,15 @@ function _textoParaClaudeAviso(a, ctx) {
   if (a.estado !== "pendiente") l.push(`5. Este aviso ya está «${a.estado}»: dime si debo mantenerlo así o cambiarlo.`);
   l.push("");
   l.push("Respóndeme con: VEREDICTO (PUBLICAR / DESCARTAR / EDITAR Y PUBLICAR), los motivos, y si hay que editar algo, el título, tipo, oposiciones y resumen sugeridos listos para copiar y pegar en «Editar».");
+  if (vigiladas.length) {
+    l.push("");
+    l.push("ADEMÁS, ANÁLISIS DEL TEMARIO (lo más importante si esta norma cambia lo que se estudia)");
+    l.push("A. Lee el texto íntegro de la disposición y localiza QUÉ artículos o apartados de las normas vigiladas modifica.");
+    l.push("B. Compáralos con el temario actual en los ficheros de la rama «temario-export» indicados arriba (léelos en el repositorio) y dime si el temario ya recoge el cambio.");
+    l.push("C. Mira las propuestas ya creadas: si hay pendientes, dime cuáles aprobar; si ya hay aprobadas o aplicadas solas, dime si falta algo.");
+    l.push("D. Dime TEMARIO: MODIFICAR / YA ESTÁ ACTUALIZADO / NO AFECTA. Si hay que modificar, dame por cada ficha el texto exacto a sustituir y el texto nuevo, listos para pegar en el editor de Temario (la ficha, el tema y la oposición).");
+    l.push("E. Ten en cuenta que el BOE tarda en actualizar el texto consolidado: si todavía no lo ha hecho, la vigilancia automática no lo verá y hay que hacerlo a mano desde este texto.");
+  }
   return l.join("\n");
 }
 

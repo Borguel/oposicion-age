@@ -2578,3 +2578,105 @@ def test_el_origen_distingue_boe_ia_y_alta_manual():
     assert _origen({"url_boe": "x"}) == "sumario del BOE"
     assert "IA" in _origen({"url_inap": "x"})
     assert _origen({}) == "alta manual"
+
+
+_XML_RDL = """<documento><metadatos><titulo>RDL 42/2026</titulo></metadatos>
+<analisis><referencias><anteriores>
+<anterior referencia="BOE-A-2015-11430"><palabra codigo="270">MODIFICA</palabra><texto>arts. 34 y 37</texto></anterior>
+<anterior referencia="BOE-A-2015-11719"><palabra codigo="270">MODIFICA</palabra><texto>art. 48</texto></anterior>
+<anterior referencia="BOE-A-1999-0001"><palabra codigo="270">MODIFICA</palabra><texto>otra norma</texto></anterior>
+</anteriores></referencias></analisis>
+<texto><p>Artículo único. Se modifica el artículo 34.8 del Estatuto de los Trabajadores.</p></texto></documento>""".encode("utf-8")
+
+
+def _respuesta_xml(contenido):
+    from unittest.mock import MagicMock
+
+    r = MagicMock()
+    r.content = contenido
+    r.raise_for_status = MagicMock()
+    return r
+
+
+def _aviso_normativo(db, fecha_boe="20261125"):
+    db.sembrar(("avisos_oficiales", "rdl"), {
+        "oposiciones": ["AGE", "GACE", "AUXILIAR"], "tipo": "posible_relevancia_temario", "estado": "pendiente",
+        "titulo": "Real Decreto-ley 42/2026 por el que se modifican el Estatuto de los Trabajadores (RDL 2/2015) y el EBEP (RDL 5/2015)",
+        "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24700", "fecha_boe": fecha_boe,
+    })
+
+
+def test_el_contexto_lista_las_normas_modificadas_con_su_estado_de_vigilancia(client, db):
+    from unittest.mock import patch
+
+    _aviso_normativo(db)
+    db.sembrar(("config", "vigilancia_boe"), {"leyes_fecha_vista": {"BOE-A-2015-11430": "20261101"}})
+    db.sembrar(("cambios_temario_propuestos", "p1"), {"boe_id": "BOE-A-2015-11430", "estado": "aprobado", "articulo": "Artículo 14.",
+                                                      "fecha_deteccion": "2026-12-01T10:00:00", "oposicion": "GACE", "bloque_id": "bloque_05", "tema_id": "tema_07"})
+    with _como(), patch("contexto_aviso_oficial.requests.get", return_value=_respuesta_xml(_XML_RDL)), \
+         patch("vigilancia_boe.obtener_metadatos_ley", return_value={"fecha_actualizacion": "20261101"}):
+        d = client.get("/admin/api/avisos-oficiales/rdl/contexto", headers=_AUTH).get_json()
+
+    n = d["normas_afectadas"]
+    assert n["detectadas_por"] == "referencias del BOE"
+    et = next(x for x in n["vigiladas"] if x["boe_id"] == "BOE-A-2015-11430")
+    assert et["relacion"] == "MODIFICA" and et["detalle"] == "arts. 34 y 37" and et["auto_aplicar"] is True
+    assert "GACE/bloque_05/tema_07.md" in [t["fichero"] for t in et["temas"]]
+    assert et["propuestas_por_estado"] == {"aprobado": 1} and et["ultimas_propuestas"][0]["articulo"] == "Artículo 14."
+    assert et["fecha_vista_por_la_vigilancia"] == "20261101"
+    assert "ANTES de la publicación" in et["diagnostico"] and "NO puede verla" in et["diagnostico"]
+    assert any(x["boe_id"] == "BOE-A-2015-11719" for x in n["vigiladas"])
+    assert [x["boe_id"] for x in n["no_vigiladas"]] == ["BOE-A-1999-0001"]
+    assert "Estatuto de los Trabajadores" in d["texto_oficial"] and d["texto_recortado"] is False
+
+
+def test_si_el_consolidado_es_posterior_al_aviso_se_dice_que_la_vigilancia_ya_deberia_verlo(client, db):
+    from unittest.mock import patch
+
+    _aviso_normativo(db)
+    with _como(), patch("contexto_aviso_oficial.requests.get", return_value=_respuesta_xml(_XML_RDL)), \
+         patch("vigilancia_boe.obtener_metadatos_ley", return_value={"fecha_actualizacion": "20261201"}):
+        d = client.get("/admin/api/avisos-oficiales/rdl/contexto", headers=_AUTH).get_json()
+    et = next(x for x in d["normas_afectadas"]["vigiladas"] if x["boe_id"] == "BOE-A-2015-11430")
+    assert "debería haber creado" in et["diagnostico"]
+
+
+def test_sin_analisis_en_el_xml_se_casan_las_normas_por_numero_en_el_titulo(client, db):
+    from unittest.mock import patch
+
+    _aviso_normativo(db)
+    sin_analisis = b"<documento><texto><p>Texto.</p></texto></documento>"
+    with _como(), patch("contexto_aviso_oficial.requests.get", return_value=_respuesta_xml(sin_analisis)), \
+         patch("vigilancia_boe.obtener_metadatos_ley", return_value={"fecha_actualizacion": "20261101"}):
+        d = client.get("/admin/api/avisos-oficiales/rdl/contexto", headers=_AUTH).get_json()
+    n = d["normas_afectadas"]
+    assert n["detectadas_por"] == "número de norma en el título"
+    assert {"BOE-A-2015-11430", "BOE-A-2015-11719"} <= {x["boe_id"] for x in n["vigiladas"]}
+
+
+def test_un_texto_oficial_muy_largo_se_recorta_y_se_indica(client, db):
+    from unittest.mock import patch
+
+    _aviso_normativo(db)
+    largo = b"<documento><texto>" + b"<p>" + b"a" * 90000 + b"</p></texto></documento>"
+    with _como(), patch("contexto_aviso_oficial.requests.get", return_value=_respuesta_xml(largo)), \
+         patch("vigilancia_boe.obtener_metadatos_ley", return_value={}):
+        d = client.get("/admin/api/avisos-oficiales/rdl/contexto", headers=_AUTH).get_json()
+    assert len(d["texto_oficial"]) == 80000 and d["texto_recortado"] is True
+
+
+def test_la_vigilancia_guarda_el_resumen_de_la_ultima_revision_y_el_panel_lo_muestra(client, db):
+    from unittest.mock import patch
+
+    import vigilancia_boe
+
+    ley = {"nombre": "Ley de prueba 1/2026", "bloque_tema": [("GACE", "bloque_05", "tema_07")]}
+    db.sembrar(("config", "vigilancia_boe"), {"leyes_fecha_vista": {"BOE-A-2026-1": "20261101"}})
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {"BOE-A-2026-1": ley}), \
+         patch("vigilancia_boe.obtener_metadatos_ley", return_value={"fecha_actualizacion": "20261101", "titulo": None}):
+        vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+    r = db.leer(("config", "vigilancia_boe"))["ultima_revision_leyes"]
+    assert r["consultadas"] == 1 and r["con_cambios"] == 0 and r["leyes_vigiladas"] == 1
+    with _como():
+        d = client.get("/admin/api/vigilancia-boe-estado", headers=_AUTH).get_json()
+    assert d["ultima_revision"]["consultadas"] == 1 and d["leyes_vigiladas"] > 1

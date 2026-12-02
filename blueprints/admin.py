@@ -3146,6 +3146,21 @@ def vigilancia_boe_salud():
     })
 
 
+@bp.route("/admin/api/vigilancia-boe-estado", methods=["GET"])
+@requiere_permiso("temario", "reportes")
+def vigilancia_boe_estado():
+    """Resumen de la última revisión de las leyes vigiladas, para explicar
+    en «Cambios de temario» por qué puede no haber nada (ver
+    vigilancia_boe.detectar_cambios_leyes_vigiladas)."""
+    estado = db.collection("config").document("vigilancia_boe").get().to_dict() or {}
+    from vigilancia_boe import LEYES_VIGILADAS
+
+    return jsonify({
+        "ultima_revision": estado.get("ultima_revision_leyes") or {},
+        "leyes_vigiladas": len(LEYES_VIGILADAS),
+    })
+
+
 # ============================================================
 # Mensajes de soporte (consultas/problemas generales desde Mi Cuenta,
 # sin pregunta asociada -- reusan el mismo permiso "reportes" que los

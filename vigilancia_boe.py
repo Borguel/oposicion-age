@@ -1484,6 +1484,7 @@ def detectar_cambios_leyes_vigiladas(db):
     reintentos = {k: dict(v) for k, v in (estado.get("reintentos_no_procesado") or {}).items()}
 
     propuestas_creadas = 0
+    leyes_consultadas = leyes_con_cambios = leyes_con_problemas = 0
     aplicadas_automaticamente = []
     # Resultado de cada artículo modificado x tema revisado (para el resumen
     # por correo): así el dueño ve en un solo sitio qué se aplicó, qué
@@ -1495,6 +1496,7 @@ def detectar_cambios_leyes_vigiladas(db):
         metadatos = obtener_metadatos_ley(boe_id)
         if not metadatos or not metadatos.get("fecha_actualizacion"):
             _registrar_problema(f"No se pudo consultar el estado de la ley {boe_id}")
+            leyes_con_problemas += 1
             continue
         if not titulo_boe_coincide_con_entrada(metadatos.get("titulo"), config_ley["nombre"]):
             # Id equivocado en LEYES_VIGILADAS: vigilarlo generaría propuestas
@@ -1504,6 +1506,7 @@ def detectar_cambios_leyes_vigiladas(db):
             )
             continue
         fecha_actual = metadatos["fecha_actualizacion"]
+        leyes_consultadas += 1
         # "repetir_primera_pasada": una ejecución anterior pudo dar la ley
         # por vista sin haber podido leer sus artículos (la API fallaba).
         # Hasta que una pasada completa funcione, se ignora la fecha vista
@@ -1512,6 +1515,7 @@ def detectar_cambios_leyes_vigiladas(db):
         fecha_vista = None if repetir_primera_pasada else fechas_vistas.get(boe_id)
         if fecha_vista and fecha_actual <= fecha_vista:
             continue  # sin cambios desde la última vez
+        leyes_con_cambios += 1
         # "vigilar_desde" (opcional): para una ley recién añadida a
         # LEYES_VIGILADAS que aún no tiene fecha vista guardada, solo se
         # miran los cambios posteriores a esa fecha. Sin esto, la primera
@@ -1657,6 +1661,13 @@ def detectar_cambios_leyes_vigiladas(db):
         if repetir_primera_pasada:
             primeras_pasadas_hechas.append(boe_id)
 
+    # Resumen de esta revisión para el panel (explica por qué «Cambios de
+    # temario» puede estar vacío: el BOE tarda en consolidar las reformas).
+    ref_estado.set({"ultima_revision_leyes": {
+        "fecha": datetime.utcnow().isoformat(), "leyes_vigiladas": len(LEYES_VIGILADAS),
+        "consultadas": leyes_consultadas, "con_cambios": leyes_con_cambios, "con_problemas": leyes_con_problemas,
+        "propuestas_nuevas": propuestas_creadas,
+    }}, merge=True)
     if fechas_vistas_actualizadas != fechas_vistas:
         ref_estado.set({"leyes_fecha_vista": fechas_vistas_actualizadas}, merge=True)
     if primeras_pasadas_hechas != list(estado.get("primera_pasada_hecha") or []):
