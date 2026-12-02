@@ -2946,6 +2946,19 @@ def avisos_oficiales_listar():
     return jsonify({"avisos": avisos})
 
 
+@bp.route("/admin/api/avisos-oficiales/<aviso_id>/contexto", methods=["GET"])
+@requiere_permiso("temario", "reportes")
+def avisos_oficiales_contexto(aviso_id):
+    """Información extra de un aviso para el botón «Preguntar a Claude»
+    (ver contexto_aviso_oficial.py). Solo lectura."""
+    from contexto_aviso_oficial import construir_contexto
+
+    contexto = construir_contexto(db, aviso_id)
+    if contexto is None:
+        return jsonify({"error": "Aviso no encontrado"}), 404
+    return jsonify(contexto)
+
+
 def _leer_oposiciones_de_datos(data):
     """Lista de oposiciones de un payload de alta/edición de aviso --
     "oposiciones": [...] es lo normal (checkboxes en el admin), pero se

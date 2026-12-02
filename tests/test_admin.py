@@ -2511,3 +2511,70 @@ def test_resumen_incluye_pendientes_de_vigilancia_boe(client, db):
         d = client.get("/admin/api/resumen", headers=_AUTH).get_json()
     assert d["cambios_temario_pendientes"] == 1
     assert d["avisos_oficiales_pendientes"] == 1
+
+
+# ---------- Contexto de un aviso oficial (botón «Preguntar a Claude») ----------
+def _sembrar_aviso_contexto(db, **extra):
+    db.sembrar(("avisos_oficiales", "av1"), {
+        "oposiciones": ["GACE"], "tipo": "convocatoria", "titulo": "Resolución de convocatoria GACE",
+        "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839", "estado": "pendiente",
+        "fecha_deteccion": "2026-12-01T10:00:00", **extra,
+    })
+
+
+def test_contexto_de_un_aviso_trae_texto_oficial_recuentos_y_publicados_sin_correos(client, db):
+    from unittest.mock import MagicMock, patch
+
+    _sembrar_aviso_contexto(db)
+    db.sembrar(("avisos_oficiales", "viejo"), {"oposiciones": ["GACE"], "tipo": "lista_admitidos", "titulo": "Lista anterior",
+                                              "estado": "publicado", "fecha_boe": "2026-10-01"})
+    db.sembrar(("usuarios", "u1"), {"email": "u1@x.com", "suscripciones": {"GACE": {}}})
+    db.sembrar(("usuarios", "u2"), {"email": "u2@x.com", "suscripciones": {"AGE": {}}})
+    db.sembrar(("suscriptores_avisos", "s1"), {"email": "s1@x.com", "estado": "confirmado", "oposiciones": ["GACE"]})
+    resp = MagicMock()
+    resp.content = b"<documento><texto><p>Se convocan 1.255 plazas.</p><p>Plazo de 20 dias.</p></texto></documento>"
+    resp.raise_for_status = MagicMock()
+    with _como(), patch("contexto_aviso_oficial.requests.get", return_value=resp) as mock_get:
+        r = client.get("/admin/api/avisos-oficiales/av1/contexto", headers=_AUTH)
+
+    d = r.get_json()
+    assert r.status_code == 200
+    assert d["origen"] == "sumario del BOE" and d["boe_id"] == "BOE-A-2026-24839"
+    assert "1.255 plazas" in d["texto_oficial"]
+    assert d["usuarios_que_recibirian_correo"] == 1 and d["suscriptores_que_recibirian_correo"] == 1
+    assert [p["titulo"] for p in d["publicados_recientes"]] == ["Lista anterior"]
+    assert "@" not in str(d)  # solo recuentos, nunca correos
+    assert mock_get.call_args.args[0].startswith("https://www.boe.es/")
+
+
+def test_contexto_sigue_funcionando_si_el_boe_falla(client, db):
+    from unittest.mock import patch
+
+    _sembrar_aviso_contexto(db)
+    with _como(), patch("contexto_aviso_oficial.requests.get", side_effect=RuntimeError("caído")):
+        r = client.get("/admin/api/avisos-oficiales/av1/contexto", headers=_AUTH)
+    assert r.status_code == 200 and r.get_json()["texto_oficial"] == ""
+
+
+def test_contexto_nunca_descarga_urls_que_no_son_del_boe(client, db):
+    from unittest.mock import patch
+
+    _sembrar_aviso_contexto(db, url_boe="https://evil.example/BOE-A-2026-1", url_inap="https://inap.es/x")
+    with _como(), patch("contexto_aviso_oficial.requests.get") as mock_get:
+        d = client.get("/admin/api/avisos-oficiales/av1/contexto", headers=_AUTH).get_json()
+    mock_get.assert_not_called()
+    assert d["boe_id"] == ""
+
+
+def test_contexto_de_aviso_inexistente_da_404_y_exige_permiso(client, db):
+    with _como():
+        assert client.get("/admin/api/avisos-oficiales/nope/contexto", headers=_AUTH).status_code == 404
+    assert client.get("/admin/api/avisos-oficiales/av1/contexto").status_code == 401
+
+
+def test_el_origen_distingue_boe_ia_y_alta_manual():
+    from contexto_aviso_oficial import _origen
+
+    assert _origen({"url_boe": "x"}) == "sumario del BOE"
+    assert "IA" in _origen({"url_inap": "x"})
+    assert _origen({}) == "alta manual"

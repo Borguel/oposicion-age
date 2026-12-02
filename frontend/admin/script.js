@@ -2922,6 +2922,7 @@ async function cargarAvisosOficiales() {
         ${a.estado !== "publicado" ? `<button class="age-btn age-btn-primary admin-mini" data-publicar="${escapeHtml(a.id)}">Publicar</button>` : ""}
         ${a.estado !== "descartado" ? `<button class="age-btn age-btn-outline admin-mini" data-descartar-aviso="${escapeHtml(a.id)}">Descartar</button>` : ""}
         <button class="age-btn age-btn-outline admin-mini" data-editar="${escapeHtml(a.id)}">Editar</button>
+        <button class="age-btn age-btn-outline admin-mini" data-preguntar-aviso="${escapeHtml(a.id)}" title="Copia el aviso con toda la información posible para pegarlo en un chat con Claude y que te diga si publicarlo o descartarlo">Preguntar a Claude</button>
       </div>
       <div class="age-card" id="editar-${escapeHtml(a.id)}" hidden style="margin-top:10px;">
         <p class="admin-seccion-titulo" style="margin-top:0;">Corregir aviso</p>
@@ -2942,10 +2943,66 @@ async function cargarAvisosOficiales() {
   cont.querySelectorAll("[data-editar]").forEach((b) => b.addEventListener("click", () => {
     document.getElementById(`editar-${b.dataset.editar}`).hidden = false;
   }));
+  cont.querySelectorAll("[data-preguntar-aviso]").forEach((b) => b.addEventListener("click", async () => {
+    const aviso = d.avisos.find((x) => x.id === b.dataset.preguntarAviso);
+    if (!aviso) return;
+    b.disabled = true;
+    // Si el contexto extra falla (BOE caído...), se copia igualmente lo que ya está en pantalla.
+    const contexto = await apiGet(`/admin/api/avisos-oficiales/${aviso.id}/contexto`);
+    b.disabled = false;
+    const ok = await _copiarAlPortapapeles(_textoParaClaudeAviso(aviso, contexto));
+    toast(ok ? "Copiado. Pégalo en un chat con Claude y te dirá si publicarlo o descartarlo." : "No se pudo copiar.", ok ? "ok" : "error");
+  }));
   cont.querySelectorAll("[data-cancelar-edicion]").forEach((b) => b.addEventListener("click", () => {
     document.getElementById(`editar-${b.dataset.cancelarEdicion}`).hidden = true;
   }));
   cont.querySelectorAll("[data-guardar-edicion]").forEach((b) => b.addEventListener("click", () => _guardarEdicionAviso(b.dataset.guardarEdicion)));
+}
+
+function _textoParaClaudeAviso(a, ctx) {
+  const l = [];
+  l.push("Necesito que revises, como experto en oposiciones de la Administración General del Estado (Administrativo C1, GACE A2 y Auxiliar C2), un aviso que la vigilancia automática del BOE ha detectado para mi web «Domina tu Opo» (preparación de esas tres oposiciones). No soy jurista ni conozco las oposiciones: dime claramente si debo PUBLICARLO o DESCARTARLO, y por qué, en lenguaje sencillo.");
+  l.push("");
+  l.push("QUÉ HACE CADA BOTÓN DE MI PANEL");
+  const u = ctx ? ctx.usuarios_que_recibirian_correo : null;
+  const sc = ctx ? ctx.suscriptores_que_recibirian_correo : null;
+  l.push(`- PUBLICAR: el aviso aparece en la página pública de avisos oficiales y en la guía de cada oposición afectada, y se envía un correo${u != null ? ` a ${u} usuarios registrados y a ${sc} suscriptores de avisos` : " a los usuarios de esas oposiciones y a los suscriptores de avisos"}. Un aviso irrelevante o equivocado les llegaría a todos.`);
+  l.push("- DESCARTAR: no se publica ni se envía nada.");
+  l.push("- EDITAR: puedo corregir título, tipo, oposiciones o resumen antes de publicar.");
+  l.push("Debe publicarse solo lo que de verdad le importa a quien prepara estas oposiciones: convocatorias, listas de admitidos o aprobados, tribunales, fechas y lugares de examen, plazos, llamamientos extraordinarios y cambios en las bases. NO sirven: otros cuerpos o procesos parecidos, becas, nombramientos o ceses individuales, cuestiones internas de un ministerio, ni nada que no afecte a quien se presenta.");
+  l.push("");
+  l.push("DATOS DEL AVISO");
+  l.push(`- Título: ${a.titulo || "-"}`);
+  l.push(`- Oposiciones a las que lo asignó el sistema: ${(a.oposiciones || []).join(", ") || "ninguna"}`);
+  l.push(`- Tipo asignado: ${a.tipo_personalizado || ETIQUETA_TIPO_AVISO_MANUAL[a.tipo] || a.tipo || "-"}`);
+  l.push(`- Fecha en el BOE: ${a.fecha_boe || "-"} · Detectado: ${a.fecha_deteccion || "-"}`);
+  l.push(`- Estado actual: ${a.estado}${a.revisado_por_email ? ` (revisado por ${a.revisado_por_email})` : ""}`);
+  if (ctx) l.push(`- Cómo se detectó: ${ctx.origen}${ctx.boe_id ? ` (${ctx.boe_id})` : ""}`);
+  l.push(`- Resumen / motivo que dio la detección: ${a.resumen || "-"}`);
+  l.push(`- Enlace a la resolución (BOE): ${a.url_boe || "(no hay)"}`);
+  l.push(`- Enlace a la página encontrada (INAP u otra): ${a.url_inap || "(no hay)"}`);
+  l.push("");
+  if (ctx && ctx.texto_oficial) {
+    l.push("TEXTO OFICIAL DE LA RESOLUCIÓN (según el BOE, recortado):");
+    l.push(ctx.texto_oficial);
+  } else {
+    l.push("(No se pudo obtener el texto oficial desde el panel: si tienes acceso a internet, abre los enlaces de arriba; si no, dime qué necesitas que te pegue.)");
+  }
+  l.push("");
+  if (ctx && (ctx.publicados_recientes || []).length) {
+    l.push("AVISOS YA PUBLICADOS PARA ESAS OPOSICIONES (para detectar duplicados):");
+    ctx.publicados_recientes.forEach((p) => l.push(`- ${p.fecha_boe || "-"} · ${p.tipo || "-"} · ${p.titulo}`));
+    l.push("");
+  }
+  l.push("QUÉ QUIERO QUE COMPRUEBES");
+  l.push("1. ¿Afecta de verdad a AGE (Administrativo C1), GACE (A2) o Auxiliar (C2)? ¿A cuál exactamente? ¿Puede ser de otro cuerpo o proceso parecido?");
+  l.push("2. ¿Es relevante para quien se está preparando, o es ruido (individual, interno, otro colectivo)?");
+  l.push("3. ¿Duplica algo ya publicado?");
+  l.push("4. ¿El título, el tipo y las oposiciones asignados son correctos? ¿Conviene enviar correo por esto?");
+  if (a.estado !== "pendiente") l.push(`5. Este aviso ya está «${a.estado}»: dime si debo mantenerlo así o cambiarlo.`);
+  l.push("");
+  l.push("Respóndeme con: VEREDICTO (PUBLICAR / DESCARTAR / EDITAR Y PUBLICAR), los motivos, y si hay que editar algo, el título, tipo, oposiciones y resumen sugeridos listos para copiar y pegar en «Editar».");
+  return l.join("\n");
 }
 
 async function cambiarEstadoAvisoOficial(id, estado) {

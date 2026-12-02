@@ -52,3 +52,9 @@ def test_las_paginas_de_confirmar_y_baja_no_se_indexan_y_exigen_un_clic():
     assert "Disallow: /avisos-convocatoria/" in (FRONTEND / "robots.txt").read_text(encoding="utf-8")
     accion = (FRONTEND / "assets" / "avisame-accion.js").read_text(encoding="utf-8")
     assert 'addEventListener("click"' in accion  # no confirma ni da de baja solo por abrir el enlace
+
+
+def test_el_panel_de_avisos_oficiales_tiene_el_boton_preguntar_a_claude_con_los_tres_veredictos():
+    js = (FRONTEND / "admin" / "script.js").read_text(encoding="utf-8")
+    assert "_textoParaClaudeAviso" in js and "data-preguntar-aviso" in js
+    assert "PUBLICAR / DESCARTAR / EDITAR Y PUBLICAR" in js
