@@ -2535,7 +2535,7 @@ def test_contexto_de_un_aviso_trae_texto_oficial_recuentos_y_publicados_sin_corr
     resp.content = b"<documento><texto><p>Se convocan 1.255 plazas.</p><p>Plazo de 20 dias.</p></texto></documento>"
     resp.raise_for_status = MagicMock()
     with _como(), patch("contexto_aviso_oficial.requests.get", return_value=resp) as mock_get:
-        r = client.get("/admin/api/avisos-oficiales/av1/contexto", headers=_AUTH)
+        r = client.get("/admin/api/avisos-oficiales/av1/contexto?texto=1", headers=_AUTH)
 
     d = r.get_json()
     assert r.status_code == 200
@@ -2615,7 +2615,7 @@ def test_el_contexto_lista_las_normas_modificadas_con_su_estado_de_vigilancia(cl
                                                       "fecha_deteccion": "2026-12-01T10:00:00", "oposicion": "GACE", "bloque_id": "bloque_05", "tema_id": "tema_07"})
     with _como(), patch("contexto_aviso_oficial.requests.get", return_value=_respuesta_xml(_XML_RDL)), \
          patch("vigilancia_boe.obtener_metadatos_ley", return_value={"fecha_actualizacion": "20261101"}):
-        d = client.get("/admin/api/avisos-oficiales/rdl/contexto", headers=_AUTH).get_json()
+        d = client.get("/admin/api/avisos-oficiales/rdl/contexto?texto=1", headers=_AUTH).get_json()
 
     n = d["normas_afectadas"]
     assert n["detectadas_por"] == "referencias del BOE"
@@ -2661,7 +2661,7 @@ def test_un_texto_oficial_muy_largo_se_recorta_y_se_indica(client, db):
     largo = b"<documento><texto>" + b"<p>" + b"a" * 90000 + b"</p></texto></documento>"
     with _como(), patch("contexto_aviso_oficial.requests.get", return_value=_respuesta_xml(largo)), \
          patch("vigilancia_boe.obtener_metadatos_ley", return_value={}):
-        d = client.get("/admin/api/avisos-oficiales/rdl/contexto", headers=_AUTH).get_json()
+        d = client.get("/admin/api/avisos-oficiales/rdl/contexto?texto=1", headers=_AUTH).get_json()
     assert len(d["texto_oficial"]) == 80000 and d["texto_recortado"] is True
 
 
@@ -2680,3 +2680,14 @@ def test_la_vigilancia_guarda_el_resumen_de_la_ultima_revision_y_el_panel_lo_mue
     with _como():
         d = client.get("/admin/api/vigilancia-boe-estado", headers=_AUTH).get_json()
     assert d["ultima_revision"]["consultadas"] == 1 and d["leyes_vigiladas"] > 1
+
+
+def test_por_defecto_el_contexto_no_incluye_el_texto_integro_para_ahorrar_tokens(client, db):
+    from unittest.mock import patch
+
+    _aviso_normativo(db)
+    with _como(), patch("contexto_aviso_oficial.requests.get", return_value=_respuesta_xml(_XML_RDL)), \
+         patch("vigilancia_boe.obtener_metadatos_ley", return_value={}):
+        d = client.get("/admin/api/avisos-oficiales/rdl/contexto", headers=_AUTH).get_json()
+    assert d["texto_oficial"] == "" and d["texto_disponible"] is True
+    assert d["normas_afectadas"]["vigiladas"]  # el resto del contexto sí se mantiene

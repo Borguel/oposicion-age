@@ -2934,7 +2934,8 @@ async function cargarAvisosOficiales() {
         ${a.estado !== "publicado" ? `<button class="age-btn age-btn-primary admin-mini" data-publicar="${escapeHtml(a.id)}">Publicar</button>` : ""}
         ${a.estado !== "descartado" ? `<button class="age-btn age-btn-outline admin-mini" data-descartar-aviso="${escapeHtml(a.id)}">Descartar</button>` : ""}
         <button class="age-btn age-btn-outline admin-mini" data-editar="${escapeHtml(a.id)}">Editar</button>
-        <button class="age-btn age-btn-outline admin-mini" data-preguntar-aviso="${escapeHtml(a.id)}" title="Copia el aviso con toda la información posible para pegarlo en un chat con Claude y que te diga si publicarlo o descartarlo">Preguntar a Claude</button>
+        <button class="age-btn age-btn-outline admin-mini" data-preguntar-aviso="${escapeHtml(a.id)}" title="Copia el aviso (sin el texto íntegro del BOE, para gastar pocos tokens) para pegarlo en un chat con Claude y que te diga si publicarlo o descartarlo. Si hace falta el documento, Claude te lo pedirá.">Preguntar a Claude</button>
+        <button class="age-btn age-btn-outline admin-mini" data-preguntar-aviso="${escapeHtml(a.id)}" data-con-texto="1" title="Igual que «Preguntar a Claude», pero incluye además el texto íntegro del BOE (largo: gasta más tokens). Úsalo solo si no quieres descargar el PDF.">Copiar con el texto del BOE</button>
       </div>
       <div class="age-card" id="editar-${escapeHtml(a.id)}" hidden style="margin-top:10px;">
         <p class="admin-seccion-titulo" style="margin-top:0;">Corregir aviso</p>
@@ -2960,7 +2961,8 @@ async function cargarAvisosOficiales() {
     if (!aviso) return;
     b.disabled = true;
     // Si el contexto extra falla (BOE caído...), se copia igualmente lo que ya está en pantalla.
-    const contexto = await apiGet(`/admin/api/avisos-oficiales/${aviso.id}/contexto`);
+    const conTexto = b.dataset.conTexto === "1";
+    const contexto = await apiGet(`/admin/api/avisos-oficiales/${aviso.id}/contexto${conTexto ? "?texto=1" : ""}`);
     b.disabled = false;
     const ok = await _copiarAlPortapapeles(_textoParaClaudeAviso(aviso, contexto));
     toast(ok ? "Copiado. Pégalo en un chat con Claude y te dirá si publicarlo o descartarlo." : "No se pudo copiar.", ok ? "ok" : "error");
@@ -2999,8 +3001,10 @@ function _textoParaClaudeAviso(a, ctx) {
   if (ctx && ctx.texto_oficial) {
     l.push(`TEXTO OFICIAL ÍNTEGRO DE LA DISPOSICIÓN (según el BOE${ctx.texto_recortado ? "; RECORTADO por su longitud: abre el enlace para el resto" : ""}):`);
     l.push(ctx.texto_oficial);
+  } else if (ctx && ctx.texto_disponible) {
+    l.push("TEXTO OFICIAL: NO incluido a propósito, para gastar pocos tokens. Primero dame tu veredicto con lo que hay aquí. Si para decidir (o para analizar si cambia el temario) necesitas leer el documento, dime exactamente qué necesitas (el PDF completo o solo ciertas páginas o artículos) y lo descargo del enlace del BOE y te lo paso.");
   } else {
-    l.push("(No se pudo obtener el texto oficial desde el panel: si tienes acceso a internet, abre los enlaces de arriba; si no, dime qué necesitas que te pegue.)");
+    l.push("(No se pudo obtener el texto oficial desde el panel: si tienes acceso a internet, abre los enlaces de arriba; si no, dime qué necesitas que te pegue. Si necesitas el documento, dime si prefieres el PDF.)");
   }
   l.push("");
   if (normas && (vigiladas.length || (normas.no_vigiladas || []).length)) {

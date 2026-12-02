@@ -65,3 +65,9 @@ def test_el_texto_para_claude_incluye_el_analisis_del_temario_y_la_pista_en_la_t
     for clave in ("temario-export", "TEMARIO: MODIFICAR / YA ESTÁ ACTUALIZADO / NO AFECTA", "NORMAS QUE ESTA DISPOSICIÓN MODIFICA",
                   "vigilancia-boe-estado", "Puede cambiar el temario"):
         assert clave in js, clave
+
+
+def test_el_boton_principal_no_copia_el_texto_integro_y_hay_uno_secundario_que_si():
+    js = (FRONTEND / "admin" / "script.js").read_text(encoding="utf-8")
+    assert 'data-con-texto="1"' in js and "Copiar con el texto del BOE" in js
+    assert "?texto=1" in js and "NO incluido a propósito" in js

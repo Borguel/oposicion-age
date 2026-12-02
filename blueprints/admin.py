@@ -2956,6 +2956,12 @@ def avisos_oficiales_contexto(aviso_id):
     contexto = construir_contexto(db, aviso_id)
     if contexto is None:
         return jsonify({"error": "Aviso no encontrado"}), 404
+    # Por defecto NO se devuelve el texto íntegro (gasta muchos tokens al
+    # pegarlo en el chat): solo con ?texto=1, desde el botón secundario.
+    if request.args.get("texto") != "1":
+        contexto["texto_disponible"] = bool(contexto.get("texto_oficial"))
+        contexto["texto_oficial"] = ""
+        contexto["texto_recortado"] = False
     return jsonify(contexto)
 
 
