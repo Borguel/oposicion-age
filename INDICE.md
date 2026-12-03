@@ -1,6 +1,6 @@
 # Índice del temario
 
-_Generado: 2026-12-01T21:13 UTC_
+_Generado: 2026-12-03T07:57 UTC_
 
 ## AGE — Cuerpo General Administrativo del Estado (AGE, C1)
 
