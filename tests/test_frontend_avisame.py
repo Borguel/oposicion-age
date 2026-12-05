@@ -71,3 +71,9 @@ def test_el_boton_principal_no_copia_el_texto_integro_y_hay_uno_secundario_que_s
     js = (FRONTEND / "admin" / "script.js").read_text(encoding="utf-8")
     assert 'data-con-texto="1"' in js and "Copiar con el texto del BOE" in js
     assert "?texto=1" in js and "NO incluido a propósito" in js
+
+
+def test_el_panel_distingue_las_entradas_de_revisar_a_mano():
+    js = (FRONTEND / "admin" / "script.js").read_text(encoding="utf-8")
+    for clave in ("revisar_a_mano", "_textoParaClaudeRevisarAMano", "Ya lo he revisado", "TEMARIO: MODIFICAR / YA ESTÁ ACTUALIZADO / NO ESTÁ EN EL TEMARIO"):
+        assert clave in js, clave

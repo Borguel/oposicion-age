@@ -49,6 +49,12 @@ def revisar_propuesta(db, cid, estado, *, revisor_uid, revisor_email, automatico
                 return {"error": "Solo se puede revertir un cambio que esté aprobado.", "status": 409}
             return {"error": "Esta propuesta ya ha sido revisada por otra petición.", "status": 409}
 
+        if estado in ("aprobado", "revertido") and d.get("revisar_a_mano"):
+            return {
+                "error": "Esta entrada no lleva ningún cambio automático que aplicar (la IA no pudo prepararlo). "
+                         "Revisa el artículo, edita la ficha en Temario si hace falta y pulsa «Ya lo he revisado».",
+                "status": 409,
+            }
         if estado in ("aprobado", "revertido"):
             if not oposicion_valida(d.get("oposicion")):
                 return {"error": "Oposición no válida en la propuesta", "status": 400}

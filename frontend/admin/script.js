@@ -2774,7 +2774,37 @@ function _diffHtml(texto_eliminar, texto_anadir) {
 // temario (el dueño no es jurista: pide un veredicto claro y en lenguaje
 // sencillo). Incluye el texto oficial del artículo cuando la propuesta lo
 // guardó, para poder compararlo sin ir al BOE.
+function _textoParaClaudeRevisarAMano(c) {
+  const l = [];
+  l.push("Necesito que revises, como experto en oposiciones de la Administración General del Estado (AGE, GACE y Auxiliar) y en derecho, un artículo de una ley que HA CAMBIADO en el BOE y que mi sistema automático no ha podido actualizar en el temario de mi web «Domina tu Opo» (la IA de mi sistema falló o no superó su verificación). No soy jurista: dime claramente si el temario necesita cambios y, si es así, qué texto exacto poner.");
+  l.push("");
+  l.push("DATOS");
+  l.push(`- Oposición: ${c.oposicion || "-"}`);
+  l.push(`- Tema del temario: ${c.bloque_id || ""}/${c.tema_id || ""}`);
+  l.push(`- Ley: ${c.ley_nombre || "-"}${c.boe_id ? ` (${c.boe_id}) https://www.boe.es/buscar/act.php?id=${c.boe_id}` : ""}`);
+  l.push(`- Artículo que cambió: ${c.articulo || "-"}`);
+  l.push(`- Detectado: ${c.fecha_deteccion || "-"}`);
+  l.push(`- Motivo: ${c.motivo_revision || "La IA no pudo preparar el cambio."}`);
+  l.push("");
+  l.push("TEXTO VIGENTE OFICIAL DEL ARTÍCULO (según el BOE, ya consolidado):");
+  l.push(c.texto_vigente_boe || "(no se guardó el texto: ábrelo desde el enlace de la ley)");
+  l.push("");
+  l.push("DÓNDE ESTÁ EL TEMARIO ACTUAL");
+  l.push(`- Fichero en la rama «temario-export» del repositorio oposicion-age: ${c.oposicion}/${c.bloque_id}/${c.tema_id}.md (léelo en el repositorio).`);
+  if ((c.fichas_candidatas || []).length) {
+    l.push("- Fichas de ese tema que pueden contener el artículo:");
+    c.fichas_candidatas.forEach((f) => l.push(`  · ${f.chunk_id} — ${f.titulo || "(sin título)"}`));
+  }
+  l.push("");
+  l.push("QUÉ QUIERO QUE HAGAS");
+  l.push("1. Localiza en el temario la ficha que recoge este artículo (cuidado: puede haber artículos de OTRA ley con el mismo número).");
+  l.push("2. Compara su texto con el texto vigente oficial y dime si está desactualizado, qué cambió exactamente y si afecta a algo más.");
+  l.push("3. Respóndeme con: TEMARIO: MODIFICAR / YA ESTÁ ACTUALIZADO / NO ESTÁ EN EL TEMARIO. Si hay que modificar, dame la ficha (id), el texto exacto a sustituir y el texto nuevo, listos para pegar en el editor de Temario del panel.");
+  return l.join("\n");
+}
+
 function _textoParaClaude(c) {
+  if (c.revisar_a_mano) return _textoParaClaudeRevisarAMano(c);
   const lineas = [];
   lineas.push("Necesito que revises, como experto en oposiciones de la Administración General del Estado (AGE, GACE y Auxiliar) y en derecho, un cambio propuesto para el temario de mi web «Domina tu Opo». No soy jurista: dime claramente si debo APROBAR, DESCARTAR o REVISAR el cambio, y por qué, en lenguaje sencillo.");
   lineas.push("");
@@ -2862,17 +2892,17 @@ async function cargarCambiosTemario() {
       <div class="admin-reporte-cab">
         <span class="admin-reporte-estado ${clase(c.estado)}">${escapeHtml(c.estado)}</span>
         ${c.automatico ? '<span class="admin-reporte-estado admin-estado-auto" title="Lo aplicó la vigilancia del BOE sola, sin esperar a tu aprobación">aplicado automáticamente</span>' : ""}
-        ${c.requiere_revision ? '<span class="admin-reporte-estado admin-estado-revisar" title="El encabezado del artículo cambia (otro número o título): puede ser un artículo de otra ley con el mismo número. Compruébalo antes de aprobar.">revisar con cuidado: cambia el encabezado del artículo</span>' : ""}
+        ${c.revisar_a_mano ? '<span class="admin-reporte-estado admin-estado-revisar" title="La IA no pudo preparar este cambio de forma segura: no hay nada que aprobar, hay que mirar el artículo a mano">revisar a mano: la IA no pudo preparar el cambio</span>' : c.requiere_revision ? '<span class="admin-reporte-estado admin-estado-revisar" title="El encabezado del artículo cambia (otro número o título): puede ser un artículo de otra ley con el mismo número. Compruébalo antes de aprobar.">revisar con cuidado: cambia el encabezado del artículo</span>' : ""}
         ${c.boe_id ? `<span class="admin-reporte-meta boe-ref">Ref: ${escapeHtml(c.boe_id)}</span>` : ""}
         <span class="admin-reporte-meta">${escapeHtml(c.oposicion || "-")} · ${escapeHtml(c.bloque_id || "")}/${escapeHtml(c.tema_id || "")} · ${escapeHtml(fechaCorta(c.fecha_deteccion))}</span>
       </div>
       <p class="admin-reporte-preg">${escapeHtml(c.ley_nombre || c.resumen)}</p>
       ${c.ley_nombre ? `<p class="admin-reporte-meta">${escapeHtml(c.resumen)}</p>` : ""}
-      ${_diffHtml(c.texto_eliminar, c.texto_anadir)}
+      ${c.revisar_a_mano ? `<p class="admin-reporte-meta">${escapeHtml(c.articulo || "")}. No hay cambio automático que aprobar: el artículo cambió en el BOE, pero la IA no consiguió prepararlo de forma segura. Pulsa «Preguntar a Claude», pega el texto en el chat y te diré si el temario necesita cambios y con qué texto. Cuando lo hayas resuelto, pulsa «Ya lo he revisado».</p>` : _diffHtml(c.texto_eliminar, c.texto_anadir)}
       ${c.revisado_por_email ? `<p class="admin-reporte-meta boe-revisado">Aplicado por: ${escapeHtml(c.revisado_por_email)} · Fecha: ${escapeHtml(fechaCorta(c.fecha_revision))}</p>` : ""}
       <div class="boe-card-acciones">
-        ${c.estado === "pendiente" ? `<button class="age-btn age-btn-primary" data-aprobar="${escapeHtml(c.id)}">Aprobar cambio</button>` : ""}
-        ${c.estado === "pendiente" ? `<button class="age-btn age-btn-outline" data-descartar-cambio="${escapeHtml(c.id)}">Ignorar</button>` : ""}
+        ${c.estado === "pendiente" && !c.revisar_a_mano ? `<button class="age-btn age-btn-primary" data-aprobar="${escapeHtml(c.id)}">Aprobar cambio</button>` : ""}
+        ${c.estado === "pendiente" ? `<button class="age-btn age-btn-outline" data-descartar-cambio="${escapeHtml(c.id)}">${c.revisar_a_mano ? "Ya lo he revisado" : "Ignorar"}</button>` : ""}
         ${c.estado === "aprobado" ? `<button class="age-btn age-btn-outline" data-revertir-cambio="${escapeHtml(c.id)}" title="Restaura el texto anterior del fragmento">Revertir</button>` : ""}
         <button class="age-btn age-btn-outline" data-preguntar-claude="${escapeHtml(c.id)}" title="Copia un texto completo con este cambio para pegarlo en un chat con Claude y que te diga si está bien">Preguntar a Claude</button>
       </div>

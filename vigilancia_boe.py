@@ -1346,6 +1346,65 @@ def _subbloques_de_tema(db, coleccion, bloque_id, tema_id):
 _HORAS_DEDUP_PROPUESTA_TEMARIO = 48
 
 
+_MAX_FICHAS_CANDIDATAS_REVISION = 15
+
+
+def _revisiones_a_mano_abiertas(db, boe_id, id_bloque, oposicion, tema_id):
+    """Entradas "Revisar a mano" aún pendientes de este artículo y tema.
+    Consulta solo por boe_id (sin índice compuesto) y filtra en Python."""
+    abiertas = []
+    for doc in db.collection("cambios_temario_propuestos").where("boe_id", "==", boe_id).stream():
+        d = doc.to_dict() or {}
+        if (d.get("revisar_a_mano") and d.get("estado") == "pendiente" and d.get("id_bloque") == id_bloque
+                and d.get("oposicion") == oposicion and d.get("tema_id") == tema_id):
+            abiertas.append(doc)
+    return abiertas
+
+
+def _registrar_revision_a_mano(db, config_ley, boe_id, id_bloque, titulo_articulo, texto_nuevo,
+                               oposicion, bloque_id, tema_id, subbloques):
+    """Cuando la IA no consigue preparar (o verificar) el cambio de un
+    artículo, deja una entrada pendiente en cambios_temario_propuestos con
+    el texto vigente del BOE y las fichas candidatas del tema, marcada
+    "revisar_a_mano": así aparece en Vigilancia BOE -> Cambios de temario
+    (con su botón "Preguntar a Claude") en vez de quedar solo en un correo.
+    Sin duplicados entre reintentos. Nunca propaga errores."""
+    try:
+        if _revisiones_a_mano_abiertas(db, boe_id, id_bloque, oposicion, tema_id):
+            return False
+        db.collection("cambios_temario_propuestos").document().set({
+            "oposicion": oposicion, "bloque_id": bloque_id, "tema_id": tema_id, "subbloque_id": "",
+            "ley_nombre": config_ley["nombre"], "boe_id": boe_id,
+            "fecha_deteccion": datetime.utcnow().isoformat(),
+            "resumen": "La IA no pudo preparar este cambio de forma segura: hay que revisar a mano si el temario recoge la versión actual del artículo.",
+            "texto_eliminar": "", "texto_anadir": "", "estado": "pendiente",
+            "articulo": titulo_articulo, "id_bloque": id_bloque, "subbloque_titulo": "",
+            "texto_vigente_boe": texto_nuevo[:_MAX_CHARS_TEXTO_VIGENTE_GUARDADO],
+            "requiere_revision": True, "revisar_a_mano": True,
+            "motivo_revision": "La IA falló o no superó la verificación: no hay cambio automático que aprobar.",
+            "fichas_candidatas": [
+                {"chunk_id": sb["chunk_id"], "titulo": sb.get("titulo", "")} for sb in subbloques[:_MAX_FICHAS_CANDIDATAS_REVISION]
+            ],
+        })
+        return True
+    except Exception:
+        logger.warning("No se pudo registrar la revisión a mano de %s %s", boe_id, id_bloque, exc_info=True)
+        return False
+
+
+def _cerrar_revisiones_a_mano(db, boe_id, id_bloque, oposicion, tema_id):
+    """Un reintento posterior sí generó la propuesta: la entrada "Revisar a
+    mano" de ese artículo ya no hace falta."""
+    try:
+        for doc in _revisiones_a_mano_abiertas(db, boe_id, id_bloque, oposicion, tema_id):
+            doc.reference.update({
+                "estado": "descartado", "revisado_por_email": "automático (el reintento sí pudo procesarlo)",
+                "fecha_revision": datetime.utcnow().isoformat(),
+            })
+    except Exception:
+        logger.warning("No se pudo cerrar la revisión a mano de %s %s", boe_id, id_bloque, exc_info=True)
+
+
 def _existe_propuesta_pendiente_reciente(db, boe_id, subbloque_id):
     """True si ya hay una propuesta pendiente reciente para este mismo
     artículo (boe_id) y este mismo subbloque de temario -- para no crear un
@@ -1596,9 +1655,17 @@ def detectar_cambios_leyes_vigiladas(db):
                     if "no_procesado" in descartes:
                         bloques_no_procesados.add(id_bloque)
                         _anotar("no_procesado")
+                        # Que el fallo de la IA no se quede solo en un correo:
+                        # entrada visible en el panel ("Revisar a mano").
+                        _registrar_revision_a_mano(
+                            db, config_ley, boe_id, id_bloque, titulo_articulo, texto_nuevo,
+                            oposicion, bloque_id, tema_id, subbloques,
+                        )
                     else:
                         _anotar("sin_coincidencia")
                     continue
+                # Un reintento que sí funciona sustituye a la entrada "Revisar a mano".
+                _cerrar_revisiones_a_mano(db, boe_id, id_bloque, oposicion, tema_id)
                 if _existe_propuesta_pendiente_reciente(db, boe_id, propuesta["chunk_id_afectado"]):
                     _anotar("ya_pendiente")
                     continue

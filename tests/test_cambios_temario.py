@@ -390,3 +390,75 @@ def test_aprobar_un_cambio_marca_a_revisar_las_preguntas_de_ese_articulo(db):
     marcadas = preguntas_a_revisar(db)
     assert [p["pregunta"] for p in marcadas] == ["¿Periodo de prueba?"]
     assert "Artículo 14" in marcadas[0]["motivo"]
+
+
+# ------------------------------------------------ «Revisar a mano» (la IA falló)
+
+def _vigilar_con_ia_que_falla(db, ley=None):
+    def _no_procesa(texto, subbloques, nombre=None, descartes=None):
+        if descartes is not None:
+            descartes.append("no_procesado")
+        return None
+
+    from tests.test_vigilancia_boe import _get_con_bloques
+
+    versiones = {"a14": ("2026-11-19", "Artículo 14. Texto nuevo.")}
+    with patch("vigilancia_boe.LEYES_VIGILADAS", {"BOE-A-2015-11430": ley or _ley(auto_aplicar=True)}), \
+         patch("vigilancia_boe.requests.get", side_effect=_get_con_bloques("2026-11-19", versiones, [])), \
+         patch("generador_diff_temario.generar_propuesta_cambio", side_effect=_no_procesa), \
+         patch("vigilancia_boe.enviar_email_alerta_cambios_temario_aplicados"):
+        return vigilancia_boe.detectar_cambios_leyes_vigiladas(db)
+
+
+def test_si_la_ia_falla_el_articulo_queda_visible_en_el_panel_como_revisar_a_mano(db):
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
+
+    _vigilar_con_ia_que_falla(db)
+
+    (p,) = _propuestas(db)
+    assert p["revisar_a_mano"] is True and p["estado"] == "pendiente" and p["requiere_revision"] is True
+    assert p["texto_eliminar"] == "" and p["texto_anadir"] == ""
+    assert "Texto nuevo" in p["texto_vigente_boe"] and p["articulo"].startswith("Artículo 14")
+    assert p["fichas_candidatas"] == [{"chunk_id": "c1", "titulo": "Estatuto de los Trabajadores"}]
+
+
+def test_los_reintentos_no_duplican_la_entrada_de_revisar_a_mano(db):
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
+    _vigilar_con_ia_que_falla(db)
+    db.sembrar(("config", "vigilancia_boe"), {"leyes_fecha_vista": {}})  # el reintento vuelve a verla
+    _vigilar_con_ia_que_falla(db)
+    assert len(_propuestas(db)) == 1
+
+
+def test_una_entrada_de_revisar_a_mano_no_se_puede_aprobar_ni_revertir(db):
+    from cambios_temario import revisar_propuesta
+
+    db.sembrar(("cambios_temario_propuestos", "r1"), {
+        "estado": "pendiente", "revisar_a_mano": True, "oposicion": "GACE", "bloque_id": "bloque_05",
+        "tema_id": "tema_07", "subbloque_id": "", "texto_eliminar": "", "texto_anadir": "",
+    })
+    r = revisar_propuesta(db, "r1", "aprobado", revisor_uid="u", revisor_email="a@x.com")
+    assert r["status"] == 409 and "no lleva ningún cambio automático" in r["error"]
+    assert db.leer(("cambios_temario_propuestos", "r1"))["estado"] == "pendiente"
+    # «Ya lo he revisado» (descartar) sí se puede.
+    assert revisar_propuesta(db, "r1", "descartado", revisor_uid="u", revisor_email="a@x.com").get("ok") is True
+
+
+def test_si_un_reintento_si_funciona_la_entrada_de_revisar_a_mano_se_cierra_sola(db):
+    db.sembrar(_CHUNK, {"titulo": "Estatuto de los Trabajadores", "texto": _TEXTO_ANTES})
+    _vigilar_con_ia_que_falla(db)
+    db.sembrar(("config", "vigilancia_boe"), {"leyes_fecha_vista": {}})
+
+    creadas, _, _ = _ejecutar_vigilancia(db, _ley(auto_aplicar=False))
+
+    assert creadas == 1
+    estados = sorted((p.get("revisar_a_mano", False), p["estado"]) for p in _propuestas(db))
+    assert estados == [(False, "pendiente"), (True, "descartado")]
+
+
+def test_el_listado_del_panel_marca_las_entradas_de_revisar_a_mano(db, client):
+    db.sembrar(("cambios_temario_propuestos", "r1"), {"estado": "pendiente", "revisar_a_mano": True, "motivo_revision": "x",
+                                                      "fichas_candidatas": [{"chunk_id": "c1", "titulo": "T"}]})
+    with _como_admin():
+        d = client.get("/admin/api/cambios-temario", headers=_AUTH).get_json()
+    assert d["cambios"][0]["revisar_a_mano"] is True and d["cambios"][0]["fichas_candidatas"][0]["chunk_id"] == "c1"

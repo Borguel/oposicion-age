@@ -1000,7 +1000,7 @@ def enviar_email_alerta_cambios_temario_aplicados(destinatario, cambios, resto=N
     secciones_resto = [
         ("pendiente", "Pendientes de tu aprobación (panel → Vigilancia BOE → Cambios de temario)"),
         ("revisar", "Pendientes, revísalos con cuidado: el encabezado del artículo o el título de la ficha no cuadra (puede ser otra ley)"),
-        ("no_procesado", "No se pudieron procesar (la IA falló o no superó la verificación): se reintenta en los próximos días"),
+        ("no_procesado", "No se pudieron procesar (la IA falló o no superó la verificación): se reintenta en los próximos días y mientras tanto los verás en el panel → Vigilancia BOE → Cambios de temario, marcados «Revisar a mano»"),
     ]
     bloque_resto = ""
     for clave, titulo in secciones_resto:
