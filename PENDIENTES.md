@@ -1,6 +1,6 @@
 # Pendiente de revisar
 
-_Generado: 2026-12-05T15:50 UTC_
+_Generado: 2026-12-06T15:51 UTC_
 
 ## Cambios de temario propuestos o aplicados solos (últimos 14 días): 1
 
@@ -35,6 +35,7 @@ En el supuesto de contratos de trabajo de duración determinada que se concierte
 _Ninguna._
 
 
-## Avisos oficiales pendientes de publicar: 0
+## Avisos oficiales pendientes de publicar: 1
 
-_Ninguno._
+- **Detalle de convocatoria** (AUXILIAR · aprobados) · detectado 2026-12-06
+  - BOE: - · INAP: https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?idConvocatoria=218521&tipoBusqueda=CONVOCATORIAS
