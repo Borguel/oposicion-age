@@ -75,3 +75,23 @@ def test_las_guias_y_el_hub_enlazan_a_las_paginas_de_temario():
         guia = (FRONTEND / cfg["guia"] / "index.html").read_text(encoding="utf-8")
         assert f'href="/{slug}/"' in guia, slug
         assert f'href="/{slug}/"' in (FRONTEND / "oposiciones" / "index.html").read_text(encoding="utf-8"), slug
+
+
+def test_las_paginas_con_mas_trafico_llevan_el_aviso_de_convocatoria_que_caduca_solo():
+    paginas = [
+        "blog/nota-de-corte-gace-administrativo-2026", "blog/descarga-temario-oficial-gratis",
+        "blog/lista-definitiva-aprobados-administrativo-estado-2026", "blog/examen-administrativo-estado-2025",
+        "blog/cuanto-tarda-aprobar-oposicion-estado", "blog/como-inscribirse-oposicion-estado",
+        *g.OPOSICIONES,
+    ]
+    for slug in paginas:
+        html = (FRONTEND / slug / "index.html").read_text(encoding="utf-8")
+        assert 'data-visible-hasta="2026-12-28"' in html and "/assets/caducidad.js" in html, slug
+        assert "/blog/convocatoria-" in html, slug
+
+
+def test_las_paginas_de_temario_hablan_de_turno_libre_y_aclaran_la_promocion_interna():
+    for slug in g.OPOSICIONES:
+        html = (FRONTEND / slug / "index.html").read_text(encoding="utf-8")
+        assert "turno libre" in html.split("<h1>")[0], slug  # título y descripción
+        assert "promoción interna" in html and "turno libre" in html, slug

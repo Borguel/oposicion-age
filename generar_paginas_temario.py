@@ -37,20 +37,23 @@ OPOSICIONES = {
     "temario-gace": {
         "guia": "oposicion-gace", "clave": "GACE", "corto": "GACE", "nombre": "Cuerpo de Gestión de la Administración Civil del Estado",
         "subgrupo": "A2", "boe": "https://www.boe.es/biblioteca_juridica/codigos/codigo.php?modo=2&id=443_Normativa_para_ingreso_en_el_Cuerpo_de_Gestion_de_la_Administracion_Civil_del_Estado",
-        "titulo": "Temario GACE 2026 en PDF: {n} temas oficiales",
-        "descripcion": "Temario oficial de GACE (A2) en PDF gratis: los {n} temas por bloques, enlace al BOE y tests por tema. Programa de la convocatoria 2026.",
+        "titulo": "Temario GACE 2026 en PDF (turno libre): {n} temas",
+        "descripcion": "Temario oficial de GACE (Cuerpo de Gestión, A2) turno libre en PDF gratis: los {n} temas por bloques, enlace al BOE y tests por tema. Convocatoria 2026.",
+        "convocatoria": ("1.255 plazas", "/blog/convocatoria-gace-oep-2026/"),
     },
     "temario-administrativo-estado": {
         "guia": "oposicion-administrativo-estado-c1", "clave": "AGE", "corto": "Administrativo del Estado", "nombre": "Cuerpo General Administrativo de la Administración del Estado",
         "subgrupo": "C1", "boe": "https://www.boe.es/biblioteca_juridica/codigos/codigo.php?modo=2&id=442_Normativa_para_ingreso_en_el_Cuerpo_General_Administrativo_de_la_Administracion_del_Estado",
-        "titulo": "Temario Administrativo del Estado 2026 en PDF ({n} temas)",
-        "descripcion": "Temario oficial de Administrativo del Estado (C1) en PDF gratis: los {n} temas por bloques, enlace al BOE y tests por tema. Convocatoria 2026.",
+        "titulo": "Temario Administrativo del Estado 2026 PDF, turno libre",
+        "descripcion": "Temario oficial de Administrativo del Estado (C1) turno libre en PDF gratis: los {n} temas por bloques, enlace al BOE y tests por tema. Convocatoria 2026.",
+        "convocatoria": ("2.300 plazas", "/blog/convocatoria-administrativo-estado-oep-2026/"),
     },
     "temario-auxiliar-administrativo": {
         "guia": "oposicion-auxiliar-administrativo-estado", "clave": "AUXILIAR", "corto": "Auxiliar Administrativo", "nombre": "Cuerpo General Auxiliar de la Administración del Estado",
         "subgrupo": "C2", "boe": "https://www.boe.es/biblioteca_juridica/codigos/codigo.php?id=435&modo=2&nota=0",
-        "titulo": "Temario Auxiliar Administrativo 2026 en PDF ({n} temas)",
-        "descripcion": "Temario oficial de Auxiliar Administrativo del Estado (C2) en PDF gratis: los {n} temas, enlace al BOE y tests por tema. Convocatoria 2026.",
+        "titulo": "Temario Auxiliar Administrativo 2026 PDF, turno libre",
+        "descripcion": "Temario oficial de Auxiliar Administrativo del Estado (C2) turno libre en PDF gratis: los {n} temas, enlace al BOE y tests por tema. Convocatoria 2026.",
+        "convocatoria": ("1.450 plazas", "/blog/convocatoria-auxiliar-administrativo-estado-oep-2026/"),
     },
 }
 
@@ -118,6 +121,8 @@ def _faq(cfg, n, slug, bloques=()):
         ("¿Es gratis y está actualizado?",
          "Sí, es gratis y sin registro. El texto legal que enlazamos es el consolidado del BOE, que se actualiza cada vez que cambia una norma. "
          "El listado de temas es el del programa oficial de la última convocatoria."),
+        (f"¿Es el temario de {c} de turno libre o de promoción interna?",
+         f"La lista de esta página es el programa del turno libre (acceso libre) de {c}. La promoción interna tiene su propia convocatoria y su propio programa: consúltalo en la convocatoria oficial."),
         (f"¿Cómo estudio el temario de {c} después de descargarlo?",
          f"En Domina tu Opo tienes el temario de {c} dividido en temas, con tests ilimitados por tema o por bloque, simulacros con preguntas de exámenes oficiales y seguimiento de tus fallos."),
     ]
@@ -189,10 +194,14 @@ def html_pagina(slug, cfg, bloques, hoy):
     <span class="guia-hero-etiqueta">Temario oficial · actualizado el {fecha_larga(hoy)}</span>
     <h1>Temario {_e(cfg['corto'])} 2026 en PDF: {n} temas oficiales</h1>
     <p class="guia-intro">
-      El programa oficial del <strong>{_e(cfg['nombre'])}</strong> ({cfg['subgrupo']}), con sus {n} temas
+      El programa oficial del <strong>{_e(cfg['nombre'])}</strong> ({cfg['subgrupo']}) por turno libre, con sus {n} temas
       organizados por bloques. Descarga gratis el índice del temario en PDF, con enlaces al BOE, o entra
       al Código electrónico oficial para tener el texto legal completo y siempre actualizado.
     </p>
+    <div class="guia-aviso-fuente" data-visible-hasta="2026-12-28">
+      <span data-icon="informacion" data-icon-size="16"></span>
+      <span><strong>Convocatoria abierta:</strong> el BOE del 26 de noviembre de 2026 publicó {cfg['convocatoria'][0]} y el plazo de inscripción sigue abierto hasta finales de diciembre. <a href="{cfg['convocatoria'][1]}">Requisitos, examen y cómo inscribirte</a>.</span>
+    </div>
     <div class="guia-cta-fila">
       <a class="age-btn age-btn-primary" href="{pdf}" download>Descargar el índice del temario (PDF)</a>
       <a class="age-btn age-btn-outline" href="{_e(cfg['boe'])}" target="_blank" rel="noopener">Código oficial del BOE ↗</a>
@@ -251,6 +260,7 @@ def html_pagina(slug, cfg, bloques, hoy):
   <script type="module" src="/assets/auth.js"></script>
   <script type="module" src="/assets/iconos-pagina.js"></script>
   <script type="module" src="/assets/avisame.js"></script>
+  <script src="/assets/caducidad.js" defer></script>
 </body>
 </html>
 """
