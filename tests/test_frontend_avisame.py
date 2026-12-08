@@ -77,3 +77,9 @@ def test_el_panel_distingue_las_entradas_de_revisar_a_mano():
     js = (FRONTEND / "admin" / "script.js").read_text(encoding="utf-8")
     for clave in ("revisar_a_mano", "_textoParaClaudeRevisarAMano", "Ya lo he revisado", "TEMARIO: MODIFICAR / YA ESTÁ ACTUALIZADO / NO ESTÁ EN EL TEMARIO"):
         assert clave in js, clave
+
+
+def test_el_panel_avisa_de_las_fechas_no_confirmadas_y_de_los_avisos_por_busqueda_web():
+    js = (FRONTEND / "admin" / "script.js").read_text(encoding="utf-8")
+    for clave in ("fecha de publicación no confirmada", "NO CONFIRMADA", "más propensos a errores"):
+        assert clave in js, clave

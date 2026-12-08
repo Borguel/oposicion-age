@@ -937,23 +937,98 @@ class TestDetectarAvisosInap:
         estado = db.leer(("config", "vigilancia_boe"))
         assert "https://inap.es/age-admitidos" in estado["avisos_inap_urls_vistas"]
 
-    def test_titulo_vacio_tras_limpiar_usa_el_dominio_como_respaldo(self, db):
-        # buscar_web_deepseek ya limpia el HTML del título -- pero si una
-        # página devuelve un "title" que era puro marcado (nada de texto
-        # real), queda vacío. Un aviso sin título en /admin es tan confuso
-        # como uno con HTML en crudo (visto en producción, 06/11/2026), así
-        # que se usa el dominio como título legible de respaldo.
+    SNIPPET_LARGO = "Resolución de la Comisión Permanente de Selección por la que se aprueba la relación de aprobados del ejercicio único del Cuerpo General Auxiliar"
+
+    def test_titulo_generico_sin_resumen_util_no_llega_ni_a_la_ia(self, db):
+        # «Detalle de convocatoria» (visto en producción, dic-2026) no dice qué
+        # se publica: sin un resumen con contenido, no se evalúa ni se crea.
+        with patch("vigilancia_boe.buscar_web_deepseek", side_effect=[
+            [self._resultado("https://administracion.gob.es/x?id=1", titulo="Detalle de convocatoria - administracion.gob.es", snippet="Ver")], [], [],
+        ]), patch("vigilancia_boe.call_deepseek_api") as mock_ia:
+            creados = vigilancia_boe.detectar_avisos_inap(db)
+        assert creados == 0
+        mock_ia.assert_not_called()
+        assert "https://administracion.gob.es/x" in db.leer(("config", "vigilancia_boe"))["avisos_inap_urls_vistas"]
+
+    def test_titulo_generico_con_resumen_usa_el_titulo_descriptivo_de_la_ia(self, db):
         respuesta_ia = (
-            '{"resultados": [{"indice": 0, "relevante": true, "oposiciones": ["GACE"], '
-            '"tipo": "lista_admitidos", "motivo": "motivo"}]}'
+            '{"resultados": [{"indice": 0, "relevante": true, "duplicado": false, "oposiciones": ["AUXILIAR"], '
+            '"tipo": "aprobados", "fecha_publicacion": null, "titulo_descriptivo": "Auxiliar: relación de aprobados del ejercicio único", '
+            '"motivo": "motivo"}]}'
         )
         with patch("vigilancia_boe.buscar_web_deepseek", side_effect=[
-            [self._resultado("https://www.inap.es/gace-admitidos", titulo="")], [], [],
+            [self._resultado("https://administracion.gob.es/x?id=2", titulo="Detalle de convocatoria", snippet=self.SNIPPET_LARGO)], [], [],
         ]), patch("vigilancia_boe.call_deepseek_api", return_value=respuesta_ia):
-            vigilancia_boe.detectar_avisos_inap(db)
+            creados = vigilancia_boe.detectar_avisos_inap(db)
+        assert creados == 1
+        d = list(db.collection("avisos_oficiales").stream())[0].to_dict()
+        assert d["titulo"] == "Auxiliar: relación de aprobados del ejercicio único"
 
-        avisos = list(db.collection("avisos_oficiales").stream())
-        assert avisos[0].to_dict()["titulo"] == "Resultado de búsqueda en inap.es"
+    def test_titulo_generico_sin_titulo_descriptivo_no_crea_aviso(self, db):
+        respuesta_ia = '{"resultados": [{"indice": 0, "relevante": true, "oposiciones": ["AUXILIAR"], "tipo": "aprobados", "motivo": "m"}]}'
+        with patch("vigilancia_boe.buscar_web_deepseek", side_effect=[
+            [self._resultado("https://administracion.gob.es/x?id=3", titulo="Detalle de convocatoria", snippet=self.SNIPPET_LARGO)], [], [],
+        ]), patch("vigilancia_boe.call_deepseek_api", return_value=respuesta_ia):
+            assert vigilancia_boe.detectar_avisos_inap(db) == 0
+
+    def test_una_url_ya_registrada_en_otro_aviso_se_descarta_sin_llamar_a_la_ia(self, db):
+        db.sembrar(("avisos_oficiales", "a1"), {"titulo": "Lista", "estado": "descartado", "url_inap": "https://inap.es/gace-admitidos?utm=1",
+                                                "fecha_deteccion": "2026-12-01T10:00:00"})
+        with patch("vigilancia_boe.buscar_web_deepseek", side_effect=[[self._resultado("https://inap.es/gace-admitidos")], [], []]), \
+             patch("vigilancia_boe.call_deepseek_api") as mock_ia:
+            assert vigilancia_boe.detectar_avisos_inap(db) == 0
+        mock_ia.assert_not_called()
+
+    def test_la_ia_recibe_los_avisos_ya_registrados_y_los_duplicados_no_se_crean(self, db):
+        db.sembrar(("avisos_oficiales", "a1"), {
+            "titulo": "Resolución: aprobados del ejercicio único de Auxiliar Administrativo", "tipo": "lista_admitidos",
+            "oposiciones": ["AUXILIAR"], "estado": "publicado", "fecha_boe": "20261015", "fecha_deteccion": "2026-10-15T10:00:00",
+        })
+        respuesta_ia = '{"resultados": [{"indice": 0, "relevante": false, "duplicado": true}]}'
+        with patch("vigilancia_boe.buscar_web_deepseek", side_effect=[
+            [self._resultado("https://administracion.gob.es/otro?idRegistro=9", titulo="Aprobados del ejercicio único Auxiliar", snippet=self.SNIPPET_LARGO)], [], [],
+        ]), patch("vigilancia_boe.call_deepseek_api", return_value=respuesta_ia) as mock_ia:
+            creados = vigilancia_boe.detectar_avisos_inap(db)
+        assert creados == 0
+        prompt = mock_ia.call_args.kwargs["messages"][0]["content"]
+        assert "AVISOS YA REGISTRADOS" in prompt and "20261015" in prompt and "aprobados del ejercicio único de Auxiliar" in prompt
+        assert "duplicado=true" in prompt
+
+    def test_con_fecha_explicita_se_guarda_confirmada_y_sin_ella_se_marca_no_confirmada(self, db):
+        con_fecha = ('{"resultados": [{"indice": 0, "relevante": true, "oposiciones": ["GACE"], "tipo": "lista_admitidos", '
+                     '"fecha_publicacion": "20261203", "motivo": "m"}]}')
+        sin_fecha = ('{"resultados": [{"indice": 0, "relevante": true, "oposiciones": ["GACE"], "tipo": "lista_admitidos", '
+                     '"fecha_publicacion": null, "motivo": "m"}]}')
+        for url, respuesta in (("https://inap.es/a", con_fecha), ("https://inap.es/b", sin_fecha)):
+            with patch("vigilancia_boe.buscar_web_deepseek", side_effect=[[self._resultado(url, titulo="Lista de admitidos GACE primer ejercicio")], [], []]), \
+                 patch("vigilancia_boe.call_deepseek_api", return_value=respuesta):
+                vigilancia_boe.detectar_avisos_inap(db)
+        por_url = {d.to_dict()["url_inap"]: d.to_dict() for d in db.collection("avisos_oficiales").stream()}
+        assert por_url["https://inap.es/a"]["fecha_boe"] == "20261203" and por_url["https://inap.es/a"]["fecha_confirmada"] is True
+        assert por_url["https://inap.es/b"]["fecha_confirmada"] is False
+        assert por_url["https://inap.es/b"]["fecha_boe"] == datetime.utcnow().strftime("%Y%m%d")
+
+    def test_una_fecha_inventada_en_el_futuro_se_ignora(self, db):
+        futura = ('{"resultados": [{"indice": 0, "relevante": true, "oposiciones": ["GACE"], "tipo": "lista_admitidos", '
+                  '"fecha_publicacion": "29991231", "motivo": "m"}]}')
+        with patch("vigilancia_boe.buscar_web_deepseek", side_effect=[[self._resultado("https://inap.es/c", titulo="Lista de admitidos GACE primer ejercicio")], [], []]), \
+             patch("vigilancia_boe.call_deepseek_api", return_value=futura):
+            vigilancia_boe.detectar_avisos_inap(db)
+        assert list(db.collection("avisos_oficiales").stream())[0].to_dict()["fecha_confirmada"] is False
+
+
+def test_titulo_generico_reconoce_los_casos_reales_y_deja_pasar_los_buenos():
+    f = vigilancia_boe._titulo_generico
+    for malo in ("Detalle de convocatoria", "Detalle de empleo - administracion.gob.es", "Resultados", "", "Convocatoria", "Lista admitidos"):
+        assert f(malo) is True, malo
+    for bueno in ("Resolución por la que se aprueba la lista definitiva de admitidos al Cuerpo General Auxiliar",
+                  "Nota de corte del primer ejercicio del Cuerpo de Gestión"):
+        assert f(bueno) is False, bueno
+
+
+def test_los_avisos_del_boe_siguen_siendo_de_fecha_confirmada(db):
+    vigilancia_boe._guardar_aviso_oficial(db, "Título", ["AGE"], "convocatoria", "20261126", url="https://boe.es/x")
+    assert list(db.collection("avisos_oficiales").stream())[0].to_dict()["fecha_confirmada"] is True
 
 
 def _get_con_bloques_que_fallan(fecha_ley, ids, llamadas):

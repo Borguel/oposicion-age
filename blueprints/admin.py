@@ -2940,6 +2940,8 @@ def avisos_oficiales_listar():
             "url_boe": d.get("url_boe", ""),
             "url_inap": d.get("url_inap", ""),
             "fecha_boe": d.get("fecha_boe", ""),
+            # Los avisos antiguos (sin el campo) vienen del BOE: fecha real.
+            "fecha_confirmada": d.get("fecha_confirmada", True) is not False,
             "estado": d.get("estado", "pendiente"),
             "fecha_deteccion": d.get("fecha_deteccion", ""),
             "revisado_por_email": d.get("revisado_por_email", ""),

@@ -2950,7 +2950,7 @@ async function cargarAvisosOficiales() {
     <div class="admin-reporte">
       <div class="admin-reporte-cab">
         <span class="admin-reporte-estado ${clase(a.estado)}">${escapeHtml(a.estado)}</span>
-        <span class="admin-reporte-meta">${escapeHtml((a.oposiciones || []).join(" + ") || "-")} · ${escapeHtml(a.tipo_personalizado || ETIQUETA_TIPO_AVISO_MANUAL[a.tipo] || a.tipo || "")} · detectado ${escapeHtml(fechaCorta(a.fecha_deteccion))}</span>
+        <span class="admin-reporte-meta">${escapeHtml((a.oposiciones || []).join(" + ") || "-")} · ${escapeHtml(a.tipo_personalizado || ETIQUETA_TIPO_AVISO_MANUAL[a.tipo] || a.tipo || "")} · detectado ${escapeHtml(fechaCorta(a.fecha_deteccion))}${a.fecha_confirmada === false ? " · ⚠️ fecha de publicación no confirmada" : ""}</span>
       </div>
       <p class="admin-reporte-preg">${escapeHtml(a.titulo)}</p>
       ${a.resumen ? `<p class="admin-reporte-motivo">${escapeHtml(a.resumen)}</p>` : ""}
@@ -3019,7 +3019,12 @@ function _textoParaClaudeAviso(a, ctx) {
   l.push(`- Título: ${a.titulo || "-"}`);
   l.push(`- Oposiciones a las que lo asignó el sistema: ${(a.oposiciones || []).join(", ") || "ninguna"}`);
   l.push(`- Tipo asignado: ${a.tipo_personalizado || ETIQUETA_TIPO_AVISO_MANUAL[a.tipo] || a.tipo || "-"}`);
-  l.push(`- Fecha en el BOE: ${a.fecha_boe || "-"} · Detectado: ${a.fecha_deteccion || "-"}`);
+  l.push(a.fecha_confirmada === false
+    ? `- Fecha de publicación: NO CONFIRMADA (la ${a.fecha_boe || "-"} es solo cuando lo detectó el sistema; comprueba la fecha real en el enlace) · Detectado: ${a.fecha_deteccion || "-"}`
+    : `- Fecha en el BOE: ${a.fecha_boe || "-"} · Detectado: ${a.fecha_deteccion || "-"}`);
+  if (a.fecha_confirmada === false || (ctx && /búsqueda web/.test(ctx.origen || ""))) {
+    l.push("- ATENCIÓN: los avisos detectados por búsqueda web son los más propensos a errores (título genérico, fecha equivocada, o repetir algo ya publicado en otro portal). Desconfía y compáralo con los avisos ya publicados.");
+  }
   l.push(`- Estado actual: ${a.estado}${a.revisado_por_email ? ` (revisado por ${a.revisado_por_email})` : ""}`);
   if (ctx) l.push(`- Cómo se detectó: ${ctx.origen}${ctx.boe_id ? ` (${ctx.boe_id})` : ""}`);
   l.push(`- Resumen / motivo que dio la detección: ${a.resumen || "-"}`);

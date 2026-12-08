@@ -751,11 +751,15 @@ _CONSULTAS_VIGILANCIA_INAP = (
 )
 
 
-def _prompt_relevancia_inap(resultados):
+def _prompt_relevancia_inap(resultados, existentes=None):
     listado = "\n".join(
         f"{i}: TÍTULO: {r['titulo']}\n   RESUMEN: {r['snippet'][:300]}\n   URL: {r['url']}"
         for i, r in enumerate(resultados)
     )
+    ya_listados = "\n".join(
+        f"- {e.get('fecha_boe') or '-'} · {e.get('tipo') or '-'} · {','.join(e.get('oposiciones') or [])} · {e.get('titulo') or ''}"
+        for e in (existentes or [])
+    ) or "(ninguno)"
     system = (
         "Eres un analista que vigila publicaciones de la Comisión Permanente de Selección / INAP para "
         "una web de preparación de oposiciones a 3 cuerpos de la Administración General del Estado por "
@@ -771,29 +775,44 @@ def _prompt_relevancia_inap(resultados):
         "AGE, GACE, AUXILIAR -- afecta, y qué tipo de publicación es (una de: \"convocatoria\", "
         "\"lista_admitidos\", \"aprobados\", \"fecha_examen\", \"tribunal\", \"llamamiento_extraordinario\"; "
         "si no estás seguro del tipo exacto pero sí de que es relevante, usa \"lista_admitidos\").\n\n"
+        "AVISOS YA REGISTRADOS (publicados, pendientes o descartados) -- NO repitas lo que ya está:\n"
+        f"{ya_listados}\n"
+        "Si un resultado es el MISMO documento o la MISMA fase de un proceso ya registrado (aunque venga de "
+        "otro portal o con otra URL: administracion.gob.es suele volver a listar lo que ya publicó el INAP), "
+        "devuelve relevante=false y duplicado=true. Si es una fase distinta (p. ej. la relación DEFINITIVA "
+        "de aprobados tras la provisional) o una convocatoria nueva, sí es relevante.\n\n"
+        "Además: \"fecha_publicacion\" (AAAAMMDD) SOLO si el título o el resumen la dicen explícitamente; "
+        "si no, null -- nunca la deduzcas ni uses la de hoy. \"titulo_descriptivo\": si el título original es "
+        "pobre o genérico (p. ej. \"Detalle de convocatoria\"), un título claro de una línea que diga qué "
+        "se publica y para qué cuerpo, basado SOLO en el resumen; si ya es descriptivo, null.\n\n"
         "Devuelve ÚNICAMENTE un JSON con esta forma exacta, con una entrada por cada resultado recibido "
         "(mismo índice que en el enunciado), sin texto adicional:\n"
-        '{"resultados": [{"indice": 0, "relevante": true, "oposiciones": ["AGE"], "tipo": "lista_admitidos", '
+        '{"resultados": [{"indice": 0, "relevante": true, "duplicado": false, "oposiciones": ["AGE"], '
+        '"tipo": "lista_admitidos", "fecha_publicacion": null, "titulo_descriptivo": null, '
         '"motivo": "una frase breve"}]}'
     )
     user = f"RESULTADOS:\n{listado}"
     return system, user
 
 
-def _clasificar_relevancia_inap_con_ia(resultados):
+_PATRON_FECHA_AAAAMMDD = re.compile(r"^\d{8}$")
+
+
+def _clasificar_relevancia_inap_con_ia(resultados, existentes=None, descartes=None):
     """Misma filosofía que _clasificar_relevancia_temario_con_ia: una sola
     llamada a DeepSeek para TODOS los resultados del ciclo (nunca una por
-    resultado). Devuelve {indice: {"oposiciones": [...], "tipo": "...",
-    "motivo": "..."}} solo para los índices que la IA considera relevantes;
-    ante cualquier fallo devuelve {} -- un ciclo sin esta clasificación no
-    es peor que no tener detectar_avisos_inap en absoluto."""
+    resultado). Devuelve {indice: {"oposiciones", "tipo", "motivo",
+    "fecha_publicacion" (o None), "titulo_descriptivo" (o None)}} solo para
+    los índices relevantes; `descartes` (lista opcional) recibe los índices
+    que la IA marcó como duplicado. Ante cualquier fallo devuelve {} -- un
+    ciclo sin esta clasificación no es peor que no tener detectar_avisos_inap."""
     if not resultados:
         return {}
-    system, user = _prompt_relevancia_inap(resultados)
+    system, user = _prompt_relevancia_inap(resultados, existentes)
     raw = call_deepseek_api(
         messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
         temperature=0.0,
-        max_tokens=min(4000, 200 + 150 * len(resultados)),
+        max_tokens=min(4000, 300 + 200 * len(resultados)),
         response_format_json=True,
     )
     if not raw:
@@ -808,20 +827,64 @@ def _clasificar_relevancia_inap_con_ia(resultados):
     tipos_validos = set(_TIPO_POR_PALABRA_CLAVE.values()) | {"aprobados"}
     salida = {}
     for entrada in (datos.get("resultados") or []):
-        if not isinstance(entrada, dict) or entrada.get("relevante") is not True:
+        if not isinstance(entrada, dict):
             continue
         try:
             indice = int(entrada.get("indice"))
         except (TypeError, ValueError):
             continue
+        if entrada.get("duplicado") is True:
+            if descartes is not None:
+                descartes.append(indice)
+            continue
+        if entrada.get("relevante") is not True:
+            continue
         oposiciones = [o for o in (entrada.get("oposiciones") or []) if o in oposiciones_validas]
         tipo = entrada.get("tipo") if entrada.get("tipo") in tipos_validos else "lista_admitidos"
+        fecha = str(entrada.get("fecha_publicacion") or "").strip().replace("-", "")
+        titulo_desc = str(entrada.get("titulo_descriptivo") or "").strip()
         salida[indice] = {
             "oposiciones": oposiciones or list(oposiciones_validas),
             "tipo": tipo,
             "motivo": str(entrada.get("motivo") or "").strip()[:300],
+            "fecha_publicacion": fecha if _PATRON_FECHA_AAAAMMDD.match(fecha) and _fecha_no_futura(fecha) else None,
+            "titulo_descriptivo": titulo_desc[:200] or None,
         }
     return salida
+
+
+def _fecha_no_futura(fecha_aaaammdd):
+    try:
+        return datetime.strptime(fecha_aaaammdd, "%Y%m%d").date() <= datetime.utcnow().date()
+    except ValueError:
+        return False
+
+
+# Títulos que no dicen NADA de qué se publica (portales que titulan cada ficha
+# igual): sin su resumen, el panel no puede juzgarlos.
+_TITULOS_GENERICOS = {
+    "detalle de convocatoria", "detalle de empleo", "detalle", "detalle del empleo", "resultados empleo",
+    "resultados de empleo", "convocatoria", "convocatorias", "empleo publico", "inicio", "resultados",
+    "ficha de convocatoria", "ficha", "busqueda de convocatorias",
+}
+_SUFIJOS_PORTAL = re.compile(r"\s*[-|–—·]\s*(administracion\.gob\.es|inap\.es|inap|punto de acceso general|administraci[oó]n\.gob\.es)\s*$", re.IGNORECASE)
+
+
+def _titulo_generico(titulo):
+    """True si el título es genérico («Detalle de convocatoria») o demasiado
+    corto para saber qué se publica."""
+    t = _normalizar_para_comparar(_SUFIJOS_PORTAL.sub("", titulo or ""))
+    if not t:
+        return True
+    return t in _TITULOS_GENERICOS or len(t.split()) < 3
+
+
+def _avisos_registrados_para_comparar(db, limite=30):
+    """Avisos ya registrados (cualquier estado) más recientes: para que la IA
+    no repita lo ya publicado/descartado y para el descarte por URL."""
+    avisos = [doc.to_dict() or {} for doc in db.collection("avisos_oficiales").stream()]
+    avisos.sort(key=lambda a: a.get("fecha_deteccion", ""), reverse=True)
+    return avisos[:limite]
 
 
 def _normalizar_url(url):
@@ -861,6 +924,13 @@ def detectar_avisos_inap(db):
     candidatos = []  # [{"titulo", "url", "snippet"}]
     urls_nuevas_este_ciclo = set()
     consultas_realizadas = 0
+    genericos_descartados = 0
+    # Avisos ya registrados (publicados, pendientes o descartados): se usan
+    # para descartar por URL y para que la IA no repita lo que ya está.
+    registrados = _avisos_registrados_para_comparar(db)
+    urls_registradas = {
+        _normalizar_url(a.get(campo)) for a in registrados for campo in ("url_inap", "url_boe") if a.get(campo)
+    }
 
     for consulta in _CONSULTAS_VIGILANCIA_INAP:
         consultas_realizadas += 1
@@ -873,18 +943,36 @@ def detectar_avisos_inap(db):
             if not url_norm or url_norm in urls_ya_vistas or url_norm in urls_nuevas_este_ciclo:
                 continue
             urls_nuevas_este_ciclo.add(url_norm)
+            if url_norm in urls_registradas:
+                continue  # ya hay un aviso con esta misma página
+            if _titulo_generico(resultado["titulo"]) and len((resultado.get("snippet") or "").split()) < 8:
+                # «Detalle de convocatoria» sin nada más: no se puede juzgar
+                # qué es. Se anota como vista para no reevaluarla cada día.
+                genericos_descartados += 1
+                continue
             candidatos.append(resultado)
 
     creados = 0
+    duplicados = []
     if candidatos:
-        resultados_ia = _clasificar_relevancia_inap_con_ia(candidatos)
+        resultados_ia = _clasificar_relevancia_inap_con_ia(candidatos, existentes=registrados, descartes=duplicados)
         for indice, candidato in enumerate(candidatos):
             resultado = resultados_ia.get(indice)
             if not resultado:
                 continue
+            titulo = candidato["titulo"]
+            if _titulo_generico(titulo):
+                # El título original no dice nada: se usa el descriptivo que
+                # propone la IA a partir del resumen; sin él, no se crea.
+                if not resultado.get("titulo_descriptivo"):
+                    genericos_descartados += 1
+                    continue
+                titulo = resultado["titulo_descriptivo"]
+            fecha_real = resultado.get("fecha_publicacion")
             _guardar_aviso_oficial(
-                db, _titulo_o_respaldo(candidato["titulo"], candidato["url"]), resultado["oposiciones"], resultado["tipo"], hoy,
-                url=candidato["url"], campo_url="url_inap", motivo_ia=resultado["motivo"],
+                db, _titulo_o_respaldo(titulo, candidato["url"]), resultado["oposiciones"], resultado["tipo"],
+                fecha_real or hoy, url=candidato["url"], campo_url="url_inap", motivo_ia=resultado["motivo"],
+                fecha_confirmada=bool(fecha_real),
             )
             creados += 1
 
@@ -893,8 +981,9 @@ def detectar_avisos_inap(db):
         ref_estado.set({"avisos_inap_urls_vistas": list(urls_ya_vistas)[-500:]}, merge=True)
 
     logger.info(
-        "Vigilancia INAP: %s consultas, %s candidatos nuevos, %s avisos creados",
-        consultas_realizadas, len(candidatos), creados,
+        "Vigilancia INAP: %s consultas, %s candidatos nuevos, %s avisos creados, %s genéricos descartados, %s duplicados descartados %s",
+        consultas_realizadas, len(candidatos), creados, genericos_descartados, len(duplicados),
+        [candidatos[i]["url"] for i in duplicados if 0 <= i < len(candidatos)],
     )
     return creados
 
@@ -1172,7 +1261,8 @@ def _clasificar_aviso(titulo):
     return "otro"
 
 
-def _guardar_aviso_oficial(db, titulo, oposiciones, tipo, fecha_boe, url="", campo_url="url_boe", motivo_ia=None):
+def _guardar_aviso_oficial(db, titulo, oposiciones, tipo, fecha_boe, url="", campo_url="url_boe", motivo_ia=None,
+                           fecha_confirmada=True):
     # Un único aviso con TODAS las oposiciones afectadas (p. ej. una
     # resolución que menciona a la vez al Cuerpo General Administrativo y
     # al de Gestión) -- así solo hace falta aprobarlo una vez y llega a las
@@ -1196,6 +1286,9 @@ def _guardar_aviso_oficial(db, titulo, oposiciones, tipo, fecha_boe, url="", cam
         "resumen": resumen,
         campo_url: url,
         "fecha_boe": fecha_boe,
+        # False = la fecha mostrada es la de DETECCIÓN (la búsqueda web no
+        # trajo la de publicación): el panel lo avisa para no darla por buena.
+        "fecha_confirmada": bool(fecha_confirmada),
         "fecha_deteccion": datetime.utcnow().isoformat(),
         "estado": "pendiente",
     })

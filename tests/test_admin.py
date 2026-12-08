@@ -2691,3 +2691,11 @@ def test_por_defecto_el_contexto_no_incluye_el_texto_integro_para_ahorrar_tokens
         d = client.get("/admin/api/avisos-oficiales/rdl/contexto", headers=_AUTH).get_json()
     assert d["texto_oficial"] == "" and d["texto_disponible"] is True
     assert d["normas_afectadas"]["vigiladas"]  # el resto del contexto sí se mantiene
+
+
+def test_el_listado_de_avisos_indica_si_la_fecha_esta_confirmada(client, db):
+    db.sembrar(("avisos_oficiales", "web"), {"titulo": "A", "estado": "pendiente", "fecha_confirmada": False, "fecha_boe": "20261207"})
+    db.sembrar(("avisos_oficiales", "viejo"), {"titulo": "B", "estado": "pendiente", "fecha_boe": "20261101"})  # sin el campo: del BOE
+    with _como():
+        avisos = {a["id"]: a for a in client.get("/admin/api/avisos-oficiales?estado=pendiente", headers=_AUTH).get_json()["avisos"]}
+    assert avisos["web"]["fecha_confirmada"] is False and avisos["viejo"]["fecha_confirmada"] is True
