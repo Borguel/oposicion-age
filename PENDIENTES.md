@@ -1,6 +1,6 @@
 # Pendiente de revisar
 
-_Generado: 2026-12-08T18:52 UTC_
+_Generado: 2026-12-09T21:28 UTC_
 
 ## Cambios de temario propuestos o aplicados solos (últimos 14 días): 1
 
@@ -35,6 +35,7 @@ En el supuesto de contratos de trabajo de duración determinada que se concierte
 _Ninguna._
 
 
-## Avisos oficiales pendientes de publicar: 0
+## Avisos oficiales pendientes de publicar: 1
 
-_Ninguno._
+- **Resolución del director del Instituto Nacional de Administración Pública por la que se aprueba la relación de personas aspirante...** (GACE · aprobados) · detectado 2026-12-09
+  - BOE: - · INAP: https://www.inap.es/sites/portal/files/public/2026-03/Resolución%20aprobados%20curso%20selectivo%20GACEL%202025.pdf_firmado.pdf#1#61#1
