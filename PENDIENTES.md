@@ -1,6 +1,6 @@
 # Pendiente de revisar
 
-_Generado: 2026-12-10T23:14 UTC_
+_Generado: 2026-12-11T23:47 UTC_
 
 ## Cambios de temario propuestos o aplicados solos (últimos 14 días): 1
 
