@@ -13,8 +13,5 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
       - run: python resolver_normas_boe.py
-      - name: Ver bloques
-        run: |
-          python ver_bloques_boe.py BOE-A-2015-10566 "texto:Punto de acceso|sede electr[oó]nica|Portal de Internet|Oficinas? de asistencia|ventanilla" 260
-          python ver_bloques_boe.py BOE-A-2015-10565 "^Art[ií]culo (26|70)$" 300
-          python ver_bloques_boe.py BOE-A-2009-18731 "^Art[ií]culo 1[78]$" 500
+      - name: Estructura de normas
+        run: python indice_norma_boe.py BOE-A-1978-31229 BOE-A-1979-23709 BOE-A-1981-10325 BOE-A-1985-12666 BOE-A-1997-25336 BOE-A-2015-10566 BOE-A-2015-10565 BOE-A-2013-12887 BOE-A-1985-5392 BOE-A-2015-11719 BOE-A-1995-8729 BOE-A-1995-8730 BOE-A-1986-1216 BOE-A-2000-12140 BOE-A-2003-21614 BOE-A-2018-16673 BOE-A-2022-11589 BOE-A-2007-6115 BOE-A-2004-21760 BOE-A-2023-5366 BOE-A-2006-21990 BOE-A-2013-12632 BOE-A-2007-19814 BOE-A-2024-3795 BOE-A-2014-3248
