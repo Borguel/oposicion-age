@@ -13,5 +13,7 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
       - run: python resolver_normas_boe.py
-      - name: Índices de normas
-        run: python indice_norma_boe.py BOE-A-1985-12534 BOE-A-2005-14836 BOE-A-2011-18541 BOE-A-1996-4997
+      - name: Ver bloques
+        run: |
+          python ver_bloques_boe.py BOE-A-1996-4997 "^Art[ií]culos? (1[4-9]|2[0-4])( |$)" 350
+          python ver_bloques_boe.py BOE-A-2005-14836 "^Art[ií]culo 1[4-9]$" 200
