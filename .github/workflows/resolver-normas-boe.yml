@@ -15,6 +15,6 @@ jobs:
       - run: python resolver_normas_boe.py
       - name: Ver bloques
         run: |
-          python ver_bloques_boe.py BOE-A-2001-21090 "^Art[ií]culo (1|2|3|4|11)$" 700
-          python ver_bloques_boe.py BOE-A-2005-14836 "^Art[ií]culo 1[4-9]$" 1100
-          python ver_bloques_boe.py BOE-A-1996-4997 "^Art[ií]culo [1-9]$" 600
+          python ver_bloques_boe.py BOE-A-2015-10566 "texto:Punto de acceso|sede electr[oó]nica|Portal de Internet|Oficinas? de asistencia|ventanilla" 260
+          python ver_bloques_boe.py BOE-A-2015-10565 "^Art[ií]culo (26|70)$" 300
+          python ver_bloques_boe.py BOE-A-2009-18731 "^Art[ií]culo 1[78]$" 500
