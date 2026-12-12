@@ -579,6 +579,13 @@ LEYES_VIGILADAS = {
             ("AUXILIAR", "bloque_01", "tema_16"), ("GACE", "bloque_03", "tema_09"),
         ],
     },
+    "BOE-A-2017-13065": {
+        "nombre": "Real Decreto 931/2017, por el que se regula la Memoria del Análisis de Impacto Normativo",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("GACE", "bloque_03", "tema_01"),
+        ],
+    },
     "BOE-A-2022-21677": {
         "nombre": "Ley 27/2022, de institucionalización de la evaluación de políticas públicas en la Administración General del Estado",
         "vigilar_desde": "2026-12-01",
