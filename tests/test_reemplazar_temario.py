@@ -1,0 +1,69 @@
+import pytest
+
+import reemplazar_temario as r
+from especificaciones_temario import aux_bloque2
+from tests.fakes import FakeFirestore
+
+LARGO = " ".join(["palabra"] * 40)
+
+
+def _descarga_falsa(boe_id, articulos, encabezado=None):
+    pedidos = r.boe_texto.articulos_pedidos(articulos) or {1, 2, 3}
+    bloques = [(f"a{n}", f"Artículo {n}. Título {n}.\n{LARGO}") for n in sorted(pedidos)]
+    return f"Norma de prueba {boe_id}", bloques, []
+
+
+def _dividir(texto):
+    return [{"texto": texto}]
+
+
+SPEC = {
+    "titulo": "Título oficial",
+    "propias": [{"titulo": "Propia", "texto": LARGO}],
+    "fuentes": [{"boe_id": "X", "norma": "N", "guarda_titulo": "norma de prueba", "articulos": [(1, 3)]}],
+}
+
+
+def test_construir_fichas_ordena_y_numera():
+    fichas, inf = r.construir_fichas(SPEC, descargar=_descarga_falsa, dividir=_dividir)
+    assert [f["id"] for f in fichas] == ["sub_div_001", "sub_div_002"]
+    assert fichas[0]["fuente"] == "Contenido original de la plataforma"
+    assert inf["fuentes"][0]["articulos"] == 3
+
+
+def test_construir_fichas_aborta_si_el_titulo_no_es_el_esperado():
+    spec = {**SPEC, "fuentes": [{**SPEC["fuentes"][0], "guarda_titulo": "otra norma"}]}
+    with pytest.raises(ValueError):
+        r.construir_fichas(spec, descargar=_descarga_falsa, dividir=_dividir)
+
+
+def test_construir_fichas_aborta_si_faltan_articulos():
+    def incompleta(boe_id, articulos, encabezado=None):
+        return "Norma de prueba", [("a1", "Artículo 1. X\n" + LARGO)], []
+    with pytest.raises(ValueError):
+        r.construir_fichas(SPEC, descargar=incompleta, dividir=_dividir)
+
+
+def test_aplicar_hace_backup_reemplaza_y_es_idempotente():
+    db = FakeFirestore()
+    base = ("Temario Auxiliar", "bloque_02", "temas", "tema_01")
+    db.sembrar(base, {"titulo": "viejo"})
+    for i in range(1, 4):
+        db.sembrar(base + ("subbloques", f"sub_div_{i:03d}"), {"titulo": "Epígrafe", "texto": f"viejo {i}"})
+    fichas, _ = r.construir_fichas(SPEC, descargar=_descarga_falsa, dividir=_dividir)
+    n = r.aplicar(db, "Temario Auxiliar", "bloque_02", "tema_01", "Título oficial", fichas)
+    assert n == 3
+    assert db.leer(base)["titulo"] == "Título oficial"
+    ids = sorted(k[-1] for k in db._store if k[:5] == base + ("subbloques",))
+    assert ids == ["sub_div_001", "sub_div_002"]  # la 003 antigua se borra; las demás se sobrescriben
+    copias = [k for k in db._store if k[0] == r.COL_BACKUP]
+    assert len(copias) == 4  # 3 fichas + el tema
+    assert db.leer((r.COL_BACKUP, "Temario_Auxiliar__bloque_02__tema_01__sub_div_003"))["datos"]["texto"] == "viejo 3"
+
+
+def test_la_especificacion_de_auxiliar_bloque2_esta_completa():
+    assert set(aux_bloque2.TEMAS) == {f"bloque_02/tema_0{i}" for i in range(1, 5)}
+    for spec in aux_bloque2.TEMAS.values():
+        assert spec["titulo"].endswith(".") and spec["fuentes"]
+        for f in spec["fuentes"]:
+            assert f["boe_id"].startswith("BOE-A-") and f["guarda_titulo"]

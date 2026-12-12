@@ -1,0 +1,48 @@
+name: Reemplazar fichas de un tema por texto oficial del BOE
+
+# Sustituye las fichas de los temas indicados en una especificación
+# (especificaciones_temario/<nombre>.py) por texto consolidado del BOE por artículos y fichas
+# propias. Antes copia lo anterior en backup_reemplazo_temario. Ejecuta primero preview.
+on:
+  workflow_dispatch:
+    inputs:
+      especificacion:
+        description: "Nombre de la especificación (p. ej. aux_bloque2)"
+        required: true
+        default: "aux_bloque2"
+      accion:
+        description: "preview o subir"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - subir
+      solo:
+        description: "Opcional: un solo tema (p. ej. bloque_02/tema_01)"
+        required: false
+        default: ""
+
+jobs:
+  reemplazar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Reemplazar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          ESPEC: ${{ github.event.inputs.especificacion }}
+          SOLO: ${{ github.event.inputs.solo }}
+        run: python reemplazar_temario.py "$ESPEC" --${{ github.event.inputs.accion }} ${SOLO:+--solo "$SOLO"}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: preview-reemplazar-temario
+          path: preview_reemplazar_temario.json
+          if-no-files-found: ignore
