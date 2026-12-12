@@ -1,0 +1,39 @@
+name: Muestra de preguntas de IA en el puesto de trabajo (solo lectura de fichas)
+
+# Genera con el flujo verificado (DeepSeek) unas preguntas sobre las fichas
+# sub_ia_* de Auxiliar, Administrativo y GACE para revisarlas a mano. No
+# escribe en Firestore: el resultado es un artefacto JSON.
+on:
+  workflow_dispatch:
+    inputs:
+      por_cuerpo:
+        description: "Preguntas a pedir por cuerpo"
+        required: true
+        default: "12"
+
+jobs:
+  muestra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Generar muestra
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python muestra_preguntas_ia.py --por-cuerpo ${{ github.event.inputs.por_cuerpo }}
+
+      - name: Guardar muestra
+        uses: actions/upload-artifact@v7
+        with:
+          name: muestra-preguntas-ia
+          path: muestra_preguntas_ia.json
