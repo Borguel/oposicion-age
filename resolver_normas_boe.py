@@ -7,10 +7,23 @@ import json
 import cargar_temario_gace_iii1 as base
 
 NORMAS = [
-    ("Orden 30 julio 1992 (nóminas)", "30 de julio de 1992", "confección de nóminas"),
-    ("Orden 30 julio 1992 (retribuciones)", "30 de julio de 1992", "retribuciones"),
-    ("Orden 30 julio 1992 (instrucciones)", "30 de julio de 1992", "instrucciones"),
-    ("Orden 30 julio 1992 (Hacienda)", "30 de julio de 1992", "Hacienda"),
+    ("Ley General Tributaria", "58/2003", "General Tributaria"),
+    ("Ley 8/1989 tasas y precios públicos", "8/1989", "Tasas y de los Precios Públicos"),
+    ("LO 3/1980 Consejo de Estado", "3/1980", "Consejo de Estado"),
+    ("RD 1674/1980 Reglamento Consejo de Estado", "1674/1980", "Consejo de Estado"),
+    ("Ley 35/2006 IRPF", "35/2006", "Renta de las Personas Físicas"),
+    ("Ley 37/1992 IVA", "37/1992", "Valor Añadido"),
+    ("Ley 27/2014 IS", "27/2014", "Impuesto sobre Sociedades"),
+    ("Ley 33/2003 Patrimonio AAPP", "33/2003", "Patrimonio de las Administraciones"),
+    ("Ley Expropiación Forzosa 1954", "16 de diciembre de 1954", "Expropiación Forzosa"),
+    ("Ley 20/2021 estabilización", "20/2021", "reducción de la temporalidad"),
+    ("RD 2271/2004 discapacidad empleo", "2271/2004", "discapacidad"),
+    ("RD 1/2013 discapacidad", "1/2013", "discapacidad"),
+    ("RDLey 17/1977", "17/1977", "relaciones de trabajo"),
+    ("LO 11/1985 libertad sindical", "11/1985", "Libertad Sindical"),
+    ("Ley 7/2007?? RD 861/1986", "861/1986", "retribuciones"),
+    ("Ley 20/2013 unidad de mercado", "20/2013", "unidad de mercado"),
+    ("Ley 4/2007?", "42/2007", "Patrimonio Natural"),
 ]
 
 
