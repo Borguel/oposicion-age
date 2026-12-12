@@ -28,8 +28,8 @@ TEMAS = {
                     f(("BOE-A-1981-10325", "Ley Orgánica 3/1981", "Defensor del Pueblo"))],
     },
     "bloque_01/tema_02": {
-        "titulo": TITULOS["bloque_01/tema_02"], "propias": [],
-        "fuentes": [f(CE, [(56, 65)])],
+        "titulo": TITULOS["bloque_01/tema_02"], "propias": propio_age.B1_T2_CORONA,
+        "fuentes": [f(CE, [(56, 65), 91, 99, 100])],
     },
     "bloque_01/tema_03": {
         "titulo": TITULOS["bloque_01/tema_03"], "propias": [],
@@ -47,7 +47,8 @@ TEMAS = {
                           "fuentes": [f(CE, [(140, 142)]), f(LBRL, [(1, 45)])]},
     "bloque_01/tema_11": {
         "titulo": TITULOS["bloque_01/tema_11"], "propias": propio_age.B1_T11_EFECTOS,
-        "copias": [{"coleccion": "Temario Auxiliar", "bloque": "bloque_01", "tema": "tema_10", "prefijo_id": "sub_ue_", "minimo": 7}],
+        "copias": [{"coleccion": "Temario GACE", "bloque": "bloque_02", "tema": "tema_02", "prefijo_id": "sub_div_", "minimo": 8},
+                   {"coleccion": "Temario GACE", "bloque": "bloque_02", "tema": "tema_03", "articulos": [14, 19, 223, 251, 259, 267], "minimo": 6}],
         "fuentes": [f(CE, [(93, 96)])],
     },
     # ---------------- Bloque II

@@ -24,6 +24,29 @@ Las Administraciones públicas españolas responden ante la Unión del cumplimie
     },
 ]
 
+B1_T2_CORONA = [
+    {
+        "titulo": "La Jefatura del Estado: esquema de la Corona en la Constitución",
+        "texto": """La Jefatura del Estado: esquema de la Corona en la Constitución
+
+Naturaleza y forma política
+
+El artículo 1.3 de la Constitución proclama que la forma política del Estado español es la Monarquía parlamentaria. El Título II (artículos 56 a 65) regula la Corona.
+
+El Rey
+
+El Rey es el Jefe del Estado, símbolo de su unidad y permanencia; arbitra y modera el funcionamiento regular de las instituciones, asume la más alta representación del Estado español en las relaciones internacionales, especialmente con las naciones de su comunidad histórica, y ejerce las funciones que le atribuyen expresamente la Constitución y las leyes (art. 56.1). Su persona es inviolable y no está sujeta a responsabilidad (art. 56.3). Sus actos están siempre refrendados (art. 64): la ausencia de refrendo los priva de validez, salvo el nombramiento y relevo de los miembros civiles y militares de su Casa. De los actos del Rey son responsables las personas que los refrenden.
+
+Funciones principales (artículo 62)
+
+Sancionar y promulgar las leyes; convocar y disolver las Cortes Generales y convocar elecciones y referéndum; proponer el candidato a Presidente del Gobierno y, en su caso, nombrarlo y ponerle fin; nombrar y separar a los miembros del Gobierno a propuesta de su Presidente; expedir los decretos acordados en el Consejo de Ministros; conferir empleos civiles y militares y conceder honores y distinciones; ser informado de los asuntos de Estado y presidir, a estos efectos, las sesiones del Consejo de Ministros; ejercer el mando supremo de las Fuerzas Armadas; ejercer el derecho de gracia con arreglo a la ley y ejercer el Alto Patronazgo de las Reales Academias. El artículo 63 le atribuye acreditar a los embajadores, manifestar el consentimiento del Estado para obligarse por tratados y, previa autorización de las Cortes, declarar la guerra y hacer la paz.
+
+Sucesión y regencia
+
+La Corona de España es hereditaria en los sucesores de S. M. Don Juan Carlos I de Borbón; la sucesión sigue el orden regular de primogenitura y representación, con preferencia de la línea anterior sobre las posteriores, del grado más próximo sobre el más remoto y, en el mismo grado, del varón sobre la mujer y de la persona de más edad sobre la de menos (art. 57). El Rey menor de edad, o inhabilitado para el ejercicio de su autoridad, da lugar a la regencia (arts. 59 y 60), y las Cortes nombran tutor al Rey menor cuando no hay persona designada en testamento. El Rey, al ser proclamado ante las Cortes Generales, presta juramento de desempeñar fielmente sus funciones, guardar y hacer guardar la Constitución y las leyes y respetar los derechos de los ciudadanos y de las Comunidades Autónomas (art. 61).""",
+    },
+]
+
 B3_T5_PROPIAS = [
     {
         "titulo": "La actividad administrativa de limitación (policía administrativa)",
