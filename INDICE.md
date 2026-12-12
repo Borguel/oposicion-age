@@ -1,6 +1,6 @@
 # Índice del temario
 
-_Generado: 2026-12-12T19:14 UTC_
+_Generado: 2026-12-12T22:31 UTC_
 
 ## AGE — Cuerpo General Administrativo del Estado (AGE, C1)
 
@@ -56,11 +56,11 @@ _Generado: 2026-12-12T19:14 UTC_
 
 | Bloque | Tema | Fichas | Caracteres | Publicado |
 |---|---|---|---|---|
-| bloque_01 | [tema_01](GACE/bloque_01/tema_01.md) La Constitución Española de 1978: estructura y contenido. La reforma d | 3 | 14.473 | sí |
+| bloque_01 | [tema_01](GACE/bloque_01/tema_01.md) La Constitución Española de 1978: estructura y contenido. La reforma d | 2 | 7.233 | sí |
 | bloque_01 | [tema_02](GACE/bloque_01/tema_02.md) Derechos y deberes fundamentales. Su garantía y suspensión. El Defenso | 10 | 59.156 | sí |
 | bloque_01 | [tema_03](GACE/bloque_01/tema_03.md) El Tribunal Constitucional: organización. composición y atribuciones. | 15 | 94.542 | sí |
-| bloque_01 | [tema_04](GACE/bloque_01/tema_04.md) La Corona: funciones constitucionales del Rey. Sucesión y regencia. El | 1 | 6.082 | sí |
-| bloque_01 | [tema_05](GACE/bloque_01/tema_05.md) El poder legislativo: las Cortes Generales. Composición y atribuciones | 2 | 11.945 | sí |
+| bloque_01 | [tema_04](GACE/bloque_01/tema_04.md) La Corona. Funciones constitucionales del Rey. Sucesión y regencia. El | 3 | 10.346 | sí |
+| bloque_01 | [tema_05](GACE/bloque_01/tema_05.md) El poder legislativo. Las Cortes Generales. Composición y atribuciones | 39 | 208.314 | sí |
 | bloque_01 | [tema_06](GACE/bloque_01/tema_06.md) El poder ejecutivo: el Presidente del Gobierno y el Consejo de Ministr | 36 | 203.441 | sí |
 | bloque_01 | [tema_07](GACE/bloque_01/tema_07.md) El Poder Judicial: el principio de unidad jurisdiccional. El Consejo G | 164 | 904.395 | sí |
 | bloque_01 | [tema_08](GACE/bloque_01/tema_08.md) La Administración General del Estado: principios de organización y fun | 34 | 181.657 | sí |
@@ -83,37 +83,37 @@ _Generado: 2026-12-12T19:14 UTC_
 | bloque_03 | [tema_08](GACE/bloque_03/tema_08.md) Protección de datos personales y su régimen jurídico: principios. dere | 112 | 652.619 | sí |
 | bloque_03 | [tema_09](GACE/bloque_03/tema_09.md) Políticas de igualdad y contra la violencia de género. Igualdad de tra | 109 | 641.527 | sí |
 | bloque_03 | [tema_10](GACE/bloque_03/tema_10.md) Otras políticas públicas: sistema sanitario. política exterior y coope | 131 | 703.303 | sí |
-| bloque_04 | [tema_01](GACE/bloque_04/tema_01.md) Las fuentes del derecho administrativo: concepto y clases. La jerarquí | 10 | 53.798 | sí |
-| bloque_04 | [tema_02](GACE/bloque_04/tema_02.md) El reglamento: concepto. clases y límites. Principios generales del De | 3 | 15.566 | sí |
+| bloque_04 | [tema_01](GACE/bloque_04/tema_01.md) Las fuentes del derecho administrativo: concepto y clases. La jerarquí | 4 | 10.591 | sí |
+| bloque_04 | [tema_02](GACE/bloque_04/tema_02.md) El reglamento: concepto. clases y límites. Los principios generales de | 10 | 50.231 | sí |
 | bloque_04 | [tema_03](GACE/bloque_04/tema_03.md) El acto administrativo: concepto. clases y elementos. Eficacia y valid | 13 | 69.565 | sí |
 | bloque_04 | [tema_04](GACE/bloque_04/tema_04.md) Los contratos del sector público (I): concepto. clases y elementos. Pr | 204 | 1.113.831 | sí |
-| bloque_04 | [tema_05](GACE/bloque_04/tema_05.md) Los contratos regulados por la Ley de Contratos del Sector Público (II | 5 | 18.173 | sí |
-| bloque_04 | [tema_06](GACE/bloque_04/tema_06.md) Procedimientos y formas de la actividad administrativa. Actividad de i | 23 | 141.701 | sí |
+| bloque_04 | [tema_05](GACE/bloque_04/tema_05.md) Los contratos regulados por la Ley de Contratos del Sector Público (II | 8 | 34.169 | sí |
+| bloque_04 | [tema_06](GACE/bloque_04/tema_06.md) Procedimientos y formas de la actividad administrativa. La actividad d | 39 | 185.045 | sí |
 | bloque_04 | [tema_07](GACE/bloque_04/tema_07.md) La expropiación forzosa: concepto. naturaleza y elementos. Procedimien | 38 | 235.011 | sí |
 | bloque_04 | [tema_08](GACE/bloque_04/tema_08.md) Régimen patrimonial de las Administraciones públicas. Dominio público  | 60 | 343.378 | sí |
 | bloque_04 | [tema_09](GACE/bloque_04/tema_09.md) Responsabilidad patrimonial de las Administraciones públicas. Procedim | 5 | 27.839 | sí |
-| bloque_04 | [tema_10](GACE/bloque_04/tema_10.md) Procedimiento administrativo común: iniciación. ordenación. instrucció | 40 | 225.355 | sí |
-| bloque_04 | [tema_11](GACE/bloque_04/tema_11.md) Derechos de los ciudadanos en el procedimiento administrativo. Garantí | 11 | 58.592 | sí |
+| bloque_04 | [tema_10](GACE/bloque_04/tema_10.md) Las leyes del Procedimiento Administrativo Común de las Administracion | 47 | 274.422 | sí |
+| bloque_04 | [tema_11](GACE/bloque_04/tema_11.md) Los derechos de los ciudadanos en el procedimiento administrativo. Las | 8 | 41.373 | sí |
 | bloque_04 | [tema_12](GACE/bloque_04/tema_12.md) La Administración electrónica. Acceso electrónico de los ciudadanos a  | 55 | 307.730 | sí |
 | bloque_04 | [tema_13](GACE/bloque_04/tema_13.md) Jurisdicción contencioso-administrativa: funciones. órganos y competen | 52 | 278.118 | sí |
-| bloque_05 | [tema_01](GACE/bloque_05/tema_01.md) Personal al servicio de las Administraciones públicas: concepto y clas | 15 | 91.384 | sí |
-| bloque_05 | [tema_02](GACE/bloque_05/tema_02.md) Derechos y deberes del personal. Régimen disciplinario. | 27 | 150.424 | sí |
-| bloque_05 | [tema_03](GACE/bloque_05/tema_03.md) Planificación de recursos humanos. Ofertas de empleo público. Selecció | 65 | 392.183 | sí |
-| bloque_05 | [tema_04](GACE/bloque_05/tema_04.md) Provisión de puestos de trabajo y movilidad. Promoción interna y carre | 43 | 248.495 | sí |
-| bloque_05 | [tema_05](GACE/bloque_05/tema_05.md) Situaciones administrativas. Incompatibilidades. | 20 | 111.288 | sí |
-| bloque_05 | [tema_06](GACE/bloque_05/tema_06.md) Sistema de retribuciones: retribuciones básicas y complementarias. Ind | 25 | 136.754 | sí |
-| bloque_05 | [tema_07](GACE/bloque_05/tema_07.md) Personal laboral al servicio de las Administraciones públicas. Régimen | 57 | 317.050 | sí |
-| bloque_05 | [tema_08](GACE/bloque_05/tema_08.md) Negociación colectiva. representación y participación institucional. D | 36 | 193.189 | sí |
-| bloque_05 | [tema_09](GACE/bloque_05/tema_09.md) Régimen especial de la Seguridad Social de los funcionarios civiles de | 30 | 177.333 | sí |
+| bloque_05 | [tema_01](GACE/bloque_05/tema_01.md) El personal al servicio de las Administraciones públicas: concepto y c | 5 | 32.268 | sí |
+| bloque_05 | [tema_02](GACE/bloque_05/tema_02.md) Derechos y deberes del personal al servicio de las Administraciones Pú | 8 | 43.740 | sí |
+| bloque_05 | [tema_03](GACE/bloque_05/tema_03.md) Planificación de recursos humanos. Ofertas de empleo público. Selecció | 31 | 187.257 | sí |
+| bloque_05 | [tema_04](GACE/bloque_05/tema_04.md) Formas de provisión de puestos de trabajo y movilidad en la Administra | 16 | 98.321 | sí |
+| bloque_05 | [tema_05](GACE/bloque_05/tema_05.md) Situaciones administrativas del personal al servicio de las administra | 20 | 103.898 | sí |
+| bloque_05 | [tema_06](GACE/bloque_05/tema_06.md) El sistema de retribuciones de los funcionarios. Retribuciones básicas | 11 | 64.620 | sí |
+| bloque_05 | [tema_07](GACE/bloque_05/tema_07.md) El personal laboral al servicio de las Administraciones públicas: su r | 74 | 412.508 | sí |
+| bloque_05 | [tema_08](GACE/bloque_05/tema_08.md) Negociación colectiva. representación y participación institucional de | 32 | 180.281 | sí |
+| bloque_05 | [tema_09](GACE/bloque_05/tema_09.md) El régimen especial de la Seguridad Social de los funcionarios civiles | 66 | 356.074 | sí |
 | bloque_05 | [tema_10](GACE/bloque_05/tema_10.md) Acceso al empleo público y provisión de puestos de trabajo de las pers | 46 | 253.198 | sí |
-| bloque_06 | [tema_01](GACE/bloque_06/tema_01.md) El presupuesto: concepto y clases. Ley General Presupuestaria. Princip | 26 | 156.657 | sí |
-| bloque_06 | [tema_02](GACE/bloque_06/tema_02.md) Las leyes anuales de presupuestos. Contenido. Presupuesto del Estado:  | 14 | 73.298 | sí |
-| bloque_06 | [tema_03](GACE/bloque_06/tema_03.md) Gastos plurianuales y modificaciones de crédito: transferencias. crédi | 32 | 180.485 | sí |
-| bloque_06 | [tema_04](GACE/bloque_06/tema_04.md) Control del gasto público: Intervención General de la Administración d | 80 | 467.991 | sí |
-| bloque_06 | [tema_05](GACE/bloque_06/tema_05.md) Ejecución del presupuesto de gastos. Órganos competentes. Fases del pr | 279 | 1.675.366 | sí |
-| bloque_06 | [tema_06](GACE/bloque_06/tema_06.md) Gastos de bienes y servicios. gastos de inversión y transferencias. An | 33 | 197.599 | sí |
-| bloque_06 | [tema_07](GACE/bloque_06/tema_07.md) Ingresos públicos: concepto y clasificación. Sistema tributario españo | 69 | 412.169 | sí |
-| bloque_06 | [tema_08](GACE/bloque_06/tema_08.md) Retribuciones de los funcionarios públicos. Nóminas: estructura y norm | 96 | 536.277 | sí |
+| bloque_06 | [tema_01](GACE/bloque_06/tema_01.md) El presupuesto. Concepto y clases. La Ley General Presupuestaria: prin | 18 | 102.049 | sí |
+| bloque_06 | [tema_02](GACE/bloque_06/tema_02.md) Las leyes anuales de presupuestos. Su contenido. El presupuesto del Es | 9 | 48.392 | sí |
+| bloque_06 | [tema_03](GACE/bloque_06/tema_03.md) Gastos plurianuales. Modificaciones de los créditos iniciales. Transfe | 29 | 155.695 | sí |
+| bloque_06 | [tema_04](GACE/bloque_06/tema_04.md) Control del gasto público en España. La Intervención General de la Adm | 39 | 218.094 | sí |
+| bloque_06 | [tema_05](GACE/bloque_06/tema_05.md) El procedimiento administrativo de ejecución del presupuesto de gasto. | 170 | 1.060.628 | sí |
+| bloque_06 | [tema_06](GACE/bloque_06/tema_06.md) Gastos para la compra de bienes y servicios. Gastos de inversión. Gast | 27 | 155.445 | sí |
+| bloque_06 | [tema_07](GACE/bloque_06/tema_07.md) Los ingresos públicos: concepto y clasificación. El sistema tributario | 46 | 275.495 | sí |
+| bloque_06 | [tema_08](GACE/bloque_06/tema_08.md) Retribuciones de los funcionarios públicos. Nóminas: estructura y norm | 92 | 493.823 | sí |
 
 ## AUXILIAR — Cuerpo General Auxiliar de la Administración del Estado (Auxiliar, C2)
 

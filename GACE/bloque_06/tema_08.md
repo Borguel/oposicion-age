@@ -1,3183 +1,7 @@
-# Retribuciones de los funcionarios públicos. Nóminas: estructura y normas de confección. Altas y bajas. Devengo y liquidación de derechos económicos.
+# Retribuciones de los funcionarios públicos. Nóminas: estructura y normas de confección. Altas y bajas: su justificación. Ingresos en formalización. Devengo y liquidación de derechos económicos.
 
 - Oposición: **GACE** · bloque: `bloque_06` (Gestión financiera y Seguridad Social) · tema: `tema_08`
-- Publicado: sí · fichas: 96
-
-## Ficha `sub_div_001` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:679813e47145 · fuente: - · ingesta: - -->
-
-09. Complemento de destino de tropa y marinería profesionales
-
-10. Complemento específico de tropa y marinería profesionalesNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3297 –
-
-11. Complemento por incorporación y años de servicio.
-
-12. Indemnización reservistas voluntarios.
-
-122. Retribuciones en especie
-
-00. Casa vivienda
-
-01. Vestuario
-
-02. Bonificaciones
-
-09. Otras
-
-123. Indemnizaciones percibidas por destino en el extranjero
-
-00. Indemnización por destino en el extranjero
-
-01. Indemnización por educación
-
-124. Retribuciones de funcionarios en prácticas
-
-00. Sueldos del grupo A1 y grupo A
-
-01. Sueldos del grupo A2 y grupo B
-
-02. Sueldos del grupo C1 y grupo C
-
-03. Sueldos del grupo C2 y grupo D
-
-04. Sueldos personal de agrupaciones profesionales y grupo E
-
-05. Trienios
-
-06. Pagas extraordinarias
-
-07. Retribuciones complementarias
-
-127. Contribuciones a planes de pensiones
-
-13. Laborales
-
-130. Laboral fijo
-
-00. Retribuciones básicas
-
-01 Otras remuneraciones
-
-131. Laboral eventual
-
-132. Retribuciones en especie
-
-00. Casa vivienda
-
-01. Vestuario
-
-02. Bonificaciones
-
-09. Otras
-
-137. Contribuciones a planes de pensiones
-
-14. Otro personal
-
-143. Otro personal
-
-147. Contribuciones a planes de pensiones
-
-15. Incentivos al rendimiento
-
-150. Productividad
-
-151. Gratificaciones
-
-153. Complemento de dedicación especial.
-
-16. Cuotas, prestaciones y gastos sociales a cargo del empleador
-
-160. Cuotas sociales
-
-00. Seguridad Social
-
-01. MUFACE
-
-02. ISFAS
-
-03. MUGEJU
-
-09. Otras
-
-162. Gastos sociales del personal
-
-00. Formación y perfeccionamiento del personalNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3298 –
-
-01. Economatos y comedores
-
-02. Transporte de personal
-
-04. Acción social
-
-05. Seguros
-
-09. Otros
-
-2. GASTOS CORRIENTES EN BIENES Y SERVICIOS
-
-20. Arrendamientos y cánones
-
-200. Arrendamientos de terrenos y bienes naturales
-
-202. Arrendamientos de edificios y otras construcciones
-
-203. Arrendamientos de maquinaria, instalaciones y utillaje
-
-204. Arrendamientos de medios de transporte
-
-205. Arrendamientos de mobiliario y enseres
-
-206. Arrendamientos de equipos para procesos de información
-
-208. Arrendamientos de otro inmovilizado material
-
-209. Cánones
-
-21. Reparaciones, mantenimiento y conservación
-
-210. Infraestructura y bienes naturales
-
-212. Edificios y otras construcciones
-
-213. Maquinaria, instalaciones y utillaje
-
-214. Elementos de transporte
-
-215. Mobiliario y enseres
-
-216. Equipos para procesos de la información
-
-218. Bienes situados en el exterior
-
-219. Otro inmovilizado material
-
-22. Material, suministros y otros
-
-220. Material de oficina
-
-00. Ordinario no inventariable
-
-01. Prensa, revistas, libros y otras publicaciones
-
-02. Material informático no inventariable
-
-15. Material de oficina en el exterior
-
-221. Suministros
-
-00. Energía eléctrica
-
-01. Agua
-
-02. Gas
-
-03. Combustible
-
-04. Vestuario
-
-05. Alimentación
-
-06. Productos farmacéuticos y material sanitario
-
-07. Suministros de carácter militar y policial
-
-08. Suministros de material deportivo, didáctico y cultural
-
-09. Labores Fábrica Nacional Moneda y Timbre
-
-11. Suministros de repuestos de maquinaria, utillaje y elementos de transporte
-
-12. Suministros de material electrónico, eléctrico y de comunicaciones
-
-15. Suministros en el exterior
-
-99. Otros suministros
-
-222. Comunicaciones
-
-00. Servicios de Telecomunicaciones
-
-01. Postales y mensajería
-
-15. Comunicaciones en el exterior
-
-99. Otras
-
-223. TransportesNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3299 –
-
-224. Primas de seguros
-
-225. Tributos
-
-00. Estatales
-
-01. Autonómicos
-
-02. Locales
-
-15. Tributos en el exterior
-
-226. Gastos diversos
-
-01. Atenciones protocolarias y representativas
-
-02. Publicidad y propaganda
-
-03. Jurídicos, contenciosos
-
-06. Reuniones, conferencias y cursos
-
-07. Oposiciones y pruebas selectivas
-
-08. Gastos reservados
-
-09. Actividades culturales y deportivas
-
-15. Gastos diversos en el exterior
-
-99. Otros
-
-227. Trabajos realizados por otras empresas y profesionales
-
-00. Limpieza y aseo
-
-01. Seguridad
-
-02. Valoraciones y peritajes
-
-04. Custodia, depósito y almacenaje
-
-05. Procesos electorales y consultas populares
-
-06. Estudios y trabajos técnicos
-
-15. Trabajos realizados por otras empresas y profesionales en el exterior
-
-99. Otros
-
-23. Indemnizaciones por razón del servicio
-
-230. Dietas
-
-231. Locomoción
-
-232. Traslado
-
-233. Otras indemnizaciones
-
-24. Gastos de publicaciones
-
-240. Gastos de edición y distribución
-
-25. Conciertos de asistencia sanitaria
-
-250. Con la Seguridad Social
-
-251. Con entidades de seguro libre
-
-259. Otros conciertos de asistencia sanitaria
-
-27. Compras, suministros y otros gastos relacionados con la actividad
-
-3. GASTOS FINANCIEROS
-
-30. De deuda pública en moneda nacional
-
-300. Intereses
-
-301. Gastos de emisión, modificación y cancelación
-
-303. Rendimientos implícitos
-
-309. Otros gastos financieros
-
-31. De préstamos en moneda nacional
-
-310. Intereses
-
-311. Gastos de emisión, modificación y cancelación
-
-313. Rendimientos implícitos
-
-319. Otros gastos financieros
-
-32. De deuda pública en moneda extranjeraNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3300 –
-
-320. Intereses
-
-321. Gastos de emisión, modificación y cancelación
-
-322. Diferencias de cambio
-
-323. Rendimientos implícitos
-
-329. Otros gastos financieros
-
-33. De préstamos en moneda extranjera
-
-330. Intereses
-
-331. Gastos de emisión, modificación y cancelación
-
-332. Diferencias de cambio
-
-333. Rendimientos implícitos
-
-339. Otros gastos financieros
-
-34. De depósitos y fianzas
-
-340. Intereses de depósitos
-
-341. Intereses de fianzas
-
-35. Intereses de demora y otros gastos financieros
-
-352. Intereses de demora
-
-359. Otros gastos financieros
-
-4. TRANSFERENCIAS CORRIENTES
-
-40. A la Administración del Estado
-
-41. A organismos autónomos
-
-42. A la Seguridad Social
-
-43. A Agencias Estatales y Otros Organismo Públicos
-
-44. A Sociedades, Entidades Públicas Empresariales, Fundaciones y resto de Entes del
-
-Sector Público
-
-45. A Comunidades Autónomas
-
-46. A Entidades Locales
-
-47. A empresas privadas
-
-48. A familias e instituciones sin fines de lucro
-
-49. Al exterior
-
-5. FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS
-
-50. Dotación al Fondo de Contingencia de ejecución presupuestarias
-
-500. Fondo de Contingencia de Ejecución Presupuestaria. Artículo 50 de la Ley 47/2003,
-
-de 26 de noviembre, General Presupuestaria.
-
-## Ficha `sub_div_002` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:4cca6b39acae · fuente: - · ingesta: - -->
-
-Artículo 11.  Personal eventual.
-Comprende las retribuciones básicas y otras remuneraciones, excepto las 
-correspondientes a productividad, del personal eventual nombrado por el Presidente, 
-vicepresidentes, ministros del Gobierno y demás altos cargos de acuerdo con las 
-disposiciones vigentes. Se incluirán las retribuciones que corresponden al personal que, con 
-dicho carácter, se incluya en la relación de puestos de trabajo.
-En el caso de que dichos puestos de trabajo sean ocupados por funcionarios que 
-mantengan la situación de funcionario en activo, percibirán las retribuciones, con carácter 
-general, por este artículo, salvo trienios, que los percibirán por el subconcepto 120.05 y 
-productividad que la percibirán con cargo al concepto 150.
-Concepto 110. Retribuciones básicas y otras remuneraciones.
-Con cargo a este concepto se pagará la totalidad de las retribuciones que correspondan 
-a este personal según la normativa vigente, excepto los trienios, que se percibirán con cargo 
-al subconcepto 120.05 y las correspondientes a productividad que se percibirán con cargo al 
-concepto 150.
-Se abren los siguientes subconceptos:
-• Subconcepto 00. Retribuciones básicas.
-• Subconcepto 01. Retribuciones complementarias.
-• Subconcepto 02. Otras remuneraciones.
-Concepto 117. Contribuciones a planes de pensiones.
-Con cargo a este concepto se recogen las contribuciones al plan de pensiones de los 
-empleados de la Administración General del Estado correspondiente al personal eventual.
-
-## Ficha `sub_div_003` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:28bd1c77a580 · fuente: - · ingesta: - -->
-
-Artículo 12.  Funcionarios.
-Se imputarán a este artículo los siguientes conceptos retributivos del personal 
-funcionario:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3325 –
-– Retribuciones básicas.
-– Retribuciones complementarias.
-– Retribuciones en especie.
-– Indemnización por destino en el extranjero.
-– Retribuciones de funcionarios en prácticas.
-– Contribución al plan de pensiones.
-En ningún caso se atenderá el pago de incentivos al rendimiento con cargo a este 
-artículo.
-Concepto 120. Retribuciones básicas.
-Comprende:
-– Sueldo.
-– Trienios.
-– Pagas extraordinarias.
-– Otras retribuciones que tengan excepcionalmente el carácter de básicas.
-• Subconcepto 00. Sueldos del grupo A1 y grupo A.
-• Subconcepto 01. Sueldos del grupo A2 y grupo B.
-• Subconcepto 02. Sueldos del grupo C1 y grupo C.
-• Subconcepto 03. Sueldos del grupo C2 y grupo D.
-• Subconcepto 04. Sueldos personal de agrupaciones profesionales y grupo E.
-• Subconcepto 05. Trienios.
-Comprende los trienios devengados por el personal funcionario incluidos los que 
-correspondan a los altos cargos de la Administración y personal eventual.
-• Subconcepto 06. Pagas extraordinarias
-Incluye el importe que por este concepto resulte del cómputo del sueldo, trienios y 
-complemento de destino correspondiente en cada caso.
-• Subconcepto 07. Otras retribuciones básicas.
-• Subconcepto 10. Sueldos de tropa y marinería profesional permanente.
-• Subconcepto 11. Sueldos de tropa y marinería profesional no permanente.
-• Subconcepto 12. Pagas extraordinarias de tropa y marinería profesional.
-Concepto 121. Retribuciones complementarias.
-Créditos destinados a satisfacer el complemento de destino, complemento específico, 
-indemnizaciones por residencia y otras retribuciones que tengan el carácter de 
-complementarias.
-• Subconcepto 00. Complemento de destino.
-Complemento correspondiente al nivel asignado al puesto de trabajo desempeñado o al 
-nivel consolidado, según proceda.
-• Subconcepto 01. Complemento específico.
-Complemento atribuido al puesto de trabajo.
-• Subconcepto 02. Indemnización por residencia.
-Compensación por residencia en aquellos lugares del territorio nacional que el Gobierno 
-establezca.
-• Subconcepto 03. Otros complementos.
-Se incluirán en este subconcepto aquellas retribuciones complementarias no incluidas en 
-los apartados anteriores, así como los complementos personales y transitorios.
-• Subconcepto 09. Complemento de destino de tropa y marinería profesionales.
-• Subconcepto 10. Complemento específico de tropa y marinería profesionales.
-• Subconcepto 11. Complemento por incorporación y años de servicio.
-• Subconcepto 12.–Indemnización reservistas voluntarios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3326 –
-Incluye los créditos destinados a retribuir al personal militar reservista voluntario durante 
-el período de activación para prestar servicio en puestos de las Fuerzas Armadas.
-Concepto 122. Retribuciones en especie.
-Créditos destinados a satisfacer a funcionarios públicos determinadas retribuciones 
-reglamentarias en especie (casa vivienda, gastos de funcionamiento de la vivienda, billetes 
-de medios de locomoción, indemnizaciones por vestuario en los casos en que sea 
-procedente, etc.), que tengan carácter personal y no puedan ser consideradas como gastos 
-sociales de un conjunto de funcionarios. Los gastos deben satisfacerse finalmente al tercero 
-por parte del personal beneficiado.
-Asimismo, se destinarán a atender los ingresos a cuenta que deba satisfacer la 
-Administración correspondientes a retribuciones en especie que perciban los funcionarios 
-públicos, cuando los gastos se satisfagan por la Administración al empleado.
-Estos créditos se clasifican en los subconceptos siguientes:
-• Subconcepto 00. Casa vivienda.
-• Subconcepto 01. Vestuario.
-• Subconcepto 02. Bonificaciones.
-• Subconcepto 09. Otras.
-Concepto 123. Indemnizaciones percibidas por destino en el extranjero.
-Compensación por destino fuera del territorio nacional que corresponda percibir al 
-personal funcionario destinado en el extranjero, de conformidad con la normativa vigente.
-Se clasificará en los subconceptos siguientes:
-• Subconcepto 00. Indemnización por destino en el extranjero.
-Cantidades que perciben los funcionarios destinados en el exterior como compensación 
-por la pérdida de poder adquisitivo y mantenimiento de la calidad de vida, por aplicación de 
-los módulos establecidos con carácter general por la Administración del Estado.
-• Subconcepto 01. Indemnización por educación.
-Cantidades que pueden percibir por cada hijo menor de edad escolarizado los 
-funcionarios destinados en países en los que los estudios escolares en centros públicos 
-pudieran plantear, por razones de índole lingüística, cultural o pedagógica, grandes 
-divergencias con los oficialmente vigentes en cada momento en España.
-Concepto 124. Retribuciones de funcionarios en prácticas.
-Se imputarán a este concepto la totalidad de las retribuciones que puedan percibir los 
-funcionarios en prácticas.
-• Subconcepto 00. Sueldos del grupo A1 y grupo A.
-• Subconcepto 01. Sueldos del grupo A2 y grupo B.
-• Subconcepto 02. Sueldos del grupo C1 y grupo C.
-• Subconcepto 03. Sueldos del grupo C2 y grupo D.
-• Subconcepto 04. Sueldos personal de agrupaciones profesionales y grupo E.
-• Subconcepto 05. Trienios.
-• Subconcepto 06. Pagas extraordinarias.
-• Subconcepto 07. Retribuciones complementarias.
-Concepto 127. Contribuciones a planes de pensiones.
-Con cargo a este concepto se recogen las contribuciones al plan de pensiones de los 
-funcionarios de la Administración General del Estado.
-
-## Ficha `sub_div_004` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:7764873e7dd9 · fuente: - · ingesta: - -->
-
-Artículo 16.  Cuotas, prestaciones y gastos sociales a cargo del empleador.
-Comprende las cuotas de los seguros sociales, prestaciones y otros gastos sociales a 
-cargo del empleador.
-Se abrirán los conceptos siguientes:
-Concepto 160. Cuotas sociales.
-Aportaciones a los Regímenes de la Seguridad Social y de previsión social del personal 
-al servicio de la Administración del Estado, organismos autónomos, agencias estatales y 
-otros organismos públicos.
-Aportación del Estado al Régimen de Previsión Social establecido por los Reales 
-Decretos Legislativos 1/2000, de 9 de junio, y 3/2000 y 4/2000, de 23 de junio.
-Se abrirán subconceptos distintos según entes destinatarios: Seguridad Social, 
-Mutualidad General de Funcionarios Civiles del Estado, Instituto Social de las Fuerzas 
-Armadas, Mutualidad General Judicial, etc.
-• Subconcepto 00. Seguridad Social.
-• Subconcepto 01. Muface.
-• Subconcepto 02. Isfas.
-• Subconcepto 03. Mugeju.
-• Subconcepto 09. Otras.
-Se incluyen:
-Cuotas sociales del personal local, en oficinas en el exterior, acorde con la legislación de 
-los distintos países.
-– Aquellas otras que no tengan cabida en los subconceptos anteriores.
-Concepto 162. Gastos sociales del personal.
-Se abrirán los subconceptos siguientes:
-• Subconcepto 00. Formación y perfeccionamiento del personal.
-Gastos de formación y perfeccionamiento del personal que esté prestando sus servicios 
-en el propio centro, salvo los honorarios que deba percibir el personal al servicio de la 
-Administración Pública por impartición de clases. Incluye entre otros los libros adquiridos 
-para la formación del personal que se entreguen a este y las ayudas de estudio que el centro 
-gestor sufrague a sus propios empleados para que asistan a ciclos, conferencias, cursos y 
-seminarios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3329 –
-• Subconcepto 01. Economatos y comedores.
-Incluye la distribución de vales de comidas al personal.
-• Subconcepto 02. Transporte de personal.
-Incluye los gastos de traslado del personal al centro o lugar de trabajo, siempre que se 
-establezca con carácter colectivo.
-• Subconcepto 04. Acción social.
-Las ayudas y actividades de acción social recogidas en el Plan de Ayudas de Acción 
-Social que responden a gastos de carácter subvencional, tales como educativas, formativas, 
-culturales, deportivas o recreativos, guarderías, vivienda, transporte, etc., y ayudas para 
-atenciones extraordinarias personales o familiares.
-Si la prestación recibida por el beneficiario se deriva de una actuación contractual entre 
-la Administración y un tercero bajo los requisitos y procedimientos establecidos en el Real 
-Decreto Legislativo 2/2011, de 14 de noviembre, por el que se aprueba el texto refundido de 
-la Ley de Contratos del Sector Público, el gasto se atenderá desde el concepto 162.09 
-«Otros gastos».
-• Subconcepto 05. Seguros.
-Seguro de vida, accidente o responsabilidad civil, que cubran las contingencias que se 
-produzcan con ocasión del desempeño, por personal funcionario o laboral, de funciones en 
-las que concurran circunstancias que hagan necesaria dicha cobertura.
-Seguros de asistencia médica y farmacéutica del personal en el exterior.
-• Subconcepto 09. Otros
-Gastos de reconocimiento médico del personal y aquellos derivados de accidentes de 
-trabajo.
-Cualquier otro que no tenga cabida en los subconceptos anteriores.
-CAPÍTULO 2
-Gastos corrientes en bienes y servicios
-Este capítulo recoge los recursos destinados a atender los gastos corrientes en bienes y 
-servicios, necesarios para el ejercicio de las actividades del Estado, organismos autónomos, 
-agencias estatales y otros organismos públicos que no originen un aumento de capital o del 
-patrimonio público.
-Son imputables a este capítulo los gastos originados por la adquisición de bienes que 
-reúnan algunas de las características siguientes:
-a) Ser bienes fungibles
-b) Tener una duración previsiblemente inferior al ejercicio presupuestario
-c) No ser susceptibles de inclusión en inventario
-d) Ser, previsiblemente, gastos reiterativos
-No podrán imputarse a los créditos de este capítulo los gastos destinados a satisfacer 
-cualquier tipo de retribución, por los servicios prestados o trabajos realizados por el personal 
-dependiente de los departamentos, organismos autónomos, agencias estatales y otros 
-organismos públicos respectivos, cualquiera que sea la forma de esa dependencia.
-Además se aplicarán a este capítulo los gastos en bienes de carácter inmaterial que 
-puedan tener carácter reiterativo, no sean susceptibles de amortización y no estén 
-directamente relacionados con la realización de las inversiones.
-
-## Ficha `sub_div_005` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:4fa6fb5dd35e · fuente: - · ingesta: - -->
-
-Artículo 13.  Laborales.
-Este artículo comprende:
-Toda clase de retribuciones, básicas, complementarias o en especie, así como las 
-indemnizaciones a satisfacer al personal laboral en virtud de los convenios colectivos o 
-normas laborales que le sean de aplicación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3327 –
-No se incluirán en este artículo los créditos destinados a vestuario de personal laboral al 
-que la Administración impone el uso de uniforme durante el horario de servicio, ni las dietas 
-de viajes y gastos de locomoción. En estos casos, los créditos correspondientes deben 
-incluirse en el capítulo 2 «Gastos corrientes en bienes y servicios».
-Concepto 130. Laboral fijo.
-Incluye las siguientes remuneraciones del personal laboral fijo:
-• Subconcepto 00. Retribuciones básicas.
-Retribuciones que tengan establecido este carácter en los respectivos convenios 
-colectivos o normas laborales de obligado cumplimiento.
-• Subconcepto 01. Otras remuneraciones.
-Comprende todas aquellas retribuciones que deban satisfacerse al personal laboral fijo, 
-según la normativa que les sea de aplicación, no incluidas en el subconcepto anterior. Se 
-incluyen en este apartado los incentivos al rendimiento.
-Concepto 131. Laboral eventual.
-Se incluyen en este concepto las remuneraciones que correspondan al personal laboral 
-eventual, de acuerdo con la normativa que le sea de aplicación.
-Concepto 132. Retribuciones en especie.
-Créditos destinados a satisfacer al personal laboral determinadas retribuciones en 
-especie, establecidas en convenio (casa vivienda, gastos de funcionamiento de la vivienda, 
-billetes de medios de locomoción, indemnizaciones por vestuario en los casos en que sea 
-procedente, etc.), que tengan carácter personal y no puedan ser consideradas como gastos 
-sociales de un conjunto de personal laboral. Los gastos deben satisfacerse finalmente al 
-tercero por parte del personal beneficiado.
-Asimismo, se destinarán a atender los ingresos a cuenta que debe satisfacer la 
-Administración correspondientes a retribuciones en especie que perciba el personal laboral, 
-cuando los gastos se satisfagan por la Administración al empleado.
-• Subconcepto 00. Casa vivienda.
-• Subconcepto 01. Vestuario.
-• Subconcepto 02. Bonificaciones.
-• Subconcepto 09. Otras.
-Concepto 137. Contribuciones a planes de pensiones.
-Con cargo a este concepto se recogen las contribuciones al plan de pensiones de los 
-empleados de la Administración General del Estado, correspondientes al personal laboral.
-
-Artículo 14.  Otro personal.
-Se imputarán a este artículo las retribuciones del personal que no tengan cabida en el 
-resto de los conceptos de este capítulo. No incluye los créditos destinados a retribuir a 
-funcionarios de empleo interinos, que deberán percibir sus emolumentos con cargo a 
-dotaciones libres por vacantes no cubiertas en las plantillas del personal funcionario de 
-carrera.
-Concepto 143. Otro personal.
-Se imputarán a este concepto las retribuciones de otro personal.
-Concepto 147. Contribuciones a planes de pensiones.
-Con cargo a este concepto se recogen las contribuciones al plan de pensiones de los 
-empleados de la Administración General del Estado, correspondientes al otro personal de la 
-Administración.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3328 –
-
-Artículo 15.  Incentivos al rendimiento.
-Comprende las retribuciones destinadas a remunerar el especial rendimiento, la 
-actividad extraordinaria y el interés o iniciativa en el desempeño de la función y cuya cuantía 
-individual no esté previamente determinada.
-Concepto 150. Productividad.
-Se imputarán los gastos destinados a retribuir el excepcional rendimiento, la actividad y 
-dedicación extraordinaria, el interés o iniciativa con que se desempeñen los puestos de 
-trabajo, y su contribución a la consecución de los resultados y objetivos asignados al 
-correspondiente programa.
-Concepto 151. Gratificaciones.
-A este concepto se imputarán las retribuciones de carácter excepcional reconocidas por 
-servicios extraordinarios prestados fuera de la jornada normal de trabajo, sin que, en ningún 
-caso, puedan ser fijas en su cuantía ni periódicas en su devengo.
-Concepto 153. Complemento de dedicación especial.
-Se imputarán a este concepto las retribuciones al personal militar por especial 
-rendimiento, actividad extraordinaria o iniciativa con que desempeñe el destino.
-
-## Ficha `sub_div_006` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:6cbabe7041ed · fuente: - · ingesta: - -->
-
-Artículo 23.  Indemnizaciones por razón del servicio.
-– Las indemnizaciones que para resarcir gastos de esta naturaleza y de acuerdo con la 
-legislación vigente deban satisfacerse a altos cargos y asimilados, y su séquito, funcionarios, 
-personal laboral fijo y eventual y otro personal.
-– Se imputarán las indemnizaciones reglamentarias por asistencia a tribunales y órganos 
-colegiados y, en general, por concurrencia personal a reuniones, consejos, comisiones, etc.
-– Las indemnizaciones originadas por la celebración de exámenes podrán referirse tanto 
-al personal propio como al afectado por dicha celebración.
-– Los honorarios que recibe el personal al servicio de la Administración Pública por la 
-impartición de clases en centros públicos.
-– Los gastos correspondientes al abono de asistencias al personal que participa como 
-profesorado en los cursos organizados por un organismo cuando los cursos sean impartidos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3337 –
-por personal al servicio de la Administración Pública, con independencia de que se trate de 
-personal del organismo o de otros órganos de la Administración de Estado.
-– Los gastos de manutención, alojamiento y locomoción que pueda devengar por la 
-impartición de cursos el personal al servicio de la Administración del Estado, se atenderán 
-con cargo a los conceptos 230 «Dietas» y 231 «Locomoción». Ello con independencia de 
-que estos gastos se abonen directamente al interesado o se concierten por el Organismo 
-con los establecimientos. Cuando los cursos sean impartidos por personal dependiente de 
-otras Administraciones Públicas (Comunidades Autónomas y Entidades Locales) o 
-profesionales independientes con derecho a indemnización en aplicación del Real Decreto 
-462/2002, tanto los honorarios como los gastos de manutención, alojamiento y locomoción 
-originados por la participación en dichos cursos se imputarán a los correspondientes 
-conceptos del artículo 23 antes indicados.
-Concepto 230. Dietas.
-Se consideran también como tales gastos los de comida del personal de escolta y de los 
-conductores, asignados a autoridades, cuando sean necesarios para el ejercicio de la 
-función.
-Concepto 231. Locomoción.
-Concepto 232. Traslado.
-Concepto 233. Otras indemnizaciones.
-Se incluirán, entre otros gastos, las asistencias a reuniones de órganos colegiados y 
-consejos de administración, las asistencias por participación en tribunales, asistencias por 
-participación en comisiones de evaluación, realización de evaluaciones o las asistencias por 
-colaboración en centros de formación y perfeccionamiento del personal.
-De igual modo se cargarán las que correspondan al personal reservista voluntario 
-cuando sea activado para la realización de períodos de instrucción y adiestramiento o asistir 
-a cursos de formación y perfeccionamiento.
-Incluyen las indemnizaciones que retribuyan las especiales condiciones que concurren 
-en la realización de actividades del personal militar que participe en navegaciones, 
-maniobras y otros ejercicios.
-
-Artículo 24.  Gastos de publicaciones.
-Gastos ocasionados por la edición y distribución de las publicaciones de acuerdo con el 
-plan elaborado por el departamento, organismo autónomo, agencia estatal o ente público, 
-conforme a lo establecido en el Real Decreto 118/2001, de Ordenación de Publicaciones 
-Oficiales.
-En el caso de que la actividad de edición se haga con medios propios, los diferentes 
-gastos se imputarán a los conceptos económicos correspondientes.
-Concepto 240. Gastos de edición y distribución.
-
-Artículo 25.  Conciertos de asistencia sanitaria.
-Acuerdos que las Mutualidades realizan con las entidades públicas o privadas para la 
-cobertura de la asistencia sanitaria de su colectivo protegido.
-Concepto 250. Con la Seguridad Social.
-Concepto 251. Con entidades de seguro libre.
-Concepto 259. Otros conciertos de asistencia sanitaria.
-
-Artículo 27.  Compras, suministros y otros gastos relacionados con la actividad.
-Se imputarán los gastos de esta naturaleza directamente relacionados con la actividad 
-desarrollada por las Agencias Estatales.
-Se especificarán en el Presupuesto de las Agencias Estatales, por conceptos o 
-subconceptos los que se consideren necesarios en función de su actividad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3338 –
-CAPÍTULO 3
-Gastos financieros
-Se aplicarán a este capítulo los gastos siguientes:
-– Carga financiera por intereses de todo tipo de deudas emitidas, contraídas o asumidas 
-por el Estado, organismos autónomos, agencias estatales y otros organismos públicos, tanto 
-en moneda nacional como en moneda extranjera, cualquiera que sea la forma en que se 
-encuentren representadas.
-– Gastos de emisión, modificación y cancelación de las deudas anteriormente indicadas.
-– Carga financiera por intereses de todo tipo de depósitos y fianzas recibidas.
-– Otros rendimientos y diferencias de cambio.
-– Rendimientos implícitos, entendiéndose por tales el gasto que surge de la diferencia 
-entre el precio de emisión y el de reembolso de deuda, ya sea por emitirse bonos bajo la par 
-y amortizarse por su nominal, o por amortizarse créditos con penalizaciones que se 
-computan dentro de esta partida.
-– Intereses de demora y otros gastos financieros.
-
-Artículo 30.  De deuda pública en moneda nacional.
-Intereses de todo tipo de deudas emitidas o asumidas en moneda nacional, así como los 
-gastos derivados de cualquier operación relacionada con las mismas, en particular los 
-relativos a rendimientos implícitos.
-Concepto 300. Intereses.
-Recoge el pago de intereses, incluidos los implícitos, de deuda emitida o asumida en 
-moneda nacional, excluidos préstamos, cualquiera que sea su plazo de amortización.
-Concepto 301. Gastos de emisión, modificación y cancelación.
-Se recogen aquellos gastos que sean necesarios para llevar a efecto las operaciones 
-reseñadas en la denominación del concepto, tales como: gastos de conversión, canje, 
-negociación, mantenimiento, colocación de títulos, etc., en relación con las deudas emitidas 
-o asumidas en moneda nacional, excluidos los préstamos.
-Concepto 303. Rendimientos implícitos.
-Rendimientos implícitos de las deudas reseñadas en este artículo, excepto los intereses 
-implícitos de los valores emitidos al descuento, que se recogen en el concepto 300 
-«Intereses».
-Concepto 309. Otros gastos financieros.
-Cualquier otro gasto financiero que no pueda clasificarse en otro concepto de este 
-artículo.
-
-## Ficha `sub_div_007` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas
-<!-- hash:0bc7226a2c2c · fuente: - · ingesta: - -->
-
-§ 82
-
-Orden de 30 de julio de 1992 sobre instrucciones para la confección
-
-de nóminas
-
-Ministerio de Relaciones con las Cortes y de la Secretaría del Gobierno
-
-«BOE» núm. 194, de 13 de agosto de 1992
-
-Última modificación: sin modificaciones
-
-Referencia: BOE-A-1992-19493
-
-La Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, y,
-
-en desarrollo de la misma, las sucesivas Leyes de Presupuestos Generales del Estado, han
-
-establecido un nuevo régimen retributivo que, para su puesta en práctica a través de los
-
-estados justificativos de las nóminas, exige una racionalización y simplificación del
-
-procedimiento de cumplimentación y confección de estas últimas, lo que requiere la
-
-actualización de la normativa hasta ahora vigente en esta materia.
-
-Por otra parte, la implantación de modelos de impresos, a efectos de una ordenada
-
-gestión de los Recursos Humanos al servicio de la Administración del Estado, que deriva de
-
-la aplicación del Reglamento del Registro Central de Personal, aprobado por Real Decreto
-
-1405/1986, de 6 de junio, constituye un instrumento idóneo en orden a conseguir una mayor
-
-operatividad y eficacia en la confección de las nóminas de personal.
-
-En su virtud, a propuesta conjunta del Ministerio de Economía y Hacienda y del
-
-Ministerio para las Administraciones Públicas, he tenido a bien disponer:
-
-1.
-
-La confección de nóminas de retribuciones del personal al servicio de la Administración
-
-del Estado, comprendido en el ámbito de aplicación de la Ley 30/1984, de 2 de agosto, de
-
-Medidas para la Reforma de la Función Pública, que hayan de ser satisfechas con cargo a
-
-créditos consignados en el Presupuesto del Estado, y teniendo en cuenta lo previsto en el
-
-artículo 13, apartado 4, de la citada Ley, se regirá por las presentes instrucciones.
-
-2.  Altas en nómina.
-
-Se considerará como alta la inclusión en la nómina de un perceptor que no figuraba en la
-
-del mes anterior. Las altas en nómina se justificarán con la documentación que en cada caso
-
-se indica.
-
-2.1 Funcionarios de carrera de nuevo ingreso: Se unirán los siguientes documentos:
-
-a) Copia del título administrativo.
-
-b) Acuerdo de nombramiento para el puesto de trabajo, según modelo F.1 o disposición
-
-publicada en el «Boletín Oficial del Estado» en la que figure el nombramiento.
-
-c) Formalización de la toma de posesión en el puesto de trabajo, según modelo F.2R.
-
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 3370 –
-
-2.2 Funcionarios de carrera de nuevo ingreso con servicios prestados en otros Cuerpos
-
-o Escalas de la Administración: Se unirá a la documentación referida en el punto 2.1 la
-
-liquidación de trienios extendida por el Órgano de Gestión de Personal correspondiente al
-
-Departamento al que esté adscrito el Cuerpo o Escala al cual se haya accedido; dicha
-
-liquidación, modificada por la presente Orden, se cumplimentará según el modelo del anexo
-
-II.
-
-La liquidación se confeccionará tomando como base las certificaciones de servicios
-
-prestados en otros Cuerpos y Escalas que deberán ser expedidas por las correspondientes
-
-Unidades de Personal; dichas certificaciones, modificadas por la presente Orden, se
-
-cumplimentarán según el modelo del anexo I.
-
-2.3 Funcionarios de carrera reingresados al servicio activo procedentes de otras
-
-situaciones: Se unirán los siguientes documentos:
-
-a) Acuerdo de nombramiento para el puesto de trabajo, según modelo F.1, o disposición
-
-publicada en el «Boletín Oficial del Estado» en la que figure el nombramiento. Si el
-
-funcionario reingresado tuviera derecho a reserva de plaza dicho acuerdo será sustituido por
-
-el acuerdo de cambio de situación administrativa, según modelo F.6R.
-
-b) Formalización de la toma de posesión, según modelo F.2R.
-
-c) Liquidación de trienios a la que se refiere el apartado anterior.
-
-2.4 Funcionarios en comisión de servicios: Se unirán los siguientes documentos:
-
-a) Acuerdo de nombramiento para puesto de trabajo, según modelo F.1, y formalización
-
-de la toma de posesión en el puesto de trabajo, según modelo F.2R, o cuando la
-
-competencia para acordar el cese y el nombramiento corresponda a la misma autoridad,
-
-únicamente se acompañará el modelo F.5R.
-
-b) Certificado de baja en nómina, conforme al anexo III.a).
-
-2.5 Reincorporación de funcionarios procedentes de comisiones de servicios: Se unirá a
-
-la documentación referida en el punto 2.4 el acuerdo de comisión de servicios, según el
-
-modelo F7.
-
-2.6 Funcionarios procedentes de traslado: Se unirá la documentación referida en el
-
-punto 2.4 o, cuando proceda, la formalización de redistribución de efectivos de puestos no
-
-singularizados, según el modelo F.23R y el certificado de baja en nómina.
-
-2.7 Funcionarios de carrera declarados excedentes forzosos procedentes de otras
-
-situaciones: Se unirán los siguientes documentos:
-
-a) Acuerdo de cambio de situación administrativa, según modelo F.6R.
-
-b) Liquidación de trienios.
-
-2.8 Reincorporación de funcionarios con licencia, si ésta implicó la baja en nómina: Se
-
-unirán los siguientes documentos:
-
-a) Acuerdo de licencia o permiso, según modelo F.17R.
-
-b) Certificación expedida por el órgano competente acreditativa de la fecha de
-
-incorporación.
-
-2.9 Funcionarios en prácticas, de empleo eventual y de empleo interino de nuevo
-
-ingreso: Se unirán los siguientes documentos:
-
-a) Copia de la hoja de servicios en el caso de funcionarios de empleo e interinos.
-
-b) Acuerdo de nombramiento para el puesto de trabajo, según modelo F.1, o disposición
-
-publicada en el «Boletín Oficial del Estado» en la que figure el nombramiento.
-
-c) Formalización de la toma de posesión en el puesto de trabajo, según modelo F.2R, o
-
-certificación expedida por el órgano competente acreditativa de la iniciación del período de
-
-prácticas cuando se trate de funcionarios en prácticas.
-
-2.10 Contratados laborales de nuevo ingreso: Se unirán los siguientes documentos:
-
-a) Copia de la hoja de servicios.
-
-b) Contrato laboral.
-
-c) Copia del plan, propuesta o expediente de contratación sobre el que fue ejercida la
-
-fiscalización del gasto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 82  Instrucciones para la confección de nóminas
-
-– 3371 –
-
-2.11 Contratados laborales reingresados: Se unirán los siguientes documentos:
-
-a) Alta por reingreso, cambio de destino o cambio de categoría, según modelo L.2R.
-
-b) Certificación de antigüedad expedida por el órgano competente.
-
-2.12 Cambio de destino de contratados laborales procedentes de traslado: Se unirán los
-
-siguientes documentos:
-
-a) Baja y alta por cambio de destino efectuadas por una misma autoridad, según modelo
-
-## Ficha `sub_div_008` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas
-<!-- hash:694c88bc50e6 · fuente: - · ingesta: - -->
-
-formalización de la toma de posesión en el puesto de trabajo, según modelo F.2R.
-
-Cuando la competencia para acordar el cese y el nombramiento corresponda a la misma
-
-autoridad, los documentos anteriores podrán ser sustituidos por el modelo F.5R.
-
-b) Cuando se trate de contratados laborales, se acompañarán baja y alta por cambio de
-
-destino efectuadas por una misma autoridad, según modelo L.3R, o, en su caso, alta por
-
-reingreso, cambio de destino o cambio de categoría, según modelo L.2R.
-
-4.1.1.6 Modificaciones cuantitativas dispuestas para el ejercicio económico:
-
-a) Por la Ley de Presupuestos Generales del Estado para personal funcionario: Se
-
-acompañarán estados numéricos demostrativos de las modificaciones globales en cada
-
-concepto retributivo, salvo que las modificaciones por concepto retributivo se relacionen por
-
-perceptor en los estados justificativos de la nómina.
-
-b) Por aplicación o modificación del Convenio Colectivo para personal laboral: Se
-
-acompañará copia del nuevo texto del Convenio Colectivo aprobado.
-
-4.1.2 Aumentos transitorios.
-
-4.1.2.1 Asignación de retribuciones a tanto alzado y por una sola vez:
-
-a) Complemento de productividad: Se acompañará certificación expedida por la
-
-autoridad competente.
-
-b) Gratificaciones por servicios extraordinarios: Se acompañará certificación expedida
-
-por la autoridad competente.
-
-4.1.2.2 Mejoras financiadas con fondos presupuestarios de carácter global distribuidas
-
-previa negociación con las centrales sindicales: Se acompañará acuerdo del órgano
-
-competente.
-
-4.1.2.3 Pagas extraordinarias: Se acompañará certificación global del derecho a la
-
-percepción de la paga extraordinaria expedida por el habilitado, detallando los perceptores
-
-sin derecho o con derecho parcial a la misma.
-
-4.1.2.4 Haberes devengados en períodos anteriores al de la nómina en que se incluyen y
-
-cuyo origen es un alta o aumento definitivo (atrasos):
-
-a) Si se incluyen en la misma nómina en que aparece el alta o aumento definitivo, se
-
-justifican con la documentación acreditativa del alta o aumento definitivo que los origina.
-
-b) Si se incluyen en una nómina posterior a la que recoge el alta o aumento definitivo, se
-
-justifican del modo siguiente:
-
-Documentación acreditativa del alta o aumento definitivo que los origina.
-
-Certificación del habilitado por la que se acredite que no han sido incluidos en nóminas
-
-anteriores.
-
-4.2 Disminuciones retributivas.
-
-4.2.1 Disminuciones definitivas.
-
-4.2.1.1 Por pase del servicio activo u otras situaciones administrativas parcialmente
-
-retribuidas:
-
-a) Pase a excedencia forzosa por supresión del puesto de trabajo o alteración de su
-
-contenido: Se acompañará acuerdo de cambio de situación administrativa, según modelo
-
-F.6R.
-
-b) Por suspensión provisional con derecho a la retribución prevista en el artículo 49 de la
-
-Ley articulada de Funcionarios Civiles del Estado: Se acompañará anotación de suspensión
-
-provisional, según modelo F.14R.
-
-4.2.1.2 Por la obtención de licencias parcialmente retribuidas: Se acompañará acuerdo
-
-de licencia o permiso, según modelos F.17R o L.14R, según se trate, respectivamente, de
-
-personal funcionario o contratado laboral.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 82  Instrucciones para la confección de nóminas
-
-– 3374 –
-
-Si la obtención de licencia fuese por incapacidad laboral transitoria se unirá el
-
-documento establecido para que surta efectos legales en la Seguridad Social a efectos del
-
-cobro de la correspondiente prestación.
-
-4.2.1.3 Por reducción de jornada de trabajo: Se acompañarán los acuerdos de reducción
-
-de jornada, según modelos F.25R o L.17R, según se trate de personal funcionario o
-
-contratado laboral, respectivamente.
-
-4.2.2 Disminuciones transitorias.
-
-4.2.2.1 Por el ejercicio del derecho de huelga: Se acompañará certificación expedida por
-
-el órgano competente en el que se determine el personal en huelga y el tiempo de duración
-
-de la misma.
-
-4.2.2.2 Licencias no retribuidas o parcialmente retribuidas: Se acompañará acuerdo de
-
-licencia o permiso, según modelos F.17R o L.14R, según se trate, respectivamente, de
-
-personal funcionario o contratado laboral.
-
-4.3 Aumentos o disminuciones por previsible baja del perceptor en la nómina del mes
-
-siguiente: Se acompañarán los documentos indicados en el apartado 3, según el caso de
-
-que se trate.
-
-4.4 En el caso de modificaciones retributivas no previstas expresamente, se acompañará
-
-como justificante el documento en el que se refleje el acto o hecho que la determine o, en su
-
-caso, se hará referencia a la norma que disponga la variación realizada.
-
-4.5 Modificaciones en las deducciones: Las modificaciones en las deducciones,
-
-originadas por variaciones en las retribuciones acreditadas a los perceptores de la nómina,
-
-se considerarán justificadas con la documentación que acredite, en cada caso, la
-
-modificación de éstas.
-
-Las modificaciones en las deducciones que no son consecuencia de variaciones en el
-
-íntegro se justificarán:
-
-— Si se trata de modificaciones de carácter general, con la norma que disponga la
-
-variación.
-
-— Si se trata de modificaciones de carácter personal, con el documento que acredite el
-
-acto o hecho que la determinó.
-
-5.  Nóminas.
-
-Los formatos de la nómina se ajustarán, indistintamente, a las medidas UNE A4 (297 por
-
-210 milímetros) o UNE A3 (297 por 420 milímetros) y se adecuarán, en lo posible, a los
-
-modelos que, a continuación, se indican:
-
-Cuerpo de la nómina (anexo IV): Modelo N1. Nómina de personal, para reclamar todas
-
-las retribuciones.
-
-Resúmenes de nómina (anexo V): Modelo RN. Hoja resumen de nómina.
-
-Modelo RRD. Resumen de retribuciones y de deducciones.
-
-Modelo RRX. Resumen de retribuciones y deducciones por conceptos.
-
-Modelo REN. Reintegros en nómina.
-
-Estados justificativos de la nómina (anexo VI): Modelo VR1. Variación mensual de
-
-retribuciones-Altas.
-
-Modelo VR2. Variación mensual de retribuciones-Bajas.
-
-Modelo VR3. Variación mensual de retribuciones-Modificaciones.
-
-Modelo VR4. Variación mensual de retribuciones-Resumen.
-
-Modelo VD1. Variación mensual de deducciones-Altas.
-
-Modelo VD2. Variación mensual de deducciones-Bajas.
-
-Modelo VD3. Variación mensual de deducciones-Modificaciones.
-
-Modelo VD4. Variación mensual de deducciones-Resumen.
-
-5.1 Cuerpo de la nómina: Se cumplimentará teniendo en cuenta las siguientes
-
-instrucciones:
-
-5.1.1 El orden en el que han de figurar en las distintas nóminas los perceptores,
-
-## Ficha `sub_div_009` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas
-<!-- hash:125b905efe7b · fuente: - · ingesta: - -->
-
-L.3R, o, en su caso, alta por reingreso, cambio de destino o cambio de categoría, según
-
-modelo L.2R.
-
-b) Certificado de baja en nómina conforme al anexo III.b).
-
-2.13 Reincorporación de contratados laborales con licencia si ésta implicó la baja en
-
-nómina: Se unirán los siguientes documentos:
-
-a) Acuerdo de licencia o permiso, según modelo L.14R.
-
-b) Certificación expedida por el órgano competente acreditativa de la fecha de
-
-incorporación.
-
-3.  Bajas en nómina.
-
-Se considerará como baja la exclusión de la nómina de un perceptor que figuraba en la
-
-del mes anterior. Las bajas en nómina se justificarán con la documentación que en cada
-
-caso se indica.
-
-3.1 Por cambio de puesto de trabajo: Se unirán los documentos siguientes:
-
-a) Acuerdo de cese en el puesto de trabajo, modelo F.3, y formalización de dicho cese,
-
-según modelo F.4R, o, cuando la competencia para acordar el cese y el nombramiento
-
-corresponda a la misma autoridad, únicamente, se acompañará modelo F.5R.
-
-b) Cuando se trate de desempeñar otro puesto en comisión de servicios, se acompañará
-
-el modelo F.7.
-
-3.2 Por cese en el servicio activo para pasar a otra situación administrativa:
-
-a) En todos los casos, excepto en el de suspensión de funciones, se unirá el acuerdo de
-
-cambio de situación administrativa, según modelo F.6R. Se acompañará, asimismo, el
-
-modelo F.4R de formalización del cese en el puesto de trabajo.
-
-b) En el caso de suspensión de funciones, se unirá al modelo F.14R y se acompañará el
-
-modelo F.4R citado en el caso anterior.
-
-3.3 Por jubilación: Se unirán los siguientes documentos:
-
-a) Acuerdo de jubilación, según modelo F.15R.
-
-b) Formalización de cese, según modelo F.4R.
-
-3.4 Por pérdida de la condición de funcionario:
-
-a) En los casos de fallecimiento, renuncia y pérdida de la nacionalidad española, se
-
-unirán los modelos F.3 y F.4R.
-
-b) En el caso de separación del servicio se unirá la anotación de sanción disciplinaria,
-
-según modelo F.12R, acompañándose la formalización del cese en el puesto de trabajo,
-
-según modelo F.4R.
-
-3.5 Por licencia: Se unirá el acuerdo de licencia o permiso, según modelo F.17R.
-
-3.6 Baja de contratados laborales:
-
-a) Se acompañará el acuerdo de baja del trabajador, según modelo L.1R.
-
-b) Cuando se trate de jubilación, se acompañará el acuerdo de jubilación, según modelo
-
-L.12R.
-
-c) En caso de suspensión de funciones, se acompañará el modelo L.11R.
-
-d) En el supuesto de baja por sanción disciplinaria, se unirá la anotación de dicha
-
-sanción, según modelo L.9R, y se acompañará el modelo L.1R.
-
-e) Cuando se trate de licencia, se acompañará el acuerdo de licencia o permiso, según
-
-modelo L.14R.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 82  Instrucciones para la confección de nóminas
-
-– 3372 –
-
-4.  Modificaciones en nómina.
-
-Se considerarán modificaciones los aumentos o disminuciones en las retribuciones y
-
-deducciones acreditadas en la nómina a cada perceptor con respecto a las que figuraban en
-
-el mes anterior.
-
-Las modificaciones pueden ser definitivas y transitorias.
-
-Modificaciones definitivas son las que producen cambios que van a persistir en nóminas
-
-futuras.
-
-Modificaciones transitorias son las que producen cambios que no van a persistir en
-
-nóminas futuras.
-
-Las modificaciones en nómina se justificarán con la documentación que en cada caso se
-
-indica.
-
-4.1 Aumentos retributivos.
-
-4.1.1 Aumentos definitivos.
-
-4.1.1.1 Reincorporación al puesto de trabajo de personal con licencia, si ésta no implicó
-
-la baja en nómina: Se unirán los siguientes documentos:
-
-a) Acuerdo de licencia o permiso, según modelos F.17R o L.14R, según se trate,
-
-respectivamente, de personal funcionario o contratado laboral.
-
-b) Certificación expedida por el órgano competente, acreditativa de la fecha de
-
-reincorporación al puesto de trabajo.
-
-4.1.1.2 Reincorporación a la jornada de trabajo normal: Se unirán los siguientes
-
-documentos:
-
-a) Acuerdo de reducción de jornada, según modelos F.25R o L.17R, según se trate,
-
-respectivamente, de personal funcionario o contratado laboral.
-
-b) Certificación expedida por el órgano competente acreditativa de la fecha de
-
-reincorporación a la jornada normal.
-
-4.1.1.3 De carácter personal:
-
-a) Reconocimiento de trienios por cómputo ordinario: Se acompañará acuerdo de
-
-reconocimiento de trienio, conforme al modelo F.8R o L.5R, según se trate, respectivamente,
-
-de personal funcionario o contratado laboral.
-
-b) Reconocimiento de tiempo de servicios por aplicación de la Ley 70/1978: Se
-
-acompañará acuerdo de reconocimiento de tiempo de servicios previos, según Ley 70/1978,
-
-conforme al modelo F.9R y la liquidación de trienios.
-
-c) Reconocimiento de tiempo de servicios de contratados laborales: Se acompañará
-
-acuerdo de reconocimiento de servicios, según modelo L.6R, y certificación de antigüedad
-
-expedida por el órgano competente.
-
-d) Reconocimiento de grado: Cuando el reconocimiento de grado hubiere sido acordado
-
-por los órganos competentes de la Administración del Estado, se acompañará el modelo
-
-F.16R.
-
-Si el reconocimiento de grado hubiere sido acordado por los órganos correspondientes
-
-de las Comunidades Autónomas, se unirá el modelo F.20R.
-
-e) Derecho al complemento de destino de Director general: Se acompañará el
-
-documento de formalización del derecho al complemento de destino de Director general,
-
-según el modelo F.22R.
-
-f) Ayuda familiar y complemento especial: Se unirá certificación expedida por el
-
-Secretario de la Comisión de Ayuda Familiar.
-
-g) Complemento especial de retribución mínima: Se unirá liquidación según modelo
-
-anexo a la Orden del Ministerio de Hacienda de 29 de octubre de 1974.
-
-4.1.1.4 Modificación de nivel y/o complemento específico asignados a puestos de trabajo
-
-y reclasificación del puesto de trabajo: Se acompañará documento de formalización del
-
-cambio de denominación o de nivel de puesto de trabajo o documento de formalización de la
-
-reclasificación del puesto de trabajo, según modelos F.18R o F.21R, respectivamente.
-
-4.1.1.5 Cambio de puesto de trabajo: Se unirán los siguientes documentos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 82  Instrucciones para la confección de nóminas
-
-– 3373 –
-
-a) Cuando se trate de personal funcionario, se acompañarán acuerdo de cese en el
-
-puesto de trabajo, según modelo F.3; formalización del cese en el puesto de trabajo, según
-
-modelo F.4R; acuerdo de nombramiento para puesto de trabajo, según modelo F.1, y
-
-## Ficha `sub_div_010` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas
-<!-- hash:5e101fd2fea8 · fuente: - · ingesta: - -->
-
-En el listado de reintegros en nómina figurarán en el orden establecido en el cuerpo de la
-
-nómina los perceptores a los que se les hubiere practicado reintegros y se cumplimentará en
-
-la forma que se deduce de su propia estructura.
-
-5.3 Estados justificativos de la nómina: Se cumplimentarán estos estados en la forma
-
-que se deduce de su propia estructura, figurando sólo cantidades íntegras.
-
-En los modelos correspondientes a altas se relacionarán los perceptores que sean alta
-
-en nómina con las retribuciones y deducciones por conceptos que figuran en la nómina.
-
-En los modelos correspondientes a bajas se relacionarán los perceptores que sean baja
-
-en nómina con las retribuciones y deducciones por conceptos que figuraban en la nómina del
-
-mes anterior.
-
-En los modelos correspondientes a modificaciones se relacionarán los perceptores que
-
-hayan experimentado aumento o disminución en las retribuciones o deducciones acreditadas
-
-en la nómina con respecto a las que figuraban en la nómina del mes anterior.
-
-Los perceptores figurarán en el orden establecido para el cuerpo de la nómina. Serán
-
-numerados correlativamente a partir de la unidad. En los modelos correspondientes a
-
-modificaciones, el número de orden correlativo a partir de la unidad, sólo se asignará a los
-
-perceptores que hayan experimentado en sus retribuciones o deducciones las siguientes
-
-modificaciones:
-
-Modificaciones en retribuciones:
-
-a) Transitorias.
-
-b) Definitivas que no se deben a modificaciones transitorias producidas en el mes
-
-anterior.
-
-Modificaciones en deducciones: En todos los casos, salvo que la modificación sea
-
-debida únicamente a la mera modificación de las retribuciones.
-
-La columna de variación se cumplimentará únicamente en el caso de los modelos
-
-correspondientes a modificaciones y en ella se deberá consignar:
-
-MD-A: Cuando se trate de modificación definitiva-Aumento.
-
-MD-D: Cuando se trate de modificación definitiva-Disminución.
-
-MT-A: Cuando se trate de modificación transitoria-Aumento.
-
-MT-D: Cuando se trate de modificación transitoria-Disminución.
-
-Cuando se trate de modificaciones definitivas debidas a la baja del perceptor en la
-
-nómina del mes siguiente, se consignará en la columna de variación BD-D en caso de
-
-disminución y BD-A en caso de aumento.
-
-5.4 Los justificantes deberán acompañar a los estados justificativos y habrán de ir
-
-numerados con el número correlativo y la clave del estado de variaciones que les
-
-corresponda (ejemplo: 3/VR1 ó 235/VR3) y ordenados de acuerdo con esta numeración.
-
-5.5 Las nóminas ordinarias tendrán asignado 01 como número de nómina y
-
-comprenderán para cada perceptor, al menos, las remuneraciones fijas en su cuantía y
-
-periódicas en su vencimiento, incluyendo, asimismo, en el mes de devengo correspondiente
-
-las pagas extraordinarias de junio y diciembre.
-
-Existirá una única nómina ordinaria para cada mes de clase de nómina y, en su caso,
-
-agrupación de perceptores.
-
-Las restantes nóminas que se confeccionen durante el mes tendrán asignado un número
-
-de nómina a partir del 02 y todos los perceptores incluidos en las mismas, a efectos de los
-
-estados justificativos, serán considerados como altas en nómina.
-
-6.
-
-Las nóminas ordinarias de cada mes se cerrarán el día 5 de dicho mes.
-
-7.
-
-En la confección de las nóminas se redondearán las fracciones inferiores a la peseta,
-
-tanto en las retribuciones como en las deducciones, despreciando los decimales de cada
-
-partida inferior a cincuenta céntimos e incrementándose hasta una unidad de peseta los
-
-iguales o superiores a cincuenta céntimos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 82  Instrucciones para la confección de nóminas
-
-– 3378 –
-
-8.
-
-En el caso que los derechos económicos se deban liquidar por días efectivos, se
-
-considerará, a estos solos efectos, el importe diario equivalente a un treintavo del importe
-
-mensual del concepto retributivo correspondiente.
-
-Disposición adicional.
-
-Se incluyen como anexo VII a la presente Orden los modelos de impresos a los que se
-
-refiere la disposición final tercera, párrafo segundo, del Real Decreto 1405/1986, de 6 de
-
-junio, por el que se aprueba el Reglamento del Registro Central de Personal y las normas de
-
-coordinación con los de las restantes Administraciones Públicas, y que fueron aprobados por
-
-la Secretaría de Estado para la Administración Pública.
-
-Los modelos de impresos antes mencionados, siempre que los mismos tengan
-
-incorporada la letra «R» junto al recuadro que contiene la denominación del modelo, deberán
-
-estar estampillados con el sello del Registro Central de Personal, a efectos del cumplimiento
-
-de lo preceptuado en el artículo 13 de la Ley 30/1984, de 2 de agosto, de Medidas para la
-
-Reforma de la Función Pública. Respecto a los impresos que, por el contrario, no lleven la
-
-letra «R», no procederá su estampillado con el sello referido.
-
-Disposición final.
-
-Esta Orden entrará en vigor el mismo día de su publicación en el «Boletín Oficial del
-
-Estado». No obstante, se aplaza en doce meses, a partir de la fecha señalada, la vigencia de
-
-las instrucciones referentes a la nueva estructura de la nómina que se contienen en el
-
-apartado 5 de la presente Orden.
-
-Disposición derogatoria.
-
-En cuanto se opongan a lo dispuesto en esta Orden, quedan derogadas las Ordenes de
-
-2 de noviembre de 1972, por la que se dan instrucciones para la confección de nóminas de
-
-retribuciones básicas y complementarias de los funcionarios de la Administración Civil del
-
-Estado, y de 2 de noviembre de 1987, por la que se modifican los estados justificativos de
-
-las nóminas de personal al servicio de los Órganos y Entidades pertenecientes a la
-
-Administración del Estado, con la excepción de los apartados tercero y cuarto, así como las
-
-demás disposiciones de igual o inferior rango.
-
-[Anexos omitidos. Consúltese el PDF oficial  del suplemento.]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 82  Instrucciones para la confección de nóminas
-
-– 3379 –
-
-## Ficha `sub_div_011` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas
-<!-- hash:c98559f40a4b · fuente: - · ingesta: - -->
-
-numerados correlativamente a partir de la unidad, será el alfabético de apellidos y nombre.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 82  Instrucciones para la confección de nóminas
-
-– 3375 –
-
-5.1.2 Información de cabecera: Los campos existentes en la cabecera se
-
-cumplimentarán del siguiente modo:
-
-Ministerio/Organismo: Con el literal del Ministerio u Organismo.
-
-Habilitación: Con el literal de la Habilitación.
-
-Clase de nómina: Con uno de los literales siguientes, de acuerdo con el tipo de personal
-
-a que corresponda la nómina:
-
-Funcionarios.
-
-Funcionarios en el extranjero.
-
-Contratados laborales.
-
-Contratados laborales en el extranjero.
-
-Número de nómina: Con el número correspondiente.
-
-Mes-año-agrupación: Con los numerales del mes y año a que corresponde la nómina y,
-
-en su caso, con el literal que identifique la agrupación de perceptores incluidos en la nómina,
-
-permitiendo así la realización de nóminas independientes dentro de la misma clase de
-
-nómina.
-
-Habilitado: Con el nombre y apellidos del habilitado.
-
-Suplente: Se consignará, en su caso, el nombre y apellidos del habilitado suplente.
-
-Período de liquidación: Con la fecha del inicio y finalización del mes de devengo.
-
-Presupuesto: Con el numeral del año del presupuesto correspondiente.
-
-5.1.3 Datos personales: En esta columna existirán, obligatoriamente, las siguientes
-
-líneas:
-
-Apellidos y nombre.
-
-Número del documento nacional de identidad y número de Registro de personal.
-
-Según el tipo de personal se imprimirá, en caso de significación, la siguiente información:
-
-a) Funcionarios: Clase de funcionario, número de trienios por grupo, Cuerpo o Escala,
-
-grupo, nivel de complemento de destino, grado personal y puesto de trabajo que ocupa.
-
-b) Contratados laborales: Clase de contrato, número de trienios, convenio colectivo,
-
-categoría profesional, nivel retributivo y puesto de trabajo que ocupa.
-
-Asimismo, se imprimirá, en caso de significación, el número de afiliación a la Seguridad
-
-Social, el código de cuenta de cotización, el epígrafe de accidentes y el grupo de tarifa.
-
-5.1.4 Retribuciones: Las columnas comprendidas en este grupo, se cumplimentarán del
-
-siguiente modo:
-
-Código: Con la clave asignada a cada retribución.
-
-Concepto: Con el literal correspondiente a cada retribución.
-
-Aplicación presupuestaria: Con la que corresponda a la naturaleza de la retribución,
-
-mediante 17 dígitos con las separaciones oportunas entre Sección, Organismo, Servicio,
-
-programa y subprograma, concepto y subconcepto. Deberá ser única para cada perceptor y
-
-concepto retributivo durante la totalidad del período de liquidación.
-
-Las claves asignadas a las retribuciones son las siguientes:
-
-01: Sueldo.
-
-02: Antigüedad (trienios).
-
-03: Paga extraordinaria.
-
-04: Complemento de destino.
-
-05: Complemento específico.
-
-06: Complemento de productividad.
-
-07: Gratificación por servicios extraordinarios.
-
-08: Complemento personal transitorio.
-
-09: Indemnización por residencia.
-
-10: Compensación por calidad de vida y equiparación del poder adquisitivo.
-
-11: Complemento por Placas, Cruces o Medallas.
-
-12: Complemento de productividad. Componente ordinario.
-
-13: Complemento de productividad. Componente excepcional.
-
-20: Complemento específico. Componente general.
-
-21: Complemento específico. Componente singular.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 82  Instrucciones para la confección de nóminas
-
-– 3376 –
-
-22: Complemento específico. Componente por formación permanente.
-
-23: Complemento específico. Componente por méritos docentes.
-
-24: Complemento específico. Componente particular.
-
-30: Plus convenio.
-
-60: Horas extraordinarias.
-
-80: Prestación familiar por hijos a cargo.
-
-82: Incapacidad laboral transitoria (Reglamento General de la Seguridad Social).
-
-Para las retribuciones no contempladas en la tabla anterior, se estará a lo que se indique
-
-en las disposiciones que las establezcan y, en su defecto, se utilizarán las claves no
-
-reservadas de la 14 a la 29, para retribuciones de personal funcionario. En cuanto a las
-
-retribuciones de personal laboral, se utilizarán las claves no reservadas, de la 31 a 59 sin
-
-perjuicio de la utilización, en caso de coincidencia, de las claves asignadas al personal
-
-funcionario.
-
-5.1.5 Deducciones formalizables: Son las deducciones cuyo ingreso se realiza en
-
-formalización en el Tesoro Público. Las columnas comprendidas en este grupo se
-
-cumplimentarán de la siguiente forma:
-
-Código: Con el código asignado a cada deducción.
-
-Concepto: Con el literal correspondiente a cada deducción.
-
-Base: En su caso, con la base a considerar.
-
-Porcentaje: En su caso, con el porcentaje a aplicar a la base.
-
-Importe: Con el importe de la deducción.
-
-5.1.6 Deducciones no formalizables: Se cumplimentarán de la forma indicada en el punto
-
-anterior.
-
-5.1.7 Los códigos asignados a las deducciones son los siguientes:
-
-01: IRPF.
-
-02: Derechos pasivos.
-
-03: MUFACE.
-
-04: ISFAS.
-
-05: MUNPAL.
-
-06: MUGEJU.
-
-09: Cuota obrera del RGSS.
-
-20: Anticipo reintegrable.
-
-21: Retención judicial.
-
-22: Reintegro de préstamo de MUFACE.
-
-Para las deducciones no contempladas en la tabla anterior, se utilizarán los códigos 23 a
-
-98.
-
-5.1.8 En la primera línea de cada perceptor, se cumplimentarán las columnas de los
-
-importes íntegro, líquido y neto, de la siguiente forma:
-
-Importe íntegro: Con la cantidad resultante de sumar los importes de todas las
-
-retribuciones.
-
-Importe líquido: Con la cantidad resultante de restar al importe íntegro la suma de los
-
-importes de todas las deducciones formalizables.
-
-Importe neto: Con la cantidad resultante de restar al importe líquido la suma de los
-
-importes de todas las deducciones no formalizables.
-
-5.2 Resúmenes de nómina: La hoja resumen de nómina se cumplimentará en la forma
-
-que se deduce de su propia estructura. Los importes íntegro, líquido, y neto serán iguales a
-
-los correspondientes de totales de la nómina. Deberá ir firmada por el Habilitado y el Jefe del
-
-Centro o de la Dependencia correspondiente.
-
-En el resumen de retribuciones y deducciones figurarán las contenidas en la nómina,
-
-ordenadas las primeras por aplicaciones presupuestarias, de acuerdo con el orden marcado
-
-en los Presupuestos Generales del Estado.
-
-En el resumen de retribuciones y deducciones por conceptos, figurarán las contenidas en
-
-la nómina, ordenadas las primeras por orden creciente de claves.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 82  Instrucciones para la confección de nóminas
-
-– 3377 –
-
-## Ficha `sub_div_012` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:9b248dd89c17 · fuente: - · ingesta: - -->
-
-§ 83
-Real Decreto Legislativo 4/2000, de 23 de junio, por el que se 
-aprueba el texto refundido de la Ley sobre Seguridad Social de los 
-Funcionarios Civiles del Estado
-Ministerio de Administraciones Públicas
-«BOE» núm. 154, de 28 de junio de 2000
-Última modificación: 21 de diciembre de 2024
-Referencia: BOE-A-2000-12140
-El Régimen especial de la Seguridad Social de los Funcionarios Civiles del Estado fue 
-establecido por la Ley 29/1975, de 27 de junio, sobre Seguridad Social de los Funcionarios 
-Civiles del Estado. Sus directrices obedecen a los mismos criterios inspiradores de la Ley 
-193/1963, de 28 de diciembre, de bases de la Seguridad Social.
-Precisamente en el campo de la protección social se han venido produciendo numerosas 
-modificaciones que dieron lugar, en su momento, a la promulgación del texto refundido de la 
-Ley General de Seguridad Social, aprobado por Real Decreto legislativo 1/1994, de 20 de 
-junio. Asimismo, otras materias concernientes a los derechos de los funcionarios han sido 
-objeto de nuevas regularizaciones, aclaraciones y armonizaciones, especialmente el ámbito 
-de la protección social de las Clases Pasivas del Estado, cuyo texto refundido fue aprobado 
-por Real Decreto legislativo 670/1987, de 30 de abril, sin que estos procesos hayan tenido 
-un reflejo paralelo en las disposiciones legales aplicables a la Mutualidad General de 
-Funcionarios Civiles del Estado, cuya normativa es en estos momentos compleja y dispersa.
-Por ello, el artículo 62 de la Ley 50/1998, de 30 de diciembre, de Medidas fiscales, 
-administrativas y del orden social, facultó al Gobierno para que, en el plazo de un año a 
-partir de su entrada en vigor, procediera a la elaboración de un texto refundido que 
-regularizara, aclarara y armonizara la Ley 29/1975 citada y sus modificaciones posteriores, 
-con las disposiciones contenidas en normas con rango de ley, que hubieran incidido en el 
-ámbito del mutualismo administrativo gestionado por la Mutualidad General de Funcionarios 
-Civiles del Estado.
-La aprobación de la Ley 39/1999, de 5 de noviembre, para promover la conciliación de la 
-vida familiar y laboral de las personas trabajadoras, que introduce la situación de riesgo 
-durante el embarazo como contingencia protegida en el Régimen especial de la Seguridad 
-Social de los Funcionarios Civiles del Estado, y las otras modificaciones de este Régimen 
-contempladas en la Ley 55/1999, de 29 de diciembre, de Medidas fiscales, administrativas y 
-del orden social, aconsejaron a las Cortes Generales la concesión, en la última Ley citada, 
-de una prórroga hasta el 30 de junio del año 2000, de la delegación legislativa conferida al 
-Gobierno, con el fin de permitir la integración de estas novedades legislativas en el texto 
-refundido.
-En su virtud, a propuesta del Ministro de Administraciones Públicas, de acuerdo con el 
-Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 23 
-de junio de 2000,
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
-– 3380 –
-D I S P O N G O :
-Artículo único.  
-Se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios 
-Civiles del Estado que se inserta a continuación.
-Disposición final única.  
-El presente Real Decreto legislativo y el texto refundido que aprueba entrarán en vigor el 
-día siguiente al de su publicación en el «Boletín Oficial del Estado».
-TEXTO REFUNDIDO DE LA LEY SOBRE SEGURIDAD SOCIAL DE LOS 
-FUNCIONARIOS CIVILES DEL ESTADO
-CAPÍTULO I
-Disposiciones generales
-
-Artículo 1.  Régimen especial de la Seguridad Social de los Funcionarios Civiles del Estado.
-El Régimen especial de la Seguridad Social de los Funcionarios Civiles del Estado se 
-rige por lo dispuesto en la presente Ley y en sus normas de aplicación y desarrollo, así como 
-por la legislación de Clases Pasivas del Estado.
-
-Artículo 2.  Mecanismos de cobertura.
-1. Este Régimen especial queda integrado por los siguientes mecanismos de cobertura:
-a) El Régimen de Clases Pasivas del Estado, de acuerdo con sus normas específicas.
-b) El Régimen del Mutualismo Administrativo que se regula en la presente Ley.
-2. No obstante lo anterior, los funcionarios de carrera de la Administración Civil del 
-Estado que hayan ingresado a partir del 1 de enero de 2011, quedarán integrados en el 
-Régimen General de la Seguridad Social a los exclusivos efectos de pensiones, de acuerdo 
-con lo dispuesto en el apartado 1 del artículo 20 del Real Decreto-ley 13/2010, de 3 de 
-diciembre, de actuaciones en el ámbito fiscal, laboral y liberalizadoras para fomentar la 
-inversión y la creación de empleo.
-
-Artículo 3.  Campo de aplicación.
-1. Quedan obligatoriamente incluidos en el campo de aplicación de este Régimen 
-especial:
-a) Los funcionarios de carrera de la Administración Civil del Estado.
-b) Los funcionarios en prácticas que aspiren a incorporarse a Cuerpos de la 
-Administración Civil del Estado, en la forma que reglamentariamente se determine.
-2. Quedan excluidos de este Régimen especial y se regirán por sus normas específicas:
-a) Los funcionarios de la Administración Local.
-b) Los funcionarios de organismos autónomos.
-c) Los funcionarios de Administración Militar.
-d) Los funcionarios de la Administración de Justicia.
-e) Los funcionarios de la Administración de la Seguridad Social.
-f) Los funcionarios de nuevo ingreso y en prácticas de las Comunidades Autónomas.
-g) Los funcionarios de carrera de la Administración Civil del Estado transferidos a las 
-Comunidades Autónomas, que hayan ingresado o ingresen voluntariamente en Cuerpos o 
-Escalas propios de la Comunidad Autónoma de destino, cualquiera que sea el sistema de 
-acceso.
-h) El personal de administración y servicios propio de las universidades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3381 –
-CAPÍTULO II
-Mutualidad General de Funcionarios Civiles del Estado
-
-## Ficha `sub_div_013` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:0c31cafeecf1 · fuente: - · ingesta: - -->
-
-Artículo 4.  Competencia y adscripción.
-1. El sistema de mutualismo administrativo, al que se refiere esta Ley, se gestionará y 
-prestará a través de la Mutualidad General de Funcionarios Civiles del Estado (MUFACE), 
-dependiente del Ministerio de Administraciones Públicas.
-2. Dicha gestión se llevará a cabo de forma unitaria por la Mutualidad General de 
-Funcionarios Civiles del Estado, sin perjuicio de las obligaciones que corresponden a las 
-Comunidades Autónomas respecto a los funcionarios civiles del Estado transferidos y 
-adscritos a su servicio.
-
-Artículo 5.  Naturaleza y régimen jurídico.
-1. La Mutualidad General de Funcionarios Civiles del Estado es un organismo público 
-con personalidad jurídica pública diferenciada, patrimonio y tesorería propios y autonomía de 
-gestión, y se regirá por las previsiones de la Ley 6/1997, de 14 de abril, de Organización y 
-Funcionamiento de la Administración General del Estado, relativas a los organismos 
-autónomos, salvo lo dispuesto en el apartado 2 siguiente.
-2. El régimen económico-financiero, patrimonial, presupuestario, contable y el de 
-intervención y control financiero de las prestaciones, así como el régimen de los conciertos 
-para la prestación de los servicios de asistencia sanitaria y farmacéutica, será el establecido 
-por esta Ley y sus normas de desarrollo ; por la Ley General Presupuestaria, en las materias 
-que sea de aplicación, y, supletoriamente, por la Ley de Organización y Funcionamiento de 
-la Administración General del Estado.
-3. La Mutualidad General de Funcionarios Civiles del Estado gozará del mismo 
-tratamiento fiscal que la Ley establezca para el Estado.
-
-Artículo 6.  Régimen de personal.
-El personal al servicio de la Mutualidad General de Funcionarios Civiles del Estado será 
-funcionario o laboral en los mismos términos que los establecidos para la Administración 
-General del Estado.
-CAPÍTULO III
-Incorporación y cotización
-Sección 1.ª Incorporación
-
-Artículo 7.  Afiliación y altas.
-1. Los funcionarios de carrera de la Administración Civil del Estado se incorporarán 
-obligatoriamente, como mutualistas, a la Mutualidad General de Funcionarios Civiles del 
-Estado, en el momento de la toma de posesión de su cargo, cuando adquieran la condición 
-de funcionario, o sean rehabilitados en dicha condición, o reingresen al servicio activo y 
-conservarán la condición de mutualista, con los mismos derechos y obligaciones que en la 
-situación de servicio activo, cuando pasen a alguna de las siguientes situaciones:
-a) Servicios especiales, salvo lo dispuesto en el párrafo c) del apartado 1 y en el 
-apartado 3 del artículo 8.
-b) Servicios en Comunidades Autónomas.
-c) Expectativa de destino.
-d) Excedencia forzosa.
-e) Excedencia por el cuidado de familiares.
-f) Suspensión provisional o firme de funciones.
-2. Igualmente conservarán la condición de mutualista, en los términos y condiciones 
-señalados por el Reglamento General del Mutualismo Administrativo, los funcionarios NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3382 –
-cuando sean declarados jubilados de carácter forzoso por edad, de carácter voluntario o por 
-incapacidad permanente para el servicio.
-3. Los funcionarios de carrera de la Administración Civil del Estado que accedan por 
-promoción interna a Escalas interdepartamentales o departamentales de Organismos 
-Autónomos, quedarán incluidos obligatoriamente en el Régimen General de la Seguridad 
-Social, sin perjuicio de que puedan mantener la condición de mutualistas, de la Mutualidad 
-General de Funcionarios Civiles del Estado.
-Los funcionarios de carrera de la Administración Civil del Estado, transferidos a las 
-Comunidades Autónomas, que accedan por promoción interna a Cuerpos o Escalas propios 
-de la Comunidad Autónoma de destino, y sin perjuicio de su situación de excedencia 
-voluntaria en el Cuerpo de la Administración Civil del Estado, quedarán incluidos 
-obligatoriamente en el Régimen General de la Seguridad Social, sin perjuicio de que puedan 
-mantener la condición de mutualistas de la Mutualidad General de Funcionarios Civiles del 
-Estado.
-En el caso de que deseen mantener su condición de mutualistas, deberán ejercitar esta 
-opción, por una sola vez, en el plazo de quince días desde la toma de posesión en el nuevo 
-Cuerpo o Escala.
-El mantenimiento de dichos funcionarios en el Mutualismo Administrativo no comportará, 
-en ningún caso, su inclusión en el Régimen de Clases Pasivas del Estado, a efectos de 
-derechos pasivos.
-
-Artículo 8.  Baja, mantenimiento facultativo y suspensión de la situación de alta.
-1. Causan baja como mutualistas obligatorios:
-a) Los funcionarios que pasen a la situación de excedencia voluntaria, en cualquiera de 
-sus modalidades, salvo que ejerciten la opción de mantener la condición de mutualistas, en 
-los supuestos establecidos en el apartado 3 del artículo 7.
-b) Los funcionarios que pierdan tal condición, cualquiera que sea la causa.
-c) Los funcionarios que ejerciten el derecho de transferencia establecido en el artículo 
-11.2 del anexo VIII del Estatuto de los Funcionarios de las Comunidades Europeas, 
-aprobado por el Reglamento 259/1968, del Consejo, de 29 de febrero.
-d) Los funcionarios que sean afiliados obligatoriamente al Régimen especial de la 
-Seguridad Social de las Fuerzas Armadas, en aplicación de la disposición transitoria 
-decimocuarta de la Ley 17/1999, de 18 de mayo, de Régimen del Personal de las Fuerzas 
-Armadas, en tanto persista la causa que dio origen a esta afiliación.
-2. Podrán mantener facultativamente la situación de alta como mutualistas voluntarios, 
-con igualdad de derechos, los funcionarios a que se refieren los párrafos a), b) y c) del 
-apartado 1 de este artículo, siempre que abonen exclusivamente a su cargo las cuotas 
-correspondientes al funcionario y al Estado.
-El ejercicio de este derecho de opción se ajustará, en cuanto a la forma, plazos y 
-procedimiento, a las normas que se establezcan reglamentariamente.
-3. Podrán optar por suspender el alta en la Mutualidad General de Funcionarios Civiles 
-del Estado, y cesar en sus derechos y obligaciones respecto a la misma, los funcionarios 
-incluidos en este Régimen especial, que se encuentren en la situación de servicios 
-especiales por prestar servicios como personal de la administración de la Unión Europea o 
-de otra organización internacional en la que España sea parte y que estén acogidos 
-obligatoriamente al régimen de previsión de la mencionada organización, mientras dure 
-dicha situación, y siempre que no estén incluidos en el supuesto contemplado en el párrafo 
-c) del apartado 1 de este artículo.
-
-## Ficha `sub_div_014` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:993f43b851ae · fuente: - · ingesta: - -->
-
-Artículo 9.  Afiliación a más de un Régimen de la Seguridad Social.
-1. El Reglamento General del Mutualismo Administrativo determinará el régimen 
-aplicable a los funcionarios que pasen de un Cuerpo a otro, dentro de la Administración Civil 
-del Estado, así como el de aquellos que ocupen simultáneamente varias plazas por estar 
-legalmente establecida su compatibilidad.
-2. Asimismo, se determinarán por vía reglamentaria los supuestos y condiciones para 
-conservar los derechos en curso de adquisición de quienes pasen del Régimen del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3383 –
-Mutualismo Administrativo, al que se refiere el párrafo b) del artículo 2 de esta Ley, a otros 
-del sistema de la Seguridad Social, e inversamente, a lo largo de su vida profesional.
-3. Cuando una única prestación de servicios sea causa de la inclusión obligatoria de un 
-funcionario público en más de un Régimen de la Seguridad Social, podrá optar, por una sola 
-vez, por pertenecer exclusivamente al Régimen especial de la Seguridad Social de los 
-funcionarios públicos que le corresponda. Si la doble afiliación afecta a dos regímenes 
-especiales de funcionarios, podrá optar, también por una sola vez, por pertenecer a uno solo 
-de ellos.
-Sección 2.ª Cotización
-
-Artículo 10.  Régimen de cotización de los mutualistas.
-1. La cotización a la Mutualidad General de Funcionarios Civiles del Estado será 
-obligatoria para todos los mutualistas, con excepción de los mutualistas jubilados y de 
-quienes se encuentren en la situación de excedencia voluntaria para atender al cuidado de 
-hijos o familiares.
-2. La base de cotización será la que anualmente se establezca como haber regulador en 
-la Ley de Presupuestos Generales del Estado.
-3. El tipo porcentual de cotización será fijado en la Ley de Presupuestos Generales del 
-Estado para cada ejercicio económico.
-4. La cuota mensual de cotización se obtendrá dividiendo por catorce la cantidad 
-resultante de aplicar a la base de cotización anual, reducida en su caso, el tipo porcentual 
-establecido y se abonará doblemente en los meses de junio y diciembre.
-No obstante, la cotización correspondiente a las pagas extraordinarias se reducirá, 
-cualquiera que sea la fecha de su devengo, en la misma proporción en que se minore dicha 
-paga como consecuencia de abonarse la misma en cuantía proporcional al tiempo en que se 
-haya permanecido en situación de servicio activo.
-Las cuotas correspondientes a los períodos de tiempo en que se disfruten licencias sin 
-derecho a retribución no experimentarán reducción en su cuantía.
-5. El régimen de cotización de los mutualistas, que mantengan facultativamente su 
-situación de alta, será el dispuesto en el apartado 2 del artículo 8.
-6. La obligación de pago de las cotizaciones a la Mutualidad prescribirá a los cuatro años 
-a contar desde la fecha en que preceptivamente debieron ser ingresadas. La prescripción 
-quedará interrumpida por las causas ordinarias y, en todo caso, por cualquier actuación 
-administrativa realizada con conocimiento formal del obligado al pago de la cotización 
-conducente a la liquidación o recaudación de la deuda y, especialmente, por el requerimiento 
-al deudor.
-7. Los mutualistas obligados a cotizar tendrán derecho a la devolución total o parcial de 
-las cuotas o al exceso de las mismas, ingresadas indebidamente. El plazo para ejercitar este 
-derecho será de cuatro años a partir de la fecha en que se hubiesen hecho efectivas. 
-Formarán parte de la cotización a devolver los recargos, intereses y costas que se hubieren 
-satisfecho cuando el ingreso indebido se hubiere realizado por vía de apremio, así como el 
-interés legal aplicado, en su caso, a las cantidades ingresadas.
-CAPÍTULO IV
-Contingencias y prestaciones en general
-
-Artículo 11.  Contingencias protegidas.
-Los mutualistas y, en su caso, los familiares o asimilados a su cargo quedan 
-concretamente protegidos, de acuerdo con lo previsto en esta Ley, en las siguientes 
-contingencias:
-a) Necesidad de asistencia sanitaria.
-b) Incapacidad temporal, derivada bien de enfermedad común o profesional, bien de 
-accidente común o en acto de servicio o como consecuencia de él.
-c) Incapacidad permanente en los mismos supuestos del apartado anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3384 –
-d) Cargas familiares.
-e) Situación especial de incapacidad temporal por donación de órganos o tejidos para su 
-trasplante, prevista en el artículo 18.
-
-Artículo 12.  Prestaciones.
-1. Las prestaciones a que tienen derecho los mutualistas o sus beneficiarios, cuando se 
-encuentren en los supuestos de hecho legalmente establecidos, serán las siguientes:
-a) Asistencia sanitaria.
-b) Subsidios por incapacidad temporal, incluida la situación especial de incapacidad 
-temporal por donación de órganos o tejidos para su trasplante prevista en el artículo 18, 
-riesgo durante el embarazo o riesgo durante la lactancia natural.
-c) Prestaciones recuperadoras por incapacidad permanente total, absoluta y gran 
-invalidez.
-d) Prestaciones para la remuneración de la persona encargada de la asistencia del gran 
-inválido.
-e) Indemnizaciones por lesiones, mutilaciones o deformidades causadas por enfermedad 
-profesional o en acto de servicio o como consecuencia de él.
-f) Servicios sociales.
-g) Asistencia social.
-h) Prestaciones familiares por hijo a cargo minusválido.
-i) Ayudas económicas en los casos de parto múltiple.
-2. Las prestaciones citadas en el apartado anterior que, una vez reconocidas exijan un 
-pago económico al mutualista o a sus beneficiarios, serán abonadas únicamente en la 
-cuenta corriente o libreta ordinaria abierta a su nombre.
-3. Respecto de las prestaciones de MUFACE, que exijan un pago periódico o vitalicio al 
-mutualista o sus beneficiarios y que hayan sido reconocidas o solicitadas antes de 1 de 
-enero de 2011, los habilitados de Clases Pasivas estarán obligados a abonar a su mandante, 
-ya sea mediante transferencia bancaria o mediante cheque el importe íntegro de la 
-prestación que le haya sido pagado por MUFACE, sin practicar deducción alguna. Las 
-comisiones, gastos de gestión, o impuestos derivados del ejercicio de la actividad profesional 
-que repercuta en su cliente deberán cobrarlos de forma separada.
-CAPÍTULO V
-Prestaciones en particular
-Sección 1.ª Asistencia sanitaria
-
-## Ficha `sub_div_015` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:b85857f9d231 · fuente: - · ingesta: - -->
-
-Artículo 13.  Objeto.
-1. La asistencia sanitaria tiene por objeto la prestación de los servicios médicos, 
-quirúrgicos y farmacéuticos conducentes a conservar o restablecer la salud de los 
-beneficiarios de este Régimen especial, así como su aptitud para el trabajo.
-2. Proporcionará también los servicios convenientes para completar las prestaciones 
-médicas y farmacéuticas y, de un modo especial, atenderá a la rehabilitación física para la 
-recuperación profesional de los incapacitados con derecho a ella.
-
-Artículo 14.  Contingencias protegidas.
-Las contingencias cubiertas por la prestación de la asistencia sanitaria son las de 
-enfermedad común o profesional y las lesiones ocasionadas por accidente común o en acto 
-de servicio o como consecuencia de él, sea por accidente o riesgo específico del cargo, la 
-situación especial de incapacidad temporal por donación de órganos o tejidos para su 
-trasplante, así como el embarazo, el parto y el puerperio, en la extensión y términos que en 
-esta Ley se establecen y en los que se determinen en el Reglamento General del 
-Mutualismo Administrativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3385 –
-
-Artículo 15.  Beneficiarios de asistencia sanitaria.
-1. La asistencia sanitaria se dispensará a todos los mutualistas incluidos en el ámbito de 
-aplicación de este Régimen especial y jubilados mutualistas, así como a los beneficiarios de 
-ambos.
-2. Para la determinación de la condición de beneficiario a cargo de un mutualista de este 
-Régimen, se estará a lo dispuesto en el Reglamento General del Mutualismo Administrativo 
-que, asimismo, establecerá los supuestos y condiciones en que se dispensará la asistencia 
-sanitaria tanto a los viudos como a los huérfanos de mutualistas activos o jubilados.
-El reconocimiento o mantenimiento por MUFACE de la condición de beneficiario a cargo 
-de un mutualista será incompatible con la condición de asegurado o beneficiario a efectos de 
-la asistencia sanitaria a través del Sistema Nacional de Salud, reconocida por cualquiera de 
-los otros organismos públicos competentes a tal efecto.
-3. En ningún caso, MUFACE facilitará a su cargo la prestación de asistencia sanitaria a 
-los familiares o asimilados de los mutualistas cuando aquéllos no tengan reconocida la 
-condición de beneficiarios del mutualismo administrativo, salvo en el caso del recién nacido 
-cuando la madre sea mutualista o beneficiaria y en los supuestos de adopción o 
-acogimiento, durante los primeros quince días desde el momento del parto, desde la 
-decisión administrativa o judicial de acogimiento o desde la resolución judicial por la que se 
-constituya la adopción.
-
-Artículo 16.  Contenido de la asistencia sanitaria.
-La prestación de asistencia sanitaria comprende:
-a) Los servicios de atención primaria, incluida la atención primaria de urgencia en 
-régimen ambulatorio o a domicilio, y la atención especializada, ya sea en régimen 
-ambulatorio u hospitalario e incluidos los servicios de urgencia hospitalaria, todos ellos con 
-un contenido análogo al establecido para los beneficiarios del Sistema Nacional de Salud.
-b) La prestación farmacéutica, que incluye las fórmulas magistrales, las especialidades y 
-los efectos y accesorios farmacéuticos, con la extensión determinada para los beneficiarios 
-del Sistema Nacional de Salud. Los beneficiarios participarán mediante el pago de una 
-cantidad porcentual por receta o, en su caso, por medicamento, que se determinará 
-reglamentariamente.
-El modelo receta oficial será el establecido por la Mutualidad, con sujeción a lo previsto 
-en la normativa vigente, y podrá emitirse en soporte papel y en soporte electrónico.
-c) Las prestaciones complementarias, cuya definición, extensión y contenido se 
-determinarán reglamentariamente.
-
-Artículo 17.  Forma de la prestación.
-1. La asistencia sanitaria se facilitará por la Mutualidad General de Funcionarios Civiles 
-del Estado, bien directamente o por concierto con otras entidades o establecimientos 
-públicos o privados. Estos conciertos se establecerán preferentemente con instituciones de 
-la Seguridad Social.
-2. La Mutualidad General de Funcionarios Civiles del Estado no abonará los gastos que 
-puedan ocasionarse cuando el beneficiario, por decisión propia o de sus familiares, utilice 
-servicios médicos distintos de los que le hayan sido asignados, a no ser en los casos que se 
-establezcan en el Reglamento General del Mutualismo Administrativo.
-Sección 2.ª Incapacidad temporal
-
-Artículo 18.  Contingencias protegidas.
-1. Tendrán la consideración de estados o situaciones determinantes de la incapacidad 
-temporal los de enfermedad, accidente y los denominados períodos de observación en caso 
-de enfermedad profesional.
-Se considerará situación especial de incapacidad temporal aquella en la que se 
-encuentre el personal comprendido en el apartado 1 del artículo 3 de este texto refundido 
-donante de órganos o tejidos para su trasplante. Esta situación comprenderá tanto los días NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3386 –
-discontinuos como ininterrumpidos, en los que el donante reciba asistencia sanitaria y esté 
-impedido para el servicio o la práctica como consecuencia de la preparación médica de la 
-cirugía, como los transcurridos desde el día del ingreso hospitalario para la realización de 
-esta preparación hasta que sea dado de alta por curación.
-2. Los permisos o licencias por parto, adopción o acogimiento, tanto preadoptivo como 
-permanente o simple, y de paternidad por el nacimiento, acogimiento o adopción de un hijo, 
-establecidos en el artículo 49 de la Ley 7/2007, del Estatuto Básico del Empleado Público, no 
-tendrán la consideración de incapacidad temporal. Si al término del permiso por parto 
-continuase la imposibilidad de incorporarse al trabajo, se iniciarán las licencias que dan lugar 
-a la incapacidad temporal.
-
-## Ficha `sub_div_016` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:39aae996be86 · fuente: - · ingesta: - -->
-
-Artículo 19.  Situación de incapacidad temporal.
-1. Se encontrarán en situación de incapacidad temporal los funcionarios que acrediten 
-padecer un proceso patológico por enfermedad o lesión por accidente que les impida con 
-carácter temporal el normal desempeño de sus funciones públicas o que se encuentren en 
-período de observación médica por enfermedad profesional, siempre y cuando reciban la 
-asistencia sanitaria necesaria para su recuperación facilitada por la Mutualidad General de 
-Funcionarios Civiles del Estado y hayan obtenido licencia por enfermedad.
-Asimismo, se encontrará en situación de incapacidad temporal el personal funcionario 
-que se encuentre en las situaciones especiales de incapacidad temporal por contingencias 
-comunes a que se refiere el artículo 169.1.a), párrafos segundo y tercero, del texto refundido 
-de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, 
-de 30 de octubre, en los términos de los artículos 144, 172 y 173 de la misma norma.
-2. Reglamentariamente se determinará la acreditación del proceso patológico o del 
-periodo de observación médica y la improcedencia de instar la iniciación del procedimiento 
-de jubilación por incapacidad permanente para el servicio.
-3. La concesión de las licencias y sus posibles prórrogas a los que tendrán derecho los 
-funcionarios que se encuadren en la situación establecida en el apartado 1 corresponderá a 
-los órganos administrativos con competencia en materias de gestión de personal.
-Para la concesión y control de estas licencias los órganos administrativos con 
-competencia en materias de gestión de personal podrán hacer uso del asesoramiento 
-facultativo propio o ajeno que consideren oportuno.
-4. Sin perjuicio de lo dispuesto en el apartado anterior, la Mutualidad General de 
-Funcionarios Civiles del Estado podrá ejercer el control y seguimiento de la situación de 
-incapacidad temporal del funcionario desde el inicio de la situación mediante el 
-reconocimiento a efectuar por las Unidades Médicas de Seguimiento de las que disponga, 
-propias o dependientes de otras Entidades Gestoras de la Seguridad Social y Servicios 
-Públicos de Salud con los que la Mutualidad establezca acuerdos de colaboración.
-5. Los reconocimientos médicos mencionados en el apartado anterior serán potestativos, 
-pero sus resultados vincularán para la concesión o denegación de las licencias y sus 
-sucesivas prórrogas. Reglamentariamente se determinarán las situaciones, períodos y 
-formas en los que se llevarán a cabo los seguimientos de los distintos procesos patológicos, 
-salvaguardando, en todo caso, el derecho a la intimidad y la dignidad de la persona y la 
-autonomía del paciente, así como a la confidencialidad de las informaciones referentes a su 
-estado de salud sanitario, según lo dispuesto en la Ley Orgánica 15/1999, de 13 de 
-diciembre, de Protección de Datos de Carácter Personal.
-
-Artículo 20.  Duración y extinción.
-1. La duración y extinción de la situación de incapacidad temporal serán las previstas 
-para el Régimen General de la Seguridad Social con las particularidades que se establecen 
-en los apartados siguientes.
-2. La duración de la primera y sucesivas licencias será del tiempo previsiblemente 
-necesario para la curación. Reglamentariamente se determinarán los plazos para la 
-presentación de los partes o informes médicos que acrediten la necesidad de mantener la 
-licencia. A efectos de cómputo de plazos, se considerará que existe nuevo proceso 
-patológico cuando las enfermedades que padezca el funcionario sean diferentes o no tengan NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3387 –
-relación directa con las del proceso anterior y, en todo caso, cuando se hayan interrumpido 
-las licencias durante un periodo mínimo de 6 meses.
-3. En cualquier momento en que se prevea que la enfermedad o lesión por accidente 
-impedirá definitivamente el desempeño de las funciones públicas, el órgano de jubilación 
-competente iniciará, de oficio o a instancia del interesado, el procedimiento de jubilación por 
-incapacidad permanente para el servicio. Reglamentariamente se establecerán los 
-mecanismos necesarios para coordinar las actuaciones entre la Mutualidad, las Unidades 
-Médicas de Seguimiento o de Valoración de la Incapacidad Permanente y las del órgano de 
-jubilación.
-4. Cuando la situación de incapacidad temporal se extinga por el transcurso del plazo 
-máximo establecido en el Régimen General de la Seguridad Social, se procederá al examen 
-de la situación de incapacidad temporal del funcionario en los mismos términos y plazos 
-establecidos en este Régimen y por parte del correspondiente equipo o unidad de valoración 
-de incapacidades permanentes a la que la Mutualidad General de Funcionarios Civiles del 
-Estado haya encomendado esta función o que resulte procedente de acuerdo con el Cuerpo 
-o Escala del funcionario.
-Este examen determinará si el estado de incapacitación del funcionario dará lugar a su 
-calificación de incapacitado con carácter permanente para las funciones propias de su 
-Cuerpo o Escala y a la consiguiente declaración de jubilación por incapacidad permanente 
-para el servicio.
-En aquellos casos en los que se dictamine que, continuando la necesidad de tratamiento 
-médico por la expectativa de recuperación o la mejora del estado del funcionario con vistas a 
-su reincorporación al servicio, la situación clínica del interesado hiciera aconsejable demorar 
-la citada calificación, ésta podrá retrasarse por el período preciso, que, en ningún caso, 
-podrá rebasar el tiempo máximo de duración desde la fecha en que se haya iniciado la 
-situación de incapacidad temporal, según lo establecido en el Régimen General. En este 
-período se prorrogarán los efectos de la situación de incapacidad temporal.
-
-## Ficha `sub_div_017` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:270fce02075c · fuente: - · ingesta: - -->
-
-Artículo 21.  Prestación económica.
-1. La prestación económica en la situación de incapacidad temporal consistirá:
-a) (Derogado)
-b) Desde el cuarto mes percibirá las retribuciones básicas, la prestación por hijo a cargo, 
-en su caso, y un subsidio por incapacidad temporal a cargo de la Mutualidad General de 
-Funcionarios Civiles del Estado, cuya cuantía, fija e invariable mientras dure la incapacidad, 
-será la mayor de las dos cantidades siguientes:
-1.ª El 80 por ciento de las retribuciones básicas (sueldo, trienios y grado, en su caso), 
-incrementadas en la sexta parte de una paga extraordinaria, correspondientes al tercer mes 
-de licencia.
-2.ª El 75 por ciento de las retribuciones complementarias devengadas en el tercer mes 
-de licencia.
-c) En la situación especial de incapacidad temporal por donación de órganos o tejidos 
-para su trasplante, prevista en el artículo 18, el subsidio por incapacidad temporal a cargo de 
-la Mutualidad General de Funcionarios Civiles del Estado tendrá una cuantía igual al 100 por 
-ciento de las retribuciones complementarias devengadas desde el tercer mes de licencia.
-Durante los tres primeros meses la persona mutualista tendrá derecho al percibo de la 
-totalidad de las retribuciones previstas en las Leyes y Reglamentos aplicables según su 
-respectiva Carrera, Cuerpo y Escala, a cargo de los órganos de personal correspondientes.
-2. A efectos de lo establecido en este artículo, los sueldos, trienios, pagas 
-extraordinarias y las retribuciones complementarias, se abonarán con cargo a los mismos 
-conceptos presupuestarios por los que se venían percibiendo.
-3. En ningún caso la suma resultante de las cantidades a cargo del órgano para el que 
-presta sus funciones el mutualista y la del subsidio podrá exceder del importe de las 
-percepciones que el funcionario tuviera en el tercer mes de licencia.
-4. La Mutualidad General de Funcionarios Civiles del Estado podrá encomendar al 
-órgano para el que preste servicio el funcionario la gestión del pago del subsidio por NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3388 –
-incapacidad temporal al que tenga derecho, sin detrimento de las capacidades de control y 
-seguimiento establecidas en el artículo 19.
-5. El derecho al subsidio económico por incapacidad temporal, cualquiera que sea la 
-situación que haya dado lugar al mismo, se entenderá, en todo caso, extinguido por el 
-transcurso del plazo máximo de duración, incluido el de prórroga de efectos, desde la fecha 
-en que se haya iniciado la situación de incapacidad temporal establecido en el Régimen 
-General.
-
-Artículo 22.  Situación de riesgo durante el embarazo o riesgo durante la lactancia natural.
-1. Las situaciones de riesgo durante el embarazo o durante la lactancia natural de hijos 
-menores de 9 meses tendrán la misma consideración que la situación de incapacidad 
-temporal derivada de enfermedad profesional, por lo que no requerirán de periodo de 
-carencia y sus contenidos asistenciales serán los previstos para esta situación.
-2. La concesión de las licencias por riesgo durante el embarazo o durante la lactancia 
-natural y sus posibles prórrogas corresponderá a los órganos administrativos con 
-competencia en materias de gestión de personal.
-3. Reglamentariamente se establecerá la forma y contenidos de la evaluación médica del 
-riesgo para la salud de la madre, hija o hijo, y de la acreditación de que este riesgo deriva de 
-las funciones habituales del puesto de trabajo, así como que el riesgo no es evitable 
-mediante la modificación temporal de funciones o puesto o el traslado provisional de la 
-funcionaria a otro puesto de trabajo, de conformidad con lo establecido en el artículo 26 de la 
-Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-4. En las situaciones a que se refiere este artículo, los derechos económicos en toda la 
-duración de la licencia serán los establecidos en el artículo 21 precedente con la 
-particularidad de que la prestación económica equivalente al subsidio por incapacidad 
-temporal consistirá en un subsidio a cargo de la Mutualidad General de Funcionarios Civiles 
-del Estado en cuantía igual al 100 por ciento de las retribuciones complementarias 
-devengadas en el tercer mes de licencia.
-Sección 3.ª Incapacidad permanente
-
-Artículo 23.  Concepto y grados de la incapacidad permanente.
-1. Es incapacidad permanente la situación del funcionario que, después de haber estado 
-sometido al tratamiento prescrito y de haber sido dado de alta médicamente, presenta 
-reducciones anatómicas o funcionales graves que disminuyan o anulen su capacidad para el 
-servicio. No obstará a tal calificación la posibilidad de recuperación de la capacidad de 
-trabajo del incapacitado, si dicha posibilidad se estima médicamente como incierta o a largo 
-plazo. La incapacidad permanente habrá de derivarse, cualquiera que sea su causa, de la 
-situación de incapacidad temporal.
-2. La incapacidad permanente se clasifica con arreglo a los siguientes grados:
-a) Incapacidad permanente parcial para la función habitual: es la que, sin alcanzar el 
-grado de total, produce al funcionario una limitación para el desempeño de las funciones de 
-su Cuerpo, Escala o plaza.
-b) La incapacidad permanente total para la función habitual: es la que inhabilita al 
-funcionario para la realización de todas o de las fundamentales funciones de su Cuerpo, 
-Escala o plaza.
-c) Incapacidad permanente absoluta para todo trabajo: es la que inhabilita por completo 
-al funcionario para toda profesión u oficio.
-d) Gran invalidez: es la situación del funcionario afecto de incapacidad permanente 
-absoluta que, como consecuencia de pérdidas anatómicas o funcionales, necesita de la 
-asistencia de otra persona para realizar los actos más elementales de la vida, tales como 
-vestirse, desplazarse, comer o análogos.
-3. Se entiende por función habitual del funcionario, la desempeñada por éste al tiempo 
-de sufrir el accidente común o en acto de servicio o como consecuencia de él, o la que 
-viniera realizando en caso de enfermedad durante el período de tiempo anterior a la 
-incapacidad, que se determina en el Reglamento General del Mutualismo Administrativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3389 –
-
-Artículo 24.  Efectos de la incapacidad permanente parcial.
-El funcionario incapacitado permanente parcial percibirá la totalidad de los haberes que 
-correspondan al puesto de trabajo que efectivamente desempeñe. No obstante, y en los 
-supuestos que señale el Reglamento General del Mutualismo Administrativo, deberá 
-sujetarse a los procesos de rehabilitación.
-
-## Ficha `sub_div_018` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:b2194aa88767 · fuente: - · ingesta: - -->
-
-Artículo 25.  Efectos de la incapacidad permanente total y absoluta.
-1. La incapacidad permanente total y la incapacidad permanente absoluta darán lugar a 
-la jubilación del funcionario de acuerdo con la legislación en vigor.
-2. En el supuesto de que exista posibilidad razonable de recuperación, el funcionario 
-incapacitado tendrá asimismo derecho a recibir prestaciones recuperadoras a cargo de la 
-Mutualidad General de Funcionarios Civiles del Estado.
-
-Artículo 26.  Efectos de la gran invalidez.
-La gran invalidez originará la jubilación del funcionario y dará derecho a una cantidad 
-mensual equivalente al 50 por 100 de la pensión de jubilación que le corresponda con 
-arreglo al Régimen de Clases Pasivas, destinada a remunerar a la persona encargada de su 
-asistencia.
-
-Artículo 27.  Revisión de las situaciones de incapacidad permanente.
-1. La calificación y, en su caso, la revisión de las situaciones de incapacidad permanente 
-se llevarán a cabo de acuerdo con las normas que regulan el sistema de derechos pasivos y, 
-cuando proceda, con las establecidas en materia de rehabilitación de los funcionarios 
-públicos en el ámbito de la Administración General del Estado, y surtirán efectos respecto de 
-todas las prestaciones que pudieran derivarse de dicha situación.
-2. En los supuestos de incapacidad no previstos en el Régimen de Clases Pasivas del 
-Estado, la calificación de aquélla corresponderá a los órganos que determine el Reglamento 
-General del Mutualismo Administrativo.
-
-Artículo 28.  Lesiones permanentes no invalidantes.
-Las lesiones, mutilaciones y deformaciones de carácter definitivo causadas por 
-enfermedad profesional o en acto de servicio o como consecuencia de él, sea por accidente 
-o por riesgo específico del cargo, que, sin llegar a constituir incapacidad permanente total o 
-absoluta o gran invalidez, supongan una alteración o disminución de la integridad física del 
-funcionario, darán derecho a la percepción por una sola vez de las cantidades que se 
-establezcan reglamentariamente.
-Sección 4.ª Protección a la familia
-
-Artículo 29.  Prestaciones económicas.
-1. Las prestaciones económicas de protección a la familia serán de pago periódico y de 
-pago único. Las primeras corresponden a las prestaciones familiares por hijo a cargo y las 
-segundas a ayudas económicas en los casos de parto múltiple y por nacimiento de hijo.
-2. Las prestaciones de protección a la familia establecidas en la presente Ley son 
-incompatibles con cualesquiera otras análogas fijadas en los restantes regímenes del 
-Sistema de la Seguridad Social.
-3. La prestación por hijo a cargo menor de dieciocho años no minusválido se regirá por lo 
-dispuesto en el capítulo IX del Título II del texto refundido de la Ley General de la Seguridad 
-Social y la prestación por nacimiento de hijo se regirá por lo dispuesto en el artículo 2 del 
-Real Decreto-ley 1/2000, de 14 de enero. Su gestión corresponde a las unidades y órganos 
-administrativos que tenían encomendada la de las extinguidas prestaciones de ayuda 
-familiar, sin perjuicio de que, cuando el beneficiario tenga la condición de pensionista, la 
-consignación y abono de las prestaciones reconocidas se efectúen por los servicios 
-correspondientes de Clases Pasivas del Ministerio de Hacienda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3390 –
-4. Las prestaciones por hijo a cargo minusválido, cuya gestión corresponde a la 
-Mutualidad General de Funcionarios Civiles del Estado, se regirán, igualmente, por lo 
-dispuesto en el capítulo IX del Título II del texto refundido de la Ley General de la Seguridad 
-Social.
-5. El subsidio especial por maternidad en el supuesto de parto múltiple tendrá el mismo 
-contenido que en el Régimen general de la Seguridad Social.
-6. La prestación económica de pago único por parto múltiple compatible con el subsidio 
-especial a que se refiere el apartado 5, se regirá por lo dispuesto en el artículo 3 del Real 
-Decreto-ley 1/2000, 14 de enero, con las salvedades propias de este Régimen especial.
-Sección 5.ª Servicios sociales y asistencia social
-
-Artículo 30.  Servicios sociales.
-1. La acción protectora de este Régimen especial podrá incluir los servicios sociales del 
-Sistema de la Seguridad Social, siempre que las contingencias que atiendan no estén 
-cubiertas por otras prestaciones.
-2. La incorporación de los servicios sociales a que se refiere el apartado anterior se 
-determinará por Orden del Ministro de Administraciones Públicas, previo informe del 
-Ministerio de Trabajo y Asuntos Sociales, en la que se regulará su alcance y régimen 
-financiero.
-
-Artículo 31.  Asistencia social.
-1. La Mutualidad General de Funcionarios Civiles del Estado dispensará los servicios y 
-auxilios económicos que, en atención a estados y situaciones de necesidad, se consideren 
-precisos.
-2. Dichos servicios y auxilios económicos tendrán como límite los créditos que a tal fin se 
-consignen en el presupuesto de gastos de la Mutualidad General de Funcionarios Civiles del 
-Estado, y su concesión no podrá comprometer recursos del ejercicio siguiente a aquel en 
-que la misma tenga lugar.
-3. Las ayudas asistenciales comprenderán, entre otras, las que se dispensen por 
-tratamiento o intervenciones especiales, en casos de carácter excepcional, por un 
-determinado facultativo ; las determinadas por inexistencia, pérdida o insuficiencia de 
-prestaciones en supuestos concretos ; las debidas a gastos de carácter urgente en casos de 
-importancia extraordinaria debidamente justificados, y, en general, cualesquiera otras 
-análogas cuya percepción no haya sido regulada en las normas aplicables a este Régimen 
-especial.
-4. Las prestaciones asistenciales aludidas en el apartado anterior son independientes de 
-las previstas en el apartado 1 del artículo 67 del texto refundido de la Ley de Funcionarios 
-Civiles del Estado.
-
-Artículo 32.  Beneficiarios.
-Podrán acogerse a las prestaciones reguladas en esta sección 5.a, siempre que reúnan 
-las condiciones en cada supuesto exigidas, todos los mutualistas así como los beneficiarios 
-que se determinen reglamentariamente para cada una de las prestaciones.
-CAPÍTULO VI
-Régimen económico
-Sección 1.ª Régimen económico y financiero
-
-## Ficha `sub_div_019` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:4d3dccaf6ec8 · fuente: - · ingesta: - -->
-
-Artículo 37.  Recursos y régimen jurisdiccional.
-
-1. Los actos y resoluciones del Director general de la Mutualidad General de
-
-Funcionarios Civiles del Estado no ponen fin a la vía administrativa, pudiéndose recurrir en
-
-alzada ante el Ministro de Administraciones Públicas.
-
-Agotada la vía administrativa, podrán recurrirse en la contencioso-administrativa
-
-conforme a su Ley reguladora.
-
-2. Se exceptúan de lo dispuesto en el apartado anterior y, en todo caso, pondrán fin a la
-
-vía administrativa, las resoluciones a que se refieren los párrafos a) y b) del artículo 109 de
-
-la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y
-
-del Procedimiento Administrativo Común, y las dictadas en materia de personal por el
-
-Director general de la Mutualidad. En estos supuestos, procederá el recurso de reposición,
-
-con carácter potestativo, cuando corresponda, y el contencioso-administrativo con arreglo a
-
-su Ley reguladora.
-
-3. El recurso extraordinario de revisión podrá interponerse en la forma que determina el
-
-artículo 118 de la Ley de Régimen Jurídico de las Administraciones Públicas y del
-
-Procedimiento Administrativo Común citada en el apartado anterior.
-
-4. Las reclamaciones previas, en asuntos civiles y laborales, serán resueltas por el
-
-Director general de la Mutualidad General de Funcionarios Civiles del Estado.
-
-Disposición adicional primera.  Supuestos especiales de afiliación.
-
-1. Quedan obligatoriamente incluidos en el campo de aplicación de este Régimen
-
-especial:
-
-a) Los funcionarios interinos a que se refiere el artículo 1 del Decreto-ley 10/1965, de 23
-
-de septiembre.
-
-b) El personal funcionario del extinguido Servicio de Pósitos, a partir de 1 de enero de
-
-1985.
-
-c) Los funcionarios del extinguido Patronato Nacional Antituberculoso y de las
-
-Enfermedades del Tórax que, de acuerdo con lo previsto en el párrafo segundo, apartado
-
-uno, 2, de la disposición transitoria segunda, del Real Decreto 187/1987, de 23 de enero, se
-
-encontrasen acogidos al Régimen de Clases Pasivas del Estado, a partir de 30 de junio de
-
-1990.
-
-d) Los funcionarios civiles al servicio de la Administración Militar, que hubieran ejercitado
-
-la opción de incorporarse a este Régimen especial de la Seguridad Social, en virtud de lo
-
-establecido en las disposiciones adicionales primera y tercera de las Leyes de Presupuestos
-
-Generales del Estado 4/1990 y 39/1992, respectivamente.
-
-2. Podrán incorporarse opcionalmente al Régimen del Mutualismo Administrativo,
-
-siempre que no tengan derecho, por título distinto, a recibir asistencia sanitaria a través de
-
-alguno de los regímenes que integran el sistema de la Seguridad Social:
-
-a) Los funcionarios que hubieran pasado a la condición de jubilados que percibieran
-
-pensiones de Clases Pasivas del Estado al 20 de julio de 1975.
-
-b) Los pensionistas de jubilación anteriores a 30 de junio de 1990 procedentes del
-
-extinguido Patronato Nacional Antituberculoso y de las Enfermedades del Tórax, acogidos al
-
-Régimen de Clases Pasivas en virtud de la disposición citada en el párrafo c) del apartado
-
-anterior.
-
-3. Podrán incorporarse opcionalmente, por una sola vez, al Régimen especial de la
-
-Seguridad Social regulado por esta Ley, con baja en el Régimen Especial de la Seguridad
-
-Social de las Fuerzas Armadas:
-
-a) Los funcionarios procedentes de los Cuerpos Generales Administrativo, Auxiliar y
-
-Subalterno de la Administración Militar integrados en los Cuerpos de la Administración Civil
-
-del Estado, en virtud de lo dispuesto en el apartado uno de la disposición adicional novena NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-
-– 3393 –
-
-de la Ley de Medidas para la reforma de la Función Pública, que presten servicios en la
-
-Administración Militar o en sus organismos públicos.
-
-b) Los titulares de las plazas no escalafonadas a extinguir de Matronas de la Dirección
-
-General de la Guardia Civil.
-
-4. Los funcionarios a los que se refiere el apartado 3 del artículo 7 que se hallen
-
-incluidos en el Régimen General de la Seguridad Social y que, en el momento en el que
-
-accedieron por promoción interna a Cuerpos o Escalas propios de la Comunidad Autónoma
-
-de destino o a Escalas interdepartamentales o departamentales de Organismos Autónomos,
-
-hubieran pertenecido al Régimen Especial de la Seguridad Social de los Funcionarios Civiles
-
-del Estado, podrán optar por una sola vez y hasta el 31 de diciembre de 2017, por recuperar
-
-su condición de mutualistas de la Mutualidad General de Funcionarios Civiles del Estado,
-
-con efectos jurídicos desde el 1 de enero de 2018, siempre que mantengan la condición de
-
-funcionarios en la fecha que ejerciten la opción, y sin perjuicio de su situación de excedencia
-
-voluntaria en el Cuerpo de la Administración Civil del Estado.
-
-La inclusión de dichos funcionarios en el Mutualismo Administrativo no comportará en
-
-ningún caso, su inclusión en el Régimen de Clases Pasivas del Estado, a efectos de
-
-derechos pasivos.
-
-Disposición adicional segunda.  Conservación del Régimen de Seguridad Social
-
-originario.
-
-1. Los funcionarios que, en virtud de lo dispuesto en las disposiciones adicionales de la
-
-Ley de Medidas para la reforma de la Función Pública, se integraron en Cuerpos y Escalas
-
-incluidos dentro del campo de aplicación del mutualismo administrativo, conservarán el
-
-Régimen de la Seguridad Social que tuvieran a la entrada en vigor de la citada Ley, salvo lo
-
-dispuesto en el párrafo a) del apartado 3 de la disposición adicional primera precedente.
-
-2. Los miembros del extinguido Cuerpo de la Policía Armada, así como del igualmente
-
-extinguido Cuerpo de la Policía Nacional, jubilados con anterioridad a 1 de febrero de 1986,
-
-conservarán el Régimen especial de la Seguridad Social de las Fuerzas Armadas, quedando
-
-excluidos del regulado por esta Ley.
-
-Disposición adicional tercera.  Beneficiarios de prestaciones en supuestos especiales.
-
-Podrán ser beneficiarios de las prestaciones de este Régimen especial en las mismas
-
-circunstancias que los familiares, viudos y huérfanos de los restantes mutualistas:
-
-1. Los familiares de los mutualistas que se hubieran incorporado a la Mutualidad General
-
-de Funcionarios Civiles del Estado al amparo de lo dispuesto en la disposición adicional
-
-primera, así como sus viudos y huérfanos.
-
-2. Los viudos y huérfanos de quienes fueron funcionarios con una relación de servicio
-
-que hubiera llevado consigo la condición de mutualista obligatorio de la Mutualidad General
-
-de Funcionarios Civiles del Estado y que no la obtuvieron por haber fallecido o ser
-
-## Ficha `sub_div_020` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:d11f4bd050f0 · fuente: - · ingesta: - -->
-
-pensionista de Clases Pasivas al 20 de julio de 1975.
-
-3. Los viudos y huérfanos del personal mencionado en los párrafos c) del apartado 1 y b)
-
-del apartado 2 de la disposición adicional primera, fallecidos a 30 de junio de 1990.
-
-Disposición adicional cuarta.  Régimen de la Seguridad Social del personal docente
-
-universitario con plaza vinculada.
-
-Los catedráticos y profesores de universidad que, por desempeñar plazas vinculadas
-
-con las instituciones sanitarias de la Seguridad Social y haber ejercitado en su momento la
-
-opción a que se refiere el artículo 27 de la Ley 55/1999, de 29 de diciembre, de Medidas
-
-fiscales, administrativas y del orden social, estén encuadrados en el Régimen general de la
-
-Seguridad Social y en situación de baja en el Régimen especial de la Seguridad Social de
-
-los Funcionarios Civiles del Estado causarán de nuevo alta en este último cuando,
-
-continuando su función docente, se desvinculen por cualquier motivo de la plaza de
-
-facultativo especialista que originó en su momento el derecho de opción.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-
-– 3394 –
-
-Disposición adicional quinta.  Extensión de la acción protectora a anteriores cónyuges y
-
-parejas de hecho.
-
-A los efectos de la acción protectora que esta Ley dispensa a los viudos, se considerarán
-
-asimilados a los mismos quienes perciban pensión de viudedad de Clases Pasivas por haber
-
-sido cónyuges legítimos o parejas de hecho de funcionarios incluidos en el campo de
-
-aplicación del Mutualismo Administrativo.
-
-Disposición adicional sexta.  Fondo especial.
-
-1. El Estado, a través de la Mutualidad General de Funcionarios Civiles del Estado,
-
-garantiza a los socios y beneficiarios, sean o no funcionarios, de las Mutualidades,
-
-Asociaciones y Montepíos integrados en la misma al amparo de la disposición transitoria
-
-primera de la Ley 29/1975, y de las disposiciones adicionales quinta de la Ley 74/1980 y
-
-vigésima primera de la Ley 50/1984, las prestaciones existentes en cada Mutualidad,
-
-Asociación o Montepío al 31 de diciembre de 1973 y al 31 de diciembre de 1978, con las
-
-cuantías en vigor en tales fechas, según se trate de pensiones o de prestaciones distintas de
-
-las pensiones, respectivamente.
-
-No obstante, la garantía inicial del Estado respecto a las pensiones será la
-
-correspondiente a las cuantías vigentes al 31 de diciembre de 1978, si bien la diferencia
-
-hasta alcanzar las cuantías vigentes al 31 de diciembre de 1973 tendrá el carácter de
-
-absorbible y se reducirá a partir del ejercicio siguiente a su concesión en un 20 por 100 anual
-
-de dicha diferencia.
-
-En el caso del integrado Montepío de Funcionarios de la Organización Sindical, la
-
-mención hecha en los dos párrafos anteriores al 31 de diciembre de 1978, se entenderá
-
-referida al 31 de diciembre de 1977.
-
-2. La totalidad de los bienes, derechos y acciones de las Mutualidades, Asociaciones y
-
-Montepíos aportados con su integración a la Mutualidad General de Funcionarios Civiles del
-
-Estado constituye un Fondo especial al que se incorporan asimismo las cuotas de los
-
-mutualistas afectados y los recursos públicos que les correspondan. Las cuotas serán las
-
-que correspondan a las cuantías vigentes a 31 de diciembre de 1973.
-
-3. Los gastos imputables a las Mutualidades, Asociaciones y Montepíos integrados se
-
-financiarán con los recursos del mencionado Fondo especial, cuyo déficit, en su caso, será
-
-cubierto mediante subvención del Estado.
-
-4. No podrán incorporarse nuevos socios a las Mutualidades, Asociaciones y Montepíos
-
-integrados en la Mutualidad General de Funcionarios Civiles del Estado. La opción individual
-
-de darse de baja podrá ejercitarse en cualquier momento, con pérdida, por parte del
-
-beneficiario, de cualquier prestación y sin derecho a devolución de cuotas.
-
-5. Cuando coincida en una misma situación o contingencia la protección que se otorga
-
-con cargo al Fondo especial por la Mutualidades integradas y la que se dispensa por la
-
-Mutualidad General, el Reglamento General del Mutualismo Administrativo establecerá las
-
-normas a aplicar, sin que en ningún caso pueda percibirse más de una prestación, ni pueda
-
-exigirse doble cotización por prestaciones sustancialmente idénticas.
-
-6. Las pensiones abonadas por el Fondo especial de la Mutualidad General de
-
-Funcionarios Civiles del Estado tienen el carácter de públicas y, consiguientemente, les
-
-resultan de aplicación los límites legalmente establecidos tanto para el señalamiento inicial
-
-como para su revalorización, así como para la concurrencia de pensiones.
-
-7. Las prestaciones y pensiones citadas en el apartado 1 anterior que, una vez
-
-reconocidas, exijan un pago económico a los socios o beneficiarios, serán abonadas
-
-únicamente en la cuenta corriente o libreta ordinaria abierta a su nombre.
-
-8. Respecto de las prestaciones de MUFACE, que exijan un pago periódico o vitalicio al
-
-mutualista o sus beneficiarios y que hayan sido reconocidas o solicitadas antes de 1 de
-
-enero de 2011, los habilitados de Clases Pasivas estarán obligados a abonar a su mandante,
-
-ya sea mediante transferencia bancaria o mediante cheque el importe íntegro de la
-
-prestación que le haya sido pagado por MUFACE, sin practicar deducción alguna. Las
-
-comisiones, gastos de gestión, o impuestos derivados del ejercicio de la actividad profesional
-
-que repercuta en su cliente deberán cobrarlos de forma separada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-
-– 3395 –
-
-Disposición adicional séptima.  Régimen del medicamento.
-
-1. A efectos de lo establecido en el artículo 17 de esta Ley y de acuerdo con la
-
-disposición adicional decimoséptima de la Ley 66/1997, de 30 de diciembre, de Medidas
-
-fiscales, administrativas y del orden social, será de aplicación a la prestación farmacéutica
-
-de este Régimen especial lo establecido en el artículo 94.6 de la Ley 25/1990, de 20 de
-
-diciembre, del Medicamento.
-
-2. Las deducciones en la facturación de las recetas correspondientes a la prestación
-
-farmacéutica, derivadas de las colaboraciones establecidas o que se establezcan por la
-
-Mutualidad General de Funcionarios Civiles del Estado con los Colegios de Farmacéuticos,
-
-se imputarán al presupuesto de gastos del ejercicio en que se produzcan como minoración
-
-de las obligaciones satisfechas.
-
-Disposición adicional octava.  Suministro de información.
-
-1. Por los organismos competentes dependientes del Ministerio de Hacienda o, en su
-
-## Ficha `sub_div_021` — Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del g
-<!-- hash:0cacaacef4bf · fuente: - · ingesta: - -->
-
-de enero del citado ejercicio.
-
-En el caso de personal laboral eventual, la estimación tendrá en cuenta el período de
-
-vigencia de los contratos. Asimismo, al documento AD se podrá adjuntar una relación de los
-
-contratos vigentes de este tipo al inicio del ejercicio, indicando, para cada uno, el salario
-
-pactado y la fecha de terminación del contrato.
-
-Si durante el ejercicio la estimación resultase inadecuada, se expedirán los documentos
-
-AD que sean precisos, con signo positivo o negativo según el ajuste que se deba realizar,
-
-justificando sus importes. Esta revisión se deberá efectuar, en todo caso, cuando entre en
-
-vigor un nuevo convenio colectivo para el personal laboral.
-
-2. En el caso de gastos correspondientes a complementos, horas extraordinarias u otras
-
-atenciones de personal de carácter variable, el documento AD inicial, referente a estos
-
-conceptos de gasto, se expedirá una vez dictado por la autoridad competente el acuerdo de
-
-distribución o aplicación de créditos para estas atenciones, y según los importes detallados
-
-en dicho acuerdo que justificará dicho documento AD.
-
-No obstante, si al inicio del ejercicio no se hubiera dictado aún el acuerdo de distribución
-
-o aplicación de créditos, el AD inicial se expedirá tomando como referencia el acuerdo de
-
-distribución del año anterior.
-
-Una vez dictado por la autoridad competente el acuerdo de distribución o aplicación de
-
-créditos, se expedirá un documento AD complementario del inicial con signo positivo o
-
-negativo según sea la diferencia entre los importes que figuran en el acuerdo de distribución
-
-y en el AD inicial.
-
-3. Cuando se vaya a tramitar algún expediente de contratación de personal laboral fijo o
-
-eventual, el Servicio gestor formulará un documento RC que remitirá a la oficina de
-
-contabilidad. Con carácter previo a la expedición del mismo, se deberá haber efectuado la
-
-actualización de compromisos de gasto a que se refiere el párrafo cuarto del punto 1
-
-anterior.
-
-El importe del RC se justificará con la demostración de la existencia de crédito suficiente
-
-mediante la indicación del crédito presupuestado y de los compromisos de gasto por su
-
-importe elevado al año.
-
-La oficina de contabilidad registrará dicho documento y obtendrá el correspondiente
-
-certificado de existencia de crédito que enviará al Servicio gestor para que lo incorpore al
-
-citado expediente.
-
-Una vez finalizado el proceso de contratación y formalizados los respectivos contratos, el
-
-Servicio gestor deberá expedir el oportuno documento AD que será complementario del que
-
-inicialmente se formuló por la estimación de gasto anual.
-
-4. Sin perjuicio de lo indicado en los puntos anteriores, cuando por razones debidamente
-
-justificadas y siempre en orden a una más adecuada gestión en la ejecución de los créditos
-
-autorizados, se podrá aceptar la expedición de documentos ADOK por cada una de las
-
-nóminas que se aprueben.
-
-Regla 68.  Tramitación de los compromisos de gasto de las retribuciones de personal laboral
-
-eventual que se deben aplicar al capítulo sexto del Presupuesto de Gastos.
-
-1. Los gastos derivados de este tipo de retribuciones se aplicarán a los créditos del
-
-capítulo de inversiones, cuando se trate de contratados para obra o servicio determinado y
-
-siempre que, disponiendo de la debida autorización, no exista crédito adecuado y suficiente
-
-en el capítulo primero del Presupuesto de Gastos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 86  Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado
-
-– 3467 –
-
-2. Cuando se tramite algún expediente de contratación de este tipo, el Servicio gestor
-
-expedirá documentos RC de ejercicio corriente y, en su caso, de ejercicios posteriores, que
-
-remitirá a la oficina de contabilidad. Una vez registrados dichos documentos, se remitirán los
-
-correspondientes certificados al Servicio gestor para su incorporación al citado expediente.
-
-Al finalizar el proceso de contratación y formalizados los correspondientes contratos, el
-
-Servicio gestor deberá expedir, por el importe total de las contrataciones aprobadas, un
-
-documento AD de ejercicio corriente y, en su caso, otro de ejercicios posteriores para su
-
-remisión a la oficina de contabilidad.
-
-3. Los cambios que se puedan producir en el programa de trabajos del contrato de obra
-
-o servicios, que impliquen alteraciones del calendario inicialmente previsto, darán lugar a la
-
-expedición por el Servicio gestor de los correspondientes documentos AD positivos o
-
-negativos, que se aplicarán al ejercicio en el que deba concluirse la obra o servicio,
-
-ajustándose, de esta forma, el gasto comprometido a la fecha prevista de terminación de la
-
-obra principal.
-
-Regla 69.  Tramitación para el pago de las retribuciones del personal en activo.
-
-1. Para el reconocimiento de las obligaciones de este tipo de gastos, los habilitados o
-
-cajeros pagadores de cada servicio, centro o dependencia confeccionarán, con arreglo a las
-
-normas vigentes, las nóminas de haberes de personal, que se aprobarán por el órgano
-
-competente del Servicio gestor.
-
-2. Los habilitados o cajeros pagadores deberán presentar los documentos OK o, en su
-
-caso, ADOK, según se haya efectuado o no el compromiso previo del gasto, en las oficinas
-
-de contabilidad que correspondan a los órganos que aprobaron las nóminas, antes del día 7
-
-de cada mes, junto con los ''Resúmenes de nómina''.
-
-3. Las oficinas de contabilidad registrarán dichos documentos contables en el sistema de
-
-información contable.
-
-4. Se adoptarán las medidas oportunas para que el pago de los importes
-
-correspondientes a las nóminas se efectúe, al menos, con cinco días de antelación al
-
-correspondiente vencimiento.
-
-5. En el caso de nóminas tramitadas en las Delegaciones Provinciales de Economía y
-
-Hacienda, cuyas respectivas órdenes de pago no se hubieran recibido antes del plazo que
-
-se indica en el punto anterior, los Delegados provinciales de Economía y Hacienda podrán
-
-ordenar pagos no presupuestarios con base en la información de las propuestas de pago
-
-registradas en el sistema. Dichos pagos se aplicarán al concepto no presupuestario que
-
-determine la Intervención General de la Administración del Estado por el importe líquido de
-
-las nóminas. Tan pronto se reciban las citadas órdenes de pago, se procederá a la
-
-cancelación de estos anticipos de retribuciones mediante el pago en formalización de las
-
-mismas.
-
-Regla 70.  Cuotas sociales a cargo de la Administración General del Estado.
-
-1. Al inicio del ejercicio, el Servicio gestor competente expedirá un documento AD
-
-debidamente justificado, por el importe que se prevea gastar durante dicho ejercicio para
-
-atender las aportaciones a los regímenes de la Seguridad Social y de previsión del personal
-
-a su servicio y otras cuotas sociales a cargo de la Administración General del Estado.
-
-2. La estimación de dicho importe de gasto anual se podrá efectuar a partir de las
-
-obligaciones del mes de diciembre del ejercicio anterior.
-
-Si durante el ejercicio, dicha estimación resultase inadecuada, se expedirán los
-
-documentos AD, con signo positivo o negativo, que sean precisos, justificando sus importes.
-
-## Ficha `sub_div_022` — Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del g
-<!-- hash:7889062d160a · fuente: - · ingesta: - -->
-
-4. Para el caso de las nóminas restantes, a las Intervenciones Territoriales se remitirán
-
-dichas nóminas junto con los correspondientes documentos OK o ADOK. Una vez
-
-aprobadas, se registrarán dichos documentos en el SICOP por la Intervención Territorial.
-
-Posteriormente, si las correspondientes órdenes de pago no se hubieran recibido, al
-
-menos con cinco días de antelación al correspondiente vencimiento, los Delegados
-
-Provinciales de Economía y Hacienda podrán ordenar pagos no presupuestarios con base
-
-en la información de las propuestas de pago registradas en el sistema. Dichos pagos se
-
-aplicarán al concepto no presupuestario que determine la Intervención General de la
-
-Administración del Estado por el importe líquido de las nóminas. Tan pronto se reciban las
-
-citadas órdenes de pago, se procederá a la cancelación de estos anticipos de prestaciones
-
-mediante el pago en formalización de las mismas.
-
-Regla 75.  Gastos sociales del personal.
-
-1. El Servicio gestor competente expedirá un documento AD por el importe que resulte
-
-de las estipulaciones recogidas acerca de este tipo de gastos en el convenio colectivo
-
-aplicable, y, en su caso, de los acuerdos de distribución de los mismos que se dicten al
-
-efecto.
-
-2. En aquellos gastos sociales de personal que precisen la formalización de contratos
-
-con terceros, se seguirá el procedimiento recogido en las reglas 77 y 78.
-
-3. Para el pago de los gastos sociales del personal se confeccionarán por el Servicio
-
-gestor documentos OK, o ADOK, en el supuesto de que no existan documentos AD
-
-registrados con carácter previo, que se remitirán junto con los documentos que los
-
-justifiquen, a la oficina de contabilidad.
-
-Sección 2.ª De los gastos corrientes en bienes y servicios y de las inversiones
-
-reales
-
-Regla 76.  Delimitación.
-
-En esta Sección se regula el procedimiento a seguir en la tramitación de aquellos gastos
-
-que se ejecuten con cargo a los créditos aprobados en los capítulos segundo y sextoNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 86  Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado
-
-– 3470 –
-
-del Presupuesto de Gastos del Estado. A los solos efectos de la descripción de dicho
-
-procedimiento, se pueden distinguir los siguientes tipos de gasto dentro de la presente
-
-Sección:
-
-a) Gastos contractuales: A su vez estos gastos se pueden derivar de contratos
-
-administrativos o de contratos privados de la Administración.
-
-b) Gastos de expropiaciones.
-
-c) Gastos de material no inventariable y otros gastos ordinarios.
-
-d) Indemnizaciones por razón de servicio.
-
-Regla 77.  Compromisos de gasto derivados de los contratos.
-
-1. Al inicio de un expediente de contratación, el Servicio gestor expedirá un documento
-
-RC de ejercicio corriente y, en su caso, un documento RC de ejercicios posteriores. Dichos
-
-documentos se remitirán a la oficina de contabilidad, en donde, una vez registrados, se
-
-obtendrá certificado de existencia de crédito en el Presupuesto corriente y certificado de
-
-cumplimiento de los límites establecidos en el artículo 61 del TRLGP. Dichos certificados se
-
-remitirán al Servicio gestor para que los incorpore al citado expediente.
-
-En el caso de expedientes de contratación de arrendamientos de bienes inmuebles a
-
-utilizar por organismos del Estado, no será precisa la expedición del documento RC de
-
-ejercicios posteriores a que se refiere el párrafo anterior, si bien una vez formalizado el
-
-contrato, se deberá formular un documento AD de ejercicios posteriores, junto con el
-
-respectivo AD de ejercicio corriente.
-
-2. Posteriormente, y una vez que se apruebe el expediente de gasto, el Servicio gestor
-
-formulará un documento A por el importe que de dicho expediente corresponda al
-
-Presupuesto en curso y, en su caso, un documento A de ejercicios posteriores por la parte
-
-que deba ser aplicada a ejercicios posteriores.
-
-Cuando se formalicen los contratos, el Servicio gestor competente expedirá el respectivo
-
-documento D por el importe que corresponda al Presupuesto corriente y, en su caso, un
-
-documento D de ejercicios posteriores por la parte que se aplique a ejercicios posteriores.
-
-Dichos documentos se remitirán, junto con el correspondiente contrato, a la oficina de
-
-contabilidad.
-
-En el caso de contratos de arrendamiento financiero, el Servicio gestor remitirá a la
-
-oficina de contabilidad, junto con los documentos a los que se refiere el párrafo anterior, un
-
-cuadro financiero en el que se detalle la parte de cada cuota que corresponde a amortización
-
-y la parte que corresponde a intereses. Si posteriormente se produce alguna modificación en
-
-las cuotas de arrendamiento, el Servicio gestor remitirá a la oficina de contabilidad el nuevo
-
-cuadro financiero  acompañando a los correspondientes documentos D o AD.
-
-3. (Suprimido)
-
-4. A los documentos D o AD a que se refieren el punto 2 anterior, se podrá unir, para su
-
-envío a la oficina de contabilidad, el acuerdo de adjudicación, en los supuestos en los que la
-
-Ley de Contratos del Sector Público permita el inicio de la ejecución del contrato con
-
-carácter previo a su formalización, si bien cuando el contrato, en su caso, se formalice, se
-
-deberá adjuntar con el primer documento OK que se expida en la ejecución del mismo. En
-
-los casos de contratos basados en Acuerdos Marco y sistemas dinámicos de adquisición los
-
-documentos contables irán acompañados del correspondiente acuerdo de adjudicación.
-
-5. Cuando con respecto a los contratos en vigor, se originen modificaciones
-
-contractuales, reajustes de anualidades, revisiones de precios y liquidaciones, para la
-
-tramitación de estos expedientes se deberán expedir por los Servicios gestores los
-
-oportunos documentos RC de ejercicios posteriores y corriente. Cuando se registren dichos
-
-documentos por la oficina de contabilidad, se deberán obtener los oportunos certificados
-
-para unir a los respectivos expedientes.
-
-En las variaciones previstas de los contratos de arrendamientos derivadas de las
-
-revisiones de renta, no será precisa la expedición del documento RC de ejercicios
-
-posteriores a que se refiere el párrafo anterior.
-
-Una vez aprobados los expedientes a los que se refieren los párrafos anteriores de este
-
-punto, el Servicio gestor formulará documentos AD de ejercicios posteriores y corriente, que
-
-serán positivos o negativos según la modificación que afecte al contrato, expidiéndose
-
-además, en el segundo caso, los correspondientes documentos RC negativos. Dichos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 86  Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado
-
-– 3471 –
-
-documentos se remitirán a la oficina de contabilidad, junto con el acuerdo de aprobación de
-
-dichos expedientes.
-
-6. En los expedientes de cesiones de contratos, una vez otorgada la correspondiente
-
-escritura pública, el Servicio gestor expedirá documentos D negativos de ejercicio corriente
+- Publicado: sí · fichas: 92
 
 ## Ficha `sub_div_023` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
 <!-- hash:ab2439ef617c · fuente: - · ingesta: - -->
@@ -11098,3 +7922,590 @@ períodos cotizados y de bases de cotización no se tengan en cuenta los benefic
 cotización establecidos en el artículo 237, será de aplicación para el reconocimiento del 
 complemento de pensiones contributivas para la reducción de la brecha de género causadas 
 desde el 4 de febrero de 2021.
+
+## Ficha `sub_n_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:d54746521410 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 21. Determinación de las cuantías y de los incrementos retributivos.
+1. Las cuantías de las retribuciones básicas y el incremento de las cuantías globales de las retribuciones complementarias de los funcionarios, así como el incremento de la masa salarial del personal laboral, deberán reflejarse para cada ejercicio presupuestario en la correspondiente ley de presupuestos.
+2. No podrán acordarse incrementos retributivos que globalmente supongan un incremento de la masa salarial superior a los límites fijados anualmente en la Ley de Presupuestos Generales del Estado para el personal.
+
+Artículo 22. Retribuciones de los funcionarios.
+1. Las retribuciones de los funcionarios de carrera se clasifican en básicas y complementarias.
+2. Las retribuciones básicas son las que retribuyen al funcionario según la adscripción de su cuerpo o escala a un determinado Subgrupo o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo, y por su antigüedad en el mismo. Dentro de ellas están comprendidas los componentes de sueldo y trienios de las pagas extraordinarias.
+3. Las retribuciones complementarias son las que retribuyen las características de los puestos de trabajo, la carrera profesional o el desempeño, rendimiento o resultados alcanzados por el funcionario.
+4. Las pagas extraordinarias serán dos al año, cada una por el importe de una mensualidad de retribuciones básicas y de la totalidad de las retribuciones complementarias, salvo aquéllas a las que se refieren los apartados c) y d) del artículo 24.
+5. No podrá percibirse participación en tributos o en cualquier otro ingreso de las Administraciones Públicas como contraprestación de cualquier servicio, participación o premio en multas impuestas, aun cuando estuviesen normativamente atribuidas a los servicios.
+
+Artículo 23. Retribuciones básicas.
+Las retribuciones básicas, que se fijan en la Ley de Presupuestos Generales del Estado, estarán integradas única y exclusivamente por:
+a) El sueldo asignado a cada Subgrupo o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo.
+b) Los trienios, que consisten en una cantidad, que será igual para cada Subgrupo o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo, por cada tres años de servicio.
+
+Artículo 24. Retribuciones complementarias.
+La cuantía y estructura de las retribuciones complementarias de los funcionarios se establecerán por las correspondientes leyes de cada Administración Pública atendiendo, entre otros, a los siguientes factores:
+a) La progresión alcanzada por el funcionario dentro del sistema de carrera administrativa.
+b) La especial dificultad técnica, responsabilidad, dedicación, incompatibilidad exigible para el desempeño de determinados puestos de trabajo o las condiciones en que se desarrolla el trabajo.
+c) El grado de interés, iniciativa o esfuerzo con que el funcionario desempeña su trabajo y el rendimiento o resultados obtenidos.
+d) Los servicios extraordinarios prestados fuera de la jornada normal de trabajo.
+
+Artículo 25. Retribuciones de los funcionarios interinos.
+1. Los funcionarios interinos percibirán las retribuciones básicas y las pagas extraordinarias correspondientes al Subgrupo o Grupo de adscripción, en el supuesto de que éste no tenga Subgrupo. Percibirán asimismo las retribuciones complementarias a que se refieren los apartados b), c) y d) del artículo 24 y las correspondientes a la categoría de entrada en el cuerpo o escala en el que se le nombre.
+2. Se reconocerán los trienios correspondientes a los servicios prestados antes de la entrada en vigor del presente Estatuto que tendrán efectos retributivos únicamente a partir de la entrada en vigor del mismo.
+
+Artículo 26. Retribuciones de los funcionarios en prácticas.
+Las Administraciones Públicas determinarán las retribuciones de los funcionarios en prácticas que, como mínimo, se corresponderán a las del sueldo del Subgrupo o Grupo, en el supuesto de que éste no tenga Subgrupo, en que aspiren a ingresar.
+
+Artículo 27. Retribuciones del personal laboral.
+Las retribuciones del personal laboral se determinarán de acuerdo con la legislación laboral, el convenio colectivo que sea aplicable y el contrato de trabajo, respetando en todo caso lo establecido en el artículo 21 del presente Estatuto.
+
+Artículo 28. Indemnizaciones.
+Los funcionarios percibirán las indemnizaciones correspondientes por razón del servicio.
+
+Artículo 29. Retribuciones diferidas.
+Las Administraciones Públicas podrán destinar cantidades hasta el porcentaje de la masa salarial que se fije en las correspondientes Leyes de Presupuestos Generales del Estado a financiar aportaciones a planes de pensiones de empleo o contratos de seguro colectivos que incluyan la cobertura de la contingencia de jubilación, para el personal incluido en sus ámbitos, de acuerdo con lo establecido en la normativa reguladora de los Planes de Pensiones.
+Las cantidades destinadas a financiar aportaciones a planes de pensiones o contratos de seguros tendrán a todos los efectos la consideración de retribución diferida.
+
+Artículo 30. Deducción de retribuciones.
+1. Sin perjuicio de la sanción disciplinaria que pueda corresponder, la parte de jornada no realizada dará lugar a la deducción proporcional de haberes, que no tendrá carácter sancionador.
+2. Quienes ejerciten el derecho de huelga no devengarán ni percibirán las retribuciones correspondientes al tiempo en que hayan permanecido en esa situación sin que la deducción de haberes que se efectúe tenga carácter de sanción, ni afecte al régimen respectivo de sus prestaciones sociales.
+
+## Ficha `sub_n_002` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+<!-- hash:f1cff6b308b9 · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 1. Principios generales.
+1. Darán origen a indemnización o compensación los supuestos siguientes, en las circunstancias, condiciones y límites contenidos en el presente Real Decreto:
+a) Comisiones de servicio con derecho a indemnización.
+b) Desplazamientos dentro del término municipal por razón de servicio.
+c) Traslados de residencia.
+d) Asistencias por concurrencia a Consejos de Administración u Órganos Colegiados, por participación en tribunales de oposiciones y concursos y por la colaboración en centros de formación y perfeccionamiento del personal de las Administraciones públicas.
+2. Toda concesión de indemnizaciones que no se ajuste en su cuantía o en los requisitos para su concesión a los preceptos de este Real Decreto se considerará nula, no pudiendo surtir efectos en las cajas pagadoras, pagadurías, habilitaciones u órganos funcionalmente análogos.
+
+Artículo 2. Ámbito de aplicación.
+1. El presente Real Decreto será de aplicación a:
+a) El personal, civil y militar, que presta servicios en la Administración General del Estado y los Organismos públicos vinculados o dependientes de ella.
+b) El personal al servicio de la Seguridad Social.
+c) El personal al servicio de los Organismos públicos previstos en las disposiciones adicionales novena y décima de la Ley 6/1997, de Organización y Funcionamiento de la Administración General del Estado.
+d) Los miembros de las Carreras Judicial y Fiscal y el personal al servicio de la Administración de Justicia, tal y como prevé su legislación específica.
+e) El personal al servicio de las Corporaciones locales, tal y como prevé su legislación específica.
+f) El personal al servicio de la Universidad Nacional de Educación a Distancia.
+2. En el ámbito de aplicación del presente Real Decreto se entiende incluido el personal determinado en el apartado anterior con prestación de servicios de carácter permanente, interino, temporal o en prácticas, excepto el de carácter laboral al que se aplicará, en su caso, lo previsto en el respectivo convenio colectivo o normativa específica, así como el personal no vinculado jurídicamente con la Administración cuando preste a ésta servicios que puedan dar origen a las indemnizaciones o compensaciones que en él se regulan.
+3. Los Expertos Nacionales en la Comisión de las Comunidades Europeas se regirán, a efectos de indemnizaciones, por lo establecido en la correspondiente Decisión de dicha Comisión, no resultándoles de aplicación lo regulado a ese respecto en el presente Real Decreto.
+
+Artículo 3. Definición de las comisiones de servicio con derecho a indemnización.
+1. Son comisiones de servicio con derecho a indemnización los cometidos especiales que circunstancialmente se ordenen al personal comprendido en el artículo anterior y que deba desempeñar fuera del término municipal donde radique su residencia oficial, entendiéndose como tal el término municipal correspondiente a la oficina o dependencia en que se desarrollen las actividades del puesto de trabajo habitual, salvo que, de forma expresa y según la legislación vigente, se haya autorizado la residencia del personal en término municipal distinto al correspondiente a dicho puesto de trabajo y se haga constar en la orden o pasaporte en que se designe la comisión tal circunstancia.
+Dicha autorización no altera el concepto de residencia oficial por lo que, en ningún caso, podrá tener la consideración de comisión de servicio el desplazamiento habitual desde el lugar donde se esté autorizado a residir hasta el del centro de trabajo, aunque éstos se encuentren en términos municipales distintos.
+2. En las situaciones administrativas en las que el personal continúe percibiendo sus retribuciones de las Administraciones públicas y demás organismos establecidos en el artículo 2.1 anterior, no se considerarán comisiones de servicio con derecho a indemnización aquellos servicios que estén retribuidos o indemnizados por un importe igual o superior a la cuantía de la indemnización que resultaría por aplicación del presente Real Decreto, cualquiera que sea la Administración u organismo nacional o internacional, público o privado, que retribuya o indemnice el servicio.
+Las comisiones en las que el importe de dicha retribución o indemnización fuera inferior a la cuantía de la indemnización que por aplicación del presente Real Decreto corresponda serán resarcidas por la diferencia entre dicha indemnización y el importe mencionado.
+3. Tampoco darán lugar a indemnización aquellas comisiones que tengan lugar a iniciativa propia, salvo que se deriven de decisiones obligadas por la propia función de alto cargo, o haya renuncia expresa de dicha indemnización.
+
+Artículo 4. Designación de las comisiones de servicio.
+1. La designación de las comisiones de servicio con derecho a indemnización compete al Subsecretario de cada Departamento ministerial o a la autoridad superior del Organismo o Entidad correspondiente.
+No obstante lo anterior, la designación de dichas comisiones en el Ministerio de Defensa corresponderá además, dentro de sus respectivas competencias, a la autoridades siguientes:
+a) Jefe del Estado Mayor de la Defensa.
+b) Jefe del Estado Mayor del Ejército de Tierra.
+c) Jefe del Estado Mayor de la Armada.
+d) Jefe del Estado Mayor del Ejército del Aire.
+2. Cuando las comisiones de servicio no tengan lugar en el mismo ámbito orgánico en que se designa la comisión según el apartado 1 anterior, el titular del órgano, ajeno a dicho ámbito, para el que se vayan a desarrollar las mismas deberá formular la correspondiente propuesta de su designación, correspondiéndole también a este último las actuaciones previstas en la normativa vigente sobre el abono de anticipos y el abono posterior y la justificación de las indemnizaciones.
+3. En los pasaportes que expidan las autoridades militares y en las órdenes que se den al personal civil se hará constar que actúan en comisión de servicio y la circunstancia de si ésta será con derecho a dietas o, en su caso, indemnización de residencia eventual, y el viaje por cuenta del Estado, con expresión del lugar de destino de la comisión, y del lugar exacto y el día y hora del inicio de la comisión y de los previstos para la finalización de la misma, debiendo entenderse como tales lugares de inicio y finalización los correspondientes a la residencia oficial según se define en el artículo 3.1 de este Real Decreto.
+No obstante, las circunstancias anteriores podrán ser modificadas posteriormente por la misma autoridad que haya designado la comisión de servicio correspondiente si se diera una situación no previsible inicialmente que así lo justificara.
+
+Artículo 5. Duración de las comisiones de servicio.
+1. Toda comisión con derecho a indemnización, salvo casos excepcionales, no durará más de un mes en territorio nacional y de tres en el extranjero.
+2. No obstante lo dispuesto en el apartado anterior, si antes de vencer el plazo marcado para el desempeño de una comisión resultase insuficiente para el total cumplimiento del servicio, el Jefe correspondiente podrá proponer razonadamente a la autoridad competente la concesión de prórroga por el tiempo estrictamente indispensable.
+
+## Ficha `sub_n_003` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+<!-- hash:2ed6741ba369 · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 6. Comisiones con la consideración de residencia eventual.
+1. Las comisiones cuya duración se prevea, excepcionalmente, superior a la de los límites establecidos en el artículo anterior, así como las prórrogas que den lugar a un exceso sobre dichos límites, tendrán la consideración de residencia eventual desde el comienzo de la comisión inicial o de su prórroga, respectivamente.
+2. La duración de la residencia eventual no podrá exceder de un año, salvo que se prorrogue por el tiempo estrictamente indispensable por la autoridad que haya designado la comisión según lo previsto en el artículo 4.1 anterior. La duración de la prórroga no podrá en ningún caso exceder de un año.
+3. En el caso de que inicialmente se prevea que los cometidos especiales a realizar van a exigir un tiempo superior al de un año, se procederá a tramitar la creación del correspondiente puesto de trabajo en el Departamento, Organismo o Entidad de que se trate, de acuerdo con la normativa vigente.
+
+Artículo 7. Comisiones derivadas de la asistencia a cursos convocados por la Administración.
+1. La asistencia a los cursos de capacitación, especialización o ampliación de estudios y, en general, los de perfeccionamiento convocados por las Administraciones públicas, así como a la de los módulos o cursos de capacitación o formación para el ascenso de los miembros de las Fuerzas Armadas y Fuerzas y Cuerpos de Seguridad del Estado o a la de cursos selectivos para ingreso en Cuerpos o Escalas mediante la superación de pruebas de promoción interna, contando con autorización expresa y siempre que se lleven a efecto fuera del término municipal donde radique su residencia oficial y cualquiera que sea la duración de los mismos, podrá ser indemnizada, según su duración y el tipo de alojamiento, o como comisión de servicio o como comisión de servicio con la consideración de residencia eventual de acuerdo con la decisión que se adopte al respecto en la correspondiente Orden de designación.
+Cuando quienes estén realizando estos cursos vuelvan a pernoctar en su residencia oficial, no devengarán indemnización pero, si por razón del horario de los cursos tuvieran que almorzar en la localidad donde se imparten, tendrán derecho a percibir el 50 por 100 de los gastos de manutención y la indemnización que por gastos de viaje pudiera corresponderles según lo regulado en el presente Real Decreto.
+2. No obstante, tendrá siempre la consideración de indemnización por residencia eventual, con los límites y las condiciones fijadas en los apartados 1 y 2 del artículo 6 del presente Real Decreto, la asistencia a las pruebas selectivas previas al curso de promoción para el ascenso por antigüedad de los miembros de las Fuerzas y Cuerpos de Seguridad del Estado y a los cursos selectivos para ingreso en Cuerpos o Escalas por promoción interna.
+3. En cualquier caso, los días anteriores y posteriores al periodo de desarrollo de los cursos estrictamente indispensables para efectuar la ida y el regreso hasta y desde el centro de estudios, se indemnizarán, si procediera, de acuerdo con lo dispuesto con carácter general para las comisiones de servicio.
+
+Artículo 8. Régimen de resarcimiento de los altos cargos e integrantes de delegaciones presididas por los mismos, e indemnizaciones de quienes actúan en otras delegaciones oficiales.
+1. Los miembros del Gobierno de la Nación, Secretarios de Estado, Jefes de Misión acreditados con carácter de residentes ante un Estado extranjero u Organismo internacional, Subsecretarios, Generales y Almirantes Jefes de Regiones y Zonas Militares, Marítimas y Aéreas y cargos asimilados a los anteriores con arreglo a la normativa aplicable cuando realicen alguna de las funciones que, según el presente Real Decreto, dan derecho a indemnización, serán resarcidos por la cuantía exacta de los gastos realizados que sean necesarios para el ejercicio de las citadas funciones, de acuerdo con la justificación documental de los mismos. Este régimen de resarcimiento podrá ser autorizado de forma expresa en cada ocasión por los Ministros en relación con el personal directivo bajo su dependencia funcional con rango de Directores generales o asimilados.
+No obstante, las comisiones de servicio reguladas en el párrafo anterior cuando sean desempeñadas por personal bajo la dependencia funcional del Ministro de la Presidencia se regirán por la regulación específica que se acuerde en la forma prevista en la disposición adicional sexta del presente Real Decreto.
+El personal a que se refieren los párrafos anteriores podrá optar libremente por acogerse al régimen de indemnización regulado con carácter general en las correspondientes normas del presente Real Decreto y según su clasificación en el anexo I del mismo, sin perjuicio de que la autoridad que ordene la comisión, en determinados supuestos de carácter extraordinario, pueda disponer que se aplique de forma obligada uno u otro régimen, sin posibilidad de opción.
+2. Quienes actúen en comisión de servicios formando parte de delegaciones oficiales presididas por los altos cargos referidos en el apartado anterior de este artículo, no percibirán ningún tipo de indemnización, siendo resarcidos por la cuantía exacta de los gastos realizados por ellos de acuerdo con la justificación documental de los mismos visada de conformidad por el propio alto cargo que presida la comisión, o por el comisionado con rango al menos de Subdirector general o equivalente a quien se encomiende tal función en el caso de comisiones presididas por miembros del Gobierno de la Nación, y dentro de los conceptos que se regulan en el presente Real Decreto.
+3. El personal que actúe en comisión de servicios formando parte de Delegaciones oficiales presididas por Directores generales, o por los titulares de los máximos órganos de la dirección de Organismos públicos con rango equivalente a aquéllos, no obstante lo dispuesto en el artículo 10 de este Real Decreto percibirá las indemnizaciones del grupo correspondiente a los referidos altos cargos, sin que, en ningún caso, les resulte aplicable el régimen de resarcimiento regulado en los apartados 1 y 2 de este artículo.
+
+Artículo 9. Concepto de las distintas clases de indemnización.
+1. «Dieta» es la cantidad que se devenga diariamente para satisfacer los gastos que origina la estancia fuera de la residencia oficial en los casos previstos en el artículo 5 del presente Real Decreto. Si la comisión de servicio se desempeña por personal de las Fuerzas Armadas o de las Fuerzas y Cuerpos de Seguridad del Estado, formando unidad, dicho devengo recibirá el nombre de «plus».
+2. «Indemnización de residencia eventual» es la cantidad que se devenga diariamente para satisfacer los gastos que origina la estancia fuera de la residencia oficial en los casos previstos en los artículos 6 y 7 de este Real Decreto.
+3. «Gastos de Viaje» es la cantidad que se abona por la utilización de cualquier medio de transporte por razón de servicio.
+
+## Ficha `sub_n_004` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+<!-- hash:c720a6761582 · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 10. Indemnización por dietas de alojamiento y manutención.
+1. En las comisiones de servicio, salvo en el caso previsto en el artículo 14 de este Real Decreto, se percibirán las dietas a cuyo devengo se tenga derecho, de acuerdo con los grupos que se especifican en el anexo I y las cuantías que se establecen en los anexos II y III, según sean desempeñadas en territorio nacional o extranjero, respectivamente.
+2. Las cuantías fijadas en los anexos II y III comprenden los gastos de manutención correspondientes a la comida y la cena y los importes máximos que por gastos de alojamiento, desayuno y teléfono se pueden percibir día a día.
+No obstante, cuando la comisión de servicio de que se trate tenga una duración superior a cuatro días, la autoridad que ordena la comisión podrá autorizar que se indemnice, asimismo, por el importe exacto gastado justificado por el comisionado en concepto de gastos por lavado y/o planchado de ropa personal.
+Además, cualquiera que sea la duración de la comisión, se resarcirá al comisionado por el importe exacto de las llamadas de teléfono de carácter oficial, que resulten necesarias para el mejor cumplimiento del servicio, mediante la debida justificación documental de las mismas y con la aprobación de la autoridad que ordenó la comisión.
+3. De no aplicarse el sistema de concierto o contrato, el importe a percibir por gastos de alojamiento y asimilados a estos últimos según el primer párrafo del apartado 2 anterior será el realmente gastado y justificado documentalmente, sin que su cuantía total, con excepción de los importes autorizados en su caso de acuerdo con su segundo y tercer párrafos, pueda exceder de las señaladas en los anexos II y III de este Real Decreto.
+4. El personal que deba percibir las indemnizaciones por comisión de servicio sobre buques en navegación, en general, devengará dietas de manutención por el importe realmente gastado y justificado documentalmente dentro de los límites equivalentes a las cuantías fijadas en razón del grupo y el pabellón de los buques de navegación según los países del anexo III.
+De forma particular, al personal militar que participe en navegaciones en el extranjero le resultará de aplicación, a efectos de la percepción de las indemnizaciones reguladas en este Real Decreto, lo establecido en el artículo 18 del Reglamento aprobado por Real Decreto 662/2001, de 22 de junio.
+5. Los centros que abonen las indemnizaciones citadas efectuarán las retenciones a efectos del Impuesto sobre la Renta de las Personas Físicas que procedan cuando se superen los límites cuantitativos o temporales a que se refiere la normativa sobre dicho impuesto.
+
+Artículo 11. Autorizaciones excepcionales para la modificación de las cuantías de las dietas.
+1. No obstante lo dispuesto en el artículo anterior, los Ministerios de Hacienda y de Administraciones Públicas, conjuntamente, podrán autorizar que, excepcionalmente, en determinadas épocas y ciudades del territorio nacional la cuantía de las dietas por alojamiento y, en su caso, manutención, pueda elevarse, para casos concretos y singularizados debidamente motivados, hasta el importe que resulte necesario para el adecuado resarcimiento de los gastos realmente producidos.
+Dichos Departamentos también podrán autorizar que al alojamiento correspondiente a los grupos 2 y 3 del anexo III para los países del extranjero de muy escasa oferta hotelera pueda aplicárseles la dieta del grupo inmediatamente superior.
+2. Asimismo, el Ministro de Hacienda procederá a actualizar los importes establecidos en el anexo III del presente Real Decreto para las dietas en el extranjero, en revisiones que deberán tener, al menos, carácter anual y, en todo caso, siempre que resultara necesario por la desviación de los importes reales respecto de las cuantías vigentes en ese momento o por oscilaciones significativas de los tipos de cambio. Cuando la actualización obedezca a cambios en la denominación o a la constitución de nuevos países, dicha modificación será aprobada por acuerdo del Consejo de Ministros. Las respectivas normas de actualización deberán ser publicadas, a propuesta del Ministerio de Hacienda, en el «Boletín Oficial del Estado».
+
+## Ficha `sub_n_005` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+<!-- hash:0853b11f4993 · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 12. Criterios para el devengo y cálculo de las dietas.
+1. En las comisiones cuya duración sea igual o inferior a un día natural, en general no se percibirán indemnizaciones por gastos de alojamiento ni de manutención salvo cuando, teniendo la comisión una duración mínima de cinco horas, ésta se inicie antes de las catorce horas y finalice después de las dieciséis horas, supuesto en que se percibirá el 50 por 100 del importe de la dieta por manutención.
+Cuando se trate de personal de vuelo que efectúe una comisión al servicio de altos cargos de la Administración, se podrá percibir, además, gastos de alojamiento correspondientes a un solo día.
+2. En las comisiones cuya duración sea igual o menor a veinticuatro horas, pero comprendan parte de dos días naturales, podrán percibirse indemnizaciones por gastos de alojamiento correspondiente a un solo día y los gastos de manutención en las mismas condiciones fijadas en el siguiente apartado para los días de salida y regreso.
+3. En las comisiones cuya duración sea superior a veinticuatro horas se tendrá en cuenta:
+a) En el día de salida se podrán percibir gastos de alojamiento pero no gastos de manutención, salvo que la hora fijada para iniciar la comisión sea anterior a las catorce horas, en que se percibirá el 100 por 100 de dichos gastos, porcentaje que se reducirá al 50 por 100 cuando dicha hora de salida sea posterior a las catorce horas pero anterior a las veintidós horas.
+b) En el día de regreso no se podrán percibir gastos de alojamiento ni de manutención, salvo que la hora fijada para concluir la comisión sea posterior a las catorce horas, en cuyo caso se percibirá, con carácter general, únicamente el 50 por 100 de los gastos de manutención.
+c) En los días intermedios entre los de salida y regreso se percibirán dietas al 100 por 100.
+4. En los casos excepcionales, dentro de los supuestos a que se refieren los apartados anteriores, en que la hora de regreso de la comisión de servicio sea posterior a las veintidós horas, y por ello obligue a realizar la cena fuera de la residencia habitual, se hará constar en la Orden de comisión, abonándose adicionalmente el importe, en un 50 por 100, de la correspondiente dieta de manutención, previa justificación con factura o recibo del correspondiente establecimiento.
+5. Las dietas fijadas para las comisiones que se desempeñen fuera del territorio nacional se devengarán, desde el día en que se pase la frontera o se salga del último puerto o aeropuerto nacionales y durante el recorrido y estancia en el extranjero, en las cuantías correspondientes a cada país en los que se desempeñe la comisión de servicio, dejándose de percibir el mismo día de la llegada a la frontera o primer puerto o aeropuerto nacionales, aunque si la distancia al lugar de la residencia oficial obligara a una continuación del viaje en territorio nacional serán indemnizables los correspondientes gastos por alojamiento, y manutención según los casos. Si durante el viaje se tuviera que pernoctar en otro país la cuantía de la indemnización, por lo que se refiere a dichos gastos, será la justificada dentro del máximo correspondiente al país en que se pernocta.
+Durante los recorridos por territorio nacional se abonarán las dietas que corresponden a este territorio de acuerdo con lo previsto en los apartados anteriores, aunque los porcentajes que se especifican en los mismos podrán aplicarse sobre la cuantía de los gastos de manutención en el extranjero cuando se justifique mediante la correspondiente factura o recibo que en el día de regreso se han realizado, excepcionalmente, fuera del territorio nacional.
+Asimismo, se podrán indemnizar los gastos de consignas de equipajes cuando el comisionado se vea obligado a permanecer «en tránsito» en alguna ciudad o en el propio aeropuerto o estación.
+6. Tratándose de personal destinado en el extranjero y que haya de desempeñar una comisión de servicio en el mismo o distinto país las dietas se percibirán de acuerdo con lo dispuesto en los apartados anteriores para el personal destinado en territorio nacional, aunque su cuantía será la que proceda según el país en que se desempeña la comisión de servicio.
+
+Artículo 13. Comisiones de servicio en representación o por delegación de cargo con clasificación en un grupo superior.
+Sin perjuicio de lo establecido en el apartado 3 del artículo 8 del presente Real Decreto, ningún comisionado podrá percibir dietas o pluses de grupo superior al que le corresponda, aunque realice el servicio por delegación o en representación de una autoridad o funcionario clasificado en grupo superior.
+
+Artículo 14. Conciertos y contratos con Empresas de los gastos de alojamiento y viajes.
+Los gastos de alojamiento y los de viaje podrán concertarse o contratarse con carácter general por el Ministerio de Hacienda con empresas de servicios, así como directamente por los Departamentos con dichas empresas, previo informe favorable del Ministerio de Hacienda. En ambos supuestos, en el concierto o contrato de los gastos de alojamiento se determinará el precio por día y tipo de alojamiento, según grupos, siendo orientativas las cuantías que para tales gastos se establecen en el presente Real Decreto, aunque, en ningún caso, los precios que se concierten o contraten podrán ser superiores.
+
+Artículo 15. Cuantía de los pluses.
+Será de aplicación a los pluses las cuantías y condiciones establecidas con carácter general para las dietas en el presente Real Decreto, con las siguientes adecuaciones:
+1. El personal en comisión de servicio formando unidad, cuando utilice establecimientos del Estado, percibirá, por el concepto de plus, la cuantía que, con el límite del importe fijado en el anexo II para las dietas de manutención, determine la autoridad que autorice la comisión.
+2. Cuando el personal afectado tuviera que alojarse en establecimientos privados, se percibirán, en concepto de pluses, dietas por alojamiento y manutención en las cuantías establecidas con carácter general en este Real Decreto.
+3. Cuando los gastos de alojamiento o de manutención sean a expensas del Estado, no se percibirán los pluses correspondientes a dichos conceptos.
+
+## Ficha `sub_n_006` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+<!-- hash:05837e926705 · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 16. Cuantía de la indemnización por residencia eventual.
+1. La cuantía del importe por indemnización de residencia eventual será fijada por la misma autoridad que confiera la comisión dentro del límite máximo, sin que se necesite justificación documental, del 80 por 100 del importe de las dietas enteras que corresponderían con arreglo a lo dispuesto en los anexos II y III del presente Real Decreto, según se trate de comisiones de servicio en territorio nacional o extranjero, respectivamente. El porcentaje a aplicar, incluso aunque fuera el máximo, deberá figurar de forma expresa en la orden de estas comisiones de servicios con la consideración de residencia eventual.
+2. Cuando en las comisiones de servicio el personal en la situación de residencia eventual tuviera que desplazarse de la misma, además de la cuantía prevista en el apartado anterior, percibirá durante los días que dure dicho desplazamiento dietas exclusivamente por alojamiento y los correspondientes gastos de viaje, en las condiciones establecidas para las comisiones de servicio en general.
+
+Artículo 17. Indemnizaciones por gastos de viaje.
+1. Toda comisión de servicio dará derecho a viajar por cuenta del Estado desde el lugar del inicio hasta el destino a que se refiere el artículo 4.3, y su regreso, en el medio de transporte que se determine al autorizar la comisión, procurándose que el desplazamiento se efectúe por líneas regulares.
+Si al autorizar la comisión de servicio no se determinara expresamente el medio de transporte, el comisionado podrá emplear los medios regulares disponibles, de acuerdo con lo establecido en el presente Real Decreto y, en su caso, con las instrucciones impartidas por el Órgano Administrativo al que esté adscrito.
+2. Se indemnizará por el importe del billete o pasaje utilizado, dentro de las tarifas correspondientes a las clases que, para los distintos grupos comprendidos en el anexo I, se señalan a continuación:
+a) Avión: clase turista o clase de cuantía inferior a la prevista para aquélla.
+b) Trenes de alta velocidad y velocidad alta: grupo primero, clase preferente; segundo y tercer grupos, clase turista.
+c) Trenes nocturnos: grupo primero, cama preferente; segundo y tercer grupos, cama turista o literas.
+d) Trenes convencionales y otros medios de transporte: grupos primero y segundo, clase primera o preferente; tercer grupo, clase segunda o turista.
+No obstante lo dispuesto en el párrafo anterior, en casos de urgencia cuando no hubiera billete o pasaje de la clase que corresponda, o por motivos de representación o duración de los viajes, la autoridad que ordene la comisión podrá autorizar una clase superior.
+3. En los casos en que se utilicen para el desplazamiento medios gratuitos del Estado no se tendrá derecho a ser indemnizado por este concepto.
+
+Artículo 18. Utilización de vehículos particulares y otros medios especiales de transporte.
+1. Cuando, excepcionalmente, así se determine en la orden de comisión se podrá utilizar en las comisiones de servicio, en los recorridos a que se refiere el apartado 1 del artículo anterior, vehículos particulares u otros medios especiales de transporte en los casos previstos en la normativa en cada momento vigente.
+2. En el supuesto de utilización de taxis o vehículos de alquiler con o sin conductor en destino, se podrá autorizar excepcionalmente en la orden de comisión que el importe a percibir por gastos de viaje sea el realmente gastado y justificado.
+3. Cuando en la orden de comisión se autorice su utilización, serán asimismo indemnizables como gastos de viaje, una vez justificados documentalmente, los gastos de desplazamiento en taxi entre las estaciones de ferrocarril, autobuses, puertos y aeropuertos y el lugar de destino de la comisión o el lugar de la residencia oficial, según se trate de ida o regreso, respectivamente, así como los correspondientes a gestiones o diligencias, en dicho lugar, específicamente relacionadas con el servicio de que se trate y siempre que los medios regulares de transporte resulten claramente inadecuados.
+En los supuestos de comisiones de servicio cuya duración sea igual o inferior a veinticuatro horas, a que se refieren los apartados 1 y 2 del artículo 12 anterior se podrá autorizar que, en lugar de los gastos de taxis a que se refiere el párrafo anterior, sea indemnizable el gasto producido por aparcamiento del vehículo particular en las estaciones de ferrocarril, autobuses, puertos o aeropuertos, que cuenten con justificación documental.
+También resultarán indemnizables, previa justificación documental, los gastos de peaje en autopistas en el caso de que, por las características del recorrido, lo considerara necesario el órgano que designa la comisión y lo hubiera así previsto en la correspondiente orden.
+
+Artículo 19. Derecho de anticipo y justificación de la indemnización.
+1. El personal a quien se encomiende una comisión de servicio de las reguladas en el artículo 3 del presente Real Decreto tendrá derecho a percibir por adelantado el importe aproximado de las dietas, pluses, residencia eventual y gastos de viaje sin perjuicio de la devolución del anticipo, en la cuantía que proceda en su caso, una vez finalizada la comisión de servicios.
+2. Los anticipos a que se refiere el apartado anterior y su justificación, así como la de las comisiones y gastos de viaje, se efectuarán de acuerdo con la normativa en cada momento vigente.
+
+Artículo 20. Regulación general de los desplazamientos dentro del término municipal por razón del servicio.
+1. El personal incluido en el ámbito de aplicación del presente Real Decreto tiene derecho a ser resarcido de los gastos por los desplazamientos que, según conformidad expresa del Jefe de la unidad administrativa correspondiente, se vea obligado a efectuar por razón del servicio dentro del término municipal donde tenga su sede el centro de destino.
+2. Los desplazamientos a que se refiere el apartado anterior se efectuarán preferentemente en medios de transporte público colectivo realizado en vehículos autorizados para el cobro individual y de más de nueve plazas, salvo que el jefe de la unidad a que se refiere el apartado anterior de este artículo autorice otro medio de transporte, dentro de las disponibilidades presupuestarias asignadas a cada centro.
+3. En el caso de autorizarse el uso de vehículos particulares u otros medios especiales de transporte, la cuantía de las indemnizaciones será la establecida para tales supuestos en las comisiones de servicio con derecho a indemnización.
+
+## Ficha `sub_n_007` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+<!-- hash:d980b1ebff81 · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 21. Pago de las indemnizaciones por desplazamientos dentro del término municipal.
+1. Las indemnizaciones a que se refiere el artículo anterior se reclamarán de las cajas pagadoras, pagadurías, o habilitaciones u órganos funcionalmente análogos, acompañándose en todos los casos de la correspondiente documentación justificativa.
+2. Con el fin de que el pago de estas indemnizaciones sea inmediato al de los gastos realizados, deberá preverse el pago con cargo al anticipo de caja fija o, en su caso, la existencia de fondos a justificar, en los órganos o unidades referidos en el apartado anterior, todo ello con sujeción a la normativa vigente.
+3. Lo dispuesto en este capítulo será de aplicación asimismo a los desplazamientos que por razón del servicio tengan que realizar los funcionarios de la Administración de Justicia dentro del partido judicial en que el correspondiente órgano ejerza su jurisdicción, sin perjuicio de la percepción de otras indemnizaciones cuando el desplazamiento haya tenido lugar efectivamente fuera del término municipal y se tenga derecho a las mismas conforme a las disposiciones generales de este Real Decreto.
+
+Artículo 22. Normas generales.
+1. Todas las referencias a la familia contenidas en los artículos del presente Real Decreto que regulan los traslados de residencia se entenderán hechas a los familiares del personal que origine el derecho a las indemnizaciones siempre que convivan con él y a sus expensas y se justifique documentalmente que tales circunstancias existían en el momento del traslado de cada miembro de la unidad familiar.
+A los efectos previstos en el párrafo anterior se entenderá que conviven con dicho personal y viven a sus expensas el cónyuge y los hijos menores de veintiún años, en cualquier caso.
+Para otros familiares, incluidos los hijos de veintiún años o más, se deberá justificar documentalmente que conviven con el personal y a sus expensas en el momento del traslado. Se entenderá que viven a expensas del funcionario los familiares a que se refiere este párrafo que no perciban, en el periodo impositivo en el que se efectúe el traslado, ingresos por renta del trabajo, renta patrimonial o pensiones por un total superior al doble del salario mínimo interprofesional de los trabajadores.
+2. En el caso de que dos cónyuges con derecho, en principio, a las indemnizaciones a que se refiere el presente artículo tuvieran que trasladar su residencia a la misma localidad, y su toma de posesión se realizara con una separación en el tiempo inferior a tres meses, los correspondientes gastos sólo se le podrán reconocer a uno de ellos. Si la toma de posesión de los cónyuges en sus respectivos puestos se realiza con una separación en el tiempo igual o superior a tres meses, ambos tendrán derecho a que se les indemnice por el importe correspondiente al traslado de mobiliario y enseres, pero sólo uno de ellos podrá percibir gastos de instalación y ser resarcido por los gastos de viaje de los familiares que convivan con ellos y a sus expensas.
+Asimismo, cuando los cónyuges sean destinados a la misma localidad procedentes de destinos en localidades distintas tendrán en todo caso, cualquiera que sea el tiempo de su incorporación, derecho a que se les indemnice por el importe correspondiente al traslado de mobiliario y enseres. Al igual que en el párrafo anterior, sólo uno podrá percibir gastos de instalación y cada uno será resarcido por los gastos de viaje de los familiares que convivían con él y a sus expensas en la anterior localidad de destino.
+3. La cuantía de la indemnización por dietas y gastos de viaje a que se refiere este artículo, tanto por lo que respecta al personal como a su familia, será la que proceda de acuerdo con el grupo que corresponda al personal que origine el derecho a la indemnización de acuerdo con la clasificación que se especifica en el anexo I de este Real Decreto. Todo ello en las condiciones y con los límites establecidos en el presente Real Decreto y, en su caso, en la restante normativa vigente para las comisiones de servicio.
+4. A los gastos de viaje regulados en los artículos relativos a estos traslados de residencia les resultará de aplicación lo dispuesto para las comisiones de servicio en los artículos 17 y 18 del presente Real Decreto.
+5. Las indemnizaciones por los gastos de transporte de mobiliario y enseres se otorgarán previa aprobación del presupuesto de los mismos de conformidad con la normativa vigente.
+6. El derecho a las indemnizaciones previstas en el presente artículo caducará al transcurrir un año desde la fecha en que aquél nazca, pudiendo concederse por las autoridades respectivas, a instancia de los interesados, prórrogas semestrales por un plazo no superior a otros dos años cuando existieran dificultades para ejercer alguno de los derechos que dan lugar a indemnización.
+7. El importe de los derechos reconocidos para los traslados de residencia podrá ser anticipado. Las condiciones y límites de estos anticipos, así como su justificación, se efectuará de acuerdo con la normativa vigente.
+
+## Ficha `sub_n_008` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+<!-- hash:19149beb0a08 · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 23. Tipos de traslados e indemnización correspondiente.
+1. En caso de traslado forzoso que origine cambio del término municipal de residencia oficial dentro del territorio nacional, el personal tendrá derecho al abono de los gastos de viaje, incluidos los de su familia, al pago de los gastos de transporte de mobiliario y enseres y, en cualquier caso, a una indemnización equivalente a tres dietas por el titular y cada miembro de su familia que efectivamente se traslade.
+2. A los efectos expresados, tendrán la consideración de traslado forzoso los supuestos que a continuación se reseñan:
+a) Los señalados por las autoridades correspondientes, dentro de la normativa vigente, que tengan carácter de obligado cumplimiento de los interesados sin que preceda petición de los mismos, por lo que, a efectos de este señalamiento, en ningún caso se considerarán los traslados derivados del nombramiento o cese en el desempeño de los puestos por concurso o libre designación a que se refiere la normativa de Función Pública.
+b) Los originados por cambios de residencia oficial o supresión de las unidades, dependencias o centros en que presten servicio los interesados.
+c) Los traslados motivados por ascenso del personal de las Fuerzas Armadas y de las Fuerzas y Cuerpos de Seguridad del Estado o por cese obligado en un destino al cumplimiento del tiempo máximo de permanencia en él, así como los que sean debidos a destinos que el individuo se vea obligado a solicitar para cumplir las condiciones de mando, especialidad o diploma exigibles en virtud de la legislación vigente.
+d) La jubilación del personal civil o el pase a la situación de reserva, segunda actividad, segunda reserva o retiro, para el personal de las Fuerzas Armadas y de las Fuerzas y Cuerpos de Seguridad del Estado, siempre que sea con carácter forzoso, por edad, imposibilidad física o falta de aptitud, hasta la población indicada por el interesado y por una sola vez.
+La percepción de la indemnización a que se refiere el párrafo anterior por traslado de residencia para el personal que pase a la reserva o segunda actividad anulará la que pudiera corresponderle al pasar a segunda reserva o retiro, salvo en aquellos casos en que, con posterioridad a haberla percibido, se le asigne al interesado un destino que diera lugar a traslado forzoso de residencia.
+e) Cuando se hubiera producido un destino indemnizado por aplicación de los supuestos a), b) y c) anteriores, será indemnizable el siguiente traslado que, con carácter voluntario, se produzca dentro del plazo de los cinco años siguientes, siempre que se hubiera permanecido en aquél al menos un año y suponga el retorno:
+1.º A la Península si el destino forzoso se produjo a una comunidad o ciudad autónoma extrapeninsulares.
+2.º A la misma Comunidad o Ciudad autónoma extrapeninsulares desde donde se produjo dicho destino forzoso.
+3.º A la misma provincia desde donde se produjo el destino forzoso si las capitales de ambas distan más de 1.000 kilómetros.
+3. Los traslados que obedezcan a sanción impuesta al funcionario no darán derecho a indemnización.
+4. En el caso de fallecimiento de personal en activo que preste servicio en España, su familia tendrá derecho, por una sola vez y hasta la población española que señale, al abono de los gastos de viaje, a una indemnización de tres dietas por cada miembro de la familia que efectivamente se traslade y a la indemnización por gastos de transporte de mobiliario y enseres. En el supuesto de que el cambio de domicilio fuera en la misma población, sólo se tendrá derecho al transporte de mobiliario y enseres.
+
+Artículo 24. Otras normas generales sobre traslados al extranjero.
+1. El personal que sea destinado de España a algún puesto de la Administración española en el extranjero o, una vez destinado desde España, cambie de país o de población dentro del mismo país, por razón de nuevo destino, o regrese a España por la misma causa, o por cese definitivo o jubilación tendrá derecho al abono de sus gastos de viaje; y en los casos en que el destino se prevea por un periodo superior a dieciocho meses, tendrá derecho además al abono de los gastos de viaje de los miembros de su familia que efectivamente se trasladen y al transporte de mobiliario y enseres. No obstante, el Subsecretario del Departamento o la autoridad superior del Organismo o Entidad correspondiente podrá exceptuar de esta exigencia de tiempo mínimo cuando existan causas excepcionales que así lo justifiquen.
+2. En los supuestos contemplados en el apartado anterior, el personal percibirá además, por sí y por cada uno de los familiares con derecho a pasaje que le acompañen, en su caso, durante los días que dure el viaje de traslado, por medios terrestres, marítimos o aéreos y siguiendo ruta directa, los gastos por manutención que corresponderían en el país de destino, siempre que la manutención no estuviera incluida en el precio del billete o pasaje. A estos efectos, para el personal que realiza el traslado desde el extranjero por cese definitivo o jubilación se entenderá que España es el país de destino y se aplicarán las dietas correspondientes a territorio nacional.
+3. El personal destinado en el extranjero que cesase en el destino a petición propia antes de llevar dieciocho meses en él, salvo que obedezca a enfermedad o a razones familiares graves deberá reintegrar el importe de las indemnizaciones percibidas por los pasajes de su familia y por el traslado de mobiliario y enseres en virtud de lo previsto en el primer párrafo del apartado 1 de este mismo artículo, en su caso, sin que tampoco tenga derecho a que se le abonen los pasajes de regreso de él ni los de su familia, ni el traslado a España de su mobiliario y enseres personales.
+
+## Ficha `sub_n_009` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+<!-- hash:9f0466a0ee4b · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 25. Gastos de instalación del personal destinado en el extranjero.
+1. El personal a que se refiere el apartado 1 del artículo 24 del presente Real Decreto, cuando sea destinado de España al extranjero por un periodo previsto como superior a dieciocho meses o, en dichas condiciones cambie en él de población por razón de nuevo destino, tendrá derecho, en concepto de gastos de instalación, a percibir para cada traslado y por una sola vez, una cantidad con los siguientes límites máximos calculados sobre los devengos totales anuales que le correspondan en su nuevo destino por retribuciones, excluidas las de carácter personal derivadas de la antigüedad, y por la indemnización regulada en el artículo 4 del Real Decreto 6/1995, de 13 de enero, aplicándose para el cálculo de ésta los módulos vigentes en el lugar de destino en el momento de la toma de posesión: 8 por 100 en el caso de que sean uno o dos los miembros de la unidad familiar que se trasladen, 10 por 100 para cuando sea tres o cuatro el número de dichos miembros, y 12 por 100 cuando lo sean en mayor número a cuatro.
+2. Igualmente, tendrá derecho a percibir indemnización por gastos de instalación según los criterios fijados en el apartado anterior el personal que regrese a España desde un puesto de destino en el extranjero a un puesto del territorio nacional, si ha superado un periodo de permanencia en el extranjero de un mínimo de cuatro años, entendiéndose por tal el de tiempo efectivo en el destino, o al cumplir el tiempo máximo de permanencia continuada en un mismo destino previsto en la reglamentación de personal aplicable.
+3. Lo dispuesto en los apartados anteriores se aplicará siempre que no tuviera en el lugar de destino en el extranjero o en España, respectivamente, alojamiento oficial o residencia amueblada a expensas del Estado.
+
+Artículo 26. Normas particulares sobre traslados al extranjero.
+1. El personal al que se refiere el apartado 1 del artículo 24 del presente Real Decreto que, con destino en el extranjero por un periodo previsto superior a dieciocho meses, contraiga matrimonio fuera de la localidad de destino, tendrá derecho a que se le abonen los gastos de viaje de su cónyuge con motivo de su traslado a dicha localidad, incluidos en ellos 100 kilos de carga aérea.
+2. En el caso del personal que, por considerar que las condiciones sanitarias del país extranjero de destino no son las adecuadas, se vea obligado a solicitar que el nacimiento de su hijo tenga lugar en otro país, el superior jerárquico a él, según el procedimiento que cada Departamento establezca, podrá autorizar el abono de los gastos de viaje de ida y regreso, así como los de alojamiento y manutención, si lo solicita expresamente, incluidos los de una carga aérea de, como máximo, 50 kilos, durante los días que resulten imprescindibles, correspondientes a los padres y al hijo recién nacido, con los límites fijados para las comisiones de servicio de los funcionarios del grupo al que pertenezca el funcionario y la justificación documental tanto de las dietas como de los gastos de viaje.
+3. El personal que esté o sea en el futuro destinado al extranjero, al que le resulte de aplicación lo dispuesto en el artículo 24.1 del presente Real Decreto, tendrá derecho al abono, una sola vez cada año, de los gastos de viaje de ida hasta el lugar de España que designe así como al de vuelta desde dicho lugar al de destino en el extranjero correspondientes al mismo y a su familia, con motivo de sus vacaciones.
+Dicho plazo se contará a partir del momento en que el personal haya tomado posesión del primer destino en el extranjero después del último ocupado en España, pudiendo computarse el año como cumplido antes de su vencimiento, en el caso de que así lo solicite, por causa justificada y sea autorizado por el órgano de personal de su destino.
+A efectos de cómputos de plazos sucesivos no se tendrá en cuenta la fecha en que, dentro del año natural que correspondiese, se hubieran disfrutado las últimas vacaciones.
+La concesión de las vacaciones quedará sujeta a las disposiciones legales y reglamentarias en la materia.
+Téngase en cuenta que se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2023 según establece la disposición adicional 32 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#da-32
+4. El personal en activo tendrá derecho al traslado, hasta la población que señale, por cuenta del Estado del cadáver de cualquiera de los miembros de su familia.
+En caso de fallecimiento de personal destinado en el extranjero, su familia tendrá derecho, por una sola vez, a las indemnizaciones fijadas en los apartados 1 y 2 del artículo 24 de este Real Decreto hasta la población que señalen. Asimismo, tendrá derecho al traslado del cadáver por cuenta del Estado.
+Se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2023, por la disposición adicional 32 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#da-32 Se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2022, por la disposición adicional 30 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653 Se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2021, por la disposición adicional 33 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#da-34 Se suspende la eficacia del apartado 3 por la disposición adicional 36 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#da-37 Se suspende la eficacia del apartado 3 por la disposición adicional 28 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se suspende la eficacia del apartado 3 durante el ejercicio presupuestario 2016 por la disposición adicional 19 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. Se suspende la eficacia del apartado 3 durante el ejercicio presupuestario 2015 por la disposición adicional 19 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se suspende la eficacia del apartado 3 durante el ejercicio presupuestario 2013 por la disposición adicional 23 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifica el apartado 3 por el art. único del Real Decreto 1616/2007, de 7 de diciembre. Ref. BOE-A-2007-21602.
+
+## Ficha `sub_n_010` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+<!-- hash:e7a0948f7a1b · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 27. Normas generales sobre asistencias.
+1. Se entenderá por «asistencia» la indemnización reglamentaria que, de acuerdo con lo previsto en los artículos siguientes, proceda abonar por:
+a) Concurrencia a las reuniones de órganos colegiados de la Administración y de los organismos públicos y de consejos de administración de empresas con capital o control públicos.
+b) Participación en «tribunales de oposiciones y concursos encargados de la selección de personal o de pruebas cuya superación sea necesaria para el ejercicio de profesiones o para la realización de actividades».
+c) Colaboración con carácter no permanente ni habitual en institutos, escuelas o unidades de formación y perfeccionamiento del personal al servicio de las Administraciones públicas.
+2. Los Ministerios, Organismos, empresas y demás entidades que abonen las asistencias a que se refiere el presente artículo comunicarán semestralmente a los Ministerios de Hacienda y de Administraciones Públicas el detalle de las cantidades satisfechas por los conceptos a que se refiere el apartado anterior.
+3. Dichas cantidades en ningún caso podrán totalizar, para el conjunto de los tres tipos de asistencias, un importe por año natural superior al 50 por 100 de las retribuciones anuales, excluidas las de carácter personal derivadas de la antigüedad, que se perciban por el puesto de trabajo desempeñado.
+Las cantidades devengadas que superen los límites fijados para la percepción de asistencias en el párrafo anterior de este apartado y en los artículos 28.3, 32 y 33 del presente Real Decreto serán ingresadas directamente en el Tesoro Público por los centros pagadores a que se refiere el apartado anterior.
+4. Las percepciones correspondientes a las asistencias reguladas en este artículo serán compatibles con las dietas que puedan corresponder a los que para la asistencia o concurrencia se desplacen de su residencia oficial.
+5. Los centros pagadores efectuarán las retenciones a efectos del IRPF que correspondan según la normativa vigente en cada caso para dicho impuesto.
+Se modifica el apartado 1.a) por la disposición final 1.1 del Real Decreto 228/2014, de 4 de abril. Ref. BOE-A-2014-3821. Téngase en cuenta la disposición transitoria única para las indemnizaciones ya concedidas.
+
+Artículo 28. Asistencias por la concurrencia a reuniones de órganos colegiados de la Administración y de los organismos públicos y de consejos de administración de empresas con capital o control públicos.
+1. Las asistencias por la concurrencia, personal o por representación, a reuniones de órganos colegiados de la Administración y de los organismos públicos, cualquiera que sea la naturaleza y funciones de dichos órganos, se abonarán, excepcionalmente, en aquellos casos en que así se autorice por el Ministro de Hacienda y Administraciones Públicas. A tal efecto, este Ministerio, a iniciativa del Departamento interesado, fijará inicialmente las correspondientes cuantías máximas a percibir en concepto de asistencias que tendrán validez durante el ejercicio en curso y el siguiente. Para periodos bienales sucesivos el Ministerio de Hacienda y Administraciones Públicas autorizará, en su caso, a solicitud del propio órgano, a través del Departamento al que está adscrito o vinculado, la continuidad de las mismas una vez tenido en cuenta el cumplimiento de lo previsto sobre la comunicación periódica a que se refiere el apartado 2 del artículo anterior.
+2. Las empresas con capital o control públicos fijarán las compensaciones económicas por la asistencia a sus Consejos de Administración de acuerdo con los criterios generales establecidos en sus propios Estatutos o Reglamentos, dentro de las cuantías máximas establecidas por el Ministerio de Hacienda con carácter general para cada grupo de empresas según la importancia de las mismas.
+3. En ningún caso se podrá percibir por las asistencias a que se refieren los dos apartados anteriores un importe anual superior al 40 por 100 de las retribuciones, excluidas las de carácter personal derivadas de la antigüedad, que correspondan, asimismo anualmente, por el puesto de trabajo principal.
+Se modifica el título y el apartado 1 por la disposición final 1.2 y 3 del Real Decreto 228/2014, de 4 de abril. Ref. BOE-A-2014-3821. Téngase en cuenta la disposición transitoria única para las indemnizaciones ya concedidas.
+
+Artículo 29. Autorización de asistencias por la participación en tribunales y órganos de selección de personal.
+Se abonarán asistencias a los miembros de los tribunales de oposiciones y concursos encargados de la selección de personal o de las pruebas cuya superación sea necesaria para el ejercicio de profesiones o para la realización de actividades, siempre que dichos procesos de selección conlleven la realización de ejercicios escritos u orales, así como a los colaboradores técnicos, administrativos y de servicios de dichos órganos, en aquellos casos que expresamente lo autorice el Ministerio de Administraciones Públicas, previo informe del Ministerio de Hacienda.
+
+## Ficha `sub_n_011` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+<!-- hash:1882b0b5fe34 · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+Artículo 30. Regulación de las asistencias de los miembros de tribunales y concursos.
+1. El Ministerio de Administraciones Públicas clasificará a los mencionados órganos a efectos de la percepción de asistencias de sus miembros en la correspondiente categoría de entre las siguientes, siendo las cuantías a percibir las que se señalan en el anexo IV de este Real Decreto:
+a) Categoría primera: acceso a Cuerpos o Escalas del grupo A o categorías de personal laboral asimilables.
+b) Categoría segunda: acceso a Cuerpos o Escalas de los grupos B y C o categorías de personal laboral asimilables.
+c) Categoría tercera: acceso a Cuerpos o Escalas de los grupos D y E o categorías de personal laboral asimilables.
+2. Las cuantías fijadas en el citado anexo IV se incrementarán en el 50 por 100 de su importe cuando las asistencias se devenguen por la concurrencia a sesiones que se celebren en sábados o en días festivos.
+3. En los supuestos excepcionales en que, con independencia del número de aspirantes, la complejidad y dificultad de las pruebas de selección así lo justifiquen, el Ministerio de Administraciones Públicas, previo informe del Ministerio de Hacienda, podrá autorizar un incremento de hasta el 50 por 100 sobre las cuantías a que se refieren los apartados 1 y 2 anteriores, según los casos.
+4. Una vez conocido el número de aspirantes el Ministerio de Administraciones Públicas, previo informe del Ministerio de Hacienda, fijará para cada convocatoria el número máximo de asistencias que puedan devengarse teniendo en cuenta las sesiones previsibles según el número de aspirantes, el tiempo necesario para elaboración de cuestionarios, corrección de ejercicios escritos y otros factores de tipo objetivo.
+Dentro del límite máximo de asistencias fijado por el Ministerio de Administraciones Públicas, el Presidente de cada órgano determinará el número concreto de las que corresponda a cada miembro de acuerdo con las actas de las sesiones celebradas.
+5. Las asistencias se devengarán por cada sesión determinada con independencia de si ésta se extiende a más de un día, devengándose una única asistencia en el supuesto de que se celebre más de una sesión en el mismo día.
+6. El Ministerio de Administraciones Públicas, previo informe del Ministerio de Hacienda, aplicando criterios análogos a los expuestos en los apartados anteriores, clasificará a los restantes tribunales y órganos encargados de la selección de personal para su ingreso en la Administración como personal laboral o de pruebas cuya superación sea necesaria para el ejercicio de profesiones o para la realización de actividades.
+
+Artículo 31. Fijación de las asistencias de los colaboradores de los tribunales y órganos de selección de personal.
+Los Ministerios de Administraciones Públicas y Hacienda regularán, dentro del régimen de resarcimiento previsto en la disposición adicional sexta del presente Real Decreto, el abono de asistencias a los colaboradores técnicos, administrativos y de servicios a que se refiere el artículo 29 de este Real Decreto.
+
+Artículo 32. Límites de los importes a percibir por las asistencias en tribunales y órganos de selección de personal.
+En ningún caso se podrá percibir por las asistencias a que se refieren los artículos 29 a 31 anteriores un importe total por año natural superior al 20 por 100 de las retribuciones anuales, excluidas las de carácter personal derivadas de la antigüedad, que correspondan por el puesto de trabajo principal, cualquiera que sea el número de tribunales u órganos similares en los que se participe.
+Cuando las asistencias devengadas superen el límite anterior como consecuencia de la participación en más de un tribunal u órgano similar, el interesado lo pondrá en conocimiento de aquel en que se produzca tal exceso, quien comunicará dicha circunstancia al correspondiente centro pagador con el fin de que proceda a dar cumplimiento a lo dispuesto en el apartado 3 del artículo 27 de este Real Decreto.
+
+Artículo 33. Asistencias por la colaboración en actividades de formación y perfeccionamiento.
+1. Se podrán abonar asistencias por la colaboración, con carácter no permanente ni habitual, en las actividades a cargo de los institutos o centros, en general, de formación y perfeccionamiento de personal al servicio de las Administraciones públicas, en que se impartan ocasionalmente conferencias o cursos, así como en los congresos, ponencias, seminarios y actividades análogas incluidos en los programas de actuación de dichas instituciones, dentro de las disponibilidades presupuestarias para tales atenciones y siempre que el total de horas del conjunto de estas actividades no supere individualmente el máximo de setenta y cinco al año.
+2. Las remuneraciones a percibir se ajustarán a los baremos que, a tal fin, se aprueben por los citados institutos o centros, previo informe favorable del Ministerio de Hacienda que, asimismo, a efectos del cómputo del total máximo a que se refiere el apartado anterior, fijará las equivalencias horarias de las compensaciones económicas que no se correspondan con actividades desarrolladas por horas.
+A las cantidades fijadas en los citados baremos les resultará de aplicación lo dispuesto en el apartado 1 del artículo 28 del presente Real Decreto en lo que se refiere a las condiciones para su continuidad en años sucesivos siguientes al periodo inicial.
+3. En ningún caso se podrá percibir por el conjunto de las asistencias a las que se refiere el presente artículo, durante cada año natural, una cantidad superior al 25 por 100 de las retribuciones anuales, excluidas las de carácter personal derivadas de la antigüedad, que correspondan al colaborador por el puesto de trabajo principal.
+En caso de colaboración en más de un instituto o centro, corresponde al colaborador poner en conocimiento de los mismos su situación personal en relación con los límites horario y retributivo que se establecen.
+
+## Ficha `sub_n_012` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas.
+<!-- hash:7ad3031e7a25 · fuente: BOE legislación consolidada BOE-A-1992-19493 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+1.
+La confección de nóminas de retribuciones del personal al servicio de la Administración del Estado, comprendido en el ámbito de aplicación de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, que hayan de ser satisfechas con cargo a créditos consignados en el Presupuesto del Estado, y teniendo en cuenta lo previsto en el artículo 13, apartado 4, de la citada Ley, se regirá por las presentes instrucciones.
+
+2. Altas en nómina.
+Se considerará como alta la inclusión en la nómina de un perceptor que no figuraba en la del mes anterior. Las altas en nómina se justificarán con la documentación que en cada caso se indica.
+2.1 Funcionarios de carrera de nuevo ingreso: Se unirán los siguientes documentos:
+a) Copia del título administrativo.
+b) Acuerdo de nombramiento para el puesto de trabajo, según modelo F.1 o disposición publicada en el «Boletín Oficial del Estado» en la que figure el nombramiento.
+c) Formalización de la toma de posesión en el puesto de trabajo, según modelo F.2R.
+2.2 Funcionarios de carrera de nuevo ingreso con servicios prestados en otros Cuerpos o Escalas de la Administración: Se unirá a la documentación referida en el punto 2.1 la liquidación de trienios extendida por el Órgano de Gestión de Personal correspondiente al Departamento al que esté adscrito el Cuerpo o Escala al cual se haya accedido; dicha liquidación, modificada por la presente Orden, se cumplimentará según el modelo del anexo II.
+La liquidación se confeccionará tomando como base las certificaciones de servicios prestados en otros Cuerpos y Escalas que deberán ser expedidas por las correspondientes Unidades de Personal; dichas certificaciones, modificadas por la presente Orden, se cumplimentarán según el modelo del anexo I.
+2.3 Funcionarios de carrera reingresados al servicio activo procedentes de otras situaciones: Se unirán los siguientes documentos:
+a) Acuerdo de nombramiento para el puesto de trabajo, según modelo F.1, o disposición publicada en el «Boletín Oficial del Estado» en la que figure el nombramiento. Si el funcionario reingresado tuviera derecho a reserva de plaza dicho acuerdo será sustituido por el acuerdo de cambio de situación administrativa, según modelo F.6R.
+b) Formalización de la toma de posesión, según modelo F.2R.
+c) Liquidación de trienios a la que se refiere el apartado anterior.
+2.4 Funcionarios en comisión de servicios: Se unirán los siguientes documentos:
+a) Acuerdo de nombramiento para puesto de trabajo, según modelo F.1, y formalización de la toma de posesión en el puesto de trabajo, según modelo F.2R, o cuando la competencia para acordar el cese y el nombramiento corresponda a la misma autoridad, únicamente se acompañará el modelo F.5R.
+b) Certificado de baja en nómina, conforme al anexo III.a).
+2.5 Reincorporación de funcionarios procedentes de comisiones de servicios: Se unirá a la documentación referida en el punto 2.4 el acuerdo de comisión de servicios, según el modelo F7.
+2.6 Funcionarios procedentes de traslado: Se unirá la documentación referida en el punto 2.4 o, cuando proceda, la formalización de redistribución de efectivos de puestos no singularizados, según el modelo F.23R y el certificado de baja en nómina.
+2.7 Funcionarios de carrera declarados excedentes forzosos procedentes de otras situaciones: Se unirán los siguientes documentos:
+a) Acuerdo de cambio de situación administrativa, según modelo F.6R.
+b) Liquidación de trienios.
+2.8 Reincorporación de funcionarios con licencia, si ésta implicó la baja en nómina: Se unirán los siguientes documentos:
+a) Acuerdo de licencia o permiso, según modelo F.17R.
+b) Certificación expedida por el órgano competente acreditativa de la fecha de incorporación.
+2.9 Funcionarios en prácticas, de empleo eventual y de empleo interino de nuevo ingreso: Se unirán los siguientes documentos:
+a) Copia de la hoja de servicios en el caso de funcionarios de empleo e interinos.
+b) Acuerdo de nombramiento para el puesto de trabajo, según modelo F.1, o disposición publicada en el «Boletín Oficial del Estado» en la que figure el nombramiento.
+c) Formalización de la toma de posesión en el puesto de trabajo, según modelo F.2R, o certificación expedida por el órgano competente acreditativa de la iniciación del período de prácticas cuando se trate de funcionarios en prácticas.
+2.10 Contratados laborales de nuevo ingreso: Se unirán los siguientes documentos:
+a) Copia de la hoja de servicios.
+b) Contrato laboral.
+c) Copia del plan, propuesta o expediente de contratación sobre el que fue ejercida la fiscalización del gasto.
+2.11 Contratados laborales reingresados: Se unirán los siguientes documentos:
+a) Alta por reingreso, cambio de destino o cambio de categoría, según modelo L.2R.
+b) Certificación de antigüedad expedida por el órgano competente.
+2.12 Cambio de destino de contratados laborales procedentes de traslado: Se unirán los siguientes documentos:
+a) Baja y alta por cambio de destino efectuadas por una misma autoridad, según modelo L.3R, o, en su caso, alta por reingreso, cambio de destino o cambio de categoría, según modelo L.2R.
+b) Certificado de baja en nómina conforme al anexo III.b).
+2.13 Reincorporación de contratados laborales con licencia si ésta implicó la baja en nómina: Se unirán los siguientes documentos:
+a) Acuerdo de licencia o permiso, según modelo L.14R.
+b) Certificación expedida por el órgano competente acreditativa de la fecha de incorporación.
+
+## Ficha `sub_n_013` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas.
+<!-- hash:29445ab6e112 · fuente: BOE legislación consolidada BOE-A-1992-19493 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+3. Bajas en nómina.
+Se considerará como baja la exclusión de la nómina de un perceptor que figuraba en la del mes anterior. Las bajas en nómina se justificarán con la documentación que en cada caso se indica.
+3.1 Por cambio de puesto de trabajo: Se unirán los documentos siguientes:
+a) Acuerdo de cese en el puesto de trabajo, modelo F.3, y formalización de dicho cese, según modelo F.4R, o, cuando la competencia para acordar el cese y el nombramiento corresponda a la misma autoridad, únicamente, se acompañará modelo F.5R.
+b) Cuando se trate de desempeñar otro puesto en comisión de servicios, se acompañará el modelo F.7.
+3.2 Por cese en el servicio activo para pasar a otra situación administrativa:
+a) En todos los casos, excepto en el de suspensión de funciones, se unirá el acuerdo de cambio de situación administrativa, según modelo F.6R. Se acompañará, asimismo, el modelo F.4R de formalización del cese en el puesto de trabajo.
+b) En el caso de suspensión de funciones, se unirá al modelo F.14R y se acompañará el modelo F.4R citado en el caso anterior.
+3.3 Por jubilación: Se unirán los siguientes documentos:
+a) Acuerdo de jubilación, según modelo F.15R.
+b) Formalización de cese, según modelo F.4R.
+3.4 Por pérdida de la condición de funcionario:
+a) En los casos de fallecimiento, renuncia y pérdida de la nacionalidad española, se unirán los modelos F.3 y F.4R.
+b) En el caso de separación del servicio se unirá la anotación de sanción disciplinaria, según modelo F.12R, acompañándose la formalización del cese en el puesto de trabajo, según modelo F.4R.
+3.5 Por licencia: Se unirá el acuerdo de licencia o permiso, según modelo F.17R.
+3.6 Baja de contratados laborales:
+a) Se acompañará el acuerdo de baja del trabajador, según modelo L.1R.
+b) Cuando se trate de jubilación, se acompañará el acuerdo de jubilación, según modelo L.12R.
+c) En caso de suspensión de funciones, se acompañará el modelo L.11R.
+d) En el supuesto de baja por sanción disciplinaria, se unirá la anotación de dicha sanción, según modelo L.9R, y se acompañará el modelo L.1R.
+e) Cuando se trate de licencia, se acompañará el acuerdo de licencia o permiso, según modelo L.14R.
+
+## Ficha `sub_n_014` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas.
+<!-- hash:72be3949571c · fuente: BOE legislación consolidada BOE-A-1992-19493 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+4. Modificaciones en nómina.
+Se considerarán modificaciones los aumentos o disminuciones en las retribuciones y deducciones acreditadas en la nómina a cada perceptor con respecto a las que figuraban en el mes anterior.
+Las modificaciones pueden ser definitivas y transitorias.
+Modificaciones definitivas son las que producen cambios que van a persistir en nóminas futuras.
+Modificaciones transitorias son las que producen cambios que no van a persistir en nóminas futuras.
+Las modificaciones en nómina se justificarán con la documentación que en cada caso se indica.
+4.1 Aumentos retributivos.
+4.1.1 Aumentos definitivos.
+4.1.1.1 Reincorporación al puesto de trabajo de personal con licencia, si ésta no implicó la baja en nómina: Se unirán los siguientes documentos:
+a) Acuerdo de licencia o permiso, según modelos F.17R o L.14R, según se trate, respectivamente, de personal funcionario o contratado laboral.
+b) Certificación expedida por el órgano competente, acreditativa de la fecha de reincorporación al puesto de trabajo.
+4.1.1.2 Reincorporación a la jornada de trabajo normal: Se unirán los siguientes documentos:
+a) Acuerdo de reducción de jornada, según modelos F.25R o L.17R, según se trate, respectivamente, de personal funcionario o contratado laboral.
+b) Certificación expedida por el órgano competente acreditativa de la fecha de reincorporación a la jornada normal.
+4.1.1.3 De carácter personal:
+a) Reconocimiento de trienios por cómputo ordinario: Se acompañará acuerdo de reconocimiento de trienio, conforme al modelo F.8R o L.5R, según se trate, respectivamente, de personal funcionario o contratado laboral.
+b) Reconocimiento de tiempo de servicios por aplicación de la Ley 70/1978: Se acompañará acuerdo de reconocimiento de tiempo de servicios previos, según Ley 70/1978, conforme al modelo F.9R y la liquidación de trienios.
+c) Reconocimiento de tiempo de servicios de contratados laborales: Se acompañará acuerdo de reconocimiento de servicios, según modelo L.6R, y certificación de antigüedad expedida por el órgano competente.
+d) Reconocimiento de grado: Cuando el reconocimiento de grado hubiere sido acordado por los órganos competentes de la Administración del Estado, se acompañará el modelo F.16R.
+Si el reconocimiento de grado hubiere sido acordado por los órganos correspondientes de las Comunidades Autónomas, se unirá el modelo F.20R.
+e) Derecho al complemento de destino de Director general: Se acompañará el documento de formalización del derecho al complemento de destino de Director general, según el modelo F.22R.
+f) Ayuda familiar y complemento especial: Se unirá certificación expedida por el Secretario de la Comisión de Ayuda Familiar.
+g) Complemento especial de retribución mínima: Se unirá liquidación según modelo anexo a la Orden del Ministerio de Hacienda de 29 de octubre de 1974.
+4.1.1.4 Modificación de nivel y/o complemento específico asignados a puestos de trabajo y reclasificación del puesto de trabajo: Se acompañará documento de formalización del cambio de denominación o de nivel de puesto de trabajo o documento de formalización de la reclasificación del puesto de trabajo, según modelos F.18R o F.21R, respectivamente.
+4.1.1.5 Cambio de puesto de trabajo: Se unirán los siguientes documentos:
+a) Cuando se trate de personal funcionario, se acompañarán acuerdo de cese en el puesto de trabajo, según modelo F.3; formalización del cese en el puesto de trabajo, según modelo F.4R; acuerdo de nombramiento para puesto de trabajo, según modelo F.1, y formalización de la toma de posesión en el puesto de trabajo, según modelo F.2R.
+Cuando la competencia para acordar el cese y el nombramiento corresponda a la misma autoridad, los documentos anteriores podrán ser sustituidos por el modelo F.5R.
+b) Cuando se trate de contratados laborales, se acompañarán baja y alta por cambio de destino efectuadas por una misma autoridad, según modelo L.3R, o, en su caso, alta por reingreso, cambio de destino o cambio de categoría, según modelo L.2R.
+4.1.1.6 Modificaciones cuantitativas dispuestas para el ejercicio económico:
+a) Por la Ley de Presupuestos Generales del Estado para personal funcionario: Se acompañarán estados numéricos demostrativos de las modificaciones globales en cada concepto retributivo, salvo que las modificaciones por concepto retributivo se relacionen por perceptor en los estados justificativos de la nómina.
+b) Por aplicación o modificación del Convenio Colectivo para personal laboral: Se acompañará copia del nuevo texto del Convenio Colectivo aprobado.
+4.1.2 Aumentos transitorios.
+4.1.2.1 Asignación de retribuciones a tanto alzado y por una sola vez:
+a) Complemento de productividad: Se acompañará certificación expedida por la autoridad competente.
+b) Gratificaciones por servicios extraordinarios: Se acompañará certificación expedida por la autoridad competente.
+4.1.2.2 Mejoras financiadas con fondos presupuestarios de carácter global distribuidas previa negociación con las centrales sindicales: Se acompañará acuerdo del órgano competente.
+4.1.2.3 Pagas extraordinarias: Se acompañará certificación global del derecho a la percepción de la paga extraordinaria expedida por el habilitado, detallando los perceptores sin derecho o con derecho parcial a la misma.
+4.1.2.4 Haberes devengados en períodos anteriores al de la nómina en que se incluyen y cuyo origen es un alta o aumento definitivo (atrasos):
+a) Si se incluyen en la misma nómina en que aparece el alta o aumento definitivo, se justifican con la documentación acreditativa del alta o aumento definitivo que los origina.
+b) Si se incluyen en una nómina posterior a la que recoge el alta o aumento definitivo, se justifican del modo siguiente:
+Documentación acreditativa del alta o aumento definitivo que los origina.
+Certificación del habilitado por la que se acredite que no han sido incluidos en nóminas anteriores.
+4.2 Disminuciones retributivas.
+4.2.1 Disminuciones definitivas.
+4.2.1.1 Por pase del servicio activo u otras situaciones administrativas parcialmente retribuidas:
+a) Pase a excedencia forzosa por supresión del puesto de trabajo o alteración de su contenido: Se acompañará acuerdo de cambio de situación administrativa, según modelo F.6R.
+b) Por suspensión provisional con derecho a la retribución prevista en el artículo 49 de la Ley articulada de Funcionarios Civiles del Estado: Se acompañará anotación de suspensión provisional, según modelo F.14R.
+4.2.1.2 Por la obtención de licencias parcialmente retribuidas: Se acompañará acuerdo de licencia o permiso, según modelos F.17R o L.14R, según se trate, respectivamente, de personal funcionario o contratado laboral.
+Si la obtención de licencia fuese por incapacidad laboral transitoria se unirá el documento establecido para que surta efectos legales en la Seguridad Social a efectos del cobro de la correspondiente prestación.
+4.2.1.3 Por reducción de jornada de trabajo: Se acompañarán los acuerdos de reducción de jornada, según modelos F.25R o L.17R, según se trate de personal funcionario o contratado laboral, respectivamente.
+4.2.2 Disminuciones transitorias.
+4.2.2.1 Por el ejercicio del derecho de huelga: Se acompañará certificación expedida por el órgano competente en e
+
+## Ficha `sub_n_015` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas.
+<!-- hash:5c210ca57c18 · fuente: BOE legislación consolidada BOE-A-1992-19493 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+l que se determine el personal en huelga y el tiempo de duración de la misma.
+4.2.2.2 Licencias no retribuidas o parcialmente retribuidas: Se acompañará acuerdo de licencia o permiso, según modelos F.17R o L.14R, según se trate, respectivamente, de personal funcionario o contratado laboral.
+4.3 Aumentos o disminuciones por previsible baja del perceptor en la nómina del mes siguiente: Se acompañarán los documentos indicados en el apartado 3, según el caso de que se trate.
+4.4 En el caso de modificaciones retributivas no previstas expresamente, se acompañará como justificante el documento en el que se refleje el acto o hecho que la determine o, en su caso, se hará referencia a la norma que disponga la variación realizada.
+4.5 Modificaciones en las deducciones: Las modificaciones en las deducciones, originadas por variaciones en las retribuciones acreditadas a los perceptores de la nómina, se considerarán justificadas con la documentación que acredite, en cada caso, la modificación de éstas.
+Las modificaciones en las deducciones que no son consecuencia de variaciones en el íntegro se justificarán:
+— Si se trata de modificaciones de carácter general, con la norma que disponga la variación.
+— Si se trata de modificaciones de carácter personal, con el documento que acredite el acto o hecho que la determinó.
+
+## Ficha `sub_n_016` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas.
+<!-- hash:6ffecb1b12fe · fuente: BOE legislación consolidada BOE-A-1992-19493 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+5. Nóminas.
+Los formatos de la nómina se ajustarán, indistintamente, a las medidas UNE A4 (297 por 210 milímetros) o UNE A3 (297 por 420 milímetros) y se adecuarán, en lo posible, a los modelos que, a continuación, se indican:
+Cuerpo de la nómina (anexo IV): Modelo N1. Nómina de personal, para reclamar todas las retribuciones.
+Resúmenes de nómina (anexo V): Modelo RN. Hoja resumen de nómina.
+Modelo RRD. Resumen de retribuciones y de deducciones.
+Modelo RRX. Resumen de retribuciones y deducciones por conceptos.
+Modelo REN. Reintegros en nómina.
+Estados justificativos de la nómina (anexo VI): Modelo VR1. Variación mensual de retribuciones-Altas.
+Modelo VR2. Variación mensual de retribuciones-Bajas.
+Modelo VR3. Variación mensual de retribuciones-Modificaciones.
+Modelo VR4. Variación mensual de retribuciones-Resumen.
+Modelo VD1. Variación mensual de deducciones-Altas.
+Modelo VD2. Variación mensual de deducciones-Bajas.
+Modelo VD3. Variación mensual de deducciones-Modificaciones.
+Modelo VD4. Variación mensual de deducciones-Resumen.
+5.1 Cuerpo de la nómina: Se cumplimentará teniendo en cuenta las siguientes instrucciones:
+5.1.1 El orden en el que han de figurar en las distintas nóminas los perceptores, numerados correlativamente a partir de la unidad, será el alfabético de apellidos y nombre.
+5.1.2 Información de cabecera: Los campos existentes en la cabecera se cumplimentarán del siguiente modo:
+Ministerio/Organismo: Con el literal del Ministerio u Organismo.
+Habilitación: Con el literal de la Habilitación.
+Clase de nómina: Con uno de los literales siguientes, de acuerdo con el tipo de personal a que corresponda la nómina:
+Funcionarios.
+Funcionarios en el extranjero.
+Contratados laborales.
+Contratados laborales en el extranjero.
+Número de nómina: Con el número correspondiente.
+Mes-año-agrupación: Con los numerales del mes y año a que corresponde la nómina y, en su caso, con el literal que identifique la agrupación de perceptores incluidos en la nómina, permitiendo así la realización de nóminas independientes dentro de la misma clase de nómina.
+Habilitado: Con el nombre y apellidos del habilitado.
+Suplente: Se consignará, en su caso, el nombre y apellidos del habilitado suplente.
+Período de liquidación: Con la fecha del inicio y finalización del mes de devengo.
+Presupuesto: Con el numeral del año del presupuesto correspondiente.
+5.1.3 Datos personales: En esta columna existirán, obligatoriamente, las siguientes líneas:
+Apellidos y nombre.
+Número del documento nacional de identidad y número de Registro de personal.
+Según el tipo de personal se imprimirá, en caso de significación, la siguiente información:
+a) Funcionarios: Clase de funcionario, número de trienios por grupo, Cuerpo o Escala, grupo, nivel de complemento de destino, grado personal y puesto de trabajo que ocupa.
+b) Contratados laborales: Clase de contrato, número de trienios, convenio colectivo, categoría profesional, nivel retributivo y puesto de trabajo que ocupa.
+Asimismo, se imprimirá, en caso de significación, el número de afiliación a la Seguridad Social, el código de cuenta de cotización, el epígrafe de accidentes y el grupo de tarifa.
+5.1.4 Retribuciones: Las columnas comprendidas en este grupo, se cumplimentarán del siguiente modo:
+Código: Con la clave asignada a cada retribución.
+Concepto: Con el literal correspondiente a cada retribución.
+Aplicación presupuestaria: Con la que corresponda a la naturaleza de la retribución, mediante 17 dígitos con las separaciones oportunas entre Sección, Organismo, Servicio, programa y subprograma, concepto y subconcepto. Deberá ser única para cada perceptor y concepto retributivo durante la totalidad del período de liquidación.
+Las claves asignadas a las retribuciones son las siguientes:
+01: Sueldo.
+02: Antigüedad (trienios).
+03: Paga extraordinaria.
+04: Complemento de destino.
+05: Complemento específico.
+06: Complemento de productividad.
+07: Gratificación por servicios extraordinarios.
+08: Complemento personal transitorio.
+09: Indemnización por residencia.
+10: Compensación por calidad de vida y equiparación del poder adquisitivo.
+11: Complemento por Placas, Cruces o Medallas.
+12: Complemento de productividad. Componente ordinario.
+13: Complemento de productividad. Componente excepcional.
+20: Complemento específico. Componente general.
+21: Complemento específico. Componente singular.
+22: Complemento específico. Componente por formación permanente.
+23: Complemento específico. Componente por méritos docentes.
+24: Complemento específico. Componente particular.
+30: Plus convenio.
+60: Horas extraordinarias.
+80: Prestación familiar por hijos a cargo.
+82: Incapacidad laboral transitoria (Reglamento General de la Seguridad Social).
+Para las retribuciones no contempladas en la tabla anterior, se estará a lo que se indique en las disposiciones que las establezcan y, en su defecto, se utilizarán las claves no reservadas de la 14 a la 29, para retribuciones de personal funcionario. En cuanto a las retribuciones de personal laboral, se utilizarán las claves no reservadas, de la 31 a 59 sin perjuicio de la utilización, en caso de coincidencia, de las claves asignadas al personal funcionario.
+5.1.5 Deducciones formalizables: Son las deducciones cuyo ingreso se realiza en formalización en el Tesoro Público. Las columnas comprendidas en este grupo se cumplimentarán de la siguiente forma:
+Código: Con el código asignado a cada deducción.
+Concepto: Con el literal correspondiente a cada deducción.
+Base: En su caso, con la base a considerar.
+Porcentaje: En su caso, con el porcentaje a aplicar a la base.
+Importe: Con el importe de la deducción.
+5.1.6 Deducciones no formalizables: Se cumplimentarán de la forma indicada en el punto anterior.
+5.1.7 Los códigos asignados a las deducciones son los siguientes:
+01: IRPF.
+02: Derechos pasivos.
+03: MUFACE.
+04: ISFAS.
+05: MUNPAL.
+06: MUGEJU.
+09: Cuota obrera del RGSS.
+20: Anticipo reintegrable.
+21: Retención judicial.
+22: Reintegro de préstamo de MUFACE.
+Para las deducciones no contempladas en la tabla anterior, se utilizarán los códigos 23 a 98.
+5.1.8 En la primera línea de cada perceptor, se cumplimentarán las columnas de los importes íntegro, líquido y neto, de la siguiente forma:
+Importe íntegro: Con la cantidad resultante de sumar los importes de todas las retribuciones.
+Importe líquido: Con la cantidad resultante de restar al importe íntegro la suma de los importes de todas las deducciones formalizables.
+Importe neto: Con la cantidad resultante de restar al importe líquido la suma de los importes de todas las deducciones no formalizables.
+5.2 Resúmenes de nómina: La hoja resumen de nómina se cumplimentará en la forma que se deduce de su propia estructura. Los importes íntegro, líquido, y neto serán iguales a los correspondientes de totales de la nómina. Deberá ir firmada por el Habilitado y el Jefe del Centro o de la Dependencia correspondiente.
+En el resumen de retribuciones y deducciones figurarán las contenidas en la nómina, ordenadas las primeras por aplicaciones presupuestarias, de acuerdo con el orden marcado en los Presupuestos Generales del Estado.
+En el resumen de retribuciones y deducciones por conceptos, figurarán las contenidas
+
+## Ficha `sub_n_017` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas.
+<!-- hash:48d2554f435a · fuente: BOE legislación consolidada BOE-A-1992-19493 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+en la nómina, ordenadas las primeras por orden creciente de claves.
+En el listado de reintegros en nómina figurarán en el orden establecido en el cuerpo de la nómina los perceptores a los que se les hubiere practicado reintegros y se cumplimentará en la forma que se deduce de su propia estructura.
+5.3 Estados justificativos de la nómina: Se cumplimentarán estos estados en la forma que se deduce de su propia estructura, figurando sólo cantidades íntegras.
+En los modelos correspondientes a altas se relacionarán los perceptores que sean alta en nómina con las retribuciones y deducciones por conceptos que figuran en la nómina.
+En los modelos correspondientes a bajas se relacionarán los perceptores que sean baja en nómina con las retribuciones y deducciones por conceptos que figuraban en la nómina del mes anterior.
+En los modelos correspondientes a modificaciones se relacionarán los perceptores que hayan experimentado aumento o disminución en las retribuciones o deducciones acreditadas en la nómina con respecto a las que figuraban en la nómina del mes anterior.
+Los perceptores figurarán en el orden establecido para el cuerpo de la nómina. Serán numerados correlativamente a partir de la unidad. En los modelos correspondientes a modificaciones, el número de orden correlativo a partir de la unidad, sólo se asignará a los perceptores que hayan experimentado en sus retribuciones o deducciones las siguientes modificaciones:
+Modificaciones en retribuciones:
+a) Transitorias.
+b) Definitivas que no se deben a modificaciones transitorias producidas en el mes anterior.
+Modificaciones en deducciones: En todos los casos, salvo que la modificación sea debida únicamente a la mera modificación de las retribuciones.
+La columna de variación se cumplimentará únicamente en el caso de los modelos correspondientes a modificaciones y en ella se deberá consignar:
+MD-A: Cuando se trate de modificación definitiva-Aumento.
+MD-D: Cuando se trate de modificación definitiva-Disminución.
+MT-A: Cuando se trate de modificación transitoria-Aumento.
+MT-D: Cuando se trate de modificación transitoria-Disminución.
+Cuando se trate de modificaciones definitivas debidas a la baja del perceptor en la nómina del mes siguiente, se consignará en la columna de variación BD-D en caso de disminución y BD-A en caso de aumento.
+5.4 Los justificantes deberán acompañar a los estados justificativos y habrán de ir numerados con el número correlativo y la clave del estado de variaciones que les corresponda (ejemplo: 3/VR1 ó 235/VR3) y ordenados de acuerdo con esta numeración.
+5.5 Las nóminas ordinarias tendrán asignado 01 como número de nómina y comprenderán para cada perceptor, al menos, las remuneraciones fijas en su cuantía y periódicas en su vencimiento, incluyendo, asimismo, en el mes de devengo correspondiente las pagas extraordinarias de junio y diciembre.
+Existirá una única nómina ordinaria para cada mes de clase de nómina y, en su caso, agrupación de perceptores.
+Las restantes nóminas que se confeccionen durante el mes tendrán asignado un número de nómina a partir del 02 y todos los perceptores incluidos en las mismas, a efectos de los estados justificativos, serán considerados como altas en nómina.
+
+## Ficha `sub_n_018` — Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas.
+<!-- hash:6bcba0a0bc5e · fuente: BOE legislación consolidada BOE-A-1992-19493 · ingesta: 2026-12-12T19:40:39.330175 -->
+
+6.
+Las nóminas ordinarias de cada mes se cerrarán el día 5 de dicho mes.
+
+7.
+En la confección de las nóminas se redondearán las fracciones inferiores a la peseta, tanto en las retribuciones como en las deducciones, despreciando los decimales de cada partida inferior a cincuenta céntimos e incrementándose hasta una unidad de peseta los iguales o superiores a cincuenta céntimos.
+
+8.
+En el caso que los derechos económicos se deban liquidar por días efectivos, se considerará, a estos solos efectos, el importe diario equivalente a un treintavo del importe mensual del concepto retributivo correspondiente.

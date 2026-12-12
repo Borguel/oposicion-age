@@ -1,2789 +1,1103 @@
-# Procedimientos y formas de la actividad administrativa. Actividad de intervención, arbitral, de servicio público y de fomento. Formas de gestión de los servicios públicos. Ayudas y subvenciones públicas.
+# Procedimientos y formas de la actividad administrativa. La actividad de intervención, arbitral, de servicio público y de fomento. Formas de gestión de los servicios públicos. Ayudas y subvenciones públicas: régimen jurídico.
 
 - Oposición: **GACE** · bloque: `bloque_04` (Derecho administrativo general) · tema: `tema_06`
-- Publicado: sí · fichas: 23
+- Publicado: sí · fichas: 39
 
-## Ficha `sub_div_001` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:929ac86370d1 · fuente: - · ingesta: - -->
+## Ficha `sub_div_001` — La actividad administrativa de limitación (policía administrativa)
+<!-- hash:8b1a1793609c · fuente: Contenido original de la plataforma · ingesta: 2026-12-12T19:30:36.882754 -->
 
-Con el objeto de evitar la proliferación de centros encargados de la prestación de
+La actividad administrativa de limitación (policía administrativa)
 
-servicios administrativos en cada ente o unidad, y facilitar que los mismos se provean por
+Concepto
 
-órganos especializados en el ámbito del Ministerio o de forma centralizada para toda la
+La actividad de limitación comprende las medidas con las que la Administración condiciona o restringe el ejercicio de los derechos o de las actividades de los particulares en atención al interés general, sin sustituir su iniciativa. Es la forma clásica de intervención, conocida como policía administrativa.
 
-Administración, se prevé la posibilidad de que la organización y gestión de los servicios
+Técnicas
 
-comunes de los Ministerios y entidades dependientes pueda ser coordinada por el Ministerio
+Las técnicas más habituales son: las órdenes y prohibiciones (mandatos de hacer o no hacer); las autorizaciones y licencias (actos por los que la Administración permite el ejercicio de una actividad, previa comprobación del cumplimiento de los requisitos legales); las comunicaciones previas y declaraciones responsables, que permiten iniciar la actividad desde su presentación sin perjuicio de las facultades de comprobación, control e inspección; la inspección y el control posterior; y la potestad sancionadora cuando se incumplen las limitaciones.
 
-de Hacienda y Administraciones Públicas u otro organismo público; o bien por la
+Principios y garantías
 
-Subsecretaría de cada departamento.
+La intervención debe ser proporcionada, necesaria y no discriminatoria y estar prevista en una norma con rango de ley cuando limita derechos. El artículo 4 de la Ley 40/2015 dispone que las Administraciones que establezcan medidas que limiten el ejercicio de derechos individuales o colectivos deben aplicar el principio de intervención mínima y elegir la medida menos restrictiva. Los artículos 69 de la Ley 39/2015 (declaración responsable y comunicación) y 84 de la Ley 7/1985 de Bases del Régimen Local recogen estas técnicas.
 
-IV
+## Ficha `sub_div_002` — La actividad arbitral de la Administración
+<!-- hash:f822d36b0999 · fuente: Contenido original de la plataforma · ingesta: 2026-12-12T19:30:36.882754 -->
 
-Sobre la base de la regulación de la Administración Periférica contenida en la
+La actividad arbitral de la Administración
 
-Ley 6/1997, la Ley regula los órganos de la Administración General del Estado de carácter
+Concepto
 
-territorial, los Delegados y Subdelegados del Gobierno. Como principales novedades
+La actividad arbitral es aquella en la que la Administración, o un órgano suyo, actúa como tercero que resuelve un conflicto entre particulares con fuerza vinculante, no como parte de una relación jurídico-administrativa propia. Por tanto, no se trata de actividad de la Administración en defensa de sus intereses, sino de un cauce alternativo de solución de controversias.
 
-respecto a la regulación hasta ahora vigente, destacan las siguientes cuestiones.
+Manifestaciones
 
-En cuanto a los Delegados del Gobierno, se refuerza su papel político e institucional, se
+El ejemplo más conocido es el sistema arbitral de consumo, que permite resolver con carácter vinculante y ejecutivo las reclamaciones de los consumidores y usuarios mediante órganos arbitrales (Juntas Arbitrales de Consumo) cuando las partes se someten voluntariamente a él (Real Decreto 231/2008). Existen también organismos con funciones de arbitraje o de resolución de controversias en sectores regulados, y el arbitraje en general se rige por la Ley 60/2003, de Arbitraje.
 
-les define como órganos directivos, y se dispone que su nombramiento atenderá a criterios
+Características
 
-de competencia profesional y experiencia, siendo de aplicación al desempeño de sus
+El sometimiento al arbitraje es voluntario; el laudo arbitral produce efectos equivalentes a una resolución definitiva entre las partes y es título ejecutivo; los árbitros deben respetar los principios de igualdad, audiencia y contradicción.
 
-funciones lo establecido en el Título II de la Ley 19/2013, de 9 de diciembre, de
+## Ficha `sub_div_003` — La actividad de servicio público y las formas de gestión
+<!-- hash:78ca71a119f3 · fuente: Contenido original de la plataforma · ingesta: 2026-12-12T19:30:36.882754 -->
 
-transparencia, acceso a la información pública y buen gobierno.
+La actividad de servicio público y las formas de gestión
 
-Se mejora la regulación de su suplencia, vacante o enfermedad, correspondiendo al
+Concepto
 
-Subdelegado del Gobierno que el Delegado designe. En caso de no haber realizado
+La actividad de servicio público consiste en la prestación directa o indirecta de prestaciones a los ciudadanos para satisfacer necesidades de interés general que la ley atribuye a la titularidad de la Administración. La Administración no se limita a controlar a los particulares: presta o asegura la prestación de bienes y servicios.
 
-formalmente la designación, y cuando se trate de una Comunidad uniprovincial que carezca
+Principios del servicio público
 
-de Subdelegado, la suplencia recaerá sobre el Secretario General.
+Tradicionalmente se reconocen como principios: continuidad (el servicio debe prestarse sin interrupciones), regularidad, igualdad (acceso en condiciones iguales para todos los usuarios) y adaptación a las circunstancias.
 
-Las competencias de los Delegados del Gobierno, que hasta ahora eran recogidas en
+Formas de gestión
 
-diversos preceptos, pasan a estar reguladas en un único artículo, sistematizándolas en cinco
+La gestión puede ser directa, cuando la Administración presta el servicio con sus propios medios (por sí misma, mediante organismos públicos o entidades públicas empresariales, o mediante sociedades mercantiles de capital íntegramente público), o indirecta, cuando encarga la prestación a un tercero, en particular mediante contrato de concesión de servicios, que se regula en la Ley 9/2017, de Contratos del Sector Público (contrato en el que un operador asume el riesgo operacional de la explotación del servicio). En el ámbito local, los artículos 85 y siguientes de la Ley 7/1985 distinguen la gestión directa e indirecta de los servicios públicos locales.
 
-categorías: competencias de dirección y coordinación; de información de la acción del
+Servicios esenciales y reserva
 
-Gobierno y a los ciudadanos; de coordinación y colaboración con otras Administraciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+El artículo 128 de la Constitución permite reservar al sector público, mediante ley, recursos o servicios esenciales, especialmente en caso de monopolio.
 
-§ 45  Ley de Régimen Jurídico del Sector Público
+## Ficha `sub_div_004` — La actividad administrativa de fomento
+<!-- hash:9e417fec5df0 · fuente: Contenido original de la plataforma · ingesta: 2026-12-12T19:30:36.882754 -->
 
-– 2054 –
+La actividad administrativa de fomento
 
-Públicas; competencias relativas al control de legalidad; y competencias relacionadas con el
+Concepto
 
-desarrollo de las políticas públicas.
+La actividad de fomento es la actividad administrativa orientada a estimular o promover actuaciones de los particulares que se consideran de utilidad pública o interés social, sin imponerlas ni prestarlas directamente: la Administración incentiva, no obliga.
 
-Se recoge expresamente en la Ley la competencia atribuida a los Delegados del
+Técnicas
 
-Gobierno en la Ley 33/2003, de 3 de noviembre, de Patrimonio de las Administraciones
+Las técnicas de fomento pueden ser: honoríficas (distinciones, condecoraciones, premios); jurídicas (concesión de beneficios o preferencias legales); y económicas, entre ellas las subvenciones, los beneficios fiscales, los préstamos en condiciones favorables y las garantías.
 
-Públicas, referente a la coordinación de los usos de los edificios de la Administración
+Subvenciones
 
-General del Estado en su ámbito de actuación, de acuerdo con las directrices establecidas
+La Ley 38/2003, de 17 de noviembre, General de Subvenciones, regula la disposición dineraria realizada por una Administración pública a favor de personas públicas o privadas, sin contraprestación directa de los beneficiarios, sujeta al cumplimiento de un objetivo, la ejecución de un proyecto, la realización de una actividad, la adopción de un comportamiento singular o la concurrencia de una situación, que debe cumplir con una finalidad de utilidad pública o interés social. Sus principios de gestión son la publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación; la eficacia en el cumplimiento de los objetivos y la eficiencia en la asignación de recursos. En el texto oficial de la ley, incluido en este tema, se detallan los procedimientos de concesión (concurrencia competitiva y concesión directa), la justificación, el reintegro y el régimen de infracciones y sanciones.
 
-por el Ministerio de Hacienda y Administraciones Públicas y la Dirección General de
+## Ficha `sub_div_005` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:d6c0a3f7b8ab · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
-Patrimonio del Estado.
+Artículo 1. Objeto.
+Esta ley tiene por objeto la regulación del régimen jurídico general de las subvenciones otorgadas por las Administraciones públicas.
 
-Respecto de los Subdelegados del Gobierno, se concretan los requisitos de titulación
+Artículo 2. Concepto de subvención.
+1. Se entiende por subvención, a los efectos de esta ley, toda disposición dineraria realizada por cualesquiera de los sujetos contemplados en el artículo 3 de esta ley, a favor de personas públicas o privadas, y que cumpla los siguientes requisitos:
+a) Que la entrega se realice sin contraprestación directa de los beneficiarios.
+b) Que la entrega esté sujeta al cumplimiento de un determinado objetivo, la ejecución de un proyecto, la realización de una actividad, la adopción de un comportamiento singular, ya realizados o por desarrollar, o la concurrencia de una situación, debiendo el beneficiario cumplir las obligaciones materiales y formales que se hubieran establecido.
+c) Que el proyecto, la acción, conducta o situación financiada tenga por objeto el fomento de una actividad de utilidad pública o interés social o de promoción de una finalidad pública.
+2. No están comprendidas en el ámbito de aplicación de esta ley las aportaciones dinerarias entre diferentes Administraciones públicas, para financiar globalmente la actividad de la Administración a la que vayan destinadas, y las que se realicen entre los distintos agentes de una Administración cuyos presupuestos se integren en los Presupuestos Generales de la Administración a la que pertenezcan, tanto si se destinan a financiar globalmente su actividad como a la realización de actuaciones concretas a desarrollar en el marco de las funciones que tenga atribuidas, siempre que no resulten de una convocatoria pública.
+3. Tampoco estarán comprendidas en el ámbito de aplicación de esta ley las aportaciones dinerarias que en concepto de cuotas, tanto ordinarias como extraordinarias, realicen las entidades que integran la Administración local a favor de las asociaciones a que se refiere la disposición adicional quinta de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local.
+4. No tienen carácter de subvenciones los siguientes supuestos:
+a) Las prestaciones contributivas y no contributivas del Sistema de la Seguridad Social.
+b) Las pensiones asistenciales por ancianidad a favor de los españoles no residentes en España, en los términos establecidos en su normativa reguladora.
+c) También quedarán excluidas, en la medida en que resulten asimilables al régimen de prestaciones no contributivas del Sistema de Seguridad Social, las prestaciones asistenciales y los subsidios económicos a favor de españoles no residentes en España, así como las prestaciones a favor de los afectados por el virus de inmunodeficiencia humana y de los minusválidos.
+d) Las prestaciones a favor de los afectados por el síndrome tóxico y las ayudas sociales a las personas con hemofilia u otras coagulopatías congénitas que hayan desarrollado la hepatitis C reguladas en la Ley 14/2002, de 5 de junio.
+e) Las prestaciones derivadas del sistema de clases pasivas del Estado, pensiones de guerra y otras pensiones y prestaciones por razón de actos de terrorismo.
+f) Las prestaciones reconocidas por el Fondo de Garantía Salarial.
+g) Los beneficios fiscales y beneficios en la cotización a la Seguridad Social.
+h) El crédito oficial, salvo en los supuestos en que la Administración pública subvencione al prestatario la totalidad o parte de los intereses u otras contraprestaciones de la operación de crédito.
+i) Las ayudas económicas a las víctimas de violencia de género concedidas según lo establecido en el artículo 27 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, a las víctimas de violencias sexuales concedidas según lo establecido en el artículo 41 de la Ley Orgánica de garantía integral de la libertad sexual y en la Ley 35/1995, de 11 de diciembre, de ayudas y asistencia a las víctimas de delitos violentos y contra la libertad sexual.
+j) Las ayudas económicas de emergencia o urgencia social gestionadas por las administraciones competentes a través de los servicios sociales, destinadas a cubrir necesidades básicas de la ciudadanía.
+Se añade la letra j) al apartado 4 por la disposición final 7 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#df-7 Se modifica el apartado 4.i) por la disposición final 8 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-8 Se añade la letra i) al apartado 4, con efectos de 7 de octubre de 2022, por la disposición final 8 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-8 Se modifica el apartado 2, con efectos de 1 de enero de 2007, por la disposición final 8 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865.
 
-para ser nombrado Subdelegado del Gobierno, de tal manera que ahora se indica el
+## Ficha `sub_div_006` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:ec2a227bb342 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 3. Ámbito de aplicación subjetivo.
+Las subvenciones otorgadas por las Administraciones públicas se ajustarán a las prescripciones de esta ley.
+1. Se entiende por Administraciones públicas a los efectos de esta ley:
+a) La Administración General del Estado.
+b) Las entidades que integran la Administración local.
+c) La Administración de las comunidades autónomas.
+2. Deberán asimismo ajustarse a esta ley las subvenciones otorgadas por los organismos y demás entidades de derecho público con personalidad jurídica propia vinculadas o dependientes de cualquiera de las Administraciones públicas en la medida en que las subvenciones que otorguen sean consecuencia del ejercicio de potestades administrativas.
+Serán de aplicación los principios de gestión contenidos en esta ley y los de información a que se hace referencia en el artículo 20 al resto de las entregas dinerarias sin contraprestación, que realicen los entes del párrafo anterior que se rijan por derecho privado. En todo caso, las aportaciones gratuitas habrán de tener relación directa con el objeto de la actividad contenido en la norma de creación o en sus estatutos.
+3. Los preceptos de esta ley serán de aplicación a la actividad subvencional de las Administraciones de las comunidades autónomas, así como a los organismos públicos y las restantes entidades de derecho público con personalidad jurídica propia vinculadas o dependientes de las mismas, de acuerdo con lo establecido en la disposición final primera.
+4. Será igualmente aplicable esta ley a las siguientes subvenciones:
+a) Las establecidas en materias cuya regulación plena o básica corresponda al Estado y cuya gestión sea competencia total o parcial de otras Administraciones públicas.
+b) Aquellas en cuya tramitación intervengan órganos de la Administración General del Estado o de las entidades de derecho público vinculadas o dependientes de aquélla, conjuntamente con otras Administraciones, en cuanto a las fases del procedimiento que corresponda gestionar a dichos órganos.
+Se declara la constitucionalidad del apartado 4.a), siempre que se interprete en los términos establecidos en el fundamento jurídico 9 A), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206 y en los términos del fundamento jurídico 4.a), por Sentencia del TC 135/2013, de 6 de junio. Ref. BOE-A-2013-7211
+
+Artículo 4. Exclusiones del ámbito de aplicación de la ley.
+Quedan excluidos del ámbito de aplicación de esta ley:
+a) Los premios que se otorguen sin la previa solicitud del beneficiario.
+b) Las subvenciones previstas en la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General.
+c) Las subvenciones reguladas en la Ley Orgánica 3/1987, de 2 de julio, de Financiación de los Partidos Políticos.
+d) Las subvenciones a los grupos parlamentarios de las Cámaras de las Cortes Generales, en los términos previstos en los Reglamentos del Congreso de los Diputados y del Senado, así como las subvenciones a los grupos parlamentarios de las Asambleas autonómicas y a los grupos políticos de las corporaciones locales, según establezca su propia normativa.
+
+Artículo 5. Régimen jurídico de las subvenciones.
+1. Las subvenciones se regirán, en los términos establecidos en el artículo 3, por esta ley y sus disposiciones de desarrollo, las restantes normas de derecho administrativo, y, en su defecto, se aplicarán las normas de derecho privado.
+2. Las subvenciones que se otorguen por consorcios, mancomunidades u otras personificaciones públicas creadas por varias Administraciones públicas u organismos o entes dependientes de ellas y las subvenciones que deriven de convenios formalizados entre éstas se regularán de acuerdo con lo establecido en el instrumento jurídico de creación o en el propio convenio que, en todo caso, deberán ajustarse a las disposiciones contenidas en esta ley.
+
+Artículo 6. Régimen jurídico de las subvenciones financiadas con cargo a fondos de la Unión Europea.
+1. Las subvenciones financiadas con cargo a fondos de la Unión Europea se regirán por las normas comunitarias aplicables en cada caso y por las normas nacionales de desarrollo o transposición de aquéllas.
+2. Los procedimientos de concesión y de control de las subvenciones regulados en esta ley tendrán carácter supletorio respecto de las normas de aplicación directa a las subvenciones financiadas con cargo a fondos de la Unión Europea.
+
+## Ficha `sub_div_007` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:a7531aa78b3e · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
-subgrupo funcionarial al que debe pertenecer. En cuanto a las competencias de los
+Artículo 7. Responsabilidad financiera derivada de la gestión de fondos procedentes de la Unión Europea.
+1. Las Administraciones públicas o sus órganos o entidades gestoras que, de acuerdo con sus respectivas competencias, realicen actuaciones de gestión y control de las ayudas financiadas por cuenta de Fondos procedentes de la Unión Europea, asumirán las responsabilidades que se deriven de dichas actuaciones, incluidas las que sobrevengan por decisiones de los órganos de la Unión Europea, y especialmente en lo relativo al proceso de liquidación de cuentas y a la aplicación de la disciplina presupuestaria por parte de la Comisión Europea, de acuerdo con los siguientes regímenes:
+a) (Anulado)
+b) En los casos distintos de los previstos en la letra a) anterior, la determinación de la responsabilidad se realizará con arreglo a los trámites establecidos en el Título II de esta Ley.
+Los órganos de la Administración General del Estado y las entidades dependientes o vinculadas a la misma que sean competentes para la coordinación de cada uno de los fondos o instrumentos europeos, o en su defecto, para proponer o coordinar los pagos de las ayudas de cada fondo o instrumento, previa audiencia de las entidades afectadas mencionadas en el apartado anterior, resolverán acerca de la determinación de las referidas responsabilidades financieras. De dichas resoluciones se dará traslado al órgano o entidad competente para la gestión del fondo en cada caso para hacerlas efectivas.
+En defecto de pago voluntario, las compensaciones o retenciones que deban realizarse como consecuencia de las actuaciones señaladas en el apartado anterior se llevarán a cabo mediante la deducción de sus importes en los futuros libramientos que se realicen por cuenta de los citados fondos e instrumentos financieros de la Unión Europea, de acuerdo con la respectiva naturaleza de cada uno de ellos y, en su defecto, con las cantidades que deba satisfacer el Estado a la Administración o entidad responsable por cualquier concepto, presupuestario o no presupuestario, siempre que no se trate de recursos del sistema de financiación, de acuerdo con lo previsto en la normativa aplicable.
+2. La derivación de responsabilidad a sujetos distintos de los previstos en el apartado anterior se hará conforme a lo establecido en la letra b) del apartado anterior.
+Se declara la insconstitucionalidad y nulidad del apartado 1.a), en la redacción dada por la disposición final 2 del Real Decreto-ley 7/2013, de 28 de junio, por Sentencia del TC 70/2016, de 14 de abril de 2016. Ref. BOE-A-2016-4854. Se declara la constitucionalidad del apartado 2, según lo indicado en el fundamento jurídico 9 D), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206. Se modifica por la disposición final 2 del Real Decreto-ley 7/2013, de 28 de junio. Ref. BOE-A-2013-7062.
 
-Subdelegados del Gobierno, y como novedad más relevante, se le atribuye la de coordinar la
+Artículo 8. Principios generales.
+1. Los órganos de las Administraciones públicas o cualesquiera entes que propongan el establecimiento de subvenciones, con carácter previo, deberán concretar en un plan estratégico de subvenciones los objetivos y efectos que se pretenden con su aplicación, el plazo necesario para su consecución, los costes previsibles y sus fuentes de financiación, supeditándose en todo caso al cumplimiento de los objetivos de estabilidad presupuestaria.
+Las bases reguladoras de cada subvención harán referencia al Plan estratégico de subvenciones en el que se integran, señalando de qué modo contribuyen al logro de sus objetivos; en otro caso, deberá motivarse por qué es necesario establecer la nueva subvención, incluso aun no habiendo sido prevista en el Plan, y la forma en que afecta a su cumplimiento.
+2. Cuando los objetivos que se pretenden conseguir afecten al mercado, su orientación debe dirigirse a corregir fallos claramente identificados y sus efectos deben ser mínimamente distorsionadores.
+3. La gestión de las subvenciones a que se refiere esta ley se realizará de acuerdo con los siguientes principios:
+a) Publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación.
+b) Eficacia en el cumplimiento de los objetivos fijados por la Administración otorgante.
+c) Eficiencia en la asignación y utilización de los recursos públicos.
+Se modifica el apartado 1 por la disposición final 13.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-13
 
-utilización de los medios materiales y, en particular, de los edificios administrativos en el
+Artículo 9. Requisitos para el otorgamiento de las subvenciones.
+1. En aquellos casos en los que, de acuerdo con los artículos 87 a 89 del Tratado Constitutivo de la Unión Europea, deban comunicarse los proyectos para el establecimiento, la concesión o la modificación de una subvención, las Administraciones públicas o cualesquiera entes deberán comunicar a la Comisión de la Unión Europea los oportunos proyectos de acuerdo con el artículo 10 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, y en los términos que se establezcan reglamentariamente, al objeto que se declare la compatibilidad de las mismas. En estos casos, no se podrá hacer efectiva una subvención en tanto no sea considerada compatible con el mercado común.
+2. Con carácter previo al otorgamiento de las subvenciones, deberán aprobarse las normas que establezcan las bases reguladoras de concesión en los términos establecidos en esta ley.
+3. Las bases reguladoras de cada tipo de subvención se publicarán en el "Boletín Oficial del Estado" o en el diario oficial correspondiente.
+4. Adicionalmente, el otorgamiento de una subvención debe cumplir los siguientes requisitos:
+a) La competencia del órgano administrativo concedente.
+b) La existencia de crédito adecuado y suficiente para atender las obligaciones de contenido económico que se derivan de la concesión de la subvención.
+c) La tramitación del procedimiento de concesión de acuerdo con las normas que resulten de aplicación.
+d) La fiscalización previa de los actos administrativos de contenido económico, en los términos previstos en las leyes.
+e) La aprobación del gasto por el órgano competente para ello.
 
-ámbito de su provincia.
+## Ficha `sub_div_008` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:113d8b29e85f · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
-Se recoge legalmente la existencia de un órgano que se ha revelado como fundamental
+Artículo 10. Órganos competentes para la concesión de subvenciones.
+1. Los Ministros y los Secretarios de Estado en la Administración General del Estado y los presidentes o directores de los organismos y las entidades públicas vinculados o dependientes de la Administración General del Estado, cualquiera que sea el régimen jurídico a que hayan de sujetar su actuación, son los órganos competentes para conceder subvenciones, en sus respectivos ámbitos, previa consignación presupuestaria para este fin.
+2. No obstante lo dispuesto en el apartado anterior, la concesión de subvenciones de cuantía superior a 12 millones de euros requerirá la previa autorización del Consejo de Ministros o, en el caso de que así lo establezca la normativa reguladora de la subvención, de la Comisión Delegada del Gobierno para Asuntos Económicos.
+En el caso de subvenciones concedidas en régimen de concurrencia competitiva, la autorización a que se refiere el párrafo anterior deberá obtenerse antes de la aprobación de la convocatoria cuya cuantía supere el citado límite.
+En el caso de convocatorias que, en aplicación de lo dispuesto en el artículo 23.2 b) de esta Ley y 58.2 de su Reglamento, fijen, además de la cuantía total máxima, una cuantía adicional, el importe indicado en el primer párrafo de este apartado debe entenderse por referencia al global que resulte de la cuantía máxima y la cuantía adicional prevista. Este importe global se reflejará en la propuesta de acuerdo que se someta a autorización, de forma que, una vez adoptado el acuerdo, la autorización se entenderá efectuada hasta ese importe. De no reflejarse en la propuesta de acuerdo la cuantía adicional será necesario recabar nueva autorización del Consejo de Ministros.
+La referida autorización no implicará la aprobación del gasto, que, en todo caso, corresponderá al órgano competente.
+3. Las facultades para conceder subvenciones, a que se refiere este artículo, podrán ser objeto de desconcentración mediante real decreto acordado en Consejo de Ministros.
+4. La competencia para conceder subvenciones en las corporaciones locales corresponde a los órganos que tengan atribuidas tales funciones en la legislación de régimen local.
+Se modifica el apartado 2 por la disposición final 16.1 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-17 Se modifica por la disposición final 7.1 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dfseptima.
 
-en la gestión de las Delegaciones y Subdelegaciones, la Secretaría General, encargada de
+Artículo 11. Beneficiarios.
+1. Tendrá la consideración de beneficiario de subvenciones la persona que haya de realizar la actividad que fundamentó su otorgamiento o que se encuentre en la situación que legitima su concesión.
+2. Cuando el beneficiario sea una persona jurídica, y siempre que así se prevea en las bases reguladoras, los miembros asociados del beneficiario que se comprometan a efectuar la totalidad o parte de las actividades que fundamentan la concesión de la subvención en nombre y por cuenta del primero tendrán igualmente la consideración de beneficiarios.
+3. Cuando se prevea expresamente en las bases reguladoras, podrán acceder a la condición de beneficiario las agrupaciones de personas físicas o jurídicas, públicas o privadas, las comunidades de bienes o cualquier otro tipo de unidad económica o patrimonio separado que, aun careciendo de personalidad jurídica, puedan llevar a cabo los proyectos, actividades o comportamientos o se encuentren en la situación que motiva la concesión de la subvención.
+Cuando se trate de agrupaciones de personas físicas o jurídicas, públicas o privadas sin personalidad, deberán hacerse constar expresamente, tanto en la solicitud como en la resolución de concesión, los compromisos de ejecución asumidos por cada miembro de la agrupación, así como el importe de subvención a aplicar por cada uno de ellos, que tendrán igualmente la consideración de beneficiarios. En cualquier caso, deberá nombrarse un representante o apoderado único de la agrupación, con poderes bastantes para cumplir las obligaciones que, como beneficiario, corresponden a la agrupación. No podrá disolverse la agrupación hasta que haya transcurrido el plazo de prescripción previsto en los artículos 39 y 65 de esta ley.
 
-la llevanza de los servicios comunes y de la que dependerán las áreas funcionales. También
+Artículo 12. Entidades colaboradoras.
+1. Será entidad colaboradora aquella que, actuando en nombre y por cuenta del órgano concedente a todos los efectos relacionados con la subvención, entregue y distribuya los fondos públicos a los beneficiarios cuando así se establezca en las bases reguladoras, o colabore en la gestión de la subvención sin que se produzca la previa entrega y distribución de los fondos recibidos. Estos fondos, en ningún caso, se considerarán integrantes de su patrimonio.
+Igualmente tendrán esta condición los que habiendo sido denominados beneficiarios conforme a la normativa comunitaria tengan encomendadas, exclusivamente, las funciones enumeradas en el párrafo anterior.
+2. Podrán ser consideradas entidades colaboradoras los organismos y demás entes públicos, las sociedades mercantiles participadas íntegra o mayoritariamente por las Administraciones públicas, organismos o entes de derecho público y las asociaciones a que se refiere la disposición adicional quinta de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, así como las demás personas jurídicas públicas o privadas que reúnan las condiciones de solvencia y eficacia que se establezcan.
+3. Las comunidades autónomas y las corporaciones locales podrán actuar como entidades colaboradoras de las subvenciones concedidas por la Administración General del Estado, sus organismos públicos y demás entes que tengan que ajustar su actividad al derecho público. De igual forma, y en los mismos términos, la Administración General del Estado y sus organismos públicos podrán actuar como entidades colaboradoras respecto de las subvenciones concedidas por las comunidades autónomas y corporaciones locales.
+Se declara la constitucionalidad del apartado 1, según lo indicado en el fundamento jurídico 9 F) a), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206.
 
-se establece a nivel legal que la asistencia jurídica y el control financiero de las
+## Ficha `sub_div_009` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:c99d0c0e7765 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
-Delegaciones y Subdelegaciones del Gobierno serán ejercidos por la Abogacía del Estado y
+Artículo 13. Requisitos para obtener la condición de beneficiario o entidad colaboradora.
 
-por la Intervención General de la Administración del Estado, respectivamente, cuestión
+1. Podrán obtener la condición de beneficiario o entidad colaboradora las personas o entidades que se encuentren en la situación que fundamenta la concesión de la subvención o en las que concurran las circunstancias previstas en las bases reguladoras y en la convocatoria.
 
-anteriormente regulada por normativa reglamentaria.
+2. No podrán obtener la condición de beneficiario o entidad colaboradora de las subvenciones reguladas en esta ley las personas o entidades en quienes concurra alguna de las circunstancias siguientes, salvo que por la naturaleza de la subvención se exceptúe por su normativa reguladora:
 
-La Ley también prevé expresamente la existencia de la Comisión Interministerial de
+a) Haber sido condenadas mediante sentencia firme a la pena de pérdida de la posibilidad de obtener subvenciones o ayudas públicas o por delitos de prevaricación, cohecho, malversación de caudales públicos, tráfico de influencias, fraudes y exacciones ilegales o delitos urbanísticos.
+
+b) Haber solicitado la declaración de concurso voluntario, haber sido declarados insolventes en cualquier procedimiento, hallarse declarados en concurso, salvo que en éste haya adquirido la eficacia un convenio, estar sujetos a intervención judicial o haber sido inhabilitados conforme a la Ley 22/2003, de 9 de julio, Concursal, sin que haya concluido el período de inhabilitación fijado en la sentencia de calificación del concurso.
+
+c) Haber dado lugar, por causa de la que hubiesen sido declarados culpables, a la resolución firme de cualquier contrato celebrado con la Administración.
+
+d) Estar incursa la persona física, los administradores de las sociedades mercantiles o aquellos que ostenten la representación legal de otras personas jurídicas, en alguno de los supuestos de la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado, de la Ley 53/1984, de 26 de diciembre, de incompatibilidades del Personal al Servicio de las Administraciones Públicas, o tratarse de cualquiera de los cargos electivos regulados en la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General, en los términos establecidos en la misma o en la normativa autonómica que regule estas materias.
+
+e) No hallarse al corriente en el cumplimiento de las obligaciones tributarias o frente a la Seguridad Social impuestas por las disposiciones vigentes, en la forma que se determine reglamentariamente.
+
+f) Tener la residencia fiscal en un país o territorio calificado reglamentariamente como paraíso fiscal.
+
+g) No hallarse al corriente de pago de obligaciones por reintegro de subvenciones en los términos que reglamentariamente se determinen.
+
+h) Haber sido sancionado mediante resolución firme con la pérdida de la posibilidad de obtener subvenciones conforme a ésta u otras leyes que así lo establezcan.
+
+i) No podrán acceder a la condición de beneficiarios las agrupaciones previstas en el artículo 11.3, párrafo segundo cuando concurra alguna de las prohibiciones anteriores en cualquiera de sus miembros.
+
+j) Las prohibiciones de obtener subvenciones afectarán también a aquellas empresas de las que, por razón de las personas que las rigen o de otras circunstancias, pueda presumirse que son continuación o que derivan, por transformación, fusión o sucesión, de otras empresas en las que hubiesen concurrido aquéllas.
+
+3. En ningún caso podrán obtener la condición de beneficiario o entidad colaboradora de las subvenciones reguladas en esta ley las asociaciones incursas en las causas de prohibición previstas en los apartados 5 y 6 del artículo 4 de la Ley Orgánica 1/2002, de 22 de marzo, reguladora del Derecho de Asociación.
+
+Tampoco podrán obtener la condición de beneficiario o entidad colaboradora las asociaciones respecto de las que se hubiera suspendido el procedimiento administrativo de inscripción por encontrarse indicios racionales de ilicitud penal, en aplicación de lo dispuesto en el artículo 30.4 de la Ley Orgánica 1/2002, en tanto no recaiga resolución judicial firme en cuya virtud pueda practicarse la inscripción en el correspondiente registro.
+
+3 bis. Para subvenciones de importe superior a 30.000 euros, las personas físicas y jurídicas, distintas de las entidades de derecho público, con ánimo de lucro sujetas a la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha contra la morosidad en las operaciones comerciales, deberán acreditar cumplir, en los términos dispuestos en este apartado, los plazos de pago que se establecen en la citada Ley para obtener la condición de beneficiario o entidad colaboradora. Cualquier financiación que permita el cobro anticipado de la empresa proveedora se considerará válida a efectos del cumplimiento de este apartado, siempre y cuando su coste corra a cargo del cliente y se haga sin posibilidad de recurso al proveedor en caso de impago.
+
+Salvo que las bases reguladoras prevean otro plazo o momento de acreditación, ésta se efectuará en el plazo de 10 días hábiles desde la notificación de la propuesta de resolución provisional a los interesados para los que se propone la concesión de la subvención.
+
+En el caso de que se prescinda del trámite de audiencia por no figurar en el procedimiento ni ser tenidos en cuenta otros hechos ni otras alegaciones y pruebas que las aducidas por los interesados, la acreditación se efectuará en el plazo de 10 días desde la notificación del requerimiento dirigido al efecto por el órgano instructor previo a la propuesta de resolución definitiva.
+
+No obstante, si la certificación de auditor o el informe de procedimientos acordados no pudiere obtenerse antes de la terminación del plazo establecido para su presentación, se aportará justificante de haber solicitado dicho medio de acreditación y una vez obtenido se presentará inmediatamente y, en todo caso, antes de la resolución de concesión.
+
+La acreditación del nivel de cumplimiento establecido se realizará por los siguientes medios de prueba:
+
+a) Las personas físicas y jurídicas que, de acuerdo con la normativa contable pueden presentar cuenta de pérdidas y ganancias abreviada, mediante certificación suscrita por la persona física o, en el caso de personas jurídicas, por el órgano de administración o equivalente, con poder de representación suficiente, en la que afirmen alcanzar el nivel de cumplimiento de los plazos de pago previstos en la citada Ley 3/2004, de 29 de diciembre. Podrán también acreditar dicha circunstancia por alguno de los medios de prueba previstos en la letra b) siguiente y con sujeción a su regulación
+
+b) Las personas jurídicas que, de acuerdo con la normativa contable no pueden presentar cuenta de pérdidas y ganancias abreviada, mediante:
+
+## Ficha `sub_div_010` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:880eb1e4c7ec · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+1.º Certificación emitida por auditor inscrito en el Registro Oficial de Auditores de Cuentas que contenga una trascripción desglosada de la información en materia de pagos descrita en la memoria de las últimas cuentas anuales auditadas, cuando de ellas se desprenda que se alcanza el nivel de cumplimiento de los plazos de pago establecidos en la Ley 3/2004, de 29 de diciembre, determinado en este apartado, en base a la información requerida por la disposición adicional tercera de la Ley 15/2010, de 5 de julio, de modificación de la Ley 3/2004, de 29 de diciembre.
+
+Esta certificación será válida hasta que resulten auditadas las cuentas anuales del ejercicio siguiente.
+
+2.º En el caso de que no sea posible emitir el certificado al que se refiere el número anterior, «Informe de Procedimientos Acordados», elaborado por un auditor inscrito en el Registro Oficial de Auditores de Cuentas, que, en base a la revisión de una muestra representativa de las facturas pendientes de pago a proveedores de la sociedad a una fecha de referencia, concluya sin la detección de excepciones al cumplimiento de los plazos de pago de la Ley 3/2004, de 29 de diciembre, o en el caso de que se detectasen, éstas no impidan alcanzar el nivel de cumplimiento requerido en el último párrafo de este apartado.
+
+A los efectos de esta Ley, se entenderá cumplido el requisito exigido en este apartado cuando el nivel de cumplimiento de los plazos de pago previstos en la Ley 3/2004, de 29 de diciembre, sea igual o superior al porcentaje previsto en la disposición final sexta, letra d), apartado segundo, de la Ley 18/2022, de 28 de septiembre, de creación y crecimiento de empresas.
+
+4. Las prohibiciones contenidas en los párrafos b), d), e), f), g), h), i) y j) del apartado 2 y en los apartados 3 y 3 bis de este artículo se apreciarán de forma automática y subsistirán mientras concurran las circunstancias que, en cada caso, las determinen.
+
+5. Las prohibiciones contenidas en los párrafos a) y h) del apartado 2 de este artículo se apreciarán de forma automática. El alcance de la prohibición será el que determine la sentencia o resolución firme. En su defecto, el alcance se fijará de acuerdo con el procedimiento determinado reglamentariamente, sin que pueda exceder de cinco años en caso de que la prohibición no derive de sentencia firme.
+
+6. La apreciación y alcance de la prohibición contenida en el párrafo c) del apartado 2 de este artículo se determinará de acuerdo con lo establecido en el artículo 21, en relación con el artículo 20.c) del texto refundido de la Ley de Contratos de las Administraciones Públicas, aprobado por el Real Decreto Legislativo 2/2002, de 16 de junio.
+
+7. La justificación por parte de las personas o entidades de no estar incursos en las prohibiciones para obtener la condición de beneficiario o entidad colaboradora, señaladas en los apartados 2 y 3 de este artículo, podrá realizarse mediante testimonio judicial, certificados telemáticos o transmisiones de datos, de acuerdo con lo establecido en la normativa reglamentaria que regule la utilización de técnicas electrónicas, informáticas y telemáticas por la Administración General del Estado o de las comunidades autónomas, o certificación administrativa, según los casos, y cuando dicho documento no pueda ser expedido por la autoridad competente, podrá ser sustituido por una declaración responsable otorgada ante una autoridad administrativa o notario público.
+
+Se modifica el apartado 3 bis por el art. 214 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-26 Téngase en cuenta la disposición transitoria séptima del citado Real Decreto-ley en cuanto al régimen de aplicación de esta modificación. Se añade el apartado 3 bis y se modifica el 4 por el art. 11.1 y 2 de la Ley 18/2022, de 28 de septiembre. Ref. BOE-A-2022-15818#a1-3 Se modifica el apartado 2 por la disposición final 5 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441. Se declara la inconstitucionalidad y nulidad de la redacción dada a los apartados 2 y 4 por la disposición final 8 de la Ley 39/2010, de 22 de diciembre, por la Sentencia del TC 152/2014, de 25 de septiembre, con el alcance señalado en el fundamento jurídico 6, letra e). Ref. BOE-A-2014-11021. Se modifican los apartados 2 y 4, con efectos de 1 de enero de 2011, por la disposición final 8.1 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703. Se modifica el apartado 2.b) por el art. 5.1 del Real Decreto-Ley 6/2010, de 9 de abril. Ref. BOE-A-2010-5879.
+
+## Ficha `sub_div_011` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:235f2750fed4 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 14. Obligaciones de los beneficiarios.
+1. Son obligaciones del beneficiario:
+a) Cumplir el objetivo, ejecutar el proyecto, realizar la actividad o adoptar el comportamiento que fundamenta la concesión de las subvenciones.
+b) Justificar ante el órgano concedente o la entidad colaboradora, en su caso, el cumplimiento de los requisitos y condiciones, así como la realización de la actividad y el cumplimiento de la finalidad que determinen la concesión o disfrute de la subvención.
+c) Someterse a las actuaciones de comprobación, a efectuar por el órgano concedente o la entidad colaboradora, en su caso, así como cualesquiera otras de comprobación y control financiero que puedan realizar los órganos de control competentes, tanto nacionales como comunitarios, aportando cuanta información le sea requerida en el ejercicio de las actuaciones anteriores.
+d) Comunicar al órgano concedente o la entidad colaboradora la obtención de otras subvenciones, ayudas, ingresos o recursos que financien las actividades subvencionadas.
+Esta comunicación deberá efectuarse tan pronto como se conozca y, en todo caso, con anterioridad a la justificación de la aplicación dada a los fondos percibidos.
+e) Acreditar con anterioridad a dictarse la propuesta de resolución de concesión que se halla al corriente en el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social, en la forma que se determine reglamentariamente, y sin perjuicio de lo establecido en la disposición adicional decimoctava de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+f) Disponer de los libros contables, registros diligenciados y demás documentos debidamente auditados en los términos exigidos por la legislación mercantil y sectorial aplicable al beneficiario en cada caso, así como cuantos estados contables y registros específicos sean exigidos por las bases reguladoras de las subvenciones, con la finalidad de garantizar el adecuado ejercicio de las facultades de comprobación y control.
+g) Conservar los documentos justificativos de la aplicación de los fondos recibidos, incluidos los documentos electrónicos, en tanto puedan ser objeto de las actuaciones de comprobación y control.
+h) Adoptar las medidas de difusión contenidas en el apartado 4 del artículo 18 de esta ley.
+i) Proceder al reintegro de los fondos percibidos en los supuestos contemplados en el artículo 37 de esta ley.
+2. La rendición de cuentas de los perceptores de subvenciones, a que se refiere el artículo 34.3 de la Ley 7/1988, de 5 de abril, de funcionamiento del Tribunal de Cuentas, se instrumentará a través del cumplimiento de la obligación de justificación al órgano concedente o entidad colaboradora, en su caso, de la subvención, regulada en el párrafo b) del apartado 1 de este artículo.
+
+Artículo 15. Obligaciones de las entidades colaboradoras.
+1. Son obligaciones de la entidad colaboradora:
+a) Entregar a los beneficiarios los fondos recibidos de acuerdo con los criterios establecidos en las bases reguladoras de la subvención y en el convenio suscrito con la entidad concedente.
+b) Comprobar, en su caso, el cumplimiento y efectividad de las condiciones o requisitos determinantes para su otorgamiento, así como la realización de la actividad y el cumplimiento de la finalidad que determinen la concesión o disfrute de la subvención.
+c) Justificar la entrega de los fondos percibidos ante el órgano concedente de la subvención y, en su caso, entregar la justificación presentada por los beneficiarios.
+d) Someterse a las actuaciones de comprobación que respecto de la gestión de dichos fondos pueda efectuar el órgano concedente, así como cualesquiera otras de comprobación y control financiero que puedan realizar los órganos de control competentes, tanto nacionales como comunitarios, aportando cuanta información le sea requerida en el ejercicio de las actuaciones anteriores.
+2. Cuando la Administración General del Estado, sus organismos públicos o las comunidades autónomas actúen como entidades colaboradoras, las actuaciones de comprobación y control a que se hace referencia en el párrafo d) del apartado anterior se llevarán a cabo por los correspondientes órganos dependientes de las mismas, sin perjuicio de las competencias de los órganos de control comunitarios y de las del Tribunal de Cuentas.
+Se declara la constitucionalidad de las letras a) y b) del apartado 1, según lo indicado en el fundamento jurídico 9 F) b), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206.
+
+## Ficha `sub_div_012` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:d12ee85904f4 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 16. Convenios y contratos con Entidades Colaboradoras.
+1. Se formalizará un convenio de colaboración entre el órgano administrativo concedente y la entidad colaboradora en el que se regularán las condiciones y obligaciones asumidas por ésta.
+2. El convenio de colaboración no podrá tener un plazo de vigencia superior a cuatro años, si bien podrá preverse en el mismo su modificación y su prórroga por mutuo acuerdo de las partes antes de la finalización de aquél, sin que la duración total de las prórrogas pueda ser superior a la vigencia del período inicial y sin que en conjunto la duración total del convenio de colaboración pueda exceder de seis años.
+No obstante, cuando la subvención tenga por objeto la subsidiación de préstamos, la vigencia del convenio podrá prolongarse hasta la total cancelación de los préstamos.
+3. El convenio de colaboración deberá contener, como mínimo, los siguientes extremos:
+a) Definición del objeto de la colaboración y de la entidad colaboradora.
+b) Identificación de la normativa reguladora especial de las subvenciones que van a ser gestionadas por la entidad colaboradora.
+c) Plazo de duración del convenio de colaboración.
+d) Medidas de garantía que sea preciso constituir a favor del órgano administrativo concedente, medios de constitución y procedimiento de cancelación.
+e) Requisitos que debe cumplir y hacer cumplir la entidad colaboradora en las diferentes fases del procedimiento de gestión de las subvenciones.
+f) En caso de colaboración en la distribución de los fondos públicos, determinación del período de entrega de los fondos a la entidad colaboradora y de las condiciones de depósito de los fondos recibidos hasta su entrega posterior a los beneficiarios.
+g) En caso de colaboración en la distribución de los fondos públicos, condiciones de entrega a los beneficiarios de las subvenciones concedidas por el órgano administrativo concedente.
+h) Forma de justificación por parte de los beneficiarios del cumplimiento de las condiciones para el otorgamiento de las subvenciones y requisitos para la verificación de la misma.
+i) Plazo y forma de la presentación de la justificación de las subvenciones aportada por los beneficiarios y, en caso de colaboración en la distribución de los fondos públicos, de acreditación por parte de la entidad colaboradora de la entrega de los fondos a los beneficiarios.
+j) Determinación de los libros y registros contables específicos que debe llevar la entidad colaboradora para facilitar la adecuada justificación de la subvención y la comprobación del cumplimiento de las condiciones establecidas.
+k) Obligación de reintegro de los fondos en el supuesto de incumplimiento de los requisitos y obligaciones establecidas para la concesión de la subvención y, en todo caso, en los supuestos regulados en el artículo 37 de esta ley.
+l) Obligación de la entidad colaboradora de someterse a las actuaciones de comprobación y control previstas en el párrafo d) del apartado 1 del artículo 15 de esta ley.
+m) Compensación económica que en su caso se fije a favor de la entidad colaboradora.
+4. Cuando las comunidades autónomas o las corporaciones locales actúen como entidades colaboradoras, la Administración General del Estado o los organismos públicos vinculados o dependientes de la misma suscribirán con aquéllas los correspondientes convenios en los que se determinen los requisitos para la distribución y entrega de los fondos, los criterios de justificación y de rendición de cuentas.
+De igual forma, y en los mismos términos, se procederá cuando la Administración General del Estado o los organismos públicos vinculados o dependientes de la misma actúen como entidades colaboradoras respecto de las subvenciones concedidas por las comunidades autónomas o las corporaciones locales.
+5. En el supuesto de que las entidades colaboradoras sean personas sujetas a derecho privado se seleccionarán previamente mediante un procedimiento sometido a los principios de publicidad, concurrencia, igualdad y no discriminación y la colaboración se formalizará mediante convenio.
+6. Cuando en virtud del objeto de la colaboración sea de aplicación plena la Ley 30/2007, de 30 de octubre, de Contratos del Sector Público la selección de las entidades colaboradoras se realizará conforme a los preceptos establecidos en dicha Ley. En este supuesto, el contrato, que incluirá necesariamente el contenido mínimo previsto en el apartado 3 ó 4 de este artículo así como el que resulte preceptivo de acuerdo con la normativa reguladora de los contratos públicos, deberá hacer mención expresa al sometimiento del contratista al resto de las obligaciones impuestas a las entidades colaboradoras por esta Ley.
+Téngase en cuenta que se declara inconstitucional la disposición final 11 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744. que da redacción al título y a los apartados 5 y 6 de este artículo, con los efectos establecidos en el fundamento jurídico 3.j), por Sentencia del TC 206/2013, de 5 de diciembre. Ref. BOE-A-2014-223.
+Se declara la inconstitucionalidad de la disposición final 11 de la Ley 2/2008, de 23 de diciembre, que da redacción al título y a los apartados 5 y 6 de este artículo, con los efectos establecidos en el fundamento jurídico 3.j), por Sentencia TC 206/2013, de 5 de diciembre. Ref. BOE-A-2014-223. Se modifica el título y el apartado 5 y se añade el apartado 6, con efectos de 1 de enero de 2009, por la disposición final 11 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744.
 
-Coordinación de la Administración Periférica del Estado, cuyas atribuciones, composición y
+## Ficha `sub_div_013` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:67efa52c613c · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
-funcionamiento serán objeto de regulación reglamentaria.
+Artículo 17. Bases reguladoras de la concesión de las subvenciones.
+1. En el ámbito de la Administración General del Estado, así como de los organismos públicos y restantes entidades de derecho público con personalidad jurídica propia vinculadas o dependientes de aquélla, los ministros correspondientes establecerán las oportunas bases reguladoras de la concesión.
+Las citadas bases se aprobarán por orden ministerial, de acuerdo con el procedimiento previsto en el artículo 24 de la Ley 50/1997, de 27 de noviembre, del Gobierno, y previo informe de los servicios jurídicos y de la Intervención Delegada correspondiente, y serán objeto de publicación en el "Boletín Oficial del Estado".
+No será necesaria la promulgación de orden ministerial cuando las normas sectoriales específicas de cada subvención incluyan las citadas bases reguladoras con el alcance previsto en el apartado 3 de este artículo.
+2. Las bases reguladoras de las subvenciones de las corporaciones locales se deberán aprobar en el marco de las bases de ejecución del presupuesto, a través de una ordenanza general de subvenciones o mediante una ordenanza específica para las distintas modalidades de subvenciones.
+3. La norma reguladora de las bases de concesión de las subvenciones concretará, como mínimo, los siguientes extremos:
+a) Definición del objeto de la subvención.
+b) Requisitos que deberán reunir los beneficiarios para la obtención de la subvención y, en su caso, los miembros de las entidades contempladas en el apartado 2 y segundo párrafo del apartado 3 del artículo 11 de esta Ley; diario oficial en el que se publicará el extracto de la convocatoria, por conducto de la BDNS, una vez que se haya presentado ante ésta el texto de la convocatoria y la información requerida para su publicación; y forma y plazo en que deben presentarse las solicitudes.
+Téngase en cuenta que se declara la inconstitucionalidad del inciso destacado en negrita del apartado 3.b) por Sentencia del TC 33/2018, de 12 de abril, que no será de aplicación a las Comunidades Autónomas, sin perjuicio de su aplicación a las demás Administraciones sujetas a la Ley General de Subvenciones, según establece su fundamento jurídico 11. Ref. BOE-A-2018-6825
+c) Condiciones de solvencia y eficacia que hayan de reunir las personas jurídicas a las que se refiere el apartado 2 del artículo 12 de esta ley.
+d) Procedimiento de concesión de la subvención.
+e) Criterios objetivos de otorgamiento de la subvención y, en su caso, ponderación de los mismos.
+f) Cuantía individualizada de la subvención o criterios para su determinación.
+g) Órganos competentes para la ordenación, instrucción y resolución del procedimiento de concesión de la subvención y el plazo en que será notificada la resolución.
+h) Determinación, en su caso, de los libros y registros contables específicos para garantizar la adecuada justificación de la subvención.
+i) Plazo y forma de justificación por parte del beneficiario o de la entidad colaboradora, en su caso, del cumplimiento de la finalidad para la que se concedió la subvención y de la aplicación de los fondos percibidos.
+j) Medidas de garantía que, en su caso, se considere preciso constituir a favor del órgano concedente, medios de constitución y procedimiento de cancelación.
+k) Posibilidad de efectuar pagos anticipados y abonos a cuenta, así como el régimen de garantías que, en su caso, deberán aportar los beneficiarios.
+l) Circunstancias que, como consecuencia de la alteración de las condiciones tenidas en cuenta para la concesión de la subvención, podrán dar lugar a la modificación de la resolución.
+m) Compatibilidad o incompatibilidad con otras subvenciones, ayudas, ingresos o recursos para la misma finalidad, procedentes de cualesquiera Administraciones o entes públicos o privados, nacionales, de la Unión Europea o de organismos internacionales.
+n) Criterios de graduación de los posibles incumplimientos de condiciones impuestas con motivo de la concesión de las subvenciones. Estos criterios resultarán de aplicación para determinar la cantidad que finalmente haya de percibir el beneficiario o, en su caso, el importe a reintegrar, y deberán responder al principio de proporcionalidad.
+Se declara la inconstitucionalidad del inciso destacado en negrita del apartado 3.b) por Sentencia del TC 33/2018, de 12 de abril, que no será de aplicación a las Comunidades Autónomas, sin perjuicio de su aplicación a las demás Administraciones sujetas a la Ley General de Subvenciones, según establece su fundamento jurídico 11. Ref. BOE-A-2018-6825 Se modifica la letra b) del apartado 3 por el art. 30.1 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467. Téngase en cuenta que esta modificación será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la citada Ley.
 
-Por lo que se refiere a la Administración General del Estado en el exterior, se efectúa
+## Ficha `sub_div_014` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:8a261566d35a · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
-una remisión a la Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del
+Artículo 18. Publicidad de las subvenciones.
+1. La Base de Datos Nacional de Subvenciones operará como sistema nacional de publicidad de subvenciones.
+2. A tales efectos, las administraciones concedentes deberán remitir a la Base de Datos Nacional de Subvenciones información sobre las convocatorias y las resoluciones de concesión recaídas en los términos establecidos en el artículo 20.
+3. Los beneficiarios deberán dar publicidad de las subvenciones y ayudas percibidas en los términos y condiciones establecidos en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. En el caso de que se haga uso de la previsión contenida en el artículo 5.4 de la citada Ley, la Base de Datos Nacional de Subvenciones servirá de medio electrónico para el cumplimiento de las obligaciones de publicidad.
+4. Los beneficiarios deberán dar la adecuada publicidad del carácter público de la financiación de programas, actividades, inversiones o actuaciones de cualquier tipo que sean objeto de subvención, en los términos reglamentariamente establecidos.
+Téngase en cuenta que esta redacción será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467. Redacción anterior: "1. Los órganos administrativos concedentes publicarán en el diario oficial correspondiente, y en los términos que se fijen reglamentariamente, las subvenciones concedidas con expresión de la convocatoria, el programa y crédito presupuestario al que se imputen, beneficiario, cantidad concedida y finalidad o finalidades de la subvención. 2. Sin perjuicio de lo establecido en el apartado anterior, la publicidad de las subvenciones concedidas por entidades locales de menos de 50.000 habitantes podrá realizarse en el tablón de anuncios. Además, cuando se trate de entidades locales de más de 5.000 habitantes, en el diario oficial correspondiente se publicará un extracto de la resolución por la que se ordena la publicación, indicando los lugares donde se encuentra expuesto su contenido íntegro. 3. No será necesaria la publicación en el diario oficial de la Administración competente la concesión de las subvenciones en los siguientes supuestos: a) Cuando las subvenciones públicas tengan asignación nominativa en los presupuestos de las Administraciones, organismos y demás entidades públicas a que se hace referencia en el artículo 3 de esta ley. b) Cuando su otorgamiento y cuantía, a favor de beneficiario concreto, resulten impuestos en virtud de norma de rango legal. c) Cuando los importes de las subvenciones concedidas, individualmente consideradas, sean de cuantía inferior a 3.000 euros. En este supuesto, las bases reguladoras deberán prever la utilización de otros procedimientos que, de acuerdo con sus especiales características, cuantía y número, aseguren la publicidad de los beneficiarios de las mismas. d) Cuando la publicación de los datos del beneficiario en razón del objeto de la subvención pueda ser contraria al respeto y salvaguarda del honor, la intimidad personal y familiar de las personas físicas en virtud de lo establecido en la Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen, y haya sido previsto en su normativa reguladora. 4. Los beneficiarios deberán dar la adecuada publicidad del carácter público de la financiación de programas, actividades, inversiones o actuaciones de cualquier tipo que sean objeto de subvención, en los términos reglamentariamente establecidos."
+Se modifica por el art. 30.2 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467. Téngase en cuenta que esta modificación será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la citada Ley.
 
-Estado, y a su normativa de desarrollo, declarándose la aplicación supletoria de la presente
+Artículo 19. Financiación de las actividades subvencionadas.
+1. La normativa reguladora de la subvención podrá exigir un importe de financiación propia para cubrir la actividad subvencionada. La aportación de fondos propios al proyecto o acción subvencionada habrá de ser acreditada en los términos previstos en el artículo 30 de esta ley.
+2. La normativa reguladora de la subvención determinará el régimen de compatibilidad o incompatibilidad para la percepción de otras subvenciones, ayudas, ingresos o recursos para la misma finalidad, procedentes de cualesquiera Administraciones o entes públicos o privados, nacionales, de la Unión Europea o de organismos internacionales, sin perjuicio de lo dispuesto en el apartado siguiente.
+3. El importe de las subvenciones en ningún caso podrá ser de tal cuantía que, aisladamente o en concurrencia con otras subvenciones, ayudas, ingresos o recursos, supere el coste de la actividad subvencionada.
+4. Toda alteración de las condiciones tenidas en cuenta para la concesión de la subvención, y en todo caso la obtención concurrente de otras aportaciones fuera de los casos permitidos en las normas reguladoras, podrá dar lugar a la modificación de la resolución de concesión, en los términos establecidos en la normativa reguladora de la subvención.
+5. Los rendimientos financieros que se generen por los fondos librados a los beneficiarios incrementarán el importe de la subvención concedida y se aplicarán igualmente a la actividad subvencionada, salvo que, por razones debidamente motivadas, se disponga lo contrario en las bases reguladoras de la subvención.
+Este apartado no será de aplicación en los supuestos en que el beneficiario sea una Administración pública.
 
-Ley.
+## Ficha `sub_div_015` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:a44f341a6809 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
-V
+Artículo 20. Base de Datos Nacional de Subvenciones (BDNS).
 
-En el ámbito de la denominada Administración institucional, la Ley culmina y hace
+1. La Base de Datos Nacional de Subvenciones tiene por finalidades promover la transparencia, servir como instrumento para la planificación de las políticas públicas, mejorar la gestión y colaborar en la lucha contra el fraude de subvenciones y ayudas públicas.
 
-efectivas las conclusiones alcanzadas en este ámbito por la CORA y que son reflejo de la
+2. La Base de Datos recogerá información de las subvenciones; reglamentariamente podrá establecerse la inclusión de otras ayudas cuando su registro contribuya a los fines de la Base de Datos, al cumplimiento de las exigencias de la Unión Europea o a la coordinación de las políticas de cooperación internacional y demás políticas públicas de fomento.
 
-necesidad de dar cumplimiento a lo previsto en el mencionado artículo 31.2 de la
+El contenido de la Base de Datos incluirá, al menos, referencia a las bases reguladoras de la subvención, convocatoria, programa y crédito presupuestario al que se imputan, objeto o finalidad de la subvención, identificación de los beneficiarios, importe de las subvenciones otorgadas y efectivamente percibidas, resoluciones de reintegros y sanciones impuestas.
 
-Constitución, que ordena que el gasto público realice una asignación equitativa de los
+Igualmente contendrá la identificación de las personas o entidades incursas en las prohibiciones contempladas en las letras a) y h) del apartado 2 del artículo 13. La inscripción permanecerá registrada en la BDNS hasta que transcurran 10 años desde la fecha de finalización del plazo de prohibición.
 
-recursos públicos, y que su programación y ejecución respondan a los criterios de eficiencia
+3. La Intervención General de la Administración del Estado es el órgano responsable de la administración y custodia de la BDNS y adoptará las medidas necesarias para garantizar la confidencialidad y seguridad de la información.
 
-y economía. De forma congruente con este mandato, el artículo 135 de la Constitución
+4. Estarán obligados a suministrar información las administraciones, organismos y entidades contemplados en el artículo 3; los consorcios, mancomunidades u otras personificaciones públicas creadas por varias Administraciones Públicas regulados en el artículo 5; las entidades que según ésta u otras leyes deban suministrar información a la base de datos y los organismos que reglamentariamente se determinen en relación a la gestión de fondos de la Unión Europea y otras ayudas públicas.
 
-establece que todas las Administraciones Públicas adecuarán sus actuaciones al principio de
+Serán responsables de suministrar la información de forma exacta, completa, en plazo y respetando el modo de envío establecido:
 
-estabilidad presupuestaria.
+a) En el sector público estatal, los titulares de los órganos, organismos y demás entidades que concedan las subvenciones y ayudas contempladas en la Base de Datos.
 
-La permanente necesidad de adaptación de la Administración Institucional se aprecia
+b) En las Comunidades Autónomas, la Intervención General de la Comunidad Autónoma u órgano que designe la propia Comunidad Autónoma.
 
-con el mero análisis de la regulación jurídica de los entes que la componen. Un panorama en
+c) En las Entidades Locales, la Intervención u órgano que designe la propia Entidad Local.
 
-el que se han aprobado de forma sucesiva diferentes leyes que desde distintas perspectivas
+La prohibición de obtener subvenciones prevista en las letras a) y h) del apartado 2 del artículo 13, será comunicada a la BDNS por el Tribunal que haya dictado la sentencia o por la autoridad que haya impuesto la sanción administrativa; la comunicación deberá concretar las fechas de inicio y finalización de la prohibición recaída; para los casos en que no sea así, se instrumentará reglamentariamente el sistema para su determinación y registro en la Base de Datos.
 
-han diseñado el marco normativo de los entes auxiliares de que el Estado dispone.
+La cesión de datos de carácter personal que, en virtud de los párrafos precedentes, debe efectuarse a la Intervención General de la Administración del Estado no requerirá el consentimiento del afectado. En este ámbito no será de aplicación lo dispuesto en el apartado 1 del artículo 21 de la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal.
 
-En primer lugar, la regulación jurídica fundamental de los diferentes tipos de entes y
+5. La información incluida en la Base de Datos Nacional de Subvenciones tendrá carácter reservado, sin que pueda ser cedida o comunicada a terceros, salvo que la cesión tenga por objeto:
 
-organismos públicos dependientes del Estado está prevista en la Ley 6/1997, de 14 de abril,
+a) La colaboración con las Administraciones Públicas y los órganos de la Unión Europea para la planificación de las políticas públicas, la mejora de la gestión, la protección de los intereses financieros de la Unión Europea y de la Hacienda Pública y, en particular, la lucha contra el fraude de subvenciones y ayudas públicas.
 
-que diferencia tres tipos de entidades: Organismos Autónomos, Entidades Públicas
+b) La investigación o persecución de delitos públicos por los órganos jurisdiccionales o el Ministerio Público.
 
-Empresariales y Agencias Estatales, categoría que se añadió con posterioridad. Cada uno
+c) La colaboración con las Administraciones tributaria y de la Seguridad Social en el ámbito de sus competencias.
 
-de estos organismos públicos cuenta con una normativa reguladora específica, que
+d) La colaboración con las comisiones parlamentarias de investigación en el marco legalmente establecido.
 
-normalmente consta de una referencia en la ley de creación y de un desarrollo reglamentario
+e) La colaboración con el Tribunal de Cuentas u órganos de fiscalización externa de las Comunidades Autónomas en el ejercicio de sus funciones.
 
-posterior dictado al aprobar los correspondientes estatutos.
+f) La colaboración con la Comisión de Vigilancia de Actividades de Financiación del Terrorismo en el ejercicio de sus funciones de acuerdo con lo previsto en el artículo 8 de la Ley 12/2003, de 21 de mayo, de Bloqueo de la Financiación del Terrorismo.
 
-No obstante, el marco aparentemente general es cuestionado por la previsión
+g) La colaboración con el Servicio Ejecutivo de la Comisión de Prevención del Blanqueo de Capitales e Infracciones Monetarias en el cumplimiento de las funciones que le atribuye el artículo 45.4 de la Ley 10/2010, de 28 de abril, de prevención del blanqueo de capitales y la financiación del terrorismo.
 
-establecida en la disposición adicional décima de la Ley, 6/1997, de 14 de abril, que excluye
+h) La colaboración con el Defensor del Pueblo e instituciones análogas de las Comunidades Autónomas en el ejercicio de sus funciones.
 
-de su aplicación a determinados entes que cuentan con previsiones legales propias, por lo
+i) La colaboración con la Comisión Nacional de Defensa de los Mercados y la Competencia para el análisis de las ayudas públicas desde la perspectiva de la competencia.
+
+En estos casos, la cesión de datos será realizada preferentemente mediante la utilización de medios electrónicos, debiendo garantizar la identificación de los destinatarios y la adecuada motivación de su acceso.
+
+Se podrá denegar al interesado el derecho de acceso, rectificación y cancelación cuando el mismo obstaculice las actuaciones administrativas tendentes a asegurar el cumplimiento de las obligaciones en materia de subvenciones y, en todo caso, cuando el afectado esté siendo objeto de actuaciones de comprobación o control.
+
+6. Dentro de las posibilidades de cesión previstas en cada caso, se instrumentará la interrelación de la Base de Datos Nacional de Subvenciones con otras bases de datos, para la mejora en la lucha contra el fraude fiscal, de Seguridad Social o de subvenciones y Ayudas de Estado u otras ayudas. En cualquier caso, deberá asegurarse el acceso, integridad, disponibilidad, autenticidad, confidencialidad, trazabilidad y conservación de los datos cedidos.
 
-que la Ley se les aplica de forma sólo supletoria. Esta excepción pone de relieve el principal
-
-obstáculo en la clarificación normativa de estos entes, que no es otro que el desplazamiento
-
-del derecho común en beneficio de un derecho especial normalmente vinculado a una
-
-percepción propia de un sector de actividad, social o corporativo, que a través de la
-
-legislación específica logra dotarse de un marco jurídico más sensible a sus necesidades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2055 –
-
-Con posterioridad a la Ley 6/1997, de 14 de abril, la descentralización funcional del
-
-Estado recuperó rápidamente su tendencia a la diversidad. En primer lugar, por la
-
-aprobación de la Ley 50/2002, de 26 de diciembre, de Fundaciones. En ella se diseña el
-
-régimen aplicable a las fundaciones constituidas mayoritariamente por entidades del sector
-
-## Ficha `sub_div_002` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:b5337252106a · fuente: - · ingesta: - -->
-
-público estatal, aplicando la técnica fundacional al ámbito de la gestión pública.
-
-Desde otra perspectiva, basada en el análisis de la actividad que realizan los diferentes
-
-entes, el ordenamiento vigente ha regulado en la Ley 47/2003, de 26 de noviembre, General
-
-Presupuestaria, la totalidad del denominado «sector público estatal», que está formado por
-
-tres sectores: Primero, el Sector Público administrativo, que está constituido por la
-
-Administración General del Estado; los organismos autónomos dependientes de la
-
-Administración General del Estado; las entidades gestoras, servicios comunes y las mutuas
-
-colaboradoras con la Seguridad Social en su función pública de colaboración en la gestión
-
-de la Seguridad Social; los órganos con dotación diferenciada en los Presupuestos
-
-Generales del Estado que, careciendo de personalidad jurídica, no están integrados en la
-
-Administración General del Estado pero forman parte del sector público estatal; las entidades
-
-estatales de derecho público y los consorcios, cuando sus actos estén sujetos directa o
-
-indirectamente al poder de decisión de un órgano del Estado, su actividad principal no
-
-consista en la producción en régimen de mercado de bienes y servicios y no se financien
-
-mayoritariamente con ingresos comerciales. Segundo, el Sector Público empresarial, que
-
-está constituido por las entidades públicas empresariales, dependientes de la Administración
-
-General del Estado, o de cualesquiera otros organismos públicos vinculados o dependientes
-
-de ella; las sociedades mercantiles estatales, definidas en la Ley 33/2003, de 3 de
-
-noviembre, de Patrimonio de las Administraciones Públicas; y las Entidades estatales de
-
-derecho público distintas de las comprendidas en el Sector Público administrativo y los
-
-consorcios no incluidos en él. Tercero, el Sector Público fundacional, constituido por las
-
-fundaciones del sector público estatal, definidas en la Ley 50/2002, de 26 de diciembre.
-
-El siguiente hito normativo fue la Ley 33/2003, de 3 de noviembre, que regula el
-
-denominado «patrimonio empresarial de la Administración General del Estado», formado por
-
-las entidades públicas empresariales, a las que se refiere el Capítulo III del Título III de la
-
-Ley 6/1997, de 14 de abril, las entidades de Derecho público cuyos ingresos provengan, al
-
-menos en un 50 por 100, de operaciones realizadas en el mercado; y las sociedades
-
-mercantiles estatales.
-
-La preocupación por la idoneidad de los entes públicos y la voluntad de abordar su
-
-reforma condujo a la aprobación de la Ley 28/2006, de 18 de julio, de Agencias Estatales
-
-para la Mejora de los Servicios Públicos, mediante la que se creó este nuevo tipo de ente. El
-
-objetivo prioritario de esta Ley fue establecer mecanismos de responsabilidad en la dirección
-
-y gestión de los nuevos organismos públicos, vinculando el sistema retributivo al logro de
-
-sus objetivos y reconociendo un mayor margen de discrecionalidad en la gestión
-
-presupuestaria.
-
-La Ley autorizó la creación de 12 Agencias, si bien hasta el momento sólo se han
-
-constituido 7 de ellas, y la Agencia Española de Medicamentos y Productos Sanitarios,
-
-autorizada en otra Ley.
-
-El objetivo de la reforma fue instaurar la Agencia como nuevo modelo de ente público,
-
-pero nació ya con una eficacia limitada. La disposición adicional quinta de la Ley autorizaba
-
-al Gobierno para transformar en Agencia los Organismos Públicos cuyos objetivos y
-
-actividades se ajustasen a su naturaleza, lo que implicaba el reconocimiento de la existencia
-
-de entidades que, por no cumplir este requisito, no precisarían transformación, y que
-
-permanecerían en su condición de Organismos Autónomos, Entidades Públicas
-
-Empresariales o entes con estatuto especial. Y, sin embargo, la disposición adicional séptima
-
-ordenaba atribuir el estatuto a todos los organismos públicos de futura creación «con
-
-carácter general».
-
-Por todo ello, no puede decirse que los objetivos de la Ley se hayan alcanzado, incluso
-
-después de más de seis años de vigencia, porque su desarrollo posterior ha sido muy
-
-limitado, y porque las medidas de control de gasto público han neutralizado la pretensión de
-
-dotar a las agencias de mayor autonomía financiera.
-
-Otras normas se han referido con mayor o menor amplitud, al ámbito y categoría del
-
-sector público. Es el caso de la Ley 30/2007, de 30 de octubre, de Contratos del Sector NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2056 –
-
-Público, que diferencia entre el «Sector Público» y las «Administraciones Públicas»,
-
-introduciendo el concepto de «poderes adjudicadores». Distinción igualmente recogida en el
-
-posterior Real Decreto Legislativo 3/2011, de 14 de noviembre, por el que se aprueba el
-
-texto refundido de la Ley de Contratos del Sector Público.
-
-La Ley 2/2011, de 4 de marzo, de Economía Sostenible, llevó a cabo una regulación
-
-propia y especial para los seis organismos reguladores existentes en esos momentos, con
-
-especial atención a garantizar su independencia respecto de los agentes del mercado.
-
-Posteriormente la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los
-
-Mercados y la Competencia integró en esta supervisión hasta siete preexistentes. Incluso
-
-nos encontramos con que la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad
-
-Presupuestaria y Sostenibilidad Financiera, para evitar dudas interpretativas, se remite a la
-
-definición del «sector público» «en el ámbito comunitario».
-
-El proyecto de reforma administrativa puesto en marcha aborda la situación de los entes
-
-instrumentales en dos direcciones: medidas concretas de racionalización del sector público
-
-estatal, fundacional y empresarial, que se han materializado en sucesivos Acuerdos de
-
-Consejo de Ministros, y en otras disposiciones; y la reforma del ordenamiento aplicable a los
-
-mismos, que se materializa en la presente Ley, y de la que ya se habían dado pasos en la
-
-reciente Ley 15/2014, de 16 de septiembre, de racionalización del Sector Público y otras
-
-medidas de reforma administrativa, que modificó el régimen jurídico de los consorcios.
-
-Teniendo en cuenta todos estos antecedentes, la Ley establece, en primer lugar, dos
-
-normas básicas para todas las Administraciones Públicas. Por un lado, la obligatoriedad de
-
-inscribir la creación, transformación o extinción de cualquier entidad integrante del sector
-
-público institucional en el nuevo Inventario de Entidades del Sector Público Estatal,
-
-Autonómico y Local. Esta inscripción será requisito necesario para obtener el número de
-
-identificación fiscal definitivo de la Agencia Estatal de Administración Tributaria. Este
-
-Registro permitirá contar con información completa, fiable y pública del número y los tipos de
-
-organismos públicos y entidades existentes en cada momento. Y por otro lado, se obliga a
-
-todas las Administraciones a disponer de un sistema de supervisión continua de sus
-
-## Ficha `sub_div_003` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:6b3c9fc582f4 · fuente: - · ingesta: - -->
-
-transformaciones y fusiones de organismos públicos de la misma naturaleza jurídica, bien
-
-mediante su extinción e integración en un nuevo organismo público, o bien mediante su
-
-absorción por otro ya existente. La fusión se llevará a cabo por una norma reglamentaria,
-
-aunque suponga modificación de la ley de creación. Se establece un mayor control para la
-
-transformación de organismo autónomo en sociedad mercantil estatal o en fundación del
-
-sector público, con el fin de evitar el fenómeno de la huida de los controles del derecho
-
-administrativo, para lo que se exige la elaboración de una memoria que lo justifique y un
-
-informe preceptivo de la Intervención General de la Administración del Estado. En cambio,
-
-se facilita la transformación de sociedades mercantiles estatales en organismos autónomos,
-
-que están sometidos a controles más intensos.
-
-Se regula, también en el ámbito estatal, la disolución, liquidación y extinción de
-
-organismos públicos. En este sentido, se detallan las causas de disolución, entre las que
-
-destaca la situación de desequilibrio financiero durante dos ejercicios presupuestarios
-
-consecutivos, circunstancia que no opera de modo automático, al poder corregirse mediante
-
-un plan elaborado al efecto.
-
-El proceso de disolución es ágil, al bastar un acuerdo del Consejo de Ministros. Deberá
-
-designarse un órgano administrativo o entidad del sector público institucional como
-
-liquidador, cuya responsabilidad será directamente asumida por la Administración que le
-
-designe, sin perjuicio de la posibilidad de repetir contra aquél cuando hubiera causa legal
-
-para ello.
-
-Publicado el acuerdo de disolución, la liquidación se inicia automáticamente, y tendrá
-
-lugar por cesión e integración global de todo el activo y pasivo del organismo en la
-
-Administración General del Estado, que sucederá a la entidad extinguida en todos sus
-
-derechos y obligaciones. Formalizada la liquidación se producirá la extinción automática.
-
-En cuanto a la tipología propia del sector institucional del Estado, la Ley contempla las
-
-siguientes categorías de entidades: organismos públicos, que comprende los organismos
-
-autónomos y las entidades públicas empresariales; las autoridades administrativas
-
-independientes; las sociedades mercantiles estatales; las fundaciones del sector público
-
-estatal; los consorcios; y los fondos sin personalidad jurídica. En los capítulos
-
-correspondientes a cada tipo se define su régimen jurídico, económico-financiero,
-
-presupuestario, de contratación, y de personal. Los organismos autónomos desarrollan
-
-actividades derivadas de la propia Administración Pública, en calidad de organizaciones
-
-instrumentales diferenciadas y dependientes de ésta, mientras que las entidades públicas
-
-empresariales, se cualifican por simultanear el ejercicio de potestades administrativas y de
-
-actividades prestacionales, de gestión de servicios o de producción de bienes de interés
-
-público, susceptibles de contraprestación. Las autoridades administrativas independientes,
-
-tienen atribuidas funciones de regulación o supervisión de carácter externo sobre un
-
-determinado sector o actividad económica, para cuyo desempeño deben estar dotadas de
-
-independencia funcional o una especial autonomía respecto de la Administración General del
-
-Estado, lo que deberá determinarse en una norma con rango de Ley. En atención a esta
-
-peculiar idiosincrasia, se rigen en primer término por su normativa especial, y
-
-supletoriamente, en cuanto sea compatible con su naturaleza y funciones, por la presente
-
-Ley.
-
-Se mantiene el concepto de sociedades mercantiles estatales actualmente vigente en la
-
-Ley 33/2003, de 3 de noviembre, respecto de las cuales se incluye como novedad que la
-
-responsabilidad aplicable a los miembros de sus consejos de administración designados por
-
-la Administración General del Estado será asumida directamente por la Administración
-
-designante. Todo ello, sin perjuicio de que pueda exigirse de oficio la responsabilidad del
-
-administrador por los daños y perjuicios causados cuando hubiera concurrido dolo, o culpa o
-
-negligencia graves.
-
-La Ley establece con carácter básico el régimen jurídico de los consorcios, al tratarse de
-
-un régimen que, por definición, afectará a todas las Administraciones Públicas, siguiendo la
-
-línea de las modificaciones efectuadas por la Ley 15/2014, de 16 de septiembre, de
-
-racionalización del Sector Público y otras medidas de reforma administrativa. La creación de
-
-un consorcio en el que participe la Administración General del Estado ha de estar prevista en
-
-una ley e ir precedida de la autorización del Consejo de Ministros. El consorcio se constituye NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2059 –
-
-mediante el correspondiente convenio, al que habrán de acompañarse los estatutos, un plan
-
-de actuación de igual contenido que el de los organismos públicos y el informe preceptivo
-
-favorable del departamento competente en la Hacienda Pública o la intervención general que
-
-corresponda. Las entidades consorciadas podrán acordar, con la mayoría que se establezca
-
-en los estatutos, o a falta de previsión estatutaria, por unanimidad, la cesión global de
-
-activos y pasivos a otra entidad jurídicamente adecuada con la finalidad de mantener la
-
-continuidad de la actividad y alcanzar los objetivos del consorcio que se liquida. Su
-
-disolución es automática mediante acuerdo del máximo órgano de gobierno del consorcio,
-
-que nombrará a un órgano o entidad como liquidador. La responsabilidad del empleado
-
-público que sea nombrado liquidador será asumida por la entidad o la Administración que lo
-
-designó, sin perjuicio de las acciones que esta pueda ejercer para, en su caso, repetir la
-
-responsabilidad que corresponda. Finalmente, cabe destacar que se avanza en el rigor
-
-presupuestario de los consorcios que estarán sujetos al régimen de presupuestación,
-
-contabilidad y control de la Administración Pública a la que estén adscritos y por tanto se
-
-integrarán o, en su caso, acompañarán a los presupuestos de la Administración de
-
-adscripción en los términos previstos en su normativa.
-
-Se establece el régimen jurídico de las fundaciones del sector público estatal,
-
-manteniendo las líneas fundamentales de la Ley 50/2002, de 26 de diciembre, de
-
-Fundaciones. La creación de las fundaciones, o la adquisición de forma sobrevenida de esta
-
-forma jurídica, se efectuará por ley. Se deberá prever la posibilidad de que en el patrimonio
-
-de las fundaciones del sector público estatal pueda existir aportación del sector privado de
-
-forma no mayoritaria. Como novedad, se establece con carácter básico el régimen de
-
-adscripción pública de las fundaciones y del protectorado.
-
-Se regulan por último en este Título los fondos carentes de personalidad jurídica del
-
-sector público estatal, figura cuya frecuente utilización demandaba el establecimiento de un
-
-régimen jurídico, y que deberán crearse por ley.
-
-VI
-
-El Título III establece un régimen completo de las relaciones entre las distintas
-
-Administraciones Públicas, que deberán sujetarse a nuevos principios rectores cuya última
-
-ratio se halla en los artículos 2, 14 y 138 de la Constitución, como la adecuación al sistema
-
-## Ficha `sub_div_004` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:27bb730d5cad · fuente: - · ingesta: - -->
-
-Artículo 48.  Requisitos de validez y eficacia de los convenios.
-1. Las Administraciones Públicas, sus organismos públicos y entidades de derecho 
-público vinculados o dependientes y las Universidades públicas, en el ámbito de sus 
-respectivas competencias, podrán suscribir convenios con sujetos de derecho público y 
-privado, sin que ello pueda suponer cesión de la titularidad de la competencia.
-2. En el ámbito de la Administración General del Estado y sus organismos públicos y 
-entidades de derecho público vinculados o dependientes, podrán celebrar convenios los 
-titulares de los Departamentos Ministeriales y los Presidentes o Directores de las dichas 
-entidades y organismos públicos.
-3. La suscripción de convenios deberá mejorar la eficiencia de la gestión pública, facilitar 
-la utilización conjunta de medios y servicios públicos, contribuir a la realización de 
-actividades de utilidad pública y cumplir con la legislación de estabilidad presupuestaria y 
-sostenibilidad financiera.
-4. La gestión, justificación y resto de actuaciones relacionadas con los gastos derivados 
-de los convenios que incluyan compromisos financieros para la Administración Pública o 
-cualquiera de sus organismos públicos o entidades de derecho público vinculados o 
-dependientes que lo suscriban, así como con los fondos comprometidos en virtud de dichos 
-convenios, se ajustarán a lo dispuesto en la legislación presupuestaria.
-5. Los convenios que incluyan compromisos financieros deberán ser financieramente 
-sostenibles, debiendo quienes los suscriban tener capacidad para financiar los asumidos 
-durante la vigencia del convenio.
-6. Las aportaciones financieras que se comprometan a realizar los firmantes no podrán 
-ser superiores a los gastos derivados de la ejecución del convenio.
-7. Cuando el convenio instrumente una subvención deberá cumplir con lo previsto en la 
-Ley 38/2003, de 17 de noviembre, General de Subvenciones y en la normativa autonómica 
-de desarrollo que, en su caso, resulte aplicable.
-Asimismo, cuando el convenio tenga por objeto la delegación de competencias en una 
-Entidad Local, deberá cumplir con lo dispuesto en Ley 7/1985, de 2 de abril, Reguladora de 
-las Bases del Régimen Local.
-8. Los convenios se perfeccionan por la prestación del consentimiento de las partes.
-Los convenios suscritos por la Administración General del Estado o alguno de sus 
-organismos públicos o entidades de derecho público vinculados o dependientes resultarán 
-eficaces una vez inscritos, en el plazo de 5 días hábiles desde su formalización, en el 
-Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público 
-estatal, al que se refiere la disposición adicional séptima. Asimismo, serán publicados en el 
-plazo de 10 días hábiles desde su formalización en el «Boletín Oficial del Estado», sin 
-perjuicio de su publicación facultativa en el boletín oficial de la comunidad autónoma o de la 
-provincia que corresponda a la otra administración firmante.
-9. Las normas del presente Capítulo no serán de aplicación a las encomiendas de 
-gestión y los acuerdos de terminación convencional de los procedimientos administrativos.
-
-Artículo 49.  Contenido de los convenios.
-Los convenios a los que se refiere el apartado 1 del artículo anterior deberán incluir, al 
-menos, las siguientes materias:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2082 –
-a) Sujetos que suscriben el convenio y la capacidad jurídica con que actúa cada una de 
-las partes.
-b) La competencia en la que se fundamenta la actuación de la Administración Pública, de 
-los organismos públicos y las entidades de derecho público vinculados o dependientes de 
-ella o de las Universidades públicas.
-c) Objeto del convenio y actuaciones a realizar por cada sujeto para su cumplimiento, 
-indicando, en su caso, la titularidad de los resultados obtenidos.
-d) Obligaciones y compromisos económicos asumidos por cada una de las partes, si los 
-hubiera, indicando su distribución temporal por anualidades y su imputación concreta al 
-presupuesto correspondiente de acuerdo con lo previsto en la legislación presupuestaria.
-e) Consecuencias aplicables en caso de incumplimiento de las obligaciones y 
-compromisos asumidos por cada una de las partes y, en su caso, los criterios para 
-determinar la posible indemnización por el incumplimiento.
-f) Mecanismos de seguimiento, vigilancia y control de la ejecución del convenio y de los 
-compromisos adquiridos por los firmantes. Este mecanismo resolverá los problemas de 
-interpretación y cumplimiento que puedan plantearse respecto de los convenios.
-g) El régimen de modificación del convenio. A falta de regulación expresa la modificación 
-del contenido del convenio requerirá acuerdo unánime de los firmantes.
-h) Plazo de vigencia del convenio teniendo en cuenta las siguientes reglas:
-1.º Los convenios deberán tener una duración determinada, que no podrá ser superior a 
-cuatro años, salvo que normativamente se prevea un plazo superior.
-2.º En cualquier momento antes de la finalización del plazo previsto en el apartado 
-anterior, los firmantes del convenio podrán acordar unánimemente su prórroga por un 
-periodo de hasta cuatro años adicionales o su extinción.
-En el caso de convenios suscritos por la Administración General del Estado o alguno de 
-sus organismos públicos y entidades de derecho público vinculados o dependientes, esta 
-prórroga deberá ser comunicada al Registro Electrónico estatal de Órganos e Instrumentos 
-de Cooperación al que se refiere la disposición adicional séptima.
-
-## Ficha `sub_div_005` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:7ecd6c620945 · fuente: - · ingesta: - -->
-
-Artículo 73.  Competencias de los Delegados del Gobierno en las Comunidades
-
-Autónomas.
-
-1. Los Delegados del Gobierno en las Comunidades Autónomas son los titulares de las
-
-correspondientes Delegaciones del Gobierno y tienen, en los términos establecidos en este
-
-Capítulo, las siguientes competencias:
-
-a) Dirección y coordinación de la Administración General del Estado y sus Organismos
-
-públicos:
-
-1.º Impulsar, coordinar y supervisar con carácter general su actividad en el territorio de la
-
-Comunidad Autónoma, y, cuando se trate de servicios integrados, dirigirla, directamente o a
-
-través de los subdelegados del gobierno, de acuerdo con los objetivos y, en su caso,
-
-instrucciones de los órganos superiores de los respectivos ministerios.
-
-2.º Nombrar a los Subdelegados del Gobierno en las provincias de su ámbito de
-
-actuación y, en su caso, a los Directores Insulares, y como superior jerárquico, dirigir y
-
-coordinar su actividad.
-
-3.º Informar, con carácter preceptivo, las propuestas de nombramiento de los titulares de
-
-órganos territoriales de la Administración General del Estado y los Organismos públicos
-
-estatales de ámbito autonómico y provincial en la Delegación del Gobierno.
-
-b) Información de la acción del Gobierno e información a los ciudadanos:
-
-1.º Coordinar la información sobre los programas y actividades del Gobierno y la
-
-Administración General del Estado y sus Organismos públicos en la Comunidad Autónoma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2094 –
-
-2.º Promover la colaboración con las restantes Administraciones Públicas en materia de
-
-información al ciudadano.
-
-3.º Recibir información de los distintos Ministerios de los planes y programas que hayan
-
-de ejecutar sus respectivos servicios territoriales y Organismos públicos en su ámbito
-
-territorial.
-
-4.º Elevar al Gobierno, con carácter anual, a través del titular del Ministerio de Hacienda
-
-y Administraciones Públicas, un informe sobre el funcionamiento de los servicios públicos
-
-estatales en el ámbito autonómico.
-
-c) Coordinación y colaboración con otras Administraciones Públicas:
-
-1.º Comunicar y recibir cuanta información precisen el Gobierno y el órgano de Gobierno
-
-de la Comunidad Autónoma. Realizará también estas funciones con las Entidades Locales
-
-en su ámbito territorial, a través de sus respectivos Presidentes.
-
-2.º Mantener las necesarias relaciones de coordinación y cooperación de la
-
-Administración General del Estado y sus Organismos públicos con la de la Comunidad
-
-Autónoma y con las correspondientes Entidades Locales. A tal fin, promoverá la celebración
-
-de convenios con la Comunidad Autónoma y con las Entidades Locales, en particular, en
-
-relación a los programas de financiación estatal, participando en el seguimiento de la
-
-ejecución y cumplimiento de los mismos.
-
-3.º Participar en las Comisiones mixtas de transferencias y en las Comisiones bilaterales
-
-de cooperación, así como en otros órganos de cooperación de naturaleza similar cuando se
-
-determine.
-
-d) Control de legalidad:
-
-1.º Resolver los recursos en vía administrativa interpuestos contra las resoluciones y
-
-actos dictados por los órganos de la Delegación, previo informe, en todo caso, del Ministerio
-
-competente por razón de la materia.
-
-Las impugnaciones de resoluciones y actos del Delegado del Gobierno susceptibles de
-
-recurso administrativo y que no pongan fin a la vía administrativa, serán resueltas por los
-
-órganos correspondientes del Ministerio competente por razón de la materia.
-
-Las reclamaciones por responsabilidad patrimonial de las Administraciones Públicas se
-
-tramitarán por el Ministerio competente por razón de la materia y se resolverán por el titular
-
-de dicho Departamento.
-
-2.º Suspender la ejecución de los actos impugnados dictados por los órganos de la
-
-Delegación del Gobierno, cuando le corresponda resolver el recurso, de acuerdo con el
-
-artículo 117.2 de la Ley del Procedimiento Administrativo Común de las Administraciones
-
-Públicas, y proponer la suspensión en los restantes casos, así como respecto de los actos
-
-impugnados dictados por los servicios no integrados en la Delegación del Gobierno.
-
-3.º Velar por el cumplimiento de las competencias atribuidas constitucionalmente al
-
-Estado y por la correcta aplicación de su normativa, promoviendo o interponiendo, según
-
-corresponda, conflictos de jurisdicción, conflictos de atribuciones, recursos y demás acciones
-
-legalmente procedentes.
-
-e) Políticas públicas:
-
-1.º Formular a los Ministerios competentes, en cada caso, las propuestas que estime
-
-convenientes sobre los objetivos contenidos en los planes y programas que hayan de
-
-ejecutar los servicios territoriales y los de los Organismos públicos, e informar, regular y
-
-periódicamente, a los Ministerios competentes sobre la gestión de sus servicios territoriales.
-
-2.º Proponer ante el Ministro de Hacienda y Administraciones Públicas las medidas
-
-precisas para evitar la duplicidad de estructuras administrativas, tanto en la propia
-
-Administración General del Estado como con otras Administraciones Públicas, conforme a
-
-los principios de eficacia y eficiencia.
-
-3.º Proponer al Ministerio de Hacienda y Administraciones Públicas medidas para incluir
-
-en los planes de recursos humanos de la Administración General del Estado.
-
-4.º Informar las medidas de optimización de recursos humanos y materiales en su ámbito
-
-territorial, especialmente las que afecten a más de un Departamento. En particular,
-
-corresponde a los Delegados del Gobierno, en los términos establecidos en la Ley 33/2003,
-
-de 3 de noviembre, del Patrimonio de las Administraciones Públicas, la coordinación de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2095 –
-
-utilización de los edificios de uso administrativo por la organización territorial de la
-
-Administración General del Estado y de los organismos públicos de ella dependientes en su
-
-ámbito territorial, de acuerdo con las directrices establecidas por el Ministerio de Hacienda y
-
-Administraciones Públicas y la Dirección General del Patrimonio del Estado.
-
-2. Asimismo, los Delegados del Gobierno ejercerán la potestad sancionadora,
-
-expropiatoria y cualesquiera otras que les confieran las normas o que les sean
-
-desconcentradas o delegadas.
-
-3. Corresponde a los Delegados del Gobierno proteger el libre ejercicio de los derechos y
-
-libertades y garantizar la seguridad ciudadana, a través de los Subdelegados del Gobierno y
-
-de las Fuerzas y Cuerpos de seguridad del Estado, cuya jefatura corresponderá al Delegado
-
-del Gobierno, quien ejercerá las competencias del Estado en esta materia bajo la
-
-dependencia funcional del Ministerio del Interior.
-
-4. En relación con los servicios territoriales, los Delegados del Gobierno, para el ejercicio
-
-de las competencias recogidas en este artículo, podrán recabar de los titulares de dichos
-
-servicios toda la información relativa a su actividad, estructuras organizativas, recursos
-
-humanos, inventarios de bienes muebles e inmuebles o a cualquier otra materia o asunto
-
-que consideren oportuno al objeto de garantizar una gestión coordinada y eficaz de los
-
-## Ficha `sub_div_006` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:f6a323b29621 · fuente: - · ingesta: - -->
-
-Artículo 85.  Control de eficacia y supervisión continua.
-1. Las entidades integrantes del sector público institucional estatal estarán sometidas al 
-control de eficacia y supervisión continua, sin perjuicio de lo establecido en el artículo 110.
-Para ello, todas las entidades integrantes del sector público institucional estatal contarán, 
-en el momento de su creación, con un plan de actuación, que contendrá las líneas 
-estratégicas en torno a las cuales se desenvolverá la actividad de la entidad, que se 
-revisarán cada tres años, y que se completará con planes anuales que desarrollarán el de 
-creación para el ejercicio siguiente.
-2. El control de eficacia será ejercido por el Departamento al que estén adscritos, a 
-través de las inspecciones de servicios, y tendrá por objeto evaluar el cumplimiento de los 
-objetivos propios de la actividad específica de la entidad y la adecuada utilización de los 
-recursos, de acuerdo con lo establecido en su plan de actuación y sus actualizaciones 
-anuales, sin perjuicio del control que de acuerdo con la Ley 47/2003, de 26 de noviembre, se 
-ejerza por la Intervención General de la Administración del Estado.
-3. Todas las entidades integrantes del sector público institucional estatal están sujetas 
-desde su creación hasta su extinción a la supervisión continua del Ministerio de Hacienda y 
-Administraciones Públicas, a través de la Intervención General de la Administración del 
-Estado, que vigilará la concurrencia de los requisitos previstos en esta Ley. En particular 
-verificará, al menos, lo siguiente:
-a) La subsistencia de las circunstancias que justificaron su creación.
-b) Su sostenibilidad financiera.
-c) La concurrencia de la causa de disolución prevista en esta ley referida al 
-incumplimiento de los fines que justificaron su creación o que su subsistencia no resulte el 
-medio más idóneo para lograrlos.
-Las actuaciones de planificación, ejecución y evaluación correspondientes a la 
-supervisión continua se determinarán reglamentariamente.
-4. Las actuaciones de control de eficacia y supervisión continua tomarán en 
-consideración:
-a) La información económico financiera disponible.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2100 –
-b) El suministro de información por parte de los organismos públicos y entidades 
-sometidas al Sistema de control de eficacia y supervisión continúa.
-c) Las propuestas de las inspecciones de los servicios de los departamentos 
-ministeriales.
-Los resultados de la evaluación efectuada tanto por el Ministerio de adscripción como 
-por el Ministerio de Hacienda y Administraciones Públicas se plasmarán en un informe sujeto 
-a procedimiento contradictorio que, según las conclusiones que se hayan obtenido, podrá 
-contener recomendaciones de mejora o una propuesta de transformación o supresión del 
-organismo público o entidad.
-
-Artículo 86.  Medio propio y servicio técnico.
-1. Las entidades integrantes del sector público institucional podrán ser consideradas 
-medios propios y servicios técnicos de los poderes adjudicadores y del resto de entes y 
-sociedades que no tengan la consideración de poder adjudicador cuando cumplan las 
-condiciones y requisitos establecidos en la Ley 9/2017, de 8 de noviembre, de Contratos del 
-Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del 
-Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014.
-2. Tendrán la consideración de medio propio y servicio técnico cuando se acredite que, 
-además de disponer de medios suficientes e idóneos para realizar prestaciones en el sector 
-de actividad que se corresponda con su objeto social, de acuerdo con su norma o acuerdo 
-de creación, se dé alguna de las circunstancias siguientes:
-a) Sea una opción más eficiente que la contratación pública y resulta sostenible y eficaz, 
-aplicando criterios de rentabilidad económica.
-b) Resulte necesario por razones de seguridad pública o de urgencia en la necesidad de 
-disponer de los bienes o servicios suministrados por el medio propio o servicio técnico.
-Formará parte del control de eficacia de los medios propios y servicios técnicos la 
-comprobación de la concurrencia de los mencionados requisitos.
-En la denominación de las entidades integrantes del sector público institucional que 
-tengan la condición de medio propio deberá figurar necesariamente la indicación ‘‘Medio 
-Propio’’ o su abreviatura “M.P.”.
-3. En el supuesto de creación de un nuevo medio propio y servicio técnico deberá 
-acompañarse la propuesta de declaración de una memoria justificativa que acredite lo 
-dispuesto en el apartado anterior y que, en este supuesto de nueva creación, deberá ser 
-informada por la Intervención General de la Administración del Estado.
-
-## Ficha `sub_div_007` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:d61bf23e70d0 · fuente: - · ingesta: - -->
-
-Artículo 94.  Fusión de organismos públicos estatales.
-1. Los organismos públicos estatales de la misma naturaleza jurídica podrán fusionarse 
-bien mediante su extinción e integración en un nuevo organismo público, bien mediante su 
-extinción por ser absorbido por otro organismo público ya existente.
-2. La fusión se llevará a cabo mediante norma reglamentaria, aunque suponga 
-modificación de la Ley de creación. Cuando la norma reglamentaria cree un nuevo 
-organismo público resultante de la fusión deberá cumplir con lo previsto en el artículo 91.2 
-sobre requisitos de creación de organismos públicos.
-3. A la norma reglamentaria de fusión se acompañará un plan de redimensionamiento 
-para la adecuación de las estructuras organizativas, inmobiliarias, de personal y de recursos 
-resultantes de la nueva situación y en el que debe quedar acreditado el ahorro que generará 
-la fusión.
-Si alguno de los organismos públicos estuviese en situación de desequilibrio financiero 
-se podrá prever, como parte del plan de redimensionamiento, que las obligaciones, bienes y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2104 –
-derechos patrimoniales que se consideren liquidables y derivados de la actividad que 
-ocasionó el desequilibrio, se integren en un fondo, sin personalidad jurídica y con 
-contabilidad separada, adscrito al nuevo organismo público o al absorbente, según 
-corresponda.
-La actividad o actividades que ocasionaron el desequilibrio dejarán de prestarse tras la 
-fusión, salvo que se prevea su realización futura de forma sostenible tras la fusión.
-El plan de redimensionamiento, previo informe preceptivo de la Intervención General de 
-la Administración del Estado deberá ser aprobado por cada uno de los organismos públicos 
-fusionados si se integran en uno nuevo o por el organismo público absorbente, según 
-corresponda al tipo de fusión.
-4. La aprobación de la norma de fusión conllevará:
-a) La integración de las organizaciones de los organismos públicos fusionados, 
-incluyendo los medios personales, materiales y económicos, en los términos previstos en el 
-plan de redimensionamiento.
-b) El personal de los organismos públicos extinguidos se podrá integrar bien en la 
-Administración General del Estado o bien en el nuevo organismo público que resulte de la 
-fusión o en el organismo público absorbente, según proceda, de acuerdo con lo previsto en 
-la norma reglamentaria de fusión y de conformidad con los procedimientos de movilidad 
-establecidos en la legislación de función pública o en la legislación laboral que resulte 
-aplicable.
-Los distintos tipos de personal de los organismos públicos fusionados tendrán los 
-derechos y obligaciones que les correspondan de acuerdo con la normativa que les sea de 
-aplicación.
-La integración de quienes hasta ese momento vinieran ejerciendo funciones reservadas 
-a funcionarios públicos sin serlo podrá realizarse con la condición de «a extinguir», 
-debiéndose valorar previamente las características de los puestos afectados y las 
-necesidades del organismos donde se integren.
-Esta integración de personal no supondrá, en ningún caso, la atribución de la condición 
-de funcionario público al personal laboral que prestase servicios en los organismos públicos 
-fusionados.
-De la ejecución de las medidas de fusión no podrá derivarse incremento alguno de la 
-masa salarial en los organismos públicos afectados.
-c) La cesión e integración global, en unidad de acto, de todo el activo y el pasivo de los 
-organismos públicos extinguidos en el nuevo organismo público resultante de la fusión o en 
-el organismo público absorbente, según proceda, que le sucederá universalmente en todos 
-sus derechos y obligaciones.
-La fusión no alterará las condiciones financieras de las obligaciones asumidas ni podrá 
-ser entendida como causa de resolución de las relaciones jurídicas.
-d) Si se hubiera previsto en el plan de redimensionamiento, las obligaciones, bienes y 
-derechos patrimoniales que se consideren liquidables se integrarán en un fondo, sin 
-personalidad jurídica y con contabilidad separada, adscrito al nuevo organismo público 
-resultante de la fusión o al organismo público absorbente, según proceda, que designará un 
-liquidador al que le corresponderá la liquidación de este fondo. Esta liquidación se efectuará 
-de conformidad con lo previsto en el artículo 97.
-La liquidación deberá llevarse a cabo durante los dos años siguientes a la aprobación de 
-la norma reglamentaria de fusión, salvo que el Consejo de Ministros acuerde su prórroga, sin 
-perjuicio de los posibles derechos que puedan corresponder a los acreedores. La aprobación 
-de las normas a las que tendrá que ajustarse la contabilidad del fondo corresponderá al 
-Ministro de Hacienda y Administraciones Públicas a propuesta de la Intervención General de 
-la Administración del Estado.
-
-Artículo 95.  Gestión compartida de servicios comunes.
-1. La norma de creación de los organismos públicos del sector público estatal incluirá la 
-gestión compartida de algunos o todos los servicios comunes, salvo que la decisión de no 
-compartirlos se justifique, en la memoria que acompañe a la norma de creación, en términos 
-de eficiencia, conforme al artículo 7 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2105 –
-Presupuestaria y Sostenibilidad Financiera, en razones de seguridad nacional o cuando la 
-organización y gestión compartida afecte a servicios que deban prestarse de forma 
-autónoma en atención a la independencia del organismo.
-La organización y gestión de algunos o todos los servicios comunes se coordinará por el 
-Ministerio de adscripción, por el Ministerio de Hacienda y Administraciones Públicas o por un 
-organismo público vinculado o dependiente del mismo.
-2. Se consideran servicios comunes de los organismos públicos, al menos, los 
-siguientes:
-a) Gestión de bienes inmuebles.
-b) Sistemas de información y comunicación.
-c) Asistencia jurídica.
-d) Contabilidad y gestión financiera.
-e) Publicaciones.
-f) Contratación pública.
-
-## Ficha `sub_div_008` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:df89dfc5ddfa · fuente: - · ingesta: - -->
-
-Artículo 87.  Transformaciones de las entidades integrantes del sector público institucional 
-estatal.
-1. Cualquier organismo autónomo, entidad pública empresarial, agencias estatales, 
-sociedad mercantil estatal o fundación del sector público institucional estatal podrá 
-transformarse y adoptar la naturaleza jurídica de cualquiera de las entidades citadas.
-2. La transformación tendrá lugar, conservando su personalidad jurídica, por cesión e 
-integración global, en unidad de acto, de todo el activo y el pasivo de la entidad transformada 
-con sucesión universal de derechos y obligaciones.
-La transformación no alterará las condiciones financieras de las obligaciones asumidas 
-ni podrá ser entendida como causa de resolución de las relaciones jurídicas.
-3. La transformación se llevará a cabo mediante Real Decreto, aunque suponga 
-modificación de la Ley de creación, salvo en el caso de la transformación en agencias 
-estatales que deberá efectuarse por ley.
-4. Cuando un organismo autónomo, entidad pública empresarial o Agencias Estatales se 
-transforme en una entidad pública empresarial, Agencias Estatales, sociedad mercantil 
-estatal o en una fundación del sector público, el Real Decreto o la Ley mediante el que se 
-lleve a cabo la transformación deberá ir acompañado de la siguiente documentación:
-a) Una memoria que incluya:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2101 –
-1.º Una justificación de la transformación por no poder asumir sus funciones 
-manteniendo su naturaleza jurídica originaria.
-2.º Un análisis de eficiencia que incluirá una previsión del ahorro que generará la 
-transformación y la acreditación de inexistencia de duplicidades con las funciones que ya 
-desarrolle otro órgano, organismo público o entidad preexistente.
-3.º Un análisis de la situación en la que quedará el personal, indicando si, en su caso, 
-parte del mismo se integrará, bien en la Administración General del Estado o bien en la 
-entidad pública empresarial, sociedad mercantil estatal o fundación que resulte de la 
-transformación.
-b) Un informe preceptivo de la Intervención General de la Administración del Estado en 
-el que se valorará el cumplimiento de lo previsto en este artículo.
-5. La aprobación del Real Decreto de transformación conllevará:
-a) La adaptación de la organización de los medios personales, materiales y económicos 
-que resulte necesaria por el cambio de naturaleza jurídica.
-b) La posibilidad de integrar el personal en la entidad transformada o en la 
-Administración General del Estado. En su caso, esta integración se llevará a cabo de 
-acuerdo con los procedimientos de movilidad establecidos en la legislación de función 
-pública o en la legislación laboral que resulte aplicable.
-Los distintos tipos de personal de la entidad transformada tendrán los mismos derechos 
-y obligaciones que les correspondan de acuerdo con la normativa que les sea de aplicación.
-La adaptación, en su caso, de personal que conlleve la transformación no supondrá, por 
-sí misma, la atribución de la condición de funcionario público al personal laboral que 
-prestase servicios en la entidad transformada.
-La integración de quienes hasta ese momento vinieran ejerciendo funciones reservadas 
-a funcionarios públicos sin serlo podrá realizarse con la condición de “a extinguir”, 
-debiéndose valorar previamente las características de los puestos afectados y las 
-necesidades de la entidad donde se integren.
-De la ejecución de las medidas de transformación no podrá derivarse incremento alguno 
-de la masa salarial preexistente en la entidad transformada.
-CAPÍTULO III
-De los organismos públicos estatales
-Sección 1.ª Disposiciones generales
-
-Artículo 88.  Definición y actividades propias.
-Son organismos públicos dependientes o vinculados a la Administración General del 
-Estado, bien directamente o bien a través de otro organismo público, los creados para la 
-realización de actividades administrativas, sean de fomento, prestación o de gestión de 
-servicios públicos o de producción de bienes de interés público susceptibles de 
-contraprestación; actividades de contenido económico reservadas a las Administraciones 
-Públicas; así como la supervisión o regulación de sectores económicos, y cuyas 
-características justifiquen su organización en régimen de descentralización funcional o de 
-independencia.
-
-Artículo 89.  Personalidad jurídica y potestades.
-1. Los organismos públicos tiene personalidad jurídica pública diferenciada, patrimonio y 
-tesorería propios, así como autonomía de gestión, en los términos previstos en esta Ley.
-2. Dentro de su esfera de competencia, les corresponden las potestades administrativas 
-precisas para el cumplimiento de sus fines, en los términos que prevean sus estatutos, salvo 
-la potestad expropiatoria.
-Los estatutos podrán atribuir a los organismos públicos la potestad de ordenar aspectos 
-secundarios del funcionamiento para cumplir con los fines y el servicio encomendado, en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2102 –
-marco y con el alcance establecido por las disposiciones que fijen el régimen jurídico básico 
-de dicho servicio.
-Los actos y resoluciones dictados por los organismos públicos en el ejercicio de 
-potestades administrativas son susceptibles de los recursos administrativos previstos en la 
-Ley del Procedimiento Administrativo Común de las Administraciones Públicas.
-
-Artículo 90.  Estructura organizativa en el sector público estatal.
-1. Los organismos públicos se estructuran en los órganos de gobierno, y ejecutivos que 
-se determinen en su respectivo Estatuto.
-Los máximos órganos de gobierno son el Presidente y el Consejo Rector. El estatuto 
-puede, no obstante, prever otros órganos de gobierno con atribuciones distintas.
-La dirección del organismo público debe establecer un modelo de control orientado a 
-conseguir una seguridad razonable en el cumplimiento de sus objetivos.
-2. Corresponde al Ministro de Hacienda y Administraciones Públicas la clasificación de 
-las entidades, conforme a su naturaleza y a los criterios previstos en Real Decreto 451/2012, 
-de 5 de marzo, por el que se regula el régimen retributivo de los máximos responsables y 
-directivos en el sector público empresarial y otras entidades. A estos efectos, las entidades 
-serán clasificadas en tres grupos. Esta clasificación determinará el nivel en que la entidad se 
-sitúa a efectos de:
-a) Número máximo de miembros de los órganos de gobierno.
-b) Estructura organizativa, con fijación del número mínimo y máximo de directivos, así 
-como la cuantía máxima de la retribución total, con determinación del porcentaje máximo del 
-complemento de puesto y variable.
-
-## Ficha `sub_div_009` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:5a82bea984d7 · fuente: - · ingesta: - -->
-
-Artículo 91.  Creación de organismos públicos estatales.
-1. La creación de los organismos públicos se efectuará por Ley.
-2. La Ley de creación establecerá:
-a) El tipo de organismo público que crea, con indicación de sus fines generales, así 
-como el Departamento de dependencia o vinculación.
-b) En su caso, los recursos económicos, así como las peculiaridades de su régimen de 
-personal, de contratación, patrimonial, fiscal y cualesquiera otras que, por su naturaleza, 
-exijan norma con rango de Ley.
-3. El anteproyecto de ley de creación del organismo público que se eleve al Consejo de 
-Ministros deberá ser acompañado de una propuesta de estatutos y de un plan inicial de 
-actuación, junto con el informe preceptivo favorable del Ministerio de Hacienda y 
-Administraciones Públicas que valorará el cumplimiento de lo previsto en este artículo.
-
-Artículo 92.  Contenido y efectos del plan de actuación.
-1. El plan inicial de actuación contendrá, al menos:
-a) Las razones que justifican la creación de un nuevo organismo público, por no poder 
-asumir esas funciones otro ya existente, así como la constatación de que la creación no 
-supone duplicidad con la actividad que desarrolle cualquier otro órgano o entidad 
-preexistente.
-b) La forma jurídica propuesta y un análisis que justifique que la elegida resulta más 
-eficiente frente a otras alternativas de organización que se hayan descartado.
-c) La fundamentación de la estructura organizativa elegida, determinando los órganos 
-directivos y la previsión sobre los recursos humanos necesarios para su funcionamiento.
-d) El anteproyecto del presupuesto correspondiente al primer ejercicio junto con un 
-estudio económico-financiero que acredite la suficiencia de la dotación económica prevista 
-inicialmente para el comienzo de su actividad y la sostenibilidad futura del organismo, 
-atendiendo a las fuentes futuras de financiación de los gastos y las inversiones, así como a 
-la incidencia que tendrá sobre los presupuestos generales del Estado.
-e) Los objetivos del organismo, justificando su suficiencia o idoneidad, los indicadores 
-para medirlos, y la programación plurianual de carácter estratégico para alcanzarlos, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2103 –
-especificando los medios económicos y personales que dedicará, concretando en este último 
-caso la forma de provisión de los puestos de trabajo, su procedencia, coste, retribuciones e 
-indemnizaciones, así como el ámbito temporal en que se prevé desarrollar la actividad del 
-organismo. Asimismo, se incluirán las consecuencias asociadas al grado de cumplimiento de 
-los objetivos establecidos y, en particular, su vinculación con la evaluación de la gestión del 
-personal directivo en el caso de incumplimiento. A tal efecto, el reparto del complemento de 
-productividad o concepto equivalente se realizará teniendo en cuenta el grado de 
-cumplimiento de los objetivos establecidos en el plan de creación y en los anuales.
-2. Los organismos públicos deberán acomodar su actuación a lo previsto en su plan 
-inicial de actuación. Éste se actualizará anualmente mediante la elaboración del 
-correspondiente plan que permita desarrollar para el ejercicio siguiente las previsiones del 
-plan de creación. El plan anual de actuación deberá ser aprobado en el último trimestre del 
-año natural por el departamento del que dependa o al que esté vinculado el organismo y 
-deberá guardar coherencia con el Programa de actuación plurianual previsto en la normativa 
-presupuestaria. El Plan de actuación incorporará, cada tres años, una revisión de la 
-programación estratégica del organismo.
-La falta de aprobación del plan anual de actuación dentro del plazo fijado por causa 
-imputable al organismo, y hasta tanto se subsane la omisión, llevará aparejada la 
-paralización de las transferencias que deban realizarse a favor del organismo con cargo a 
-los Presupuestos Generales del Estado, salvo que el Consejo de Ministros adopte otra 
-decisión.
-3. El plan de actuación y los anuales, así como sus modificaciones, se hará público en la 
-página web del organismo público al que corresponda.
-
-Artículo 93.  Contenido de los estatutos.
-1. Los estatutos regularán, al menos, los siguientes extremos:
-a) Las funciones y competencias del organismo, con indicación de las potestades 
-administrativas que pueda ostentar.
-b) La determinación de su estructura organizativa, con expresión de la composición, 
-funciones, competencias y rango administrativo que corresponda a cada órgano. Asimismo 
-se especificarán aquellos de sus actos y resoluciones que agoten la vía administrativa.
-c) El patrimonio que se les asigne y los recursos económicos que hayan de financiarlos.
-d) El régimen relativo a recursos humanos, patrimonio, presupuesto y contratación.
-e) La facultad de participación en sociedades mercantiles cuando ello sea imprescindible 
-para la consecución de los fines asignados.
-2. Los estatutos de los organismos públicos se aprobarán por Real Decreto del Consejo 
-de Ministros a propuesta conjunta del Ministerio de Hacienda y Administraciones Públicas y 
-del Ministerio al que el organismo esté vinculado o sea dependiente.
-3. Los estatutos deberán ser aprobados y publicados con carácter previo a la entrada en 
-funcionamiento efectivo del organismo público.
-
-## Ficha `sub_div_010` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:23ec37cfaebd · fuente: - · ingesta: - -->
-
-Artículo 96.  Disolución de organismos públicos estatales.
-1. Los Organismos públicos estatales deberán disolverse:
-a) Por el transcurso del tiempo de existencia señalado en la ley de creación.
-b) Porque la totalidad de sus fines y objetivos sean asumidos por los servicios de la 
-Administración General del Estado.
-c) Porque sus fines hayan sido totalmente cumplidos, de forma que no se justifique la 
-pervivencia del organismo público, y así se haya puesto de manifiesto en el control de 
-eficacia.
-d) Cuando del seguimiento del plan de actuación resulte el incumplimiento de los fines 
-que justificaron la creación del organismo o que su subsistencia no es el medio más idóneo 
-para lograrlos y así se concluya en el control de eficacia o de supervisión continua.
-e) Por cualquier otra causa establecida en los estatutos.
-f) Cuando así lo acuerde el Consejo de Ministros siguiendo el procedimiento determinado 
-al efecto en el acto jurídico que acuerde la disolución.
-2. Cuando un organismo público incurra en alguna de las causas de disolución previstas 
-en las letras a), b), c), d) o e) del apartado anterior, el titular del máximo órgano de dirección 
-del organismo lo comunicará al titular del departamento de adscripción en el plazo de dos 
-meses desde que concurra la causa de disolución. Transcurrido dicho plazo sin que se haya 
-producido la comunicación y concurriendo la causa de disolución, el organismo público 
-quedará automáticamente disuelto y no podrá realizar ningún acto jurídico, salvo los 
-estrictamente necesarios para garantizar la eficacia de su liquidación y extinción.
-En el plazo de dos meses desde la recepción de la comunicación a la que se refiere el 
-párrafo anterior, el Consejo de Ministros adoptará el correspondiente acuerdo de disolución, 
-en el que designará al órgano administrativo o entidad del sector público institucional estatal 
-que asumirá las funciones de liquidador, y se comunicará al Inventario de Entidades del 
-Sector Público Estatal, Autonómico y Local para su publicación. Transcurrido dicho plazo sin 
-que el acuerdo de disolución haya sido publicado, el organismo público quedará 
-automáticamente disuelto y no podrá realizar ningún acto jurídico, salvo los estrictamente 
-necesarios para garantizar la eficacia de su liquidación y extinción.
-
-Artículo 97.  Liquidación y extinción de organismos públicos estatales.
-1. Publicado el acuerdo de disolución al que se refiere el artículo anterior, o transcurridos 
-los plazos en él establecidos sin que éste haya sido publicado, se entenderá 
-automáticamente iniciada la liquidación.
-2. La liquidación tendrá lugar por la cesión e integración global, en unidad de acto, de 
-todo el activo y el pasivo del organismo público en la Administración General del Estado que 
-le sucederá universalmente en todos sus derechos y obligaciones. El órgano o entidad 
-designada como liquidador determinará, en cada caso, el órgano o entidad concreta, de la 
-Administración General del Estado, donde se integrarán los elementos que forman parte del 
-activo y del pasivo del organismo público liquidado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2106 –
-La responsabilidad que le corresponda al empleado público como miembro de la entidad 
-u órgano liquidador será directamente asumida por la entidad o la Administración General 
-del Estado que lo designó. La Administración General del Estado podrá exigir de oficio al 
-empleado público que designó a esos efectos la responsabilidad en que hubiera incurrido 
-por los daños y perjuicios causados en sus bienes o derechos cuando hubiera concurrido 
-dolo, culpa o negligencia graves, conforme a lo previsto en las Leyes administrativas en 
-materia de responsabilidad patrimonial.
-3. La Administración General del Estado quedará subrogada automáticamente en todas 
-las relaciones jurídicas que tuviera el organismo público con sus acreedores, tanto de 
-carácter principal como accesorias, a la fecha de adopción del acuerdo de disolución o, en 
-su defecto, a la fecha en que concurriera la causa de disolución, incluyendo los activos y 
-pasivos sobrevenidos. Esta subrogación no alterará las condiciones financieras de las 
-obligaciones asumidas ni podrá ser entendida como causa de resolución de las relaciones 
-jurídicas.
-4. Formalizada la liquidación del organismo público se producirá su extinción automática.
-Sección 2.ª Organismos autónomos estatales
-
-Artículo 98.  Definición.
-1. Los organismos autónomos son entidades de derecho público, con personalidad 
-jurídica propia, tesorería y patrimonio propios y autonomía en su gestión, que desarrollan 
-actividades propias de la Administración Pública, tanto actividades de fomento, 
-prestacionales, de gestión de servicios públicos o de producción de bienes de interés 
-público, susceptibles de contraprestación, en calidad de organizaciones instrumentales 
-diferenciadas y dependientes de ésta.
-2. Los organismos autónomos dependen de la Administración General del Estado a la 
-que corresponde su dirección estratégica, la evaluación de los resultados de su actividad y el 
-control de eficacia.
-3. Con independencia de cuál sea su denominación, cuando un organismo público tenga 
-la naturaleza jurídica de organismo autónomo deberá figurar en su denominación la 
-indicación «organismo autónomo» o su abreviatura «O.A.».
-
-Artículo 99.  Régimen jurídico.
-Los organismos autónomos se regirán por lo dispuesto en esta Ley, en su ley de 
-creación, sus estatutos, la Ley de Procedimiento Administrativo Común de las 
-Administraciones Públicas, el Real Decreto Legislativo 3/2011, de 14 de noviembre, la 
-Ley 33/2003, de 3 de noviembre, y el resto de las normas de derecho administrativo general 
-y especial que le sea de aplicación. En defecto de norma administrativa, se aplicará el 
-derecho común.
-
-## Ficha `sub_div_011` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:be0060adbbfc · fuente: - · ingesta: - -->
-
-Artículo 100.  Régimen jurídico del personal y de contratación.
-1. El personal al servicio de los organismos autónomos será funcionario o laboral, y se 
-regirá por lo previsto en la Ley 7/2007, de 12 de abril, y demás normativa reguladora de los 
-funcionarios públicos y por la normativa laboral.
-El nombramiento de los titulares de los órganos de los organismos autónomos se regirá 
-por las normas aplicables a la Administración General del Estado.
-El titular del máximo órgano de dirección del organismo tendrá atribuidas, en materia de 
-gestión de recursos humanos, las facultades que le asigne la legislación específica.
-El organismo autónomo estará obligado a aplicar las instrucciones sobre recursos 
-humanos dictadas por el Ministerio de Hacienda y Administraciones Públicas y a comunicarle 
-a este departamento cuantos acuerdos o resoluciones adopte en aplicación del régimen 
-específico de personal establecido en su Ley de creación o en sus estatutos.
-2. La contratación de los organismos autónomos se ajustará a lo dispuesto en la 
-legislación sobre contratación del sector público. El titular del máximo órgano de dirección 
-del organismo autónomo será el órgano de contratación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2107 –
-
-Artículo 101.  Régimen económico-financiero y patrimonial.
-1. Los organismos autónomos tendrán, para el cumplimiento de sus fines, un patrimonio 
-propio, distinto del de la Administración Pública, integrado por el conjunto de bienes y 
-derechos de los que sean titulares.
-La gestión y administración de sus bienes y derechos propios, así como de aquellos del 
-Patrimonio de la Administración que se les adscriban para el cumplimiento de sus fines, será 
-ejercida de acuerdo a lo establecido para los organismos autónomos en la Ley 33/2003, de 3 
-de noviembre.
-2. Los recursos económicos de los organismos autónomos podrán provenir de las 
-siguientes fuentes:
-a) Los bienes y valores que constituyen su patrimonio.
-b) Los productos y rentas de dicho patrimonio.
-c) Las consignaciones específicas que tuvieren asignadas en los presupuestos 
-generales del Estado.
-d) Las transferencias corrientes o de capital que procedan de la Administración o 
-entidades públicas.
-e) Las donaciones, legados, patrocinios y otras aportaciones de entidades privadas y de 
-particulares.
-f) Cualquier otro recurso que estén autorizados a percibir, según las disposiciones por las 
-que se rijan o que pudieran serles atribuidos.
-
-Artículo 102.  Régimen presupuestario, de contabilidad y control económico-financiero.
-Los organismo autónomos aplicarán el régimen presupuestario, económico-financiero, 
-de contabilidad, y de control establecido por la Ley 47/2003, de 26 de noviembre.
-Sección 3.ª Las entidades públicas empresariales de ámbito estatal
-
-Artículo 103.  Definición.
-1. Las entidades públicas empresariales son entidades de Derecho público, con 
-personalidad jurídica propia, patrimonio propio y autonomía en su gestión, que se financian 
-con ingresos de mercado, a excepción de aquellas que tengan la condición o reúnan los 
-requisitos para ser declaradas medio propio personificado de conformidad con la Ley de 
-Contratos del Sector Público, y que junto con el ejercicio de potestades administrativas 
-desarrollan actividades prestacionales, de gestión de servicios o de producción de bienes de 
-interés público, susceptibles de contraprestación.
-2. Las entidades públicas empresariales dependen de la Administración General del 
-Estado o de un Organismo autónomo vinculado o dependiente de ésta, al que le 
-corresponde la dirección estratégica, la evaluación de los resultados de su actividad y el 
-control de eficacia.
-3. Con independencia de cuál sea su denominación, cuando un organismo público tenga 
-naturaleza jurídica de entidad pública empresarial deberá figurar en su denominación la 
-indicación de «entidad pública empresarial» o su abreviatura «E.P.E».
-
-Artículo 104.  Régimen jurídico.
-Las entidades públicas empresariales se rigen por el Derecho privado, excepto en la 
-formación de la voluntad de sus órganos, en el ejercicio de las potestades administrativas 
-que tengan atribuidas y en los aspectos específicamente regulados para las mismas en esta 
-Ley, en su Ley de creación, sus estatutos, la Ley de Procedimiento Administrativo Común, el 
-Real Decreto Legislativo 3/2011, de 14 de noviembre, la Ley 33/2003, de 3 de noviembre, y 
-el resto de normas de derecho administrativo general y especial que le sean de aplicación.
-
-Artículo 105.  Ejercicio de potestades administrativas.
-1. Las potestades administrativas atribuidas a las entidades públicas empresariales sólo 
-pueden ser ejercidas por aquellos órganos de éstas a los que los estatutos se les asigne 
-expresamente esta facultad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2108 –
-2. No obstante, a los efectos de esta Ley, los órganos de las entidades públicas 
-empresariales no son asimilables en cuanto a su rango administrativo al de los órganos de la 
-Administración General del Estado, salvo las excepciones que, a determinados efectos se 
-fijen, en cada caso, en sus estatutos.
-
-## Ficha `sub_div_012` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:8cb6e2b01d3c · fuente: - · ingesta: - -->
-
-Artículo 108 ter.  Régimen jurídico.
-
-1. Las agencias estatales se rigen por esta ley y, en su marco, por el estatuto propio de
-
-cada una de ellas; y el resto de las normas de derecho administrativo general y especial que
-
-le sea de aplicación.
-
-2. La actuación de las agencias estatales se produce, con arreglo al plan de acción
-
-anual, bajo la vigencia y con arreglo al pertinente contrato plurianual de gestión que ha de
-
-establecer, como mínimo y para el periodo de su vigencia, los siguientes extremos:
-
-a) Los objetivos a perseguir, los resultados a obtener y, en general, la gestión a
-
-desarrollar.
-
-b) Los planes necesarios para alcanzar los objetivos, con especificación de los marcos
-
-temporales correspondientes y de los proyectos asociados a cada una de las estrategias y
-
-sus plazos temporales, así como los indicadores para evaluar los resultados obtenidos.
-
-c) Las previsiones máximas de plantilla de personal y el marco de actuación en materia
-
-de gestión de recursos humanos.
-
-d) Los recursos personales, materiales y presupuestarios a aportar para la consecución
-
-de los objetivos, si bien serán automáticamente revisados de conformidad con el contenido
-
-de la Ley de Presupuestos Generales del Estado del ejercicio correspondiente.
-
-e) Los efectos asociados al grado de cumplimiento de los objetivos establecidos por lo
-
-que hace a exigencia de responsabilidad por la gestión de los órganos ejecutivos y el
-
-personal directivo, así como el montante de masa salarial destinada al complemento de
-
-productividad o concepto equivalente del personal laboral.
-
-f) El procedimiento a seguir para la cobertura de los déficits anuales que, en su caso, se
-
-pudieran producir por insuficiencia de los ingresos reales respecto de los estimados y las
-
-consecuencias de responsabilidad en la gestión que, en su caso, deban seguirse de tales
-
-déficits. Dicho procedimiento deberá ajustarse, en todo caso, a lo que establezca el
-
-contenido de la Ley de Presupuestos Generales del Estado del ejercicio correspondiente.
-
-g) El procedimiento para la introducción de las modificaciones o adaptaciones anuales
-
-que, en su caso, procedan.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2110 –
-
-3. En el contrato de gestión se determinarán los mecanismos que permitan la exigencia
-
-de responsabilidades a que se refiere la letra e) del apartado anterior por incumplimiento de
-
-objetivos.
-
-4. El Consejo Rector de cada agencia estatal aprueba la propuesta de contrato inicial de
-
-gestión, en el plazo de tres meses desde su constitución.
-
-Los posteriores contratos de gestión se presentarán en el último trimestre de la vigencia
-
-del anterior.
-
-La aprobación del contrato de gestión tiene lugar por Orden conjunta de los Ministerios
-
-de adscripción, de Política Territorial y Función Pública y de Hacienda, en un plazo máximo
-
-de tres meses a contar desde su presentación. En el caso de no ser aprobado en este plazo
-
-mantendrá su vigencia el contrato de gestión anterior.
-
-5. En el seno del Consejo Rector se constituirá una Comisión de Control, con la
-
-composición que se determine en los estatutos.
-
-Corresponde a la Comisión de Control informar al Consejo Rector sobre la ejecución del
-
-contrato de gestión y, en general, sobre todos aquellos aspectos relativos a la gestión
-
-económico-financiera que deba conocer el propio Consejo y que se determinen en los
-
-Estatutos.
-
-Artículo 108 quater.  Régimen jurídico de personal.
-
-1. El personal al servicio de las Agencias Estatales está constituido por:
-
-a) El personal que esté ocupando puestos de trabajo en servicios que se integren en la
-
-Agencia Estatal en el momento de su constitución.
-
-b) El personal que se incorpore a la Agencia Estatal desde cualquier administración
-
-pública por los correspondientes procedimientos de provisión de puestos de trabajo previstos
-
-en esta ley.
-
-c) El personal seleccionado por la Agencia Estatal, mediante pruebas selectivas
-
-convocadas al efecto en los términos establecidos en esta Ley.
-
-d) El personal directivo.
-
-2. El personal a que se refieren las letras a) y b) del apartado anterior mantiene la
-
-condición de personal funcionario, estatutario o laboral de origen, de acuerdo con la
-
-legislación aplicable.
-
-3. El personal funcionario y estatutario se rige por la normativa reguladora de la función
-
-pública correspondiente, con las especialidades previstas en esta Ley y las que, conforme a
-
-ella, se establezcan en el estatuto de cada agencia estatal.
-
-El personal laboral se rige por el Texto refundido de la Ley del Estatuto de los
-
-Trabajadores, aprobado por Real Decreto Legislativo 2/2015, de 23 de octubre, y el resto de
-
-la normativa laboral.
-
-4. La selección del personal al que se refiere la letra c) se realiza mediante convocatoria
-
-pública y de acuerdo con los principios de igualdad, mérito y capacidad, así como de acceso
-
-al empleo público de las personas con discapacidad. A tal efecto, y en el período previsto en
-
-el contrato de gestión, las agencias estatales determinan sus necesidades de personal a
-
-cubrir mediante pruebas selectivas. La determinación de las necesidades de personal a
-
-cubrir se realizará con sujeción a la tasa de reposición que, en su caso, se establezca en la
-
-Ley de Presupuestos Generales del Estado para el ejercicio correspondiente. La previsión de
-
-necesidades de personal se incorpora a la oferta anual de empleo de la correspondiente
-
-agencia estatal, que se integra en la oferta de empleo público estatal, de conformidad con lo
-
-que establezca la Ley anual de Presupuestos Generales del Estado.
-
-Las agencias estatales seleccionan a través de sus propios órganos de selección, a su
-
-personal laboral de acuerdo con los requisitos y principios establecidos en el párrafo anterior.
-
-Las convocatorias de selección de personal funcionario se efectuarán por el Ministerio al
-
-que se encuentren adscritos los cuerpos o escalas correspondientes, y, excepcionalmente
-
-por la propia agencia estatal mediante convenio suscrito al efecto.
-
-Los órganos de representación del personal de la agencia estatal serán tenidos en
-
-cuenta en los procesos de selección que se lleven a cabo.
-
-5. Las agencias estatales elaboran, convocan y, a propuesta de órganos especializados
-
-en selección de personal, resuelven las correspondientes convocatorias de provisión de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2111 –
-
-puestos de trabajo de personal funcionario, de conformidad con los principios generales y
-
-procedimientos de provisión establecidos en la normativa de función pública.
-
-6. La movilidad de los funcionarios destinados en las agencias estatales podrá estar
-
-sometida a la condición de autorización previa en las condiciones y con los plazos que se
-
-determinen en sus estatutos y de acuerdo con la normativa de función pública.
-
-7. Las agencias estatales disponen de su relación de puestos de trabajo, elaborada y
-
-aprobada por la propia agencia estatal dentro del marco de actuación que, en materia de
-
-## Ficha `sub_div_013` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:1c3c82821497 · fuente: - · ingesta: - -->
-
-recursos humanos, se establezca en el contrato de gestión.
-
-8. El personal que preste sus servicios en las agencias estatales verá reconocido su
-
-derecho a la promoción dentro de una carrera profesional evaluable, en el marco del
-
-Estatuto del Empleado Público. Dicha carrera tendrá elementos que permitan criterios de
-
-homogeneidad dentro de agencias estatales del mismo ámbito, facilitando similares
-
-retribuciones para niveles profesionales semejantes y posibilitando las medidas de movilidad
-
-entre el personal de aquellas, sin perjuicio de lo previsto en el apartado 6.
-
-9. Los conceptos retributivos del personal funcionario y estatutario de las agencias
-
-estatales, son los establecidos en la normativa de función pública de la Administración
-
-General del Estado y sus cuantías se determinarán de conformidad con lo establecido en las
-
-Leyes de Presupuestos Generales del Estado.
-
-Las condiciones retributivas del personal laboral son las determinadas en el convenio
-
-colectivo de aplicación y en el respectivo contrato de trabajo y sus cuantías se fijarán de
-
-acuerdo con lo indicado en el apartado 1 anterior.
-
-La masa salarial de las agencias estatales se autorizará en las condiciones que
-
-establezca la normativa aplicable. La cuantía de la masa salarial destinada al complemento
-
-de productividad, o concepto equivalente del personal laboral, está en todo caso vinculada al
-
-grado de cumplimiento de los objetivos fijados en el contrato de gestión.
-
-10. El personal directivo de las agencias estatales es el que ocupa los puestos de trabajo
-
-determinados como tales en el estatuto de las mismas en atención a la especial
-
-responsabilidad, competencia técnica y relevancia de las tareas a ellos asignadas.
-
-El personal directivo de las agencias estatales es nombrado y cesado por su Consejo
-
-Rector a propuesta de sus órganos ejecutivos, atendiendo a criterios de competencia
-
-profesional y experiencia entre titulados superiores preferentemente funcionarios, y mediante
-
-procedimiento que garantice el mérito, la capacidad y la publicidad.
-
-El proceso de provisión podrá ser realizado por los órganos de selección especializados
-
-a los que se refiere el apartado 5 de este artículo, que formularán propuesta motivada al
-
-director de la agencia estatal, incluyendo tres candidatos para cada puesto a cubrir.
-
-Cuando el personal directivo de las agencias estatales tenga la condición de funcionario
-
-permanecerá en la situación de servicio activo en su respectivo cuerpo o escala o en la que
-
-corresponda con arreglo a la legislación laboral si se trata de personal de este carácter.
-
-El estatuto de las agencias estatales puede prever puestos directivos de máxima
-
-responsabilidad a cubrir, en régimen laboral, mediante contratos de alta dirección.
-
-Al personal directivo de las agencias estatales, en todo caso, le será de aplicación el
-
-Real Decreto 451/2012, de 5 de marzo, por el que se regula el régimen retributivo de los
-
-máximos responsables y directivos en el sector público empresarial y otras entidades. El
-
-personal directivo está sujeto, en el desarrollo de sus cometidos, a evaluación con arreglo a
-
-los criterios de eficacia, eficiencia y cumplimiento de la legalidad, responsabilidad por su
-
-gestión y control de resultados en relación con los objetivos que le hayan sido fijados.
-
-El personal directivo percibe una parte de su retribución como incentivo de rendimiento,
-
-mediante el complemento correspondiente que valore la productividad, de acuerdo con los
-
-criterios y porcentajes que se establezcan por el Consejo Rector, a propuesta de los órganos
-
-directivos de la Agencia Estatal.
-
-11. El órgano ejecutivo de la agencia estatal es el director. Es nombrado y separado por
-
-el Consejo Rector a propuesta del Presidente entre personas que reúnan las cualificaciones
-
-necesarias para el cargo, según se determine en el Estatuto.
-
-Artículo 108 quinquies.  Régimen económico financiero y contratación.
-
-1. Las Agencias Estatales se financian con los siguientes recursos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2112 –
-
-a) Las transferencias consignadas en los Presupuestos Generales del Estado.
-
-b) Los ingresos propios que perciba como contraprestación por las actividades que
-
-pueda realizar, en virtud de contratos, convenios o disposición legal, para otras entidades
-
-públicas, privadas o personas físicas.
-
-c) La enajenación de los bienes y valores que constituyan su patrimonio.
-
-d) El rendimiento procedente de sus bienes y valores.
-
-e) Las aportaciones voluntarias, donaciones, herencias y legados y otras aportaciones a
-
-título gratuito de entidades privadas y de particulares.
-
-f) Los ingresos recibidos de personas físicas o jurídicas como consecuencia del
-
-patrocinio de actividades o instalaciones.
-
-g) Los demás ingresos de derecho público o privado que estén autorizadas a percibir.
-
-h) Cualquier otro recurso que pudiera serles atribuido.
-
-2. En aquellos supuestos expresamente previstos en los estatutos, y solo en la medida
-
-que tengan capacidad para generar recursos propios suficientes, las Agencias Estatales
-
-podrán financiarse con cargo a los créditos previstos en el capítulo VIII de los Presupuestos
-
-Generales del Estado adjudicados de acuerdo con procedimientos de pública concurrencia y
-
-destinados a financiar proyectos de investigación y desarrollo. La Ley de Presupuestos
-
-Generales del Estado de cada ejercicio establecerá los límites de esta financiación.
-
-3. Los recursos que se deriven de los apartados b), e), f) y g) del número 1 anterior, y no
-
-se contemplen inicialmente en el presupuesto de las Agencias Estatales se podrán destinar
-
-a financiar mayores gastos por acuerdo de su Director.
-
-4. El recurso al endeudamiento está prohibido a las agencias estatales, salvo que por
-
-Ley se disponga lo contrario. No obstante, y con objeto de atender desfases temporales de
-
-tesorería, las agencias estatales pueden recurrir a la contratación de pólizas de crédito o
-
-préstamo, siempre que el saldo vivo no supere el 5 % de su presupuesto.
-
-5. La contratación de las agencias estatales se rige por la normativa aplicable al sector
-
-público. Las sociedades mercantiles y fundaciones creadas o participadas mayoritariamente
-
-por las agencias estatales, deberán ajustar su actividad contractual, en todo caso, a los
-
-principios de publicidad y concurrencia.
-
-Artículo 108 sexies.  Régimen presupuestario, de contabilidad y control económico
-
-financiero.
-
-1. El Consejo Rector elaborará y aprobará el anteproyecto de presupuesto de la agencia
-
-estatal, conforme a lo dispuesto en el contrato de gestión. El anteproyecto de presupuesto
-
-de la agencia estatal será remitido al Ministerio de adscripción para su examen, que dará
-
-posterior traslado del mismo al Ministerio de Hacienda. Una vez analizado por este último
-
-departamento ministerial, el anteproyecto se incorpora al de Presupuestos Generales del
-
-Estado para su aprobación por el Consejo de Ministros y remisión a las Cortes Generales,
-
-consolidándose con el de las restantes entidades que integran el sector público estatal.
-
-## Ficha `sub_div_014` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:b91b51f39d9a · fuente: - · ingesta: - -->
-
-2. La persona titular del Ministerio de Hacienda establece la estructura del presupuesto
-
-de las agencias estatales, así como la documentación que se debe acompañar al mismo.
-
-El presupuesto de gastos de las agencias estatales, tiene carácter limitativo por su
-
-importe global y carácter estimativo para la distribución de los créditos en categorías
-
-económicas, con excepción de los correspondientes a gastos de personal que en todo caso
-
-tienen carácter limitativo y vinculante por su cuantía total, y de las subvenciones nominativas
-
-y las atenciones protocolarias y representativas que tendrán carácter limitativo y vinculante
-
-cualquiera que sea el nivel de la clasificación económica al que se establezcan.
-
-3. La autorización de las variaciones presupuestarias corresponde:
-
-a) A la persona titular del Ministerio de Hacienda, las variaciones de la cuantía global del
-
-presupuesto y las que afecten a gastos de personal, a iniciativa del director y propuesta del
-
-Consejo Rector, salvo las previstas en la letra siguiente.
-
-Así mismo, corresponde a la persona titular del Ministerio de Hacienda acordar o
-
-denegar las modificaciones presupuestarias, en los supuestos de competencia de los
-
-directores de las agencias estatales, cuando exista informe negativo de la Intervención
-
-Delegada y el titular de la competencia lo remita en discrepancia al Ministro Hacienda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2113 –
-
-b) A la persona titular de la Dirección de la propia agencia estatal, todas las restantes
-
-variaciones, incluso en la cuantía global cuando sean financiadas con recursos derivados de
-
-los apartados b), e), f), y g) del artículo 108 quinquies por encima de los inicialmente
-
-presupuestados, no afecten a gastos de personal y existan garantías suficientes de su
-
-efectividad, dando cuenta inmediata a la Comisión de Control.
-
-4. Los remanentes de tesorería que resulten de la liquidación del ejercicio presupuestario
-
-no afectados a la financiación del presupuesto del ejercicio siguiente, podrán aplicarse al
-
-presupuesto de ingresos y destinarse a financiar incremento de gastos por acuerdo de la
-
-persona titular de la Dirección, dando cuenta a la Comisión de Control. Los déficits derivados
-
-del incumplimiento de la estimación de ingresos anuales se compensarán en la forma que se
-
-prevea en el contrato de gestión.
-
-5. Las agencias estatales podrán adquirir compromisos de gasto que hayan de
-
-extenderse a ejercicios posteriores a aquel en que se autoricen, siempre que no se superen
-
-alguno de los siguientes límites:
-
-a) El número de ejercicios a que pueden aplicarse los gastos no será superior a cuatro.
-
-b) El gasto que se impute a cada uno de los ejercicios posteriores no podrá exceder de
-
-la cantidad que resulte de aplicar al importe total de cada programa, excluido el capítulo de
-
-gastos de personal y los restantes créditos que tengan carácter vinculante, los siguientes
-
-porcentajes: El 70 por 100 en el ejercicio inmediato siguiente, el 60 por ciento en el segundo
-
-ejercicio y el 50 por ciento en los ejercicios tercero y cuarto.
-
-En el caso de gastos de personal o de otros que tengan carácter vinculante, podrán
-
-adquirirse compromisos de gasto con cargo a ejercicios futuros dentro de los límites
-
-señalados anteriormente, tomando como referencia de cálculo su dotación inicial.
-
-El Gobierno podrá acordar la modificación de los límites anteriores en los casos
-
-especialmente justificados. A estos efectos, la persona titular del Ministerio de Hacienda, a
-
-iniciativa de la agencia estatal correspondiente, elevará al Consejo de Ministros la oportuna
-
-propuesta, previo informe de la Dirección General de Presupuestos.
-
-6. La ejecución del presupuesto de las agencias estatales corresponde a sus órganos
-
-ejecutivos, que elaboran y remiten a la Comisión de Control, mensualmente, un estado de
-
-ejecución presupuestaria.
-
-7. Las agencias estatales deberán aplicar los principios contables que les corresponda
-
-de acuerdo con lo establecido en el artículo 121 de la Ley General Presupuestaria, con la
-
-finalidad de asegurar el adecuado reflejo de las operaciones, los costes y los resultados de
-
-su actividad, así como de facilitar datos e información con trascendencia económica.
-
-Corresponde a la Intervención General de la Administración del Estado establecer los
-
-criterios que precise la aplicación de la normativa contable a las agencias estatales, en los
-
-términos establecidos por la legislación presupuestaria para las entidades del sector público
-
-estatal.
-
-8. Las agencias estatales dispondrán de:
-
-a) Un sistema de información económica que:
-
-i) Muestre, a través de estados e informes, la imagen fiel del patrimonio, de la situación
-
-financiera, de los resultados y de la ejecución del presupuesto.
-
-ii) Proporcione información de costes sobre su actividad que sea suficiente para una
-
-correcta y eficiente adopción de decisiones.
-
-b) Un sistema de contabilidad de gestión que permita efectuar el seguimiento del
-
-cumplimiento de los compromisos asumidos en el contrato de gestión.
-
-La Intervención General de la Administración del Estado establece los requerimientos
-
-funcionales y, en su caso, los procedimientos informáticos, que deberán observar las
-
-agencias estatales para cumplir lo dispuesto en este artículo, de acuerdo con lo dispuesto en
-
-el artículo 125 de la Ley General Presupuestaria.
-
-9. Las cuentas anuales de las agencias estatales se formulan por la persona titular de la
-
-Dirección en el plazo de tres meses desde el cierre del ejercicio económico. Una vez
-
-auditadas dichas cuentas por la Intervención General de la Administración del Estado son NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2114 –
-
-sometidas al Consejo Rector, para su aprobación antes del 30 de junio del año siguiente al
-
-que se refieran.
-
-Una vez aprobadas por el Consejo Rector, las cuentas se remitirán a través de la
-
-Intervención General de la Administración del Estado al Tribunal de Cuentas para su
-
-fiscalización. Dicha remisión a la Intervención General se realizará dentro de los siete meses
-
-siguientes a la terminación del ejercicio económico.
-
-10. El control externo de la gestión económico-financiera de las agencias estatales
-
-corresponde al Tribunal de Cuentas de acuerdo con su normativa específica.
-
-El control interno de la gestión económico-financiera de las agencias estatales
-
-corresponde a la Intervención General de la Administración del Estado, y se realizará bajo
-
-las modalidades de control financiero permanente y de auditoría pública, en las condiciones
-
-y en los términos establecidos en la Ley General Presupuestaria. El control financiero
-
-permanente se realizará por las Intervenciones Delegadas en las Agencias Estatales, bajo la
-
-dependencia funcional de la Intervención General de la Administración del Estado.
-
-Sin perjuicio del control establecido en el párrafo anterior, las agencias estatales estarán
-
-sometidas a un control de eficacia y de supervisión continua que será ejercido, a través del
-
-## Ficha `sub_div_015` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:0df1d2973a67 · fuente: - · ingesta: - -->
-
-Artículo 109.  Definición.
-1. Son autoridades administrativas independientes de ámbito estatal las entidades de 
-derecho público que, vinculadas a la Administración General del Estado y con personalidad 
-jurídica propia, tienen atribuidas funciones de regulación o supervisión de carácter externo 
-sobre sectores económicos o actividades determinadas, por requerir su desempeño de 
-independencia funcional o una especial autonomía respecto de la Administración General del 
-Estado, lo que deberá determinarse en una norma con rango de Ley.
-2. Las autoridades administrativas independientes actuarán, en el desarrollo de su 
-actividad y para el cumplimiento de sus fines, con independencia de cualquier interés 
-empresarial o comercial.
-3. Con independencia de cuál sea su denominación, cuando una entidad tenga la 
-naturaleza jurídica de autoridad administrativa independiente deberá figurar en su 
-denominación la indicación «autoridad administrativa independiente» o su abreviatura 
-«A.A.I.».
-
-Artículo 110.  Régimen jurídico.
-1. Las autoridades administrativas independientes se regirán por su Ley de creación, sus 
-estatutos y la legislación especial de los sectores económicos sometidos a su supervisión y, 
-supletoriamente y en cuanto sea compatible con su naturaleza y autonomía, por lo dispuesto 
-en esta Ley, en particular lo dispuesto para organismos autónomos, la Ley del Procedimiento 
-Administrativo Común de las Administraciones Públicas, la Ley 47/2003, de 26 de 
-noviembre, el Real Decreto Legislativo 3/2011, de 14 de noviembre, la Ley 33/2003, de 3 de 
-noviembre, así como el resto de las normas de derecho administrativo general y especial 
-que le sea de aplicación. En defecto de norma administrativa, se aplicará el derecho común.
-2. Las autoridades administrativas independientes estarán sujetas al principio de 
-sostenibilidad financiera de acuerdo con lo previsto en la Ley Orgánica 2/2012, de 27 de 
-abril.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2115 –
-CAPÍTULO V
-De las sociedades mercantiles estatales
-
-Artículo 111.  Definición.
-1. Se entiende por sociedad mercantil estatal aquella sociedad mercantil sobre la que se 
-ejerce control estatal:
-a) Bien porque la participación directa, en su capital social de la Administración General 
-del Estado o alguna de las entidades que, conforme a lo dispuesto en el artículo 84, integran 
-el sector público institucional estatal, incluidas las sociedades mercantiles estatales, sea 
-superior al 50 por 100. Para la determinación de este porcentaje, se sumarán las 
-participaciones correspondientes a la Administración General del Estado y a todas las 
-entidades integradas en el sector público institucional estatal, en el caso de que en el capital 
-social participen varias de ellas.
-b) Bien porque la sociedad mercantil se encuentre en el supuesto previsto en el 
-artículo 4 de la Ley 24/1988, de 28 de julio, del Mercado de Valores respecto de la 
-Administración General del Estado o de sus organismos públicos vinculados o dependientes.
-2. En la denominación de las sociedades mercantiles que tengan la condición de 
-estatales deberá figurar necesariamente la indicación «sociedad mercantil estatal» o su 
-abreviatura «S.M.E.».
-
-Artículo 112.  Principios rectores.
-La Administración General del Estado y las entidades integrantes del sector público 
-institucional, en cuanto titulares del capital social de las sociedades mercantiles estatales, 
-perseguirán la eficiencia, transparencia y buen gobierno en la gestión de dichas sociedades 
-mercantiles, para lo cual promoverán las buenas prácticas y códigos de conducta adecuados 
-a la naturaleza de cada entidad. Todo ello sin perjuicio de la supervisión general que ejercerá 
-el accionista sobre el funcionamiento de la sociedad mercantil estatal, conforme prevé la 
-Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas.
-
-Artículo 113.  Régimen jurídico.
-Las sociedades mercantiles estatales se regirán por lo previsto en esta Ley, por lo 
-previsto en la Ley 33/2003, de 3 de noviembre, y por el ordenamiento jurídico privado, salvo 
-en las materias en que le sea de aplicación la normativa presupuestaria, contable, de 
-personal, de control económico-financiero y de contratación. En ningún caso podrán 
-disponer de facultades que impliquen el ejercicio de autoridad pública, sin perjuicio de que 
-excepcionalmente la ley pueda atribuirle el ejercicio de potestades administrativas.
-
-## Ficha `sub_div_016` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:4679075b51a0 · fuente: - · ingesta: - -->
-
-Artículo 125.  Causas y procedimiento para el ejercicio del derecho de separación de un 
-consorcio.
-1. Los miembros de un consorcio, al que le resulte de aplicación lo previsto en esta Ley o 
-en la Ley 7/1985, de 2 de abril, podrán separarse del mismo en cualquier momento siempre 
-que no se haya señalado término para la duración del consorcio.
-Cuando el consorcio tenga una duración determinada, cualquiera de sus miembros 
-podrá separase antes de la finalización del plazo si alguno de los miembros del consorcio 
-hubiera incumplido alguna de sus obligaciones estatutarias y, en particular, aquellas que 
-impidan cumplir con el fin para el que fue creado el consorcio, como es la obligación de 
-realizar aportaciones al fondo patrimonial.
-Cuando un municipio deje de prestar un servicio, de acuerdo con lo previsto en la 
-Ley 7/1985, de 2 de abril, y ese servicio sea uno de los prestados por el Consorcio al que 
-pertenece, el municipio podrá separarse del mismo.
-2. El derecho de separación habrá de ejercitarse mediante escrito notificado al máximo 
-órgano de gobierno del consorcio. En el escrito deberá hacerse constar, en su caso, el 
-incumplimiento que motiva la separación si el consorcio tuviera duración determinada, la 
-formulación de requerimiento previo de su cumplimiento y el transcurso del plazo otorgado 
-para cumplir tras el requerimiento.
-
-Artículo 126.  Efectos del ejercicio del derecho de separación de un consorcio.
-1. El ejercicio del derecho de separación produce la disolución del consorcio salvo que el 
-resto de sus miembros, de conformidad con lo previsto en sus estatutos, acuerden su 
-continuidad y sigan permaneciendo en el consorcio, al menos, dos Administraciones, o 
-entidades u organismos públicos vinculados o dependientes de más de una Administración.
-2. Cuando el ejercicio del derecho de separación no conlleve la disolución del consorcio 
-se aplicarán las siguientes reglas:
-a) Se calculará la cuota de separación que corresponda a quien ejercite su derecho de 
-separación, de acuerdo con la participación que le hubiera correspondido en el saldo 
-resultante del patrimonio neto, de haber tenido lugar la liquidación, teniendo en cuenta el 
-criterio de reparto dispuesto en los estatutos.
-A falta de previsión estatutaria, se considerará cuota de separación la que le hubiera 
-correspondido en la liquidación. En defecto de determinación de la cuota de liquidación se 
-tendrán en cuenta, tanto el porcentaje de las aportaciones al fondo patrimonial del consorcio 
-que haya efectuado quien ejerce el derecho de separación, como la financiación concedida 
-cada año. Si el miembro del consorcio que se separa no hubiere realizado aportaciones por 
-no estar obligado a ello, el criterio de reparto será la participación en los ingresos que, en su 
-caso, hubiera recibido durante el tiempo que ha pertenecido al consorcio.
-Se acordará por el consorcio la forma y condiciones en que tendrá lugar el pago de la 
-cuota de separación, en el supuesto en que esta resulte positiva, así como la forma y 
-condiciones del pago de la deuda que corresponda a quien ejerce el derecho de separación 
-si la cuota es negativa.
-La efectiva separación del consorcio se producirá una vez determinada la cuota de 
-separación, en el supuesto en que ésta resulte positiva, o una vez se haya pagado la deuda, 
-si la cuota es negativa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2121 –
-b) Si el consorcio estuviera adscrito, de acuerdo con lo previsto en la Ley, a la 
-Administración que ha ejercido el derecho de separación, tendrá que acordarse por el 
-consorcio a quien se adscribe, de las restantes Administraciones o entidades u organismos 
-públicos vinculados o dependientes de una Administración que permanecen en el consorcio, 
-en aplicación de los criterios establecidos en la Ley.
-
-Artículo 127.  Disolución del consorcio.
-1. La disolución del consorcio produce su liquidación y extinción. En todo caso será 
-causa de disolución que los fines para los que fue creado el consorcio hayan sido cumplidos.
-2. El máximo órgano de gobierno del consorcio al adoptar el acuerdo de disolución 
-nombrará un liquidador que será un órgano o entidad, vinculada o dependiente, de la 
-Administración Pública a la que el consorcio esté adscrito.
-La responsabilidad que le corresponda al empleado público como miembro de la entidad 
-u órgano liquidador será directamente asumida por la entidad o la Administración Pública 
-que lo designó, quien podrá exigir de oficio al empleado público la responsabilidad que, en 
-su caso, corresponda cuando haya concurrido dolo, culpa o negligencia graves conforme a 
-lo previsto en las leyes administrativas en materia de responsabilidad patrimonial.
-3. El liquidador calculará la cuota de liquidación que corresponda a cada miembro del 
-consorcio de conformidad con lo previsto en los estatutos. Si no estuviera previsto en los 
-estatutos, se calculará la mencionada cuota de acuerdo con la participación que le 
-corresponda en el saldo resultante del patrimonio neto tras la liquidación, teniendo en cuenta 
-que el criterio de reparto será el dispuesto en los estatutos.
-A falta de previsión estatutaria, se tendrán en cuenta tanto el porcentaje de las 
-aportaciones que haya efectuado cada miembro del consorcio al fondo patrimonial del 
-mismo como la financiación concedida cada año. Si alguno de los miembros del consorcio 
-no hubiere realizado aportaciones por no estar obligado a ello, el criterio de reparto será la 
-participación en los ingresos que, en su caso, hubiera recibido durante el tiempo que ha 
-pertenecido en el consorcio.
-4. Se acordará por el consorcio la forma y condiciones en que tendrá lugar el pago de la 
-cuota de liquidación en el supuesto en que ésta resulte positiva.
-5. Las entidades consorciadas podrán acordar, con la mayoría que se establezca en los 
-estatutos, o a falta de previsión estatutaria por unanimidad, la cesión global de activos y 
-pasivos a otra entidad del sector público jurídicamente adecuada con la finalidad de 
-mantener la continuidad de la actividad y alcanzar los objetivos del consorcio que se 
-extingue. La cesión global de activos y pasivos implicará la extinción sin liquidación del 
-consorcio cedente.
-CAPÍTULO VII
-De las fundaciones del sector público estatal
-
-## Ficha `sub_div_017` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:aefa807922fd · fuente: - · ingesta: - -->
-
-Artículo 114.  Creación y extinción.
-1. La creación de una sociedad mercantil estatal o la adquisición de este carácter de 
-forma sobrevenida será autorizada mediante acuerdo del Consejo de Ministros que deberá 
-ser acompañado de una propuesta de estatutos y de un plan de actuación que contendrá, al 
-menos:
-a) Las razones que justifican la creación de la sociedad por no poder asumir esas 
-funciones otra entidad ya existente, así como la inexistencia de duplicidades. A estos 
-efectos, deberá dejarse constancia del análisis realizado sobre la existencia de órganos o 
-entidades que desarrollan actividades análogas sobre el mismo territorio y población y las 
-razones por las que la creación de la nueva sociedad no entraña duplicidad con entidades 
-existentes.
-b) Un análisis que justifique que la forma jurídica propuesta resulta más eficiente frente a 
-la creación de un organismo público u otras alternativas de organización que se hayan 
-descartado.
-c) Los objetivos anuales y los indicadores para medirlos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2116 –
-Al acuerdo de creación de la sociedad mercantil estatal se acompañará un informe 
-preceptivo favorable del Ministerio de Hacienda y Administraciones Públicas o la 
-Intervención General de la Administración del Estado, según se determine 
-reglamentariamente, que valorará el cumplimiento de lo previsto en este artículo.
-El Programa de Actuación Plurianual que conforme a la Ley 47/2003, de 26 de 
-noviembre, deben elaborar las sociedades cada año incluirá un plan de actuación anual que 
-servirá de base para el control de eficacia de la sociedad. La falta de aprobación del plan de 
-actuación dentro del plazo anual fijado, por causa imputable a la sociedad y hasta tanto se 
-subsane la omisión, llevará aparejada la paralización de las aportaciones que deban 
-realizarse a favor de la sociedad con cargo a los presupuestos generales del Estado.
-2. La liquidación de una sociedad mercantil estatal recaerá en un órgano de la 
-Administración General del Estado o en una entidad integrante del sector público 
-institucional estatal.
-La responsabilidad que le corresponda al empleado público como miembro de la entidad 
-u órgano liquidador será directamente asumida por la entidad o la Administración General 
-del Estado que lo designó, quien podrá exigir de oficio al empleado público la 
-responsabilidad que, en su caso, corresponda cuando concurra dolo, culpa o negligencia 
-grave conforme a lo previsto en las leyes administrativas en materia de responsabilidad 
-patrimonial.
-
-Artículo 115.  Régimen de responsabilidad aplicable a los miembros de los consejos de 
-administración de las sociedades mercantiles estatales designados por la Administración 
-General del Estado.
-1. La responsabilidad que le corresponda al empleado público como miembro del 
-consejo de administración será directamente asumida por la Administración General del 
-Estado que lo designó.
-2. La Administración General del Estado podrá exigir de oficio al empleado público que 
-designó como miembro del consejo de administración la responsabilidad en que hubiera 
-incurrido por los daños y perjuicios causados en sus bienes o derechos cuando hubiera 
-concurrido dolo, o culpa o negligencia graves, conforme a lo previsto en las leyes 
-administrativas en materia de responsabilidad patrimonial.
-
-Artículo 116.  Tutela.
-1. Al autorizar la constitución de una sociedad mercantil estatal con forma de sociedad 
-anónima, de acuerdo con lo previsto en el artículo 166.2 de la Ley 33/2003, de 3 de 
-noviembre, el Consejo de Ministros podrá atribuir a un Ministerio, cuyas competencias 
-guarden una relación específica con el objeto social de la sociedad, la tutela funcional de la 
-misma.
-2. En ausencia de esta atribución expresa corresponderá íntegramente al Ministerio de 
-Hacienda y Administraciones Públicas el ejercicio de las facultades que esta Ley y la 
-Ley 33/2003, de 3 de noviembre, otorgan para la supervisión de la actividad de la sociedad.
-3. El Ministerio de tutela ejercerá el control de eficacia e instruirá a la sociedad respecto 
-a las líneas de actuación estratégica y establecerá las prioridades en la ejecución de las 
-mismas, y propondrá su incorporación a los Presupuestos de Explotación y Capital y 
-Programas de Actuación Plurianual, previa conformidad, en cuanto a sus aspectos 
-financieros, de la Dirección General del Patrimonio del Estado si se trata de sociedades cuyo 
-capital corresponda íntegramente a la Administración General del Estado, o del organismo 
-público que sea titular de su capital.
-4. En casos excepcionales, debidamente justificados, el titular del departamento al que 
-corresponda su tutela podrá dar instrucciones a las sociedades, para que realicen 
-determinadas actividades, cuando resulte de interés público su ejecución.
-5. Cuando las instrucciones que imparta el Ministerio de tutela impliquen una variación 
-de los Presupuestos de Explotación y Capital de acuerdo con lo dispuesto en la Ley 47/2003, 
-de 26 de noviembre, el órgano de administración no podrá iniciar la cumplimentación de la 
-instrucción sin contar con la autorización del órgano competente para efectuar la 
-modificación correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2117 –
-6. En este caso, los administradores de las sociedades a las que se hayan impartido 
-estas instrucciones actuarán diligentemente para su ejecución, y quedarán exonerados de la 
-responsabilidad prevista en el artículo 236 del Real Decreto Legislativo 1/2010, de 2 de julio, 
-por el que se aprueba el texto refundido de la Ley de Sociedades de Capital, si del 
-cumplimiento de dichas instrucciones se derivaren consecuencias lesivas.
-
-## Ficha `sub_div_018` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:da74128096f3 · fuente: - · ingesta: - -->
-
-Artículo 133.  Creación de fundaciones del sector público estatal.
-1. La creación de las fundaciones del sector público estatal o la adquisición de este 
-carácter de forma sobrevenida se realizará por ley que establecerá los fines de la fundación 
-y, en su caso, los recursos económicos con los que se le dota.
-2. El anteproyecto de ley de creación de una fundación del sector público estatal que se 
-eleve al Consejo de Ministros deberá ser acompañado de una propuesta de estatutos y del 
-plan de actuación, de conformidad con lo previsto en el artículo 92, junto con el informe 
-preceptivo favorable del Ministerio de Hacienda y Administraciones Públicas o la 
-Intervención General de la Administración del Estado, según se determine 
-reglamentariamente.
-3. Los estatutos de las fundaciones del sector público estatal se aprobarán por Real 
-Decreto de Consejo de Ministros, a propuesta conjunta del titular del Ministerio de Hacienda 
-y Administraciones Públicas y del Ministerio que ejerza el protectorado, que estará 
-determinado en sus Estatutos. No obstante, por Acuerdo del Consejo de Ministros podrá 
-modificarse el Ministerio al que se adscriba inicialmente la fundación.
-
-Artículo 134.  Protectorado.
-El Protectorado de las fundaciones del sector público será ejercido por el órgano de la 
-Administración de adscripción que tenga atribuida tal competencia, que velará por el 
-cumplimiento de las obligaciones establecidas en la normativa sobre fundaciones, sin 
-perjuicio del control de eficacia y la supervisión continua al que están sometidas de acuerdo 
-con lo previsto en esta Ley.
-
-Artículo 135.  Estructura organizativa.
-En las fundaciones del sector público estatal la mayoría de miembros del patronato serán 
-designados por los sujetos del sector público estatal.
-La responsabilidad que le corresponda al empleado público como miembro del patronato 
-será directamente asumida por la entidad o la Administración General del Estado que lo 
-designó. La Administración General del Estado podrá exigir de oficio al empleado público 
-que designó a esos efectos la responsabilidad en que hubiera incurrido por los daños y 
-perjuicios causados en sus bienes o derechos cuando hubiera concurrido dolo, o culpa o 
-negligencia graves, conforme a lo previsto en las leyes administrativas en materia de 
-responsabilidad patrimonial.
-
-Artículo 136.  Fusión, disolución, liquidación y extinción.
-A las fundaciones del sector público estatal le resultará de aplicación el régimen de 
-fusión, disolución, liquidación y extinción previsto en los artículos 94, 96 y 97.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2124 –
-CAPÍTULO VIII
-De los fondos carentes de personalidad jurídica del sector público estatal
-
-Artículo 137.  Creación y extinción.
-1. La creación de fondos carentes de personalidad jurídica en el sector público estatal se 
-efectuará por Ley. La norma de creación determinará expresamente su adscripción a la 
-Administración General del Estado.
-2. Con independencia de su creación por Ley se extinguirán por norma de rango 
-reglamentario.
-3. En la denominación de los fondos carentes de personalidad jurídica deberá figurar 
-necesariamente la indicación «fondo carente de personalidad jurídica» o su abreviatura 
-«F.C.P.J».
-
-Artículo 138.  Régimen jurídico.
-Los fondos carentes de personalidad jurídica se regirán por lo dispuesto en esta Ley, en 
-su norma de creación, y el resto de las normas de derecho administrativo general y especial 
-que le sea de aplicación.
-
-Artículo 139.  Régimen presupuestario, de contabilidad y de control económico-financiero.
-Los fondos carentes de personalidad jurídica estarán sujetos al régimen de 
-presupuestación, contabilidad y control previsto en la Ley 47/2003, de 26 de noviembre.
-TÍTULO III
-Relaciones interadministrativas
-CAPÍTULO I
-Principios generales de las relaciones interadministrativas
-
-Artículo 140.  Principios de las relaciones interadministrativas.
-1. Las diferentes Administraciones Públicas actúan y se relacionan con otras 
-Administraciones y entidades u organismos vinculados o dependientes de éstas de acuerdo 
-con los siguientes principios:
-a) Lealtad institucional.
-b) Adecuación al orden de distribución de competencias establecido en la Constitución y 
-en los Estatutos de Autonomía y en la normativa del régimen local.
-c) Colaboración, entendido como el deber de actuar con el resto de Administraciones 
-Públicas para el logro de fines comunes.
-d) Cooperación, cuando dos o más Administraciones Públicas, de manera voluntaria y en 
-ejercicio de sus competencias, asumen compromisos específicos en aras de una acción 
-común.
-e) Coordinación, en virtud del cual una Administración Pública y, singularmente, la 
-Administración General del Estado, tiene la obligación de garantizar la coherencia de las 
-actuaciones de las diferentes Administraciones Públicas afectadas por una misma materia 
-para la consecución de un resultado común, cuando así lo prevé la Constitución y el resto 
-del ordenamiento jurídico.
-f) Eficiencia en la gestión de los recursos públicos, compartiendo el uso de recursos 
-comunes, salvo que no resulte posible o se justifique en términos de su mejor 
-aprovechamiento.
-g) Responsabilidad de cada Administración Pública en el cumplimiento de sus 
-obligaciones y compromisos.
-h) Garantía e igualdad en el ejercicio de los derechos de todos los ciudadanos en sus 
-relaciones con las diferentes Administraciones.
-i) Solidaridad interterritorial de acuerdo con la Constitución.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2125 –
-2. En lo no previsto en el presente Título, las relaciones entre la Administración General 
-del Estado o las Administraciones de las Comunidades Autónomas con las Entidades que 
-integran la Administración Local se regirán por la legislación básica en materia de régimen 
-local.
-CAPÍTULO II
-Deber de colaboración
-
-## Ficha `sub_div_019` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:9784481107ee · fuente: - · ingesta: - -->
-
-Artículo 128.  Definición y actividades propias.
-1. Son fundaciones del sector público estatal aquellas que reúnan alguno de los 
-requisitos siguientes:
-a) Que se constituyan de forma inicial, con una aportación mayoritaria, directa o 
-indirecta, de la Administración General del Estado o cualquiera de los sujetos integrantes del 
-sector público institucional estatal, o bien reciban dicha aportación con posterioridad a su 
-constitución.
-b) Que el patrimonio de la fundación esté integrado en más de un 50 por ciento por 
-bienes o derechos aportados o cedidos por la Administración General del Estado o 
-cualquiera de los sujetos integrantes del sector público institucional estatal con carácter 
-permanente.
-c) La mayoría de derechos de voto en su patronato corresponda a representantes de la 
-Administración General del Estado o del sector público institucional estatal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2122 –
-2. Son actividades propias de las fundaciones del sector público estatal las realizadas, 
-sin ánimo de lucro, para el cumplimiento de fines de interés general, con independencia de 
-que el servicio se preste de forma gratuita o mediante contraprestación.
-Únicamente podrán realizar actividades relacionadas con el ámbito competencial de las 
-entidades del sector público fundadoras, debiendo coadyuvar a la consecución de los fines 
-de las mismas, sin que ello suponga la asunción de sus competencias propias, salvo 
-previsión legal expresa. Las fundaciones no podrán ejercer potestades públicas.
-En la denominación de las fundaciones del sector público estatal deberá figurar 
-necesariamente la indicación «fundación del sector público» o su abreviatura «F.S.P.».
-3. Para la financiación de las actividades y el mantenimiento de la fundación, debe 
-haberse previsto la posibilidad de que en el patrimonio de las fundaciones del sector público 
-pueda existir aportación del sector privado de forma no mayoritaria.
-
-Artículo 129.  Régimen de adscripción de las fundaciones.
-1. Los estatutos de cada fundación determinarán la Administración Pública a la que 
-estará adscrita de conformidad con lo previsto en este artículo.
-2. De acuerdo con los siguientes criterios, ordenados por prioridad en su aplicación, 
-referidos a la situación en el primer día del ejercicio presupuestario, la fundación del sector 
-público quedará adscrita, en cada ejercicio presupuestario y por todo este periodo, a la 
-Administración Pública que:
-a) Disponga de mayoría de patronos.
-b) Tenga facultades para nombrar o destituir a la mayoría de los miembros de los 
-órganos ejecutivos.
-c) Tenga facultades para nombrar o destituir a la mayoría de los miembros del personal 
-directivo.
-d) Tenga facultades para nombrar o destituir a la mayoría de los miembros del patronato.
-e) Financie en más de un cincuenta por ciento, en su defecto, en mayor medida la 
-actividad desarrollada por la fundación, teniendo en cuenta tanto la aportación del fondo 
-patrimonial como la financiación concedida cada año.
-f) Ostente el mayor porcentaje de participación en el fondo patrimonial.
-g) Si la aplicación de los anteriores no resultara determinante, se adscribirá a la 
-Administración General del Estado, y, en el caso de que ésta no participe, se adscribirá a la 
-administración que decida su patronato.
-3. En el supuesto de que participen en la fundación entidades privadas sin ánimo de 
-lucro, la fundación del sector público estará adscrita a la Administración que resulte de 
-acuerdo con los criterios establecidos en el apartado anterior.
-4. El cambio de adscripción a una Administración Pública, cualquiera que fuere su causa, 
-conllevará la modificación de los estatutos que deberá realizarse en un plazo no superior a 
-tres meses, contados desde el inicio del ejercicio presupuestario siguiente a aquél en se 
-produjo el cambio de adscripción.
-5. Las fundaciones estarán sujetas al régimen presupuestario, económico financiero y de 
-control de la Administración Pública a la que estén adscritas.
-
-Artículo 130.  Régimen jurídico.
-Las fundaciones del sector público estatal se rigen por lo previsto en esta Ley, por la 
-Ley 50/2002, de 26 de diciembre, de Fundaciones, la legislación autonómica que resulte 
-aplicable en materia de fundaciones, y por el ordenamiento jurídico privado, salvo en las 
-materias en que le sea de aplicación la normativa presupuestaria, contable, de control 
-económico-financiero y de contratación del sector público.
-
-Artículo 131.  Régimen de contratación.
-La contratación de las fundaciones del sector público estatal se ajustará a lo dispuesto 
-en la legislación sobre contratación del sector público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2123 –
-
-Artículo 132.  Régimen presupuestario, de contabilidad, de control económico-financiero y 
-de personal.
-1. Las fundaciones del sector público estatal elaborarán anualmente un presupuesto de 
-explotación y capital, que se integrarán con el Presupuesto General del Estado y formularán 
-y presentarán sus cuentas de acuerdo con los principios y normas de contabilidad recogidos 
-en la adaptación del Plan General de Contabilidad a las entidades sin fines lucrativos y 
-disposiciones que lo desarrollan, así como la normativa vigente sobre fundaciones.
-2. Las fundaciones del sector público estatal aplicarán el régimen presupuestario, 
-económico financiero, de contabilidad, y de control establecido por la Ley 47/2003, de 26 de 
-noviembre, y sin perjuicio de las competencias atribuidas al Tribunal de Cuentas, estarán 
-sometidas al control de la Intervención General de la Administración del Estado.
-3. El personal de las fundaciones del sector público estatal, incluido el que tenga 
-condición de directivo, se regirá por el Derecho laboral, así como por las normas que le sean 
-de aplicación en función de su adscripción al sector público estatal, incluyendo entre las 
-mismas la normativa presupuestaria así como lo que se establezca en las Leyes de 
-Presupuestos Generales del Estado.
-
-## Ficha `sub_div_020` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:607a0ee339ec · fuente: - · ingesta: - -->
-
-Artículo 157.  Reutilización de sistemas y aplicaciones de propiedad de la Administración.
-1. Las Administraciones pondrán a disposición de cualquiera de ellas que lo solicite las 
-aplicaciones, desarrolladas por sus servicios o que hayan sido objeto de contratación y de 
-cuyos derechos de propiedad intelectual sean titulares, salvo que la información a la que 
-estén asociadas sea objeto de especial protección por una norma. Las Administraciones 
-cedentes y cesionarias podrán acordar la repercusión del coste de adquisición o fabricación 
-de las aplicaciones cedidas.
-2. Las aplicaciones a las que se refiere el apartado anterior podrán ser declaradas como 
-de fuentes abiertas, cuando de ello se derive una mayor transparencia en el funcionamiento 
-de la Administración Pública o se fomente con ello la incorporación de los ciudadanos a la 
-Sociedad de la información.
-3. Las Administraciones Públicas, con carácter previo a la adquisición, desarrollo o al 
-mantenimiento a lo largo de todo el ciclo de vida de una aplicación, tanto si se realiza con 
-medios propios o por la contratación de los servicios correspondientes, deberán consultar en 
-el directorio general de aplicaciones, dependiente de la Administración General del Estado, 
-si existen soluciones disponibles para su reutilización, que puedan satisfacer total o 
-parcialmente las necesidades, mejoras o actualizaciones que se pretenden cubrir, y siempre 
-que los requisitos tecnológicos de interoperabilidad y seguridad así lo permitan.
-En este directorio constarán tanto las aplicaciones disponibles de la Administración 
-General del Estado como las disponibles en los directorios integrados de aplicaciones del 
-resto de Administraciones.
-En el caso de existir una solución disponible para su reutilización total o parcial, las 
-Administraciones Públicas estarán obligadas a su uso, salvo que la decisión de no reutilizarla 
-se justifique en términos de eficiencia conforme al artículo 7 de la Ley Orgánica 2/2012, 
-de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-
-## Ficha `sub_div_021` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:28c6ecc77c63 · fuente: - · ingesta: - -->
-
-Artículo 153.  Comisiones Bilaterales de Cooperación.
-1. Las Comisiones Bilaterales de Cooperación son órganos de cooperación de 
-composición bilateral que reúnen, por un número igual de representantes, a miembros del 
-Gobierno, en representación de la Administración General del Estado, y miembros del 
-Consejo de Gobierno de la Comunidad Autónoma o representantes de la Ciudad de Ceuta o 
-de la Ciudad de Melilla.
-2. Las Comisiones Bilaterales de Cooperación ejercen funciones de consulta y adopción 
-de acuerdos que tengan por objeto la mejora de la coordinación entre las respectivas 
-Administraciones en asuntos que afecten de forma singular a la Comunidad Autónoma, a la 
-Ciudad de Ceuta o a la Ciudad de Melilla.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2130 –
-3. Para el desarrollo de su actividad, las Comisiones Bilaterales de Cooperación podrán 
-crear Grupos de trabajo y podrán convocarse y adoptar acuerdos por videoconferencia o por 
-medios electrónicos.
-4. Las decisiones adoptadas por las Comisiones Bilaterales de Cooperación revestirán la 
-forma de Acuerdos y serán de obligado cumplimiento, cuando así se prevea expresamente, 
-para las dos Administraciones que lo suscriban y en ese caso serán exigibles conforme a lo 
-establecido en la Ley 29/1998, de 13 de julio. El acuerdo será certificado en acta.
-5. Lo previsto en este artículo será de aplicación sin perjuicio de las peculiaridades que, 
-de acuerdo con las finalidades básicas previstas, se establezcan en los Estatutos de 
-Autonomía en materia de organización y funciones de las comisiones bilaterales.
-
-Artículo 154.  Comisiones Territoriales de Coordinación.
-1. Cuando la proximidad territorial o la concurrencia de funciones administrativas así lo 
-requiera, podrán crearse Comisiones Territoriales de Coordinación, de composición 
-multilateral, entre Administraciones cuyos territorios sean coincidentes o limítrofes, para 
-mejorar la coordinación de la prestación de servicios, prevenir duplicidades y mejorar la 
-eficiencia y calidad de los servicios. En función de las Administraciones afectadas por razón 
-de la materia, estas Comisiones podrán estar formadas por:
-a) Representantes de la Administración General del Estado y representantes de las 
-Entidades Locales.
-b) Representantes de las Comunidades Autónomas y representantes de las Entidades 
-locales.
-c) Representantes de la Administración General del Estado, representantes de las 
-Comunidades Autónomas y representantes de las Entidades Locales.
-2. Las decisiones adoptadas por las Comisiones Territoriales de Cooperación revestirán 
-la forma de Acuerdos, que serán certificados en acta y serán de obligado cumplimiento para 
-las Administraciones que lo suscriban y exigibles conforme a lo establecido en la 
-Ley 29/1998, de 13 de julio.
-3. El régimen de las convocatorias y la secretaría será el mismo que el establecido para 
-las Conferencias Sectoriales en los artículos 149 y 150, salvo la regla prevista sobre quién 
-debe ejercer las funciones de secretario, que se designará según su reglamento interno de 
-funcionamiento.
-CAPÍTULO IV
-Relaciones electrónicas entre las Administraciones
-
-Artículo 155.  Transmisiones de datos entre Administraciones Públicas.
-1. De conformidad con lo dispuesto en el Reglamento (UE) 2016/679 del Parlamento 
-Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas 
-físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos 
-datos y por el que se deroga la Directiva 95/46/CE y en la Ley Orgánica 3/2018, de 5 de 
-diciembre, de Protección de Datos Personales y garantía de los derechos digitales y su 
-normativa de desarrollo, cada Administración deberá facilitar el acceso de las restantes 
-Administraciones Públicas a los datos relativos a los interesados que obren en su poder, 
-especificando las condiciones, protocolos y criterios funcionales o técnicos necesarios para 
-acceder a dichos datos con las máximas garantías de seguridad, integridad y disponibilidad.
-2. En ningún caso podrá procederse a un tratamiento ulterior de los datos para fines 
-incompatibles con el fin para el cual se recogieron inicialmente los datos personales. De 
-acuerdo con lo previsto en el artículo 5.1.b) del Reglamento (UE) 2016/679, no se 
-considerará incompatible con los fines iniciales el tratamiento ulterior de los datos personales 
-con fines de archivo en interés público, fines de investigación científica e histórica o fines 
-estadísticos.
-3. Fuera del caso previsto en el apartado anterior y siempre que las leyes especiales 
-aplicables a los respectivos tratamientos no prohíban expresamente el tratamiento ulterior de 
-los datos para una finalidad distinta, cuando la Administración Pública cesionaria de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2131 –
-datos pretenda el tratamiento ulterior de los mismos para una finalidad que estime 
-compatible con el fin inicial, deberá comunicarlo previamente a la Administración Pública 
-cedente a los efectos de que esta pueda comprobar dicha compatibilidad. La Administración 
-Pública cedente podrá, en el plazo de diez días oponerse motivadamente. Cuando la 
-Administración cedente sea la Administración General del Estado podrá en este supuesto, 
-excepcionalmente y de forma motivada, suspender la transmisión de datos por razones de 
-seguridad nacional de forma cautelar por el tiempo estrictamente indispensable para su 
-preservación. En tanto que la Administración Pública cedente no comunique su decisión a la 
-cesionaria esta no podrá emplear los datos para la nueva finalidad pretendida.
-Se exceptúan de lo dispuesto en el párrafo anterior los supuestos en que el tratamiento 
-para otro fin distinto de aquel para el que se recogieron los datos personales esté previsto en 
-una norma con rango de ley de conformidad con lo previsto en el artículo 23.1 del 
-Reglamento (UE) 2016/679.
-
-Artículo 156.  Esquema Nacional de Interoperabilidad y Esquema Nacional de Seguridad.
-1. El Esquema Nacional de Interoperabilidad comprende el conjunto de criterios y 
-recomendaciones en materia de seguridad, conservación y normalización de la información, 
-de los formatos y de las aplicaciones que deberán ser tenidos en cuenta por las 
-Administraciones Públicas para la toma de decisiones tecnológicas que garanticen la 
-interoperabilidad.
-2. El Esquema Nacional de Seguridad tiene por objeto establecer la política de seguridad 
-en la utilización de medios electrónicos en el ámbito de la presente Ley, y está constituido 
-por los principios básicos y requisitos mínimos que garanticen adecuadamente la seguridad 
-de la información tratada.
-
-## Ficha `sub_div_022` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:98e6d34d552a · fuente: - · ingesta: - -->
-
-Artículo 158.  Transferencia de tecnología entre Administraciones.
-
-1. Las Administraciones Públicas mantendrán directorios actualizados de aplicaciones
-
-para su libre reutilización, de conformidad con lo dispuesto en el Esquema Nacional de
-
-Interoperabilidad. Estos directorios deberán ser plenamente interoperables con el directorio NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2132 –
-
-general de la Administración General del Estado, de modo que se garantice su
-
-compatibilidad informática e interconexión.
-
-2. La Administración General del Estado, mantendrá un directorio general de
-
-aplicaciones para su reutilización, prestará apoyo para la libre reutilización de aplicaciones e
-
-impulsará el desarrollo de aplicaciones, formatos y estándares comunes en el marco de los
-
-esquemas nacionales de interoperabilidad y seguridad.
-
-Disposición adicional primera.  Administración de los Territorios Históricos del País Vasco.
-
-En la Comunidad Autónoma del País Vasco, a efectos de lo dispuesto en el artículo
-
-segundo, se entenderá por Administraciones Públicas las Diputaciones Forales y las
-
-Administraciones institucionales de ellas dependientes o vinculadas.
-
-Disposición adicional segunda.  Delegados del Gobierno en las Ciudades de Ceuta y
-
-Melilla.
-
-1. En las Ciudades de Ceuta y Melilla existirá un Delegado del Gobierno que
-
-representará al Gobierno de la Nación en su territorio.
-
-2. Las disposiciones contenidas en la presente Ley que hagan referencia a los
-
-Delegados del Gobierno en las Comunidades Autónomas se deberán entender también
-
-referidas a los Delegados del Gobierno en las Ciudades de Ceuta y Melilla.
-
-3. En las Ciudades de Ceuta y Melilla existirá una Comisión de asistencia al Delegado
-
-del Gobierno, presidida por él mismo e integrada por el Secretario General y los
-
-responsables de los servicios territoriales. A sus sesiones deberán asistir los titulares de los
-
-órganos y servicios territoriales, tanto integrados como no integrados que el Delegado del
-
-Gobierno considere oportuno.
-
-Disposición adicional tercera.  Relaciones con las ciudades de Ceuta y Melilla.
-
-Lo dispuesto en esta Ley sobre las relaciones entre la Administración General del Estado
-
-y las Administraciones de las Comunidades Autónomas será de aplicación a las relaciones
-
-con las Ciudades de Ceuta y Melilla en la medida en que afecte al ejercicio de las
-
-competencias estatutariamente asumidas.
-
-Disposición adicional cuarta.  Adaptación de entidades y organismos públicos existentes
-
-en el ámbito estatal.
-
-Las entidades con régimen jurídico específico a la entrada en vigor de esta ley se
-
-seguirán rigiendo por su legislación específica, manteniendo su naturaleza jurídica, y
-
-únicamente de forma supletoria, y en tanto resulte compatible con su legislación específica
-
-por lo previsto en esta ley.
-
-Los demás organismos y entidades, a los que se refiere el artículo 84.1 de esta ley,
-
-existentes en el momento de la entrada en vigor de la misma, deberán adaptarse a su
-
-contenido antes del 1 de octubre de 2024, rigiéndose hasta que se realice la adaptación por
-
-su normativa específica.
-
-La adaptación se realizará preservando las actuales especialidades de los organismos y
-
-entidades en materia de personal, patrimonio, régimen presupuestario, contabilidad, control
-
-económico-financiero y de operaciones como agente de financiación, incluyendo, respecto a
-
-estas últimas, el sometimiento, en su caso, al ordenamiento jurídico privado. Las
-
-especialidades se preservarán siempre que no hubieran generado deficiencias importantes
-
-en el control de ingresos y gastos causantes de una situación de desequilibrio financiero en
-
-el momento de su adaptación.
-
-Las entidades que no tuvieran la consideración de poder adjudicador, preservarán esta
-
-especialidad en tanto no se oponga a la normativa comunitaria.
-
-Disposición adicional quinta.  Gestión compartida de servicios comunes de los organismos
-
-públicos estatales existentes.
-
-1. Los organismos públicos integrantes del sector público estatal a la entrada en vigor de
-
-esta ley compartirán la organización y gestión de sus servicios comunes salvo que la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2133 –
-
-decisión de no compartirlos se justifique, en una memoria elaborada al efecto y que se
-
-dirigirá al Ministerio de Hacienda y Administraciones Públicas, en términos de eficiencia,
-
-conforme al artículo 7 de la Ley Orgánica 2/2012, de 27 de abril, en razones de seguridad
-
-nacional, o cuando la organización y gestión compartida afecte a servicios que deban
-
-prestarse de forma autónoma en atención a la independencia del organismo público.
-
-2. La organización y gestión compartida de los servicios comunes a los que se refiere el
-
-artículo 95 podrá realizarse de las formas siguientes:
-
-a) Mediante su coordinación por el departamento con competencias en materia de
-
-Hacienda pública o por un organismo autónomo vinculado o dependiente del mismo.
-
-b) Mediante su coordinación por el departamento al que esté vinculado o del que
-
-dependa el organismo público.
-
-c) Mediante su coordinación por el organismo público al que esté vinculado o del que
-
-dependa a su vez el organismo público.
-
-Disposición adicional sexta.  Transformación de los medios propios estatales existentes.
-
-Todas las entidades y organismos públicos que en el momento de la entrada en vigor de
-
-esta Ley tengan la condición de medio propio en el ámbito estatal deberán adaptarse a lo
-
-previsto en esta Ley en el plazo de seis meses a contar desde su entrada en vigor.
-
-Disposición adicional séptima.  Registro Electrónico estatal de Órganos e Instrumentos de
-
-Cooperación.
-
-1. La Administración General del Estado mantendrá actualizado un registro electrónico
-
-de los órganos de cooperación en los que participa ella o alguno de sus organismos públicos
-
-o entidades vinculados o dependientes y de convenios celebrados con el resto de
-
-Administraciones Públicas. Este registro será dependiente de la Secretaría de Estado de
-
-Administraciones Públicas.
-
-2. La creación, modificación o extinción de los órganos de cooperación, así como la
-
-suscripción, extinción, prórroga o modificación de cualquier convenio celebrado por la
-
-Administración General del Estado o alguno de sus organismos públicos o entidades
-
-vinculados o dependientes deberá ser comunicada por el órgano de ésta que lo haya
-
-suscrito, en el plazo de cinco días desde que ocurra el hecho inscribible, al Registro
-
-Electrónico estatal de Órganos e Instrumentos de Cooperación.
-
-3. Los Departamentos Ministeriales que ejerzan la Secretaría de los órganos de
-
-cooperación deberán comunicar al registro antes del 30 de enero de cada año los órganos
-
-de cooperación que hayan extinguido.
-
-4. El Ministro de Hacienda y Administraciones Públicas elevará anualmente al Consejo
-
-de Ministros un informe sobre la actividad de los órganos de cooperación existentes, así
-
-como sobre los convenios vigentes a partir de los datos y análisis proporcionados por el
-
-Registro Electrónico estatal de Órganos e Instrumentos de Cooperación.
-
-## Ficha `sub_div_023` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:1170f488b19c · fuente: - · ingesta: - -->
-
-Los servicios territoriales que, a la entrada en vigor de esta Ley, estuviesen integrados en
-
-las Delegaciones del Gobierno continuarán en esta situación, siendo aplicable a los mismos
-
-lo previsto en la presente Ley.
-
-Disposición adicional decimoséptima.  Régimen jurídico de la Agencia Estatal de
-
-Administración Tributaria.
-
-La Agencia Estatal de Administración Tributaria se regirá por su legislación específica y
-
-únicamente de forma supletoria y en tanto resulte compatible con su legislación específica
-
-por lo previsto en esta Ley.
-
-El acceso, la cesión o la comunicación de información de naturaleza tributaria se regirán
-
-en todo caso por su legislación específica.
-
-Disposición adicional decimoctava.  Régimen jurídico del Centro Nacional de Inteligencia.
-
-La actuación administrativa de los órganos competentes del Centro Nacional de
-
-Inteligencia se regirá por lo previsto en su normativa específica y en lo no previsto en ella, en
-
-cuanto sea compatible con su naturaleza y funciones propias, por lo dispuesto en la presente
-
-Ley.
-
-Disposición adicional decimonovena.  Régimen jurídico del Banco de España.
-
-El Banco de España en su condición de banco central nacional se regirá, en primer
-
-término, por lo dispuesto en el Tratado de Funcionamiento de la Unión Europea, los
-
-Estatutos del Sistema Europeo de Bancos Centrales y del Banco Central Europeo, el
-
-Reglamento (UE) n.º 1024/2013 del Consejo, de 15 de octubre de 2013 y la Ley 13/1994,
-
-de 1 de junio, de Autonomía del Banco de España.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2136 –
-
-En lo no previsto en las referidas normas y en cuanto sea compatible con su naturaleza y
-
-funciones será de aplicación lo previsto en la presente Ley.
-
-Disposición adicional vigésima.  Régimen jurídico del Fondo de Reestructuración
-
-Ordenada Bancaria.
-
-El Fondo de Reestructuración Ordenada Bancaria tendrá la consideración de autoridad
-
-administrativa independiente de conformidad con lo previsto en esta Ley.
-
-Disposición adicional vigesimoprimera.  Órganos Colegiados de Gobierno.
-
-Las disposiciones previstas en esta Ley relativas a los órganos colegiados no serán de
-
-aplicación a los órganos Colegiados del Gobierno de la Nación, los órganos colegiados de
-
-Gobierno de las Comunidades Autónomas y los órganos colegiados de gobierno de las
-
-Entidades Locales.
-
-Disposición adicional vigesimosegunda.  Actuación administrativa de los órganos
-
-constitucionales del Estado y de los órganos legislativos y de control autonómicos.
-
-La actuación administrativa de los órganos competentes del Congreso de los Diputados,
-
-del Senado, del Consejo General del Poder Judicial, del Tribunal Constitucional, del Tribunal
-
-de Cuentas, del Defensor del Pueblo, de las Asambleas Legislativas de las Comunidades
-
-Autónomas y de las instituciones autonómicas análogas al Tribunal de Cuentas y al Defensor
-
-del Pueblo, se regirá por lo previsto en su normativa específica, en el marco de los principios
-
-que inspiran la actuación administrativa de acuerdo con esta Ley.
-
-Disposición adicional vigesimotercera.  Régimen jurídico aplicable a la entidad pública
-
-empresarial Sociedad de Salvamento y Seguridad Marítima.
-
-La Sociedad de Salvamento y Seguridad Marítima (SASEMAR) preservará su naturaleza
-
-de entidad pública empresarial y, con las especialidades contenidas en su legislación
-
-específica, se regirá por las disposiciones aplicables a dichas entidades en la Ley 40/2015,
-
-de 1 de octubre, de Régimen Jurídico del Sector Público, a excepción de lo dispuesto en los
-
-artículos 103.1 y 107.3 de la Ley, exclusivamente en lo que se refiere a la financiación
-
-mayoritaria con ingresos de mercado.
-
-Disposición adicional vigesimocuarta.  Régimen jurídico aplicable a la entidad pública
-
-empresarial Centro para el Desarrollo Tecnológico e Industrial.
-
-El Centro para el Desarrollo Tecnológico e Industrial (CDTI) preservará su naturaleza de
-
-entidad pública empresarial y, con las especialidades contenidas en su legislación
-
-específica, se regirá por las disposiciones aplicables a dichas entidades en la Ley 40/2015,
-
-de 1 de octubre, de Régimen Jurídico del Sector Público, a excepción de lo dispuesto en los
-
-artículos 103.1 y 107.3 de la Ley, exclusivamente en lo que se refiere a la financiación
-
-mayoritaria con ingresos de mercado.
-
-Disposición adicional vigesimoquinta.  Régimen jurídico aplicable a los administradores
-
-generales de infraestructuras ferroviarias.
-
-Los administradores generales de infraestructuras ferroviarias preservarán su naturaleza
-
-de entidades públicas empresariales y, con las especialidades contenidas en su legislación
-
-propia, se regirán por la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector del
-
-Sector Público a excepción de lo dispuesto en los artículos 103.1 y 107.3 de dicha Ley,
-
-exclusivamente en lo que se refiere a la financiación mayoritaria con ingresos de mercado.
-
-Disposición adicional vigesimosexta.  Régimen jurídico aplicable a SEPES, Entidad
-
-Pública Empresarial del Suelo.
-
-SEPES, Entidad Pública Empresarial de Suelo, preservará su naturaleza de entidad
-
-pública empresarial y, con las especialidades contenidas en su legislación específica, se
-
-regirá por las disposiciones aplicables a dichas entidades en la Ley 40/2015, de 1 de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2137 –
-
-octubre, de Régimen Jurídico del Sector Público, a excepción de lo dispuesto en los artículos
-
-103.1 y 107.3 de la Ley, exclusivamente en lo que se refiere a la financiación mayoritaria con
-
-ingresos de mercado.
-
-Disposición adicional vigesimoséptima.  Régimen jurídico aplicable a la Entidad Pública
-
-Empresarial Red.es.
-
-La Entidad Pública Empresarial Red.es preservará su naturaleza de entidad pública
-
-empresarial y, con las especialidades contenidas en su legislación específica, se regirá por
-
-las disposiciones aplicables a dichas entidades en la Ley 40/2015, de 1 de octubre, de
-
-Régimen Jurídico del Sector Público, a excepción de lo dispuesto en los artículos 103.1 y
-
-107.3 de la Ley, exclusivamente en lo que se refiere a la financiación mayoritaria con
-
-ingresos de mercado.
-
-Disposición adicional vigesimoctava.  Régimen jurídico aplicable a la entidad pública
-
-empresarial Instituto para la Diversificación y Ahorro de la Energía.
-
-El Instituto para la Diversificación y Ahorro de la Energía (IDAE) preservará su naturaleza
-
-de entidad pública empresarial y, con las especialidades contenidas en su legislación
+7. Las autoridades y el personal al servicio de las Administraciones Públicas que tengan conocimiento de los datos contenidos en la base de datos estarán obligados al más estricto y completo secreto profesional respecto a los mismos. Con independencia de las responsabilidades penales o civiles que pudieren corresponder, la infracción de este particular deber de secreto se considerará siempre falta disciplinaria muy grave.
+
+## Ficha `sub_div_016` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:264f9c2dc2c8 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+8. En aplicación de los principios recogidos en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, la BDNS operará como Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. A tales efectos, y para garantizar el derecho de los ciudadanos a conocer todas las subvenciones y ayudas públicas convocadas en cada momento y para contribuir a los principios de publicidad y transparencia, la Intervención General de la Administración del Estado publicará en su página web los siguientes contenidos:
+
+a) las convocatorias de subvenciones y ayudas públicas; a tales efectos, en todas las convocatorias sujetas a esta ley, las administraciones concedentes comunicarán a la Base de Datos Nacional de Subvenciones el texto de la convocatoria y la información requerida por la Base de Datos. En el sector público estatal y local y en aquellas comunidades autónomas que no opten por prescindir de este procedimiento, la BDNS dará traslado al diario oficial correspondiente del extracto de la convocatoria, para su publicación, que tendrá carácter gratuito. La convocatoria de una subvención sin seguir el procedimiento indicado será causa de anulabilidad de la convocatoria.
+
+Cuando una convocatoria contemple la concesión de subvenciones o ayudas públicas con diferentes regímenes jurídicos, se publicarán separadamente en el Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas tantas convocatorias como regímenes jurídicos se hayan previsto.
+
+b) las subvenciones y demás ayudas públicas concedidas; para su publicación, las administraciones concedentes deberán remitir a la Base de Datos Nacional de Subvenciones las subvenciones y demás ayudas públicas concedidas con indicación según cada caso, de la convocatoria, el programa y crédito presupuestario al que se imputen, beneficiario, cantidad concedida y objetivo o finalidad de la subvención con expresión de los distintos programas o proyectos subvencionados, así como las devoluciones o reintegros exigidos. Igualmente deberá informarse, cuando corresponda, sobre el compromiso asumido por los miembros contemplados en el apartado 2 y en el segundo párrafo del apartado 3 del artículo 11. No serán publicadas las subvenciones concedidas cuando la publicación de los datos del beneficiario en razón del objeto de la subvención pueda ser contraria al respeto y salvaguarda del honor, a la intimidad personal o familiar de las personas físicas en virtud de lo establecido en la Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen, y haya sido previsto en su normativa reguladora. El tratamiento de los datos de carácter personal se adecuará a lo establecido en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
+
+c) La información que publiquen las entidades sin ánimo de lucro utilizando la BDNS como medio electrónico previsto en el segundo párrafo del artículo 5.4 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, en los términos que reglamentariamente se establezcan.
+
+Los responsables de suministrar la información conforme al apartado 4 de este artículo deberán comunicar a la BDNS la información necesaria para dar cumplimiento a lo previsto en este apartado.
+
+9. La Base de Datos Nacional de Subvenciones podrá suministrar información pública sobre las sanciones firmes impuestas por infracciones muy graves. En concreto, se publicará el nombre y apellidos o la denominación o razón social del sujeto infractor, la infracción cometida, la sanción que se hubiese impuesto y la subvención a la que se refiere, siempre que así se recoja expresamente en la sanción impuesta y durante el tiempo que así se establezca.
+
+10. La Intervención General de la Administración del Estado dictará las Instrucciones oportunas para concretar los datos y documentos integrantes de la Base de Datos Nacional de Subvenciones, los plazos y procedimientos de remisión de la información, incluidos los electrónicos, así como la información que sea objeto de publicación para conocimiento general y el plazo de su publicación, que se fijarán de modo que se promueva el ejercicio de sus derechos por parte de los interesados.
+
+Se modifican los apartados 5 y 8 por la disposición final 13.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-13 Se declara la inconstitucionalidad del inciso destacado en negrita del apartado 8.a) por Sentencia del TC 33/2018, de 12 de abril, que no será de aplicación a las Comunidades Autónomas, sin perjuicio de su aplicación a las demás Administraciones sujetas a la Ley General de Subvenciones, según establece su fundamento jurídico 11. Ref. BOE-A-2018-6825 Se modifica por el art. 30.3 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467. Téngase en cuenta que la modificación del apartado 8 será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la citada Ley.
+
+## Ficha `sub_div_017` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:145230ca010a · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 21. Régimen de garantías.
+El régimen de las garantías, medios de constitución, depósito y cancelación que tengan que constituir los beneficiarios o las entidades colaboradoras se establecerá reglamentariamente.
+
+Artículo 22. Procedimientos de concesión.
+1. El procedimiento ordinario de concesión de subvenciones se tramitará en régimen de concurrencia competitiva. A efectos de esta ley, tendrá la consideración de concurrencia competitiva el procedimiento mediante el cual la concesión de las subvenciones se realiza mediante la comparación de las solicitudes presentadas, a fin de establecer una prelación entre las mismas de acuerdo con los criterios de valoración previamente fijados en las bases reguladoras y en la convocatoria, y adjudicar, con el límite fijado en la convocatoria dentro del crédito disponible, aquellas que hayan obtenido mayor valoración en aplicación de los citados criterios.
+En este supuesto, y sin perjuicio de las especialidades que pudieran derivarse de la capacidad de autoorganización de las Administraciones públicas, la propuesta de concesión se formulará al órgano concedente por un órgano colegiado a través del órgano instructor. La composición del órgano colegiado será la que establezcan las correspondientes bases reguladoras.
+Excepcionalmente, siempre que así se prevea en las bases reguladoras, el órgano competente procederá al prorrateo, entre los beneficiarios de la subvención, del importe global máximo destinado a las subvenciones.
+2. Podrán concederse de forma directa las siguientes subvenciones:
+a) Las previstas nominativamente en los Presupuestos Generales del Estado, de las Comunidades Autónomas o de las Entidades Locales, en los términos recogidos en los convenios y en la normativa reguladora de estas subvenciones.
+A efectos de lo establecido en el párrafo anterior, se entiende por subvención prevista nominativamente en los Presupuestos Generales del Estado aquella en que al menos su dotación presupuestaria y beneficiario aparezcan determinados en los estados de gasto del Presupuesto. El objeto de estas subvenciones deberá quedar determinado expresamente en el correspondiente convenio de colaboración o resolución de concesión que, en todo caso, deberá ser congruente con la clasificación funcional y económica del correspondiente crédito presupuestario.
+b) Aquellas cuyo otorgamiento o cuantía venga impuesto a la Administración por una norma de rango legal, que seguirán el procedimiento de concesión que les resulte de aplicación de acuerdo con su propia normativa.
+c) Con carácter excepcional, aquellas otras subvenciones en que se acrediten razones de interés público, social, económico o humanitario, u otras debidamente justificadas que dificulten su convocatoria pública.
+3. No podrán otorgarse subvenciones por cuantía superior a la que se determine en la convocatoria.
+Se modifica el apartado 2.a) por la disposición final 12 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651.
+
+## Ficha `sub_div_018` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:d118362ed507 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 23. Iniciación.
+1. El procedimiento para la concesión de subvenciones se inicia siempre de oficio.
+2. La iniciación de oficio se realizará siempre mediante convocatoria aprobada por el órgano competente, que desarrollará el procedimiento para la concesión de las subvenciones convocadas según lo establecido en este capítulo y de acuerdo con los principios de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común. La convocatoria deberá publicarse en la BDNS y un extracto de la misma, en el "Boletín Oficial del Estado" de acuerdo con el procedimiento establecido en el artículo 20.8. La convocatoria tendrá necesariamente el siguiente contenido:
+Téngase en cuenta que esta redacción del primer párrafo del apartado 2 será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467. Redacción anterior: "La iniciación de oficio se realizará siempre mediante convocatoria aprobada por el órgano competente, que desarrollará el procedimiento para la concesión de las subvenciones convocadas según lo establecido en este capítulo y de acuerdo con los principios de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, y tendrá necesariamente el siguiente contenido:"
+a) Indicación de la disposición que establezca, en su caso, las bases reguladoras y del diario oficial en que está publicada, salvo que en atención a su especificidad éstas se incluyan en la propia convocatoria.
+b) Créditos presupuestarios a los que se imputa la subvención y cuantía total máxima de las subvenciones convocadas dentro de los créditos disponibles o, en su defecto, cuantía estimada de las subvenciones.
+c) Objeto, condiciones y finalidad de la concesión de la subvención.
+d) Expresión de que la concesión se efectúa mediante un régimen de concurrencia competitiva.
+e) Requisitos para solicitar la subvención y forma de acreditarlos.
+f) Indicación de los órganos competentes para la instrucción y resolución del procedimiento.
+g) Plazo de presentación de solicitudes, a las que serán de aplicación las previsiones contenidas en el apartado 3 de este artículo.
+h) Plazo de resolución y notificación.
+i) Documentos e informaciones que deben acompañarse a la petición.
+j) En su caso, posibilidad de reformulación de solicitudes de conformidad con lo dispuesto en el artículo 27 de esta ley.
+k) Indicación de si la resolución pone fin a la vía administrativa y, en caso contrario, órgano ante el que ha de interponerse recurso de alzada.
+l) Criterios de valoración de las solicitudes.
+m) Medio de notificación o publicación, de conformidad con lo previsto en el artículo 59 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+3. Las solicitudes de los interesados acompañarán los documentos e informaciones determinados en la norma o convocatoria, salvo que los documentos exigidos ya estuvieran en poder de cualquier órgano de la Administración actuante, en cuyo caso el solicitante podrá acogerse a lo establecido en el párrafo f) del artículo 35 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, siempre que se haga constar la fecha y el órgano o dependencia en que fueron presentados o, en su caso, emitidos, y cuando no hayan transcurrido más de cinco años desde la finalización del procedimiento al que correspondan.
+En los supuestos de imposibilidad material de obtener el documento, el órgano competente podrá requerir al solicitante su presentación, o, en su defecto, la acreditación por otros medios de los requisitos a que se refiere el documento, con anterioridad a la formulación de la propuesta de resolución.
+La presentación telemática de solicitudes y documentación complementaria se realizará en los términos previstos en la disposición adicional decimoctava de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+A efectos de lo previsto en el apartado 3 de la citada disposición adicional decimoctava, la presentación de la solicitud por parte del beneficiario conllevará la autorización al órgano gestor para recabar los certificados a emitir por la Agencia Estatal de Administración Tributaria y por la Tesorería General de la Seguridad Social.
+4. A efectos de lo dispuesto en los apartados anteriores, la normativa reguladora de la subvención podrá admitir la sustitución de la presentación de determinados documentos por una declaración responsable del solicitante. En este caso, con anterioridad a la propuesta de resolución de concesión de la subvención se deberá requerir la presentación de la documentación que acredite la realidad de los datos contenidos en la citada declaración, en un plazo no superior a 15 días.
+5. Si la solicitud no reúne los requisitos establecidos en la norma de convocatoria, el órgano competente requerirá al interesado para que la subsane en el plazo máximo e improrrogable de 10 días, indicándole que si no lo hiciese se le tendrá por desistido de su solicitud, previa resolución que deberá ser dictada en los términos previstos en el artículo 71 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+Se modifica el primer párrafo del apartado 2 por el art. 30.4 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467. Téngase en cuenta que esta modificación será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la citada Ley.
+
+## Ficha `sub_div_019` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:90935abe1fd2 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 24. Instrucción.
+1. La instrucción del procedimiento de concesión de subvenciones corresponde al órgano que se designe en la convocatoria.
+2. El órgano competente para la instrucción realizará de oficio cuantas actuaciones estime necesarias para la determinación, conocimiento y comprobación de los datos en virtud de los cuales debe formularse la propuesta de resolución.
+3. Las actividades de instrucción comprenderán:
+a) Petición de cuantos informes estime necesarios para resolver o que sean exigidos por las normas que regulan la subvención. En la petición se hará constar, en su caso, el carácter determinante de aquellos informes que sean preceptivos. El plazo para su emisión será de 10 días, salvo que el órgano instructor, atendiendo a las características del informe solicitado o del propio procedimiento, solicite su emisión en un plazo menor o mayor, sin que en este último caso pueda exceder de dos meses.
+Cuando en el plazo señalado no se haya emitido el informe calificado por disposición legal expresa como preceptivo y determinante, o, en su caso, vinculante, podrá interrumpirse el plazo de los trámites sucesivos.
+b) Evaluación de las solicitudes o peticiones, efectuada conforme con los criterios, formas y prioridades de valoración establecidos en la norma reguladora de la subvención o, en su caso, en la convocatoria.
+La norma reguladora de la subvención podrá contemplar la posibilidad de establecer una fase de preevaluación en la que se verificará el cumplimiento de las condiciones impuestas para adquirir la condición de beneficiario de la subvención.
+4. Una vez evaluadas las solicitudes, el órgano colegiado al que se refiere el apartado 1 del artículo 22 de esta ley deberá emitir informe en el que se concrete el resultado de la evaluación efectuada.
+El órgano instructor, a la vista del expediente y del informe del órgano colegiado, formulará la propuesta de resolución provisional, debidamente motivada, que deberá notificarse a los interesados en la forma que establezca la convocatoria, y se concederá un plazo de 10 días para presentar alegaciones.
+Se podrá prescindir del trámite de audiencia cuando no figuren en procedimiento ni sean tenidos en cuenta otros hechos ni otras alegaciones y pruebas que las aducidas por los interesados. En este caso, la propuesta de resolución formulada tendrá el carácter de definitiva.
+Examinadas las alegaciones aducidas en su caso por los interesados, se formulará la propuesta de resolución definitiva, que deberá expresar el solicitante o la relación de solicitantes para los que se propone la concesión de la subvención, y su cuantía, especificando su evaluación y los criterios de valoración seguidos para efectuarla.
+El expediente de concesión de subvenciones contendrá el informe del órgano instructor en el que conste que de la información que obra en su poder se desprende que los beneficiarios cumplen todos los requisitos necesarios para acceder a las mismas.
+5. La propuesta de resolución definitiva, cuando resulte procedente de acuerdo con las bases reguladoras, se notificará a los interesados que hayan sido propuestos como beneficiarios en la fase de instrucción, para que en el plazo previsto en dicha normativa comuniquen su aceptación.
+6. Las propuestas de resolución provisional y definitiva no crean derecho alguno a favor del beneficiario propuesto, frente a la Administración, mientras no se le haya notificado la resolución de concesión.
+
+Artículo 25. Resolución.
+1. Una vez aprobada la propuesta de resolución definitiva, y de acuerdo con lo previsto en el artículo 89 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, y, en su caso, en la correspondiente norma o convocatoria, el órgano competente resolverá el procedimiento.
+2. La resolución se motivará de conformidad con lo que dispongan las bases reguladoras de la subvención debiendo, en todo caso, quedar acreditados en el procedimiento los fundamentos de la resolución que se adopte.
+3. La resolución, además de contener el solicitante o relación de solicitantes a los que se concede la subvención, hará constar, en su caso, de manera expresa, la desestimación del resto de las solicitudes.
+4. El plazo máximo para resolver y notificar la resolución del procedimiento no podrá exceder de seis meses, salvo que una norma con rango de ley establezca un plazo mayor o así venga previsto en la normativa de la Unión Europea. El plazo se computará a partir de la publicación de la correspondiente convocatoria, salvo que la misma posponga sus efectos a una fecha posterior.
+En el supuesto de subvenciones tramitadas por otras Administraciones públicas en las que corresponda la resolución a la Administración General del Estado o a las entidades de derecho público vinculadas o dependientes de ésta, este plazo se computará a partir del momento en que el órgano otorgante disponga de la propuesta o de la documentación que la norma reguladora de la subvención determine.
+5. El vencimiento del plazo máximo sin haberse notificado la resolución legitima a los interesados para entender desestimada por silencio administrativo la solicitud de concesión de la subvención.
+
+Artículo 26. Notificación de la resolución.
+La resolución del procedimiento se notificará a los interesados de acuerdo con lo previsto en el artículo 58 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común. La práctica de dicha notificación o publicación se ajustará a las disposiciones contenidas en el artículo 59 de la citada ley.
+
+Artículo 27. Reformulación de las solicitudes.
+1. Cuando la subvención tenga por objeto la financiación de actividades a desarrollar por el solicitante y el importe de la subvención de la propuesta de resolución provisional sea inferior al que figura en la solicitud presentada, se podrá instar del beneficiario, si así se ha previsto en las bases reguladoras, la reformulación de su solicitud para ajustar los compromisos y condiciones a la subvención otorgable.
+2. Una vez que la solicitud merezca la conformidad del órgano colegiado, se remitirá con todo lo actuado al órgano competente para que dicte la resolución.
+3. En cualquier caso, la reformulación de solicitudes deberá respetar el objeto, condiciones y finalidad de la subvención, así como los criterios de valoración establecidos respecto de las solicitudes o peticiones.
+
+## Ficha `sub_div_020` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:892032f746c1 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 28. Concesión directa.
+1. La resolución de concesión y, en su caso, los convenios a través de los cuales se canalicen estas subvenciones establecerán las condiciones y compromisos aplicables de conformidad con lo dispuesto en esta ley.
+Los convenios serán el instrumento habitual para canalizar las subvenciones previstas nominativamente en los Presupuestos Generales del Estado, o en los de las corporaciones locales, sin perjuicio de lo que a este respecto establezca su normativa reguladora.
+2. El Gobierno aprobará por real decreto, a propuesta del ministro competente y previo informe del Ministerio de Hacienda, las normas especiales reguladoras de las subvenciones reguladas en el párrafo c) del apartado 2 del artículo 22 de esta ley.
+3. El real decreto a que se hace referencia en el apartado anterior deberá ajustarse a las previsiones contenidas en esta ley, salvo en lo que afecte a la aplicación de los principios de publicidad y concurrencia, y contendrá como mínimo los siguientes extremos:
+a) Definición del objeto de las subvenciones, con indicación del carácter singular de las mismas y las razones que acreditan el interés público, social, económico o humanitario y aquéllas que justifican la dificultad de su convocatoria pública.
+b) Régimen jurídico aplicable.
+c) Beneficiarios y modalidades de ayuda.
+d) Procedimiento de concesión y régimen de justificación de la aplicación dada a las subvenciones por los beneficiarios y, en su caso, entidades colaboradoras.
+
+Artículo 29. Subcontratación de las actividades subvencionadas por los beneficiarios.
+1. A los efectos de esta ley, se entiende que un beneficiario subcontrata cuando concierta con terceros la ejecución total o parcial de la actividad que constituye el objeto de la subvención. Queda fuera de este concepto la contratación de aquellos gastos en que tenga que incurrir el beneficiario para la realización por sí mismo de la actividad subvencionada.
+2. El beneficiario únicamente podrá subcontratar, total o parcialmente, la actividad cuando la normativa reguladora de la subvención así lo prevea. La actividad subvencionada que el beneficiario subcontrate con terceros no excederá del porcentaje que se fije en las bases reguladoras de la subvención. En el supuesto de que tal previsión no figure, el beneficiario podrá subcontratar hasta un porcentaje que no exceda del 50 por ciento del importe de la actividad subvencionada.
+En ningún caso podrán subcontratarse actividades que, aumentando el coste de la actividad subvencionada, no aporten valor añadido al contenido de la misma.
+3. Cuando la actividad concertada con terceros exceda del 20 por ciento del importe de la subvención y dicho importe sea superior a 60.000 euros, la subcontratación estará sometida al cumplimiento de los siguientes requisitos:
+a) Que el contrato se celebre por escrito.
+b) Que la celebración del mismo se autorice previamente por la entidad concedente de la subvención en la forma que se determine en las bases reguladoras.
+4. No podrá fraccionarse un contrato con el objeto de disminuir la cuantía del mismo y eludir el cumplimiento de los requisitos exigidos en el apartado anterior.
+5. Los contratistas quedarán obligados sólo ante el beneficiario, que asumirá la total responsabilidad de la ejecución de la actividad subvencionada frente a la Administración.
+6. A efectos de lo previsto en el apartado anterior, los beneficiarios serán responsables de que en la ejecución de la actividad subvencionada concertada con terceros se respeten los límites que se establezcan en la normativa reguladora de la subvención en cuanto a la naturaleza y cuantía de gastos subvencionables, y los contratistas estarán sujetos al deber de colaboración previsto en el artículo 46 de esta ley para permitir la adecuada verificación del cumplimiento de dichos límites.
+7. En ningún caso podrá concertarse por el beneficiario la ejecución total o parcial de las actividades subvencionadas con:
+a) Personas o entidades incursas en alguna de las prohibiciones del artículo 13 de esta ley.
+b) Personas o entidades que hayan percibido otras subvenciones para la realización de la actividad objeto de contratación.
+c) Intermediarios o asesores en los que los pagos se definan como un porcentaje de coste total de la operación, a menos que dicho pago esté justificado con referencia al valor de mercado del trabajo realizado o los servicios prestados.
+d) Personas o entidades vinculadas con el beneficiario, salvo que concurran las siguientes circunstancias:
+1.ª Que se obtenga la previa autorización expresa del órgano concedente.
+2.ª Que el importe subvencionable no exceda del coste incurrido por la entidad vinculada. La acreditación del coste se realizará en la justificación en los mismos términos establecidos para la acreditación de los gastos del beneficiario.
+e) Personas o entidades solicitantes de ayuda o subvención en la misma convocatoria y programa, que no hayan obtenido subvención por no reunir los requisitos o no alcanzar la valoración suficiente.
+Se modifica la letra d) del apartado 7 por la disposición final 11.1 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387
+
+## Ficha `sub_div_021` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:4d4c8c39af69 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 30. Justificación de las subvenciones públicas.
+1. La justificación del cumplimiento de las condiciones impuestas y de la consecución de los objetivos previstos en el acto de concesión de la subvención se documentará de la manera que se determine reglamentariamente, pudiendo revestir la forma de cuenta justificativa del gasto realizado o acreditarse dicho gasto por módulos o mediante la presentación de estados contables, según se disponga en la normativa reguladora.
+2. La rendición de la cuenta justificativa constituye un acto obligatorio del beneficiario o de la entidad colaboradora, en la que se deben incluir, bajo responsabilidad del declarante, los justificantes de gasto o cualquier otro documento con validez jurídica que permitan acreditar el cumplimiento del objeto de la subvención pública. La forma de la cuenta justificativa y el plazo de rendición de la misma vendrán determinados por las correspondientes bases reguladoras de las subvenciones públicas.
+A falta de previsión de las bases reguladoras, la cuenta deberá incluir declaración de las actividades realizadas que han sido financiadas con la subvención y su coste, con el desglose de cada uno de los gastos incurridos, y su presentación se realizará, como máximo, en el plazo de tres meses desde la finalización del plazo para la realización de la actividad.
+3. Los gastos se acreditarán mediante facturas y demás documentos de valor probatorio equivalente con validez en el tráfico jurídico mercantil o con eficacia administrativa, en los términos establecidos reglamentariamente.
+La acreditación de los gastos también podrá efectuarse mediante facturas electrónicas, siempre que cumplan los requisitos exigidos para su aceptación en el ámbito tributario.
+Reglamentariamente, se establecerá un sistema de validación y estampillado de justificantes de gasto que permita el control de la concurrencia de subvenciones.
+4. Cuando las actividades hayan sido financiadas, además de con la subvención, con fondos propios u otras subvenciones o recursos, deberá acreditarse en la justificación el importe, procedencia y aplicación de tales fondos a las actividades subvencionadas.
+5. En el supuesto de adquisición de bienes inmuebles, además de los justificantes establecidos en el apartado 3 de este artículo, debe aportarse certificado de tasador independiente debidamente acreditado e inscrito en el correspondiente registro oficial.
+6. Los miembros de las entidades previstas en el apartado 2 y segundo párrafo del apartado 3 del artículo 11 de esta ley vendrán obligados a cumplir los requisitos de justificación respecto de las actividades realizadas en nombre y por cuenta del beneficiario, del modo en que se determina en los apartados anteriores. Esta documentación formará parte de la justificación que viene obligado a rendir el beneficiario que solicitó la subvención.
+7. Las subvenciones que se concedan en atención a la concurrencia de una determinada situación en el perceptor no requerirán otra justificación que la acreditación por cualquier medio admisible en derecho de dicha situación previamente a la concesión, sin perjuicio de los controles que pudieran establecerse para verificar su existencia.
+8. El incumplimiento de la obligación de justificación de la subvención en los términos establecidos en este capítulo o la justificación insuficiente de la misma llevará aparejado el reintegro en las condiciones previstas en el artículo 37 de esta ley.
+
+## Ficha `sub_div_022` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:91864adc9c25 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 31. Gastos subvencionables.
+1. Se consideran gastos subvencionables, a los efectos previstos en esta ley, aquellos que de manera indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen en el plazo establecido por las diferentes bases reguladoras de las subvenciones. Cuando no se haya establecido un plazo concreto, los gastos deberán realizarse antes de que finalice el año natural en que se haya concedido la subvención.
+En ningún caso el coste de adquisición de los gastos subvencionables podrá ser superior al valor de mercado.
+2. Salvo disposición expresa en contrario en las bases reguladoras de las subvenciones, se considerará gasto realizado el que ha sido efectivamente pagado con anterioridad a la finalización del período de justificación determinado por la normativa reguladora de la subvención.
+Cuando el beneficiario de la subvención sea una empresa, los gastos subvencionables en los que haya incurrido en sus operaciones comerciales deberán haber sido abonados en los plazos de pago previstos en la normativa sectorial que le sea de aplicación o, en su defecto, en los establecidos en la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha contra la morosidad en las operaciones comerciales.
+3. Cuando el importe del gasto subvencionable supere las cuantías establecidas en la Ley 30/2007, de 30 de octubre, de Contratos del Sector público para el contrato menor, el beneficiario deberá solicitar como mínimo tres ofertas de diferentes proveedores, con carácter previo a la contracción del compromiso para la obra, la prestación del servicio o la entrega del bien, salvo que por sus especiales características no exista en el mercado suficiente número de entidades que los realicen, presten o suministren, o salvo que el gasto se hubiere realizado con anterioridad a la subvención.
+La elección entre las ofertas presentadas, que deberán aportarse en la justificación, o, en su caso, en la solicitud de subvención, se realizará conforme a criterios de eficiencia y economía, debiendo justificarse expresamente en una memoria la elección cuando no recaiga en la propuesta económica más ventajosa.
+4. En el supuesto de adquisición, construcción, rehabilitación y mejora de bienes inventariables, se seguirán las siguientes reglas:
+a) Las bases reguladoras fijarán el período durante el cual el beneficiario deberá destinar los bienes al fin concreto para el que se concedió la subvención, que no podrá ser inferior a cinco años en caso de bienes inscribibles en un registro público, ni a dos años para el resto de bienes.
+En el caso de bienes inscribibles en un registro público, deberá hacerse constar en la escritura esta circunstancia, así como el importe de la subvención concedida, debiendo ser objeto estos extremos de inscripción en el registro público correspondiente.
+b) El incumplimiento de la obligación de destino referida en el párrafo anterior, que se producirá en todo caso con la enajenación o el gravamen del bien, será causa de reintegro, en los términos establecidos en el capítulo II del título II de esta ley, quedando el bien afecto al pago del reintegro cualquiera que sea su poseedor, salvo que resulte ser un tercero protegido por la fe pública registral o se justifique la adquisición de los bienes con buena fe y justo título o en establecimiento mercantil o industrial, en caso de bienes muebles no inscribibles.
+5. No se considerará incumplida la obligación de destino referida en el anterior apartado 4 cuando:
+a) Tratándose de bienes no inscribibles en un registro público, fueran sustituidos por otros que sirvan en condiciones análogas al fin para el que se concedió la subvención y este uso se mantenga hasta completar el período establecido, siempre que la sustitución haya sido autorizada por la Administración concedente.
+b) Tratándose de bienes inscribibles en un registro público, el cambio de destino, enajenación o gravamen sea autorizado por la Administración concedente. En este supuesto, el adquirente asumirá la obligación de destino de los bienes por el período restante y, en caso de incumplimiento de la misma, del reintegro de la subvención.
+6. Las bases reguladoras de las subvenciones establecerán, en su caso, las reglas especiales que se consideren oportunas en materia de amortización de los bienes inventariables. No obstante, el carácter subvencionable del gasto de amortización estará sujeto a las siguientes condiciones:
+a) Que las subvenciones no hayan contribuido a la compra de los bienes.
+b) Que la amortización se calcule de conformidad con las normas de contabilidad generalmente aceptadas.
+c) Que el coste se refiera exclusivamente al período subvencionable.
+7. Los gastos financieros, los gastos de asesoría jurídica o financiera, los gastos notariales y registrales y los gastos periciales para la realización del proyecto subvencionado y los de administración específicos son subvencionables si están directamente relacionados con la actividad subvencionada y son indispensables para la adecuada preparación o ejecución de la misma, y siempre que así se prevea en las bases reguladoras. Con carácter excepcional, los gastos de garantía bancaria podrán ser subvencionados cuando así lo prevea la normativa reguladora de la subvención.
+En ningún caso serán gastos subvencionables:
+a) Los intereses deudores de las cuentas bancarias.
+b) Intereses, recargos y sanciones administrativas y penales.
+c) Los gastos de procedimientos judiciales.
+8. Los tributos son gasto subvencionable cuando el beneficiario de la subvención los abona efectivamente. En ningún caso se consideran gastos subvencionables los impuestos indirectos cuando sean susceptibles de recuperación o compensación ni los impuestos personales sobre la renta.
+9. Los costes indirectos habrán de imputarse por el beneficiario a la actividad subvencionada en la parte que razonablemente corresponda de acuerdo con principios y normas de contabilidad generalmente admitidas y, en todo caso, en la medida en que tales costes correspondan al período en que efectivamente se realiza la actividad.
+Se modifica el apartado 2 por el art. 11.3 de la Ley 18/2022, de 28 de septiembre. Ref. BOE-A-2022-15818#a1-3 Se modifica el apartado 1 por la disposición final 11.2 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica el apartado 3 por la disposición final 5 de la Ley 14/2011, de 1 de junio. Ref. BOE-A-2011-9617. Se modifica el apartado 1, con efectos de 1 de enero de 2011, por la disposición final 8.2 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
+
+## Ficha `sub_div_023` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:68ad6f38c220 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 32. Comprobación de subvenciones.
+1. El órgano concedente comprobará la adecuada justificación de la subvención, así como la realización de la actividad y el cumplimiento de la finalidad que determinen la concesión o disfrute de la subvención.
+2. La entidad colaboradora, en su caso, realizará, en nombre y por cuenta del órgano concedente, las comprobaciones previstas en el párrafo b) del apartado 1 del artículo 15 de esta ley.
+
+Artículo 33. Comprobación de valores.
+1. La Administración podrá comprobar el valor de mercado de los gastos subvencionados empleando uno o varios de los siguientes medios:
+a) Precios medios de mercado.
+b) Cotizaciones en mercados nacionales y extranjeros.
+c) Estimación por referencia a los valores que figuren en los registros oficiales de carácter fiscal.
+d) Dictamen de peritos de la Administración.
+e) Tasación pericial contradictoria.
+f) Cualesquiera otros medios de prueba admitidos en derecho.
+2. El valor comprobado por la Administración servirá de base para el cálculo de la subvención y se notificará, debidamente motivado y con expresión de los medios y criterios empleados, junto con la resolución del acto que contiene la liquidación de la subvención.
+3. El beneficiario podrá, en todo caso, promover la tasación pericial contradictoria, en corrección de los demás procedimientos de comprobación de valores señalados en el apartado 1 de este artículo, dentro del plazo del primer recurso que proceda contra la resolución del procedimiento en el que la Administración ejerza la facultad prevista en el apartado anterior.
+La presentación de la solicitud de tasación pericial contradictoria determinará la suspensión de la ejecución del procedimiento resuelto y del plazo para interponer recurso contra éste.
+4. Si la diferencia entre el valor comprobado por la Administración y la tasación practicada por el perito del beneficiario es inferior a 120.000 euros y al 10 por ciento del valor comprobado por la Administración, la tasación del perito del beneficiario servirá de base para el cálculo de la subvención. En caso contrario, deberá designarse un perito tercero en los términos que se determinen reglamentariamente.
+Los honorarios del perito del beneficiario serán satisfechos por éste. Cuando la tasación practicada por el perito tercero fuese inferior al valor justificado por el beneficiario, todos los gastos de la pericia serán abonados por éste, y, por el contrario, caso de ser superior, serán de cuenta de la Administración.
+La valoración del perito tercero servirá de base para la determinación del importe de la subvención.
+
+Artículo 34. Procedimiento de aprobación del gasto y pago.
+1. Con carácter previo a la convocatoria de la subvención o a la concesión directa de la misma, deberá efectuarse la aprobación del gasto en los términos previstos en la Ley General Presupuestaria o en las normas presupuestarias de las restantes Administraciones públicas.
+2. La resolución de concesión de la subvención conllevará el compromiso del gasto correspondiente.
+3. El pago de la subvención se realizará previa justificación, por el beneficiario, de la realización de la actividad, proyecto, objetivo o adopción del comportamiento para el que se concedió en los términos establecidos en la normativa reguladora de la subvención.
+Se producirá la pérdida del derecho al cobro total o parcial de la subvención en el supuesto de falta de justificación o de concurrencia de alguna de las causas previstas en el artículo 37 de esta ley.
+4. Cuando la naturaleza de la subvención así lo justifique, podrán realizarse pagos a cuenta. Dichos abonos a cuenta podrán suponer la realización de pagos fraccionados que responderán al ritmo de ejecución de las acciones subvencionadas, abonándose por cuantía equivalente a la justificación presentada.
+También se podrán realizar pagos anticipados que supondrán entregas de fondos con carácter previo a la justificación, como financiación necesaria para poder llevar a cabo las actuaciones inherentes a la subvención. Dicha posibilidad y el régimen de garantías deberán preverse expresamente en la normativa reguladora de la subvención.
+En ningún caso podrán realizarse pagos anticipados a beneficiarios cuando se haya solicitado la declaración de concurso voluntario, haber sido declarados insolventes en cualquier procedimiento, hallarse declarado en concurso, salvo que en éste haya adquirido la eficacia un convenio, estar sujetos a intervención judicial o haber sido inhabilitados conforme a la Ley 22/2003, de 9 de julio, Concursal, sin que haya concluido el período de inhabilitación fijado en la sentencia de calificación del concurso.
+La realización de pagos a cuenta o pagos anticipados, así como el régimen de garantías, deberán preverse expresamente en la normativa reguladora de la subvención.
+5. No podrá realizarse el pago de la subvención en tanto el beneficiario no se halle al corriente en el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social o sea deudor por resolución de procedencia de reintegro.
+Se modifica el párrafo tercero del apartado 4 por el art. 5.2 del Real Decreto-Ley 6/2010, de 9 de abril. Ref. BOE-A-2010-5879.
+
+## Ficha `sub_div_024` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:9a1cf54e8cda · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 35. Retención de pagos.
+1. Una vez acordado el inicio del procedimiento de reintegro, como medida cautelar, el órgano concedente puede acordar, a iniciativa propia o de una decisión de la Comisión Europea o a propuesta de la Intervención General de la Administración del Estado o de la autoridad pagadora, la suspensión de los libramientos de pago de las cantidades pendientes de abonar al beneficiario o entidad colaboradora, sin superar, en ningún caso, el importe que fijen la propuesta o resolución de inicio del expediente de reintegro, con los intereses de demora devengados hasta aquel momento.
+2. La imposición de esta medida cautelar debe acordarse por resolución motivada, que debe notificarse al interesado, con indicación de los recursos pertinentes.
+3. En todo caso, procederá la suspensión si existen indicios racionales que permitan prever la imposibilidad de obtener el resarcimiento, o si éste puede verse frustrado o gravemente dificultado, y, en especial, si el perceptor hace actos de ocultación, gravamen o disposición de sus bienes.
+4. La retención de pagos estará sujeta, en cualquiera de los supuestos anteriores, al siguiente régimen jurídico:
+a) Debe ser proporcional a la finalidad que se pretende conseguir, y, en ningún caso, debe adoptarse si puede producir efectos de difícil o imposible reparación.
+b) Debe mantenerse hasta que se dicte la resolución que pone fin al expediente de reintegro, y no puede superar el período máximo que se fije para su tramitación, incluidas prórrogas.
+c) No obstante lo dispuesto en el párrafo anterior, debe levantarse cuando desaparezcan las circunstancias que la originaron o cuando el interesado proponga la sustitución de esta medida cautelar por la constitución de una garantía que se considere suficiente.
+
+Artículo 36. Invalidez de la resolución de concesión.
+1. Son causas de nulidad de la resolución de concesión:
+a) Las indicadas en el artículo 62.1 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+b) La carencia o insuficiencia de crédito, de conformidad con lo establecido en el artículo 60 de la Ley General Presupuestaria y las demás normas de igual carácter de las Administraciones públicas sujetas a esta ley.
+2. Son causas de anulabilidad de la resolución de concesión las demás infracciones del ordenamiento jurídico, y, en especial, de las reglas contenidas en esta ley, de conformidad con lo dispuesto en el artículo 63 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+3. Cuando el acto de concesión incurriera en alguno de los supuestos mencionados en los apartados anteriores, el órgano concedente procederá a su revisión de oficio o, en su caso, a la declaración de lesividad y ulterior impugnación, de conformidad con lo establecido en los artículos 102 y 103 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+4. La declaración judicial o administrativa de nulidad o anulación llevará consigo la obligación de devolver las cantidades percibidas.
+5. No procederá la revisión de oficio del acto de concesión cuando concurra alguna de las causas de reintegro contempladas en el artículo siguiente.
+
+## Ficha `sub_div_025` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:f03bb19f6033 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 37. Causas de reintegro.
+1. También procederá el reintegro de las cantidades percibidas y la exigencia del interés de demora correspondiente desde el momento del pago de la subvención hasta la fecha en que se acuerde la procedencia del reintegro, o la fecha en que el deudor ingrese el reintegro si es anterior a ésta, en los siguientes casos:
+a) Obtención de la subvención falseando las condiciones requeridas para ello u ocultando aquéllas que lo hubieran impedido.
+b) Incumplimiento total o parcial del objetivo, de la actividad, del proyecto o la no adopción del comportamiento que fundamentan la concesión de la subvención.
+c) Incumplimiento de la obligación de justificación o la justificación insuficiente, en los términos establecidos en el artículo 30 de esta ley, y en su caso, en las normas reguladoras de la subvención.
+d) Incumplimiento de la obligación de adoptar las medidas de difusión contenidas en el apartado 4 del artículo 18 de esta ley.
+e) Resistencia, excusa, obstrucción o negativa a las actuaciones de comprobación y control financiero previstas en los artículos 14 y 15 de esta ley, así como el incumplimiento de las obligaciones contables, registrales o de conservación de documentos cuando de ello se derive la imposibilidad de verificar el empleo dado a los fondos percibidos, el cumplimiento del objetivo, la realidad y regularidad de las actividades subvencionadas, o la concurrencia de subvenciones, ayudas, ingresos o recursos para la misma finalidad, procedentes de cualesquiera Administraciones o entes públicos o privados, nacionales, de la Unión Europea o de organismos internacionales.
+f) Incumplimiento de las obligaciones impuestas por la Administración a las entidades colaboradoras y beneficiarios, así como de los compromisos por éstos asumidos, con motivo de la concesión de la subvención, siempre que afecten o se refieran al modo en que se han de conseguir los objetivos, realizar la actividad, ejecutar el proyecto o adoptar el comportamiento que fundamenta la concesión de la subvención.
+g) Incumplimiento de las obligaciones impuestas por la Administración a las entidades colaboradoras y beneficiarios, así como de los compromisos por éstos asumidos, con motivo de la concesión de la subvención, distintos de los anteriores, cuando de ello se derive la imposibilidad de verificar el empleo dado a los fondos percibidos, el cumplimiento del objetivo, la realidad y regularidad de las actividades subvencionadas, o la concurrencia de subvenciones, ayudas, ingresos o recursos para la misma finalidad, procedentes de cualesquiera Administraciones o entes públicos o privados, nacionales, de la Unión Europea o de organismos internacionales.
+h) La adopción, en virtud de lo establecido en los artículos 87 a 89 del Tratado de la Unión Europea, de una decisión de la cual se derive una necesidad de reintegro.
+i) En los demás supuestos previstos en la normativa reguladora de la subvención.
+2. Cuando el cumplimiento por el beneficiario o, en su caso, entidad colaboradora se aproxime de modo significativo al cumplimiento total y se acredite por éstos una actuación inequívocamente tendente a la satisfacción de sus compromisos, la cantidad a reintegrar vendrá determinada por la aplicación de los criterios enunciados en el párrafo n) del apartado 3 del artículo 17 de esta ley o, en su caso, las establecidas en la normativa autonómica reguladora de la subvención.
+3. Igualmente, en el supuesto contemplado en el apartado 3 del artículo 19 de esta ley procederá el reintegro del exceso obtenido sobre el coste de la actividad subvencionada, así como la exigencia del interés de demora correspondiente.
+Se modifica el primer párrafo del apartado 1 por la disposición final 11.3 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387
+
+Artículo 38. Naturaleza de los créditos a reintegrar y de los procedimientos para su exigencia.
+1. Las cantidades a reintegrar tendrán la consideración de ingresos de derecho público, resultando de aplicación para su cobranza lo previsto en la Ley General Presupuestaria.
+2. El interés de demora aplicable en materia de subvenciones será el interés legal del dinero incrementado en un 25 por ciento, salvo que la Ley de Presupuestos Generales del Estado establezca otro diferente.
+Téngase en cuenta que el interés de demora a que se refiere el apartado 2 será el 4,0625 por ciento hasta el 31 de diciembre de 2023, según establece la disposición adicional 42.3 de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023. Ref. BOE-A-2022-22128#da-42
+3. El destino de los reintegros de los fondos de la Unión Europea tendrá el tratamiento que en su caso determine la normativa comunitaria.
+4. Los procedimientos para la exigencia del reintegro de las subvenciones, tendrán siempre carácter administrativo.
+El interés de demora a que se refiere el apartado 2 será el 4,0625 por ciento hasta el 31 de diciembre de 2023, según establece la disposición adicional 42.3 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#da-42 El interés de demora a que se refiere el apartado 2 será el 3,75 por ciento hasta el 31 de diciembre de 2022, según establece la disposición adicional 46 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#da-46 El interés de demora a que se refiere el apartado 2 será el 3,75 por ciento hasta el 31 de diciembre de 2021, según establece la disposición adicional 49 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#da-50
+
+## Ficha `sub_div_026` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:fc58d2f76446 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 39. Prescripción.
+1. Prescribirá a los cuatro años el derecho de la Administración a reconocer o liquidar el reintegro.
+2. Este plazo se computará, en cada caso:
+a) Desde el momento en que venció el plazo para presentar la justificación por parte del beneficiario o entidad colaboradora.
+b) Desde el momento de la concesión, en el supuesto previsto en el apartado 7 del artículo 30.
+c) En el supuesto de que se hubieran establecido condiciones u obligaciones que debieran ser cumplidas o mantenidas por parte del beneficiario o entidad colaboradora durante un período determinado de tiempo, desde el momento en que venció dicho plazo.
+3. El cómputo del plazo de prescripción se interrumpirá:
+a) Por cualquier acción de la Administración, realizada con conocimiento formal del beneficiario o de la entidad colaboradora, conducente a determinar la existencia de alguna de las causas de reintegro.
+b) Por la interposición de recursos de cualquier clase, por la remisión del tanto de culpa a la jurisdicción penal o por la presentación de denuncia ante el Ministerio Fiscal, así como por las actuaciones realizadas con conocimiento formal del beneficiario o de la entidad colaboradora en el curso de dichos recursos.
+c) Por cualquier actuación fehaciente del beneficiario o de la entidad colaboradora conducente a la liquidación de la subvención o del reintegro.
+
+Artículo 40. Obligados al reintegro.
+1. Los beneficiarios y entidades colaboradoras, en los casos contemplados en el artículo 37 de esta ley, deberán reintegrar la totalidad o parte de las cantidades percibidas más los correspondientes intereses de demora, sin perjuicio de lo dispuesto en el párrafo b) del apartado 5 del artículo 31 de esta ley en el ámbito estatal.
+Esta obligación será independiente de las sanciones que, en su caso, resulten exigibles.
+2. Los miembros de las personas y entidades contempladas en el apartado 2 y en el segundo párrafo del apartado 3 del artículo 11 de esta ley responderán solidariamente de la obligación de reintegro del beneficiario en relación a las actividades subvencionadas que se hubieran comprometido a efectuar.
+Responderán solidariamente de la obligación de reintegro los representantes legales del beneficiario cuando éste careciera de capacidad de obrar.
+Responderán solidariamente los miembros, partícipes o cotitulares de las entidades a que se refiere el apartado 3 del artículo 11 en proporción a sus respectivas participaciones, cuando se trate de comunidades de bienes o cualquier otro tipo de unidad económica o patrimonio separado.
+3. Responderán subsidiariamente de la obligación de reintegro los administradores de las sociedades mercantiles, o aquellos que ostenten la representación legal de otras personas jurídicas, que no realizasen los actos necesarios que fueran de su incumbencia para el cumplimiento de las obligaciones infringidas, adoptasen acuerdos que hicieran posibles los incumplimientos o consintieran el de quienes de ellos dependan.
+Asimismo, los que ostenten la representación legal de las personas jurídicas, de acuerdo con las disposiciones legales o estatutarias que les resulten de aplicación, que hayan cesado en sus actividades responderán subsidiariamente en todo caso de las obligaciones de reintegro de éstas.
+4. En el caso de sociedades o entidades disueltas y liquidadas, sus obligaciones de reintegro pendientes se transmitirán a los socios o partícipes en el capital que responderán de ellas solidariamente y hasta el límite del valor de la cuota de liquidación que se les hubiera adjudicado.
+5. En caso de fallecimiento del obligado al reintegro, la obligación de satisfacer las cantidades pendientes de restitución se transmitirá a sus causahabientes, sin perjuicio de lo que establezca el derecho civil común, foral o especial aplicable a la sucesión para determinados supuestos, en particular para el caso de aceptación de la herencia a beneficio de inventario.
+
+Artículo 41. Competencia para la resolución del procedimiento de reintegro.
+1. El órgano concedente será el competente para exigir del beneficiario o entidad colaboradora el reintegro de subvenciones mediante la resolución del procedimiento regulado en este capítulo, cuando aprecie la existencia de alguno de los supuestos de reintegro de cantidades percibidas establecidos en el artículo 37 de esta ley.
+2. Si el reintegro es acordado por los órganos de la Unión Europea, el órgano a quien corresponda la gestión del recurso ejecutará dichos acuerdos.
+3. Cuando la subvención haya sido concedida por la Comisión Europea u otra institución comunitaria y la obligación de restituir surgiera como consecuencia de la actuación fiscalizadora, distinta del control financiero de subvenciones regulado en el título III de esta ley, correspondiente a las instituciones españolas habilitadas legalmente para la realización de estas actuaciones, el acuerdo de reintegro será dictado por el órgano gestor nacional de la subvención. El mencionado acuerdo se dictará de oficio o a propuesta de otras instituciones y órganos de la Administración habilitados legalmente para fiscalizar fondos públicos.
+
+Artículo 42. Procedimiento de reintegro.
+1. El procedimiento de reintegro de subvenciones se regirá por las disposiciones generales sobre procedimientos administrativos contenidas en el título VI de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, sin perjuicio de las especialidades que se establecen en esta ley y en sus disposiciones de desarrollo.
+2. El procedimiento de reintegro de subvenciones se iniciará de oficio por acuerdo del órgano competente, bien por propia iniciativa, bien como consecuencia de orden superior, a petición razonada de otros órganos o por denuncia. También se iniciará a consecuencia del informe de control financiero emitido por la Intervención General de la Administración del Estado.
+3. En la tramitación del procedimiento se garantizará, en todo caso, el derecho del interesado a la audiencia.
+4. El plazo máximo para resolver y notificar la resolución del procedimiento de reintegro será de 12 meses desde la fecha del acuerdo de iniciación. Dicho plazo podrá suspenderse y ampliarse de acuerdo con lo previsto en los apartados 5 y 6 del artículo 42 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+Si transcurre el plazo para resolver sin que se haya notificado resolución expresa, se producirá la caducidad del procedimiento, sin perjuicio de continuar las actuaciones hasta su terminación y sin que se considere interrumpida la prescripción por las actuaciones realizadas hasta la finalización del citado plazo.
+5. La resolución del procedimiento de reintegro pondrá fin a la vía administrativa.
+
+Artículo 43. Coordinación de actuaciones.
+El pronunciamiento del órgano gestor respecto a la aplicación de los fondos por los perceptores de subvenciones se entenderá sin perjuicio de las actuaciones de control financiero que competen a la Intervención General de la Administración del Estado.
+
+## Ficha `sub_div_027` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:1de70e2ebd43 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 44. Objeto y competencia para el ejercicio del control financiero de subvenciones.
+1. El control financiero de subvenciones se ejercerá respecto de beneficiarios y, en su caso, entidades colaboradoras por razón de las subvenciones de la Administración General del Estado y organismos y entidades vinculados o dependientes de aquélla, otorgadas con cargo a los Presupuestos Generales del Estado o a los fondos de la Unión Europea.
+2. El control financiero de subvenciones tendrá como objeto verificar:
+a) La adecuada y correcta obtención de la subvención por parte del beneficiario.
+b) El cumplimiento por parte de beneficiarios y entidades colaboradoras de sus obligaciones en la gestión y aplicación de la subvención.
+c) La adecuada y correcta justificación de la subvención por parte de beneficiarios y entidades colaboradoras.
+d) La realidad y la regularidad de las operaciones que, de acuerdo con la justificación presentada por beneficiarios y entidades colaboradoras, han sido financiadas con la subvención.
+e) La adecuada y correcta financiación de las actividades subvencionadas, en los términos establecidos en el apartado 3 del artículo 19 de este ley.
+f) La existencia de hechos, circunstancias o situaciones no declaradas a la Administración por beneficiarios y entidades colaboradoras y que pudieran afectar a la financiación de las actividades subvencionadas, a la adecuada y correcta obtención, utilización, disfrute o justificación de la subvención, así como a la realidad y regularidad de las operaciones con ella financiadas.
+3. La competencia para el ejercicio del control financiero de subvenciones corresponderá a la Intervención General de la Administración del Estado, sin perjuicio de las funciones que la Constitución y las leyes atribuyan al Tribunal de Cuentas y de lo dispuesto en el artículo 6 de esta ley.
+4. El control financiero de subvenciones podrá consistir en:
+a) El examen de registros contables, cuentas o estados financieros y la documentación que los soporte, de beneficiarios y entidades colaboradoras.
+b) El examen de operaciones individualizadas y concretas relacionadas o que pudieran afectar a las subvenciones concedidas.
+c) La comprobación de aspectos parciales y concretos de una serie de actos relacionados o que pudieran afectar a las subvenciones concedidas.
+d) La comprobación material de las inversiones financiadas.
+e) Las actuaciones concretas de control que deban realizarse conforme con lo que en cada caso establezca la normativa reguladora de la subvención y, en su caso, la resolución de concesión.
+f) Cualesquiera otras comprobaciones que resulten necesarias en atención a las características especiales de las actividades subvencionadas.
+5. El control financiero podrá extenderse a las personas físicas o jurídicas a las que se encuentren asociados los beneficiarios, así como a cualquier otra persona susceptible de presentar un interés en la consecución de los objetivos, en la realización de las actividades, en la ejecución de los proyectos o en la adopción de los comportamientos.
+
+## Ficha `sub_div_028` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:32aeaf80e394 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 45. Control de ayudas y subvenciones financiadas total o parcialmente con cargo a fondos europeos.
+1. En las ayudas y subvenciones financiadas total o parcialmente con cargo a fondos europeos, la Intervención General de la Administración del Estado será el órgano competente para establecer, de acuerdo con la normativa europea y nacional vigente, la necesaria coordinación de controles, manteniendo a estos solos efectos las necesarias relaciones con los órganos correspondientes de la Comisión Europea, de los entes territoriales y de la Administración General del Estado.
+2. En las ayudas financiadas por el Fondo Europeo Agrícola de Garantía Agraria a que se refiere el capítulo III del título IV del Reglamento (UE) 2021/2116 del Parlamento Europeo y del Consejo, de 2 de diciembre de 2021, sobre la financiación, la gestión y el seguimiento de la política agrícola común y por el que se deroga el Reglamento (UE) n.º 1306/2013, relativo al control de las operaciones, la Intervención General de la Administración del Estado realizará las funciones de coordinación de los controles efectuados en aplicación del mencionado capítulo.
+Los mencionados controles previstos en el Reglamento (UE) 2021/2116 se realizarán, de acuerdo con sus respectivas competencias, por los siguientes órganos y entidades de ámbito nacional y autonómico:
+a) La Agencia Estatal de Administración Tributaria.
+b) La Intervención General de la Administración del Estado.
+c) Los órganos de control interno de las Administraciones de las comunidades autónomas.
+Asimismo, la Intervención General de la Administración del Estado:
+a) Elaborará los planes anuales de control en coordinación con los órganos de control de ámbito nacional y autonómico y los remitirá a la Comisión Europea.
+b) Será el órgano encargado de la relación con los servicios correspondientes de la Comisión Europea, centralizará la información relativa a su cumplimiento y elaborará y remitirá a la Comisión Europea el informe anual sobre su aplicación, según lo previsto en el artículo 80 del mencionado Reglamento.
+c) Efectuará los controles previstos en el plan anual cuando razones de orden territorial o de otra índole así lo aconsejen.
+3. En las ayudas financiadas por las intervenciones del Fondo Europeo Agrícola de Garantía distintas de las mencionadas en el apartado anterior y por las intervenciones del Fondo Europeo de Desarrollo Rural, la Intervención General de la Administración del Estado será el organismo de certificación público en el ámbito nacional responsable de la coordinación de los organismos de certificación de ámbito autonómico a que se refiere el artículo 12.1 del Reglamento (UE) 2021/2116, y realizará las funciones y cometidos que se le asignen por la correspondiente normativa nacional a estos efectos.
+4. Los órganos de control de las Administraciones públicas, en aplicación de la normativa europea, podrán llevar a cabo, además, controles y verificaciones de los procedimientos de gestión de los distintos órganos gestores que intervengan en la concesión y gestión y pago de las ayudas cofinanciadas con fondos europeos que permitan garantizar la correcta gestión financiera de los fondos europeos.
+5. La Intervención General de la Administración del Estado y los órganos de control del resto de las Administraciones públicas deberán acreditar ante el órgano competente los gastos en que hubieran incurrido como consecuencia de la realización de controles de fondos europeos, a efectos de su financiación de acuerdo con lo establecido en la normativa europea reguladora de gastos subvencionables con cargo a dichos fondos.
+Se modifica por la disposición final 5.1 de la Ley 30/2022, de 23 de diciembre. Ref. BOE-A-2022-22127#df-5 Se declara la constitucionalidad del apartado 2.c), párrafo tercero, según lo indicado en el fundamento jurídico 12, por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206 y según lo indicado en el fundamento jurídico 4.f), por Sentencia del TC 135/2013, de 6 de junio. Ref. BOE-A-2013-7211
+
+Artículo 46. Obligación de colaboración.
+1. Los beneficiarios, las entidades colaboradoras y los terceros relacionados con el objeto de la subvención o su justificación estarán obligados a prestar colaboración y facilitar cuanta documentación sea requerida en el ejercicio de las funciones de control que corresponden, dentro del ámbito de la Administración concedente, a la Intervención General de la Administración del Estado, de las comunidades autónomas o de las corporaciones locales, así como a los órganos que, de acuerdo con la normativa comunitaria, tengan atribuidas funciones de control financiero, a cuyo fin tendrán las siguientes facultades:
+a) El libre acceso a la documentación objeto de comprobación, incluidos los programas y archivos en soportes informáticos.
+b) El libre acceso a los locales de negocio y demás establecimientos o lugares en que se desarrolle la actividad subvencionada o se permita verificar la realidad y regularidad de las operaciones financiadas con cargo a la subvención.
+c) La obtención de copia o la retención de las facturas, documentos equivalentes o sustitutivos y de cualquier otro documento relativo a las operaciones en las que se deduzcan indicios de la incorrecta obtención, disfrute o destino de la subvención.
+d) El libre acceso a información de las cuentas bancarias en las entidades financieras donde se pueda haber efectuado el cobro de las subvenciones o con cargo a las cuales se puedan haber realizado las disposiciones de los fondos.
+2. La negativa al cumplimiento de esta obligación se considerará resistencia, excusa, obstrucción o negativa a los efectos previstos en el artículo 37 de esta ley, sin perjuicio de las sanciones que, en su caso, pudieran corresponder.
+
+## Ficha `sub_div_029` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:41e12344e7cf · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 47. Facultades del personal controlador.
+1. Los funcionarios de la Intervención General de la Administración del Estado, en el ejercicio de las funciones de control financiero de subvenciones, serán considerados agentes de la autoridad.
+Tendrán esta misma consideración los funcionarios de los órganos que tengan atribuidas funciones de control financiero, de acuerdo con la normativa comunitaria.
+2. Las autoridades, cualquiera que sea su naturaleza, así como los jefes o directores de oficinas públicas, organismos autónomos y otros entes de derecho público y quienes, en general, ejerzan funciones públicas o desarrollen su trabajo en dichas entidades deberán prestar la debida colaboración y apoyo a los funcionarios encargados de la realización del control financiero de subvenciones.
+3. Los juzgados y tribunales deberán facilitar a la Administración, de oficio o a requerimiento de ésta, cuantos datos con trascendencia en la aplicación de subvenciones se desprendan de las actuaciones judiciales de las que conozcan, respetando, en su caso, el secreto de las diligencias sumariales.
+4. El Servicio Jurídico del Estado deberá prestar la asistencia jurídica que, en su caso, corresponda a los funcionarios que, como consecuencia de su participación en actuaciones de control financiero de subvenciones, sean objeto de citaciones por órgano jurisdiccional.
+5. La cesión de datos de carácter personal que se deba efectuar a la Intervención General de la Administración del Estado para el ejercicio de sus funciones de control financiero conforme a lo dispuesto en el artículo anterior, en los apartados anteriores de este artículo o en otra norma de rango legal, no requerirá el consentimiento del afectado. En este ámbito no será de aplicación lo dispuesto en el apartado 1 del artículo 21 de la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal.
+Téngase en cuenta que el apartado 5 entra en vigor el 17 de diciembre de 2014, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
+Se añade el apartado 5 por el art. 30.5 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
+
+Artículo 48. Deberes del personal controlador.
+1. El personal controlador que realice el control financiero de subvenciones deberá guardar la confidencialidad y el secreto respecto de los asuntos que conozcan por razón de su trabajo.
+Los datos, informes o antecedentes obtenidos en el ejercicio de dicho control sólo podrán utilizarse para los fines asignados al mismo, servir de fundamento para la exigencia de reintegro y, en su caso, para poner en conocimiento de los órganos competentes los hechos que puedan ser constitutivos de infracción administrativa, responsabilidad contable o penal.
+2. Cuando en la práctica de un control financiero el funcionario actuante aprecie que los hechos acreditados en el expediente pudieran ser susceptibles de constituir una infracción administrativa o de responsabilidades contables o penales, lo deberá poner en conocimiento de la Intervención General de la Administración del Estado a efectos de que, si procede, remita lo actuado al órgano competente para la iniciación de los oportunos procedimientos.
+
+## Ficha `sub_div_030` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:5215e43edcb8 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 49. Del procedimiento de control financiero.
+1. El ejercicio del control financiero de subvenciones se adecuará al plan anual de auditorías y sus modificaciones que apruebe anualmente la Intervención General de la Administración del Estado. Reglamentariamente se determinarán los supuestos en que, como consecuencia de la realización de un control, se pueda extender el ámbito más allá de lo previsto inicialmente en el plan.
+No obstante, no será necesario incluir en el plan de auditorías y actuaciones de control financiero de la Intervención General de la Administración del Estado, las comprobaciones precisas que soliciten otros Estados miembros en aplicación de reglamentos comunitarios sobre beneficiarios perceptores de fondos comunitarios.
+2. La iniciación de las actuaciones de control financiero sobre beneficiarios y, en su caso, entidades colaboradoras se efectuará mediante su notificación a éstos, en la que se indicará la naturaleza y alcance de las actuaciones a desarrollar, la fecha de personación del equipo de control que va a realizarlas, la documentación que en un principio debe ponerse a disposición del mismo y demás elementos que se consideren necesarios. Los beneficiarios y, en su caso, entidades colaboradoras deberán ser informados, al inicio de las actuaciones, de sus derechos y obligaciones en el curso de las mismas. Estas actuaciones serán comunicadas, igualmente, a los órganos gestores de las subvenciones.
+Si durante el control las entidades colaboradoras o los beneficiarios cambian de domicilio deberán comunicarlo a la Intervención General de la Administración del Estado; las actuaciones de control realizadas en el domicilio anterior serán válidas en tanto no se comunique el cambio.
+3. Cuando en el desarrollo del control financiero se determine la existencia de circunstancias que pudieran dar origen a la devolución de las cantidades percibidas por causas distintas a las previstas en el artículo 37, se pondrán los hechos en conocimiento del órgano concedente de la subvención, que deberá informar sobre las medidas adoptadas, pudiendo acordarse la suspensión del procedimiento de control financiero.
+La suspensión del procedimiento deberá notificarse al beneficiario o entidad colaboradora.
+4. La finalización de la suspensión, que en todo caso deberá notificarse al beneficiario o entidad colaboradora, se producirá cuando:
+a) Una vez adoptadas por el órgano concedente las medidas que, a su juicio, resulten oportunas, las mismas serán comunicadas al órgano de control.
+b) Si, transcurridos tres meses desde el acuerdo de suspensión, no se hubiera comunicado la adopción de medidas por parte del órgano gestor.
+5. Cuando en el ejercicio de las funciones de control financiero se deduzcan indicios de la incorrecta obtención, destino o justificación de la subvención percibida, la Intervención General de la Administración del Estado podrá acordar la adopción de las medidas cautelares que se estimen precisas al objeto de impedir la desaparición, destrucción o alteración de las facturas, documentos equivalentes o sustitutivos y de cualquier otro documento relativo a las operaciones en que tales indicios se manifiesten.
+Las medidas habrán de ser proporcionadas al fin que se persiga. En ningún caso se adoptarán aquéllas que puedan producir un perjuicio de difícil o imposible reparación.
+6. Las actuaciones de control financiero sobre beneficiarios y, en su caso, entidades colaboradoras finalizarán con la emisión de los correspondientes informes comprensivos de los hechos puestos de manifiesto y de las conclusiones que de ellos se deriven.
+Cuando el órgano concedente, en aplicación de lo dispuesto en el apartado 4 anterior, comunicara el inicio de actuaciones que pudieran afectar a la validez del acto de concesión, la finalización del procedimiento de control financiero de subvenciones se producirá mediante resolución de la Intervención General de la Administración del Estado en la que se declarará la improcedencia de continuar las actuaciones de control, sin perjuicio de que, una vez recaída en resolución declarando la validez total o parcial del acto de concesión, pudieran volver a iniciarse las actuaciones.
+7. Las actuaciones de control financiero sobre beneficiarios y, en su caso, entidades colaboradoras, deberán concluir en el plazo máximo de 12 meses a contar desde la fecha de notificación a aquéllos del inicio de las mismas. Dicho plazo podrá ampliarse hasta en 12 meses más, cuando en las actuaciones concurra alguna de las siguientes circunstancias:
+a) Que se trate de actuaciones que revistan especial complejidad.
+b) Cuando en el transcurso de las actuaciones se descubra que el beneficiario o entidad colaboradora han ocultado información o documentación esencial para un adecuado desarrollo del control.
+8. A los efectos del plazo previsto en el apartado anterior, no se computarán las dilaciones imputables al beneficiario o entidad colaboradora, en su caso, ni los períodos de interrupción justificada que se especifiquen reglamentariamente.
+9. Con el fin de impulsar adecuadamente las actuaciones de control financiero de subvenciones, los órganos de control podrán exigir la comparecencia del beneficiario, de la entidad colaboradora o de cuantos estén sometidos al deber de colaboración, en su domicilio o en las oficinas públicas que se designen al efecto.
+Se modifica el apartado 7 por la disposición final 12.1 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653 Se modifica el apartado 2 y se añade el apartado 9, con efectos de 1 de enero de 2011, por la disposición final 8.3 y 4 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
+
+Artículo 50. Documentación de las actuaciones de control financiero.
+1. Las actuaciones de control financiero se documentarán en diligencias, para reflejar hechos relevantes que se pongan de manifiesto en el ejercicio del mismo, y en informes, que tendrán el contenido y estructura y cumplirán los requisitos que se determinen reglamentariamente.
+2. Los informes se notificarán a los beneficiarios o entidades colaboradoras que hayan sido objeto de control. Una copia del informe se remitirá al órgano gestor que concedió la subvención señalando en su caso la necesidad de iniciar expedientes de reintegro y sancionador.
+3. Tanto las diligencias como los informes tendrán naturaleza de documentos públicos y harán prueba de los hechos que motiven su formalización, salvo que se acredite lo contrario.
+
+## Ficha `sub_div_031` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:1255a3315801 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 51. Efectos de los informes de control financiero.
+1. Cuando en el informe emitido por la Intervención General de la Administración del Estado se recoja la procedencia de reintegrar la totalidad o parte de la subvención, el órgano gestor deberá acordar, con base en el referido informe y en el plazo de dos meses, el inicio del expediente de reintegro, notificándolo así al beneficiario o entidad colaboradora, que dispondrá de 15 días para alegar cuanto considere conveniente en su defensa.
+2. El órgano gestor deberá comunicar a la Intervención General de la Administración del Estado en el plazo de dos meses a partir de la recepción del informe de control financiero la incoación del expediente de reintegro o la discrepancia con su incoación, que deberá ser motivada. En este último caso, la Intervención General de la Administración del Estado podrá emitir informe de actuación dirigido al titular del departamento del que dependa o esté adscrito el órgano gestor de la subvención, del que dará traslado asimismo al órgano gestor.
+El titular del departamento, una vez recibido dicho informe, manifestará a la Intervención General de la Administración del Estado, en el plazo máximo de dos meses, su conformidad o disconformidad con el contenido del mismo. La conformidad con el informe de actuación vinculará al órgano gestor para la incoación del expediente de reintegro.
+En caso de disconformidad, la Intervención General de la Administración del Estado podrá elevar, a través del Ministro de Hacienda, el referido informe a la consideración de:
+a) El Consejo de Ministros, cuando la disconformidad se refiera a un importe superior a 12 millones de euros.
+b) La Comisión Delegada del Gobierno para Asuntos Económicos, en el resto de los casos.
+La decisión adoptada por cualquiera de estos órganos resolverá la discrepancia.
+3. Una vez iniciado el expediente de reintegro y a la vista de las alegaciones presentadas o, en cualquier caso, transcurrido el plazo otorgado para ello, el órgano gestor deberá trasladarlas, junto con su parecer, a la Intervención General de la Administración del Estado, que emitirá informe en el plazo de un mes.
+La resolución del procedimiento de reintegro no podrá separarse del criterio recogido en el informe de la Intervención General de la Administración del Estado. Cuando el órgano gestor no acepte este criterio, con carácter previo a la propuesta de resolución, planteará discrepancia que será resuelta de acuerdo con el procedimiento previsto en la Ley General Presupuestaria en materia de gastos, y en el tercer párrafo del apartado anterior.
+4. Una vez recaída resolución, y simultáneamente a su notificación, el órgano gestor dará traslado de la misma a la Intervención General de la Administración del Estado.
+5. La formulación de la resolución del procedimiento de reintegro con omisión del trámite previsto en el apartado 3 dará lugar a la anulabilidad de dicha resolución, que podrá ser convalidada mediante acuerdo del Consejo de Ministros, que será también competente para su revisión de oficio.
+A los referidos efectos, la Intervención General de la Administración del Estado elevará al Consejo de Ministros, a través del Ministro de Hacienda, informe relativo a las resoluciones de reintegro incursas en la citada causa de anulabilidad de que tuviera conocimiento.
+Se modifica el apartado 1 por la disposición final 12.2 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653 Se modifica el párrafo primero del apartado 2 por la disposición final 16.2 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-17 Redactado conforme a la corrección de errores publicada en BOE núm. 94, de 20 de abril de 2021. Ref. BOE-A-2021-6240
+
+Artículo 52. Concepto de infracción.
+Constituyen infracciones administrativas en materia de subvenciones las acciones y omisiones tipificadas en esta ley y serán sancionables incluso a título de simple negligencia.
+
+Artículo 53. Responsables.
+Serán responsables de las infracciones administrativas en materia de subvenciones las personas físicas o jurídicas, públicas o privadas, así como los entes sin personalidad a los que se refiere el apartado 3 del artículo 11 de esta ley, que por acción u omisión incurran en los supuestos tipificados como infracciones en esta ley y, en particular, las siguientes:
+a) Los beneficiarios de subvenciones, así como los miembros de las personas o entidades contempladas en el apartado 2 y segundo párrafo del apartado 3 del artículo 11 de esta ley, en relación con las actividades subvencionadas que se hubieran comprometido a realizar.
+b) Las entidades colaboradoras.
+c) El representante legal de los beneficiarios de subvenciones que carezcan de capacidad de obrar.
+d) Las personas o entidades relacionadas con el objeto de la subvención o su justificación, obligadas a prestar colaboración y facilitar cuanta documentación sea requerida en cumplimiento de lo dispuesto en el artículo 46 de esta ley.
+
+Artículo 54. Supuestos de exención de responsabilidad.
+Las acciones u omisiones tipificadas en esta ley no darán lugar a responsabilidad por infracción administrativa en materia de subvenciones en los siguientes supuestos:
+a) Cuando se realicen por quienes carezcan de capacidad de obrar.
+b) Cuando concurra fuerza mayor.
+c) Cuando deriven de una decisión colectiva, para quienes hubieran salvado su voto o no hubieran asistido a la reunión en que se tomó aquélla.
+
+Artículo 55. Concurrencia de actuaciones con el orden jurisdiccional penal.
+1. En los supuestos en que la conducta pudiera ser constitutiva de delito, la Administración pasará el tanto de culpa a la jurisdicción competente y se abstendrá de seguir el procedimiento sancionador mientras la autoridad judicial no dicte sentencia firme, tenga lugar el sobreseimiento o el archivo de las actuaciones o se produzca la devolución del expediente por el Ministerio Fiscal.
+2. La pena impuesta por la autoridad judicial excluirá la imposición de sanción administrativa.
+3. De no haberse estimado la existencia de delito, la Administración iniciará o continuará el expediente sancionador con base en los hechos que los tribunales hayan considerado probados.
+
+## Ficha `sub_div_032` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:7bbedc8c805a · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 56. Infracciones leves.
+Constituyen infracciones leves los incumplimientos de las obligaciones recogidas en esta ley y en las bases reguladoras de subvenciones cuando no constituyan infracciones graves o muy graves y no operen como elemento de graduación de la sanción. En particular, constituyen infracciones leves las siguientes conductas:
+a) La presentación fuera de plazo de las cuentas justificativas de la aplicación dada a los fondos percibidos.
+b) La presentación de cuentas justificativas inexactas o incompletas.
+c) El incumplimiento de las obligaciones formales que, no estando previstas de forma expresa en el resto de párrafos de este artículo, sean asumidas como consecuencia de la concesión de la subvención, en los términos establecidos reglamentariamente.
+d) El incumplimiento de obligaciones de índole contable o registral, en particular:
+1.º La inexactitud u omisión de una o varias operaciones en la contabilidad y registros legalmente exigidos.
+2.º El incumplimiento de la obligación de llevar o conservar la contabilidad, los registros legalmente establecidos, los programas y archivos informáticos que les sirvan de soporte y los sistemas de codificación utilizados.
+3.º La llevanza de contabilidades diversas que, referidas a una misma actividad y ejercicio económico, no permitan conocer la verdadera situación de la entidad.
+4.º La utilización de cuentas con significado distinto del que les corresponde, según su naturaleza, que dificulte la comprobación de la realidad de las actividades subvencionadas.
+e) El incumplimiento de las obligaciones de conservación de justificantes o documentos equivalentes.
+f) El incumplimiento por parte de las entidades colaboradoras de las obligaciones establecidas en el artículo 15 de esta ley que no se prevean de forma expresa en el resto de apartados de este artículo.
+g) La resistencia, obstrucción, excusa o negativa a las actuaciones de control financiero.
+Se entiende que existen estas circunstancias cuando el responsable de las infracciones administrativas en materia de subvenciones, debidamente notificado al efecto, haya realizado actuaciones tendentes a dilatar, entorpecer o impedir las actuaciones de los funcionarios de la Intervención General de la Administración del Estado o de las comunidades autónomas en el ejercicio de las funciones de control financiero.
+Entre otras, constituyen resistencia, obstrucción, excusa o negativa las siguientes conductas:
+1.ª No aportar o no facilitar el examen de documentos, informes, antecedentes, libros, registros, ficheros, justificantes, asientos de contabilidad, programas y archivos informáticos, sistemas operativos y de control y cualquier otro dato objeto de comprobación.
+2.ª No atender algún requerimiento.
+3.ª La incomparecencia, salvo causa justificada, en el lugar y tiempo señalado.
+4.ª Negar o impedir indebidamente la entrada o permanencia en locales de negocio y demás establecimientos o lugares en que existan indicios probatorios para la correcta justificación de los fondos recibidos por el beneficiario o la entidad colaboradora o de la realidad y regularidad de la actividad subvencionada.
+5.ª Las coacciones al personal controlador que realice el control financiero.
+h) El incumplimiento de la obligación de colaboración por parte de las personas o entidades a que se refiere el artículo 46 de esta ley, cuando de ello se derive la imposibilidad de contrastar la información facilitada por el beneficiario o la entidad colaboradora.
+i) Las demás conductas tipificadas como infracciones leves en la normativa de la Unión Europea en materia de subvenciones.
+
+Artículo 57. Infracciones graves.
+Constituyen infracciones graves las siguientes conductas:
+a) El incumplimiento de la obligación de comunicar al órgano concedente o a la entidad colaboradora la obtención de subvenciones, ayudas públicas, ingresos o recursos para la misma finalidad, a que se refiere el párrafo d) del apartado 1 del artículo 14 de esta ley.
+b) El incumplimiento de las condiciones establecidas alterando sustancialmente los fines para los que la subvención fue concedida.
+c) La falta de justificación del empleo dado a los fondos recibidos una vez transcurrido el plazo establecido para su presentación.
+d) La obtención de la condición de entidad colaboradora falseando los requisitos requeridos en las bases reguladoras de la subvención u ocultando los que la hubiesen impedido.
+e) El incumplimiento por parte de la entidad colaboradora de la obligación de verificar, en su caso, el cumplimiento y efectividad de las condiciones o requisitos determinantes para el otorgamiento de las subvenciones, cuando de ello se derive la obligación de reintegro.
+f) La falta de suministro de información por parte de las administraciones, organismos y demás entidades obligados a suministrar información a la Base de Datos Nacional de Subvenciones.
+g) Las demás conductas tipificadas como infracciones graves en la normativa de la Unión Europea en materia de subvenciones.
+Téngase en cuenta que el contenido de la letra f) entra en vigor el 17 de diciembre de 2014, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
+Se reordena la letra f) como g) y se añade una nueva f) por el art. 30.6 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
+
+Artículo 58. Infracciones muy graves.
+Constituyen infracciones muy graves las siguientes conductas:
+a) La obtención de una subvención falseando las condiciones requeridas para su concesión u ocultando las que la hubiesen impedido o limitado.
+b) La no aplicación, en todo o en parte, de las cantidades recibidas a los fines para los que la subvención fue concedida.
+c) La resistencia, excusa, obstrucción o negativa a las actuaciones de control previstas, respectivamente, en el párrafo c) del apartado 1 del artículo 14 y en el párrafo d) del apartado 1 del artículo 15 de esta ley, cuando de ello se derive la imposibilidad de verificar el empleo dado a los fondos percibidos, o el cumplimiento de la finalidad y de la realidad y regularidad de las actividades subvencionadas, o la concurrencia de subvenciones, ayudas, ingresos o recursos para la misma finalidad, procedentes de cualesquiera Administraciones o entes públicos o privados, nacionales, de la Unión Europea o de organismos internacionales.
+d) La falta de entrega, por parte de las entidades colaboradoras, cuando así se establezca, a los beneficiarios de los fondos recibidos de acuerdo con los criterios previstos en las bases reguladoras de la subvención.
+e) Las demás conductas tipificadas como infracciones muy graves en la normativa de la Unión Europea en materia de subvenciones.
+
+## Ficha `sub_div_033` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:6ad68570d991 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 59. Clases de sanciones.
+1. Las infracciones en materia de subvenciones se sancionarán mediante la imposición de sanciones pecuniarias y, cuando proceda, de sanciones no pecuniarias.
+2. Las sanciones pecuniarias podrán consistir en multa fija o proporcional. La sanción pecuniaria proporcional se aplicará sobre la cantidad indebidamente obtenida, aplicada o no justificada.
+La multa fija estará comprendida entre 75 y 6.000 euros y la multa proporcional puede ir del tanto al triple de la cantidad indebidamente obtenida, aplicada o no justificada o, en el caso de entidades colaboradoras, de los fondos indebidamente aplicados o justificados.
+La multa pecuniaria será independiente de la obligación de reintegro contemplada en el artículo 40 de esta ley y para su cobro resultará igualmente de aplicación el régimen jurídico previsto para los ingresos de derecho público en la Ley General Presupuestaria o en las normas presupuestarias de las restantes Administraciones públicas.
+3. Las sanciones no pecuniarias, que se podrán imponer en caso de infracciones graves o muy graves, podrán consistir en:
+a) Pérdida durante un plazo de hasta cinco años de la posibilidad de obtener subvenciones, ayudas públicas y avales de las Administraciones públicas u otros entes públicos.
+b) Pérdida durante un plazo de hasta cinco años de la posibilidad de actuar como entidad colaboradora en relación con las subvenciones reguladas en esta ley.
+c) Prohibición durante un plazo de hasta cinco años para contratar con las Administraciones públicas.
+
+Artículo 60. Graduación de las sanciones.
+1. Las sanciones por las infracciones a que se refiere este capítulo se graduarán atendiendo en cada caso concreto a:
+a) La comisión repetida de infracciones en materia de subvenciones.
+Se entenderá producida esta circunstancia cuando el sujeto infractor haya sido sancionado por una infracción de la misma naturaleza, ya sea grave o muy grave, en virtud de resolución firme en vía administrativa dentro de los cuatro años anteriores a la comisión de la infracción.
+Cuando concurra esta circunstancia en la comisión de una infracción grave o muy grave, el porcentaje de la sanción mínima se incrementará entre 10 y 75 puntos.
+b) La resistencia, negativa u obstrucción a las actuaciones de control recogidas en el párrafo c) del apartado 1 del artículo 14 y en el párrafo d) del apartado 1 del artículo 15 de esta ley. Cuando concurra esta circunstancia en la comisión de una infracción grave o muy grave, el porcentaje de la sanción mínima se incrementará entre 10 y 75 puntos.
+c) La utilización de medios fraudulentos en la comisión de infracciones en materia de subvenciones.
+A estos efectos, se considerarán principalmente medios fraudulentos los siguientes:
+1.º Las anomalías sustanciales en la contabilidad y en los registros legalmente establecidos.
+2.º El empleo de facturas, justificantes u otros documentos falsos o falseados.
+3.º La utilización de personas o entidades interpuestas que dificulten la comprobación de la realidad de la actividad subvencionada.
+Cuando concurra esta circunstancia en la comisión de una infracción grave o muy grave, el porcentaje de la sanción mínima se incrementará entre 20 y 100 puntos.
+d) La ocultación a la Administración, mediante la falta de presentación de la documentación justificativa o la presentación de documentación incompleta o inexacta, de los datos necesarios para la verificación de la aplicación dada a la subvención recibida. Cuando concurra esta circunstancia en la comisión de una infracción grave o muy grave, el porcentaje de la sanción se incrementará entre 10 y 50 puntos.
+e) El retraso en el cumplimiento de las obligaciones formales.
+2. Los criterios de graduación son aplicables simultáneamente. El criterio establecido en el párrafo e) se empleará exclusivamente para la graduación de las sanciones por infracciones leves.
+3. Los criterios de graduación recogidos en los apartados anteriores no podrán utilizarse para agravar la infracción cuando estén contenidos en la descripción de la conducta infractora o formen parte del propio ilícito administrativo.
+4. El importe de las sanciones leves impuestas a un mismo infractor por cada subvención no excederá en su conjunto del importe de la subvención inicialmente concedida.
+5. El importe de las sanciones graves y muy graves impuestas a un mismo infractor por cada subvención no excederá en su conjunto del triple del importe de la cantidad indebidamente obtenida, aplicada o no justificada o, en el caso de entidades colaboradoras, de los fondos indebidamente aplicados o justificados.
+
+Artículo 61. Sanciones por infracciones leves.
+1. Cada infracción leve será sancionada con multa de 75 a 900 euros, salvo lo dispuesto en el apartado siguiente.
+2. Serán sancionadas en cada caso con multa de 150 a 6.000 euros las siguientes infracciones:
+a) La inexactitud u omisión de una o varias operaciones en la contabilidad y registros legalmente exigidos.
+b) El incumplimiento de la obligación de la llevanza de contabilidad o de los registros legalmente establecidos.
+c) La llevanza de contabilidades diversas que, referidas a una misma actividad, no permita conocer la verdadera situación de la entidad.
+d) La utilización de cuentas con significado distinto del que les corresponde, según su naturaleza, que dificulte la comprobación de la realidad de las actividades subvencionadas.
+e) La falta de aportación de pruebas y documentos requeridos por los órganos de control o la negativa a su exhibición.
+f) El incumplimiento por parte de las entidades colaboradoras de las obligaciones establecidas en el artículo 15 de esta ley.
+g) El incumplimiento por parte de las personas o entidades sujetas a la obligación de colaboración y de facilitar la documentación a que se refiere el artículo 46 de esta ley, cuando de ello se derive la imposibilidad de contrastar la información facilitada por el beneficiario o la entidad colaboradora.
+
+## Ficha `sub_div_034` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:c2df76809caa · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 62. Sanciones por infracciones graves.
+1. Las infracciones graves serán sancionadas con multa pecuniaria proporcional del tanto al doble de la cantidad indebidamente obtenida, aplicada o no justificada o, en el caso de entidades colaboradoras, de los fondos indebidamente aplicados o justificados.
+2. Cuando el importe del perjuicio económico correspondiente a la infracción grave represente más del 50 por ciento de la subvención concedida o de las cantidades recibidas por las entidades colaboradoras, y excediera de 30.000 euros, concurriendo alguna de las circunstancias previstas en los párrafos b) y c) del apartado 1 del artículo 60 de esta ley, los infractores podrán ser sancionados, además, con:
+a) Pérdida, durante un plazo de hasta tres años, de la posibilidad de obtener subvenciones, ayudas públicas y avales de la Administración u otros entes públicos.
+b) Prohibición, durante un plazo de hasta tres años, para celebrar contratos con la Administración u otros entes públicos.
+c) Pérdida, durante un plazo de hasta tres años, de la posibilidad de actuar como entidad colaboradora en relación con las subvenciones reguladas en esta ley.
+3. Cuando las administraciones, organismos o entidades contemplados en el apartado 20.3(*) no cumplan con la obligación de suministro de información, se impondrá una multa, previo apercibimiento, de 3000 euros, que podrá reiterarse mensualmente hasta que se cumpla con la obligación.
+En caso de que el incumplimiento se produzca en un órgano de la Administración General del Estado, será de aplicación el régimen sancionador para infracciones graves previsto en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, correspondiendo la instrucción del procedimiento sancionador al órgano competente del Ministerio de Hacienda y Administraciones Públicas.
+(*) La referencia debe entenderse hecha al apartado 4 del art. 20.
+Téngase en cuenta que se declara que no es inconstitucional el apartado 3, interpretado en los términos del fundamento jurídico 12.b), en el sentido de que las multas coercitivas a que se refiere no pueden imponerse a las Comunidades Autónomas, por Sentencia del TC 33/2018, de 12 de abril. Ref. BOE-A-2018-6825
+Se declara que no es inconstitucional el apartado 3, interpretado en los términos del fundamento jurídico 12.b), en el sentido de que las multas coercitivas a que se refiere no pueden imponerse a las Comunidades Autónomas, por Sentencia del TC 33/2018, de 12 de abril. Ref. BOE-A-2018-6825 Se añade el apartado 3 por el art. 30.7 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
+
+Artículo 63. Sanciones por infracciones muy graves.
+1. Las infracciones muy graves serán sancionadas con multa pecuniaria proporcional del doble al triple de la cantidad indebidamente obtenida, aplicada o no justificada o, en el caso de entidades colaboradoras, de los fondos indebidamente aplicados o justificados.
+No obstante, no se sancionarán las infracciones recogidas en los párrafos b) y d) del artículo 58 cuando los infractores hubieran reintegrado las cantidades y los correspondientes intereses de demora sin previo requerimiento.
+2. Cuando el importe del perjuicio económico correspondiente a la infracción muy grave exceda de 30.000 euros, concurriendo alguna de las circunstancias previstas en los párrafos b) y c) del apartado 1 del artículo 60 de esta ley, los infractores podrán ser sancionados, además, con:
+a) Pérdida, durante un plazo de hasta cinco años, de la posibilidad de obtener subvenciones, ayudas públicas y avales de la Administración u otros entes públicos.
+b) Prohibición, durante un plazo de hasta cinco años, para celebrar contratos con la Administración u otros entes públicos.
+c) Pérdida, durante un plazo de hasta cinco años, de la posibilidad de actuar como entidad colaboradora en relación con las subvenciones reguladas en esta ley.
+3. El órgano competente para imponer estas sanciones podrá acordar su publicidad en la Base de Datos Nacional de Subvenciones.
+Téngase en cuenta que el apartado 3 entra en vigor el 17 de diciembre de 2014, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
+Se añade el apartado 3 por el art. 30.8 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
+
+Artículo 64. Desarrollo reglamentario del régimen de infracciones y sanciones.
+Las disposiciones reglamentarias de desarrollo podrán introducir especificaciones o graduaciones al cuadro de las infracciones o sanciones establecidas legalmente que, sin constituir nuevas infracciones o sanciones, ni alterar la naturaleza o límites de las que la ley contempla, contribuyan a la más correcta identificación de las conductas o a la más precisa determinación de las sanciones correspondientes.
+
+Artículo 65. Prescripción de infracciones y sanciones.
+1. Las infracciones prescribirán en el plazo de cuatro años a contar desde el día en que la infracción se hubiera cometido.
+2. Las sanciones prescribirán en el plazo de cuatro años a contar desde el día siguiente a aquel en que hubiera adquirido firmeza la resolución por la que se impuso la sanción.
+3. El plazo de prescripción se interrumpirá conforme a lo establecido en el artículo 132 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de la Administraciones Públicas y del Procedimiento Administrativo Común.
+4. La prescripción se aplicará de oficio, sin perjuicio de que pueda ser solicitada su declaración por el interesado.
+
+## Ficha `sub_div_035` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:527e82382269 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 66. Competencia para la imposición de sanciones.
+1. Las sanciones en materia de subvenciones serán acordadas e impuestas por los ministros o los secretarios de Estado de los departamentos ministeriales concedentes. En el caso de subvenciones concedidas por las demás entidades concedentes, las sanciones serán acordadas e impuestas por los titulares de los ministerios a los que estuvieran adscritas.
+No obstante, cuando la sanción consista en la pérdida de la posibilidad de obtener subvenciones, ayudas públicas y avales de Estado, en la prohibición para celebrar contratos con el Estado u otros entes públicos o en la pérdida de la posibilidad de actuar como entidad colaboradora en relación con las subvenciones reguladas en esta ley, la competencia corresponderá al Ministro de Hacienda.
+2. El ministro designará al instructor del procedimiento sancionador cuando dicha función no esté previamente atribuida a ningún órgano administrativo.
+3. La competencia para imponer sanciones en las corporaciones locales corresponde a los órganos de gobierno que tengan atribuidas tales funciones en la legislación de régimen local.
+4. El expediente sancionador por incumplimiento de la obligación de suministro de información a la Base de Datos Nacional de Subvenciones contemplado en el apartado 3 del artículo 62 será iniciado por acuerdo del Interventor General de la Administración del Estado y la resolución será competencia del Ministro de Hacienda y Administraciones Públicas. No obstante, cuando el responsable de la infracción sea un órgano de la Administración General del Estado, los órganos competentes serán los establecidos en el artículo 31 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, correspondiendo la instrucción al órgano competente del Ministerio de Hacienda y Administraciones Públicas.
+Téngase en cuenta que se declara que no es inconstitucional el apartado 4, interpretado en los términos del fundamento jurídico 12.b), en el sentido de que las multas coercitivas a que se refiere no pueden imponerse a las Comunidades Autónomas, por Sentencia del TC 33/2018, de 12 de abril. Ref. BOE-A-2018-6825
+Se declara que no es inconstitucional el apartado 4, interpretado en los términos del fundamento jurídico 12.b), en el sentido de que las multas coercitivas a que se refiere no pueden imponerse a las Comunidades Autónomas, por Sentencia del TC 33/2018, de 12 de abril. Ref. BOE-A-2018-6825 Se añade el apartado 4 por el art. 30.9 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
+
+Artículo 67. Procedimiento sancionador.
+1. La imposición de las sanciones en materia de subvenciones se efectuará mediante expediente administrativo en el que, en todo caso, se dará audiencia al interesado antes de dictarse el acuerdo correspondiente y que será tramitado conforme a lo dispuesto en el capítulo II del título IX de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+2. El procedimiento se iniciará de oficio, como consecuencia, de la actuación de comprobación desarrollada por el órgano concedente o por la entidad colaboradora, así como de las actuaciones de control financiero previstas en esta ley.
+3. Los acuerdos de imposición de sanciones pondrán fin a la vía administrativa.
+
+Artículo 68. Extinción de la responsabilidad derivada de la comisión de infracciones.
+La responsabilidad derivada de las infracciones se extingue por el pago o cumplimiento de la sanción o por prescripción o por fallecimiento.
+
+Artículo 69. Responsabilidades.
+1. Responderán solidariamente de la sanción pecuniaria los miembros, partícipes o cotitulares de las entidades a que se refiere el apartado 3 del artículo 11 en proporción a sus respectivas participaciones, cuando se trate de comunidades de bienes o cualquier otro tipo de unidad económica o patrimonio separado.
+2. Responderán subsidiariamente de la sanción pecuniaria los administradores de las sociedades mercantiles, o aquellos que ostenten la representación legal de otras personas jurídicas, de acuerdo con las disposiciones legales o estatutarias que les resulten de aplicación, que no realicen los actos necesarios que sean de su incumbencia para el cumplimiento de las obligaciones infringidas, adopten acuerdos que hagan posibles los incumplimientos o consientan el de quienes de ellos dependan.
+3. En el caso de sociedades o entidades disueltas y liquidadas en las que la ley limita la responsabilidad patrimonial de los socios, partícipes o cotitulares, las sanciones pendientes se transmitirán a éstos, que quedarán obligados solidariamente hasta el límite del valor de la cuota de liquidación que se les hubiera adjudicado o se les hubiera debido adjudicar.
+4. En el caso de sociedades o entidades disueltas y liquidadas en las que la ley no limita la responsabilidad patrimonial de los socios, partícipes o cotitulares, las sanciones pendientes se transmitirán a éstos, que quedarán obligados solidariamente a su cumplimiento.
+
+## Ficha `sub_div_036` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
+<!-- hash:9f005ede3b54 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 84.
+1. Las Entidades locales podrán intervenir la actividad de los ciudadanos a través de los siguientes medios:
+a) Ordenanzas y bandos.
+b) Sometimiento a previa licencia y otros actos de control preventivo. No obstante, cuando se trate del acceso y ejercicio de actividades de servicios incluidas en el ámbito de aplicación de la Ley 17/2009, de 23 de noviembre, sobre el libre acceso a las actividades de servicios y su ejercicio, se estará a lo dispuesto en la misma.
+c) Sometimiento a comunicación previa o a declaración responsable, de conformidad con lo establecido en el artículo 71 bis de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+d) Sometimiento a control posterior al inicio de la actividad, a efectos de verificar el cumplimiento de la normativa reguladora de la misma.
+e) Órdenes individuales constitutivas de mandato para la ejecución de un acto o la prohibición del mismo.
+2. La actividad de intervención de las Entidades locales se ajustará, en todo caso, a los principios de igualdad de trato, necesidad y proporcionalidad con el objetivo que se persigue.
+3. Las licencias o autorizaciones otorgadas por otras Administraciones Públicas no eximen a sus titulares de obtener las correspondientes licencias de las Entidades locales, respetándose en todo caso lo dispuesto en las correspondientes leyes sectoriales.
+Se modifica por el art. 1.2 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725 Se añade el apartado 3 por el art. 1.25 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932
+
+Artículo 84 bis.
+1. Sin perjuicio de lo dispuesto en el artículo anterior, con carácter general, el ejercicio de actividades no se someterá a la obtención de licencia u otro medio de control preventivo.
+No obstante, podrá exigirse una licencia u otro medio de control preventivo respecto a aquellas actividades económicas:
+a) Cuando esté justificado por razones de orden público, seguridad pública, salud pública o protección del medio ambiente en el lugar concreto donde se realiza la actividad, y estas razones no puedan salvaguardarse mediante la presentación de una declaración responsable o de una comunicación.
+b) Cuando por la escasez de recursos naturales, la utilización de dominio público, la existencia de inequívocos impedimentos técnicos o en función de la existencia de servicios públicos sometidos a tarifas reguladas, el número de operadores económicos del mercado sea limitado.
+2. Las instalaciones o infraestructuras físicas para el ejercicio de actividades económicas solo se someterán a un régimen de autorización cuando lo establezca una Ley que defina sus requisitos esenciales y las mismas sean susceptibles de generar daños sobre el medioambiente y el entorno urbano, la seguridad o la salud públicas y el patrimonio histórico y resulte proporcionado. La evaluación de este riesgo se determinará en función de las características de las instalaciones, entre las que estarán las siguientes:
+a) La potencia eléctrica o energética de la instalación.
+b) La capacidad o aforo de la instalación.
+c) La contaminación acústica.
+d) La composición de las aguas residuales que emita la instalación y su capacidad de depuración.
+e) La existencia de materiales inflamables o contaminantes.
+f) Las instalaciones que afecten a bienes declarados integrantes del patrimonio histórico.
+3. En caso de existencia de licencias o autorizaciones concurrentes entre una Entidad Local y otra Administración, la Entidad Local deberá motivar expresamente en la justificación de la necesidad de la autorización o licencia el interés general concreto que se pretende proteger y que éste no se encuentra ya cubierto mediante otra autorización ya existente.
+Se modifica por el art. 1.20 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se añade por el art. 41.1 de la Ley 2/2011, de 4 de marzo. Ref. BOE-A-2011-4117.
+
+Artículo 84 ter.
+Cuando el ejercicio de actividades no precise autorización habilitante y previa, las Entidades locales deberán establecer y planificar los procedimientos de comunicación necesarios, así como los de verificación posterior del cumplimiento de los requisitos precisos para el ejercicio de la misma por los interesados previstos en la legislación sectorial.
+Se añade por el art. 41.2 de la Ley 2/2011, de 4 de marzo. Ref. BOE-A-2011-4117.
+
+Artículo 85.
+1. Son servicios públicos locales los que prestan las entidades locales en el ámbito de sus competencias.
+2. Los servicios públicos de competencia local habrán de gestionarse de la forma más sostenible y eficiente de entre las enumeradas a continuación:
+A) Gestión directa:
+a) Gestión por la propia Entidad Local.
+b) Organismo autónomo local.
+c) Entidad pública empresarial local.
+d) Sociedad mercantil local, cuyo capital social sea de titularidad pública.
+Solo podrá hacerse uso de las formas previstas en las letras c) y d) cuando quede acreditado mediante memoria justificativa elaborada al efecto que resultan más sostenibles y eficientes que las formas dispuestas en las letras a) y b), para lo que se deberán tener en cuenta los criterios de rentabilidad económica y recuperación de la inversión. Además, deberá constar en el expediente la memoria justificativa del asesoramiento recibido que se elevará al Pleno para su aprobación en donde se incluirán los informes sobre el coste del servicio, así como, el apoyo técnico recibido, que deberán ser publicitados. A estos efectos, se recabará informe del interventor local quien valorará la sostenibilidad financiera de las propuestas planteadas, de conformidad con lo previsto en el artículo 4 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
+B) Gestión indirecta, mediante las distintas formas previstas para el contrato de gestión de servicios públicos en el texto refundido de la Ley de Contratos del Sector Público, aprobado por Real Decreto Legislativo 3/2011, de 14 de noviembre.
+La forma de gestión por la que se opte deberá tener en cuenta lo dispuesto en el artículo 9 del Estatuto Básico del Empleado Público, aprobado por Ley 7/2007, de 12 de abril, en lo que respecta al ejercicio de funciones que corresponden en exclusiva a funcionarios públicos.
+Se modifica el apartado 2 y se suprime el 3 por el art. 1.21 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se modifica el apartado 2 por la disposición final 1 de la Ley 30/2007, de 30 de octubre. Ref. BOE-A-2007-18874 Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
+
+## Ficha `sub_div_037` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
+<!-- hash:1207dedf6e29 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 85 bis.
+1. La gestión directa de los servicios de la competencia local mediante las formas de organismos autónomos locales y de entidades públicas empresariales locales se regirán, respectivamente, por lo dispuesto en los artículos 45 a 52 y 53 a 60 de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, en cuanto les resultase de aplicación, con las siguientes especialidades:
+a) Su creación, modificación, refundición y supresión corresponderá al Pleno de la entidad local, quien aprobará sus estatutos. Deberán quedar adscritas a una Concejalía, Área u órgano equivalente de la entidad local, si bien, en el caso de las entidades públicas empresariales, también podrán estarlo a un organismo autónomo local. Excepcionalmente, podrán existir entidades públicas empresariales cuyos estatutos les asignen la función de dirigir o coordinar a otros entes de la misma o distinta naturaleza.
+b) El titular del máximo órgano de dirección de los mismos deberá ser un funcionario de carrera o laboral de las Administraciones públicas o un profesional del sector privado, titulados superiores en ambos casos, y con más de cinco años de ejercicio profesional en el segundo. En los municipios señalados en el título X, tendrá la consideración de órgano directivo.
+c) En los organismos autónomos locales deberá existir un consejo rector, cuya composición se determinará en sus estatutos.
+d) En las entidades públicas empresariales locales deberá existir un consejo de administración, cuya composición se determinará en sus Estatutos. El secretario del Consejo de Administración, que debe ser un funcionario público al que se exija para su ingreso titulación superior, ejercerá las funciones de fe pública y asesoramiento legal de los órganos unipersonales y colegiados de estas entidades.
+e) La determinación y modificación de las condiciones retributivas, tanto del personal directivo como del resto del personal, deberán ajustarse en todo caso a las normas que al respecto apruebe el Pleno o la Junta de Gobierno, según corresponda.
+f) Estarán sometidos a controles específicos sobre la evolución de los gastos de personal y de la gestión de sus recursos humanos por las correspondientes concejalías, áreas u órganos equivalentes de la entidad local.
+g) Su inventario de bienes y derechos se remitirá anualmente a la concejalía, área u órgano equivalente de la entidad local.
+h) Será necesaria la autorización de la concejalía, área u órgano equivalente de la entidad local a la que se encuentren adscritos, para celebrar contratos de cuantía superior a las cantidades previamente fijadas por aquélla.
+i) Estarán sometidos a un control de eficacia por la concejalía, área u órgano equivalente de la entidad local a la que estén adscritos.
+j) Cualquier otra referencia a órganos estatales efectuada en la Ley 6/1997, de 14 de abril, y demás normativa estatal aplicable, se entenderá realizada a los órganos competentes de la entidad local.
+Las referencias efectuadas en el presente artículo a la Junta de Gobierno, se entenderán efectuadas al Pleno en los municipios en que no exista aquélla.
+2. Los estatutos de los organismos autónomos locales y de las entidades públicas empresariales locales comprenderán los siguientes extremos:
+a) La determinación de los máximos órganos de dirección del organismo, ya sean unipersonales o colegiados, así como su forma de designación, con respeto en todo caso a lo dispuesto en el apartado anterior, con indicación de aquellos actos y resoluciones que agoten la vía administrativa.
+b) Las funciones y competencias del organismo, con indicación de las potestades administrativas generales que éste puede ejercitar.
+c) En el caso de las entidades públicas empresariales, los estatutos también determinarán los órganos a los que se confiera el ejercicio de las potestades administrativas.
+d) El patrimonio que se les asigne para el cumplimiento de sus fines y los recursos económicos que hayan de financiar el organismo.
+e) El régimen relativo a recursos humanos, patrimonio y contratación.
+f) El régimen presupuestario, económico-financiero, de contabilidad, de intervención, control financiero y control de eficacia, que serán, en todo caso, conformes con la legislación sobre las Haciendas Locales y con lo dispuesto en el capítulo III del título X de esta ley.
+3. Los estatutos deberán ser aprobados y publicados con carácter previo a la entrada en funcionamiento efectivo del organismo público correspondiente.
+Se añade por el art. 1.3 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
+
+Artículo 85 ter.
+1. Las sociedades mercantiles locales se regirán íntegramente, cualquiera que sea su forma jurídica, por el ordenamiento jurídico privado, salvo las materias en que les sea de aplicación la normativa presupuestaria, contable, de control financiero, de control de eficacia y contratación, y sin perjuicio de lo señalado en el apartado siguiente de este artículo.
+2. La sociedad deberá adoptar una de las formas previstas en el texto refundido de la Ley de Sociedades de Capital aprobado por el Real Decreto Legislativo 1/2010, de 2 de julio, y en la escritura de constitución constará el capital que deberá ser aportado por las Administraciones Públicas o por las entidades del sector público dependientes de las mismas a las que corresponda su titularidad.
+3. Los estatutos determinarán la forma de designación y el funcionamiento de la Junta General y del Consejo de Administración, así como los máximos órganos de dirección de las mismas.
+Se modifica el apartado 2 por el art. 1.22 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se añade por el art. 1.3 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
+
+## Ficha `sub_div_038` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
+<!-- hash:dcf2e03d3aa3 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 86.
+1. Las Entidades Locales podrán ejercer la iniciativa pública para el desarrollo de actividades económicas, siempre que esté garantizado el cumplimiento del objetivo de estabilidad presupuestaria y de la sostenibilidad financiera del ejercicio de sus competencias. En el expediente acreditativo de la conveniencia y oportunidad de la medida habrá de justificarse que la iniciativa no genera riesgo para la sostenibilidad financiera del conjunto de la Hacienda municipal debiendo contener un análisis del mercado, relativo a la oferta y a la demanda existente, a la rentabilidad y a los posibles efectos de la actividad local sobre la concurrencia empresarial.
+Corresponde al pleno de la respectiva Corporación local la aprobación del expediente, que determinará la forma concreta de gestión del servicio.
+2. Se declara la reserva en favor de las Entidades Locales de las siguientes actividades o servicios esenciales: abastecimiento domiciliario y depuración de aguas; recogida, tratamiento y aprovechamiento de residuos, y transporte público de viajeros, de conformidad con lo previsto en la legislación sectorial aplicable. El Estado y las Comunidades Autónomas, en el ámbito de sus respectivas competencias, podrán establecer, mediante Ley, idéntica reserva para otras actividades y servicios.
+La efectiva ejecución de estas actividades en régimen de monopolio requiere, además del acuerdo de aprobación del pleno de la correspondiente Corporación local, la aprobación por el órgano competente de la Comunidad Autónoma.
+3. En todo caso, la Administración del Estado podrá impugnar los actos y acuerdos previstos en este artículo, con arreglo a lo dispuesto en el Capítulo III del Título V de esta Ley, cuando incumplan la legislación de estabilidad presupuestaria y sostenibilidad financiera.
+Se modifica por el art. 1.23 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se deroga el apartado 3 y disposiciones concordantes, en lo que se refieren al suministro de gas, por la disposición derogatoria única.e) de la Ley 34/1998 de 7 de octubre. Ref. BOE-A-1998-23284 Se modifica el apartado 3 por el art. 23 del Real Decreto-Ley 7/1996, de 7 de junio. Ref. BOE-A-1996-13002
+
+## Ficha `sub_div_039` — Constitución Española.
+<!-- hash:024a72b786f5 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T19:30:36.882754 -->
+
+Artículo 128
+
+1. Toda la riqueza del país en sus distintas formas y sea cual fuere su titularidad está subordinada al interés general.
+
+2. Se reconoce la iniciativa pública en la actividad económica. Mediante ley se podrá reservar al sector público recursos o servicios esenciales, especialmente en caso de monopolio y asimismo acordar la intervención de empresas cuando así lo exigiere el interés general.

@@ -1,345 +1,7 @@
-# Gastos de bienes y servicios, gastos de inversión y transferencias. Anticipos de caja fija. Pagos a justificar.
+# Gastos para la compra de bienes y servicios. Gastos de inversión. Gastos de transferencias: corrientes y de capital. Anticipos de caja fija. Pagos «a justificar». Justificación de libramientos.
 
 - Oposición: **GACE** · bloque: `bloque_06` (Gestión financiera y Seguridad Social) · tema: `tema_06`
-- Publicado: sí · fichas: 33
-
-## Ficha `sub_div_001` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:36b84897cbf4 · fuente: - · ingesta: - -->
-
-Artículo 77.  Pagos indebidos y demás reintegros.
-1. A los efectos de esta Ley se entiende por pago indebido el que se realiza por error 
-material, aritmético o de hecho, en favor de persona en quien no concurra derecho alguno de 
-cobro frente a la Administración con respecto a dicho pago o en cuantía que excede de la 
-consignada en el acto o documento que reconoció el derecho del acreedor.
-2. El perceptor de un pago indebido total o parcial queda obligado a su restitución. El 
-órgano que haya cometido el error que originó el pago indebido, dispondrá de inmediato, de 
-oficio, la restitución de las cantidades indebidamente pagadas conforme a los 
-procedimientos reglamentariamente establecidos y, en defecto de procedimiento específico, 
-con arreglo al que establezca el Ministro de Hacienda y Administraciones Públicas o el de 
-Empleo y Seguridad Social en el ámbito de la Seguridad Social.
-3. La revisión de los actos de los que se deriven reintegros distintos a los 
-correspondientes a los pagos indebidos a que se refiere el apartado 1 anterior se realizará 
-de acuerdo con los procedimientos de revisión de oficio de actos nulos o anulables, previstos 
-en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones 
-Públicas y del Procedimiento Administrativo Común, o de conformidad con los 
-procedimientos específicos de reintegro establecidos en las normas reguladoras de los 
-distintos ingresos, según la causa que determine su invalidez. La efectividad de los ingresos 
-por reintegro se someterá a lo establecido en el Capítulo II del Título I de esta Ley.
-4. A salvo de lo establecido por la normativa reguladora de los distintos reintegros, el 
-reintegro de pagos indebidos o declarados inválidos con arreglo a lo establecido en el 
-apartado anterior devengará el interés previsto en el artículo 17 de esta Ley, desde el 
-momento en que se produjo el pago hasta la fecha en que se acuerde la procedencia del 
-reintegro, o, en su caso, hasta la fecha en que el perceptor proceda a la devolución 
-voluntaria de los fondos percibidos sin el previo requerimiento de la Administración.
-Lo dispuesto en el párrafo anterior resultará también de aplicación en los casos en los 
-que proceda el reintegro de las cantidades percibidas de la Hacienda Pública estatal por 
-haber incumplido el perceptor de los fondos las condiciones establecidas para su entrega o 
-por no haberse justificado correctamente su cumplimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2804 –
-
-Artículo 78.  Anticipos de caja fija y fondos de maniobra.
-1. De acuerdo con lo preceptuado en esta Ley y en su desarrollo reglamentario, los 
-ministros y los presidentes o directores de los organismos autónomos, previo informe de su 
-Intervención Delegada en ambos casos, establecerán, en el ámbito de sus respectivas 
-competencias, las normas que regulan los pagos satisfechos mediante anticipos de caja fija, 
-determinando los criterios generales de los gastos que puedan ser satisfechos por tal 
-sistema, los conceptos presupuestarios a los que serán aplicables los límites cuantitativos 
-establecidos para cada uno de ellos, su aplicación al presupuesto y cuantas estimaciones se 
-consideren oportunas.
-Se entienden por anticipos de caja fija las provisiones de fondos de carácter 
-extrapresupuestario y permanente que se realicen a pagadurías, cajas y habilitaciones para 
-la atención inmediata y posterior aplicación al capítulo de gastos corrientes en bienes y 
-servicios del presupuesto del año en que se realicen, de gastos periódicos o repetitivos.
-2. El Director General de la Tesorería General de la Seguridad Social, previo informe de 
-la Intervención General de la Seguridad Social, establecerá las normas que regulan los 
-pagos satisfechos mediante fondos de maniobra en el ámbito de las entidades gestoras y 
-servicios comunes de la Seguridad Social.
-3. En todo caso, la cuantía global de los anticipos de caja fija no podrá superar para cada 
-ministerio u organismo autónomo el siete por ciento del total de créditos del capítulo 
-destinado a gastos corrientes en bienes y servicios del presupuesto vigente en cada 
-momento.
-Se autoriza a la Agencia Española de Cooperación Internacional para que la cuantía 
-global de los anticipos de caja fija pueda exceder del siete por ciento previsto en este 
-artículo, hasta un máximo del 14 por ciento del total de los créditos del capítulo destinado a 
-gastos corrientes en bienes y servicios del presupuesto vigente en cada momento.
-El porcentaje indicado en el párrafo primero de este apartado podrá incrementarse hasta 
-un máximo del 10 por ciento de los créditos del artículo 23, "indemnizaciones por razón del 
-servicio", del programa 222A, "Seguridad ciudadana", del Ministerio del Interior, y aplicable 
-únicamente a la gestión del indicado artículo.
-4. Igualmente, la cuantía global de los fondos de maniobra asignados a todos los centros 
-de gestión pertenecientes a una misma entidad de la Seguridad Social no podrá exceder del 
-tres por ciento de los créditos del capítulo destinado a gastos corrientes de bienes y servicios 
-del presupuesto vigente en cada momento.
-Porcentaje que podrá ser elevado hasta un siete por ciento por el Ministro de Trabajo y 
-Asuntos Sociales.
-5. Las unidades administrativas responsables de estos fondos, que formarán parte del 
-Tesoro Público o del patrimonio de la Seguridad Social, según corresponda, justificarán su 
-aplicación y situación conforme se establezca reglamentariamente.
-
-## Ficha `sub_div_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:8e2d5ef78eb1 · fuente: - · ingesta: - -->
-
-Artículo 79.  Pagos a justificar.
-1. Cuando, excepcionalmente, no pueda aportarse la documentación justificativa de las 
-obligaciones en el momento previsto en el apartado 4 del artículo 73, podrán tramitarse 
-propuestas de pagos presupuestarios y librarse fondos con el carácter de a justificar.
-Asimismo, podrá procederse a la expedición de libramientos a justificar cuando los 
-servicios y prestaciones a que se refieran hayan tenido o vayan a tener lugar en el 
-extranjero.
-2. El mismo carácter tendrán las propuestas de pago efectuadas para satisfacer gastos a 
-realizar en localidad donde no exista dependencia del ministerio, organismo, entidad gestora 
-o servicio común de que se trate. En estos casos, la expedición de pagos a justificar será 
-autorizada por los ministros, presidentes o directores de los organismos autónomos o de las 
-entidades gestoras y servicios comunes de la Seguridad Social, que designarán el órgano 
-competente para gestionar dichos pagos. La citada designación implicará la atribución de 
-competencias para la realización de los gastos y pagos que de ellos se deriven y la 
-formación, rendición y justificación de las correspondientes cuentas.
-3. De acuerdo con lo establecido en el artículo 49 de la Ley 47/2003, de 26 de 
-noviembre, General Presupuestaria, con cargo a todos los libramientos a justificar, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2805 –
-exclusivamente se podrán imputar las obligaciones derivadas de las actuaciones realizadas 
-y exigibles en el ejercicio presupuestario al que corresponde el libramiento aprobado. No 
-obstante el Consejo de Ministros podrá acordar que, con los fondos librados a justificar para 
-gastos en el extranjero imputados a un presupuesto, sean atendidos gastos realizados en el 
-ejercicio siguiente, si ello fuese considerado relevante para el interés general.
-A estos efectos, será obligatorio que en todas las propuestas de pago a justificar, 
-cualquiera que sea su finalidad, se incluya un calendario de las actuaciones que se pretenda 
-financiar con el correspondiente libramiento.
-Si del calendario se derivara la existencia de gastos plurianuales se tramitará un 
-expediente de gastos que desglose las anualidades correspondientes al ejercicio corriente y 
-a ejercicios posteriores.
-En todo caso, la cantidad no invertida de los libramientos en el ejercicio en que se 
-aprobaran los mismos, será justificada mediante carta de pago demostrativa de su reintegro 
-al tesoro público por el cajero pagador correspondiente.
-4. Los perceptores de estas órdenes de pago a justificar quedan obligados a rendir 
-cuenta justificativa de la aplicación de las cantidades recibidas. El plazo de rendición de las 
-cuentas será de tres meses, excepto las correspondientes a pagos de expropiaciones y 
-pagos en el extranjero que podrán ser rendidas en el plazo de seis meses. El Ministro, o en 
-quien éste delegue, y, en su caso, los presidentes o directores de los organismos autónomos 
-del Estado y de las entidades gestoras y servicios comunes de la Seguridad Social podrán, 
-excepcionalmente, ampliar estos plazos a seis y doce meses respectivamente, a propuesta 
-del órgano gestor del crédito y con informe de sus respectivas Intervenciones.
-5. Los perceptores de las órdenes de pago a justificar son responsables, en los términos 
-previstos en esta ley, de la custodia y uso de los fondos y de la rendición de la cuenta.
-6. En el curso de los dos meses siguientes a la fecha de aportación de los documentos 
-justificativos a que se refieren los apartados anteriores de este artículo, se llevará a cabo la 
-aprobación o reparo de la cuenta por la autoridad competente.
-
-Artículo 80.  Gestión de Presupuestos de ingresos.
-1. La gestión del Presupuesto de ingresos se realizará en las siguientes fases sucesivas 
-o simultáneas:
-a) Reconocimiento del derecho.
-b) Extinción del derecho.
-2. Reconocimiento del derecho es el acto que, conforme a la normativa aplicable a cada 
-recurso específico, declara y liquida un crédito a favor de la Administración General del 
-Estado, de sus organismos autónomos o de las entidades gestoras y servicios comunes de 
-la Seguridad Social.
-3. De acuerdo con lo establecido en el apartado 2 del artículo 11 de esta ley, la extinción 
-del derecho podrá producirse por su cobro en metálico, así como en especie, o por 
-compensación, en los casos previstos en las disposiciones especiales que sean de 
-aplicación. Las extinciones de derechos por otras causas serán objeto de contabilización 
-diferenciada, distinguiendo entre las producidas por anulación de la liquidación y las 
-producidas en el proceso de recaudación por prescripción, condonación o insolvencia.
-
-Artículo 81.  Devoluciones de ingresos.
-En la gestión de devoluciones de ingresos se distinguirá el reconocimiento del derecho a 
-la devolución, cuyo origen será la realización de un ingreso indebido u otra causa legalmente 
-establecida, y el pago de la devolución.
-Sin perjuicio de las especialidades en materia tributaria, en las devoluciones de ingresos 
-indebidos derivadas de la revisión administrativa o judicial del acto del que dimane la 
-obligación de ingreso, el derecho a la devolución integrará, además del importe ingresado, el 
-resultante de aplicar sobre éste el interés legal del dinero fijado en la Ley de Presupuestos 
-vigente en cada período desde la fecha en que se hubiese realizado el ingreso indebido en 
-el Tesoro Público hasta la fecha en que se proponga el pago de la devolución.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2806 –
-TÍTULO III
-De las relaciones financieras con otras administraciones
-CAPÍTULO I
-Operaciones financieras con la Unión Europea
-
-## Ficha `sub_div_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:bb78953c55d8 · fuente: - · ingesta: - -->
-
-c) Los órganos gestores han de rendir cuentas de su gestión que incluirá expresión de
-
-los gastos realizados con cargo a los fondos recibidos. La cuenta a presentar por cada
-
-órgano gestor será única para cada proceso electoral y será remitida al Tribunal de Cuentas
-
-por conducto del Ministerio del Interior.
-
-d) En sustitución de la función interventora, la gestión de estos gastos quedará sometida
-
-al control financiero permanente realizado por el interventor delegado. Como resultado de
-
-este control, dicho interventor formulará un informe a la cuenta justificativa, que será remitido
-
-junto a ésta al Tribunal de Cuentas.
-
-2. Se autoriza al Gobierno para dictar cuantas disposiciones sean necesarias para el
-
-desarrollo y aplicación de este procedimiento.
-
-Disposición adicional séptima.  Gastos corrientes de los centros docentes públicos no
-
-universitarios.
-
-La gestión de los créditos de gastos de funcionamiento de los centros docentes públicos
-
-no universitarios, se efectuará con las especialidades incorporadas en la Ley 12/1987, de 2
-
-de julio, por la Ley 37/1988 de Presupuestos Generales del Estado para 1989.
-
-Disposición adicional octava.  Pagos a justificar en favor de las Confederaciones
-
-Hidrográficas.
-
-1. El Ministerio de Medio Ambiente, a través de la Dirección General de Obras
-
-Hidráulicas y Calidad de las Aguas, podrá proponer el libramiento de fondos a justificar a
-
-favor de las confederaciones hidrográficas, para realizar las obras declaradas de emergencia
-
-y por administración, así como para atender los pagos derivados de las expropiaciones
-
-necesarias para efectuar tanto dichas obras, como en general, las que les hayan sido
-
-encomendadas por el citado departamento ministerial en aplicación de los párrafos d) y g)
-
-del artículo 24 del texto refundido la Ley de Aguas, aprobado por Real Decreto Legislativo
-
-1/2001, de 20 de julio.
-
-2. En los supuestos contemplados en el apartado anterior, corresponderá a los
-
-presidentes de las respectivas confederaciones hidrográficas la facultad de ordenar a los
-
-cajeros de las mismas la realización de los correspondientes pagos materiales con cargo a
-
-los fondos librados a justificar.
-
-3. Las cuentas justificativas derivadas de estos libramientos deberán ser aprobadas por
-
-la autoridad que dispuso la expedición de los correspondientes libramientos de fondos a
-
-justificar. Dichas cuentas justificativas de los fondos librados quedarán sometidos al mismo
-
-régimen de control que el correspondiente al de las confederaciones hidrográficas.
-
-Disposición adicional novena.  Sociedades mercantiles y otros entes controlados por el
-
-sector público.
-
-El Estado promoverá la celebración de convenios con las comunidades autónomas o las
-
-entidades locales con el objeto de coordinar el régimen presupuestario, financiero, contable y
-
-de control de las sociedades mercantiles en las que participen, de forma minoritaria,
-
-entidades que integran el sector público estatal, la Administración de las comunidades
-
-autónomas o de las entidades locales, o entes a ellas vinculados o dependientes, cuando la
-
-participación en las mismas considerada conjuntamente fuera mayoritaria o conllevara su
-
-control político.
-
-Estas sociedades mercantiles quedarán obligadas a rendir sus cuentas anuales al
-
-Tribunal de Cuentas, por conducto de la Intervención General de la Administración del
-
-Estado, cuando la participación del sector público estatal sea igual o superior a la de cada
-
-una de las restantes administraciones públicas, sin perjuicio de lo establecido en la
-
-normativa propia de cada comunidad autónoma. Será de aplicación el procedimiento de
-
-rendición previsto en esta Ley. Asimismo, quedarán sometidas a las actuaciones de control
-
-ejercidas por la Intervención General de la Administración del Estado conforme a lo previsto
-
-en el título VI de esta ley.
-
-Lo dispuesto en los párrafos anteriores será también de aplicación a las fundaciones
-
-públicas y otras formas jurídicas en las que la participación del sector público estatal sea NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 69  Ley General Presupuestaria
-
-– 2848 –
-
-igual o superior a la de cada una de las restantes administraciones públicas, sin perjuicio de
-
-lo establecido en la normativa propia de cada comunidad autónoma.
-
-Disposición adicional décima.  Memoria para la constitución de sociedades mercantiles.
-
-En el expediente de autorización de la constitución de las sociedades mercantiles
-
-estatales o de la adquisición del carácter de sociedad mercantil estatal de una sociedad
-
-preexistente, deberá presentarse una memoria relativa al cumplimiento de las condiciones
-
-previstas en el artículo 3 de esta ley para poder ser considerados entes integrantes del
-
-sector público empresarial, que será informada por el Ministerio de Hacienda.
-
-Disposición adicional undécima.  Sistemas provisionales de control financiero.
-
-Cuando circunstancias excepcionales lo aconsejen, el Consejo de Ministros, a propuesta
-
-del Ministro de Hacienda ante iniciativa de la Intervención General de la Administración del
-
-Estado y previa solicitud a ésta realizada por la Intervención General de la Defensa o de la
-
-Seguridad Social, en el caso de entidades sometidas a su ámbito de actuación, podrá
-
-acordar para determinadas entidades integrantes del sector público estatal, la sustitución por
-
-un período determinado del sistema de control a que quedan sometidas por otra u otras de
-
-las modalidades previstas en el título VI de esta ley.
-
-El referido acuerdo será individualizado para cada entidad y no podrá tener una vigencia
-
-superior al año, sin perjuicio de acuerdos posteriores que mantengan dicha situación.
-
-Disposición adicional duodécima.  Funciones de control.
-
-Lo establecido en el título VI se aplicará sin perjuicio del control que los departamentos
-
-ministeriales, organismos públicos y demás entidades del sector público desarrollan, en el
-
-ámbito de su competencia, de acuerdo a lo dispuesto en los artículos 15.1.c), 51, y 59 de la
-
-Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General
-
-del Estado, y las demás normas que regulan dichas actuaciones.
-
-Disposición adicional decimotercera.  Régimen de las entidades previstas en los párrafos
-
-g) y h) del apartado 1 del artículo 2, preexistentes a la entrada en vigor de esta ley.
-
-Sin perjuicio de lo establecido en el artículo 3 de esta ley, las entidades previstas en los
-
-párrafos g) y h) del apartado 1 del artículo 2, preexistentes a la entrada en vigor de esta ley,
-
-conservarán el régimen presupuestario, económico-financiero, de contabilidad y control,
-
-establecido por sus leyes reguladoras con anterioridad a dicha entrada en vigor.
-
-Asimismo, mantendrán el régimen presupuestario, económico-financiero, de contabilidad
-
-y control, establecido mediante norma reglamentaria o por acuerdo del Consejo de Ministros
-
-mientras no se modifiquen dicha norma o acuerdo.
-
-Cuando dicho régimen se establezca por remisión a lo dispuesto en el texto refundido de
-
-la Ley General Presupuestaria, aprobado por Real Decreto Legislativo 1091/1988, de 23 de
+- Publicado: sí · fichas: 27
 
 ## Ficha `sub_div_004` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
 <!-- hash:74c90d348407 · fuente: - · ingesta: - -->
@@ -2393,1486 +2055,255 @@ informáticos y software.
 – Adquisición de otros activos materiales. Comprende también cualquier otro activo no 
 definido en los apartados anteriores, fondos de bibliotecas, etc.
 
-## Ficha `sub_div_020` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija
-<!-- hash:661f5edf908a · fuente: - · ingesta: - -->
+## Ficha `sub_n_001` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+<!-- hash:b459a9545b97 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
 
-§ 79
-Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija
-Ministerio de Economía y Hacienda
-«BOE» núm. 150, de 24 de junio de 1989
-Última modificación: 14 de enero de 2002
-Referencia: BOE-A-1989-14441
-El artículo 21.1 de la Ley 37/1988, de 28 de diciembre, de Presupuestos Generales del 
-Estado para 1989, modifica y refunde en un nuevo punto 7 los números 7 y 8 del artículo 79 
-del texto refundido de la Ley General Presupuestaria.
-Según la nueva redacción dada al artículo 79.7 del citado texto refundido los anticipos de 
-Caja fija dejan de tener la condición de «pagos a justicar», pasando a considerarse como 
-operaciones extrapresupuestarias.
-Procede, por tanto, dictar las normas que regulen los anticipos de Caja fija en esta nueva 
-consideración, que sustituirán a las contenidas en el Real Decreto 640/1987, de 8 de mayo, 
-sobre pagos librados «a justificar», en lo que afecten a los citados anticipos.
-En su virtud, de acuerdo con el Consejo de Estado, a propuesta del Ministro de 
-Economía y Hacienda y previa deliberación del Consejo de Ministros en su reunión del día 
-16 de junio de 1989,
-DISPONGO:
+Artículo 73. Fases del procedimiento de la gestión de los gastos.
+1. La gestión del Presupuesto de gastos del Estado, de sus organismos autónomos y de las entidades integrantes del sector público estatal con presupuesto limitativo, así como, de las Entidades gestoras y Servicios comunes de la Seguridad Social se realizará a través de las siguientes fases:
+a) Aprobación del gasto.
+b) Compromiso de gasto.
+c) Reconocimiento de la obligación.
+d) Ordenación del pago.
+e) Pago material.
+2. La aprobación es el acto mediante el cual se autoriza la realización de un gasto determinado por una cuantía cierta o aproximada, reservando a tal fin la totalidad o parte de un crédito presupuestario.
+La aprobación inicia el procedimiento de ejecución del gasto, sin que implique relaciones con terceros ajenos a la Hacienda Pública estatal o a la Seguridad Social.
+3. El compromiso es el acto mediante el cual se acuerda, tras el cumplimiento de los trámites legalmente establecidos, la realización de gastos previamente aprobados, por un importe determinado o determinable.
+El compromiso es un acto con relevancia jurídica para con terceros, vinculando a la Hacienda Pública estatal o a la Seguridad Social a la realización del gasto a que se refiera en la cuantía y condiciones establecidas.
+4. El reconocimiento de la obligación es el acto mediante el que se declara la existencia de un crédito exigible contra la Hacienda Pública estatal o contra la Seguridad Social, derivado de un gasto aprobado y comprometido y que comporta la propuesta de pago correspondiente.
+El reconocimiento de obligaciones con cargo a la Hacienda Pública estatal se producirá previa acreditación documental ante el órgano competente de la realización de la prestación o el derecho del acreedor de conformidad con los acuerdos que en su día aprobaron y comprometieron el gasto.
+5. La persona titular del Ministerio de Hacienda y Función Pública, a propuesta de la Intervención General de la Administración del Estado, con el fin de garantizar el avance en la transformación digital del ciclo de ejecución y control del gasto público, determinará los documentos y requisitos que conforme a cada tipo de gastos correspondan a las diferentes fases del procedimiento de gasto descrito en los párrafos 2, 3 y 4.
+6. De acuerdo con lo establecido en el apartado 1 del artículo 22 de esta ley, las obligaciones de la Administración General del Estado, de sus organismos autónomos y de la Seguridad Social se extinguen por el pago, la compensación, la prescripción o cualquier otro medio en los términos establecidos en esta ley y en las disposiciones especiales que resulten de aplicación.
+7. Cuando la naturaleza de la operación o gasto así lo determinen, se acumularán en un solo acto las fases de ejecución precisas.
+Se modifica por la disposición final 14.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se modifica el apartado 1 por la disposición final 19.2 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
-Artículo 1.  Concepto.
-Se entienden por anticipos de Caja fija las provisiones de fondos de carácter 
-extrapresupuestario y permanente que se realicen a Pagadurías, Cajas y Habilitaciones para 
-la atención inmediata y posterior aplicación al capítulo de gastos corrientes en bienes y 
-servicios del presupuesto del año en que se realicen, de gastos periódicos o repetitivos, 
-como los referentes a dietas, gastos de locomoción, material no inventariable, conservación, 
-tracto sucesivo y otros de similares características. Estos anticipos de Caja fija no tendrán la 
-consideración de pagos a justiciar.
+## Ficha `sub_n_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+<!-- hash:ccc6fad463db · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
 
-Artículo 2.  Ámbito de aplicación y Iímites.
-1. Los Departamentos ministeriales y los Organismos autónomos tanto administrativos 
-como comerciales, industriales, financieros o análogos, podrán establecer el sistema de 
-anticipos de Caja fija regulado en este Real Decreto, mediante acuerdo de los titulares de 
-dichos Departamentos ministeriales u Organismos.
-2. La cuantía global de los anticipos de Caja fija concedidos no podrá exceder del 7 por 
-100 del total de los créditos del capítulo destinado a gastos corrientes en bienes y servicios 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
-– 3352 –
-de los presupuestos de gastos vigentes en cada momento en el respectivo Ministerio u 
-Organismo autónomo.
-3. Cuando el sistema de anticipos de caja fija se haya establecido en un Ministerio u 
-Organismo autónomo, no podrán tramitarse libramientos aplicados al presupuesto a favor de 
-perceptores directos, excepto los destinados a reposición del anticipo, por importe inferior a 
-600 euros (99.832 pesetas), con imputación a los conceptos a que se refiere el artículo 
-anterior.
-Por otra parte, no podrán realizarse con cargo al anticipo de caja fija pagos 
-individualizados superiores a 5.000 euros (831.930 pesetas), excepto los destinados a 
-gastos de teléfono, energía eléctrica, combustibles o indemnizaciones por razón del servicio.
-A efectos de aplicación de estos límites, no podrán acumularse en un solo justificante 
-pagos que se deriven de diversos gastos, ni fraccionarse un único gasto en varios pagos.
+Artículo 74. Competencias en materia de gestión de gastos.
+1. Corresponde a los Ministros y a los titulares de los demás órganos del Estado con dotaciones diferenciadas en los Presupuestos Generales del Estado aprobar y comprometer los gastos propios de sus presupuestos, salvo los casos reservados por la Ley a la competencia del Consejo de Ministros, así como reconocer las obligaciones económicas correspondientes, e interesar del Ordenador general de pagos del Estado la realización de los correspondientes pagos.
+Asimismo, corresponderá a los Ministros, fijar los límites por debajo de los cuales las citadas competencias corresponderán, en su ámbito respectivo, a los Secretarios de Estado y Subsecretario del departamento.
+2. Con la misma salvedad legal, compete a los presidentes o directores de los organismos autónomos del Estado y a los de las entidades integrantes del sector público estatal con presupuesto limitativo la aprobación y compromiso del gasto, así como el reconocimiento y el pago de las obligaciones.
+3. Compete a los directores de las entidades gestoras y servicios comunes de la Seguridad Social, la aprobación y el compromiso del gasto y el reconocimiento de la obligación, e interesar del Ordenador general de Pagos de la Seguridad Social la realización de los correspondientes pagos.
+4. Las facultades a que se refieren los anteriores números podrán desconcentrarse mediante real decreto acordado en Consejo de Ministros, o ser objeto de delegación en los términos establecidos reglamentariamente.
+5. Los órganos de los departamentos ministeriales, de sus organismos autónomos y de las entidades gestoras y servicios comunes de la Seguridad Social, competentes para la suscripción de convenios o contratos-programa con otras Administraciones públicas o con entidades públicas o privadas, necesitarán autorización del Consejo de Ministros cuando el importe del gasto que de aquellos se derive sea superior a doce millones de euros.
+Lo dispuesto en el párrafo anterior no resultará de aplicación a los convenios que formalicen los compromisos financieros de créditos gestionados por las Comunidades Autónomas de conformidad con el artículo 86 de esta Ley.
+Asimismo, las modificaciones de convenios o contratos-programa autorizados por el Consejo de Ministros conforme a lo dispuesto en el párrafo primero anterior, requerirán la autorización del mismo órgano cuando impliquen una alteración del importe global del gasto, del concreto destino del mismo o, en su caso, de los calendarios que se hubiesen establecido para la amortización o devolución de activos financieros.
+También requerirán la previa autorización del Consejo de Ministros a que hace referencia el presente artículo aquellos acuerdos que tengan por objeto la resolución de convenios o contratos-programa cuya suscripción o modificación hubiera sido autorizada por dicho órgano conforme a lo dispuesto en los párrafos anteriores, con independencia del momento en que dichos negocios jurídicos hubieran sido suscritos.
+La autorización del Consejo de Ministros implicará la aprobación del gasto que se derive del convenio o contrato-programa.
+Con carácter previo a la suscripción de cualquier convenio o contrato-programa se tramitará el oportuno expediente de gasto, en el cual figurará el importe máximo de las obligaciones a adquirir, y en el caso de que se trate de gastos de carácter plurianual, la correspondiente distribución por anualidades. En los supuestos en que, conforme a los párrafos anteriores, resulte preceptiva la autorización del Consejo de Ministros, la tramitación del expediente de gasto se llevará a cabo antes de la elevación del asunto a dicho órgano.
+Se modifica el apartado 5 por la disposición final 17.5 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica, con efectos de 1 de enero de 2017, por la disposición final 12.5 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica el apartado 5 por la disposición final 15.8 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica el apartado 5, con efectos de 1 de enero de 2007, por la disposición final 9.5 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
-Artículo 3.  Concesión de los ancitipos de Caja fija.
-1. Corresponde a las mismas autoridades que pueden establecer el sistema de anticipos 
-de Caja fija, acordar la distribución territorial y por Cajas pagadoras de los anticipos de Caja 
-fija regulados por este Real Decreto, así como las modificaciones que puedan producirse en 
-sus importes, siempre dentro del límite total del 7 por 100 establecido en el artículo anterior.
-2. Los citados acuerdos habrán de ser objeto de informe favorable del Interventor 
-delegado respectivo, circunscrito a que se respete el citado límite del 7 por 100.
-3. Los Departamentos ministeriales interesarán del Director general del Tesoro y Política 
-Financiera la ordenación y realización de pagos extrapresupuestarios por el concepto de 
-anticipos de Caja fija a favor de los Pagadores, Cajeros o Habilitados centrales, en caso de 
-realización de anticipos a través de Cajas pagadoras centrales, de las que puede depender 
-una red de subcajas periféricas, y de los Delegados de Hacienda de las provincias 
-respectivas, en caso de realización de anticipos a través de Cajas periféricas.
-El Interventor delegado a que se refiere el punto anterior comunicará al Interventor 
-delegado en la Dirección General del Tesoro y Política Financiera o a los Interventores 
-territoriales respectivos, los importes a anticipar a cada Cajero pagador y las sucesivas 
-modificaciones.
-4. Cuando las autoridades a que se refiere el número 1 anterior dicten, además, 
-acuerdos sobre distribución por Cajas del gasto máximo asignado para conceptos y períodos 
-determinados, los Interventores respectivos realizarán también el control respecto a estos 
-límites.
-5. Los Presidentes o Directores de los Organismos autónomos ordenarán los pagos no 
-presupuestarios correspondientes a los anticipos de Caja fija de su respectivo Organismo.
-6. Cuando se produzca la supresión de una Caja pagadora, el respectivo Pagador, 
-Cajero o Habilitado deberá reintegrar a la Dirección General del Tesoro y Política Financiera, 
-Delegación de Hacienda u Organismo autónomo del que dependa el importe del anticipo 
-recibido, sin que pueda realizarse traspaso directo de aquél a la Caja que, en su caso, 
-asuma sus funciones.
+Artículo 75. Ordenación de pagos.
+1. Bajo la superior autoridad del Ministro de Economía, competen al Director General del Tesoro y Política Financiera las funciones de Ordenador General de pagos del Estado.
+2. De igual forma, bajo la superior autoridad del Ministro de Trabajo y Asuntos Sociales, competen al Director General de la Tesorería General de la Seguridad Social las funciones de Ordenador general de pagos de las Entidades gestoras y Servicios comunes de la Seguridad Social.
+3. Las órdenes de pago se expedirán a favor del acreedor que figura en la correspondiente propuesta de pago si bien, por Orden del Ministro de Economía, se podrán regular los supuestos en que puedan expedirse a favor de Habilitaciones, Cajas pagadoras o Depositarías de fondos, así como entidades colaboradoras de conformidad con la Ley 38/2003, de 17 de noviembre, General de Subvenciones y otros agentes mediadores en el pago, que actuarán como intermediarias para su posterior entrega a los acreedores.
+4. Los Ministros de Economía y de Trabajo y Asuntos Sociales, en los ámbitos de sus respectivas competencias, podrán disponer la modificación o eliminación de cualquiera de los procedimientos de pago a través de intermediario señalados en el apartado anterior.
 
-## Ficha `sub_div_021` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija
-<!-- hash:fb1433e9bad9 · fuente: - · ingesta: - -->
+## Ficha `sub_n_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+<!-- hash:bb46d3159bb9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
 
-Artículo 4.  Situación de los fondos.
-1. El importe de los mandamientos de pagos no presupuestarios que se expidan se 
-abonará por transferencia a las cuentas corrientes que las respectivas Cajas pagadoras 
-tendrán abiertas en el Banco de España dentro de la agrupación «Tesoro Público. Provisión 
-de Fondos».
-2. No obstante, lo preceptuado en el número anterior, cuando haya causas que lo 
-justifiquen, los Ministerios y Organismo autónomos a que se refiere el artículo 2.° de este 
-Real Decreto podrán situar los anticipos de Caja fija en cuentas corrientes abiertas en 
-Entidades de crédito, en las condiciones y previa la autorización que establece el artículo 
-119 del texto refundido de la Ley General Presupuestaria.
-Las cuentas abiertas en las Entidades de crédito a que se refiere el párrafo anterior se 
-agruparán bajo la rúbrica «Tesoro Público. Provisiones de Fondos».
-Las Entidades de crédito en que se abran las citadas cuentas estarán obligadas a 
-proporcionar a la Dirección General del Tesoro y Política Financiera y a la Intervención 
-General de la Administración del Estado la información que estos Centros les soliciten.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 79  Anticipos de Caja fija
-– 3353 –
-3. Los fondos librados conforme a lo previsto en este Real Decreto tendrán, en todo 
-caso, el carácter de fondos públicos y formarán parte integrante del Tesoro Público.
-4. Las cuentas corrientes a que se refiere este artículo sólo podrá admitir ingresos de la 
-Dirección General del Tesoro y Política Financiera, Delegaciones de Hacienda u Organismo 
-autónomo o de transferencias entre cuentas de la misma agrupación «Tesoro Público. 
-Provisiones de Fondos».
-Cuando se den las circunstancias previstas en el número dos de este artículo, los 
-intereses que produzcan los referidos fondos se ingresarán por los Cajeros pagadores en el 
-Tesoro o en la Tesorería de los respectivos Organismos autónomos según proceda, con 
-aplicación al concepto oportuno del presupuesto de ingresos.
+Artículo 76. Embargo de derechos de cobro.
+Las providencias y diligencias de embargo, mandamientos de ejecución, acuerdos de inicio de procedimiento administrativo de compensación y actos de contenido análogo, dictados por órganos judiciales o administrativos, en relación con derechos de cobro que los particulares ostenten frente a la Administración General del Estado o frente a la Administración de la Seguridad Social y que sean pagaderos a través de la Ordenación de Pagos del Estado o a través de la Ordenación de pagos de las entidades gestoras y servicios comunes de la Seguridad Social, se comunicarán necesariamente a la Dirección General del Tesoro y Política Financiera o a la Tesorería General de la Seguridad Social para su debida práctica mediante consulta al sistema de información contable y contendrán al menos la identificación del afectado con expresión del nombre o denominación social y su número de identificación fiscal, el importe del embargo, ejecución o retención y la especificación del derecho de cobro afectado con expresión del importe, órgano a quien corresponde la propuesta de pago y obligación a pagar.
+Los órganos de la Administración General del Estado, distintos de la Dirección General del Tesoro y Política Financiera, a los que se comuniquen los actos referidos en el párrafo anterior que recaigan sobre derechos de cobro pagaderos por la Ordenación de Pagos del Estado únicamente deberán remitirlos a la citada Dirección General cuando los mismos reúnan los requisitos especificados en el párrafo anterior. En caso contrario, aquéllos deberán proceder a la devolución motivada de los documentos recibidos al órgano judicial o administrativo que haya dictado el acuerdo.
+Se modifica, con efectos de 1 de enero de 2010, por la disposición final 5.4 de la Ley 26/2009, de 23 de diciembre. Ref. BOE-A-2009-20765
 
-Artículo 5.  Procedimiento de gestión.
-Los gastos que hayan de atenderse con anticipos de Caja fija, deberá seguir la 
-tramitación establecida en cada caso, y de la que quedará constancia documental. El 
-«Páguese» del Órgano de gestión correspondiente, dirigido al cajero, deberá figurar, como 
-mínimo, en las facturas, recibos o cualquier otro justificante que refleje la reclamación o 
-derecho del acreedor.
+Artículo 77. Pagos indebidos y demás reintegros.
+1. A los efectos de esta Ley se entiende por pago indebido el que se realiza por error material, aritmético o de hecho, en favor de persona en quien no concurra derecho alguno de cobro frente a la Administración con respecto a dicho pago o en cuantía que excede de la consignada en el acto o documento que reconoció el derecho del acreedor.
+2. El perceptor de un pago indebido total o parcial queda obligado a su restitución. El órgano que haya cometido el error que originó el pago indebido, dispondrá de inmediato, de oficio, la restitución de las cantidades indebidamente pagadas conforme a los procedimientos reglamentariamente establecidos y, en defecto de procedimiento específico, con arreglo al que establezca el Ministro de Hacienda y Administraciones Públicas o el de Empleo y Seguridad Social en el ámbito de la Seguridad Social.
+3. La revisión de los actos de los que se deriven reintegros distintos a los correspondientes a los pagos indebidos a que se refiere el apartado 1 anterior se realizará de acuerdo con los procedimientos de revisión de oficio de actos nulos o anulables, previstos en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, o de conformidad con los procedimientos específicos de reintegro establecidos en las normas reguladoras de los distintos ingresos, según la causa que determine su invalidez. La efectividad de los ingresos por reintegro se someterá a lo establecido en el Capítulo II del Título I de esta Ley.
+4. A salvo de lo establecido por la normativa reguladora de los distintos reintegros, el reintegro de pagos indebidos o declarados inválidos con arreglo a lo establecido en el apartado anterior devengará el interés previsto en el artículo 17 de esta Ley, desde el momento en que se produjo el pago hasta la fecha en que se acuerde la procedencia del reintegro, o, en su caso, hasta la fecha en que el perceptor proceda a la devolución voluntaria de los fondos percibidos sin el previo requerimiento de la Administración.
+Lo dispuesto en el párrafo anterior resultará también de aplicación en los casos en los que proceda el reintegro de las cantidades percibidas de la Hacienda Pública estatal por haber incumplido el perceptor de los fondos las condiciones establecidas para su entrega o por no haberse justificado correctamente su cumplimiento.
+Se modifica por la disposición final 14.6 de la ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifican los apartados 2 y 4, con efectos de 1 de enero de 2006, por la disposición adicional 42.2 de la Ley 30/2005, de 29 de diciembre. Ref. BOE-A-2005-21525
 
-Artículo 6.  Disposición de fondos.
-1. Las disposiciones de fondos de las cuentas a que se refiere el artículo 4.° se 
-efectuarán mediante cheques nominativos o transferencias bancarias, autorizados con las 
-firmas mancomunadas del Cajero pagador y del funcionario que designe el Jefe de la Unidad 
-Administrativa a la que esté adscrita la Caja pagadora o de los sustitutos de los mismos. En 
-ningún caso podrá ser una misma persona la que realice ambas sustituciones.
-2. Los Jefes de los Departamentos ministeriales y los Presidentes o Directores de los 
-Organismos autónomos a que se refiere el artículo 2.º1 de este Real Decreto podrán 
-autorizar la existencia en las Cajas pagadoras de cantidades de efectivo para atender 
-necesidades imprevistas y gastos de menor cuantía. De la custodia de estos fondos será 
-directamente responsable del Cajero pagador.
-Asimismo, podrán autorizar, si la estructura organizativa lo hace aconsejable, la 
-existencia de Subcajas dependientes de una Caja pagadora central.
+## Ficha `sub_n_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+<!-- hash:419bd387c04b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
 
-## Ficha `sub_div_022` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija
-<!-- hash:97f4f3953a2b · fuente: - · ingesta: - -->
+Artículo 78. Anticipos de caja fija y fondos de maniobra.
+1. De acuerdo con lo preceptuado en esta Ley y en su desarrollo reglamentario, los ministros y los presidentes o directores de los organismos autónomos, previo informe de su Intervención Delegada en ambos casos, establecerán, en el ámbito de sus respectivas competencias, las normas que regulan los pagos satisfechos mediante anticipos de caja fija, determinando los criterios generales de los gastos que puedan ser satisfechos por tal sistema, los conceptos presupuestarios a los que serán aplicables los límites cuantitativos establecidos para cada uno de ellos, su aplicación al presupuesto y cuantas estimaciones se consideren oportunas.
+Se entienden por anticipos de caja fija las provisiones de fondos de carácter extrapresupuestario y permanente que se realicen a pagadurías, cajas y habilitaciones para la atención inmediata y posterior aplicación al capítulo de gastos corrientes en bienes y servicios del presupuesto del año en que se realicen, de gastos periódicos o repetitivos.
+2. El Director General de la Tesorería General de la Seguridad Social, previo informe de la Intervención General de la Seguridad Social, establecerá las normas que regulan los pagos satisfechos mediante fondos de maniobra en el ámbito de las entidades gestoras y servicios comunes de la Seguridad Social.
+3. En todo caso, la cuantía global de los anticipos de caja fija no podrá superar para cada ministerio u organismo autónomo el siete por ciento del total de créditos del capítulo destinado a gastos corrientes en bienes y servicios del presupuesto vigente en cada momento.
+Se autoriza a la Agencia Española de Cooperación Internacional para que la cuantía global de los anticipos de caja fija pueda exceder del siete por ciento previsto en este artículo, hasta un máximo del 14 por ciento del total de los créditos del capítulo destinado a gastos corrientes en bienes y servicios del presupuesto vigente en cada momento.
+El porcentaje indicado en el párrafo primero de este apartado podrá incrementarse hasta un máximo del 10 por ciento de los créditos del artículo 23, "indemnizaciones por razón del servicio", del programa 222A, "Seguridad ciudadana", del Ministerio del Interior, y aplicable únicamente a la gestión del indicado artículo.
+4. Igualmente, la cuantía global de los fondos de maniobra asignados a todos los centros de gestión pertenecientes a una misma entidad de la Seguridad Social no podrá exceder del tres por ciento de los créditos del capítulo destinado a gastos corrientes de bienes y servicios del presupuesto vigente en cada momento.
+Porcentaje que podrá ser elevado hasta un siete por ciento por el Ministro de Trabajo y Asuntos Sociales.
+5. Las unidades administrativas responsables de estos fondos, que formarán parte del Tesoro Público o del patrimonio de la Seguridad Social, según corresponda, justificarán su aplicación y situación conforme se establezca reglamentariamente.
+Se modifica el apartado 1, con efectos de 1 de enero de 2009, por la disposición final 10.4 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
-Artículo 7.  Reposición de fondos e imputación del gasto al presupuesto.
-1. Los Cajeros pagadores rendirán cuentas por los gastos atendidos con anticipos de 
-Caja fija a medida que sus necesidades de tesorería aconsejen la reposición de los fondos 
-utilizados y, necesariamente, en el mes de diciembre de cada año. La estructura de las 
-citadas cuentas se determinará por la Intervención General de la Administración del Estado.
-2. Las indicadas cuentas, acompañadas de las facturas y demás documentos originales 
-que justifiquen la aplicación de los fondos, debidamente relacionados, serán aprobadas por 
-los Jefes de las Unidades Administrativas a las que las Cajas estén adscritas.
-En los casos en que la organización administrativa lo requiera, las cuentas podrán ser 
-aprobadas por los Órganos centrales, a los efectos de continuación del procedimiento 
-regulado en los números siguientes.
-3. Teniendo en cuenta las cantidades justificadas en las cuentas a que se refieren los 
-apartados anteriores se expedirán por las oficinas gestoras correspondientes los 
-documentos contables de ejecución del presupuesto de gastos que procedan. Dichos 
-documentos se expedirán a favor del Cajero pagador, con imputación a las aplicaciones 
-presupuestrias a que correspondan los gastos realizados.
-Una vez comprobado por la Intervención correspondiente que el importe total de las 
-cuentas justificativas coincide con el de los documentos contables citados autorizará éstos 
-para su tramitación por las oficinas de contabilidad, con independencia del resultado del 
-examen fiscal a que se refiere el número siguiente.
-4. La Intervención delegada, central o territorial, que corresponda a la Unidad que 
-apruebe las cuentas examinará éstas y los documentos que las justifiquen, pudiendo utilizar 
-procedimientos de muestreo de acuerdo con las instrucciones que al efecto dicte la 
-Intervención General de la Administración del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 79  Anticipos de Caja fija
-– 3354 –
-El órgano de control emitirá informe en el que pondrá de manifiesto los defectos o 
-anomalías observadas o su conformidad con la cuenta. Dicho informe, junto con la cuenta, 
-será remitido a los Jefes de las Unidades Administrativas que aprobaron la cuenta para su 
-conocimiento, y envío de ésta al Tribunal de Cuentas.
-Caso de que en el informe se hagan constar defectos o anomalías, el Órgano gestor, en 
-un plazo de quince días, realizará las alegaciones que estime oportunas, y, en su caso, las 
-subsanará, dejando constancia de ello en la cuenta, antes de su remisión al Tribunal de 
-Cuentas. De estas actuaciones se dará cuenta al Interventor en el plazo de quince días.
-De no corregirse aquéllos, se adoptarán las medidas legales para salvaguardar los 
-derechos de la Hacienda Pública en la forma que ordena el artículo 146 del texto refundido 
-de la Ley General Presupuestaria y disposiciones dictadas para su desarrollo, proponiendo 
-el reintegro de las cantidades correspondientes.
-5. La expedición de las órdenes de pago resultantes de las operaciones previstas en los 
-números anteriores habrá de acomodarse, tanto en el Estado como en sus Organismos 
-autónomos, al plan que sobre disposición de fondos del Tesoro Público se establezca por el 
-Gobierno, a propuesta del Ministro de Economía y Hacienda, para cada ejercicio 
-presupuestario.
+## Ficha `sub_n_005` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+<!-- hash:67fd770a19dc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
 
-Artículo 8.  Contabilidad.
-1. Las Cajas pagadoras llevarán contabilidad auxiliar detallada de todas las operaciones 
-que realicen, con separación de las relativas a los anticipos de Caja fija percibidos y de todo 
-tipo de cobros, pagos o custodia de fondos o valores que, en su caso, se les encomiende. 
-Dicha contabilidad se ajustará a las normas que se establezcan por la Intervención General 
-de la Administración del Estado.
-2. Las oficinas de contabilidad de los Departamentos ministeriales y de los Organismos 
-autónomos llevarán el control contable de las órdenes de pago expedidas para reponer 
-anticipos de Caja fija.
+Artículo 79. Pagos a justificar.
+1. Cuando, excepcionalmente, no pueda aportarse la documentación justificativa de las obligaciones en el momento previsto en el apartado 4 del artículo 73, podrán tramitarse propuestas de pagos presupuestarios y librarse fondos con el carácter de a justificar.
+Asimismo, podrá procederse a la expedición de libramientos a justificar cuando los servicios y prestaciones a que se refieran hayan tenido o vayan a tener lugar en el extranjero.
+2. El mismo carácter tendrán las propuestas de pago efectuadas para satisfacer gastos a realizar en localidad donde no exista dependencia del ministerio, organismo, entidad gestora o servicio común de que se trate. En estos casos, la expedición de pagos a justificar será autorizada por los ministros, presidentes o directores de los organismos autónomos o de las entidades gestoras y servicios comunes de la Seguridad Social, que designarán el órgano competente para gestionar dichos pagos. La citada designación implicará la atribución de competencias para la realización de los gastos y pagos que de ellos se deriven y la formación, rendición y justificación de las correspondientes cuentas.
+3. De acuerdo con lo establecido en el artículo 49 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, con cargo a todos los libramientos a justificar, exclusivamente se podrán imputar las obligaciones derivadas de las actuaciones realizadas y exigibles en el ejercicio presupuestario al que corresponde el libramiento aprobado. No obstante el Consejo de Ministros podrá acordar que, con los fondos librados a justificar para gastos en el extranjero imputados a un presupuesto, sean atendidos gastos realizados en el ejercicio siguiente, si ello fuese considerado relevante para el interés general.
+A estos efectos, será obligatorio que en todas las propuestas de pago a justificar, cualquiera que sea su finalidad, se incluya un calendario de las actuaciones que se pretenda financiar con el correspondiente libramiento.
+Si del calendario se derivara la existencia de gastos plurianuales se tramitará un expediente de gastos que desglose las anualidades correspondientes al ejercicio corriente y a ejercicios posteriores.
+En todo caso, la cantidad no invertida de los libramientos en el ejercicio en que se aprobaran los mismos, será justificada mediante carta de pago demostrativa de su reintegro al tesoro público por el cajero pagador correspondiente.
+4. Los perceptores de estas órdenes de pago a justificar quedan obligados a rendir cuenta justificativa de la aplicación de las cantidades recibidas. El plazo de rendición de las cuentas será de tres meses, excepto las correspondientes a pagos de expropiaciones y pagos en el extranjero que podrán ser rendidas en el plazo de seis meses. El Ministro, o en quien éste delegue, y, en su caso, los presidentes o directores de los organismos autónomos del Estado y de las entidades gestoras y servicios comunes de la Seguridad Social podrán, excepcionalmente, ampliar estos plazos a seis y doce meses respectivamente, a propuesta del órgano gestor del crédito y con informe de sus respectivas Intervenciones.
+5. Los perceptores de las órdenes de pago a justificar son responsables, en los términos previstos en esta ley, de la custodia y uso de los fondos y de la rendición de la cuenta.
+6. En el curso de los dos meses siguientes a la fecha de aportación de los documentos justificativos a que se refieren los apartados anteriores de este artículo, se llevará a cabo la aprobación o reparo de la cuenta por la autoridad competente.
+Se modifica el apartado 3 por la disposición final 17.6 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica el apartado 4, con efectos de 1 de enero de 2009, por la disposición final 10.5 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
-## Ficha `sub_div_023` — Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar»
-<!-- hash:955ea733377f · fuente: - · ingesta: - -->
+Artículo 80. Gestión de Presupuestos de ingresos.
+1. La gestión del Presupuesto de ingresos se realizará en las siguientes fases sucesivas o simultáneas:
+a) Reconocimiento del derecho.
+b) Extinción del derecho.
+2. Reconocimiento del derecho es el acto que, conforme a la normativa aplicable a cada recurso específico, declara y liquida un crédito a favor de la Administración General del Estado, de sus organismos autónomos o de las entidades gestoras y servicios comunes de la Seguridad Social.
+3. De acuerdo con lo establecido en el apartado 2 del artículo 11 de esta ley, la extinción del derecho podrá producirse por su cobro en metálico, así como en especie, o por compensación, en los casos previstos en las disposiciones especiales que sean de aplicación. Las extinciones de derechos por otras causas serán objeto de contabilización diferenciada, distinguiendo entre las producidas por anulación de la liquidación y las producidas en el proceso de recaudación por prescripción, condonación o insolvencia.
 
-Artículo 3.  Órdenes de pago «a justificar».
-1. Las órdenes de pago a que se refiere este Real Decreto se expedirán en base a la 
-orden o resolución de la autoridad con competencia para autorizar los gastos a que se 
-refieran y se aplicarán a los correspondientes créditos presupuestarios.
-2. La fiscalización de las órdenes de pago «a justificar» se referirá a los extremos 
-siguientes:
-a) Si se basa en orden o resolución de autoridad competente para autorizar los gastos a 
-que se refiera.
+Artículo 81. Devoluciones de ingresos.
+En la gestión de devoluciones de ingresos se distinguirá el reconocimiento del derecho a la devolución, cuyo origen será la realización de un ingreso indebido u otra causa legalmente establecida, y el pago de la devolución.
+Sin perjuicio de las especialidades en materia tributaria, en las devoluciones de ingresos indebidos derivadas de la revisión administrativa o judicial del acto del que dimane la obligación de ingreso, el derecho a la devolución integrará, además del importe ingresado, el resultante de aplicar sobre éste el interés legal del dinero fijado en la Ley de Presupuestos vigente en cada período desde la fecha en que se hubiese realizado el ingreso indebido en el Tesoro Público hasta la fecha en que se proponga el pago de la devolución.
+Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.4 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
+
+## Ficha `sub_n_006` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija.
+<!-- hash:6355ea665f39 · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T19:39:59.247316 -->
+
+Artículo 1. Concepto.
+Se entienden por anticipos de Caja fija las provisiones de fondos de carácter extrapresupuestario y permanente que se realicen a Pagadurías, Cajas y Habilitaciones para la atención inmediata y posterior aplicación al capítulo de gastos corrientes en bienes y servicios del presupuesto del año en que se realicen, de gastos periódicos o repetitivos, como los referentes a dietas, gastos de locomoción, material no inventariable, conservación, tracto sucesivo y otros de similares características. Estos anticipos de Caja fija no tendrán la consideración de pagos a justiciar.
+
+Artículo 2. Ámbito de aplicación y Iímites.
+1. Los Departamentos ministeriales y los Organismos autónomos tanto administrativos como comerciales, industriales, financieros o análogos, podrán establecer el sistema de anticipos de Caja fija regulado en este Real Decreto, mediante acuerdo de los titulares de dichos Departamentos ministeriales u Organismos.
+2. La cuantía global de los anticipos de Caja fija concedidos no podrá exceder del 7 por 100 del total de los créditos del capítulo destinado a gastos corrientes en bienes y servicios de los presupuestos de gastos vigentes en cada momento en el respectivo Ministerio u Organismo autónomo.
+3. Cuando el sistema de anticipos de caja fija se haya establecido en un Ministerio u Organismo autónomo, no podrán tramitarse libramientos aplicados al presupuesto a favor de perceptores directos, excepto los destinados a reposición del anticipo, por importe inferior a 600 euros (99.832 pesetas), con imputación a los conceptos a que se refiere el artículo anterior.
+Por otra parte, no podrán realizarse con cargo al anticipo de caja fija pagos individualizados superiores a 5.000 euros (831.930 pesetas), excepto los destinados a gastos de teléfono, energía eléctrica, combustibles o indemnizaciones por razón del servicio.
+A efectos de aplicación de estos límites, no podrán acumularse en un solo justificante pagos que se deriven de diversos gastos, ni fraccionarse un único gasto en varios pagos.
+Se modifica el apartado 3 por art. único del Real Decreto 1469/2001, de 27 de diciembre. Ref. BOE-A-2002-802. Redactados los apartados 1 y 3 conforme a la corrección de errores publicada en BOE núm. 164, de 11 de julio de 1989. Ref. BOE-A-1989-16278
+
+Artículo 3. Concesión de los ancitipos de Caja fija.
+1. Corresponde a las mismas autoridades que pueden establecer el sistema de anticipos de Caja fija, acordar la distribución territorial y por Cajas pagadoras de los anticipos de Caja fija regulados por este Real Decreto, así como las modificaciones que puedan producirse en sus importes, siempre dentro del límite total del 7 por 100 establecido en el artículo anterior.
+2. Los citados acuerdos habrán de ser objeto de informe favorable del Interventor delegado respectivo, circunscrito a que se respete el citado límite del 7 por 100.
+3. Los Departamentos ministeriales interesarán del Director general del Tesoro y Política Financiera la ordenación y realización de pagos extrapresupuestarios por el concepto de anticipos de Caja fija a favor de los Pagadores, Cajeros o Habilitados centrales, en caso de realización de anticipos a través de Cajas pagadoras centrales, de las que puede depender una red de subcajas periféricas, y de los Delegados de Hacienda de las provincias respectivas, en caso de realización de anticipos a través de Cajas periféricas.
+El Interventor delegado a que se refiere el punto anterior comunicará al Interventor delegado en la Dirección General del Tesoro y Política Financiera o a los Interventores territoriales respectivos, los importes a anticipar a cada Cajero pagador y las sucesivas modificaciones.
+4. Cuando las autoridades a que se refiere el número 1 anterior dicten, además, acuerdos sobre distribución por Cajas del gasto máximo asignado para conceptos y períodos determinados, los Interventores respectivos realizarán también el control respecto a estos límites.
+5. Los Presidentes o Directores de los Organismos autónomos ordenarán los pagos no presupuestarios correspondientes a los anticipos de Caja fija de su respectivo Organismo.
+6. Cuando se produzca la supresión de una Caja pagadora, el respectivo Pagador, Cajero o Habilitado deberá reintegrar a la Dirección General del Tesoro y Política Financiera, Delegación de Hacienda u Organismo autónomo del que dependa el importe del anticipo recibido, sin que pueda realizarse traspaso directo de aquél a la Caja que, en su caso, asuma sus funciones.
+Redactado el párrafo primero del apartado 3 conforme a la corrección de errores publicada en BOE núm. 164, de 11 de julio de 1989. Ref. BOE-A-1989-16278
+
+Artículo 4. Situación de los fondos.
+1. El importe de los mandamientos de pagos no presupuestarios que se expidan se abonará por transferencia a las cuentas corrientes que las respectivas Cajas pagadoras tendrán abiertas en el Banco de España dentro de la agrupación «Tesoro Público. Provisión de Fondos».
+2. No obstante, lo preceptuado en el número anterior, cuando haya causas que lo justifiquen, los Ministerios y Organismo autónomos a que se refiere el artículo 2.° de este Real Decreto podrán situar los anticipos de Caja fija en cuentas corrientes abiertas en Entidades de crédito, en las condiciones y previa la autorización que establece el artículo 119 del texto refundido de la Ley General Presupuestaria.
+Las cuentas abiertas en las Entidades de crédito a que se refiere el párrafo anterior se agruparán bajo la rúbrica «Tesoro Público. Provisiones de Fondos».
+Las Entidades de crédito en que se abran las citadas cuentas estarán obligadas a proporcionar a la Dirección General del Tesoro y Política Financiera y a la Intervención General de la Administración del Estado la información que estos Centros les soliciten.
+3. Los fondos librados conforme a lo previsto en este Real Decreto tendrán, en todo caso, el carácter de fondos públicos y formarán parte integrante del Tesoro Público.
+4. Las cuentas corrientes a que se refiere este artículo sólo podrá admitir ingresos de la Dirección General del Tesoro y Política Financiera, Delegaciones de Hacienda u Organismo autónomo o de transferencias entre cuentas de la misma agrupación «Tesoro Público. Provisiones de Fondos».
+Cuando se den las circunstancias previstas en el número dos de este artículo, los intereses que produzcan los referidos fondos se ingresarán por los Cajeros pagadores en el Tesoro o en la Tesorería de los respectivos Organismos autónomos según proceda, con aplicación al concepto oportuno del presupuesto de ingresos.
+
+## Ficha `sub_n_007` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija.
+<!-- hash:c9c0679d05ad · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T19:39:59.247316 -->
+
+Artículo 5. Procedimiento de gestión.
+Los gastos que hayan de atenderse con anticipos de Caja fija, deberá seguir la tramitación establecida en cada caso, y de la que quedará constancia documental. El «Páguese» del Órgano de gestión correspondiente, dirigido al cajero, deberá figurar, como mínimo, en las facturas, recibos o cualquier otro justificante que refleje la reclamación o derecho del acreedor.
+
+Artículo 6. Disposición de fondos.
+1. Las disposiciones de fondos de las cuentas a que se refiere el artículo 4.° se efectuarán mediante cheques nominativos o transferencias bancarias, autorizados con las firmas mancomunadas del Cajero pagador y del funcionario que designe el Jefe de la Unidad Administrativa a la que esté adscrita la Caja pagadora o de los sustitutos de los mismos. En ningún caso podrá ser una misma persona la que realice ambas sustituciones.
+2. Los Jefes de los Departamentos ministeriales y los Presidentes o Directores de los Organismos autónomos a que se refiere el artículo 2.º1 de este Real Decreto podrán autorizar la existencia en las Cajas pagadoras de cantidades de efectivo para atender necesidades imprevistas y gastos de menor cuantía. De la custodia de estos fondos será directamente responsable del Cajero pagador.
+Asimismo, podrán autorizar, si la estructura organizativa lo hace aconsejable, la existencia de Subcajas dependientes de una Caja pagadora central.
+3. Las disposiciones de fondos también podrán ser realizadas, de manera excepcional y cuando su necesidad esté debidamente justificada por no ser aplicables los medios ordinarios de disposición de fondos, mediante tarjeta bancaria, en los términos que reglamentariamente se establezca por Orden ministerial conjunta de los Ministerios con competencia en materia de Hacienda y de Economía.
+En aquellos organismos públicos que utilicen sistemas de pago similares a los de anticipos de caja fija, se podrá utilizar también como medio de pago la tarjeta de crédito, ajustándose su uso a los mismos requisitos establecidos por la normativa vigente.
+Se añade el apartado 3 por el art. 2 del Real Decreto 813/2026, de 7 de octubre. Ref. BOE-A-2026-20915
+
+Artículo 7. Reposición de fondos e imputación del gasto al presupuesto.
+1. Los Cajeros pagadores rendirán cuentas por los gastos atendidos con anticipos de Caja fija a medida que sus necesidades de tesorería aconsejen la reposición de los fondos utilizados y, necesariamente, en el mes de diciembre de cada año. La estructura de las citadas cuentas se determinará por la Intervención General de la Administración del Estado.
+2. Las indicadas cuentas, acompañadas de las facturas y demás documentos originales que justifiquen la aplicación de los fondos, debidamente relacionados, serán aprobadas por los Jefes de las Unidades Administrativas a las que las Cajas estén adscritas.
+En los casos en que la organización administrativa lo requiera, las cuentas podrán ser aprobadas por los Órganos centrales, a los efectos de continuación del procedimiento regulado en los números siguientes.
+3. Teniendo en cuenta las cantidades justificadas en las cuentas a que se refieren los apartados anteriores se expedirán por las oficinas gestoras correspondientes los documentos contables de ejecución del presupuesto de gastos que procedan. Dichos documentos se expedirán a favor del Cajero pagador, con imputación a las aplicaciones presupuestrias a que correspondan los gastos realizados.
+Una vez comprobado por la Intervención correspondiente que el importe total de las cuentas justificativas coincide con el de los documentos contables citados autorizará éstos para su tramitación por las oficinas de contabilidad, con independencia del resultado del examen fiscal a que se refiere el número siguiente.
+4. La Intervención delegada, central o territorial, que corresponda a la Unidad que apruebe las cuentas examinará éstas y los documentos que las justifiquen, pudiendo utilizar procedimientos de muestreo de acuerdo con las instrucciones que al efecto dicte la Intervención General de la Administración del Estado.
+El órgano de control emitirá informe en el que pondrá de manifiesto los defectos o anomalías observadas o su conformidad con la cuenta. Dicho informe, junto con la cuenta, será remitido a los Jefes de las Unidades Administrativas que aprobaron la cuenta para su conocimiento, y envío de ésta al Tribunal de Cuentas.
+Caso de que en el informe se hagan constar defectos o anomalías, el Órgano gestor, en un plazo de quince días, realizará las alegaciones que estime oportunas, y, en su caso, las subsanará, dejando constancia de ello en la cuenta, antes de su remisión al Tribunal de Cuentas. De estas actuaciones se dará cuenta al Interventor en el plazo de quince días.
+De no corregirse aquéllos, se adoptarán las medidas legales para salvaguardar los derechos de la Hacienda Pública en la forma que ordena el artículo 146 del texto refundido de la Ley General Presupuestaria y disposiciones dictadas para su desarrollo, proponiendo el reintegro de las cantidades correspondientes.
+5. La expedición de las órdenes de pago resultantes de las operaciones previstas en los números anteriores habrá de acomodarse, tanto en el Estado como en sus Organismos autónomos, al plan que sobre disposición de fondos del Tesoro Público se establezca por el Gobierno, a propuesta del Ministro de Economía y Hacienda, para cada ejercicio presupuestario.
+
+Artículo 8. Contabilidad.
+1. Las Cajas pagadoras llevarán contabilidad auxiliar detallada de todas las operaciones que realicen, con separación de las relativas a los anticipos de Caja fija percibidos y de todo tipo de cobros, pagos o custodia de fondos o valores que, en su caso, se les encomiende. Dicha contabilidad se ajustará a las normas que se establezcan por la Intervención General de la Administración del Estado.
+2. Las oficinas de contabilidad de los Departamentos ministeriales y de los Organismos autónomos llevarán el control contable de las órdenes de pago expedidas para reponer anticipos de Caja fija.
+
+## Ficha `sub_n_008` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija.
+<!-- hash:db34597644bb · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T19:39:59.247316 -->
+
+Artículo 9. Control.
+1. Con la periodicidad que establezcan las Autoridades a que se refiere el artículo 2.º 1, y, como mínimo, en las primeras quincenas de los meses de enero, abril, julio y octubre y referidos al último día del trimestre inmediato anterior se formularán estados de situación de Tesorería conforme a las normas dictadas por el Ministerio de Economía y Hacienda, de los que se enviarán copias al Interventor delegado respectivo y a la Unidad central del Ministerio u Organismo autónomo.
+Con independencia de lo preceptuado en el párrafo anterior, los Jefes de las Unidades administrativas a las que estén adscritas las Cajas pagadoras podrán acordar se formulen con carácter extraordinario estados de situación de Tesorería referidos a fechas determinadas.
+2. Los Interventores respectivos, por sí o por medio de funcionarios que al efecto designen, podrán realizar en cualquier momento las comprobaciones que estimen oportunas.
+
+## Ficha `sub_n_009` — Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar».
+<!-- hash:52f0addadba7 · fuente: BOE legislación consolidada BOE-A-1987-12158 · ingesta: 2026-12-12T19:39:59.247316 -->
+
+Art. 1. Ámbito de aplicación y limitación de los pagos «a justificar».
+1. Los Ministros Jefes de los Departamentos ministeriales y los Presidentes o Directores de los Organismos autónomos establecerán, de acuerdo con lo preceptuado por la disposición adicional decimosexta de la Ley 46/1985, de 27 de diciembre, de Presupuestos Generales del Estado para 1986, previo informe del Interventor Delegado, las normas que regulen la expedición de órdenes de pago «a justificar» con cargo a sus respectivos presupuestos de gastos.
+2. La expedición de órdenes de pago «a justificar» habrá de acomodarse, tanto en el Estado como en sus organismos autónomos, al plan que sobre disposición de fondos del Tesoro Público se establezca por el Gobierno, a propuesta del Ministro de Economía y Hacienda, para cada ejercicio presupuestario.
+3. No se podrán expedir órdenes de pago «a justificar» a favor de las Cajas pagadoras cuando transcurridos los plazos reglamentarios o los de prórroga, en su caso, no se haya justificado la inversión de los fondos percibidos con anterioridad, conforme a lo dispuesto por el número 3 del artículo 12 de este Real Decreto.
+4. En los casos de Servicios no transferidos a las Comunidades Autónomas en los que por carecer la Administración Central de la estructura necesaria para su prestación se encomienda ésta a las referidas Comunidades, se podrán expedir órdenes de pago «a justificar» a favor de las mismas, de acuerdo con la normativa que regula el presente Real Decreto.
+
+Art. 3. Órdenes de pago «a justificar».
+1. Las órdenes de pago a que se refiere este Real Decreto se expedirán en base a la orden o resolución de la autoridad con competencia para autorizar los gastos a que se refieran y se aplicarán a los correspondientes créditos presupuestarios.
+2. La fiscalización de las órdenes de pago «a justificar» se referirá a los extremos siguientes:
+a) Si se basa en orden o resolución de autoridad competente para autorizar los gastos a que se refiera.
 b) Si existe crédito y el propuesto es el adecuado.
-c) Si se adapta a las normas a que se refiere el número 1 del artículo 1.° de este Real 
-Decreto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 80  Pagos librados «a justificar»
-– 3358 –
-d) La situación de la Caja pagadora a cuyo favor se libre la orden de pago en relación 
-con lo preceptuado en el número 3 del artículo 1.° de este Real Decreto.
-Los requisitos establecidos en los apartados b) y d) se justificarán con certificado 
-acreditativo expedido por la oficina de contabilidad correspondiente.
+c) Si se adapta a las normas a que se refiere el número 1 del artículo 1.° de este Real Decreto.
+d) La situación de la Caja pagadora a cuyo favor se libre la orden de pago en relación con lo preceptuado en el número 3 del artículo 1.° de este Real Decreto.
+Los requisitos establecidos en los apartados b) y d) se justificarán con certificado acreditativo expedido por la oficina de contabilidad correspondiente.
 
-Artículo 4.  Cajas pagadoras.
-1. Las órdenes de pago a que se refiere este Real Decreto se expedirán a favor de las 
-Cajas pagadoras que a este efecto se crearán en los Ministerios y Organismos autónomos.
-Al frente de cada Caja pagadora habrá un Cajero pagador con nombramiento expreso 
-para el ejercicio de las funciones inherentes a dicho cargo.
-2. Dentro de la estructura orgánica de cada Ministerio u Organismo autónomo, las Cajas 
-pagadoras que se establezcan se adscribirán a Unidades administrativas que se determinen 
-al efecto excepto en los Servicios periféricos en que dependerán directamente de los 
-Delegados, Directores Territoriales o Jefes Provinciales, según los casos.
-3. En los Ministerios u Organismos en que exista más de una Caja pagadora se 
-adscribirá a una Unidad Central, dependiente de la Subsecretaria o Centro que realice 
-funciones similares en los Organismos autónomos, la misión de coordinar a las distintas 
-Cajas y de canalizar sus relaciones con la Dirección General del Tesoro y Política Financiera, 
-la Intervención General de la Administración del Estado y el Tribunal de Cuentas.
-4. La Unidad Central a que se refiere el número anterior vendrá obligada a llevar y 
-mantener un censo de las Cajas pagadoras y de los Cajeros pagadores adscritos a las 
-mismas, con indicación expresa de la fecha de toma de posesión y cese de funciones.
-5. Los Ministerios u Organismos que así lo deseen podrán organizar sus servicios de 
-pagos «a justificar» a base de una Caja Pagadora Central única.
+Art. 4. Cajas pagadoras.
+1. Las órdenes de pago a que se refiere este Real Decreto se expedirán a favor de las Cajas pagadoras que a este efecto se crearán en los Ministerios y Organismos autónomos.
+Al frente de cada Caja pagadora habrá un Cajero pagador con nombramiento expreso para el ejercicio de las funciones inherentes a dicho cargo.
+2. Dentro de la estructura orgánica de cada Ministerio u Organismo autónomo, las Cajas pagadoras que se establezcan se adscribirán a Unidades administrativas que se determinen al efecto excepto en los Servicios periféricos en que dependerán directamente de los Delegados, Directores Territoriales o Jefes Provinciales, según los casos.
+3. En los Ministerios u Organismos en que exista más de una Caja pagadora se adscribirá a una Unidad Central, dependiente de la Subsecretaria o Centro que realice funciones similares en los Organismos autónomos, la misión de coordinar a las distintas Cajas y de canalizar sus relaciones con la Dirección General del Tesoro y Política Financiera, la Intervención General de la Administración del Estado y el Tribunal de Cuentas.
+4. La Unidad Central a que se refiere el número anterior vendrá obligada a llevar y mantener un censo de las Cajas pagadoras y de los Cajeros pagadores adscritos a las mismas, con indicación expresa de la fecha de toma de posesión y cese de funciones.
+5. Los Ministerios u Organismos que así lo deseen podrán organizar sus servicios de pagos «a justificar» a base de una Caja Pagadora Central única.
 
-Artículo 5.  Situación de fondos.
-1. El importe de las órdenes de pago que se expidan se abonará por transferencia a las 
-cuentas corrientes que las respectivas Cajas pagadoras tendrán abiertas en el Banco de 
-España dentro de la agrupación «Tesoro Público.-Anticipo de fondos a justificar».
-Los saldos de las cuentas corrientes de las diversas Cajas pagadoras por «anticipos de 
-fondos a justificar» se considerarán integrantes de los del Tesoro Público en el Banco de 
-España por ingresos y pagos del Estado y operaciones ordinarias del Tesoro.
-2. No obstante lo preceptuado en el número anterior, cuando haya causas que lo 
-justifiquen, los Ministerios y Organismos autónomos podrán situar los «anticipos de fondos a 
-justrficar» en cuentas corrientes abiertas en Entidades de crédito, siempre que el convenio 
-que deberán suscribir previamente con las mismas se adapte al pliego de bases fijas 
-aprobado por el Ministro de Economía y Hacienda y que la apertura de las cuentas esté 
-autorizada por dicho Ministerio.
-Las cuentas abiertas en las Entidades de crédito a que se refieren los párrafos anteriores 
-se agruparán bajo la rúbrica «Tesoro Público.-Anticipos de fondos a justificar».
-Las Entidades de crédito en que se abran las citadas cuentas estarán obligadas a 
-proporcionar a la Dirección General del Tesoro y Política Financiera y a la Intervención 
-General de la Administración del Estado la información que estos Centros les soliciten.
-3. Los fondos librados conforme a lo previsto en este Real Decreto tendrán, en todo 
-caso, el carácter de fondos públicos.
-4. Los intereses que, en su caso, produzcan los referidos fondos se ingresarán por los 
-pagadores en el Tesoro o en la Tesorería de los respectivos Organismos autónomos con 
-aplicación a los conceptos correspondientes de sus presupuestos de ingresos.
-CAPÍTULO II
-De los pagos con cargo a los fondos librados a justificar
+Art. 5. Situación de fondos.
+1. El importe de las órdenes de pago que se expidan se abonará por transferencia a las cuentas corrientes que las respectivas Cajas pagadoras tendrán abiertas en el Banco de España dentro de la agrupación «Tesoro Público.-Anticipo de fondos a justificar».
+Los saldos de las cuentas corrientes de las diversas Cajas pagadoras por «anticipos de fondos a justificar» se considerarán integrantes de los del Tesoro Público en el Banco de España por ingresos y pagos del Estado y operaciones ordinarias del Tesoro.
+2. No obstante lo preceptuado en el número anterior, cuando haya causas que lo justifiquen, los Ministerios y Organismos autónomos podrán situar los «anticipos de fondos a justrficar» en cuentas corrientes abiertas en Entidades de crédito, siempre que el convenio que deberán suscribir previamente con las mismas se adapte al pliego de bases fijas aprobado por el Ministro de Economía y Hacienda y que la apertura de las cuentas esté autorizada por dicho Ministerio.
+Las cuentas abiertas en las Entidades de crédito a que se refieren los párrafos anteriores se agruparán bajo la rúbrica «Tesoro Público.-Anticipos de fondos a justificar».
+Las Entidades de crédito en que se abran las citadas cuentas estarán obligadas a proporcionar a la Dirección General del Tesoro y Política Financiera y a la Intervención General de la Administración del Estado la información que estos Centros les soliciten.
+3. Los fondos librados conforme a lo previsto en este Real Decreto tendrán, en todo caso, el carácter de fondos públicos.
+4. Los intereses que, en su caso, produzcan los referidos fondos se ingresarán por los pagadores en el Tesoro o en la Tesorería de los respectivos Organismos autónomos con aplicación a los conceptos correspondientes de sus presupuestos de ingresos.
 
-Artículo 6.  Disposición de fondos.
-Las disposiciones de fondos de las cuentas a que se refiere el artículo 5.° de este Real 
-Decreto se efectuará mediante cheques nominativos o transferencias bancarias, autorizados NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 80  Pagos librados «a justificar»
-– 3359 –
-con las firmas mancomunadas del cajero pagador y del funcionario que designe el Jefe de la 
-Unidad administrativa a la que esté adscrita la Caja pagadora o de los sustitutos de los 
-mismos.
+## Ficha `sub_n_010` — Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar».
+<!-- hash:b46ec08f746f · fuente: BOE legislación consolidada BOE-A-1987-12158 · ingesta: 2026-12-12T19:39:59.247316 -->
 
-Artículo 7.  Pagos.
-1. Los gastos cuyos pagos hayan de realizarse con fondos a justificar serán acordados 
-por los gestores competentes en cada caso, quienes ordenarte al Cajero pagador la 
-procedencia de efectuar los pagos materiales, consecuencia de las indicadas operaciones, 
-haciéndolo constar expresamente en los justificantes de las obligaciones de que se trate. El 
-Cajero pagador extenderá cheques nominativos u órdenes de transferencia contra los fondos 
-situados en las cuentas de «Anticipos de fondos a justificar».
-2. No obstante lo preceptuado en el número anterior, los Ministros y los Presidentes o 
-Director de los Organismos autónomos podrán autorizar la existencia en las Cajas 
-pagadoras de cantidades razonables de efectivo destinadas al pago de indemnizaciones por 
-razón de servicio y otras atenciones de menor cuantía. De la custodia de estos fondos, que 
-no podrán exceder de los pagos que se prevea realizar durante un mes, será directamente 
-responsable el Cajero pagador.
-CAPÍTULO III
-De la contabilidad y el control
+Artículo 6. Disposición de fondos.
+Las disposiciones de fondos de las cuentas a que se refiere el artículo 5.º de este real decreto se efectuará mediante cheques nominativos o transferencias bancarias, autorizados con las firmas mancomunadas del cajero pagador y del funcionario que designe el Jefe de la Unidad administrativa a la que esté adscrita la Caja pagadora o de los sustitutos de los mismos. Estas disposiciones de fondos también podrán ser realizadas, de manera excepcional y cuando su necesidad esté debidamente justificada por no ser aplicables los medios ordinarios de disposición de fondos, mediante tarjeta bancaria, en los términos que reglamentariamente se establezca por Orden ministerial conjunta de los Ministerios con competencia en materia de Hacienda y de Economía.
+En aquellos organismos públicos que utilicen sistemas de pago similares a los de pagos librados “a justificar”, se podrá utilizar también como medio de pago la tarjeta de crédito, ajustándose su uso a los mismos requisitos establecidos por la normativa vigente.
+Se modifica por el art. 1 del Real Decreto 813/2026, de 7 de octubre. Ref. BOE-A-2026-20915
 
-## Ficha `sub_div_024` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija
-<!-- hash:e18c36e9e16e · fuente: - · ingesta: - -->
+Art. 7. Pagos.
+1. Los gastos cuyos pagos hayan de realizarse con fondos a justificar serán acordados por los gestores competentes en cada caso, quienes ordenarte al Cajero pagador la procedencia de efectuar los pagos materiales, consecuencia de las indicadas operaciones, haciéndolo constar expresamente en los justificantes de las obligaciones de que se trate. El Cajero pagador extenderá cheques nominativos u órdenes de transferencia contra los fondos situados en las cuentas de «Anticipos de fondos a justificar».
+2. No obstante lo preceptuado en el número anterior, los Ministros y los Presidentes o Director de los Organismos autónomos podrán autorizar la existencia en las Cajas pagadoras de cantidades razonables de efectivo destinadas al pago de indemnizaciones por razón de servicio y otras atenciones de menor cuantía. De la custodia de estos fondos, que no podrán exceder de los pagos que se prevea realizar durante un mes, será directamente responsable el Cajero pagador.
 
-Artículo 9.  Control.
-1. Con la periodicidad que establezcan las Autoridades a que se refiere el artículo 2.º 1, 
-y, como mínimo, en las primeras quincenas de los meses de enero, abril, julio y octubre y 
-referidos al último día del trimestre inmediato anterior se formularán estados de situación de 
-Tesorería conforme a las normas dictadas por el Ministerio de Economía y Hacienda, de los 
-que se enviarán copias al Interventor delegado respectivo y a la Unidad central del Ministerio 
-u Organismo autónomo.
-Con independencia de lo preceptuado en el párrafo anterior, los Jefes de las Unidades 
-administrativas a las que estén adscritas las Cajas pagadoras podrán acordar se formulen 
-con carácter extraordinario estados de situación de Tesorería referidos a fechas 
-determinadas.
-2. Los Interventores respectivos, por sí o por medio de funcionarios que al efecto 
-designen, podrán realizar en cualquier momento las comprobaciones que estimen oportunas.
-Disposición adicional.  
-Todos los fondos que reciba cada Pagaduría, Caja o Habilitación para atender gastos sin 
-justificación previa, sean los regulados en el Real Decreto 640/1987, de 8 de mayo, en el 
-presente Real Decreto, o para la realización de operaciones comerciales, se situarán en una 
-única cuenta abierta en el Banco de España, dentro de la agrupación «Tesoro Público. 
-Provisiones de fondos», sin perjuicio de lo previsto en el punto 2 del artículo 4.°
-Disposición transitoria primera.  
-Las cantidades no invertidas y no ingresadas correspondientes a anticipos de Caja fija 
-concedidos en el ejercicio 1988 y que al amparo de lo previsto en el artículo 25 de la Ley 
-33/1987, de 23 de diciembre, de Presupuestos Generales del Estado para 1988, se habrían 
-de compensar en las primeras órdenes de pago que se expidieran a favor de las Cajas 
-pagadoras, con el mismo carácter y aplicación al presupuesto de gastos del ejercicio 1989, 
-se compensarán en los primeros mandamientos de pago no presupuestarios que se expidan NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 79  Anticipos de Caja fija
-– 3355 –
-como consecuencia de la concesión de anticipos de Caja fija prevista en el artículo 3.° de 
-este Real Decreto.
-Disposición transitoria segunda.  
-En tanto no se encuentren abiertas las cuentas corrientes a que se refiere el artículo 4.° 
-de este Real Decreto, se podrán continuar utilizando las cuentas que en la actualidad, y 
-debidamente autorizadas por la Dirección General del Tesoro y Política Financiera, estén 
-abiertas en el Banco de España o en Entidades de crédito en las agrupaciones de «Tesoro 
-Público. Fondos a justificar» y «Tesoro Público. Anticipos de fondos a justificar».
-Disposición final primera.  
-El presente Real Decreto entrará en vigor el día siguiente de su publicación en el 
-«Boletín Oficial del Estado».
-Disposición final segunda.  
-Por la Dirección General del Tesoro y Política Financiera y la Intervención General de la 
-Administración del Estado conjuntamente, se dictarán las normas procedentes para la 
-liquidación y cierre de las cuentas corrientes abiertas actualmente en las agrupaciones de 
-«Tesoro Público. Fondos a justificar» y «Tesoro Público. Anticipos de fondos a justificar».
-Disposición final tercera.  
-Por el Ministerio de Economía y Hacienda se dictarán las disposiciones necesarias para 
-el desarrollo y aplicación del presente Real Decreto.
-Disposición derogatoria.  
-Quedan derogadas las disposiciones de igual o inferior rango en aquello que se opongan 
-a lo preceptuado en este Real Decreto, y en especial los artículos 2.º y 11, del Real Decreto 
-640/1987, de 8 de mayo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 79  Anticipos de Caja fija
-– 3356 –
+Art. 8. Contabilidad.
+1. Las Cajas pagadoras llevarán contabilidad de todas las operaciones que realicen con separación de las relativas a anticipos de fondos a justificar percibidos y de todo tipo de cobros, pagos o custodia de fondos o valores que, en su caso, se les encomiende, ajustada a las normas que se establezcan por la Intervención General de la Administración del Estado.
+2. Las Oficinas de Contabilidad de los Departamentos ministeriales y de los Organismos autónomos llevarán un Libro registro de órdenes de pago «a justificar», ajustado al modelo normalizado que se establezca por la Intervención General de la Administración del Estado.
+En este Libro, cuya finalidad es la de controlar la situación que en cada momento presenten las órdenes de pago libradas «a justificar», se registrarán éstas debidamente clasificadas por ejercicios presupuestarios y Cajas pagadoras y en caso necesario dentro de cada Cala pagadora por conceptos del respectivo presupuesto.
 
-## Ficha `sub_div_025` — Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar»
-<!-- hash:8191b65bbea0 · fuente: - · ingesta: - -->
+Art. 9. Control.
+1. Con la periodicidad que establezcan los Ministros Jefes de los Departamentos ministeriales y los Presidentes o Directores de los Organismos autónomos y como mínimo en las primeras quincenas de los meses de enero, abril, julio y octubre y referidos al último día del trimestre inmediato anterior se formularán estados de situación de Tesorería conforme a las normas que al efecto establezca el Ministro de Economía y Hacienda a propuesta de la intervención General de la Administración del Estado.
+Con independencia de lo preceptuado en el párrafo anterior, los Jefes de las Unidades Administrativas a las que estén adscritas las Cajas pagadoras podrán acordar se formulen con carácter extraordinario estados de situación de tesorería referidos a fechas determinadas.
+2. Los estados de situación de tesorería autorizados con las firmas del Jefe de la Unidad administrativa y del Cajero pagador serán enviados a la Unidad Central, a que se refiere el número 3 del artículo 4.º de este Real Decreto, que procederá a su examen y posterior remisión a la Intervención Delegada. Un ejemplar de los mismos será archivado en los Servicios de cada uno de los firmantes.
+3. Los Interventores Delegados, por sí o por medio de funcionarios que al efecto designen, podrán realizar en cualquier momento las comprobaciones que estimen oportunas.
 
-§ 80
-Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a 
-justificar»
-Ministerio de Economía y Hacienda
-«BOE» núm. 121, de 21 de mayo de 1987
-Última modificación: 24 de junio de 1989
-Referencia: BOE-A-1987-12158
-La Ley 11/1977, de 4 de enero, General Presupuestaria, en su artículo 79, modificado 
-por la disposición adicional undécima de la Ley 50/1984, de 30 de diciembre, de 
-Presupuestos Generales del Estado para 1985, reguló la expedición de las órdenes de 
-pagos «a justificar». Asimismo, la Ley 46/1985, de 27 de diciembre, de Presupuestos 
-Generales del Estado para 1986 introduce importantes modificaciones en la materia.
-A pesar del tiempo transcurrido desde la entrada en vigor de la primera Ley citada no se 
-ha producido el desarrollo reglamentario de sus preceptos, lo que ha obligado, en la práctica, 
-a recurrir a la normativa preexistente, desfasada y afectada de dudas razonables en cuanto 
-a su vigencia.
-Los pagos «a justificar» suponen una especialidad en el régimen general de tramitación 
-de los gastos y de los pagos, cuyo fundamento es la necesidad de atender eficazmente 
-determinadas situaciones y compromisos. Con el fin de agilizar la tramitación de tales gastos 
-y el pago de las obligaciones que de ellos se deriven, la disposición adicional decimosexta 
-de la Ley 46/1985, de 27 de diciembre, de Presupuestos Generales del Estado para 1986, 
-amplía los supuestos en los que según lo preceptuado por la Ley 11/1977, de 4 de enero, 
-General Presupuestaria, podían expedirse órdenes de pago «a justificar». Presentando la 
-novedad de facultar a los Ministros Jefes de los Departamentos ministeriales y a los 
-Presidentes o Directores de Organismos autónomos para que, con sujeción a los principios 
-que en la citada disposición adicional se establecen, pueden dictar las normas que regulen la 
-expedición de órdenes de pago «a justificar» con cargo a sus respectivos presupuestos de 
-gastos.
-Por otra parte, al reglamentar el régimen especial de los pagos «a justificar» se 
-considera necesario, en desarrollo del artículo 110 de la Ley General Presupuestaria, 
-conforme a la nueva redacción dada al precepto por la disposición adicional octava de la Ley 
-21/1986, de 23 de diciembre, de Presupuestos Generales del Estado para 1987, disponer 
-que, en determinados supuestos y con los condicionamientos que se establecen, las fondos 
-librados con el carácter de anticipos a justificar puedan situarse en cuentas abiertas en 
-Entidades de crédito distintas del Banco de España. Y ello, por una parte, porque va a 
-contribuir a facilitar la agilización que pretende el legislador, y, por otra, porque va a 
-incrementar en la vertiente de los gastos públicos la colaboración entre el Tesoro Público y 
-las Entidades de crédito, tan intensa hoy en día en el lado de los ingresos públicos.
-Asimismo, ampliado el ámbito de los pagos «a justificar» e intensificada la colaboración 
-de las Entidades de crédito con el Tesoro Público, en la doble vertiente de los ingresos y de 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
-– 3357 –
-los gastos no se considera necesario mantener el régimen que sobre situación y 
-disponibilidad de determinadas cantidades libradas «en firme» estableció el Decreto de 14 
-de noviembre de 1952.
-Finalmente, ante la modificación que para la Tesorería de los Servicios del exterior va a 
-representar la facultad de poder destinar los fondos que recauden al pago de las 
-obligaciones que, dentro de las consignaciones presupuestarias que se les asignen, deban 
-satisfacer, de conformidad con lo dispuesto por la disposición adicional decimoséptima de la 
-citada Ley 46/1985, se ha considerado que la regulación de los pagos «a justificar» 
-destinados a satisfacer obligaciones en el extranjero debe incorporarse a la disposición que 
-reglamente el régimen económico-financiero de nuestro Servicio exterior.
-En su virtud, de acuerdo con el Consejo de Estado, a propuesta del Ministro de 
-Economía y Hacienda y previa deliberación del Consejo de Ministros en su reunión del día 8 
-de mayo de 1987,
-DISPONGO:
-CAPÍTULO I
-De los pagos «a justificar»
+Art. 10. Plazos.
+1. Los Cajeros pagadores quedarán obligados a justificar la aplicación de las cantidades recibidas dentro del mes siguiente a la inversión de las mismas y en todo caso en el plazo de tres meses desde la percepción de los correspondientes fondos, sin perjuicio de lo que al efecto establece el artículo 11 de este Real Decreto.
+El Director general del Tesoro y Política Financiera y, en su caso, los Presidentes o Directores de los Organismos autónomos del Estado podrán, excepcionalmente, ampliar este plazo hasta seis meses.
+2. No obstante lo dispuesto en el número anterior los pagos «a justificar» correspondientes a créditos del Fondo Social Europeo y a expropiaciones tendrán un plazo de seis meses, prorrogable en un año más, cuando ello sea necesario, para rendir las cuentas justificativas de su inversión. En cada caso los Ministerios u Organismos respectivos determinarán la fecha limite de rendición de cuentas cuando ésta pueda ser conocida y, en caso necesario, el órgano gestor del crédito, con informe de la Intervención Delegada remitirá las solicitudes de ampliación de plazo a la Dirección General del Tesoro y Política Financiera para su aprobación.
 
-Artículo 1.  Ámbito de aplicación y limitación de los pagos «a justificar».
-1. Los Ministros Jefes de los Departamentos ministeriales y los Presidentes o Directores 
-de los Organismos autónomos establecerán, de acuerdo con lo preceptuado por la 
-disposición adicional decimosexta de la Ley 46/1985, de 27 de diciembre, de Presupuestos 
-Generales del Estado para 1986, previo informe del Interventor Delegado, las normas que 
-regulen la expedición de órdenes de pago «a justificar» con cargo a sus respectivos 
-presupuestos de gastos.
-2. La expedición de órdenes de pago «a justificar» habrá de acomodarse, tanto en el 
-Estado como en sus organismos autónomos, al plan que sobre disposición de fondos del 
-Tesoro Público se establezca por el Gobierno, a propuesta del Ministro de Economía y 
-Hacienda, para cada ejercicio presupuestario.
-3. No se podrán expedir órdenes de pago «a justificar» a favor de las Cajas pagadoras 
-cuando transcurridos los plazos reglamentarios o los de prórroga, en su caso, no se haya 
-justificado la inversión de los fondos percibidos con anterioridad, conforme a lo dispuesto por 
-el número 3 del artículo 12 de este Real Decreto.
-4. En los casos de Servicios no transferidos a las Comunidades Autónomas en los que 
-por carecer la Administración Central de la estructura necesaria para su prestación se 
-encomienda ésta a las referidas Comunidades, se podrán expedir órdenes de pago «a 
-justificar» a favor de las mismas, de acuerdo con la normativa que regula el presente Real 
-Decreto.
+## Ficha `sub_n_011` — Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar».
+<!-- hash:30a830235222 · fuente: BOE legislación consolidada BOE-A-1987-12158 · ingesta: 2026-12-12T19:39:59.247316 -->
 
-Artículo 2.  Anticipos de caja fija.
-(Derogado)
-
-## Ficha `sub_div_026` — Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar»
-<!-- hash:69ee1734c89b · fuente: - · ingesta: - -->
-
-Artículo 12.  Cuentas.
-1. En las cuentas justificativas de la inversión figurará en el debe el importe percibido y 
-en el haber el de las obligaciones satisfechas con cargo a aquél. La cantidad no invertida 
-será justificada con la carta de pago demostrativa de su reintegro.
-A las indicadas cuentas se acompañarán debidamente relacionadas las facturas y 
-demás documentos originales que justifiquen la aplicación definitiva de los fondos librados.
-2. La Intervención General de la Administración del Estado establecerá el modelo 
-normalizado a que habrán de ajustarse las cuentas justificativas de la inversión de los 
-fondos.
-3. Las cuentas se formarán y rendirán por los Cajeros pagadores a que se refiere el 
-número 1 del artículo 4.° de este Real Decreto y se conformarán por los Jefes de las 
-Unidades Administrativas a las que las Cajas estén adscritas, quienes para su comprobación 
-y tramitación posterior las remitirán a la Unidad Central prevista en el número 3 del artículo 
-4.° de este Real Decreto.
-4. La Intervención Delegada realizará la intervención de la inversión examinando las 
-cuentas y los documentos que las justifiquen mediante procedimientos de auditoria o de 
-muestreo.
-Examinadas las cuentas se devolverán a la Unidad Central a que se refiere el número 
-anterior con el informe correspondiente.
+Art. 12. Cuentas.
+1. En las cuentas justificativas de la inversión figurará en el debe el importe percibido y en el haber el de las obligaciones satisfechas con cargo a aquél. La cantidad no invertida será justificada con la carta de pago demostrativa de su reintegro.
+A las indicadas cuentas se acompañarán debidamente relacionadas las facturas y demás documentos originales que justifiquen la aplicación definitiva de los fondos librados.
+2. La Intervención General de la Administración del Estado establecerá el modelo normalizado a que habrán de ajustarse las cuentas justificativas de la inversión de los fondos.
+3. Las cuentas se formarán y rendirán por los Cajeros pagadores a que se refiere el número 1 del artículo 4.° de este Real Decreto y se conformarán por los Jefes de las Unidades Administrativas a las que las Cajas estén adscritas, quienes para su comprobación y tramitación posterior las remitirán a la Unidad Central prevista en el número 3 del artículo 4.° de este Real Decreto.
+4. La Intervención Delegada realizará la intervención de la inversión examinando las cuentas y los documentos que las justifiquen mediante procedimientos de auditoria o de muestreo.
+Examinadas las cuentas se devolverán a la Unidad Central a que se refiere el número anterior con el informe correspondiente.
 5. Recibidas las cuentas por la Unidad Central, ésta procederá:
-a) A recabar, si procede, la aprobación de las mismas por la autoridad que dispuso la 
-expedición de las correspondientes órdenes de pago.
+a) A recabar, si procede, la aprobación de las mismas por la autoridad que dispuso la expedición de las correspondientes órdenes de pago.
 b) Aprobadas las mismas las enviará al Tribunal de Cuentas.
-En los Organismos autónomos, las cuentas justificativas podrán, a elección del Tribunal 
-de Cuentas, quedar en poder del Organismo a disposición del Tribunal o enviarlas al mismo.
-6. Los Jefes de las Unidades previstas en los números 2 y 3 del articulo 4.° de este Real 
-Decreto cuidarán que la justificación definitiva se realice dentro del plazo reglamentario, 
-adoptando, en su caso, las medidas que ordena el artículo 146 de la Ley General 
-Presupuestaria, comunicando tal situación a los ordenadores de pagos.
-Disposición transitoria.  
-Hasta tanto se desarrolle reglamentariamente la disposición adicional decimoséptima de 
-la 46/1985, lo prevenido en el presente Real Decreto será de aplicación respecto de los 
-pagos librados al exterior a justificar, con excepción de lo dispuesto en cuanto a plazos de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 80  Pagos librados «a justificar»
-– 3361 –
-rendición de las cuentas y reintegro de los remanentes, considerándose en cualquier caso 
-como normativa supletoria.
-Disposición final.  
-Por el Ministro de Economía y Hacienda se dictarán las disposiciones necesarias para el 
-desarrollo y aplicación del presente Real Decreto.
-Disposición derogatoria.  
-Quedan derogadas las disposiciones de igual o inferior rango que se opongan a lo 
-preceptuado en este Real Decreto, y en especial las siguientes:
-1. Los articulos 82 y 85 del Reglamento de la Ordenación de Pagos de 24 de mayo de 
-1891.
-2. El Decreto de 28 de septiembre de 1935, que regula las consignaciones para material 
-de oficinas de los Servicios Centrales y Provinciales del Estado.
-3. El Decreto de 20 de febrero de 1942, sobre situación y disponibilidad de fondos 
-librados «a justificar».
-4. El Decreto de 14 de noviembre de 1952, sobre situación y disponibilidad de fondos 
-librados «en firme» a través de cuentas corrientes en el Banco de España.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 80  Pagos librados «a justificar»
-– 3362 –
-
-## Ficha `sub_div_027` — Orden de 23 de diciembre de 1987 por la que se dictan normas para el desarrollo y aplicación del Real Decreto 640/1987,
-<!-- hash:72a3c0ebbfd7 · fuente: - · ingesta: - -->
-
-Hasta tanto se desarrolle la estructura orgánica de los Ministerios y Organismos de
-
-conformidad con lo preceptuado en el artículo 4 del Real Decreto 640/1987, de 8 de mayo,
-
-sobre pagos librados a justifican:
-
-a) Las funciones atribuidas a las Cajas pagadoras en el número 3 de esta disposición se
-
-ejercerán por los Habilitados o Pagadores que las vienen desempeñando en la actualidad.
-
-b) En las normas a que se refiere el número 1 de esta disposición habrá de determinarse
-
-la dependencia que ejercerá las funciones que se atribuyen a la unidad central. En caso
-
-contrario se entenderá atribuida directamente a la Subsecretaría del Departamento o Centro
-
-que realice funciones similares en los Organismos autónomos.
-
-Disposición transitoria segunda.
-
-Los Ministerios y Organismos autónomos vendrán obligados a regularizar la situación de
-
-las cuentas corrientes que, en su caso, tengan abiertas en Entidades de crédito distintas del
-
-Banco de Espada, en el plazo de seis meses, a partir de la fecha en que se apruebe por el
-
-Ministro de Economía y Hacienda el pliego de bases fijas o convenio a que se refiere el
-
-artículo 5 del Real Decreto indicado en el apartado anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 81  Normas para el desarrollo y aplicación de los pagos librados a justificar
-
-– 3366 –
-
-Disposición transitoria tercera.
-
-En tanto se efectúe la aprobación del convenio a que se hace referencia en el apartado
-
-anterior, los Ministerios y Organismos autónomos podrán continuar utilizando las cuentas
-
-que en la actualidad, y debidamente autorizadas por la Dirección General del Tesoro y
-
-Política Financiera, tengan abiertas en Entidades de crédito, sin perjuicio de los cambios de
-
-titularidad que, en su caso, deban efectuar.
-
-Disposición transitoria cuarta.
-
-Por la Dirección General del Tesoro y Política Financiera y la Intervención General de la
-
-Administración del Estado conjuntamente, se dictarán las normas procedentes para la
-
-liquidación y cierre de las cuentas corrientes abiertas al amparo de lo preceptuado por el
-
-Decreto de 14 de noviembre de 1952, sobre situación y disponibilidad de cantidades libradas
-
-«en firme» a través de cuentas corrientes en el Banco de España.
-
-Disposición transitoria quinta.
-
-Las cuentas que correspondan a libramientos a justificar efectuados con anterioridad a la
-
-entrada en vigor del Real Decreto 640/1987, y pendientes de rendir en dicha fecha, se
-
-tramitarán de conformidad con la normativa anterior a la citada disposición y, en
-
-consecuencia, se enviarán al Tribunal de Cuentas a través de la Dirección General del
-
-Tesoro y Política Financiera.
-
-Disposición final.
-
-La presente Orden, sin perjuicio de lo señalado en su apartado 1.3, entrará en vigor el 1
-
-de enero de 1988.
-
-ANEXO I
-
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 81  Normas para el desarrollo y aplicación de los pagos librados a justificar
-
-– 3367 –
-
-ANEXO II
-
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 81  Normas para el desarrollo y aplicación de los pagos librados a justificar
-
-– 3368 –
-
-ANEXO III
-
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 81  Normas para el desarrollo y aplicación de los pagos librados a justificar
-
-– 3369 –
-
-## Ficha `sub_div_028` — Orden de 23 de diciembre de 1987 por la que se dictan normas para el desarrollo y aplicación del Real Decreto 640/1987,
-<!-- hash:9a16933dc532 · fuente: - · ingesta: - -->
-
-procedan y de su posterior ingreso en el Tesoro.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 81  Normas para el desarrollo y aplicación de los pagos librados a justificar
-
-– 3364 –
-
-f) Practicar los arqueos y conciliaciones bancarias que procedan.
-
-g) Facilitar los estados de situación de tesorería en las fechas que se determinen en las
-
-normas a que se refiere el número 1 de esta Orden y como mínimo en las primeras
-
-quincenas de los meses de enero, abril, julio y octubre referidos al último trimestre inmediato
-
-anterior.
-
-h) Rendir las cuentas que correspondan de acuerdo al procedimiento y plazos
-
-legalmente establecidos.
-
-i) Conservar y custodiar los talonarios y matrices de los cheques o, en su caso, las
-
-relaciones que hubieran servido de base a su expedición por medios informáticos. En el
-
-supuesto de cheques anulados deberán proceder a su inutilización y conservación ulterior a
-
-efectos de control.
-
-j) Aquellas otras que, en su caso, se les encomienden en las normas a que se refiere el
-
-número 1 de esta disposición.
-
-4.  Funciones de la Unidad Central:.
-
-La Unidad Central, a que se refiere el artículo 4.3 del Real Decreto 640/1987, tendrá
-
-encomendadas las siguientes funciones:
-
-a) Coordinación y control de la actuación de las Cajas pagadoras.
-
-b) Canalizar las relaciones de las Cajas Pagadoras con la Dirección General del Tesoro y
-
-Política Financiera, la Intervención General de la Administración del Estado, su Intervención
-
-Delegada y el Tribunal de Cuentas.
-
-c) Llevar y mantener un censo de las Cajas pagadoras y de los Cajeros pagador
-
-pagadores adscritos a las mismas y de los funcionarios autorizados para firmar cheques o
-
-transferencias.
-
-d) Recepción y examen de los estados de situación de tesorería.
-
-e) Recepción y examen de las cuentas justificativas de la inversión dada a los fondos
-
-percibidos a justificar y recabar su aprobación de la autoridad que dispuso la expedición de
-
-las correspondientes órdenes de pago, y una vez intervenidas y aprobadas, proceder a su
-
-remisión al Tribunal de Cuentas.
-
-f) Cuidar que las cuentas a que se refiere el apartado anterior se confeccionen y rindan
-
-dentro de los plazos reglamentarios, conforme a lo preceptuado por el artículo 12.6 del Real
-
-Decreto anteriormente mencionado.
-
-g) Efectuar, en su caso, las imputaciones contables a que hubiera lugar en fin de
-
-ejercicio para la cancelación de los anticipos de caja fija constituidos durante el mismo.
-
-h) Formación de cuentas globales relativas a la aplicación de las cantidades recibidas
-
-por las Cajas pagadoras en concepto de anticipo de caja fija.
-
-i) Aquellas otras que, en su caso, se les encomienden en las normas a que se refiere el
-
-número 1 de esta disposición.
-
-5.  Estados de situación de tesorera:.
-
-5.1 Los Cajeros pagadores y los Jefes de las unidades administrativas, a que se refiere
-
-el artículo 4.2 del Real Decreto 640/1987, formularán estados de situación de tesorería que,
-
-conforme al modelo que se aprueba en esta disposición, que figura como anexo I,
-
-comprenderán la totalidad de los ingresos y los pagos que se realicen en el ámbito de la
-
-respectiva Caja pagadora durante el período establecido en la forma prevista en el apartado
-
-1.2, e) anterior.
-
-5.2 Los estados de situación de tesorería, una vez cumplimentados, se enviarán por el
-
-Cajero pagador a la unidad central, a que se refiere eI artículo 4.3 del Real Decreto
-
-mencionado en el número anterior, junto con la siguiente documentación:
-
-a) Arqueo de caja de efectivo efectuado el último día del período conforme al modelo que
-
-se aprueba en esta disposición que figura como anexo II.
-
-b) Extractos de cuentas corrientes a la fecha en que se cierre el estado de situación de
-
-tesorería. En el supuesto que los saldos que figuren en los citados extractos bancarios no
-
-coincidan con el reflejado en el estado de situación se adjuntará asimismo la
-
-correspondiente conciliación bancaria conforme al modelo que se aprueba por esta
-
-disposición, que figura como anexo III.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 81  Normas para el desarrollo y aplicación de los pagos librados a justificar
-
-– 3365 –
-
-5.3 La unidad central, una vez examinados los referidos estados de situación de
-
-tesorería, los enviará, con su visto bueno, o con las observaciones que, en su caso, hubiera
-
-efectuado a la Caja pagadora, a la Intervención delegada.
-
-5.4 La Intervención delegada, si no recibiese los estados a que se refiere el apartado
-
-anterior en el plazo de un mes desde la fecha en que debieran ser emitidos por la caja
-
-pagadora, procederá a comunicar tal situación al Ministro Jefe del Departamento ministerial
-
-o, en su caso, al Presidente o Director del Organismo.
-
-6.  Reposición de fondos por anticipos de caja fija:.
-
-(Derogado)
-
-7.  Normas generales para la administración de los fondos librados a justificar:.
-
-7.1 Los gastos y los pagos consiguientes se acordarán por las autoridades competentes
-
-en cada caso, de acuerdo con las delegaciones de funciones o desconcentraciones
-
-existentes, quienes ordenarán al Cajero pagador la procedencia de efectuar los pagos
-
-materiales mediante orden que podrán figurar en los justificantes de la obligación o en
-
-documento aparte.
-
-7.2 En la orden de pago material a que se refiere el apartado anterior habrán de hacerse
-
-constar los siguientes extremos:
-
-a) La conformidad con la factura presentada.
-
-b) La aplicación presupuestaria a que corresponde el gasto efectuado con indicación de
-
-la cuenta justificativa a que debe imputarse. En el supuesto de que no sea imputable a
-
-anticipos de caja fija habrá de especificarse el número de libramiento al que justifica.
-
-7.3 La realización de los pagos habrá de hacerse mediante cheques nominativos o
-
-transferencias bancarias, autorizadas con las firmas mancomunadas del Cajero pagador y
-
-del funcionario que designe el Jefe de la unidad administrativa a que esté adscrita la
-
-Cajapagadora con la única excepción que la que prevé el artículo 7.2 del Real
-
-Decreto 640/1987.
-
-7.4 Las obligaciones adquiridas se considerarán satisfechas desde el momento en que el
-
-perceptor suscriba el «recibí» en la orden de pago o desde la fecha en que se hubiera
-
-efectuado la transferencia a la Entidad y cuenta indicada por el perceptor.
-
-7.5 Para efectuar pagos por medio de transferencia será necesaria la previa solicitud del
-
-acreedor o de representante debidamente acreditado.
-
-7.6 En ningún caso podrá disponerse la realización de pagos de naturaleza distinta a los
-
-señalados en las normas a que se refiere el número 1 de esta disposición o sin consignación
-
-adecuada que permita su atención.
-
-Disposición transitoria primera.
-
-## Ficha `sub_div_029` — Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar»
-<!-- hash:d880399f99e8 · fuente: - · ingesta: - -->
-
-Artículo 8.  Contabilidad.
-1. Las Cajas pagadoras llevarán contabilidad de todas las operaciones que realicen con 
-separación de las relativas a anticipos de fondos a justificar percibidos y de todo tipo de 
-cobros, pagos o custodia de fondos o valores que, en su caso, se les encomiende, ajustada 
-a las normas que se establezcan por la Intervención General de la Administración del 
-Estado.
-2. Las Oficinas de Contabilidad de los Departamentos ministeriales y de los Organismos 
-autónomos llevarán un Libro registro de órdenes de pago «a justificar», ajustado al modelo 
-normalizado que se establezca por la Intervención General de la Administración del Estado.
-En este Libro, cuya finalidad es la de controlar la situación que en cada momento 
-presenten las órdenes de pago libradas «a justificar», se registrarán éstas debidamente 
-clasificadas por ejercicios presupuestarios y Cajas pagadoras y en caso necesario dentro de 
-cada Cala pagadora por conceptos del respectivo presupuesto.
-
-Artículo 9.  Control.
-1. Con la periodicidad que establezcan los Ministros Jefes de los Departamentos 
-ministeriales y los Presidentes o Directores de los Organismos autónomos y como mínimo 
-en las primeras quincenas de los meses de enero, abril, julio y octubre y referidos al último 
-día del trimestre inmediato anterior se formularán estados de situación de Tesorería 
-conforme a las normas que al efecto establezca el Ministro de Economía y Hacienda a 
-propuesta de la intervención General de la Administración del Estado.
-Con independencia de lo preceptuado en el párrafo anterior, los Jefes de las Unidades 
-Administrativas a las que estén adscritas las Cajas pagadoras podrán acordar se formulen 
-con carácter extraordinario estados de situación de tesorería referidos a fechas 
-determinadas.
-2. Los estados de situación de tesorería autorizados con las firmas del Jefe de la Unidad 
-administrativa y del Cajero pagador serán enviados a la Unidad Central, a que se refiere el 
-número 3 del artículo 4.º de este Real Decreto, que procederá a su examen y posterior 
-remisión a la Intervención Delegada. Un ejemplar de los mismos será archivado en los 
-Servicios de cada uno de los firmantes.
-3. Los Interventores Delegados, por sí o por medio de funcionarios que al efecto 
-designen, podrán realizar en cualquier momento las comprobaciones que estimen oportunas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 80  Pagos librados «a justificar»
-– 3360 –
-
-Artículo 10.  Plazos.
-1. Los Cajeros pagadores quedarán obligados a justificar la aplicación de las cantidades 
-recibidas dentro del mes siguiente a la inversión de las mismas y en todo caso en el plazo de 
-tres meses desde la percepción de los correspondientes fondos, sin perjuicio de lo que al 
-efecto establece el artículo 11 de este Real Decreto.
-El Director general del Tesoro y Política Financiera y, en su caso, los Presidentes o 
-Directores de los Organismos autónomos del Estado podrán, excepcionalmente, ampliar 
-este plazo hasta seis meses.
-2. No obstante lo dispuesto en el número anterior los pagos «a justificar» 
-correspondientes a créditos del Fondo Social Europeo y a expropiaciones tendrán un plazo 
-de seis meses, prorrogable en un año más, cuando ello sea necesario, para rendir las 
-cuentas justificativas de su inversión. En cada caso los Ministerios u Organismos respectivos 
-determinarán la fecha limite de rendición de cuentas cuando ésta pueda ser conocida y, en 
-caso necesario, el órgano gestor del crédito, con informe de la Intervención Delegada 
-remitirá las solicitudes de ampliación de plazo a la Dirección General del Tesoro y Política 
-Financiera para su aprobación.
-
-Artículo 11.  Aplicación de los anticipos de caja fija.
-(Derogado)
-
-## Ficha `sub_div_030` — Orden de 23 de diciembre de 1987 por la que se dictan normas para el desarrollo y aplicación del Real Decreto 640/1987,
-<!-- hash:240e5bad903b · fuente: - · ingesta: - -->
-
-§ 81
-
-Orden de 23 de diciembre de 1987 por la que se dictan normas para
-
-el desarrollo y aplicación del Real Decreto 640/1987, de 8 de mayo,
-
-sobre pagos librados a justificar
-
-Ministerio de Economía y Hacienda
-
-«BOE» núm. 312, de 30 de diciembre de 1987
-
-Última modificación: 5 de agosto de 1989
-
-Referencia: BOE-A-1987-28628
-
-Excelentísimos e ilustrísimos señores:
-
-El Real Decreto 640/1987, de 8 de mayo, regula el régimen especial de los pagos «a
-
-justificar» en desarrollo del artículo 79 de la Ley 11/1977, de 4 de enero, General
-
-Presupuestaria, teniendo en consideración las modificaciones introducidas en la materia por
-
-la disposición adicional undécima de la Ley 50/1984, de 30 de diciembre, de Presupuestos
-
-Generales del Estado para 1985, y la disposición adicional decimosexta de la Ley 46/1985,
-
-de 27 de diciembre, de Presupuestos Generales del Estado para 1986.
-
-Asimismo dispone, en desarrollo del artículo 110 de la Ley General Presupuestaria,
-
-conforme a la nueva redacción dada al precepto por la disposición adicional octava de la Ley
-
-21/1986, de 23 de diciembre, de Presupuestos Generales del Estado para 1987, las
-
-condiciones y supuestos en que los fondos librados a justificar pueden situarse en Entidades
-
-de crédito distintas del Banco de España.
-
-La configuración de los pagos «a justificar», conforme a lo preceptuado por el referido
-
-Real Decreto, supone una especialidad en el régimen general de tramitación de gastos y
-
-pagos con el objetivo de agilizar su gestión. La puesta en funcionamiento del referido Real
-
-Decreto precisa ineludiblemente que los Departamentos ministeriales y Organismos
-
-autónomos determinen los criterios generales, límites y conceptos a los que, en el ámbito de
-
-sus respectivos presupuestos, habrán de ser aplicables. No obstante, para una apropiada y
-
-homogénea aplicación, se hace necesaria la determinación de cuál ha de ser el contenido de
-
-las normas que habrán de dictar los Ministros Jefes de los Departamentos ministeriales y los
-
-Presidentes o Directores de los Organismos autónomos.
-
-Asimismo, y para garantizar una adecuada gestión de tesorería, se hace necesario
-
-definir las atribuciones de las Cajas pagadoras y de la Unidad Central a que se refiere el
-
-artículo 4 del indicado Real Decreto, así como determinar, hasta tanto se proceda a la
-
-adaptación de las estructuras orgánicas de los Ministerios y Organismos, quiénes habrán de
-
-ejercerlas.
-
-Por último, y para que el sistema de pagos a justificar sea útil a los objetivos que se
-
-persiguen, es necesario establecer con carácter general determinadas normas básicas para
-
-su administración y control.
-
-En su virtud, de conformidad con lo preceptuado en la disposición final del Real
-
-Decreto 640/1987, de 8 de mayo, sobre pagos librados a justificar, este Ministerio, a
-
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 3363 –
-
-propuesta de la Intervención General de la Administración del Estado y de la Dirección
-
-General del Tesoro y Política Financiera, tiene a bien disponer:
-
-1.  Normas reguladoras para la expedición de órdenes de pago a justificar:.
-
-1.1 Las normas reguladoras para la expedición de órdenes de pago a justificar que,
-
-previo informe del Interventor delegado, se dicten por los Ministros Jefes de los
-
-Departamentos ministeriales y los Presidentes o Directores de Organismos autónomos se
-
-circunscribirán exclusivamente al Departamento u Organismo de que se trate y en ningún
-
-caso podrán contravenir otras disposiciones dictadas con carácter general.
-
-1.2 Las normas a que se refiere el apartado anterior podrán regular, entre otros, los
-
-siguientes aspectos:
-
-a) Delimitación de los gastos y pagos que, en el seno del respectivo Departamento u
-
-Organismo, tendrán el carácter de «a justificar» con indicación expresa de los conceptos
-
-presupuestarios a los que previsiblemente serán aplicables.
-
-b) Determinación de criterios de gestión en relación con la realización de gastos y pagos,
-
-elaboración de previsiones sobre el flujo de fondos y necesidades de tesorería, mecanismos
-
-de custodia de fondos, funcionamiento de las Cajas pagadoras y rendición de cuentas.
-
-En la elaboración de previsiones sobre el flujo y necesidades de tesorería deberá
-
-tenerse en cuenta el plan que sobre disposición de fondos del Tesoro Público se establezca
-
-por el Gobierno, a propuesta del Ministro de Economía y Hacienda, para cada ejercicio
-
-presupuestario.
-
-c) Especificación, sobre la base de una adecuada programación de tesorería, de las
-
-obligaciones o gastos de carácter periódico o repetitivo que se autoriza realizar por el
-
-procedimiento de anticipos de caja fija, con determinación, por Cajas pagadoras, del importe
-
-del anticipo y de la cuantía anual, por conceptos presupuestarios, que se espera gestionar
-
-por este procedimiento.
-
-d) Autorización expresa a las Cajas pagadoras que se determinen, para el
-
-mantenimiento de existencias de efectivo destinado al pago de indemnizaciones por razón
-
-de servicio y otras atenciones de menor cuantía, con señalamiento del importe de los saldos
-
-máximos que, en cada caso, pueden mantener.
-
-e) Determinación de los períodos en que las Cajas pagadoras habrán de formular los
-
-Estados de situación de tesorería, con la única limitación que la que establece el artículo 9
-
-del Real Decreto 640/1987.
-
-1.3 Las normas a las que se hace referencia en este número podrán dictarse en el mes
-
-anterior al del comienzo del ejercicio a fin de facilitar, al inicio del mismo, que las provisiones
-
-de fondos en ellas programadas se realicen puntualmente.
-
-2.  Expedición de órdenes de pago a justificar:.
-
-A partir de la entrada en vigor de la presente Orden, la expedición de libramientos de
-
-pagos a justificar sólo podrá efectuarse en los supuestos en que así se determine por las
-
-normas a que se refiere el número anterior.
-
-3.  Funciones de las Cajas pagadoras:.
-
-Las Cajas pagadoras, bajo la supervisión y dirección de los Jefes de las Unidades
-
-administrativas a que estén adscritas, ejercerán las siguientes funciones:
-
-a) Contabilizar las operaciones que se refieran a la tesorería y a la caja en los libros
-
-determinados al efecto.
-
-b) Efectuar los pagos que se ordenen conforme a lo preceptuado por los artículos 6 y 7
-
-del Real Decreto 640/1987 y por el número 7 de esta disposición.
-
-c) Verificar que los comprobantes facilitados para la justificación de los gastos y los
-
-pagos consiguientes sean documentos auténticos y originales.
-
-d) Identificar la personalidad de los perceptores mediante la documentación procedente
-
-en cada caso.
-
-e) Custodiar los fondos que se le hubieren confiado y cuidar de cobrar los intereses que
-
-## Ficha `sub_div_031` — Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del g
-<!-- hash:670daa673b4c · fuente: - · ingesta: - -->
-
-de la cuenta justificativa de un libramiento a justificar y ésta no hubiese sido aún recibida en
-
-la Intervención Delegada, la oficina de contabilidad pondrá de manifiesto esta circunstancia
-
-en un informe que se remitirá a la Unidad Central de Caja del Departamento para que
-
-requiera a la caja pagadora la presentación de la citada cuenta.
-
-Regla 33.  Pagos a justificar para atender gastos de emergencia.
-
-1. Cuando, conforme a la legislación vigente, se libren fondos a justificar para atender
-
-gastos de emergencia, la propuesta de pago podrá contabilizarse, aunque no se cumplan los
-
-requisitos enumerados en el punto 2 de la Regla 29, en la medida que el libramiento haya
-
-sido aprobado.
-
-2. La falta de presentación de la cuenta justificativa de este tipo de pagos no paralizará
-
-en ningún caso, cualquiera que sea el tiempo transcurrido, la emisión de nuevos libramientos
-
-a justificar a favor de la misma caja pagadora. No obstante, la oficina de contabilidad remitirá
-
-trimestralmente a los Centros gestores de los correspondientes gastos, informe sobre la
-
-situación deudora de las cajas que hubieran dejado transcurrir más de seis meses sin
-
-presentar la cuenta justificativa de los gastos de emergencia atendidos con los fondos
-
-recibidos para este fin.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 86  Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado
-
-– 3453 –
-
-Regla 33 bis.  Actualización de los saldos de Tesorería por provisiones de fondos para
-
-pagos a justificar.
-
-La actualización en fin de ejercicio de los saldos de las cuentas restringidas de pagos,
-
-por las variaciones debidas a los "pagos a justificar", se realizará según el procedimiento
-
-establecido en la regla 37 de esta norma.
-
-Sección 3.ª De los anticipos de caja fija
-
-Regla 34.  Establecimiento del sistema de anticipos de caja fija y distribución por cajas
-
-pagadoras.
-
-Cuando en un Departamento ministerial se establezca o modifique el anticipo de caja fija
-
-o su distribución por cajas pagadoras, se dará traslado de los correspondientes acuerdos a
-
-la oficina de contabilidad, acompañados del documento Adopción/Distribución de anticipos
-
-de caja fija.
-
-Regla 35.  Situación de los fondos del anticipo de caja fija.
-
-Las entregas de fondos a favor de los cajeros pagadores, que sean necesarias para
-
-constituir o aumentar el importe del anticipo de caja fija, se tramitarán conforme a lo
-
-dispuesto en las normas de desarrollo del Real Decreto 725/1989, de 16 de junio, sobre
-
-anticipos de caja fija, y en la Orden ministerial sobre procedimientos para el pago de
-
-obligaciones de la Administración General del Estado.
-
-Para ello, los Servicios gestores interesarán la ordenación y realización de dichos pagos
-
-mediante la expedición de propuestas de pago no presupuestarias que se remitirán a su
-
-oficina de contabilidad para su registro contable. Dichas propuestas de pago se aplicarán al
-
-concepto contable que determine la Intervención General de la Administración del Estado.
-
-Regla 35 bis.  Límites a los cajeros pagadores por aplicaciones presupuestarias.
-
-Al inicio del ejercicio contable, los Departamentos Ministeriales podrán establecer para
-
-cada cajero pagador los límites de gasto por aplicación presupuestaria. A tal fin se expedirá
-
-el documento contable RC-110 del presupuesto del cajero de ACF, en el que deberá
-
-indicarse para cada cajero pagador los importes máximos que correspondan a cada
-
-aplicación. El Sistema de Información Contable llevará el control en la ejecución de estos
-
-gastos al nivel de vinculación que corresponda. Cuando se precise efectuar retenciones de
-
-crédito sobre el presupuesto del cajero de anticipos de caja fija para las reposiciones de
-
-fondos indicadas en la regla siguiente, se expedirá un documento contable RC de “Retención
-
-sobre el presupuesto del cajero de ACF”.
-
-Regla 36.  Reposiciones de fondos de anticipos de caja fija.
-
-La aplicación a presupuesto de los gastos realizados con cargo al anticipo de caja fija y
-
-la propuesta de reposición de fondos al Cajero Pagador se contabilizarán mediante
-
-documento ADOK que se acompañará a la cuenta justificativa y se expedirá con cargo a las
-
-mismas aplicaciones y por los importes consignados en la citada cuenta.
-
-Regla 37.  Actualización de los saldos de Tesorería por provisiones de fondos a fin de
-
-ejercicio.
-
-1. A los efectos de actualización de los saldos de Tesorería, los Departamentos
-
-ministeriales con servicios en el exterior deberán remitir a la Dirección General del Tesoro y
-
-Política Financiera, antes del 20 de enero de cada año, información sobre la situación a 31
-
-de diciembre del año anterior de las cuentas bancarias de la agrupación "Tesoro Público.
-
-Provisión de Fondos" abiertas en el exterior.
-
-2. La Dirección General del Tesoro y Política Financiera con base en la información a
-
-que se refiere el punto anterior y en la relativa a la situación a 31 de diciembre del año
-
-anterior de las cuentas corrientes de la Administración General del Estado abiertas en el
-
-interior de nuestro país pertenecientes a la agrupación "Tesoro Público. Provisión de
-
-Fondos", remitirá a la Oficina de Contabilidad de dicho Centro Directivo, antes del 1 de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 86  Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado
-
-– 3454 –
-
-febrero de cada año, la información necesaria para proceder a fin de cada ejercicio a
-
-actualizar la situación de la cuenta 575 "Bancos e instituciones de crédito.Cuentas
-
-restringidas de pagos".
-
-Secció 4.ª De los anticipos de Tesorería (artículo 65 del TRLGP)
-
-Regla 38.  Concesión de los anticipos de Tesorería.
-
-Cuando el Gobierno apruebe la concesión de un anticipo de Tesorería de conformidad
-
-con el artículo 65 del TRLGP, la Dirección General de Presupuestos expedirá un documento
-
-I (de concesión de anticipo de Tesorería), que habrá de ser enviado a la oficina de
-
-contabilidad en el correspondiente Departamento ministerial.
-
-Regla 39.  Ejecución de gastos con cargo a anticipos de Tesorería.
-
-La tramitación de gastos con cargo a un anticipo de Tesorería se desarrollará conforme a
-
-las reglas establecidas con carácter general en la sección 1.ª de este capítulo.
-
-Regla 40.  Cancelación de los anticipos de Tesorería.
-
-1. Una vez aprobado el crédito extraordinario o suplemento de crédito que motivaron la
-
-concesión del anticipo de Tesorería se procederá a efectuar la cancelación de las
-
-operaciones realizadas con cargo a dicho anticipo, así como la aplicación de éstas al
-
-Presupuesto de Gastos del ejercicio corriente, en el cual se habrá registrado previamente la
-
-citada modificación presupuestaria.
-
-2. La oficina de contabilidad del Departamento ministerial, una vez contabilizado el
-
-## Ficha `sub_div_032` — Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del g
-<!-- hash:85fd76cdfe7d · fuente: - · ingesta: - -->
-
-también a la oficina de contabilidad para su contabilización, unido a dicho acto de
-
-reconocimiento.
-
-Sección 3.ª De las transferencias y subvenciones corrientes y de capital
-
-Regla 81.  Delimitación.
-
-En esta Sección se regula el procedimiento a seguir en la tramitación de aquellos gastos
-
-que tengan la naturaleza de subvenciones y transferencias.
-
-Regla 82.  Subvenciones.
-
-1. Son subvenciones con cargo al Presupuesto de Gastos del Estado las entregas
-
-dinerarias efectuadas desde los diferentes centros gestores a favor de personas o entidades,
-
-públicas o privadas, todas ellas afectadas a una finalidad específica y sin contrapartida
-
-directa por parte de los beneficiarios.
-
-2. En las reglas siguientes se describe la tramitación de los gastos correspondientes a:
-
-a) Subvenciones nominativas.
-
-b) Subvenciones paccionadas.
-
-c) Subvenciones no nominativas:
-
-Sin convocatoria previa de carácter periódico.
-
-Con convocatoria previa de carácter periódico.
-
-d) Subvenciones gestionadas por Comunidades Autónomas (artículo 153 del TRLGP).
-
-Regla 83.  Tramitación de las subvenciones nominativas.
-
-1. Son aquellas que aparecen con tal carácter en las Leyes de Presupuestos Generales
-
-del Estado o en las disposiciones en virtud de las cuales hayan de ser otorgadas.
-
-2. El Servicio gestor podrá expedir un documento RC que remitirá a la oficina de
-
-contabilidad. Una vez registrado dicho documento, se obtendrá el certificado de existencia
-
-de crédito que se unirá al expediente en el que se incluya la propuesta de concesión de la
-
-correspondiente subvención.
-
-3. Una vez dictado el acuerdo de concesión por el órgano competente, el Servicio gestor
-
-formulará un documento AD o ADOK que se remitirá a la oficina de contabilidad, junto con el
-
-citado acuerdo de concesión.
-
-4. En el caso de haberse formulado documento AD, al vencimiento de las obligaciones
-
-se expedirán los correspondientes documentos OK.
-
-Regla 84.  Tramitación de las subvenciones paccionadas.
-
-1. Son las que se derivan de la formalización de contratos-programa, convenios de
-
-colaboración y otros pactos entre la Administración General del Estado y otras entidades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 86  Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado
-
-– 3475 –
-
-2. Los Servicios gestores competentes expedirán un documento RC por el importe del
-
-ejercicio corriente, y, en su caso, un documento RC de ejercicios posteriores, los cuales se
-
-remitirán a la oficina de contabilidad. Una vez que se registren dichos documentos, se
-
-obtendrán los correspondientes certificados que se unirán al respectivo expediente de gasto
-
-que se esté tramitando.
-
-3. Cuando se apruebe el expediente de gasto, el Servicio gestor expedirá un documento
-
-A por el importe del ejercicio corriente y, en su caso, un documento A de ejercicios
-
-posteriores, que se remitirán a la oficina de contabilidad, junto con el acuerdo aprobatorio del
-
-gasto.
-
-4. Una vez que se formalice el correspondiente contrato-programa, convenio u otro
-
-pacto, por el Servicio gestor se expedirá un documento D de ejercicio corriente y, en su caso,
-
-un documento D de ejercicios posteriores, que se remitirán a la oficina de contabilidad, junto
-
-con el respectivo acuerdo de concesión.
-
-5. Cuando se cumplan las condiciones estipuladas en el acuerdo de concesión, el
-
-Servicio gestor formulará un documento OK, que se remitirá a la oficina de contabilidad,
-
-junto con el respectivo expediente de reconocimiento de la obligación debidamente
-
-aprobado.
-
-Regla 85.  Tramitación de subvenciones no nominativas sin convocatoria previa de carácter
-
-periódico.
-
-1. Son aquellas que se van concediendo continuadamente en el tiempo en función de las
-
-solicitudes recibidas, que cumplan los requisitos establecidos en la normativa aplicable y
-
-cuyo procedimiento se inicia de acuerdo con lo dispuesto en el artículo 4.2 del Real Decreto
-
-2225/1993, de 17 de diciembre.
-
-A estos efectos, por la autoridad correspondiente se establecerán, previamente a la
-
-disposición de los créditos, las oportunas bases reguladoras para su concesión de acuerdo
-
-con lo establecido en el artículo 81.6 del texto refundido de la Ley General Presupuestaria.
-
-2. Durante la tramitación del expediente de este tipo de subvenciones, el Servicio gestor
-
-expedirá un documento RC por el importe que corresponda al ejercicio corriente y, en su
-
-caso, un documento RC de ejercicios posteriores que se remitirán a la oficina de
-
-contabilidad. Una vez registrados dichos documentos, se obtendrán los correspondientes
-
-certificados que se unirán a dicho expediente.
-
-3. Si las bases reguladoras de la concesión prevén que el beneficiario justifique en el
-
-momento de la solicitud o, en su caso, con anterioridad a la concesión de la subvención, la
-
-realización de la actividad objeto de la misma, una vez acordada su concesión, el Servicio
-
-gestor expedirá un documento ADOK que se remitirá a la oficina de contabilidad junto con el
-
-citado acuerdo.
-
-4. En el caso de que las bases reguladoras prevean que la justificación de la actividad a
-
-fomentar se realice con posterioridad a la concesión de la subvención, una vez acordado el
-
-otorgamiento de la misma, el Servicio gestor expedirá un documento AD por la parte que
-
-corresponda al ejercicio corriente y, en su caso, un documento AD de ejercicios posteriores
-
-que se remitirán a la oficina de contabilidad junto con el acuerdo de concesión.
-
-Cuando se cumplan las condiciones estipuladas en el acuerdo de concesión, o en el
-
-momento establecido en las normas de cada subvención, el Servicio gestor formulará un
-
-documento OK que se remitirá a la oficina de contabilidad, junto con el acuerdo de
-
-reconocimiento de la obligación.
-
-Regla 86.  Tramitación de subvenciones no nominativas con convocatoria previa de carácter
-
-periódico.
-
-1. Son aquellas en que existe una convocatoria previa en la que se fija un plazo para la
-
-presentación de solicitudes y un procedimiento para seleccionar a los beneficiarios y que se
-
-inician de acuerdo con lo establecido en el artículo 4.3 del Real Decreto 2225/1993, de 17 de
-
-diciembre.
-
-A estos efectos, por la autoridad correspondiente se establecerán previamente a la
-
-disposición de los créditos las oportunas bases reguladoras para su concesión de acuerdo
-
-con lo establecido en el artículo 81.6 del Texto Refundido de la Ley General Presupuestaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 86  Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado
-
-– 3476 –
-
-2. Durante la tramitación del expediente de este tipo de subvenciones, el Servicio gestor
-
-expedirá un documento RC por el importe que corresponda al ejercicio corriente y, en su
-
-## Ficha `sub_div_033` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:bc9b9098fd9b · fuente: - · ingesta: - -->
-
-Artículo 107.  Arrendamiento y cesión de bienes inmuebles.
-1. Los arrendamientos de bienes inmuebles que deba efectuar la Seguridad Social se 
-concertarán mediante concurso público, salvo en aquellos casos en que, a juicio del 
-Ministerio de Empleo y Seguridad Social, sea necesario o conveniente concertarlos de modo 
-directo.
-2. Corresponde al Director General del Instituto Nacional de Gestión Sanitaria autorizar 
-los contratos de arrendamiento de bienes inmuebles que dicho Instituto precise para el 
-cumplimiento de sus fines. Será necesaria la autorización de la persona titular del Ministerio 
-de Sanidad, Servicios Sociales e Igualdad cuando su importe supere la cuantía de renta 
-anual establecida en la correspondiente Ley de Presupuestos Generales del Estado.
-3. Por el Ministerio de Empleo y Seguridad Social se determinará el procedimiento 
-aplicable para el arrendamiento de los bienes afectos al cumplimiento de los fines de 
-colaboración en la gestión de las mutuas colaboradoras con la Seguridad Social.
-4. Los bienes inmuebles del patrimonio de la Seguridad Social, que no resulten 
-necesarios para el cumplimiento de sus fines, podrán ser cedidos gratuitamente en uso para 
-fines de utilidad pública o de interés de la Seguridad Social por el titular del Ministerio de 
-Inclusión, Seguridad Social y Migraciones, a propuesta de la Tesorería General de la 
-Seguridad Social, previa comunicación a la Dirección General de Patrimonio del Estado.
-
-Artículo 108.  Inembargabilidad.
-Los bienes y derechos que integran el patrimonio de la Seguridad Social son 
-inembargables. Ningún tribunal ni autoridad administrativa podrá dictar providencia de 
-embargo ni despachar mandamiento de ejecución contra los bienes y derechos del 
-patrimonio de la Seguridad Social, ni contra sus rentas, frutos o productos del mismo, siendo 
-de aplicación, en su caso, lo dispuesto sobre esta materia en los artículos 23, 24 y 25 de la 
-Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3545 –
-Sección 5.ª Mecanismo de Equidad Intergeneracional.
-
-Artículo 127 bis.  Mecanismo de Equidad Intergeneracional.
-1. Con el fin de preservar el equilibrio entre generaciones y fortalecer la sostenibilidad del 
-sistema de la Seguridad Social a largo plazo, se establece un Mecanismo de Equidad 
-Intergeneracional consistente en una cotización finalista aplicable en todos los regímenes y 
-en todos los supuestos en los que se cotice por la contingencia de jubilación, que no será 
-computable a efectos de prestaciones y que nutrirá el Fondo de Reserva de la Seguridad 
-Social.
-La cotización será de 1,2 puntos porcentuales. En el supuesto de trabajadores por 
-cuenta ajena un punto porcentual corresponderá a la empresa y 0,2 puntos porcentuales al 
-trabajador. En el caso de que se modifique la estructura de distribución de la cotización entre 
-empresa y trabajador por contingencias comunes esta cotización finalista se ajustará a la 
-nueva estructura.
-2. La cotización adicional finalista que nutrirá el Fondo de Reserva de la Seguridad 
-Social no podrá ser objeto de bonificación, reducción, exención o deducción alguna. De igual 
-forma no podrá ser objeto de disminución por la aplicación de coeficientes u otra fórmula que 
-disminuya la cotización ni por cualquier otras variables que puedan resultar de aplicación 
-respecto de las aportaciones empresariales o de los trabajadores, en función de las 
-condiciones de cotización aplicables a los mismos por su inclusión en cualesquiera de los 
-regímenes y sistemas especiales de la Seguridad Social, o en función de las situaciones de 
-alta o asimilada al alta que determine la obligación de ingreso de cuotas, así como del sujeto 
-responsable del ingreso de las mismas, salvo lo previsto para los trabajadores de los grupos 
-segundo y tercero del artículo 10 de la Ley 47/2015, de 21 de octubre, reguladora de la 
-protección social de las personas trabajadoras del sector marítimo-pesquero.
-Sección 6.ª Contratación en la Seguridad Social
-
-Artículo 128.  Contratación.
-El régimen de contratación de las entidades gestoras y servicios comunes de la 
-Seguridad Social se ajustará a lo dispuesto en el texto refundido de la Ley de Contratos del 
-Sector Público, aprobado por el Real Decreto Legislativo 3/2011, de 14 de noviembre, en el 
-Real Decreto 1098/2001, de 12 de octubre, por el que se aprueba el Reglamento General de 
-la Ley de Contratos de las Administraciones Públicas, y en otras normas de desarrollo y 
-complementarias, con las especialidades siguientes:
-a) La facultad de celebrar contratos corresponde a los directores de las distintas 
-entidades gestoras y servicios comunes, pero necesitarán autorización para aquellos cuya 
-cuantía sea superior al límite fijado en la respectiva Ley de Presupuestos Generales del 
-Estado.
-La autorización será adoptada, a propuesta de dichas entidades y servicios, por los 
-titulares de los departamentos ministeriales a que se hallen adscritos y, en su caso, por el 
-Consejo de Ministros, según las competencias definidas en el texto refundido de la Ley de 
-Contratos del Sector Público.
-b) Los directores de las entidades gestoras y servicios comunes no podrán delegar o 
-desconcentrar la facultad de celebrar contratos, sin la autorización previa del titular del 
-ministerio al que se hallen adscritos.
-c) Los proyectos de obras que elaboren las entidades gestoras y servicios comunes de la 
-Seguridad Social deberán ser supervisados por la oficina de supervisión de proyectos del 
-departamento ministerial del que dependan, salvo que ya tuvieran establecidas oficinas 
-propias, en cuyo caso serán estas las supervisoras de los mismos.
-d) Los informes jurídicos o técnicos que preceptivamente se exijan en la legislación del 
-Estado se podrán emitir por los órganos competentes en el ámbito de la Seguridad Social o 
-de los ministerios respectivos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3546 –
-CAPÍTULO VIII
-Procedimientos y notificaciones en materia de Seguridad Social
+En los Organismos autónomos, las cuentas justificativas podrán, a elección del Tribunal de Cuentas, quedar en poder del Organismo a disposición del Tribunal o enviarlas al mismo.
+6. Los Jefes de las Unidades previstas en los números 2 y 3 del articulo 4.° de este Real Decreto cuidarán que la justificación definitiva se realice dentro del plazo reglamentario, adoptando, en su caso, las medidas que ordena el artículo 146 de la Ley General Presupuestaria, comunicando tal situación a los ordenadores de pagos.

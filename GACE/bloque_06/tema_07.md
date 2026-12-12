@@ -1,377 +1,7 @@
-# Ingresos públicos: concepto y clasificación. Sistema tributario español. Tasas y precios públicos.
+# Los ingresos públicos: concepto y clasificación. El sistema tributario español: régimen actual. Especial referencia al régimen de tasas y precios públicos.
 
 - Oposición: **GACE** · bloque: `bloque_06` (Gestión financiera y Seguridad Social) · tema: `tema_07`
-- Publicado: sí · fichas: 69
-
-## Ficha `sub_div_001` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:55e35a951349 · fuente: - · ingesta: - -->
-
-Artículo 6.  Normas comunes a los derechos de la Hacienda Pública estatal.
-1. La Administración de los derechos de la Hacienda Pública estatal corresponde, según 
-su titularidad, al Ministerio de Hacienda y a los organismos autónomos, sin perjuicio de las 
-competencias que ésta u otras leyes atribuyen a otros departamentos o entidades del sector 
-público estatal.
-2. El manejo o custodia de fondos o valores de naturaleza pública podrá encomendarse 
-a personas o entidades privadas, que deberán prestar garantía en los casos, cuantía y forma 
-que se determine reglamentariamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2774 –
-
-Artículo 7.  Límites a que están sujetos los derechos de la Hacienda Pública estatal.
-1. No se podrán enajenar, gravar ni arrendar los derechos económicos de la Hacienda 
-Pública estatal fuera de los casos regulados por las leyes.
-2. Tampoco se concederán exenciones, condonaciones, rebajas ni moratorias en el pago 
-de los derechos a la Hacienda Pública estatal, sino en los casos y formas que determinen las 
-leyes, sin perjuicio de lo establecido en el artículo 16 de esta ley.
-3. Sin perjuicio de lo establecido en el apartado 2 del artículo 10 de esta ley, no se podrá 
-transigir judicial ni extrajudicialmente sobre los derechos de la Hacienda Pública estatal, ni 
-someter a arbitraje las contiendas que se susciten respecto de los mismos, sino mediante 
-real decreto acordado en Consejo de Ministros, previa audiencia del de Estado en pleno.
-
-Artículo 8.  Ejercicio de acciones judiciales por la Hacienda Pública estatal.
-La Hacienda Pública estatal podrá ejercitar cualesquiera acciones judiciales que sean 
-precisas para la mejor defensa de sus derechos.
-Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la 
-Hacienda Pública estatal
-
-Artículo 9.  Normas generales.
-1. Los derechos de naturaleza pública de la Hacienda Pública estatal se regularán por 
-las reglas contenidas en esta sección y en las normas especiales que les son aplicables. En 
-particular, la aplicación de los tributos se ajustará a lo dispuesto en la Ley General Tributaria 
-de acuerdo con su sistema de fuentes.
-2. Cuando los organismos autónomos concurran con la Administración General del 
-Estado, tendrá preferencia para el cobro de los créditos esta última.
-De igual preferencia gozarán los créditos por cuotas de la Seguridad Social y conceptos 
-de recaudación conjunta y, en su caso, los recargos o intereses que sobre aquéllos 
-procedan.
-Cuando concurran créditos a favor de la Administración General del Estado con créditos 
-por cuotas de la Seguridad Social y conceptos de recaudación conjunta, se imputarán a 
-prorrata de su respectivo importe.
-
-Artículo 10.  Prerrogativas correspondientes a los derechos de naturaleza pública de la 
-Hacienda Pública estatal.
-1. Sin perjuicio de las prerrogativas establecidas para cada derecho de naturaleza 
-pública por su normativa reguladora, la cobranza de tales derechos se efectuará, en su caso, 
-conforme a los procedimientos administrativos correspondientes y gozará de las 
-prerrogativas establecidas para los tributos en la Ley General Tributaria, y de las previstas en 
-el Reglamento General de Recaudación.
-2. Serán responsables solidarios del pago de los derechos de naturaleza pública 
-pendientes, hasta el importe del valor de los bienes o derechos que se hubieran podido 
-embargar o enajenar, las personas o entidades en quienes concurra alguna de las 
-circunstancias del artículo 42.2 de la Ley General Tributaria.
-En este supuesto, la declaración de responsabilidad corresponderá a la Agencia Estatal 
-de Administración Tributaria cuando se trate de créditos de naturaleza pública cuya gestión 
-recaudatoria haya asumido aquella por ley o por convenio.
-El régimen jurídico aplicable a esta responsabilidad será el contenido en la Ley General 
-Tributaria y su normativa de desarrollo.
-3. El carácter privilegiado de los créditos de la Hacienda Pública estatal otorga a ésta el 
-derecho de abstención en los procesos concursales, en cuyo curso, no obstante, podrá 
-suscribir los acuerdos o convenios previstos en la legislación concursal así como acordar, de 
-conformidad con el deudor y con las garantías que se estimen oportunas, unas condiciones 
-singulares de pago, que no pueden ser más favorables para el deudor que las recogidas en 
-el acuerdo o convenio que pongan fin al proceso judicial. Igualmente podrá acordar la 
-compensación de dichos créditos en los términos previstos en la normativa reguladora de los 
-ingresos públicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2775 –
-Para la suscripción y celebración de los acuerdos y convenios a que se refiere el párrafo 
-anterior se requerirá autorización del órgano competente de la Agencia Estatal de 
-Administración Tributaria cuando se trate de créditos cuya gestión recaudatoria le 
-corresponda, de conformidad con la ley o en virtud de convenio, con observancia, en este 
-caso de lo convenido.
-Cuando se trate de créditos correspondientes al Fondo de Garantía Salarial, la 
-suscripción y celebración de convenios en el seno de procedimientos concursales requerirá 
-la autorización del órgano competente, de acuerdo con la normativa reguladora del 
-organismo autónomo.
-En los restantes créditos de la Hacienda Pública estatal la competencia corresponde al 
-Ministro de Hacienda, pudiéndose delegar en los órganos de la Agencia Estatal de 
-Administración Tributaria.
-Reglamentariamente se establecerán los procedimientos para asegurar la adecuada 
-coordinación en los procedimientos concursales en que concurran créditos de la Hacienda 
-Pública estatal con créditos de la Seguridad Social y del resto de las entidades que integran 
-el sector público Estatal, y en aquellos procedimientos concursales en los que se concurra 
-con procedimientos judiciales o administrativos de ejecución singular correspondientes a las 
-referidas entidades.
-
-## Ficha `sub_div_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:655e3d42cc58 · fuente: - · ingesta: - -->
-
-Artículo 11.  Nacimiento, adquisición y extinción de los derechos de naturaleza pública de la 
-Hacienda Pública estatal.
-1. Los derechos de naturaleza pública de la Hacienda Pública estatal se adquieren y 
-nacen de conformidad con lo establecido en la normativa reguladora de cada derecho.
-2. Los derechos de naturaleza pública de la Hacienda Pública estatal se extinguen por 
-las causas previstas en la Ley General Tributaria y las demás previstas en las leyes.
-Sin perjuicio de lo establecido en esta ley y en la normativa reguladora de cada derecho, 
-el procedimiento, efectos y requisitos de las formas de extinción de los derechos de 
-naturaleza pública de la Hacienda Pública estatal se someterán a lo establecido en la Ley 
-General Tributaria y el Reglamento General de Recaudación.
-
-Artículo 12.  Providencia de apremio y suspensión del procedimiento de apremio.
-1. Las providencias de apremio acreditativas del descubierto de las deudas 
-correspondientes a los derechos de naturaleza pública, expedidas por los órganos 
-competentes, serán título suficiente para iniciar el procedimiento de apremio y tendrán la 
-misma fuerza ejecutiva que la sentencia judicial para proceder contra los bienes y derechos 
-de los obligados al pago.
-2. Los procedimientos administrativos de apremio podrán ser suspendidos en el caso de 
-recursos o reclamaciones interpuestos por los interesados, en la forma y con los requisitos 
-legal o reglamentariamente establecidos.
-3. Se suspenderá inmediatamente el procedimiento de apremio, sin necesidad de prestar 
-garantía, cuando el interesado demuestre que se ha producido en su perjuicio error material, 
-aritmético o de hecho en la determinación de la deuda, o bien que dicha deuda ha prescrito o 
-ha sido ingresada, condonada, compensada, aplazada o suspendida.
-4. Si contra dichos procedimientos se opusieran reclamaciones en concepto de tercería o 
-por otra acción civil por persona que ninguna responsabilidad tenga para con la Hacienda 
-Pública estatal en virtud de obligación o gestión propia o transmitida, relativa a los créditos 
-objeto del procedimiento, se procederá de la siguiente forma:
-a) Tratándose de tercería de dominio, una vez que se hayan tomado las medidas de 
-aseguramiento que procedan, se suspenderán dichos procedimientos sólo en la parte que se 
-refiere a los bienes o derechos controvertidos, sustanciándose este incidente en la vía 
-administrativa como previa a la judicial.
-Cuando la reclamación fuese denegada en la vía administrativa, proseguirá el 
-procedimiento de apremio, salvo justificación documental en el plazo reglamentariamente 
-establecido de la interposición de demanda judicial.
-La Administración pública podrá acordar la suspensión del procedimiento de apremio 
-cuando de la ejecución puedan derivarse perjuicios de imposible o difícil reparación. En NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2776 –
-ambos casos, el acuerdo de suspensión establecerá las medidas reglamentarias para el 
-aseguramiento de los respectivos créditos.
-b) Si la tercería fuera de mejor derecho, proseguirá el procedimiento hasta la realización 
-de los bienes y el producto obtenido se consignará en depósito a resultas de la tercería.
-
-Artículo 13.  Aplazamiento o fraccionamiento de las cantidades adeudadas a la Hacienda 
-Pública estatal.
-1. Podrán aplazarse o fraccionarse, devengando el correspondiente interés de demora, 
-las cantidades adeudadas a la Hacienda Pública estatal, en virtud de una relación jurídica de 
-derecho público, en los casos, por los medios y a través del procedimiento establecido 
-reglamentariamente.
-Dichas cantidades deberán garantizarse excepto en los casos siguientes:
-a) Los de baja cuantía cuando sean inferiores a las cifras que fije el Ministro de 
-Hacienda.
-b) Cuando el deudor carezca de bienes suficientes para garantizar la deuda y la 
-ejecución de su patrimonio afectara sustancialmente al mantenimiento de la capacidad 
-productiva y del nivel de empleo de la actividad económica respectiva, salvo que ello 
-produjera grave quebranto para los intereses de la Hacienda Pública estatal.
-2. El aplazamiento y fraccionamiento de las cantidades adeudadas a la Hacienda Pública 
-estatal por las comunidades autónomas y las corporaciones locales se regirá por su 
-legislación específica, la cual tendrá en cuenta la necesaria reciprocidad entre 
-administraciones.
-
-Artículo 14.  Compensación de deudas.
-1. En los casos y con los requisitos que se establezcan reglamentariamente podrán 
-extinguirse total o parcialmente por compensación las deudas de naturaleza pública a favor 
-de la Hacienda Pública estatal que se encuentren en fase de gestión recaudatoria, tanto 
-voluntaria como ejecutiva, con los créditos reconocidos por la misma a favor del deudor.
-Asimismo, podrán compensarse las deudas no comprendidas en el apartado anterior 
-cuando lo prevean las normas reguladoras de los tributos y demás recursos de derecho 
-público.
-Cuando una liquidación cuyo importe ha sido ingresado total o parcialmente sea anulada 
-y sustituida por otra, se podrá disminuir ésta en la cantidad previamente ingresada.
-2. La extinción mediante compensación de las deudas que las comunidades autónomas 
-y las corporaciones locales tengan con la Administración General del Estado se regulará por 
-su legislación específica.
-3. Las deudas que los organismos autónomos, la Seguridad Social, y cualesquiera otras 
-entidades de derecho público tengan con la Administración General del Estado, podrá 
-realizarse por vía de compensación, cuando se trate de deudas vencidas, líquidas y 
-exigibles.
-La referida compensación no podrá afectar a las cotizaciones sociales.
-Asimismo, serán compensables las deudas vencidas, líquidas y exigibles que tengan 
-entre sí las entidades estatales de derecho público.
-4. Las leyes reguladoras de los distintos ingresos de derecho público podrán prever el 
-establecimiento de sistemas de cuenta corriente a efectos de facilitar la compensación y el 
-pago de los créditos y débitos frente a la Hacienda Pública estatal.
-5. Asimismo, la ley establecerá los supuestos en los que los créditos y débitos que 
-diversos sujetos ostentaran frente a la Hacienda Pública estatal puedan, a solicitud de éstos, 
-ser tratados unitariamente a efectos de su compensación.
-
-## Ficha `sub_div_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:e80f292e5587 · fuente: - · ingesta: - -->
-
-Artículo 15.  Prescripción de los derechos de la Hacienda Pública estatal.
-1. Salvo lo establecido por las leyes reguladoras de los distintos recursos, prescribirá a 
-los cuatro años el derecho de la Hacienda Pública estatal:
-a) A reconocer o liquidar créditos a su favor, contándose dicho plazo desde el día en que 
-el derecho pudo ejercitarse.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2777 –
-b) Al cobro de los créditos reconocidos o liquidados, a contar desde la fecha de su 
-notificación o, si ésta no fuera preceptiva, desde su vencimiento.
-2. La prescripción de los derechos de la Hacienda Pública estatal se interrumpirá 
-conforme a lo establecido en la Ley General Tributaria y se aplicará de oficio.
-3. Los derechos de la Hacienda Pública estatal declarados prescritos deberán ser dados 
-de baja en las respectivas cuentas, previa tramitación del oportuno expediente.
-4. La declaración y exigencia de las responsabilidades a que, en su caso, haya lugar por 
-la prescripción de créditos de la Hacienda Pública estatal se ajustará a lo prevenido en la 
-normativa reguladora de la responsabilidad contable.
-
-Artículo 16.  Derechos económicos de baja cuantía.
-El Ministro de Hacienda podrá disponer la no liquidación o, en su caso, la anulación y 
-baja en contabilidad de todas aquellas liquidaciones de las que resulten deudas inferiores a 
-la cuantía que fije como insuficiente para la cobertura del coste que su exacción y 
-recaudación representen.
-
-Artículo 17.  Intereses de demora.
-1. Las cantidades adeudadas a la Hacienda Pública estatal devengarán interés de 
-demora desde el día siguiente al de su vencimiento. Se incluyen en este apartado las 
-cantidades recaudadas a través de entidades colaboradoras, cuentas restringidas, oficinas 
-liquidadoras y demás entidades recaudadoras por cuenta de la Hacienda Pública estatal que 
-no sean ingresadas por dichas entidades en el Tesoro en los plazos establecidos.
-2. El interés de demora resultará de la aplicación, para cada año o periodo de los que 
-integren el período de cálculo, del interés legal fijado en la Ley de Presupuestos para dichos 
-ejercicios.
-3. Lo dispuesto en este artículo se entenderá sin perjuicio de las especialidades en 
-materia tributaria.
-
-Artículo 18.  Gestión de derechos de naturaleza pública de la Seguridad Social y de las 
-entidades del sector público estatal no integrantes de la Hacienda Pública estatal.
-1. La gestión de los demás ingresos de derecho público de las entidades del sector 
-público estatal, no integrantes de la Hacienda Pública estatal, se someterá a lo establecido 
-en esta sección, sin perjuicio de las especialidades establecidas en la normativa reguladora 
-de dichas entidades y en la de los correspondientes ingresos.
-2. La gestión de las cuotas y de los demás ingresos de derecho público de la Seguridad 
-Social se regulará por lo establecido en la Ley General de la Seguridad Social, y por las 
-disposiciones especiales aplicables a cada uno de los ingresos, rigiendo en su defecto las 
-normas establecidas en esta sección. Las referencias hechas en la referida sección al 
-Ministerio de Hacienda se entenderán hechas al Ministerio de Trabajo y Asuntos Sociales.
-Sección 3.ª Derechos de naturaleza privada de la Hacienda Pública estatal
-
-Artículo 19.  Derechos de naturaleza privada de la Hacienda Pública estatal.
-1. La efectividad de los derechos de naturaleza privada de la Hacienda Pública estatal se 
-llevará a cabo con sujeción a las normas y procedimientos del derecho privado.
-2. Podrán aplazarse o fraccionarse las cantidades adeudadas a la Hacienda Pública 
-estatal, en virtud de una relación jurídica de derecho privado, en los casos y con las 
-condiciones que establezca el Ministro de Hacienda, para los correspondientes a la 
-Administración General del Estado, y, conjuntamente, el Ministro de Hacienda y el 
-correspondiente al Ministerio de adscripción del organismo autónomo, para los restantes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2778 –
-Sección 4.ª Obligaciones de la Hacienda Pública estatal
-
-Artículo 20.  Fuentes de las obligaciones.
-Las obligaciones de la Hacienda Pública estatal nacen de la ley, de los negocios jurídicos 
-y de los actos o hechos que, según derecho, las generen.
-
-Artículo 21.  Exigibilidad de las obligaciones.
-1. Las obligaciones de la Hacienda Pública estatal sólo son exigibles cuando resulten de 
-la ejecución de los presupuestos, de conformidad con lo dispuesto en esta Ley, de sentencia 
-judicial firme o de operaciones no presupuestarias legalmente autorizadas.
-2. Si dichas obligaciones tienen por causa prestaciones o servicios, el pago no podrá 
-efectuarse si el acreedor no ha cumplido o garantizado su correlativa obligación.
-3. En el ámbito de la Hacienda Pública estatal, no podrá efectuarse el desembolso 
-anticipado de las aportaciones comprometidas en virtud de convenios de colaboración y 
-encomiendas de gestión con carácter previo a la ejecución y justificación de las prestaciones 
-previstas en los mismos, sin perjuicio de lo que puedan establecer las disposiciones 
-especiales con rango de Ley que puedan resultar aplicables en cada caso.
-No obstante lo anterior, el acreedor de la Administración, en los términos que se 
-determinen en el convenio de colaboración o encomienda de gestión, podrá tener derecho a 
-percibir un anticipo por las operaciones preparatorias que resulten necesarias para realizar la 
-actuaciones financiadas hasta un límite máximo del 10 por ciento de la cantidad total a 
-percibir. En tal caso, se deberán asegurar los referidos pagos mediante la prestación de 
-garantía salvo cuando el acreedor de la Administración sea una entidad del sector público 
-estatal o la normativa reguladora del gasto de que se trate establezca lo contrario.
-
-Artículo 22.  Extinción de las obligaciones.
-1. Las obligaciones de la Hacienda Pública estatal se extinguen por las causas 
-contempladas en el Código Civil y en el resto del ordenamiento jurídico.
-2. La gestión de los créditos presupuestarios en orden a extinguir las obligaciones de la 
-Hacienda Pública estatal se realizará de conformidad con lo dispuesto en el título II de esta 
-ley y disposiciones de desarrollo.
-
-## Ficha `sub_div_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:fb6d783a4e1a · fuente: - · ingesta: - -->
-
-Artículo 111.  Emisiones de deuda y operaciones de endeudamiento de los organismos y 
-entidades integrantes del sector público institucional estatal.
-1. Los organismos autónomos no podrán concertar operaciones de endeudamiento, 
-salvo que la Ley de Presupuestos Generales del Estado, ante la especial naturaleza de las 
-condiciones y actividad a realizar por el organismo autorice la suscripción de dichas 
-operaciones, que se efectuarán en los términos y con el límite que en dicha Ley se 
-establezcan.
-A efectos del cumplimiento de dicho límite, no se deducirán las posiciones activas de 
-tesorería constituidas por el organismo.
-Las operaciones de endeudamiento concertadas por organismos autónomos se 
-regularán por lo dispuesto en el Capítulo II de este Título en lo que les resulte de aplicación, 
-salvo que la Ley de Presupuestos Generales del Estado que autorice las operaciones 
-establezca expresamente otra cosa.
-2. Del mismo modo, los demás organismos y entidades integrantes del sector público 
-institucional estatal, salvo las sociedades mercantiles estatales y las fundaciones del sector 
-público adscritas a la Administración General del Estado, cuyo endeudamiento estará 
-autorizado en sus presupuestos de explotación y capital correspondientes, sólo podrán 
-concertar operaciones de endeudamiento si así lo autoriza de forma expresa la 
-correspondiente Ley de Presupuestos Generales del Estado y dentro de los límites que dicha 
-Ley establezca, salvo que se trate de operaciones de crédito que se concierten y cancelen 
-dentro del mismo ejercicio presupuestario.
-3. Los organismos y entidades integrantes del sector público institucional estatal, con 
-excepción del Instituto de Crédito Oficial, se someterán a los principios de prudencia NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2818 –
-financiera que se fijen por la Comisión Delegada del Gobierno para Asuntos Económicos. 
-Los principios que se fijen para las entidades y organismos distintos de las sociedades 
-cotizadas mercantiles estatales cuyas acciones estén sometidas a negociación en un 
-mercado secundario oficial de valores se referirán, al menos, a los límites máximos del coste 
-financiero al que podrán suscribirse las citadas operaciones de crédito, así como a las 
-limitaciones al uso de derivados financieros.
-4. Las competencias señaladas en el artículo 98 de esta Ley se entenderán referidas, en 
-su caso, al presidente o director del organismo o entidad integrante del sector público 
-institucional estatal correspondiente.
-En el caso de operaciones a realizar por fundaciones, dichas competencias se 
-entenderán referidas al patronato de la correspondiente fundación.
-En el caso de sociedades mercantiles, las competencias serán ejercidas por la Junta 
-General de Accionistas.
-
-Artículo 112.  Gestión de la tesorería de los organismos autónomos.
-1. Corresponde al presidente o director del organismo autónomo ordenar los pagos en 
-ejecución del Presupuesto de Gastos del organismo, con sujeción a los criterios de 
-ordenación establecidos en el artículo 107 de esta ley.
-2. Los organismos autónomos canalizarán sus ingresos y pagos en los términos 
-establecidos en los artículos 108, 109 y 110 de esta ley.
-CAPÍTULO V
-De los avales del Estado
-
-Artículo 113.  Objeto de los avales.
-1. La Administración General del Estado podrá, de conformidad con lo dispuesto en este 
-capítulo, afianzar las obligaciones derivadas de operaciones de crédito concertadas en el 
-interior o en el exterior por personas naturales o jurídicas, públicas o privadas, mediante el 
-otorgamiento del correspondiente aval.
-2. En todo caso, los avales que se otorguen habrán de ser compatibles con el mercado 
-común, en los términos establecidos por los artículos 87 y 88 del Tratado Constitutivo de la 
-Comunidad Europea.
-
-Artículo 114.  Competencias en el otorgamiento de avales.
-1. El otorgamiento de avales por la Administración General del Estado deberá ser 
-autorizado por medio de la correspondiente ley que deberá contener, al menos, las 
-determinaciones contempladas en el apartado 2 del artículo siguiente. En lo no regulado 
-expresamente por la ley que los autorice, será aplicable a los citados avales lo dispuesto en 
-este capítulo y sus normas de desarrollo.
-2. No obstante lo dispuesto en el apartado anterior, el Consejo de Ministros, previa 
-declaración del interés público que lo motiva, podrá autorizar avales en garantía de 
-operaciones concertadas por:
-a) Entidades públicas de carácter territorial o institucional, sociedades mercantiles 
-estatales y organismos internacionales de los que España sea miembro.
-b) Personas naturales o jurídicas para financiar bienes e inversiones en general que 
-deban revertir a la Administración General del Estado y hayan de quedar afectos a 
-concesión administrativa, o deban adquirirse o realizarse en el marco de un contrato de 
-concesión de obra pública o de colaboración entre el sector público y el sector privado, o por 
-una sociedad de economía mixta creada para ejecutar uno de estos contratos.
-
-Artículo 115.  Avales otorgados por el Consejo de Ministros.
-1. El importe total de los avales contemplados en el apartado 2 del artículo precedente 
-de esta Ley no podrá exceder del límite que en cada ejercicio señale la Ley de Presupuestos 
-Generales del Estado. Dentro de este límite se especificará el importe que, como máximo, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2819 –
-podrá destinarse a avalar las operaciones concertadas por las sociedades de economía 
-mixta y por los adjudicatarios de contratos de concesión de obra pública o de colaboración 
-entre el sector público y el sector privado a que se refiere la letra b) del apartado 2 del 
-artículo anterior.
-El límite anual de avales se entenderá referido al principal de las operaciones avaladas. 
-El aval concedido no podrá garantizar más que el pago del principal y de los intereses, salvo 
-que la Ley de Presupuestos o de concesión dispongan expresamente otra cosa.
-2. La autorización del Consejo de Ministros citada en el apartado 1 anterior podrá 
-referirse específicamente a cada operación o comprender varias de ellas, con determinación, 
-en todo caso, de la identidad de los avalados, del plazo dentro del cual deberán ser 
-otorgados los avales, y de su importe máximo individual o global.
+- Publicado: sí · fichas: 46
 
 ## Ficha `sub_div_005` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
 <!-- hash:a1988d9eb9af · fuente: - · ingesta: - -->
@@ -4431,3219 +4061,479 @@ de inclusión en el Régimen General de la Seguridad Social de las personas que 
 en programas de formación. Se atenderán por capítulo 4 o 7 en función de la naturaleza 
 económica de la beca.
 
-## Ficha `sub_div_038` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:af30e867be7e · fuente: - · ingesta: - -->
-
-Artículo 33.  Régimen financiero.
-1. Salvo las excepciones que puedan establecerse en las normas reguladoras de este 
-Régimen especial de la Seguridad Social, el sistema financiero del mismo será de reparto y 
-su cuota revisable periódicamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3391 –
-2. En los casos en que la naturaleza de las prestaciones lo requiera, se constituirán 
-fondos de garantía para cubrir posibles déficit de cotización o en casos anormales de 
-siniestralidad.
-
-Artículo 34.  Recursos económicos.
-Para el cumplimiento de sus fines, los recursos económicos de la Mutualidad General de 
-Funcionarios Civiles del Estado estarán constituidos por:
-a) Las aportaciones económicas del Estado a que se refiere el artículo siguiente.
-b) Las cuotas de los mutualistas.
-c) Las subvenciones estatales y aquellos otros recursos públicos de naturaleza diversa 
-que le correspondan con arreglo a la normativa vigente.
-d) Los bienes, derechos y acciones de las Mutualidades y Montepíos integrados en el 
-Fondo especial de la Mutualidad General de Funcionarios Civiles del Estado.
-e) Los frutos, rentas, intereses y cualesquiera otros productos de sus bienes 
-patrimoniales.
-f) Cualesquiera otros recursos privados que se obtengan para el cumplimiento de sus 
-fines.
-
-Artículo 35.  Aportaciones y subvenciones estatales.
-1. El Estado consignará de modo permanente en sus presupuestos las aportaciones que 
-anualmente concederá a la Mutualidad General de Funcionarios Civiles del Estado para la 
-financiación de las prestaciones a que se refiere el artículo 12, salvo la indicada en el párrafo 
-h) de dicho artículo.
-2. La cuantía de las aportaciones estatales se fijará anualmente en la Ley de 
-Presupuestos Generales del Estado, mediante el establecimiento de un porcentaje aplicable 
-sobre los haberes reguladores a que se refiere el apartado 2 del artículo 10.
-3. Se consignarán, igualmente, en los Presupuestos Generales del Estado, las 
-subvenciones precisas para financiar las prestaciones por hijo a cargo minusválido, así como 
-el déficit que, en su caso, se produzca en el Fondo especial regulado en la disposición 
-adicional sexta de esta Ley.
-Las aportaciones estatales serán, en todo caso, independientes de estas subvenciones, 
-así como de cualquier otra de las incluidas en el párrafo c) del artículo anterior.
-Sección 2.ª Régimen patrimonial
-
-Artículo 36.  Régimen patrimonial.
-1. El régimen patrimonial de la Mutualidad General de Funcionarios Civiles del Estado 
-será el establecido en el artícu lo 48 de la Ley 6/1997, de 14 de abril, de Organización y 
-Funcionamiento de la Administración General del Estado, pudiendo disponer de los bienes 
-patrimoniales propios que resulten innecesarios para el cumplimiento de sus fines, sin 
-perjuicio de lo dispuesto en dicho artículo para estos supuestos.
-2. En lo no regulado por el referido artículo, la administración y gestión de dicho 
-patrimonio se regirá por las disposiciones específicas contenidas en la presente Ley, en sus 
-normas de aplicación y desarrollo y, en lo no previsto en las mismas, por lo establecido en la 
-legislación reguladora del Patrimonio del Estado. Se entenderán referidas al Ministerio de 
-Administraciones Públicas y a la Dirección General de la Mutualidad General de 
-Funcionarios Civiles del Estado las competencias que en dicha legislación se atribuyen al 
-Ministerio de Hacienda y Dirección General del Patrimonio del Estado, sin perjuicio de su 
-posible delegación o desconcentración en otros órganos superiores o directivos y de las 
-competencias que correspondan al Consejo General de la Mutualidad General de 
-Funcionarios Civiles del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-– 3392 –
-CAPÍTULO VII
-Recursos y régimen jurisdiccional
-
-## Ficha `sub_div_039` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:acdcb0721883 · fuente: - · ingesta: - -->
-
-Artículo 18.  Obligatoriedad.
-1. La cotización a la Seguridad Social es obligatoria en todos los regímenes del sistema.
-La cotización por la contingencia de desempleo así como al Fondo de Garantía Salarial, 
-por formación profesional y por cuantos otros conceptos se recauden conjuntamente con las 
-cuotas de la Seguridad Social será obligatoria en los regímenes y supuestos y con el alcance 
-establecidos en esta ley y en su normativa de desarrollo, así como en otras normas 
-reguladoras de tales conceptos.
-2. La obligación de cotizar nacerá desde el momento de iniciación de la actividad 
-correspondiente, determinándose en las normas reguladoras de cada régimen las personas 
-que han de cumplirla.
-3. Son responsables del cumplimiento de la obligación de cotizar y del pago de los 
-demás recursos de la Seguridad Social las personas físicas o jurídicas o entidades sin 
-personalidad a las que las normas reguladoras de cada régimen y recurso impongan 
-directamente la obligación de su ingreso y, además, los que resulten responsables solidarios, 
-subsidiarios o sucesores mortis causa de aquellos, por concurrir hechos, omisiones, 
-negocios o actos jurídicos que determinen esas responsabilidades, en aplicación de 
-cualquier norma con rango de ley que se refiera o no excluya expresamente las obligaciones 
-de Seguridad Social, o de pactos o convenios no contrarios a las leyes. Dicha 
-responsabilidad solidaria, subsidiaria o mortis causa se declarará y exigirá mediante el 
-procedimiento recaudatorio establecido en esta ley y en su normativa de desarrollo.
-4. En caso de que la responsabilidad por la obligación de cotizar corresponda al 
-empresario, podrá dirigirse el procedimiento recaudatorio que se establece en esta ley y en 
-su normativa de desarrollo contra quien efectivamente reciba la prestación de servicios de 
-los trabajadores que emplee, aunque formalmente no figure como empresario en los 
-contratos de trabajo, en los registros públicos o en los archivos de las entidades gestoras y 
-servicios comunes.
-
-Artículo 19.  Bases y tipos de cotización.
-1. Las bases y tipos de cotización a la Seguridad Social y por los conceptos que se 
-recauden conjuntamente con las cuotas de la Seguridad Social serán los que establezca 
-cada año la correspondiente Ley de Presupuestos Generales del Estado.
-2. Las bases de cotización a la Seguridad Social, en cada uno de sus regímenes, 
-tendrán como tope máximo las cuantías fijadas para cada año por la correspondiente Ley de 
-Presupuestos Generales del Estado y como tope mínimo las cuantías del salario mínimo 
-interprofesional vigente en cada momento, incrementadas en un sexto, salvo disposición 
-expresa en contrario.
-3. El tope máximo establecido para las bases de cotización de la Seguridad Social de 
-cada uno de sus regímenes se actualizará anualmente en la Ley de Presupuestos Generales 
-del Estado en un porcentaje igual al que se establezca para la revalorización de las 
-pensiones contributivas de acuerdo con el artículo 58.2.
-4. Sin perjuicio de lo indicado en el apartado 1, la cotización correspondiente a las 
-contingencias de accidentes de trabajo y enfermedades profesionales se realizará mediante 
-la aplicación de los tipos de cotización establecidos para cada actividad económica, 
-ocupación o situación en la tarifa de primas establecidas legalmente. Las primas 
-correspondientes tendrán a todos los efectos la condición de cuotas de la Seguridad Social.
-La base de cotización para la contingencia de desempleo, en todos los regímenes de la 
-Seguridad Social que tengan cubierta la misma, será la correspondiente a las contingencias 
-de accidentes de trabajo y enfermedades profesionales.
-De igual modo, la base de cotización para determinar las aportaciones al Fondo de 
-Garantía Salarial y para formación profesional, en todos los regímenes de la Seguridad NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3492 –
-Social en los que exista la obligación de efectuarlas, será la correspondiente a las 
-contingencias de accidentes de trabajo y enfermedades profesionales.
-
-Artículo 19 bis.  Cotización adicional de solidaridad.
-El importe de las retribuciones a las que se refiere el artículo 147, que supere el importe 
-de la base máxima de cotización establecida para las personas trabajadoras por cuenta 
-ajena del sistema de la Seguridad Social a los que resulte de aplicación dicho artículo, 
-quedará sujeto, en toda liquidación de cuotas, a una cotización adicional de solidaridad de 
-acuerdo con los siguientes tramos:
-La cuota de solidaridad será el resultado de aplicar un tipo del 5,5 por ciento a la parte 
-de retribución comprendida entre la base máxima de cotización y la cantidad superior a la 
-referida base máxima en un 10 por ciento; el tipo del 6 por ciento a la parte de retribución 
-comprendida entre el 10 por ciento superior a la base máxima de cotización y el 50 por 
-ciento; y el tipo del 7 por ciento a la parte de retribución que supere el anterior porcentaje.
-La distribución del tipo de cotización por solidaridad entre empresario y trabajador 
-mantendrá la misma proporción que la distribución del tipo de cotización por contingencias 
-comunes.
-
-## Ficha `sub_div_040` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:7a5da9d75e5c · fuente: - · ingesta: - -->
-
-Artículo 20.  Adquisición, mantenimiento, pérdida y reintegro de beneficios en la cotización.
-1. Únicamente podrán obtener reducciones, bonificaciones o cualquier otro beneficio en 
-las bases, tipos y cuotas de la Seguridad Social y por conceptos de recaudación conjunta, 
-las empresas y demás sujetos responsables que se encuentren al corriente en el 
-cumplimiento de sus obligaciones con la Seguridad Social en relación al ingreso por cuotas y 
-conceptos de recaudación conjunta, así como respecto de cualquier otro recurso de la 
-Seguridad Social que sea objeto de la gestión recaudatoria de la Seguridad Social, en la 
-fecha de su concesión.
-2. La adquisición y mantenimiento de los beneficios en la cotización a que se refiere el 
-apartado anterior requerirán, en todo caso, que las empresas y demás sujetos responsables 
-del cumplimiento de la obligación de cotizar que hubieren solicitado u obtenido tales 
-beneficios suministren por medios electrónicos los datos relativos a la inscripción de 
-empresas, afiliación, altas y bajas de trabajadores, variaciones de datos de unas y otros, así 
-como los referidos a cotización y recaudación en el ámbito de la Seguridad Social, en los 
-términos y condiciones que se establezcan por el Ministerio de Empleo y Seguridad Social.
-No obstante lo anterior, la Tesorería General de la Seguridad Social podrá autorizar, 
-excepcionalmente y con carácter transitorio, la presentación de dicha documentación en 
-soporte distinto al electrónico previa solicitud del interesado y en atención al número de 
-trabajadores, su dispersión o la naturaleza pública del sujeto responsable.
-3. La falta de ingreso en plazo reglamentario de las cuotas de la Seguridad Social y por 
-conceptos de recaudación conjunta devengadas con posterioridad a la obtención de los 
-beneficios en la cotización dará lugar únicamente a su pérdida automática respecto de las 
-cuotas correspondientes a períodos no ingresados en dicho plazo, salvo que sea debida a 
-error de la Administración de la Seguridad Social.
-4. Cuando, por causa no imputable a la Administración, los beneficios en la cotización no 
-se hubieran deducido en los términos reglamentariamente establecidos, podrá solicitarse el 
-reintegro de su importe dentro del plazo de tres meses, a contar desde la fecha de 
-presentación de la liquidación en que el respectivo beneficio debió descontarse. De no 
-efectuarse la solicitud en dicho plazo se extinguirá este derecho.
-De proceder el reintegro en este supuesto, si el mismo no se efectuase dentro de los tres 
-meses siguientes a la fecha de presentación de la respectiva solicitud, el importe a reintegrar 
-se incrementará con el interés de demora previsto en el artículo 31.3, que se aplicará al del 
-beneficio correspondiente por el tiempo transcurrido desde la fecha en que se presente la 
-solicitud hasta la de la propuesta de pago.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3493 –
-Sección 3.ª Liquidación y recaudación de las cuotas y demás recursos del 
-sistema
-Subsección 1.ª Disposiciones generales
-
-Artículo 21.  Competencia.
-1. La Tesorería General de la Seguridad Social, como caja única del sistema de la 
-Seguridad Social, llevará a efecto la gestión liquidatoria y recaudatoria de los recursos de 
-esta, así como de los conceptos de recaudación conjunta con las cuotas de la Seguridad 
-Social, tanto en período voluntario como en vía ejecutiva, bajo la dirección y tutela del 
-Estado.
-2. El ejercicio de la función liquidatoria se efectuará sin perjuicio de las competencias 
-que tengan atribuidas sobre la materia la Inspección de Trabajo y Seguridad Social y, 
-respecto a determinados recursos distintos a cuotas, otros organismos u órganos 
-administrativos.
-3. Para realizar la función recaudatoria, la Tesorería General de la Seguridad Social 
-podrá concertar los servicios que considere convenientes con las distintas administraciones 
-públicas o con entidades particulares habilitadas al efecto.
-Las habilitaciones que se otorguen a las entidades particulares a que se refiere el párrafo 
-anterior tendrán, en todo caso, carácter temporal. Los conciertos con tales entidades habrán 
-de ser autorizados por el Consejo de Ministros.
-
-## Ficha `sub_div_041` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:64564c36f498 · fuente: - · ingesta: - -->
-
-Artículo 30.  Recargos por ingreso fuera de plazo.
-1. Transcurrido el plazo reglamentario establecido para el pago de las cuotas a la 
-Seguridad Social sin ingreso de las mismas y sin perjuicio de las especialidades previstas 
-para los aplazamientos, se devengarán los siguientes recargos:
-a) Cuando los sujetos responsables del pago hubieran cumplido dentro de plazo las 
-obligaciones establecidas en los apartados 1 y 2 del artículo 29:
-1.º Recargo del 10 por ciento de la deuda, si se abonasen las cuotas debidas dentro del 
-primer mes natural siguiente al del vencimiento del plazo para su ingreso.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3498 –
-2.º Recargo del 20 por ciento de la deuda, si se abonasen las cuotas debidas a partir del 
-segundo mes natural siguiente al del vencimiento del plazo para su ingreso.
-b) Cuando los sujetos responsables del pago no hubieran cumplido dentro de plazo las 
-obligaciones establecidas en los apartados 1 y 2 del artículo 29:
-1.º Recargo del 20 por ciento de la deuda, si se abonasen las cuotas debidas antes de la 
-terminación del plazo de ingreso establecido en la reclamación de deuda o acta de 
-liquidación.
-2.º Recargo del 35 por ciento de la deuda, si se abonasen las cuotas debidas a partir de 
-la terminación de dicho plazo de ingreso.
-2. Las deudas con la Seguridad Social que tengan carácter de ingresos de derecho 
-público y cuyo objeto esté constituido por recursos distintos a cuotas, cuando no se abonen 
-dentro del plazo reglamentario que tengan establecido se incrementarán con el recargo 
-del 20 por ciento.
-
-Artículo 31.  Interés de demora.
-1. Los intereses de demora por las deudas con la Seguridad Social serán exigibles, en 
-todo caso, si no se hubiese abonado la deuda una vez transcurridos quince días desde la 
-notificación de la providencia de apremio o desde la comunicación del inicio del 
-procedimiento de deducción.
-Asimismo serán exigibles dichos intereses cuando no se hubiese abonado el importe de 
-la deuda en el plazo fijado en las resoluciones desestimatorias de los recursos presentados 
-contra las reclamaciones de deuda o actas de liquidación, si la ejecución de dichas 
-resoluciones fuese suspendida en los trámites del recurso contencioso-administrativo que 
-contra ellas se hubiese interpuesto.
-2. Los intereses de demora exigibles serán los que haya devengado el principal de la 
-deuda desde el vencimiento del plazo reglamentario de ingreso y los que haya devengado, 
-además, el recargo aplicable en el momento del pago, desde la fecha en que, según el 
-apartado anterior, sean exigibles.
-3. El tipo de interés de demora será el interés legal del dinero vigente en cada momento 
-del período de devengo, incrementado en un 25 por ciento, salvo que la Ley de 
-Presupuestos Generales del Estado establezca uno diferente.
-
-Artículo 32.  Imputación de pagos.
-Sin perjuicio de las especialidades previstas en esta ley para los aplazamientos y en el 
-ordenamiento jurídico para el deudor incurso en procedimiento concursal, el cobro parcial de 
-la deuda apremiada se imputará, en primer lugar, al pago de la que hubiera sido objeto del 
-embargo o garantía cuya ejecución haya producido dicho cobro y, luego, al resto de la 
-deuda. Tanto en un caso como en otro, el cobro se aplicará primero a las costas y luego a 
-los títulos más antiguos, distribuyéndose proporcionalmente el importe entre principal, 
-recargo e intereses.
-
-## Ficha `sub_div_042` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:a46770d6bc36 · fuente: - · ingesta: - -->
-
-Artículo 24.  Prescripción.
-1. Prescribirán a los cuatro años los siguientes derechos y acciones:
-a) El derecho de la Administración de la Seguridad Social para determinar las deudas 
-por cuotas y por conceptos de recaudación conjunta mediante las oportunas liquidaciones.
-b) La acción para exigir el pago de las deudas por cuotas de la Seguridad Social y 
-conceptos de recaudación conjunta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3495 –
-c) La acción para imponer sanciones por incumplimiento de las normas de Seguridad 
-Social.
-2. Respecto de las obligaciones con la Seguridad Social cuyo objeto sean recursos 
-distintos a cuotas, el plazo de prescripción será el establecido en las normas que resulten 
-aplicables en razón de la naturaleza jurídica de aquellas.
-3. La prescripción quedará interrumpida por las causas ordinarias y, en todo caso, por 
-cualquier actuación administrativa realizada con conocimiento formal del responsable del 
-pago conducente a la liquidación o recaudación de la deuda y, especialmente, por su 
-reclamación administrativa mediante reclamación de deuda o acta de liquidación. La 
-prescripción quedará interrumpida, asimismo, por el inicio de las actuaciones a que se refiere 
-el artículo 20.6 de la Ley 23/2015, de 21 de julio, Ordenadora del Sistema de Inspección de 
-Trabajo y Seguridad Social.
-
-Artículo 25.  Prelación de créditos.
-Los créditos por cuotas de la Seguridad Social y conceptos de recaudación conjunta y, 
-en su caso, los recargos o intereses que sobre aquellos procedan gozarán, en su totalidad, 
-de igual orden de preferencia que los créditos a que se refiere el artículo 1924.1.º del Código 
-Civil. Los demás créditos de la Seguridad Social gozarán del orden de preferencia 
-establecido en el apartado 2.° E) del referido precepto.
-En caso de concurso, los créditos por cuotas de la Seguridad Social y conceptos de 
-recaudación conjunta y, en su caso, los recargos e intereses que sobre aquellos procedan, 
-así como los demás créditos de la Seguridad Social, quedarán sometidos a lo establecido en 
-la legislación concursal.
-Sin perjuicio del orden de prelación para el cobro de los créditos establecido por la ley, 
-cuando el procedimiento de apremio administrativo concurra con otros procedimientos de 
-ejecución singular, de naturaleza administrativa o judicial, será preferente aquel en el que 
-primero se hubiera efectuado el embargo.
-
-Artículo 26.  Devolución de ingresos indebidos, reembolso de los costes de las garantías y 
-pago de cantidades declaradas por sentencia.
-1. Las personas obligadas a cotizar o al pago de otras deudas con la Seguridad Social 
-objeto de gestión recaudatoria por la Administración de la Seguridad Social tendrán derecho, 
-en los términos y supuestos que reglamentariamente se establezcan, a la devolución total o 
-parcial del importe de los ingresos que por error se hubiesen realizado.
-El importe a devolver a consecuencia de un ingreso indebido estará constituido por:
-a) El importe del ingreso indebidamente efectuado y reconocido como tal.
-b) Los recargos, intereses, en su caso, y costas que se hubieran satisfecho cuando el 
-ingreso indebido se hubiera realizado por vía de apremio.
-c) El interés de demora previsto en el artículo 31.3, aplicado a las cantidades 
-indebidamente ingresadas por el tiempo transcurrido desde la fecha de su ingreso en la 
-Tesorería General de la Seguridad Social hasta la propuesta de pago.
-En todo caso, el tipo de interés de demora aplicable será el vigente a lo largo del período 
-en que dicho interés se devengue.
-2. No procederá la devolución de cuotas u otros recursos ingresados maliciosamente, sin 
-perjuicio de la responsabilidad de todo orden a que hubiera lugar.
-3. El derecho a la devolución de ingresos indebidos prescribirá a los cuatro años, a 
-contar desde el día siguiente al de su ingreso.
-4. La Administración de la Seguridad Social reembolsará, previa acreditación de su 
-importe, el coste de las garantías aportadas para suspender la ejecución de una deuda con 
-la Seguridad Social, en cuanto esta sea declarada improcedente por sentencia o resolución 
-administrativa y dicha declaración adquiera firmeza.
-Cuando la deuda sea declarada parcialmente improcedente, el reembolso alcanzará a la 
-parte correspondiente del coste de las referidas garantías.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3496 –
-Asimismo, en los supuestos de estimación parcial del recurso o la reclamación 
-interpuestos, tendrá derecho el obligado a la reducción proporcional de la garantía aportada 
-en los términos que se establezcan reglamentariamente.
-5. Los ingresos que, en virtud de resolución judicial firme, resulten o se declaren objeto 
-de devolución a los interesados, tendrán la consideración de ingresos indebidos y serán 
-objeto de devolución en los términos fijados en dicha resolución, con aplicación de lo 
-dispuesto, en su caso, en el artículo 24 de la Ley 47/2003, de 26 de noviembre, General 
-Presupuestaria.
-
-Artículo 27.  Transacciones sobre los derechos de la Seguridad Social.
-1. No se podrá transigir judicial ni extrajudicialmente sobre los derechos de la Seguridad 
-Social ni someter a arbitraje las contiendas que se susciten respecto de los mismos, sino 
-mediante real decreto acordado en Consejo de Ministros, previa audiencia del Consejo de 
-Estado.
-2. El carácter privilegiado de los créditos de la Seguridad Social otorga a la Tesorería 
-General de la Seguridad Social el derecho de abstención en los procesos concursales. No 
-obstante, la Tesorería General de la Seguridad Social podrá suscribir en el curso de estos 
-procesos los acuerdos o convenios previstos en la legislación concursal, así como acordar, 
-de conformidad con el deudor y con las garantías que se estimen oportunas, unas 
-condiciones singulares de pago, que no pueden ser más favorables para el deudor que las 
-recogidas en el convenio o acuerdo que ponga fin al proceso judicial.
-Subsección 2.ª Liquidación y recaudación en periodo voluntario
-
-## Ficha `sub_div_043` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:ffd1bda5faaf · fuente: - · ingesta: - -->
-
-Artículo 22.  Liquidación e ingreso de las cuotas y demás recursos.
-1. Las cuotas de la Seguridad Social, desempleo y por conceptos de recaudación 
-conjunta se liquidarán, en los términos previstos en esta ley y en sus normas de aplicación y 
-desarrollo, mediante alguno de los siguientes sistemas:
-a) Sistema de autoliquidación por el sujeto responsable del ingreso de las cuotas de la 
-Seguridad Social y por conceptos de recaudación conjunta.
-b) Sistema de liquidación directa por la Tesorería General de la Seguridad Social, por 
-cada trabajador, en función de los datos de que disponga sobre los sujetos obligados a 
-cotizar y de aquellos otros que los sujetos responsables del cumplimiento de la obligación de 
-cotizar deban aportar, en los términos previstos en el artículo 29.2.
-Mediante este sistema, la Tesorería General de la Seguridad Social determinará la 
-cotización correspondiente a cada trabajador, a solicitud del sujeto responsable de su 
-ingreso y cuando los datos que este deba facilitar permitan realizar el cálculo de la 
-liquidación.
-No se procederá a la liquidación de cuotas por este sistema respecto de aquellos 
-trabajadores que no figuren en alta en el régimen de la Seguridad Social que corresponda 
-durante el período a liquidar, aunque el sujeto responsable del ingreso hubiera facilitado sus 
-datos a tal efecto.
-c) Sistema de liquidación simplificada, que se aplicará para la determinación de las 
-cuotas de los trabajadores por cuenta propia incluidos en el Régimen Especial de la 
-Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos y en el Régimen 
-Especial de la Seguridad Social de los Trabajadores del Mar, de las cuotas de los Sistemas 
-Especiales del Régimen General para Empleados de Hogar y para Trabajadores por Cuenta 
-Ajena Agrarios durante la situación de inactividad, así como de las cuotas fijas del Seguro 
-Escolar, de convenios especiales y de cualquier otra cuota cuya liquidación pueda 
-establecerse a través de este sistema.
-2. Los recursos del sistema de la Seguridad Social distintos a cuotas se liquidarán en la 
-forma y con los requisitos que en esta ley o en sus normas de aplicación y desarrollo se 
-determinen respecto a cada uno de ellos.
-3. El ingreso de las cuotas y demás recursos se realizará en el plazo y forma que se 
-establezcan en esta ley, en sus normas de aplicación y desarrollo o en las disposiciones 
-específicas aplicables a los distintos regímenes y a los sistemas especiales, bien 
-directamente en la Tesorería General de la Seguridad Social o bien a través de las entidades NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3494 –
-concertadas conforme al artículo 21, así como, en su caso, en otras condiciones legalmente 
-previstas.
-También se podrán ingresar las cuotas y demás recursos en las entidades autorizadas al 
-efecto por el Ministerio de Empleo y Seguridad Social, quien dictará las normas para el 
-ejercicio de esta función y podrá revocar la autorización concedida, en caso de 
-incumplimiento, previo expediente incoado al efecto.
-El ingreso de las cuotas y demás recursos en las entidades concertadas o autorizadas 
-surtirá, desde el momento en que se lleve a cabo, los mismos efectos que si se hubiera 
-realizado en la propia Tesorería General de la Seguridad Social.
-
-Artículo 23.  Aplazamiento de pago.
-1. La Tesorería General de la Seguridad Social, a solicitud del deudor y en los términos y 
-con las condiciones que reglamentariamente se establezcan, podrá conceder aplazamiento 
-del pago de las deudas con la Seguridad Social, que suspenderá el procedimiento 
-recaudatorio que se establece en esta ley.
-2. El aplazamiento no podrá comprender las cuotas correspondientes a la aportación de 
-los trabajadores y a las contingencias de accidente de trabajo y enfermedad profesional. La 
-eficacia de la resolución administrativa de concesión quedará supeditada al ingreso de las 
-que pudieran adeudarse en el plazo máximo de un mes desde su notificación.
-3. El aplazamiento comprenderá el principal de la deuda y, en su caso, los recargos, 
-intereses y costas del procedimiento que fueran exigibles en la fecha de solicitud, sin que a 
-partir de la concesión puedan considerarse exigibles otros, a salvo de lo que se dispone para 
-el caso de incumplimiento.
-4. El cumplimiento del aplazamiento deberá asegurarse mediante garantías suficientes 
-para cubrir el principal de la deuda y los recargos, intereses y costas, considerándose 
-incumplido si no se constituyesen los derechos personales o reales de garantía que 
-establezca la resolución de concesión, en el plazo que esta determine.
-No será exigible dicha obligación en los supuestos en que, en razón a la cuantía de la 
-deuda aplazada o a la condición del beneficiario, se establezca reglamentariamente. 
-Excepcionalmente, podrá eximirse total o parcialmente del requisito establecido en el párrafo 
-anterior cuando concurran causas de carácter extraordinario que así lo aconsejen.
-5. El principal de la deuda, los recargos sobre ella y las costas del procedimiento que 
-fueran objeto de aplazamiento devengarán interés, que será exigible desde su concesión 
-hasta la fecha de pago, conforme al interés de demora que se encuentre vigente en cada 
-momento durante la duración del aplazamiento. Dicho interés se incrementará en dos puntos 
-si el deudor fuera eximido de la obligación de constituir garantías por causas de carácter 
-extraordinario.
-6. En caso de incumplimiento de cualquiera de las condiciones o pagos del 
-aplazamiento, se proseguirá, sin más trámite, el procedimiento de apremio que se hubiera 
-iniciado antes de la concesión. Se dictará asimismo sin más trámite providencia de apremio 
-por aquella deuda que no hubiera sido ya apremiada, a la que se aplicará el recargo del 20 
-por ciento del principal, de haberse cumplido dentro de plazo las obligaciones establecidas 
-en los apartados 1 y 2 del artículo 29, o del 35 por ciento en caso contrario.
-En todo caso, los intereses de demora que se exijan serán los devengados desde el 
-vencimiento de los respectivos plazos reglamentarios de ingreso.
-7. Se considerará incumplido el aplazamiento en el momento en que el beneficiario deje 
-de mantenerse al corriente en el pago de sus obligaciones con la Seguridad Social, con 
-posterioridad a su concesión.
-
-## Ficha `sub_div_044` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:65f765441e2a · fuente: - · ingesta: - -->
-
-Artículo 28.  Efectos de la falta de pago en plazo reglamentario.
-La falta de pago de la deuda dentro del plazo reglamentario de ingreso establecido 
-determinará la aplicación del recargo y el devengo de los intereses de demora en los 
-términos establecidos en esta ley.
-El recargo y los intereses de demora, cuando sean exigibles, se ingresarán 
-conjuntamente con las deudas sobre las que recaigan.
-Cuando el ingreso fuera del plazo reglamentario sea imputable a error de la 
-Administración, sin que la misma actúe en calidad de empresario, no se aplicará recargo ni 
-se devengarán intereses.
-
-Artículo 29.  Cumplimiento de obligaciones en materia de liquidación de cuotas y 
-compensación.
-1. En el sistema de autoliquidación de cuotas a que se refiere la letra a) del artículo 22.1, 
-los sujetos responsables del cumplimiento de la obligación de cotizar deberán transmitir por 
-medios electrónicos a la Tesorería General de la Seguridad Social las liquidaciones de 
-cuotas de la Seguridad Social y por conceptos de recaudación conjunta, salvo en aquellos 
-supuestos en que dicha liquidación proceda mediante la presentación de los 
-correspondientes documentos de cotización.
-La transmisión o presentación a que se refiere el párrafo anterior podrá efectuarse hasta 
-el último día natural del respectivo plazo reglamentario de ingreso.
-2. En el sistema de liquidación directa de cuotas a que se refiere la letra b) del artículo 
-22.1, los sujetos responsables del cumplimiento de la obligación de cotizar deberán solicitar 
-a la Tesorería General de la Seguridad Social el cálculo de la liquidación correspondiente a 
-cada trabajador y transmitir por medios electrónicos los datos que permitan realizar dicho 
-cálculo, hasta el penúltimo día natural del respectivo plazo reglamentario de ingreso.
-El referido cálculo se efectuará en función de los datos de que disponga la Tesorería 
-General de la Seguridad Social sobre los sujetos obligados a cotizar, constituidos tanto por 
-los que ya hayan sido facilitados por los sujetos responsables en cumplimiento de las 
-obligaciones establecidas en materia de inscripción de empresas y afiliación, altas, bajas y 
-variaciones de datos de trabajadores, y por aquellos otros que obren en su poder y afecten a 
-la cotización, como por los que deban aportar, en su caso, los citados sujetos responsables 
-en cada período de liquidación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3497 –
-Asimismo, la Tesorería General de la Seguridad Social aplicará las deducciones que 
-correspondan a los trabajadores por los que se practique la liquidación dentro de plazo 
-reglamentario así como, en su caso, la compensación del importe de las prestaciones 
-abonadas a aquellos en régimen de pago delegado con el de las cuotas debidas 
-correspondientes al mismo período de liquidación, en función de los datos recibidos de las 
-entidades gestoras y colaboradoras de la Seguridad Social, conforme a lo previsto en el 
-apartado 5 de este artículo.
-Cuando, una vez practicada la liquidación, el sujeto responsable del ingreso de las 
-cuotas solicite su rectificación aportando datos distintos a los inicialmente transmitidos, las 
-obligaciones a que se refiere el párrafo primero de este apartado solo se considerarán 
-cumplidas cuando resulte posible efectuar una nueva liquidación de cuotas dentro de plazo 
-reglamentario, salvo que la imposibilidad de liquidar en plazo se deba a causas imputables 
-exclusivamente a la Administración.
-Tampoco se considerarán incumplidas las citadas obligaciones cuando, una vez 
-practicada la liquidación y dentro del plazo reglamentario, el sujeto responsable del ingreso 
-solicite la rectificación de errores materiales, aritméticos o de cálculo en la citada liquidación 
-imputables exclusivamente a la Administración y ello comporte la práctica de una nueva 
-liquidación corrigiendo tales errores fuera de dicho plazo.
-3. El incumplimiento de las obligaciones a que se refieren los apartados anteriores o su 
-cumplimiento dentro de los plazos reglamentariamente establecidos, aun cuando no se 
-ingresen las cuotas correspondientes o se ingrese exclusivamente la aportación del 
-trabajador, producirán los efectos señalados en esta ley y en sus disposiciones de aplicación 
-y desarrollo.
-4. En el sistema de liquidación simplificada de cuotas a que se refiere la letra c) del 
-artículo 22.1 no será exigible el cumplimiento de las obligaciones establecidas en los 
-apartados 1 y 2 de este artículo, siempre que el alta de los sujetos obligados a que se 
-refieran dichas cuotas en el régimen de la Seguridad Social que corresponda, en los 
-supuestos en que ese alta proceda, se haya solicitado dentro del plazo reglamentariamente 
-establecido.
-De solicitarse el alta fuera del plazo reglamentario, el cumplimiento de las obligaciones 
-establecidas en los apartados 1 y 2 de este artículo no será exigible respecto a la liquidación 
-de las cuotas correspondientes a los periodos posteriores a la presentación de la solicitud, 
-que se efectuará mediante este sistema.
-En tales casos, será aplicable lo previsto en esta ley para los supuestos en que, 
-existiendo dichas obligaciones, se hubieran cumplido dentro de plazo.
-5. El cumplimiento de las obligaciones establecidas en los apartados 1 y 2 dentro de 
-plazo permitirá a los sujetos responsables compensar su crédito por las prestaciones 
-abonadas como consecuencia de su colaboración obligatoria con la Seguridad Social y su 
-deuda por las cuotas debidas en el mismo período a que se refieren las respectivas 
-liquidaciones, cualquiera que sea el momento del pago de tales cuotas.
-Fuera del supuesto regulado en este apartado, los sujetos responsables del pago de 
-cuotas no podrán compensar sus créditos frente a la Seguridad Social por prestaciones 
-satisfechas en régimen de pago delegado o por cualquier otro concepto con el importe de 
-aquellas cuotas, cualquiera que sea el momento del pago de las mismas y hayan sido o no 
-reclamadas en período voluntario o en vía de apremio, sin perjuicio del derecho de los 
-sujetos responsables para solicitar el pago de sus respectivos créditos frente a la Tesorería 
-General de la Seguridad Social o a la entidad gestora o colaboradora correspondiente.
-
-## Ficha `sub_div_045` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:3a0cd134d09b · fuente: - · ingesta: - -->
-
-Artículo 34.  Actas de liquidación de cuotas.
-1. Procederá la formulación de actas de liquidación en las deudas por cuotas originadas 
-por:
-a) Falta de afiliación o de alta de trabajadores en cualquiera de los regímenes del 
-sistema de la Seguridad Social.
-b) Diferencias de cotización por trabajadores dados de alta, resulten o no directamente 
-de las liquidaciones o datos de cotización transmitidos o de los documentos de cotización 
-presentados, dentro o fuera de plazo.
-c) Derivación de la responsabilidad del sujeto obligado al pago, cualquiera que sea su 
-causa y régimen de la Seguridad Social aplicable, y con base en cualquier norma con rango 
-de ley que no excluya la responsabilidad por deudas de Seguridad Social. En los casos de 
-responsabilidad solidaria legalmente previstos, la Inspección de Trabajo y Seguridad Social 
-podrá extender acta a todos los sujetos responsables o a alguno de ellos, en cuyo caso el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3500 –
-acta de liquidación comprenderá el principal de la deuda a que se extienda la 
-responsabilidad solidaria, los recargos, intereses y costas devengadas hasta la fecha en que 
-se extienda el acta.
-d) Aplicación indebida de las bonificaciones en las cotizaciones de la Seguridad Social, 
-previstas reglamentariamente para la financiación de las acciones formativas del subsistema 
-de formación profesional para el empleo.
-En los casos a los que se refieren las letras a), b) y c), la Inspección de Trabajo y 
-Seguridad Social podrá formular requerimientos a los sujetos obligados al pago de cuotas 
-adeudadas por cualquier causa, previo reconocimiento de la deuda por aquellos ante el 
-funcionario actuante. En este caso, el ingreso de la deuda por cuotas contenida en el 
-requerimiento será hecho efectivo en el plazo que determine la Inspección de Trabajo y 
-Seguridad Social, que no será inferior a un mes ni superior a cuatro meses. En caso de 
-incumplimiento del requerimiento, se procederá a extender acta de liquidación y de infracción 
-por impago de cuotas.
-Las actas de liquidación de cuotas se extenderán por la Inspección de Trabajo y 
-Seguridad Social, notificándose en todos los casos a través de los órganos de dicha 
-Inspección que, asimismo, notificarán las actas de infracción practicadas por los mismos 
-hechos, en la forma que reglamentariamente se establezca.
-2. Las actas de liquidación extendidas con los requisitos reglamentariamente 
-establecidos, una vez notificadas a los interesados, tendrán el carácter de liquidaciones 
-provisionales y se elevarán a definitivas mediante acto administrativo de la Dirección General 
-o de la respectiva Dirección Provincial de la Tesorería General de la Seguridad Social, a 
-propuesta del órgano competente de la Inspección de Trabajo y Seguridad Social, preceptiva 
-y no vinculante, tras el trámite de audiencia al interesado. Contra dichos actos liquidatorios 
-definitivos cabrá recurso de alzada ante el órgano superior jerárquico del que los dictó. De 
-las actas de liquidación se dará traslado a los trabajadores, pudiendo los que resulten 
-afectados interponer reclamación respecto del período de tiempo o la base de cotización a 
-que la liquidación se contrae.
-3. Los importes de las deudas figurados en las actas de liquidación serán hechos 
-efectivos hasta el último día del mes siguiente al de su notificación, una vez dictado el 
-correspondiente acto administrativo definitivo de liquidación, iniciándose en otro caso el 
-procedimiento de deducción o el procedimiento de apremio en los términos establecidos en 
-esta ley y en sus normas de desarrollo.
-4. Las actas de liquidación y las de infracción que se refieran a los mismos hechos se 
-practicarán simultáneamente por la Inspección de Trabajo y Seguridad Social. La 
-competencia y el procedimiento para su resolución son los señalados en el apartado 2.
-Las sanciones por infracciones propuestas en dichas actas de infracción se reducirán 
-automáticamente al 50 por ciento de su cuantía, si el infractor diese su conformidad a la 
-liquidación practicada ingresando su importe en el plazo señalado en el apartado 3. Esta 
-reducción automática solo podrá aplicarse en el supuesto de que la cuantía de la liquidación 
-supere la de la sanción propuesta inicialmente.
-
-Artículo 35.  Determinación de las deudas por cuotas.
-1. Las reclamaciones de deudas y las providencias de apremio por cuotas de la 
-Seguridad Social, en los supuestos en que unas y otras procedan, se extenderán conforme a 
-las siguientes reglas:
-a) De cumplir el sujeto responsable del ingreso las obligaciones establecidas en los 
-apartados 1 y 2 del artículo 29 dentro de plazo, se emitirán en función de las bases de 
-cotización por las que se hubiera efectuado la liquidación de cuotas correspondiente.
-b) De incumplir el sujeto responsable del ingreso las obligaciones establecidas en los 
-apartados 1 y 2 del artículo 29 dentro de plazo, se emitirán tomando como base de 
-cotización la media entre la base mínima y máxima correspondiente al último grupo de 
-cotización conocido en que estuviese encuadrado el grupo o categoría profesional de los 
-trabajadores a que se refiera la reclamación de deuda, salvo en aquellos supuestos en que 
-resulten de aplicación bases únicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3501 –
-2. Las actas de liquidación se extenderán con base en la remuneración total que tenga 
-derecho a percibir el trabajador o la que efectivamente perciba de ser esta superior en razón 
-del trabajo que realice por cuenta ajena y que deba integrar la base de cotización en los 
-términos establecidos en la ley o en las normas de desarrollo.
-Cuando la Inspección de Trabajo y Seguridad Social se vea en la imposibilidad de 
-conocer el importe de las remuneraciones percibidas por el trabajador, se estimará como 
-base de cotización la media entre la base mínima y máxima correspondiente al último grupo 
-de cotización conocido en que estuviese encuadrado el grupo o categoría profesional de los 
-trabajadores a que se refiera el acta de liquidación, salvo en aquellos supuestos en que 
-resulten de aplicación bases únicas.
-
-## Ficha `sub_div_046` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:c6795b6ac07a · fuente: - · ingesta: - -->
-
-Artículo 33.  Reclamaciones de deudas.
-1. Transcurrido el plazo reglamentario sin ingreso de las cuotas debidas, la Tesorería 
-General de la Seguridad Social reclamará su importe al sujeto responsable incrementado 
-con el recargo que proceda, conforme a lo dispuesto en el artículo 30, en los siguientes 
-supuestos:
-a) Falta de cotización respecto de trabajadores dados de alta, cuando no se hubiesen 
-cumplido dentro de plazo las obligaciones establecidas en los apartados 1 y 2 del artículo 29 
-o cuando, habiéndose cumplido, las liquidaciones de cuotas o datos de cotización 
-transmitidos o los documentos de cotización presentados contengan errores materiales, 
-aritméticos o de cálculo que resulten directamente de los mismos.
-Si estas circunstancias fuesen comprobadas por la Inspección de Trabajo y Seguridad 
-Social, lo comunicará a la Tesorería General de la Seguridad Social con la propuesta de 
-liquidación que proceda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3499 –
-b) Falta de cotización en relación con trabajadores dados de alta que no consten en las 
-liquidaciones de cuotas o datos de cotización transmitidos ni en los documentos de 
-cotización presentados en plazo, respecto de los que se considerará que no se han cumplido 
-las obligaciones establecidas en los apartados 1 y 2 del artículo 29.
-c) Diferencias de importe entre las cuotas ingresadas y las que legalmente corresponda 
-liquidar, que resulten directamente de las liquidaciones o datos de cotización transmitidos o 
-de los documentos de cotización presentados, siempre que no proceda realizar una 
-valoración jurídica por la Inspección de Trabajo y Seguridad Social sobre su carácter 
-cotizable, en cuyo caso se procederá conforme a lo previsto en el apartado 1.b) del artículo 
-siguiente.
-d) Deudas por cuotas cuya liquidación no corresponda a la Inspección de Trabajo y 
-Seguridad Social.
-2. Procederá también reclamación de deuda cuando, en atención a los datos obrantes en 
-la Tesorería General de la Seguridad Social o comunicados por la Inspección de Trabajo y 
-Seguridad Social, y por aplicación de cualquier norma con rango de ley que no excluya la 
-responsabilidad por deudas de Seguridad Social, deba exigirse el pago de dichas deudas:
-a) A los responsables solidarios, en cuyo caso la reclamación comprenderá el principal 
-de la deuda a que se extienda la responsabilidad solidaria, los recargos, intereses y costas 
-devengados hasta el momento en que se emita dicha reclamación.
-b) A los responsables subsidiarios, en cuyo caso y salvo que su responsabilidad se halle 
-limitada por ley, la reclamación comprenderá el principal de la deuda exigible al deudor inicial 
-en el momento de su emisión, excluidos recargos, intereses y costas.
-c) A quien haya asumido la responsabilidad por causa de la muerte del deudor originario, 
-en cuyo caso la reclamación comprenderá el principal de la deuda, los recargos, intereses y 
-costas devengados hasta que se emita.
-3. Los importes exigidos en las reclamaciones de deudas por cuotas, impugnadas o no, 
-deberán hacerse efectivos dentro de los plazos siguientes:
-a) Las notificadas entre los días 1 y 15 de cada mes, desde la fecha de la notificación 
-hasta el día 5 del mes siguiente o el inmediato hábil posterior.
-b) Las notificadas entre los días 16 y último de cada mes, desde la fecha de notificación 
-hasta el día 20 del mes siguiente o el inmediato hábil posterior.
-4. Las deudas con la Seguridad Social por recursos distintos a cuotas serán también 
-objeto de reclamación de deuda, en la que se indicará el importe de la misma, así como los 
-plazos reglamentarios de ingreso.
-5. La interposición de recurso de alzada contra las reclamaciones de deuda solo 
-suspenderá el procedimiento recaudatorio cuando se garantice con aval suficiente o se 
-consigne el importe de la deuda, incluido, en su caso, el recargo en que se hubiese incurrido.
-En caso de resolución desestimatoria del recurso, transcurrido el plazo de quince días 
-desde su notificación sin pago de la deuda se iniciará el procedimiento de apremio mediante 
-la expedición de la providencia de apremio o el procedimiento de deducción, según proceda.
-
-## Ficha `sub_div_047` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:716a16e46ab5 · fuente: - · ingesta: - -->
-
-Artículo 36.  Facultades de comprobación.
-1. Las liquidaciones de cuotas calculadas mediante los sistemas a que se refiere el 
-artículo 22.1 podrán ser objeto de comprobación por la Tesorería General de la Seguridad 
-Social, pudiendo requerir a tal efecto cuantos datos o documentos resulten precisos para 
-ello. Las diferencias de cotización que pudieran resultar de dicha comprobación serán 
-exigidas:
-a) En el ámbito de los sistemas a que se refiere el artículo 22.1.a) y b), mediante 
-reclamación de deuda o mediante acta de liquidación expedida por la Inspección de Trabajo 
-y Seguridad Social, conforme a lo previsto, respectivamente, en los artículos 33.1 y 34.1.
-b) En el ámbito del sistema a que se refiere el artículo 22.1.c), serán exigidas por la 
-Tesorería General de la Seguridad Social mediante liquidación de cuotas complementaria, 
-sin aplicación de recargos, a aquella que es objeto de comprobación y cobro a través del 
-sistema de domiciliación en cuenta para la cotización a efectuar en el plazo reglamentario de 
-ingreso, en aquellos supuestos en que dicho sistema resulte obligatorio, así como en 
-aquellos casos de aplicación voluntaria del mismo. En caso de impago, se continuará con el 
-procedimiento de recaudación de la Seguridad Social.
-c) La Tesorería General de la Seguridad Social pondrá a disposición de los sujetos 
-responsables del ingreso de las diferencias de cotización y, en su caso, de los autorizados al 
-Sistema RED, mediante los correspondientes servicios telemáticos a través de la Sede 
-Electrónica de la Seguridad Social y del Sistema de remisión electrónica de datos en el 
-ámbito de la Seguridad Social (Sistema RED), la información relativa al cálculo, con los 
-nuevos datos, de las liquidaciones de cuotas objeto de comprobación, siendo suficiente 
-dicha puesta a disposición para el cumplimiento de lo establecido en el artículo 35 de la Ley 
-39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones 
-Públicas.
-2. Lo dispuesto en el apartado anterior se entenderá sin perjuicio de las facultades de 
-comprobación que corresponden a la Inspección de Trabajo y Seguridad Social en ejercicio 
-de las funciones que tiene atribuidas legalmente.
-Subsección 3.ª Recaudación en vía ejecutiva
-
-Artículo 37.  Medidas cautelares.
-1. Para asegurar el cobro de las deudas con la Seguridad Social, la Tesorería General de 
-la Seguridad Social podrá adoptar medidas cautelares de carácter provisional cuando 
-existan indicios racionales de que, en otro caso, dicho cobro se verá frustrado o gravemente 
-dificultado.
-Las medidas habrán de ser proporcionadas al daño que se pretenda evitar. En ningún 
-caso se adoptarán aquellas que puedan producir un perjuicio de difícil o imposible 
-reparación.
-2. La medida cautelar podrá consistir en alguna de las siguientes:
-a) Retención del pago de devoluciones de ingresos indebidos o de otros pagos que deba 
-realizar la Tesorería General de la Seguridad Social, en la cuantía estrictamente necesaria 
-para asegurar el cobro de la deuda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3502 –
-La retención cautelar total o parcial de una devolución de ingresos indebidos deberá ser 
-notificada al interesado juntamente con el acuerdo de devolución.
-b) Embargo preventivo de bienes o derechos. Este embargo preventivo se asegurará 
-mediante su anotación en los registros públicos correspondientes o mediante el depósito de 
-los bienes muebles embargados.
-c) Cualquiera otra legalmente prevista.
-3. Cuando la deuda con la Seguridad Social no se encuentre liquidada pero se haya 
-devengado y haya transcurrido el plazo reglamentario para su pago, y siempre que 
-corresponda a cantidades determinables por la aplicación de las bases, tipos y otros datos 
-objetivos previamente establecidos que permitan fijar una cifra máxima de responsabilidad, 
-la Tesorería General de la Seguridad Social podrá adoptar medidas cautelares que aseguren 
-su cobro, previa autorización, en su respectivo ámbito, de sus directores provinciales o, en 
-su caso, de su Director General o autoridad en quien deleguen.
-4. Las medidas cautelares así adoptadas se levantarán, aun cuando no haya sido 
-pagada la deuda, si desaparecen las circunstancias que justificaron su adopción o si, a 
-solicitud del interesado, se acuerda su sustitución por otra garantía que se estime suficiente.
-Las medidas cautelares podrán convertirse en definitivas en el marco del procedimiento 
-de apremio. En otro caso, se levantarán de oficio, sin que puedan prorrogarse más allá del 
-plazo de seis meses desde su adopción.
-5. Se podrá acordar el embargo preventivo de dinero y mercancías en cuantía suficiente 
-para asegurar el pago de la deuda con la Seguridad Social que corresponda exigir por 
-actividades y trabajos lucrativos ejercidos sin establecimiento cuando los trabajadores no 
-hayan sido afiliados o, en su caso, no hayan sido dados de alta en el régimen de la 
-Seguridad Social que corresponda.
-Asimismo, podrán intervenirse los ingresos de los espectáculos públicos de las 
-empresas cuyos trabajadores no hayan sido afiliados ni dados de alta o por los que no 
-hubieran efectuado sus cotizaciones a la Seguridad Social.
-
-## Ficha `sub_div_048` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:a8cd0299f2bf · fuente: - · ingesta: - -->
-
-Artículo 38.  Providencia de apremio, otros actos del procedimiento ejecutivo y 
-procedimiento de deducción.
-1. Transcurrido el plazo reglamentario de ingreso y una vez adquiera firmeza en vía 
-administrativa la reclamación de deuda o el acta de liquidación, en los casos en que estas 
-procedan, sin que se haya satisfecho la deuda, se iniciará el procedimiento de apremio 
-mediante la emisión de providencia de apremio, en la que se identificará la deuda pendiente 
-de pago con el recargo correspondiente.
-2. La providencia de apremio, emitida por el órgano competente, constituye el título 
-ejecutivo suficiente para el inicio del procedimiento de apremio por la Tesorería General de la 
-Seguridad Social y tiene la misma fuerza ejecutiva que las sentencias judiciales para 
-proceder contra los bienes y derechos de los sujetos obligados al pago de la deuda.
-En la notificación de la providencia de apremio se advertirá al sujeto responsable de que 
-si la deuda exigida no se ingresa dentro de los quince días siguientes a su recepción o 
-publicación serán exigibles los intereses de demora devengados y se procederá al embargo 
-de sus bienes.
-3. El recurso de alzada contra la providencia de apremio solo será admisible por los 
-siguientes motivos, debidamente justificados:
-a) Pago.
-b) Prescripción.
-c) Error material o aritmético en la determinación de la deuda.
-d) Condonación, aplazamiento de la deuda o suspensión del procedimiento.
-e) Falta de notificación de la reclamación de deuda, cuando esta proceda, del acta de 
-liquidación o de las resoluciones que las mismas o las autoliquidaciones de cuotas originen.
-La interposición del recurso suspenderá el procedimiento de apremio, sin necesidad de 
-la presentación de la garantía, hasta la resolución de la impugnación.
-4. Si los interesados formularan recurso de alzada o contencioso-administrativo contra 
-actos dictados en el procedimiento ejecutivo distintos de la providencia de apremio, el 
-procedimiento de apremio no se suspenderá si no se realiza el pago de la deuda perseguida, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3503 –
-se garantiza con aval suficiente o se consigna su importe, incluidos el recargo, los intereses 
-devengados y un 3 por ciento del principal como cantidad a cuenta de las costas 
-reglamentariamente establecidas, a disposición de la Tesorería General de la Seguridad 
-Social.
-5. La ejecución contra el patrimonio del deudor se efectuará mediante el embargo y la 
-realización del valor o, en su caso, la adjudicación de bienes del deudor a la Tesorería 
-General de la Seguridad Social. El embargo se efectuará en cuantía suficiente para cubrir el 
-principal de la deuda, los recargos y los intereses y costas del procedimiento que se hayan 
-causado y se prevea que se causen hasta la fecha de ingreso o de la adjudicación a favor de 
-la Seguridad Social, con respeto siempre al principio de proporcionalidad.
-Si el cumplimiento de la obligación con la Seguridad Social estuviera garantizado 
-mediante aval, prenda, hipoteca o cualquiera otra garantía personal o real, se procederá en 
-primer lugar a ejecutarla, lo que se realizará en todo caso por los órganos de recaudación de 
-la Administración de la Seguridad Social, a través del procedimiento administrativo de 
-apremio.
-6. Si el deudor fuese una administración pública, organismo autónomo, entidad pública 
-empresarial o, en general, cualquier entidad de derecho público, el órgano competente de la 
-Tesorería General de la Seguridad Social, transcurridos los plazos a que se refiere el 
-apartado 1, iniciará el procedimiento de deducción, acordando, previa audiencia de la 
-entidad afectada, la retención a favor de la Seguridad Social en la cuantía que corresponda 
-por principal, recargo e intereses, sobre el importe total que con cargo a los Presupuestos 
-Generales del Estado deba transferirse a la entidad deudora, quedando extinguida total o 
-parcialmente la deuda desde que la Tesorería General de la Seguridad Social aplique el 
-importe retenido al pago de la misma.
-Solo se iniciará la vía de apremio sobre el patrimonio de estas entidades, en los términos 
-establecidos en el apartado 2, cuando la ley prevea que puedan ostentar la titularidad de 
-bienes embargables. En este caso y una vez definitiva en vía administrativa la providencia 
-de apremio, el órgano competente de la Tesorería General de la Seguridad Social acordará 
-la retención prevista en el párrafo anterior, sin perjuicio de la continuación del procedimiento 
-de apremio sobre los bienes embargables hasta completar el cobro de los débitos.
-7. Las costas y gastos que origine la recaudación en vía ejecutiva serán siempre a cargo 
-del sujeto responsable del pago.
-8. El Gobierno, a propuesta del titular del Ministerio de Empleo y Seguridad Social, 
-aprobará el procedimiento para el cobro de las deudas con la Seguridad Social en vía de 
-apremio.
-9. Lo dispuesto en los apartados anteriores se entiende sin perjuicio de lo especialmente 
-previsto en el artículo 39 y en la normativa reguladora de la jurisdicción contencioso-
-administrativa.
-
-## Ficha `sub_div_049` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:cebe9e461566 · fuente: - · ingesta: - -->
-
-Artículo 40.  Deber de información por parte de las personas y entidades sin personalidad,
-
-entidades financieras, funcionarios públicos, profesionales oficiales y autoridades.
-
-1. Las personas físicas o jurídicas, públicas o privadas, así como las entidades sin
-
-personalidad, estarán obligadas a proporcionar a la Tesorería General de la Seguridad Social
-
-y al Instituto Social de la Marina, cuando así lo requieran, aquellos datos, informes,
-
-antecedentes y justificantes con incidencia en las competencias de la Administración de la
-
-Seguridad Social, especialmente en el ámbito de la liquidación, control de la cotización y de
-
-recaudación de los recursos de la Seguridad Social y demás conceptos de recaudación
-
-conjunta.
-
-Especialmente, las personas o entidades depositarias de dinero en efectivo o en cuenta,
-
-valores u otros bienes de deudores a la Seguridad Social en situación de apremio, estarán
-
-obligadas a informar a la Tesorería General de la Seguridad Social y a cumplir los
-
-requerimientos que le sean hechos por la misma en el ejercicio de sus funciones legales.
-
-2. Las obligaciones a que se refiere el apartado anterior deberán cumplirse bien con
-
-carácter general o bien a requerimiento individualizado de los órganos competentes de la
-
-Administración de la Seguridad Social, en la forma y plazos que reglamentariamente se
-
-determinen.
-
-3. El incumplimiento de las obligaciones establecidas en los números anteriores de este
-
-artículo no podrá ampararse en el secreto bancario.
-
-Los requerimientos relativos a los movimientos de cuentas corrientes, depósitos de
-
-ahorro y a plazo, cuentas de préstamos y créditos y demás operaciones activas o pasivas de
-
-los bancos, cajas de ahorro, cooperativas de crédito y cuantas personas físicas o jurídicas se
-
-dediquen al tráfico bancario o crediticio, se efectuarán previa autorización del titular de la
-
-Dirección General de la Tesorería General de la Seguridad Social o, en su caso, y en las
-
-condiciones que reglamentariamente se establezcan, el titular de la Dirección Provincial de la
-
-Tesorería General de la Seguridad Social competente, y deberán precisar las operaciones
-
-objeto de investigación, los sujetos pasivos afectados y el alcance de la misma en cuanto al
-
-período de tiempo a que se refieren.
-
-4. Los funcionarios públicos, incluidos los profesionales oficiales, están obligados a
-
-colaborar con la Administración de la Seguridad Social suministrando toda clase de
-
-información de que dispongan, siempre que sea necesaria para el cumplimiento de las
-
-funciones de la Administración de la Seguridad Social, especialmente respecto de la
-
-liquidación, control de la cotización y la recaudación de recursos de la Seguridad Social y
-
-demás conceptos de recaudación conjunta, salvo que sea aplicable:
-
-a) El secreto del contenido de la correspondencia.
-
-b) El secreto de los datos que se hayan suministrado a la Administración pública para
-
-una finalidad exclusivamente estadística.
-
-c) El secreto del protocolo notarial, que abarcará los instrumentos públicos a que se
-
-refieren los artículos 34 y 35 de la Ley de 28 de mayo de 1862, del Notariado, y los relativos
-
-a cuestiones matrimoniales, con excepción de los referentes al régimen económico de la
-
-sociedad conyugal.
-
-5. La obligación de los profesionales de facilitar información de transcendencia
-
-recaudatoria a la Administración de la Seguridad Social no alcanzará a los datos privados no
-
-patrimoniales que conozcan por razón del ejercicio de su actividad, cuya revelación atente al
-
-honor o a la intimidad personal o familiar de las personas. Tampoco alcanzará a aquellos
-
-datos confidenciales de sus clientes de los que tengan conocimiento como consecuencia de
-
-la prestación de servicios profesionales de asesoramiento o defensa.
-
-Los profesionales no podrán invocar el secreto profesional a efectos de impedir la
-
-comprobación de su propia cotización a la Seguridad Social.
-
-A efectos del artículo octavo, apartado uno, de la Ley Orgánica 1/1982, de 5 de mayo, de
-
-protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen,
-
-se considerará autoridad competente al titular del Ministerio de Inclusión, Seguridad Social y
-
-Migraciones, a los titulares de los órganos y centros directivos de la Secretaría de Estado de
-
-la Seguridad Social y Pensiones y del Organismo Estatal Inspección de Trabajo y Seguridad
-
-Social así como al titular de la Dirección General y a los titulares de las direcciones
-
-provinciales de la Tesorería General de la Seguridad Social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3505 –
-
-6. La cesión de aquellos datos de carácter personal que se deba efectuar a la
-
-Administración de la Seguridad Social conforme a lo dispuesto en este artículo o, en general,
-
-en cumplimiento del deber de colaborar con la Administración de la Seguridad Social para el
-
-desempeño de cualquiera de sus funciones, especialmente respecto de la efectiva
-
-liquidación, control de la cotización, recaudación de los recursos de la Seguridad Social y de
-
-los conceptos de recaudación conjunta con las cuotas de la Seguridad Social, no requerirá el
-
-consentimiento del afectado.
-
-A los efectos señalados en el párrafo anterior, así como respecto de la cesión de datos
-
-de carácter no personal, las autoridades, cualquiera que sea su naturaleza, los titulares de
-
-los órganos del Estado, de las comunidades autónomas y de las entidades locales; los
-
-organismos autónomos, las agencias y las entidades públicas empresariales; las autoridades
-
-laborales; las cámaras y corporaciones, colegios y asociaciones profesionales; las
-
-mutualidades de previsión social; las demás entidades públicas y quienes, en general,
-
-ejerzan o colaboren en el ejercicio de funciones públicas, estarán obligados a suministrar a
-
-la Administración de la Seguridad Social cuantos datos, informes y antecedentes precise
-
-esta para el adecuado ejercicio de cualquiera de las funciones de la Administración de la
-
-Seguridad Social, especialmente respecto de sus funciones liquidatorias, de control de la
-
-cotización y recaudatorias, mediante disposiciones de carácter general o a través de
-
-requerimientos concretos y a prestarle, a ella y a su personal, apoyo, concurso, auxilio y
-
-protección para el ejercicio de sus competencias.
-
-La cesión de datos a que se refiere este artículo se instrumentará preferentemente por
-
-medios informáticos. A tal efecto la Administración de la Seguridad Social podrá recabar a
-
-través de sus redes corporativas o mediante consulta a las plataformas de intermediación de
-
-datos u otros sistemas habilitados al efecto, los datos o la información necesaria para la
-
-tramitación de los procedimientos que resulten de su competencia.
-
-7. Los datos, informes y antecedentes suministrados conforme a lo dispuesto en este
-
-artículo únicamente serán tratados en el marco de las funciones de la Administración de la
-
-Seguridad Social, especialmente en el ámbito de control de la cotización y de recaudación
-
-de los recursos del sistema de Seguridad Social, así como de sus funciones estadísticas, sin
-
-necesidad del consentimiento de los afectados y sin perjuicio de lo dispuesto en el artículo
-
-77 de esta ley.
-
-## Ficha `sub_div_050` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:b449e4f1e338 · fuente: - · ingesta: - -->
-
-Artículo 47.  Requisito de estar al corriente en el pago de las cotizaciones.
-1. En el caso de trabajadores que sean responsables del ingreso de cotizaciones, para el 
-reconocimiento de las correspondientes prestaciones económicas de la Seguridad Social 
-será necesario que el causante se encuentre al corriente en el pago de las cotizaciones de la 
-Seguridad Social, aunque la correspondiente prestación sea reconocida, como consecuencia 
-del cómputo recíproco de cotizaciones, en un régimen de trabajadores por cuenta ajena.
-A tales efectos, será de aplicación el mecanismo de invitación al pago previsto en el 
-artículo 28.2 del Decreto 2530/1970, de 20 de agosto, por el que se regula el Régimen 
-Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos, 
-cualquiera que sea el régimen de la Seguridad Social en que el interesado estuviese 
-incorporado en el momento de acceder a la prestación o en el que se cause esta.
-2. Cuando al interesado se le haya considerado al corriente en el pago de las 
-cotizaciones a efectos del reconocimiento de una prestación en virtud de un aplazamiento en 
-el pago de las cuotas adeudadas, pero posteriormente incumpla los plazos o condiciones de 
-dicho aplazamiento, perderá la consideración de hallarse al corriente en el pago y, en 
-consecuencia, se procederá a la suspensión inmediata de la prestación reconocida que 
-estuviere percibiendo, la cual solamente podrá ser rehabilitada una vez que haya saldado la 
-deuda con la Seguridad Social en su totalidad. A tal fin, de conformidad con lo establecido en 
-el artículo 44.1.b), la entidad gestora de la prestación podrá detraer de cada mensualidad 
-devengada por el interesado la correspondiente cuota adeudada.
-3. A efectos del reconocimiento del derecho a una pensión, las cotizaciones 
-correspondientes al mes del hecho causante de la pensión y a los dos meses previos a 
-aquel, cuyo ingreso aún no conste como tal en los sistemas de información de la Seguridad 
-Social, se presumirán ingresadas sin necesidad de que el interesado lo tenga que acreditar 
-documentalmente. En estos supuestos, la entidad gestora revisará, con periodicidad anual, 
-todas las pensiones reconocidas durante el ejercicio inmediato anterior bajo la presunción de 
-situación de estar al corriente para verificar el ingreso puntual y efectivo de esas 
-cotizaciones. De no haberse producido el mismo, se procederá inmediatamente a la 
-suspensión del pago de la pensión, aplicándose las mensualidades retenidas a la 
-amortización de las cuotas adeudadas hasta su total extinción, rehabilitándose el pago de la 
-pensión a partir de ese momento.
-Lo previsto en el párrafo anterior será de aplicación siempre que el trabajador acredite el 
-periodo mínimo de cotización exigible, sin computar a estos efectos el periodo de tres meses 
-referido en el mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3508 –
-
-Artículo 48.  Transformación de los plazos en días.
-Para el acceso a las pensiones de la Seguridad Social, así como para la determinación 
-de su cuantía, los plazos señalados en la presente ley en años, semestres, trimestres o 
-meses, serán objeto de adecuación a días mediante las correspondientes equivalencias.
-
-Artículo 49.  Efecto de las cotizaciones superpuestas en varios regímenes en orden a las 
-pensiones de la Seguridad Social.
-Cuando se acrediten cotizaciones a varios regímenes y no se cause derecho a pensión 
-en uno de ellos, las bases de cotización acreditadas en este último en régimen de 
-pluriactividad podrán ser acumuladas a las del régimen en que se cause la pensión, 
-exclusivamente para la determinación de la base reguladora de la misma, sin que la suma de 
-las bases pueda exceder del límite máximo de cotización vigente en cada momento.
-
-Artículo 50.  Cómputo de ingresos a efectos del reconocimiento o mantenimiento del 
-derecho a prestaciones.
-Cuando se exija, legal o reglamentariamente, la no superación de un determinado límite 
-de ingresos para el acceso o el mantenimiento del derecho a prestaciones comprendidas en 
-el ámbito de la acción protectora de esta ley, distintas de las pensiones no contributivas y de 
-las prestaciones por desempleo, se considerarán como tales ingresos los rendimientos del 
-trabajo, del capital y de actividades económicas y las ganancias patrimoniales, en los 
-mismos términos en que son computados en el artículo 59.1 para el reconocimiento de los 
-complementos por mínimos de pensiones.
-
-Artículo 50 bis.  Resolución provisional de pensiones reconocidas al amparo de normas 
-internacionales.
-1. Cuando durante la tramitación de una solicitud de pensión al amparo de una norma 
-internacional se compruebe que el solicitante reúne todos los requisitos para acceder a la 
-pensión computando únicamente las cotizaciones efectuadas en España, se reconocerá el 
-derecho a dicha pensión sin necesidad de esperar a conocer los periodos de seguro 
-certificados por los demás estados afectados. Este reconocimiento será provisional y puede 
-verse afectado por los periodos de seguro certificados o por las resoluciones adoptadas por 
-los estados afectados recibidas con posterioridad a esta resolución. Recibida la citada 
-certificación, se dictará resolución definitiva confirmando la resolución provisional o 
-modificándola, en caso de que la cuantía de la pensión resultante de totalizar dichos 
-periodos varíe respecto de la de la pensión reconocida provisionalmente.
-2. Lo establecido en el apartado anterior será igualmente aplicable a las pensiones que 
-se reconozcan a prorrata temporis  como consecuencia del cómputo de periodos que el otro 
-Estado haya certificado expresamente como provisionales.
-
-## Ficha `sub_div_051` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:764fc80348e3 · fuente: - · ingesta: - -->
-
-Artículo 71.  Suministro de información a la Administración de la Seguridad Social.
-
-1. Se establecen los siguientes supuestos de suministro de información a la
-
-Administración de la Seguridad Social:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3516 –
-
-a) Por los organismos competentes dependientes del Ministerio de Hacienda o, en su
-
-caso, de las comunidades autónomas o de las diputaciones forales, se facilitarán, dentro de
-
-cada ejercicio anual, conforme al artículo 95 de la Ley 58/2003, de 17 de diciembre, General
-
-tributaria y normativa foral equivalente, a las entidades gestoras de la Seguridad Social
-
-responsables de la gestión de las prestaciones económicas y, a petición de las mismas, los
-
-datos relativos a los niveles de renta, patrimonio y demás ingresos o situaciones de los
-
-titulares de prestaciones en cuanto determinen el derecho a las mismas, así como de los
-
-beneficiarios, cónyuges y otros miembros de las unidades familiares, siempre que deban
-
-tenerse en cuenta para el reconocimiento, mantenimiento o cuantía de dichas prestaciones a
-
-fin de verificar si aquellos cumplen en todo momento las condiciones necesarias para la
-
-percepción de las prestaciones y en la cuantía legalmente establecida.
-
-Asimismo, facilitarán a las entidades gestoras de la Seguridad Social que gestionen
-
-ayudas o subvenciones públicas, la información sobre el cumplimiento de las obligaciones
-
-tributarias, así como los datos relativos a las inhabilitaciones para obtener este tipo de
-
-ayudas o subvenciones y a la concesión de las mismas que deban tenerse en cuenta para el
-
-reconocimiento del derecho o el importe de las ayudas o subvenciones a conceder.
-
-Igualmente, deberán facilitar a la Tesorería General de la Seguridad Social, a través de
-
-los procedimientos telemáticos y automatizados que se establezcan, toda la información de
-
-carácter tributario necesaria de que dispongan para la realización de la regularización de
-
-cuotas a la que se refiere el artículo 308. El suministro de esta información deberá llevarse a
-
-cabo en el plazo más breve posible tras la finalización de los plazos de presentación por
-
-parte de los sujetos obligados de las correspondientes declaraciones tributarias, debiendo
-
-establecerse los adecuados mecanismos de intercambio de información.
-
-b) El organismo que designe el Ministerio de Justicia facilitará a las entidades gestoras
-
-de la Seguridad Social la información que estas soliciten acerca de las inscripciones y datos
-
-que guarden relación con el nacimiento, modificación, conservación o extinción del derecho
-
-a las prestaciones económicas de la Seguridad Social.
-
-Además, el encargado del Registro Central de Penados y el del Registro de Medidas
-
-Cautelares, Requisitorias y Sentencias no Firmes comunicará al menos semanalmente a las
-
-entidades gestoras de la Seguridad Social los datos relativos a penas, medidas de seguridad
-
-y medidas cautelares impuestas por existir indicios racionales de criminalidad por la comisión
-
-de un delito doloso de homicidio en cualquiera de sus formas, cuando la víctima fuera
-
-ascendiente, descendiente, hermano, cónyuge o ex cónyuge del investigado, o estuviera o
-
-hubiese estado ligada a él por una relación de afectividad análoga a la conyugal. Estas
-
-comunicaciones se realizarán a los efectos de lo previsto en los artículos 231, 232, 233 y
-
-234 de la presente ley; en los artículos 37 bis y 37 ter del texto refundido de la Ley de Clases
-
-Pasivas del Estado, aprobado por el Real Decreto Legislativo 670/1987, de 30 de abril, y en
-
-los artículos 4, 5, 6, 7 y 10 del Real Decreto-ley 20/2020, de 29 de mayo, por el que se
-
-establece el ingreso mínimo vital.
-
-c) Los empresarios facilitarán a las entidades gestoras de la Seguridad Social los datos
-
-que estas les soliciten, por vía telemática siempre que esté habilitado un canal para su
-
-remisión informática, con el fin de poder efectuar las comunicaciones a través de sistemas
-
-electrónicos que garanticen un procedimiento de comunicación ágil en el reconocimiento y
-
-control de las prestaciones de la Seguridad Social relativas a sus trabajadores.
-
-Los datos que se faciliten en relación con los trabajadores deberán identificar, en todo
-
-caso, nombre y apellidos, documento nacional de identidad o número de identificación de
-
-extranjero y domicilio.
-
-d) Por el Instituto Nacional de Estadística se facilitarán a las entidades gestoras de la
-
-Seguridad Social responsables de la gestión de las prestaciones económicas, así como de la
-
-formación marítima y sanitaria de los trabajadores del mar, los datos de domicilio relativos al
-
-Padrón municipal referidos al periodo que se requiera, comprendiendo, en su caso, los del
-
-padrón histórico y/o colectivo del domicilio, así como dónde residen o han residido los
-
-ciudadanos, cuando dichos datos puedan guardar relación con el nacimiento, modificación,
-
-conservación o extinción del derecho a dichas prestaciones en cualquier procedimiento, así
-
-como con la actualización de la información obrante en las bases de datos del sistema de
-
-Seguridad Social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3517 –
-
-e) El Ministerio del Interior facilitará a las entidades gestoras de la Seguridad Social por
-
-medios informáticos las fechas de concesión, prórroga o modificación de las situaciones de
-
-las personas extranjeras en España, de renovación, recuperación o, en su caso, extinción de
-
-las autorizaciones de residencia, y sus efectos, así como los movimientos fronterizos de las
-
-personas que tengan derecho a una prestación para cuya percepción sea necesario el
-
-cumplimiento del requisito de residencia efectiva en España.
-
-Asimismo, facilitará a las entidades gestoras de la Seguridad Social por medios
-
-informáticos los datos incorporados en el Documento Nacional de Identidad o, en el caso de
-
-extranjeros, documentación de identidad equivalente de las personas, cuyos datos tengan
-
-trascendencia en procedimientos seguidos ante dichas entidades gestoras.
-
-f) Las mutuas colaboradoras con la Seguridad Social facilitarán telemáticamente a las
-
-entidades gestoras responsables de la gestión de las prestaciones económicas de la
-
-Seguridad Social los datos que puedan afectar al nacimiento, modificación, conservación o
-
-extinción del derecho a las prestaciones y los importes de las mismas que sean reconocidas
-
-por aquellas. Asimismo, facilitaran a la Dirección General de Ordenación de la Seguridad
-
-Social los datos que puedan afectar a la prestación por cese de actividad cuando así sea
-
-requerido para ello.
-
-g) El Instituto de Mayores y Servicios Sociales y los organismos competentes de las
-
-comunidades autónomas facilitarán a las entidades gestoras de la Seguridad Social los
-
-datos de grado y nivel de dependencia y los datos incluidos en los certificados de
-
-discapacidad que puedan guardar relación con el nacimiento, modificación, conservación o
-
-extinción del derecho a las prestaciones en cualquier procedimiento, así como con la
-
-actualización de la información obrante en las bases de datos del sistema de Seguridad
-
-## Ficha `sub_div_052` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:1047fcbecfb8 · fuente: - · ingesta: - -->
-
-Artículo 61.  Pensiones extraordinarias originadas por actos de terrorismo.
-1. Las pensiones extraordinarias que se reconozcan por la Seguridad Social, originadas 
-por actos de terrorismo, no estarán sujetas a los límites de reconocimiento inicial y de 
-revalorización de pensiones previstos en esta ley.
-2. El importe mínimo mensual de las pensiones extraordinarias por actos de terrorismo 
-que se reconozcan y abonen por la Seguridad Social será el equivalente al triple del 
-indicador público de renta de efectos múltiples vigente en cada momento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3514 –
-Las diferencias existentes entre las cuantías de las pensiones que hubieran 
-correspondido y las que realmente se abonen serán financiadas con cargo a los 
-Presupuestos del Estado.
-A los efectos previstos en este apartado, las pensiones por muerte y supervivencia 
-causadas por un mismo hecho se computarán conjuntamente.
-Subsección 3.ª Pensiones no contributivas
-
-Artículo 62.  Revalorización.
-Las pensiones no contributivas de la Seguridad Social serán actualizadas en la 
-correspondiente Ley de Presupuestos Generales del Estado, al menos, en el mismo 
-porcentaje que dicha ley establezca como incremento general de las pensiones contributivas 
-de la Seguridad Social.
-Sección 5.ª Servicios sociales
-
-Artículo 63.  Objeto.
-Como complemento de las prestaciones correspondientes a las situaciones 
-específicamente protegidas por la Seguridad Social, esta, con sujeción a lo dispuesto por el 
-departamento ministerial que corresponda y en conexión con sus respectivos órganos y 
-servicios, extenderá su acción a las prestaciones de servicios sociales, establecidas legal o 
-reglamentariamente, de conformidad con lo previsto en el artículo 42.1.e).
-Sección 6.ª Asistencia social
-
-Artículo 64.  Concepto.
-1. La Seguridad Social, con cargo a los fondos que a tal efecto se determinen, podrá 
-dispensar a las personas incluidas en su campo de aplicación y a los familiares o asimilados 
-que de ellas dependan los servicios y auxilios económicos que, en atención a estados y 
-situaciones de necesidad, se consideren precisos, previa demostración, salvo en casos de 
-urgencia, de que el interesado carece de los recursos indispensables para hacer frente a 
-tales estados o situaciones.
-En las mismas condiciones, en los casos de separación judicial o divorcio, tendrán 
-derecho a las prestaciones de asistencia social el cónyuge o ex cónyuge y los descendientes 
-que hubieran sido beneficiarios por razón de matrimonio o filiación.
-Reglamentariamente se determinarán las condiciones de la prestación de asistencia 
-social al cónyuge e hijos, en los casos de separación de hecho, de las personas incluidas en 
-el campo de aplicación de la Seguridad Social.
-2. La asistencia social podrá ser concedida por las entidades gestoras con el límite de 
-los recursos consignados a este fin en los Presupuestos correspondientes, sin que los 
-servicios o auxilios económicos otorgados puedan comprometer recursos del ejercicio 
-económico siguiente a aquel en que tenga lugar la concesión.
-
-Artículo 65.  Contenido de las ayudas asistenciales.
-Las ayudas asistenciales comprenderán, entre otras, las que se dispensen por 
-tratamientos o intervenciones especiales, en casos de carácter excepcional, por un 
-determinado facultativo o en determinada institución; por pérdida de ingresos como 
-consecuencia de la rotura fortuita de aparatos de prótesis, y cualesquiera otras análogas 
-cuya percepción no esté regulada en esta ley ni en las normas específicas aplicables a los 
-regímenes especiales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3515 –
-CAPÍTULO V
-Gestión de la Seguridad Social
-Sección 1.ª Entidades gestoras
-
-Artículo 66.  Enumeración.
-1. La gestión y administración de la Seguridad Social se efectuará, bajo la dirección y 
-tutela de los respectivos departamentos ministeriales, con sujeción a los principios de 
-simplificación, racionalización, economía de costes, solidaridad financiera y unidad de caja, 
-eficacia social y descentralización, por las siguientes entidades gestoras:
-a) El Instituto Nacional de la Seguridad Social, para la gestión y administración de las 
-prestaciones económicas del sistema de la Seguridad Social, con excepción de las que se 
-mencionan en el apartado c) siguiente.
-b) El Instituto Nacional de Gestión Sanitaria, para la administración y gestión de servicios 
-sanitarios.
-c) El Instituto de Mayores y Servicios Sociales, para la gestión de las pensiones no 
-contributivas de invalidez y de jubilación, así como de los servicios complementarios de las 
-prestaciones del sistema de la Seguridad Social.
-2. Las distintas entidades gestoras, a efectos de la debida homogeneización y 
-racionalización de los servicios, coordinarán su actuación en orden a la utilización de 
-instalaciones sanitarias, mediante los conciertos o colaboraciones que al efecto se 
-determinen entre las mismas.
-
-Artículo 67.  Estructura y competencias.
-1. El Gobierno, a propuesta del departamento ministerial de tutela, reglamentará la 
-estructura y competencias de las entidades a que se refiere el artículo anterior.
-2. Las entidades gestoras desarrollarán su actividad en régimen descentralizado, en los 
-diferentes ámbitos territoriales.
-3. Los centros asistenciales de las entidades gestoras podrán ser gestionados y 
-administrados por las entidades locales.
-
-Artículo 68.  Naturaleza jurídica.
-1. Las entidades gestoras tienen la naturaleza de entidades de derecho público y 
-capacidad jurídica para el cumplimiento de los fines que les están encomendados.
-2. El régimen jurídico de dichas entidades será el establecido en la disposición adicional 
-sexta de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la 
-Administración General del Estado .
-
-Artículo 69.  Participación en la gestión.
-Se faculta al Gobierno para regular la participación en el control y vigilancia de la gestión 
-de las entidades gestoras, que se efectuará desde el nivel estatal al local, por órganos en los 
-que figurarán, fundamentalmente, por partes iguales, representantes de las organizaciones 
-sindicales, de las organizaciones empresariales y de la Administración Pública.
-
-Artículo 70.  Relaciones y servicios internacionales.
-Las entidades gestoras, con la previa conformidad del departamento ministerial de tutela, 
-podrán pertenecer a asociaciones y organismos internacionales, concertar operaciones, 
-establecer reciprocidad de servicios con instituciones extranjeras de análogo carácter y 
-participar, en la medida y con el alcance que se les atribuya, en la ejecución de los 
-convenios internacionales de Seguridad Social.
-
-## Ficha `sub_div_053` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:cdc8cd03eeaf · fuente: - · ingesta: - -->
-
-Social y en el sistema de información Tarjeta Social Digital.
-
-Con la misma finalidad, facilitarán los datos de los beneficiarios, importes y fecha de
-
-efectos de concesión, modificación o extinción, de las prestaciones económicas previstas en
-
-la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a
-
-las personas en situación de dependencia.
-
-Sin perjuicio de lo previsto en el párrafo anterior, el Instituto de Mayores y Servicios
-
-Sociales suministrará al Instituto Nacional de la Seguridad Social la información relativa a las
-
-mencionadas prestaciones económicas que figure en el sistema de información del Sistema
-
-para la Autonomía y Atención a la Dependencia, previsto en el artículo 37 de la Ley 39/2006,
-
-de 14 de diciembre.
-
-h) Las comunidades autónomas facilitarán a las entidades gestoras de la Seguridad
-
-Social por medios informáticos los datos relativos a las fechas de reconocimiento y
-
-vencimiento de los títulos de familias numerosas, así como los datos relativos a los
-
-miembros de la unidad familiar incluidos en los mismos, que puedan guardar relación con el
-
-nacimiento, modificación, conservación o extinción del derecho a las prestaciones en
-
-cualquier procedimiento, así como con la actualización de la información obrante en las
-
-bases de datos del sistema.
-
-Asimismo, facilitarán a las entidades gestoras de Seguridad Social que gestionen ayudas
-
-o subvenciones públicas, los datos sobre el cumplimiento de las obligaciones tributarias que
-
-deban tenerse en cuenta para el reconocimiento del derecho o el importe de las ayudas o
-
-subvenciones a conceder.
-
-Por otra parte, facilitarán a la entidad gestora del Régimen Especial de la Seguridad
-
-Social de los Trabajadores del Mar los datos sobre el permiso de explotación marisquera,
-
-que puedan guardar relación con la incorporación de los trabajadores dedicados al
-
-marisqueo en el citado Régimen Especial.
-
-i) La Dirección General de la Marina Mercante facilitará a la entidad gestora del Régimen
-
-Especial de la Seguridad Social de los Trabajadores del Mar los datos sobre las titulaciones
-
-correspondientes a los trabajadores embarcados que puedan guardar relación con el acceso
-
-a la formación marítima prestada por dicha entidad.
-
-j) Las mutualidades de previsión social alternativas al Régimen Especial de la Seguridad
-
-Social de los Trabajadores por Cuenta Propia o Autónomos y los colegios profesionales,
-
-facilitarán a la Administración de la Seguridad Social, cuando así se le solicite, los datos de
-
-los profesionales colegiados que puedan afectar a las prestaciones, así como a la afiliación,
-
-alta, baja y variación de datos y cotización.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3518 –
-
-k) Las entidades gestoras de los fondos de pensiones en los que se integren los planes
-
-de pensiones, en su modalidad de sistema de empleo, en el marco del texto refundido de la
-
-Ley de Regulación de Planes y Fondos de Pensiones, aprobado por el Real Decreto
-
-Legislativo 1/2002, de 29 de noviembre, y de instrumentos de modalidad de empleo propios
-
-de previsión social establecidos por la legislación de las comunidades autónomas con
-
-competencia exclusiva en materia de mutualidades no integradas en la Seguridad Social
-
-facilitarán anualmente antes de la finalización del mes de marzo, a la Inspección de Trabajo
-
-y Seguridad Social y a la Tesorería General de la Seguridad Social, la información sobre las
-
-contribuciones empresariales satisfechas a dichos instrumentos respecto de cada trabajador
-
-y relativas a cada uno de los meses a los que se refiera la información.
-
-2. Todos los datos relativos a los solicitantes de prestaciones económicas del Sistema de
-
-Seguridad Social que obren en poder de las entidades gestoras y que hayan sido remitidos
-
-por otros organismos públicos o por empresas mediante transmisión telemática, o cuando
-
-aquellos se consoliden en las bases de datos corporativas del sistema de la Seguridad
-
-Social como consecuencia del acceso electrónico directo a las bases de datos corporativas
-
-de otros organismos o empresas, surtirán plenos efectos y tendrán la misma validez que si
-
-hubieran sido notificados por dichos organismos o empresas mediante certificación en
-
-soporte papel.
-
-Los suministros de información a las entidades gestoras de la Seguridad Social
-
-mencionados en este apartado y en el anterior no precisarán consentimiento previo del
-
-interesado.
-
-Los datos, informes y antecedentes suministrados conforme a lo dispuesto en este
-
-apartado y en el anterior únicamente serán tratados en el marco de las funciones de gestión
-
-de prestaciones atribuidas a las entidades gestoras y servicios comunes de la Seguridad
-
-Social, sin perjuicio de lo dispuesto en el artículo 77.
-
-3. En los procedimientos de declaración y revisión de la incapacidad permanente, a
-
-efectos de las correspondientes prestaciones económicas de la Seguridad Social, así como
-
-en lo que respecta al reconocimiento y control de las prestaciones por incapacidad temporal,
-
-orfandad o asignaciones familiares por hijo a cargo, las instituciones sanitarias, las mutuas
-
-colaboradoras con la Seguridad Social y las empresas colaboradoras remitirán a las
-
-entidades gestoras de la Seguridad Social los informes, la historia clínica y demás datos
-
-médicos, relacionados con las lesiones y dolencias padecidas por el interesado que resulten
-
-relevantes para la resolución del procedimiento.
-
-Los inspectores médicos adscritos al Instituto Nacional de la Seguridad Social, en el
-
-ejercicio de sus funciones, cuando sea necesario para el reconocimiento y control del
-
-percibo de las prestaciones de los trabajadores pertenecientes al sistema de la Seguridad
-
-Social, y para la determinación de contingencia, así como los médicos de sanidad marítima
-
-adscritos al Instituto Social de la Marina, para llevar a cabo los reconocimientos médicos de
-
-embarque marítimo, informando de estas actuaciones, y en los términos y condiciones que
-
-se acuerden entre el Instituto Nacional de la Seguridad Social y los Servicios de Salud de las
-
-Comunidades Autónomas y el Instituto Nacional de Gestión Sanitaria, tendrán acceso
-
-electrónico y en papel a la historia clínica de dichos trabajadores, existente en los servicios
-
-públicos de salud, en las mutuas colaboradoras con la Seguridad Social, en las empresas
-
-colaboradoras y en los centros sanitarios privados.
-
-Las entidades gestoras de la Seguridad Social, en el ejercicio de sus competencias de
-
-reconocimiento y control de las prestaciones, recibirán los partes médicos de incapacidad
-
-temporal expedidos por los servicios públicos de salud, las mutuas colaboradoras con la
-
-Seguridad Social y las empresas colaboradoras, a efectos del tratamiento de los datos
-
-contenidos en los mismos. Asimismo, las entidades gestoras y las entidades colaboradoras
-
-con la Seguridad Social podrán facilitarse, recíprocamente, los datos relativos a las
-
-beneficiarias que resulten necesarios para el reconocimiento y control de las prestaciones
-
-por riesgo durante el embarazo y riesgo durante la lactancia natural.
-
-La inspección médica de los servicios públicos de salud tendrá acceso electrónico a los
-
-datos médicos necesarios para el ejercicio de sus competencias, que obren en poder de las
-
-entidades gestoras de la Seguridad Social.
-
-En los supuestos previstos en este apartado no será necesario recabar el consentimiento
-
-## Ficha `sub_div_054` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:004f32477e3c · fuente: - · ingesta: - -->
-
-ñ) La colaboración con la Agencia Española de Empleo y los servicios públicos de
-
-empleo autonómicos con objeto de garantizar un óptimo desarrollo de las políticas activas de
-
-empleo en el marco competencial que le atribuye la Ley 3/2023, de 28 de febrero, de
-
-Empleo, y la demás normativa vigente en la materia, concretamente en lo referido a la
-
-información relativa a la protección de las contingencias de desempleo y cese de actividad
-
-de las personas, y a sus períodos de actividad laboral.
-
-o) El suministro, a través de procedimientos automatizados, a las Administraciones
-
-tributarias de la información necesaria para la regularización de bases de cotización y cuotas
-
-a la que se refiere el artículo 308.
-
-2. El acceso a los datos, informes o antecedentes de todo tipo obtenidos por la
-
-Administración de la Seguridad Social sobre personas físicas o jurídicas, cualquiera que sea
-
-su soporte, por el personal al servicio de aquella y para fines distintos de las funciones que le
-
-son propias, se considerará siempre falta disciplinaria grave.
-
-3. Cuantas autoridades y personal al servicio de la Administración de la Seguridad Social
-
-tengan conocimiento de estos datos o informes estarán obligados al más estricto y completo
-
-sigilo respecto de ellos, salvo en los casos de los delitos citados, en los que se limitarán a
-
-deducir el tanto de culpa o a remitir al Ministerio Fiscal relación circunstanciada de los
-
-hechos que se estimen constitutivos de delito. Con independencia de las responsabilidades
-
-penales o civiles que pudieran corresponder, la infracción de este particular deber de sigilo
-
-se considerará siempre falta disciplinaria muy grave.
-
-## Ficha `sub_div_055` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:9ac8dc98b078 · fuente: - · ingesta: - -->
-
-Artículo 84.  Régimen económico-financiero.
-1. El sostenimiento y funcionamiento de las mutuas colaboradoras con la Seguridad 
-Social, así como de las actividades, prestaciones y servicios comprendidos en su objeto, se 
-financiarán mediante las cuotas de la Seguridad Social adscritas a las mismas, los 
-rendimientos, incrementos, contraprestaciones y compensaciones obtenidos tanto de la 
-inversión financiera de estos recursos como de la enajenación y cese de la adscripción por 
-cualquier título de los bienes muebles e inmuebles de la Seguridad Social que estén 
-adscritos a aquellas y, en general, mediante cualquier ingreso obtenido en virtud del ejercicio 
-de la colaboración o por el empleo de los medios de la misma.
-La Tesorería General de la Seguridad Social entregará a las mutuas las cuotas por 
-accidentes de trabajo y enfermedades profesionales ingresadas en aquella por los 
-empresarios asociados a cada una o por los trabajadores por cuenta propia adheridos, así 
-como la fracción de cuota correspondiente a la gestión de la prestación económica por 
-incapacidad temporal derivada de contingencias comunes, la cuota por cese en la actividad 
-de los trabajadores autónomos y el resto de cotizaciones que correspondan por las 
-contingencias y prestaciones que gestionen, previa deducción de las aportaciones 
-destinadas a las entidades públicas del sistema por el reaseguro obligatorio y por la gestión 
-de los servicios comunes, así como de las cantidades que, en su caso, se establezcan 
-legalmente.
-2. Los derechos de crédito que se generen a consecuencia de prestaciones o servicios 
-que dispensen las mutuas a favor de personas no protegidas por las mismas o, cuando 
-estando protegidas, corresponda a un tercero su pago por cualquier título, así como los 
-originados por prestaciones indebidamente satisfechas, son recursos públicos del sistema de 
-la Seguridad Social adscritos a aquellas.
-El importe de estos créditos será liquidado por las mutuas, las cuales reclamarán su 
-pago del sujeto obligado en la forma y condiciones establecidas en la norma o concierto del 
-que nazca la obligación y hasta obtener su pago o, en su defecto, el título jurídico que 
-habilite la exigibilidad del crédito, el cual comunicarán a la Tesorería General de la Seguridad 
-Social para su recaudación con arreglo al procedimiento establecido en esta ley y en sus 
-normas de desarrollo.
-Los ingresos por servicios previstos en el artículo 82.2 dispensados a trabajadores no 
-incluidos en el ámbito de actuación de la mutua, generarán crédito en el presupuesto de 
-gastos de la mutua que presta el servicio, en los conceptos correspondientes a los gastos de 
-la misma naturaleza que los que se originaron por la prestación de dichos servicios.
-El Ministerio de Empleo y Seguridad Social, en todos los procedimientos dirigidos al 
-cobro de la deuda, podrá autorizar el pago de los derechos de crédito en forma distinta a la 
-de su ingreso en metálico y determinará el importe líquido del crédito que resulte extinguido, 
-así como los términos y condiciones aplicables hasta la extinción del derecho. Cuando el 
-sujeto obligado sea una administración pública o una entidad de la misma naturaleza y las 
-deudas tengan su causa en la dispensación de asistencia sanitaria, el Ministerio de Empleo y 
-Seguridad Social podrá asimismo autorizar el pago mediante dación de bienes, sin perjuicio 
-de la aplicación del resto de facultades que se atribuyen al mismo hasta la extinción del 
-derecho.
-3. Las obligaciones económicas que se atribuyan a las Mutuas serán pagadas con cargo 
-a los recursos públicos adscritos para el desarrollo de la colaboración, sin perjuicio de que 
-aquellas obligaciones que tengan por objeto pensiones se financien de conformidad con lo 
-dispuesto en el artículo 110.3.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3530 –
-4. Son gastos de administración de las mutuas colaboradoras con la Seguridad Social 
-los derivados del sostenimiento y funcionamiento de los servicios administrativos de la 
-colaboración y comprenderán los gastos de personal, los gastos corrientes en bienes y 
-servicios, los gastos financieros y las amortizaciones de bienes inventariables. Estarán 
-limitados anualmente al importe resultante de aplicar sobre los ingresos de cada ejercicio el 
-porcentaje que corresponda de la escala que se establecerá reglamentariamente.
-5. Las mutuas colaboradoras con la Seguridad Social gozarán de exención tributaria, en 
-los términos que se establecen para las entidades gestoras en el artículo 76.1.
-Subsección 2.ª Órganos de gobierno y participación
-
-Artículo 85.  Enumeración.
-Los órganos de gobierno de las mutuas colaboradoras con la Seguridad Social son la 
-Junta General, la Junta Directiva y el Director Gerente.
-El órgano de participación institucional es la Comisión de Control y Seguimiento.
-La Comisión de Prestaciones Especiales es el órgano a quien corresponde la concesión 
-de los beneficios de la asistencia social potestativa prevista en el artículo 96.1.b).
-
-## Ficha `sub_div_056` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:e254b1707c94 · fuente: - · ingesta: - -->
-
-Artículo 92.  Patrimonio de la Seguridad Social adscrito a las mutuas.
-1. De acuerdo con lo establecido en los artículos 19.3 y 103.1, los ingresos establecidos 
-en el artículo 84.1, así como los bienes muebles e inmuebles en que puedan invertirse los 
-mismos, y, en general, los derechos, acciones y recursos relacionados con ellos, forman 
-parte del patrimonio de la Seguridad Social y están adscritos a las mutuas para el desarrollo 
-de las funciones de la Seguridad Social atribuidas, bajo la dirección y tutela del Ministerio de 
-Empleo y Seguridad Social.
-2. La adquisición por cualquier título de los inmuebles necesarios para el desarrollo de 
-las funciones atribuidas y su enajenación se acordará por las mutuas, previa autorización del 
-Ministerio de Empleo y Seguridad Social, correspondiendo a la Tesorería General de la 
-Seguridad Social la formalización del acto en los términos autorizados, y se titularán e 
-inscribirán en el Registro de la Propiedad a nombre del Servicio Común. La adquisición 
-llevará implícita su adscripción a la mutua autorizada. Igualmente podrán solicitar 
-autorización para que se les adscriban inmuebles del patrimonio de la Seguridad Social 
-adscritos a las entidades gestoras, los servicios comunes u otras mutuas, así como para el 
-cese de la adscripción de aquellos afectados, lo que requerirá conformidad de los 
-interesados y obligará a compensar económicamente a la entidad cedente por aquella que 
-reciba la posesión de los bienes.
-Corresponde a las mutuas colaboradoras con la Seguridad Social la conservación, 
-disfrute, mejora y defensa de los bienes adscritos, bajo la dirección y tutela del Ministerio de 
-Empleo y Seguridad Social. Respecto de los bienes inmuebles, corresponderá a aquellas el 
-ejercicio de las acciones posesorias y a la Tesorería General de la Seguridad Social el 
-ejercicio de las acciones dominicales.
-3. No obstante la titularidad pública del patrimonio, dada la gestión singularizada del 
-mismo y el régimen económico-financiero establecido para las actividades de la 
-colaboración, los bienes que integran el patrimonio adscrito estarán sujetos a los resultados 
-de la gestión, pudiendo liquidarse para atender las necesidades de la misma y el pago de 
-prestaciones u otras obligaciones derivadas de las expresadas actividades, sin perjuicio de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3535 –
-la responsabilidad mancomunada de los empresarios asociados. El producto que se obtenga 
-de la enajenación de los indicados bienes o de su cambio de adscripción a favor de otra 
-mutua o de las entidades públicas del sistema, se ingresará en la mutua de la que procedan.
-
-Artículo 93.  Patrimonio histórico.
-1. Los bienes incorporados al patrimonio de las mutuas con anterioridad a 1 de enero de 
-1967 o durante el período comprendido entre esa fecha y el 31 de diciembre de 1975, 
-siempre que en este último caso se trate de bienes que provengan del 20 por 100 del exceso 
-de excedentes, así como los que procedan de recursos distintos de los que tengan su origen 
-en las cuotas de Seguridad Social, constituyen el patrimonio histórico de las mutuas, cuya 
-propiedad les corresponde en su calidad de asociación de empresarios, sin perjuicio de la 
-tutela a que se refiere el artículo 98.1.
-Este patrimonio histórico se halla igualmente afectado estrictamente al fin social de la 
-entidad, sin que de su dedicación al mismo puedan derivarse rendimientos o incrementos 
-patrimoniales que, a su vez, constituyan gravamen para el patrimonio único de la Seguridad 
-Social. Considerando la estricta afectación de este patrimonio a los fines de colaboración de 
-las mutuas con la Seguridad Social, ni los bienes ni los rendimientos que, en su caso, 
-produzcan pueden desviarse hacia la realización de actividades mercantiles.
-2. Sin perjuicio de lo establecido con carácter general en el apartado anterior, previa 
-autorización del Ministerio de Empleo y Seguridad Social y en los términos y condiciones que 
-se establezcan reglamentariamente, formarán parte del patrimonio histórico de las mutuas 
-los ingresos a los que se refieren los apartados siguientes:
-a) Las mutuas que cuenten con bienes inmuebles integrantes de su patrimonio histórico, 
-destinados a ubicar centros y servicios sanitarios o administrativos adscritos al desarrollo de 
-las actividades propias de la colaboración con la Seguridad Social que tienen encomendada, 
-podrán imputar en sus correspondientes cuentas de resultados un canon o coste de 
-compensación por la utilización de tales inmuebles.
-b) Las mutuas que posean inmuebles vacíos que pertenezcan a su patrimonio histórico, 
-que por las circunstancias concurrentes no puedan ser utilizados para la ubicación de 
-centros y servicios sanitarios o administrativos para el desarrollo de actividades propias de la 
-colaboración con la Seguridad Social y sean susceptibles de ser alquilados a terceros, 
-podrán hacerlo a precios de mercado.
-c) Las mutuas podrán percibir de las empresas que contribuyan eficazmente a la 
-reducción de las contingencias profesionales de la Seguridad Social parte de los incentivos 
-contemplados en el artículo 97.2, previo acuerdo de las partes. Reglamentariamente se 
-establecerá el límite máximo de participación de las mutuas en dichos incentivos.
-
-## Ficha `sub_div_057` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:7b62c7865791 · fuente: - · ingesta: - -->
-
-Artículo 131.  Aportaciones de datos de Seguridad Social por medios electrónicos.
-A efectos de la gestión recaudatoria de los recursos del sistema de la Seguridad Social, 
-el titular del Ministerio de Empleo y Seguridad Social podrá determinar los supuestos y 
-condiciones en que las empresas deberán presentar por medios electrónicos los datos 
-relativos a sus actuaciones en materia de encuadramiento, cotización y recaudación en el 
-ámbito de la Seguridad Social, así como cualesquiera otros exigidos en su normativa.
-De igual modo, el titular del Ministerio de Empleo y Seguridad Social podrá determinar 
-los supuestos y condiciones en que las empresas deberán presentar por medios electrónicos 
-los partes de baja y alta, correspondientes a procesos de incapacidad temporal, de los 
-trabajadores a su servicio.
-
-Artículo 132.  Notificaciones de actos administrativos por medios electrónicos.
-1. Las notificaciones por medios electrónicos de actos administrativos en el ámbito de la 
-Seguridad Social se efectuarán en la sede electrónica de la Seguridad Social, respecto a los 
-sujetos obligados que se determinen por el titular del Ministerio de Empleo y Seguridad 
-Social así como respecto a quienes, sin estar obligados, hubiesen optado por dicha clase de 
-notificación.
-Los sujetos no obligados a ser notificados por medios electrónicos en la sede electrónica 
-de la Seguridad Social que no hubiesen optado por dicha forma de notificación serán 
-notificados en el domicilio que expresamente hubiesen indicado para cada procedimiento y, 
-en su defecto, en el que figure en los registros de la Administración de la Seguridad Social.
-2. Las notificaciones de los actos administrativos que traigan causa o se dicten como 
-consecuencia de los datos que deban comunicarse electrónicamente a través del Sistema 
-RED, realizadas a los autorizados para dicha transmisión, se efectuarán obligatoriamente 
-por medios electrónicos en la sede electrónica de la Seguridad Social, siendo válidas y 
-vinculantes a todos los efectos legales para las empresas y sujetos obligados a los que se 
-refieran dichos datos, salvo que estos últimos hubiesen manifestado su preferencia porque 
-dicha notificación en sede electrónica se les efectúe directamente a ellos o a un tercero.
-3. A los efectos previstos en el artículo 59.4 de la Ley 30/1992, de 26 de noviembre, las 
-notificaciones realizadas en la sede electrónica de la Seguridad Social se entenderán 
-rechazadas, cuando, existiendo constancia de la puesta a disposición del interesado del acto 
-objeto de notificación, transcurran diez días naturales sin que se acceda a su contenido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3548 –
-4. En los supuestos previstos en el artículo 59.5 de la Ley 30/1992, de 26 de noviembre, 
-las notificaciones que no hayan podido realizarse en la sede electrónica de la Seguridad 
-Social o en el domicilio del interesado, conforme a lo indicado en los apartados anteriores, se 
-practicarán exclusivamente por medio de un anuncio publicado en el «Boletín Oficial del 
-Estado», de acuerdo con la disposición adicional vigésima primera de la citada ley.
-Fuera de los supuestos indicados en el párrafo anterior, los anuncios, acuerdos, 
-resoluciones y comunicaciones emitidos por la Administración de la Seguridad Social en 
-ejercicio de sus competencias, y cualesquiera otras informaciones de interés general de 
-dicha administración, se publicarán en el Tablón de Anuncios de la Seguridad Social, situado 
-en su sede electrónica y gestionado por la Secretaría de Estado de la Seguridad Social. Esta 
-publicación tendrá carácter complementario con relación a aquellos actos en que una norma 
-exija su publicación por otros medios.
-Las publicaciones en dicho tablón se efectuarán en los términos que se determinen por 
-orden del Ministerio de Empleo y Seguridad Social.
-CAPÍTULO IX
-Inspección e infracciones y sanciones en materia de Seguridad Social
-
-Artículo 133.  Competencias de la Inspección.
-1. La inspección en materia de Seguridad Social se ejercerá a través de la Inspección de 
-Trabajo y Seguridad Social, desarrollando las funciones y competencias que tiene atribuidas 
-por la Ley 23/2015, de 21 de julio, Ordenadora del Sistema de Inspección de Trabajo y 
-Seguridad Social, la presente ley y normas concordantes.
-2. Específicamente corresponderá a la Inspección de Trabajo y Seguridad Social:
-a) La vigilancia en el cumplimiento de las obligaciones que derivan de la presente ley y, 
-en especial, de los fraudes y morosidad en el ingreso y recaudación de cuotas de la 
-Seguridad Social.
-b) La inspección de la gestión, funcionamiento y cumplimiento de la legislación que les 
-sea de aplicación a las entidades colaboradoras en la gestión.
-c) La asistencia técnica a entidades y organismos de la Seguridad Social, cuando les sea 
-solicitada.
-3. Las competencias transcritas serán ejercidas de acuerdo con las facultades y 
-procedimientos establecidos en las disposiciones aplicables.
-4. Lo dispuesto en la presente ley en materia de inspección no será de aplicación a los 
-Regímenes Especiales de Funcionarios Civiles del Estado, Fuerzas Armadas y Funcionarios 
-al servicio de la Administración de Justicia, en tanto no se disponga otra cosa por el 
-Gobierno.
-
-Artículo 134.  Colaboración con la Inspección.
-Las entidades gestoras y colaboradoras y los servicios comunes de la Seguridad Social 
-prestarán su colaboración a la Inspección de Trabajo y Seguridad Social en orden a la 
-vigilancia que esta tiene atribuida respecto al cumplimiento de las obligaciones de 
-empresarios y trabajadores establecidas en la presente ley.
-
-Artículo 135.  Infracciones y sanciones.
-1. En materia de infracciones y sanciones, se estará a lo dispuesto en la presente ley y 
-en el texto refundido de la Ley sobre Infracciones y Sanciones en el Orden Social, aprobado 
-por el Real Decreto Legislativo 5/2000, de 4 de agosto.
-2. Las resoluciones relativas a las sanciones que las entidades gestoras de las 
-prestaciones impongan a los trabajadores y beneficiarios de prestaciones, conforme a lo 
-establecido en el artículo 47 del texto refundido de la Ley sobre Infracciones y Sanciones del 
-Orden Social, serán recurribles ante los órganos jurisdiccionales del orden social, previa 
-reclamación ante la entidad gestora competente en la forma prevista en el artículo 71 de la 
-Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3549 –
-TÍTULO II
-Régimen General de la Seguridad Social
-CAPÍTULO I
-Campo de aplicación
-
-## Ficha `sub_div_058` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:158d51195196 · fuente: - · ingesta: - -->
-
-Artículo 146.  Cotización por accidentes de trabajo y enfermedades profesionales.
-1. No obstante lo dispuesto en el artículo anterior, la cotización por las contingencias de 
-accidentes de trabajo y enfermedades profesionales se realizará mediante la aplicación de 
-los tipos de cotización establecidos para cada actividad económica, ocupación, o situación 
-en la tarifa de primas establecida legalmente. Para el cálculo de dichos tipos de cotización se 
-computará el coste de las prestaciones y las exigencias de los servicios preventivos y 
-rehabilitadores.
-2. De igual forma se podrán establecer, para las empresas que ofrezcan riesgos de 
-enfermedades profesionales, tipos adicionales a la cotización de accidentes de trabajo, en 
-relación a la peligrosidad de la industria o clase de trabajo y a la eficacia de los medios de 
-prevención empleados.
-3. La cuantía de los tipos de cotización a que se refieren los apartados anteriores podrá 
-reducirse en el supuesto de empresas que se distingan por el empleo de medios eficaces de 
-prevención. Asimismo, dicha cuantía podrá aumentarse en el caso de empresas que 
-incumplan sus obligaciones en materia de seguridad y salud en el trabajo. La reducción y el 
-aumento previstos en este apartado no podrán exceder del 10 por ciento de los tipos de 
-cotización, si bien el aumento podrá llegar hasta un 20 por ciento en caso de reiterado 
-incumplimiento de las aludidas obligaciones.
-4. Los empresarios que ocupen a trabajadores, a quienes en razón de su actividad les 
-resulte de aplicación un coeficiente reductor de la edad de jubilación, deberán cotizar por el 
-tipo de cotización por accidentes de trabajo y enfermedades profesionales más alto de los 
-establecidos, siempre y cuando el establecimiento de ese coeficiente reductor no lleve 
-aparejada una cotización adicional por tal concepto.
-Lo previsto en este apartado no será de aplicación a los empresarios que ocupen a 
-trabajadores incluidos en el ámbito de aplicación del Real Decreto 1539/2003, de 5 de 
-diciembre, por el que se establecen coeficientes reductores de la edad de jubilación a favor 
-de los trabajadores que acreditan un grado importante de discapacidad. Tampoco resultará 
-de aplicación a los trabajadores embarcados en barcos de pesca hasta 10 Toneladas de 
-Registro Bruto incluidos en el Régimen Especial de Trabajadores del Mar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3554 –
-
-## Ficha `sub_div_059` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:b21114817c7e · fuente: - · ingesta: - -->
-
-Artículo 148.  Topes máximo y mínimo de la base de cotización.
-1. El tope máximo de la base de cotización, único para todas las actividades, categorías 
-profesionales y contingencias incluidas en este Régimen, será el establecido, para cada año, 
-en la correspondiente Ley de Presupuestos Generales del Estado.
-2. El tope máximo de la base de cotización así establecido será aplicable igualmente en 
-los casos de pluriempleo. A los efectos de esta ley se entenderá por pluriempleo la situación 
-de quien trabaje en dos o más empresas distintas, en actividades que den lugar a su 
-inclusión en el campo de aplicación de este Régimen General.
-3. La base de cotización tendrá como tope mínimo la cuantía establecida en el artículo 
-19.2.
-4. El Ministerio de Empleo y Seguridad Social adecuará, en función de los días y horas 
-trabajados, los topes mínimos y las bases mínimas fijados para cada grupo de categorías 
-profesionales, en relación con los supuestos en que, por disposición legal, se establezca 
-expresamente la cotización por días o por horas.
-
-Artículo 149.  Cotización adicional por horas extraordinarias.
-La remuneración que obtengan los trabajadores por el concepto de horas 
-extraordinarias, con independencia de su cotización a efectos de accidentes de trabajo y 
-enfermedades profesionales, estará sujeta a una cotización adicional por parte de 
-empresarios y trabajadores, con arreglo a los tipos que se establezcan en la correspondiente 
-Ley de Presupuestos Generales del Estado.
-La cotización adicional por horas extraordinarias estructurales que superen el tope 
-máximo de ochenta horas establecido en el artículo 35.2 del texto refundido de la Ley del 
-Estatuto de los Trabajadores se efectuará mediante la aplicación del tipo general de 
-cotización establecido para las horas extraordinarias en la Ley de Presupuestos Generales 
-del Estado.
-
-Artículo 150.  Normalización.
-El Ministerio de Empleo y Seguridad Social establecerá la normalización de las bases de 
-cotización que resulten con arreglo a lo establecido en la presente sección.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3556 –
-Subsección 2.ª Cotización en supuestos especiales
-
-Artículo 151.  Cotización adicional en contratos de duración determinada.
-1. Los contratos de duración determinada inferior a 30 días tendrán una cotización 
-adicional a cargo del empresario a la finalización del mismo.
-2. Dicha cotización adicional se calculará multiplicando por tres la cuota resultante de 
-aplicar a la base mínima diaria de cotización del grupo 8 del Régimen General de la 
-Seguridad Social para contingencias comunes, el tipo general de cotización a cargo de la 
-empresa para la cobertura de las contingencias comunes.
-3. Esta cotización adicional no se aplicará a los contratos a los que se refiere este 
-artículo, cuando sean celebrados con trabajadores incluidos en el Sistema Especial para 
-Trabajadores por Cuenta Ajena Agrarios, en el Sistema Especial para Empleados de Hogar, 
-en el Régimen Especial para la Minería del Carbón, o en la relación laboral especial de las 
-personas artistas que desarrollan su actividad en las artes escénicas, audiovisuales y 
-musicales, así como de las personas que realizan actividades, técnicas o auxiliares 
-necesarias para el desarrollo de dicha actividad; ni a los contratos por sustitución.
-
-Artículo 152.  Cotización al Régimen General a partir de la edad de jubilación.
-1. Las empresas y las personas trabajadoras quedarán exentas de cotizar a la Seguridad 
-Social por contingencias comunes, salvo por incapacidad temporal derivada de dichas 
-contingencias, respecto de los trabajadores por cuenta ajena y de los socios trabajadores o 
-de trabajo de las cooperativas, una vez hayan alcanzado la edad de acceso a la pensión de 
-jubilación que en cada caso resulte de aplicación según lo establecido en el artículo 205.1.a).
-2. La exención en la cotización prevista en este artículo comprenderá también las 
-aportaciones por desempleo, Fondo de Garantía Salarial y formación profesional.
-3. Las exenciones establecidas en este artículo no serán aplicables a las cotizaciones 
-relativas a trabajadores que presten sus servicios en las administraciones públicas o en los 
-organismos públicos regulados en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del 
-Sector Público.
-4. Los períodos en los que resulte de aplicación la exención prevista en este artículo 
-serán computados como cotizados a los efectos de acceso y determinación de la cuantía de 
-las prestaciones. La base reguladora de la prestación se determinará, en relación con estos 
-períodos, conforme a lo dispuesto en el artículo 161.4.
-
-Artículo 153.  Cotización en supuestos de compatibilidad de jubilación y trabajo.
-Durante la realización de un trabajo por cuenta ajena compatible con la pensión de 
-jubilación, en los términos establecidos en el artículo 214, los empresarios y los trabajadores 
-cotizarán al Régimen General únicamente por incapacidad temporal y por contingencias 
-profesionales, según la normativa reguladora de dicho Régimen, si bien quedarán sujetos a 
-una cotización especial de solidaridad del 9 por ciento sobre la base de cotización por 
-contingencias comunes, no computable a efectos de prestaciones, que se distribuirá entre 
-ellos, corriendo a cargo del empresario el 7 por ciento y del trabajador el 2 por ciento.
-
-## Ficha `sub_div_060` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:c61cdf69b36c · fuente: - · ingesta: - -->
-
-Artículo 153 bis.  Cotización en los supuestos de reducción de jornada o suspensión de 
-contrato.
-En los supuestos de reducción temporal de jornada o suspensión temporal del contrato 
-de trabajo, ya sea por decisión del empresario al amparo de lo establecido en los artículos 
-47 o 47 bis del texto refundido de la Ley del Estatuto de los Trabajadores, o en virtud de 
-resolución judicial adoptada en el seno de un procedimiento concursal, la empresa está 
-obligada al ingreso de las cuotas correspondientes a la aportación empresarial.
-En caso de causarse derecho a la prestación por desempleo o a la prestación a la que 
-se refiere la disposición adicional cuadragésima primera, corresponde a la entidad gestora 
-de la prestación el ingreso de la aportación del trabajador en los términos previstos en el 
-artículo 273.2 y en dicha disposición adicional, respectivamente.
-En estos supuestos, las bases de cotización a la Seguridad Social para el cálculo de la 
-aportación empresarial por contingencias comunes y por contingencias profesionales, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3557 –
-estarán constituidas por el promedio de las bases de cotización en la empresa afectada 
-correspondientes a dichas contingencias de los seis meses naturales inmediatamente 
-anteriores al mes anterior al del inicio de cada situación de reducción de jornada o 
-suspensión del contrato. Para el cálculo de dicho promedio, se tendrá en cuenta el número 
-de días en situación de alta, en la empresa de que se trate, durante el período de los seis 
-meses indicados.
-Las bases de cotización calculadas conforme a lo indicado anteriormente se reducirán, 
-en los supuestos de reducción temporal de jornada, en función de la jornada de trabajo no 
-realizada.
-No obstante, en los supuestos en que la persona trabajadora haya causado alta en la 
-empresa en el mes anterior al inicio de cada situación, o en el mismo mes del inicio de la 
-situación, para el cálculo de dicho promedio se tomarán las bases de cotización en la 
-empresa afectada correspondiente al mes inmediatamente anterior al del inicio de la 
-situación, o al mes del inicio de situación, respectivamente.
-Durante los períodos de suspensión temporal de contrato de trabajo y de reducción 
-temporal de jornada, respecto de la jornada de trabajo no realizada, no resultarán de 
-aplicación las normas de cotización correspondientes a las situaciones de incapacidad 
-temporal, descanso por nacimiento y cuidado de menor, y riesgo durante el embarazo y la 
-lactancia natural.
-
-Artículo 153 ter.  Cotización de las personas pensionistas de jubilación cuando realicen 
-actividades artísticas.
-Durante la realización de un trabajo por cuenta ajena regulado en el artículo 249 quater 
-compatible con la pensión de jubilación, los empresarios estarán obligados a solicitar el alta 
-y cotizar en el Régimen General de la Seguridad Social únicamente por contingencias 
-profesionales, según la normativa reguladora de dicho régimen, si bien quedarán sujetos a 
-una cotización especial de solidaridad del 9 por ciento sobre la base de cotización por 
-contingencias comunes, no computable a efectos de prestaciones, que se distribuirá entre 
-empresario y trabajador, quedando a cargo del empresario el 7 por ciento y del trabajador el 
-2 por ciento.
-Sección 3.ª Recaudación
-
-Artículo 154.  Normas generales.
-1. A efectos de lo dispuesto en el capítulo III del título I de esta ley, los empresarios y, en 
-su caso, las personas señaladas en los artículos 18 y 168.1 y 2, serán los obligados a 
-ingresar la totalidad de las cuotas de este Régimen General en el plazo, lugar y forma 
-establecidos en esta ley y en sus normas de aplicación y desarrollo.
-2. Serán imputables a los sujetos responsables del cumplimiento de la obligación de 
-cotizar los recargos y el interés de demora establecidos en los artículos 30 y 31.
-3. El ingreso de las cuotas fuera de plazo reglamentario se efectuará con arreglo al tipo 
-de cotización vigente en la fecha en que las cuotas se devengaron.
-CAPÍTULO III
-Aspectos comunes de la acción protectora
-
-Artículo 155.  Alcance de la acción protectora.
-1. La acción protectora del Régimen General será la establecida en el artículo 42, con 
-excepción de la protección por cese de actividad y las prestaciones no contributivas.
-Las prestaciones y beneficios se facilitarán en las condiciones que se determinan en el 
-presente título y en sus disposiciones reglamentarias.
-2. En el supuesto de asimilación a trabajadores por cuenta ajena a que se refiere el 
-artículo 136.2.q), la propia norma en la que se disponga dicha asimilación determinará el 
-alcance de la protección otorgada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3558 –
-
-## Ficha `sub_div_061` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:eb351fd95931 · fuente: - · ingesta: - -->
-
-Artículo 241.  Mejora por establecimiento de tipos de cotización adicionales.
-El Ministerio de Empleo y Seguridad Social, a instancia de los interesados, podrá 
-aprobar cotizaciones adicionales efectuadas mediante el aumento del tipo de cotización al 
-que se refiere el artículo 145, con destino a la revalorización de las pensiones u otras 
-prestaciones periódicas ya causadas y financiadas con cargo al mismo o para mejorar las 
-futuras.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3601 –
-Sección 2.ª Disposiciones sobre seguridad y salud en el trabajo en el Régimen 
-General
-
-Artículo 242.  Incumplimientos en materia de accidentes de trabajo.
-El incumplimiento por parte de las empresas de las órdenes de la Inspección de Trabajo 
-y Seguridad Social y de las resoluciones de la autoridad laboral en materia de paralización 
-de trabajos que no cumplan las normas de seguridad y salud se equiparará, respecto de los 
-accidentes de trabajo que en tal caso pudieran producirse, a la falta de formalización de la 
-protección por dicha contingencia de los trabajadores afectados, con independencia de 
-cualquier otra responsabilidad o sanción a que hubiera lugar.
-
-Artículo 243.  Normas específicas para enfermedades profesionales.
-1. Todas las empresas que hayan de cubrir puestos de trabajo con riesgo de 
-enfermedades profesionales están obligadas a practicar un reconocimiento médico previo a 
-la admisión de los trabajadores que hayan de ocupar aquellos y a realizar los 
-reconocimientos periódicos que para cada tipo de enfermedad se establezcan en las normas 
-que, al efecto, apruebe el Ministerio de Empleo y Seguridad Social.
-2. Los reconocimientos serán a cargo de la empresa y tendrán el carácter de obligatorios 
-para el trabajador, a quien abonará aquella, si a ello hubiera lugar, los gastos de 
-desplazamiento y la totalidad del salario que por tal causa pueda dejar de percibir.
-3. Las indicadas empresas no podrán contratar trabajadores que en el reconocimiento 
-médico no hayan sido calificados como aptos para desempeñar los puestos de trabajo de 
-que se trate. Igual prohibición se establece respecto a la continuación del trabajador en su 
-puesto de trabajo cuando no se mantenga la declaración de aptitud en los reconocimientos 
-sucesivos.
-4. Las disposiciones de aplicación y desarrollo determinarán los casos excepcionales en 
-los que, por exigencias de hecho de la contratación laboral, se pueda conceder un plazo 
-para efectuar los reconocimientos inmediatamente después de la iniciación del trabajo.
-
-Artículo 244.  Responsabilidades por falta de reconocimientos médicos.
-1. Las entidades gestoras y las colaboradoras con la Seguridad Social están obligadas, 
-antes de tomar a su cargo la protección por accidente de trabajo y enfermedad profesional 
-del personal empleado en empresas con riesgo específico de esta última contingencia, a 
-conocer el certificado del reconocimiento médico previo a que se refiere el artículo anterior, 
-haciendo constar en la documentación correspondiente que tal obligación ha sido cumplida. 
-De igual forma deberán conocer las entidades mencionadas los resultados de los 
-reconocimientos médicos periódicos.
-2. El incumplimiento por parte de la empresa de la obligación de efectuar los 
-reconocimientos médicos previos o periódicos la constituirá en responsable directa de todas 
-las prestaciones que puedan derivarse, en tales casos, de enfermedad profesional, tanto si 
-la empresa estuviera asociada a una mutua colaboradora con la Seguridad Social, como si 
-tuviera cubierta la protección de dicha contingencia en una entidad gestora.
-3. El incumplimiento por las mutuas de lo dispuesto en el apartado 1 les hará incurrir en 
-las siguientes responsabilidades:
-a) Obligación de ingresar en el Fondo de Contingencias Profesionales de la Seguridad 
-Social a que se refiere el artículo 97, el importe de las primas percibidas, con un recargo que 
-podrá llegar al 100 por ciento de dicho importe.
-b) Obligación de ingresar, con el destino antes fijado, una cantidad igual a la que 
-equivalgan las responsabilidades a cargo de la empresa, en los supuestos a que se refiere el 
-apartado anterior de este artículo, incluyéndose entre tales responsabilidades las que 
-procedan de acuerdo con lo dispuesto en el artículo 164.
-c) Anulación, en caso de reincidencia, de la autorización para colaborar en la gestión.
-d) Cualesquiera otras responsabilidades que procedan de acuerdo con lo dispuesto en 
-esta ley y en sus disposiciones de aplicación y desarrollo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3602 –
-CAPÍTULO XVII
-Disposiciones aplicables a determinados trabajadores del Régimen General
-Sección 1.ª Trabajadores contratados a tiempo parcial
-
-Artículo 245.  Protección social.
-1. La protección social derivada de los contratos de trabajo a tiempo parcial se regirá por 
-el principio de asimilación del trabajador a tiempo parcial al trabajador a tiempo completo y 
-específicamente por lo establecido en este capítulo y en los artículos 269.2 y 270.1 con 
-relación a la protección por desempleo.
-2. Las reglas contenidas en esta sección se aplicarán a los trabajadores con contrato a 
-tiempo parcial, de relevo a tiempo parcial y contrato fijo-discontinuo, de conformidad con lo 
-establecido en los artículos 12 y 16 del texto refundido de la Ley del Estatuto de los 
-Trabajadores, comprendidos en el campo de aplicación del Régimen General, incluidos los 
-trabajadores a tiempo parcial o fijos discontinuos pertenecientes al Sistema Especial para 
-Empleados de Hogar, sin perjuicio de las particularidades en función de cada modalidad de 
-contrato.
-
-Artículo 246.  Cotización.
-1. La base de cotización a la Seguridad Social y de las aportaciones que se recaudan 
-conjuntamente con las cuotas de aquella será siempre mensual y estará constituida por las 
-retribuciones efectivamente percibidas en función de las horas trabajadas, tanto ordinarias 
-como complementarias.
-2. La base de cotización así determinada no podrá ser inferior a las cantidades que 
-reglamentariamente se determinen.
-3. Las horas complementarias cotizarán a la Seguridad Social sobre las mismas bases y 
-tipos que las horas ordinarias.
-
-## Ficha `sub_div_062` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:dcdb89b5c2cf · fuente: - · ingesta: - -->
-
-Artículo 290.  Trabajadores contratados para la formación y aprendizaje.
-1. La cotización por la contingencia de desempleo en el contrato para la formación y el 
-aprendizaje se efectuará por la cuota fija resultante de aplicar a la base mínima 
-correspondiente a las contingencias de accidentes de trabajo y enfermedades profesionales 
-el mismo tipo de cotización y distribución entre empresario y trabajador establecidos para el 
-contrato en prácticas.
-2. Para determinar la base reguladora y la cuantía de la prestación por desempleo se 
-aplicará lo establecido en el artículo 270 de esta ley.
-
-Artículo 291.  Trabajadores del Régimen Especial de la Seguridad Social de los 
-Trabajadores del Mar.
-Sin perjuicio de lo establecido en el artículo 19 de esta ley, a las bases de cotización para 
-desempleo en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar les 
-será también de aplicación lo dispuesto en el artículo 11 de la Ley 47/2015, de 21 de 
-octubre, reguladora de la protección social de las personas trabajadoras del sector marítimo-
-pesquero.
-
-Artículo 292.  Militares profesionales de tropa y marinería.
-1. Los militares profesionales de tropa y marinería que mantienen una relación de 
-servicios de carácter temporal se encontrarán en situación legal de desempleo, a efectos de 
-la protección correspondiente, cuando finalice el compromiso que tengan suscrito o se 
-resuelva el mismo por causas independientes de su voluntad.
-2. La prestación o el subsidio por desempleo serán compatibles con la asignación de 
-reservista de especial disponibilidad. No obstante, el importe de esa asignación se 
-computará como renta a efectos del subsidio por desempleo en los términos indicados en el 
-artículo 275.2.
-3. Los militares profesionales de tropa y marinería que pasen a encontrarse en situación 
-de desempleo, serán objeto de un seguimiento activo e individualizado por parte del 
-Ministerio de Defensa, en colaboración con el Ministerio de Empleo y Seguridad Social, con 
-el objeto de facilitarles una rápida integración en el mercado laboral.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3635 –
-CAPÍTULO VI
-Régimen financiero y gestión de las prestaciones
-
-Artículo 293.  Financiación.
-1. La acción protectora regulada en este título se financiará mediante la cotización de 
-empresarios y trabajadores y la aportación del Estado.
-2. La cuantía de la aportación del Estado será cada año la fijada en la correspondiente 
-Ley de Presupuestos Generales del Estado.
-
-Artículo 294.  Entidad gestora.
-1. Corresponde al Servicio Público de Empleo Estatal gestionar las funciones y servicios 
-derivados de las prestaciones de protección por desempleo y declarar el reconocimiento, 
-suspensión, extinción y reanudación de las prestaciones, sin perjuicio de las atribuciones 
-reconocidas a los órganos competentes de la Administración laboral en materia de 
-sanciones.
-2. Las empresas colaborarán con la entidad gestora asumiendo el pago delegado de la 
-prestación por desempleo en los supuestos y en las condiciones que reglamentariamente se 
-determinen.
-
-Artículo 295.  Reintegro de pagos indebidos.
-1. Corresponde a la entidad gestora competente declarar y exigir la devolución de las 
-prestaciones indebidamente percibidas por los trabajadores y el reintegro de las 
-prestaciones de cuyo pago sea directamente responsable el empresario.
-Transcurrido el respectivo plazo fijado para el reintegro de las prestaciones 
-indebidamente percibidas o de responsabilidad empresarial sin haberse efectuado el mismo, 
-corresponderá a la Tesorería General de la Seguridad Social proceder a su recaudación en 
-vía ejecutiva de conformidad con las normas reguladoras de la gestión recaudatoria de la 
-Seguridad Social, devengándose el recargo y el interés de demora en los términos y 
-condiciones establecidos en esta ley.
-2. Para el ejercicio de esta competencia la entidad gestora podrá concertar los servicios 
-que considere convenientes con la Tesorería General de la Seguridad Social o con 
-cualquiera de las administraciones públicas.
-3. La entidad gestora podrá conceder la compensación parcial, así como el 
-fraccionamiento de pago para el reintegro de las prestaciones por desempleo indebidamente 
-percibidas, en los términos y condiciones que se establezcan reglamentariamente, a solicitud 
-del sujeto responsable del mismo, que deberá ser presentada con anterioridad al inicio de su 
-recaudación en vía ejecutiva. Tanto la compensación parcial como el fraccionamiento del 
-pago comprenderán el principal de la deuda, así como el recargo que fuera exigible en la 
-fecha de su solicitud. Además, el fraccionamiento del pago devengará intereses, desde el 
-momento de su concesión hasta la fecha de pago, conforme al interés de demora que se 
-encuentre vigente en cada momento durante su duración.
-
-Artículo 296.  Pago de las prestaciones.
-1. La entidad gestora deberá dictar resolución motivada, reconociendo o denegando el 
-derecho a las prestaciones por desempleo, en el plazo de los quince días siguientes a la 
-fecha en que se hubiera formulado la solicitud en tiempo y forma.
-2. El pago de la prestación será efectuado por la entidad gestora o por la propia 
-empresa, en los supuestos y en las condiciones que reglamentariamente se determinen.
-3. Cuando así lo establezca algún programa de fomento del empleo, la entidad gestora 
-podrá abonar de una sola vez el valor actual del importe, total o parcial, de la prestación por 
-desempleo de nivel contributivo a que tenga derecho el trabajador y que esté pendiente por 
-percibir.
-Asimismo, podrá abonar a través de pagos parciales el importe de la prestación por 
-desempleo de nivel contributivo a que tenga derecho el trabajador para subvencionar la 
-cotización del mismo a la Seguridad Social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3636 –
-4. Cuando así lo establezca algún programa de fomento de empleo para facilitar la 
-movilidad geográfica, la entidad gestora podrá abonar el importe de un mes de la duración 
-de las prestaciones por desempleo o de tres meses de la duración del subsidio por 
-desempleo, pendientes por percibir, a los beneficiarios de las mismas para ocupar un empleo 
-que implique cambio de la localidad de residencia.
-
-## Ficha `sub_div_063` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:50054e863758 · fuente: - · ingesta: - -->
-
-Artículo 288.  Protección por desempleo de los trabajadores agrarios eventuales residentes 
-en Andalucía y Extremadura.
-1. Los trabajadores por cuenta ajena eventuales agrarios, incluidos en el Sistema 
-Especial para Trabajadores por Cuenta Ajena Agrarios y residentes en las Comunidades 
-Autónomas de Andalucía y Extremadura, tendrán derecho a la protección regulada en el 
-artículo anterior.
-2. Asimismo tendrán derecho al subsidio por desempleo regulado por el Real Decreto 
-5/1997, de 10 de enero, por el que se regula el subsidio por desempleo en favor de los 
-trabajadores eventuales incluidos en el Régimen Especial Agrario de la Seguridad Social, y 
-por el apartado siguiente o bien a la renta agraria regulada por el Real Decreto 426/2003, de 
-11 de abril, por el que se regula la renta agraria para los trabajadores eventuales incluidos en 
-el Régimen Especial Agrario de la Seguridad Social residentes en las Comunidades 
-Autónomas de Andalucía y Extremadura, cuando en el momento de producirse su situación 
-de desempleo acrediten su condición de trabajadores eventuales agrarios y reúnan los 
-requisitos exigidos en dichas normas, con las particularidades que se señalan a 
-continuación:
-a) Las referencias al Régimen Especial Agrario de la Seguridad Social y al censo de 
-dicho régimen se entenderán hechas al Régimen General de la Seguridad Social y a la 
-inclusión en el Sistema Especial para Trabajadores por Cuenta Ajena Agrarios.
-b) Las referencias a las jornadas reales cotizadas se entenderán hechas al número 
-efectivo de jornadas reales trabajadas mientras el trabajador permanece incluido en el 
-Sistema Especial para Trabajadores por Cuenta Ajena Agrarios. Para computar dichas 
-jornadas, si se mantiene el alta y la cotización en su modalidad mensual, en un mes 
-completo se computarán veintitrés jornadas reales trabajadas y por periodos en alta y 
-cotizados inferiores al mes se aplicará esa equivalencia para determinar las jornadas reales 
-trabajadas que correspondan.
-c) La entidad gestora abonará directamente a la Tesorería General de la Seguridad 
-Social la cotización al Régimen General de la Seguridad Social dentro del Sistema Especial 
-para Trabajadores por Cuenta Ajena Agrarios durante el período de percepción del subsidio 
-agrario o de la renta agraria, aplicando al tope mínimo de cotización vigente en cada 
-momento el tipo de cotización que corresponda a los periodos de inactividad.
-3. Solo podrán ser beneficiarios del subsidio por desempleo regulado en el Real Decreto 
-5/1997, de 10 de enero, aquellos desempleados que, reuniendo los requisitos exigidos en el 
-mismo, hayan sido beneficiarios de dicho subsidio en alguno de los tres años naturales 
-inmediatamente anteriores a la fecha de solicitud del mismo.
-Las personas trabajadoras en la fecha de solicitud del subsidio deberán suscribir un 
-acuerdo de actividad en los términos a que se refiere el artículo 3 de la Ley 3/2023, de 28 de 
-febrero, de Empleo.
-
-Artículo 289.  Cotización durante la percepción de las prestaciones.
-1. La cotización a la Seguridad Social durante la percepción de la prestación por 
-desempleo de nivel contributivo o del subsidio por desempleo de nivel asistencial se abonará 
-por la entidad gestora directamente a la Tesorería General de la Seguridad Social, en los 
-términos establecidos en este artículo.
-2. Durante la percepción de la prestación por desempleo de nivel contributivo, la base de 
-cotización a la Seguridad Social de aquellos trabajadores por los que exista obligación legal 
-de cotizar será la establecida, con carácter general, en la correspondiente Ley de 
-Presupuestos Generales del Estado tanto en los supuestos de extinción de la relación 
-laboral como en los de suspensión de esta y de reducción de jornada, calculada en función 
-de las bases correspondientes a los períodos de actividad.
-El tipo de cotización será el correspondiente a los períodos de inactividad, a que se 
-refiere el artículo 255.3.
-Durante la percepción de la prestación por desempleo, el 73,50 por ciento de la 
-aportación del trabajador a la Seguridad Social correrá a cargo de la entidad gestora, siendo 
-el 26,50 por ciento restante a cargo del trabajador y descontándose de la cuantía de la 
-prestación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3634 –
-3. Durante la percepción del subsidio por desempleo del artículo 274, la base de 
-cotización a la Seguridad Social será el tope mínimo de cotización vigente en cada momento 
-en el Régimen General.
-El tipo de cotización será el correspondiente a los períodos de inactividad y se cotizará 
-exclusivamente por la contingencia de jubilación en los casos en los que así venga 
-establecido en el artículo 280, aplicando a la cuota el coeficiente reductor que se determine 
-por el Ministerio de Empleo y Seguridad Social.
-Durante la percepción de los subsidios por desempleo en los que le corresponda cotizar 
-por jubilación, la entidad gestora tendrá a su cargo la parte de cotización que se establezca, 
-por los días que se perciban de subsidio, conforme a la base y el tipo indicados en el párrafo 
-anterior, correspondiendo el resto de la cotización al trabajador, que será descontado de la 
-cuantía del subsidio y se abonará a la Tesorería General de la Seguridad Social, en su 
-totalidad, por la entidad gestora.
-4. Durante los períodos en los que la entidad gestora esté obligada a cotizar, los 
-beneficiarios a los que se haya reconocido el derecho a la percepción de la prestación o de 
-los subsidios por desempleo o de la renta agraria, en los términos establecidos en los 
-artículos anteriores, deberán permanecer en el Sistema Especial para Trabajadores por 
-Cuenta Ajena Agrarios.
-5. En el caso de los trabajadores agrarios eventuales cuando para la obtención de la 
-prestación se hayan computado cotizaciones efectuadas a distintos regímenes o sistemas de 
-la Seguridad Social, la cotización a la Seguridad Social durante la percepción de las 
-prestaciones se efectuará al régimen o sistema en el que se acredite un mayor período 
-cotizado.
-Sección 2.ª Otros colectivos
-
-## Ficha `sub_div_064` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:49ed3dd6516c · fuente: - · ingesta: - -->
-
-Artículo 313 bis.  Cotización de los artistas con bajos ingresos integrados en el Régimen 
-Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos.
-1. La base de cotización por contingencias comunes de los artistas de bajos ingresos 
-integrados en el Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta 
-Propia o Autónomos se determinará por la Ley de Presupuestos Generales del Estado.
-A estos efectos, se considerarán como artistas autónomos de bajos ingresos aquellos 
-cuyos rendimientos netos durante cada ejercicio determinados conforme a lo establecido en 
-el artículo 308.1.c), sean iguales o inferiores a los establecidos en la disposición adicional 
-primera del Real Decreto-ley 5/2022, de 22 de marzo, por el que se adapta el régimen de la 
-relación laboral de carácter especial de las personas dedicadas a las actividades artísticas, 
-así como a las actividades técnicas y auxiliares necesarias para su desarrollo, y se mejoran 
-las condiciones laborales del sector.
-La base de cotización establecida conforme a los párrafos anteriores resultará de 
-aplicación, en los términos establecidos en el artículo 308.1.a), una vez solicitada 
-expresamente por el trabajador autónomo, a través de los procedimientos automatizados 
-que establezca específicamente la Tesorería General de la Seguridad Social. Dicha base de 
-cotización se aplicará con los mismos efectos temporales a los establecidos con carácter 
-general para los cambios de base de cotización del Régimen Especial de Trabajadores por 
-Cuenta Propia o Autónomos en función de la fecha de solicitud de dicha base de cotización, 
-salvo que esta solicitud se haya realizado junto con la solicitud de alta, en cuyo caso se 
-aplicará desde la fecha de efectos de esta.
-2. Cuando en el procedimiento de regularización de cuotas previsto en el artículo 
-308.1.c) se compruebe que el promedio de los rendimientos netos mensuales efectivamente 
-obtenidos es igual o inferior al promedio mensual de los rendimientos a que se refiere el 
-párrafo segundo del apartado 1, no se procederá a la citada regularización de cuotas, salvo 
-que el Organismo Estatal Inspección de Trabajo y Seguridad Social verifique la falta de 
-condición de artista del trabajador autónomo en el periodo anual de que se trate, en cuyo 
-caso se procederá a la regularización de cuotas hasta la base mínima de cotización del 
-tramo 1 de la tabla reducida de bases de cotización establecida para este régimen especial. 
-A tal efecto, la Tesorería General de la Seguridad Social suministrará la información oportuna 
-al citado Organismo Estatal.
-Cuando en el citado procedimiento de regularización de cuotas se compruebe que el 
-promedio de los rendimientos netos mensuales efectivamente obtenidos es superior al 
-promedio mensual de los rendimientos a que se refiere el párrafo segundo del apartado 1, se 
-procederá a dicha regularización de cuotas conforme a lo establecido en el artículo 308.1.c).
-3. El plazo reglamentario de ingreso de las cuotas será el establecido con carácter 
-general, salvo que el interesado solicite expresamente, a través de los procedimientos 
-automatizados que establezca la Tesorería General de la Seguridad Social, que el plazo de 
-ingreso de las cuotas sea trimestral, de forma que las cuotas correspondientes a los meses 
-de enero, febrero y marzo se ingresen en el mes de abril; las cuotas correspondientes a los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3646 –
-meses de abril, mayo y junio, se ingresen en el mes de julio; las cuotas correspondientes a 
-los meses de julio, agosto y septiembre, se ingresen en el mes de octubre; y las cuotas 
-correspondientes a los meses de octubre, noviembre y diciembre, se ingresen en el mes de 
-enero del año siguiente.
-Las solicitudes presentadas en cada trimestre natural surtirán efectos a partir del primer 
-mes del trimestre natural posterior.
-CAPÍTULO III
-Acción protectora
-Sección 1.ª Contingencias protegibles
-
-Artículo 314.  Alcance de la acción protectora.
-La acción protectora de este régimen especial será la establecida en el artículo 42, con 
-excepción de la protección por desempleo y las prestaciones no contributivas.
-Las prestaciones y beneficios se reconocerán en los términos y condiciones que se 
-determinan en el presente título y en sus disposiciones de aplicación y desarrollo.
-En todo caso, para el reconocimiento y abono de las prestaciones, los trabajadores 
-incluidos en este régimen especial han de cumplir el requisito de estar al corriente en el pago 
-de las cotizaciones previsto en el artículo 47.
-
-Artículo 315.  Cobertura de la incapacidad temporal.
-La cobertura de la contingencia por incapacidad temporal en este régimen especial 
-tendrá carácter obligatorio, salvo que se tenga cubierta dicha contingencia en razón de la 
-actividad realizada en otro régimen de la Seguridad Social. En este supuesto, podrá 
-acogerse voluntariamente a la cobertura de dicha contingencia, así como, en su caso, 
-renunciar a ella en los términos establecidos reglamentariamente.
-Lo previsto en el párrafo anterior se entiende sin perjuicio de las excepciones 
-establecidas en la disposición adicional vigésima octava respecto a los socios de 
-cooperativas que dispongan de un sistema intercooperativo de prestaciones sociales, 
-complementario al sistema público, y a los miembros de institutos de vida consagrada de la 
-Iglesia Católica.
-
-## Ficha `sub_div_065` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:bab0af6aab50 · fuente: - · ingesta: - -->
-
-Artículo 308.  Cotización y recaudación.
-
-1. Las personas trabajadoras por cuenta propia o autónomas incluidas en este régimen
-
-especial de acuerdo con lo establecido en el artículo 305, cotizarán en función de los
-
-rendimientos anuales obtenidos en el ejercicio de sus actividades económicas,
-
-empresariales o profesionales, en los términos señalados en los párrafos a), b) y c) de este
-
-apartado.
-
-A efectos de determinar la base de cotización en este régimen especial se tendrán en
-
-cuenta la totalidad de los rendimientos netos obtenidos por los referidos trabajadores,
-
-durante cada año natural, por sus distintas actividades profesionales o económicas, aunque
-
-el desempeño de algunas de ellas no determine su inclusión en el sistema de la Seguridad
-
-Social y con independencia de que las realicen a título individual o como socios o integrantes
-
-de cualquier tipo de entidad, con o sin personalidad jurídica, siempre y cuando no deban
-
-figurar por ellas en alta como trabajadores por cuenta ajena o asimilados a estos.
-
-En este sentido, la Ley de Presupuestos Generales del Estado establecerá anualmente
-
-una tabla general y una tabla reducida de bases de cotización para este régimen especial.
-
-Ambas tablas se dividirán en tramos consecutivos de importes de rendimientos netos
-
-mensuales. A cada uno de dichos tramos de rendimientos netos se asignará una base de
-
-cotización mínima mensual y una base de cotización máxima mensual.
-
-En el caso de la tabla general de rendimientos, el tramo 1 tendrá como límite inferior de
-
-rendimientos el importe de la base mínima de cotización establecida para el Régimen
-
-General de la Seguridad Social.
-
-La cotización a que se refiere este apartado se determinará en los términos siguientes:
-
-a) La base de cotización para todas las contingencias y situaciones amparadas por la
-
-acción protectora de este régimen especial se determinará durante cada año natural
-
-conforme a las siguientes reglas, así como a las demás condiciones que se determinen
-
-reglamentariamente:
-
-1.ª Las personas trabajadoras por cuenta propia o autónomas deberán elegir la base de
-
-cotización mensual que corresponda en función de su previsión del promedio mensual de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3641 –
-
-sus rendimientos netos anuales dentro de la tabla general de bases fijada en la respectiva
-
-Ley de Presupuestos Generales del Estado.
-
-2.ª Cuando prevean que el promedio mensual de sus rendimientos netos anuales pueda
-
-quedar por debajo del importe de aquellos que determinen la base mínima del tramo 1 de la
-
-tabla general establecida para cada ejercicio en este régimen especial, las personas
-
-trabajadoras por cuenta propia o autónomas deberán elegir una base de cotización mensual
-
-inferior a aquella, dentro de la tabla reducida de bases que se determinará al efecto,
-
-anualmente en la Ley de Presupuestos Generales del Estado.
-
-3.ª Las personas trabajadoras por cuenta propia o autónomas deberán cambiar su base
-
-de cotización, en los términos que se determinen reglamentariamente, a fin de ajustar su
-
-cotización anual a las previsiones que vayan teniendo de sus rendimientos netos anuales,
-
-pudiendo optar a tal efecto por cualquiera de las bases de cotización comprendidas en las
-
-tablas a que se refieren las reglas 1.ª y 2.ª, excepto en los supuestos a que se refieren las
-
-reglas 4.ª y 5.ª
-
-4.ª Los familiares de las personas trabajadoras por cuenta propia o autónomas incluidas
-
-en este régimen especial al amparo de lo establecido en el artículo 305.2.k), así como las
-
-personas trabajadoras por cuenta propia o autónomas incluidas en este régimen especial al
-
-amparo de lo establecido en las letras b) y e) del artículo 305.2 de esta ley no podrán elegir
-
-una base de cotización mensual inferior a aquella que determine la correspondiente Ley de
-
-Presupuestos Generales del Estado como base de cotización mínima para contingencias
-
-comunes para los trabajadores incluidos en el Régimen General de la Seguridad Social del
-
-grupo de cotización 7. A tal efecto, en el procedimiento de regularización a que se refiere el
-
-apartado c) del presente artículo, la base de cotización definitiva no podrá ser inferior a dicha
-
-base mínima.
-
-Para la aplicación de esta base de cotización mínima bastará con haber figurado noventa
-
-días en alta en este régimen especial, en cualquiera de los supuestos contemplados en las
-
-referidas letras, durante el período a regularizar al que se refiere la letra c).
-
-5.ª En los supuestos de alta de oficio en este régimen especial, durante el período
-
-comprendido entre la fecha del alta y el último día del mes natural inmediatamente anterior a
-
-la fecha de efectos del alta, así como durante el período comprendido entre el inicio de la
-
-actividad por cuenta propia y el mes en el que se solicite el alta, de formularse esta solicitud
-
-a partir del mes siguiente al del inicio de la actividad, la base de cotización mensual aplicable
-
-será la base mínima del tramo 1 de la tabla general a que se refiere la regla 1.ª, establecida
-
-en cada ejercicio, salvo que, en las altas de oficio efectuadas a propuesta de la Inspección
-
-de Trabajo y Seguridad Social, esta hubiese fijado expresamente otra base de cotización
-
-mensual superior. En los períodos indicados no resultará de aplicación el procedimiento de
-
-regularización a que se refiere el párrafo c) de este apartado 1.
-
-6.ª Las bases de cotización mensuales elegidas dentro de cada año conforme a lo
-
-indicado en las reglas 1.ª a 5.ª tendrán carácter provisional, hasta que se proceda a su
-
-regularización en los términos del párrafo c).
-
-b) La cotización mensual en este régimen especial se obtendrá mediante la aplicación, a
-
-la base de cotización determinada conforme al párrafo a), de los tipos de cotización que la
-
-Ley de Presupuestos Generales del Estado establezca cada año para financiar las
-
-contingencias comunes y profesionales de la Seguridad Social, la protección por cese de
-
-actividad y la formación profesional de las personas trabajadoras por cuenta propia o
-
-autónomas incluidas en el mismo.
-
-La falta de ingreso de la cotización dentro de plazo reglamentario determinará su
-
-reclamación junto con los recargos e intereses que correspondan, en los términos previstos
-
-en los artículos 28 y siguientes de esta ley y en sus disposiciones de aplicación y desarrollo.
-
-c) La regularización de la cotización en este régimen especial, a efectos de determinar
-
-las bases de cotización y las cuotas mensuales definitivas del correspondiente año, se
-
-efectuará en función de los rendimientos anuales una vez obtenidos y comunicados
-
-telemáticamente por la correspondiente Administración tributaria a partir del año siguiente,
-
-respecto a cada persona trabajadora por cuenta propia o autónoma, conforme a las
-
-siguientes reglas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3642 –
-
-1.ª Los importes económicos que determinarán las bases de cotización y las cuotas
-
-mensuales definitivas estarán constituidos por los rendimientos computables procedentes de
-
-todas las actividades económicas, empresariales o profesionales, ejercidas por la persona
-
-## Ficha `sub_div_066` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:686292e55794 · fuente: - · ingesta: - -->
-
-trabajadora por cuenta propia o autónoma en cada ejercicio, a título individual o como socio
-
-o integrante de cualquier tipo de entidad en los términos establecidos en el presente artículo.
-
-El rendimiento computable de cada una de las actividades ejercidas por la persona
-
-trabajadora por cuenta propia o autónoma se calculará de acuerdo con lo previsto en las
-
-normas del Impuesto sobre la Renta de las Personas Físicas para el cálculo del rendimiento
-
-neto, en los términos previstos en el presente artículo.
-
-Para las actividades económicas que determinen el rendimiento neto por el método de
-
-estimación directa, el rendimiento computable será el rendimiento neto, incrementado en el
-
-importe de las cuotas de la Seguridad Social y aportaciones a mutualidades alternativas del
-
-titular de la actividad.
-
-Para las actividades económicas que determinen el rendimiento neto por el método de
-
-estimación objetiva, el rendimiento computable será el rendimiento neto previo minorado en
-
-el caso de actividades agrícolas, forestales y ganaderas y el rendimiento neto previo en el
-
-resto de supuestos.
-
-Para los rendimientos de actividades económicas imputados al contribuyente por
-
-entidades en atribución de rentas, el rendimiento computable imputado a la persona
-
-trabajadora por cuenta propia o autónoma será, para el método de estimación directa, el
-
-rendimiento neto y, para el método de estimación objetiva, en el caso de actividades
-
-agrícolas, forestales y ganaderas, el rendimiento neto minorado, y el rendimiento neto previo
-
-en el resto de los supuestos.
-
-En el caso de los trabajadores por cuenta propia o autónomos a los que se refiere el
-
-artículo 305.2.b), se computarán en los términos que se determinen reglamentariamente, la
-
-totalidad de los rendimientos íntegros, dinerarios o en especie, derivados de la participación
-
-en los fondos propios de aquellas entidades en las que reúna, en la fecha de devengo del
-
-Impuesto sobre Sociedades, una participación igual o superior al 33 % del capital social o
-
-teniendo la condición de administrador, una participación igual o superior al 25%, así como la
-
-totalidad de los rendimientos de trabajo derivados de su actividad en dichas entidades.
-
-Del mismo modo se computarán, de manera adicional a los rendimientos que pudieran
-
-obtener de su propia actividad económica, los rendimientos íntegros de trabajo o capital
-
-mobiliario, dinerarios o en especie, derivados de su condición de socios trabajadores de las
-
-cooperativas de trabajo asociado que hayan optado por su inclusión en el Régimen Especial
-
-de Trabajadores Autónomos en virtud de lo establecido en el artículo 14.
-
-En el caso de las personas trabajadoras por cuenta propia o autónomas a los que se
-
-refiere el artículo 305.2, c), d) y e) se computarán además la totalidad de los rendimientos
-
-íntegros de trabajo o capital mobiliario, dinerarios o en especie, derivados de su condición de
-
-socios o comuneros en las entidades a las que se refiere dicho artículo.
-
-2.ª A los rendimientos indicados en la regla anterior se les aplicará una deducción por
-
-gastos genéricos del 7 por ciento, salvo en el caso de las personas trabajadoras por cuenta
-
-propia o autónomas incluidos en este régimen especial al amparo de lo establecido en las
-
-letras b) y e) del artículo 305.2 de esta ley, en que la deducción será del 3 por ciento.
-
-Para la aplicación del último porcentaje indicado del 3 por ciento bastará con haber
-
-figurado noventa días en alta en este régimen especial, en cualquiera de los supuestos
-
-contemplados en las referidas letras, durante el período a regularizar.
-
-3.ª Una vez fijado el importe de los rendimientos, se distribuirá proporcionalmente en el
-
-período a regularizar y se determinarán las bases de cotización mensuales definitivas y se
-
-procederá a regularizar la cotización provisional mensual efectuada por cada persona
-
-trabajadora por cuenta propia o autónoma en el año anterior, en los términos que se
-
-establezcan reglamentariamente, siempre y cuando su base de cotización definitiva no esté
-
-comprendida entre la base de cotización mínima y la máxima correspondiente al tramo en el
-
-que estén comprendidos sus rendimientos.
-
-4.ª Si la cotización provisional efectuada fuese inferior a la cuota correspondiente a la
-
-base mínima de cotización del tramo en el que estén comprendidos sus rendimientos, el
-
-trabajador por cuenta propia deberá ingresar la diferencia entre ambas cotizaciones hasta el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3643 –
-
-último día del mes siguiente a aquel en que se le notifique el resultado de la regularización,
-
-sin aplicación de interés de demora ni recargo alguno de abonarse en ese plazo.
-
-Si la cotización provisional efectuada fuese superior a la cuota correspondiente a la base
-
-máxima del tramo en el que estén comprendidos sus rendimientos, la Tesorería General de
-
-la Seguridad Social procederá a devolver de oficio la diferencia entre ambas cotizaciones,
-
-sin aplicación de interés alguno, antes del 30 de abril del ejercicio siguiente a aquel en que la
-
-correspondiente Administración tributaria haya comunicado los rendimientos computables a
-
-la Tesorería General de la Seguridad Social.
-
-Sin perjuicio de lo indicado en los párrafos anteriores, determinada la base de cotización
-
-definitiva, las deudas generadas por las cuotas no ingresadas en período voluntario
-
-calculadas de acuerdo con las bases de cotización provisionales no serán objeto de
-
-devolución o modificación alguna. Con independencia de lo anterior, conforme a lo
-
-establecido en el primer párrafo si la base de cotización definitiva fuese superior al importe
-
-de la base de cotización provisional por la que se generó deuda, la diferencia deberá ser
-
-ingresada conforme a lo indicado en dicho primer párrafo.
-
-En ningún caso serán objeto de devolución los recargos e intereses.
-
-5.ª La base de cotización definitiva para aquellas personas trabajadoras por cuenta
-
-propia o autónomas que no hubiesen presentado la declaración del Impuesto de la Renta de
-
-las Personas Físicas ante la correspondiente Administración tributaria o que, habiéndola
-
-presentado, no hayan declarado ingresos a efectos de la determinación de los rendimientos
-
-netos cuando resulte de aplicación el régimen de estimación directa, será la base mínima de
-
-cotización para contingencias comunes para los trabajadores incluidos en el Régimen
-
-General de la Seguridad Social del grupo de cotización 7.
-
-6.ª En caso de que la correspondiente Administración tributaria efectúe modificaciones
-
-posteriores en los importes de los rendimientos anuales de la persona trabajadora por
-
-cuenta propia o autónoma que se han computado para la regularización, ya sea como
-
-consecuencia de actuaciones de oficio o a solicitud del trabajador, este podrá, en su caso,
-
-solicitar la devolución de lo ingresado indebidamente.
-
-En el caso de que la modificación posterior de los importes de los rendimientos anuales
-
-determine que los mismos sean superiores a los aplicados en la regularización, se pondrá en
-
-conocimiento del Organismo Estatal Inspección de Trabajo y Seguridad Social a efecto de
-
-que el mismo establezca, en su caso, la correspondiente regularización y determine los
-
-importes a ingresar, en los términos establecidos en el marco de la colaboración
-
-## Ficha `sub_div_067` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:37f922880f9e · fuente: - · ingesta: - -->
-
-Artículo 344.  Financiación, base y tipo de cotización.
-1. La protección por cese de actividad se financiará exclusivamente con cargo a la 
-cotización por dicha contingencia. La fecha de efectos de la cobertura se determinará 
-reglamentariamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3664 –
-2. La base de cotización por cese de actividad se corresponderá con la base de 
-cotización del Régimen Especial de los Trabajadores por Cuenta Propia o Autónomos que 
-hubiere elegido, como propia, el trabajador autónomo con arreglo a lo establecido en las 
-normas de aplicación, o bien la que le corresponda como trabajador por cuenta propia en el 
-Régimen Especial de los Trabajadores del Mar.
-3. El tipo de cotización correspondiente a la protección de la Seguridad Social por cese 
-de actividad, aplicable a la base determinada en el apartado anterior, se establecerá de 
-conformidad con lo dispuesto en el artículo 19. No obstante, al objeto de mantener la 
-sostenibilidad financiera del sistema de protección, la Ley de Presupuestos Generales del 
-Estado de cada ejercicio establecerá el tipo de cotización aplicable al ejercicio al que se 
-refieran de acuerdo con las siguientes reglas:
-a) El tipo de cotización expresado en tanto por cien será el que resulte de la siguiente 
-fórmula:
-TCt = G/BC*100
-Siendo:
-t = año al que se refieran los Presupuestos Generales del Estado en el que estará en 
-vigor el nuevo tipo de cotización.
-TCt = tipo de cotización aplicable para el año t.
-G = suma del gasto por prestaciones de cese de actividad de los meses comprendidos 
-desde 1 de agosto del año t-2 hasta el 31 de julio del año t-1
-BC = suma de las bases de cotización por cese de actividad de los meses comprendidos 
-desde 1 de agosto del año t-2 hasta el 31 de julio del año t-1.
-b) No obstante lo anterior, no corresponderá aplicar el tipo resultante de la fórmula, 
-manteniéndose el tipo vigente, cuando:
-1.º Suponga incrementar el tipo de cotización vigente en menos de 0,5 puntos 
-porcentuales.
-2.º Suponga reducir el tipo de cotización vigente en menos de 0,5 puntos porcentuales, o 
-cuando siendo la reducción del tipo mayor de 0,5 puntos porcentuales las reservas de esta 
-prestación a las que se refiere el artículo 346.2 previstas al cierre del año t–1 no superen el 
-gasto presupuestado por la prestación de cese de actividad para el año t.
-c) En todo caso, el tipo de cotización a fijar anualmente no podrá ser inferior al 0,7 por 
-ciento ni superior al 4 por ciento.
-Cuando el tipo de cotización a fijar en aplicación de lo previsto en este apartado exceda 
-del 4 por ciento, se procederá necesariamente a revisar al alza todos los períodos de 
-carencia previstos en el artículo 338.1 de esta ley, que quedarán fijados en la 
-correspondiente Ley de Presupuestos Generales del Estado. Dicha revisión al alza será al 
-menos de dos meses.
-4. La Autoridad Independiente de Responsabilidad Fiscal podrá emitir opinión, conforme 
-a lo dispuesto en el artículo 23 de la Ley Orgánica 6/2013, de 14 de noviembre, de creación 
-de la Autoridad Independiente de Responsabilidad Fiscal, respecto a la aplicación por el 
-Ministerio de Trabajo, Migraciones y Seguridad Social de lo previsto en los apartados 
-anteriores, así como respecto a la sostenibilidad financiera del sistema de protección por 
-cese de actividad.
-
-Artículo 345.  Recaudación.
-1. La cuota de protección por cese de actividad se recaudará por la Tesorería General de 
-la Seguridad Social conjuntamente con la cuota o las cuotas del Régimen Especial de los 
-Trabajadores por Cuenta Propia o Autónomos, o del Régimen Especial de los Trabajadores 
-del Mar, liquidándose e ingresándose de conformidad con las normas reguladoras de la 
-gestión recaudatoria de la Seguridad Social para dichos regímenes especiales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3665 –
-2. Las normas reguladoras de la recaudación de cuotas, tanto en vía voluntaria como 
-ejecutiva, serán de aplicación a la cotización por cese en la actividad a la Seguridad Social 
-para los regímenes señalados.
-
-## Ficha `sub_div_068` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:2f6424d09e19 · fuente: - · ingesta: - -->
-
-2. De acuerdo con lo establecido en los artículos 74 y 104, los recursos económicos y la
-
-titularidad del patrimonio del Instituto Social de la Marina, se adscriben a la Tesorería
-
-General de la Seguridad Social, que asimismo, asumirá el pago de las obligaciones de dicho
-
-Instituto.
-
-Las cuentas representativas del neto patrimonial del Instituto Social de la Marina se
-
-traspasarán a la Tesorería General para ser incluidas en el balance de este servicio común.
-
-Disposición adicional décima.  Ingresos por venta de bienes y servicios prestados a
-
-terceros.
-
-1. No tendrán la naturaleza de recursos de la Seguridad Social los que resulten de las
-
-siguientes atenciones, prestaciones o servicios:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3677 –
-
-a) Los ingresos a los que se refieren los artículos 16.3 y 83 de la Ley 14/1986, de 25 de
-
-abril, General de Sanidad, procedentes de la asistencia sanitaria prestada por el Instituto
-
-Nacional de Gestión Sanitaria a los usuarios sin derecho a la asistencia sanitaria de la
-
-Seguridad Social, así como en los supuestos de seguros obligatorios privados y en todos
-
-aquellos supuestos, asegurados o no, en que aparezca un tercero obligado al pago.
-
-b) Venta de productos, materiales de desecho o subproductos sanitarios o no sanitarios,
-
-no inventariables, resultantes de la actividad de los centros sanitarios en los supuestos en
-
-que puedan realizarse tales actividades con arreglo a la Ley General de Sanidad, el texto
-
-refundido de la Ley de garantías y uso racional de los medicamentos y productos sanitarios,
-
-aprobado por el Real Decreto Legislativo 1/2015, de 24 de julio, y demás disposiciones
-
-sanitarias.
-
-c) Ingresos procedentes del suministro o prestación de servicios de naturaleza no
-
-estrictamente asistencial.
-
-d) Ingresos procedentes de convenios, ayudas o donaciones finalistas o altruistas, para
-
-la realización de actividades investigadoras y docentes, la promoción de trasplantes,
-
-donaciones de sangre o de otras actividades similares. No estarán incluidos los ingresos que
-
-correspondan a programas especiales financiados en los presupuestos de los
-
-departamentos ministeriales.
-
-e) En general, todos los demás ingresos correspondientes a atenciones o servicios
-
-sanitarios que no constituyan prestaciones de la Seguridad Social.
-
-2. El Ministerio de Sanidad, Servicios Sociales e Igualdad fijará el régimen de precios y
-
-tarifas de tales atenciones, prestaciones y servicios, tomando como base sus costes
-
-estimados.
-
-3. Destino de los ingresos:
-
-a) Los ingresos a que se refieren los apartados anteriores generarán crédito por el total
-
-de su importe y se destinarán a cubrir gastos de funcionamiento, excepto retribuciones de
-
-personal, y de inversión de reposición de las instituciones sanitarias, así como a atender los
-
-objetivos sanitarios y asistenciales correspondientes.
-
-No obstante, los ingresos derivados de contratos o convenios de colaboración para
-
-actividades investigadoras podrán generar crédito por el total de su importe y se destinarán a
-
-cubrir todos los gastos previstos para su realización. En el caso de que toda o parte de la
-
-generación de crédito afectase al capítulo I, el personal investigador no adquirirá por este
-
-motivo ningún derecho laboral al finalizar la actividad investigadora.
-
-b) La distribución de tales fondos respetará el destino de los procedentes de ayudas o
-
-donaciones.
-
-c) Dichos recursos serán reclamados por el Instituto Nacional de Gestión Sanitaria, en
-
-nombre y por cuenta de la Administración General del Estado, para su ingreso en el Tesoro
-
-Público. El Tesoro Público, por el importe de las generaciones de crédito aprobadas por el
-
-titular del Ministerio de Sanidad, Servicios Sociales e Igualdad, procederá a realizar las
-
-transferencias correspondientes a las cuentas que la Tesorería General de la Seguridad
-
-Social tenga abiertas, a estos efectos, para cada centro sanitario.
-
-Disposición adicional undécima.  Competencias en materia de autorizaciones de gastos.
-
-Las competencias que corresponden al Ministerio de Empleo y Seguridad Social en
-
-materia de autorizaciones de gastos serán ejercidas por el Ministerio de Sanidad, Servicios
-
-Sociales e Igualdad en relación con la gestión del Instituto Nacional de Gestión Sanitaria.
-
-A su vez, y en relación con la gestión del Instituto de Mayores y Servicios Sociales,
-
-corresponderán al Ministerio de Sanidad, Servicios Sociales e Igualdad las competencias en
-
-materia de autorización de gastos de aquellas partidas que se financien con aportaciones
-
-finalistas del Presupuesto del Estado.
-
-Disposición adicional duodécima.  Transferencia del Instituto Nacional de la Seguridad
-
-Social a las comunidades autónomas en relación a asegurados en otro Estado y que residen
-
-en España.
-
-Anualmente, el Instituto Nacional de la Seguridad Social transferirá a las comunidades
-
-autónomas el saldo neto positivo obtenido en el ejercicio inmediato anterior y resultante de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3678 –
-
-diferencia, en el ámbito nacional, entre el importe recaudado en concepto de cuotas globales
-
-por la cobertura de la asistencia sanitaria a los miembros de la familia de un trabajador
-
-asegurado en otro Estado que residen en territorio español, así como a los titulares de
-
-pensión y miembros de su familia asegurados en otro Estado que residan en España, y el
-
-importe abonado a otros Estados por los familiares de un trabajador asegurado en España
-
-que residan en el territorio de otro Estado, así como por los titulares de pensión y sus
-
-familiares asegurados en España que residan en el territorio de otro Estado, todo ello al
-
-amparo de la normativa internacional.
-
-La distribución entre comunidades autónomas del saldo neto obtenido conforme al
-
-apartado anterior se realizará de forma proporcional al número de residentes asegurados
-
-procedentes de otros Estados y al período de residencia en cada una de las comunidades
-
-autónomas, con cobertura sanitaria en base a certificado emitido por el organismo
-
-asegurador y debidamente inscrito en el Instituto Nacional de la Seguridad Social.
-
-Disposición adicional decimotercera.  Régimen jurídico del convenio especial a suscribir
-
-en determinados expedientes de despido colectivo.
-
-1. En el convenio especial a que se refiere el artículo 51.9 del texto refundido de la Ley
-
-del Estatuto de los Trabajadores, las cotizaciones abarcarán el periodo comprendido entre la
-
-fecha en que se produzca el cese en el trabajo o, en su caso, en que cese la obligación de
-
-cotizar por extinción de la prestación por desempleo contributivo, y la fecha en la que el
-
-trabajador cumpla la edad a que se refiere el artículo 205.1.a), en los términos establecidos
-
-en los apartados siguientes.
-
-2. A tal efecto, las cotizaciones por el referido periodo se determinarán aplicando al
-
-promedio de las bases de cotización del trabajador, en los últimos seis meses de ocupación
-
-## Ficha `sub_div_069` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:cd19d5fb4bf9 · fuente: - · ingesta: - -->
-
-Generales del Estado, en un plazo de cuatro años a contar desde 2012, aumentarán la base
-
-máxima de cotización para equipararla a la existente en el Régimen General, estableciendo
-
-un incremento porcentual de las reducciones previstas en la letra C) de este apartado, de
-
-forma que los incrementos de cotización no superen, en términos anuales, los máximos
-
-previstos para las bases de cotización, situados en 1.800 euros.
-
-B) Respecto a los trabajadores incluidos en los grupos de cotización 2 a 11, el tipo de
-
-cotización aplicable a cargo del empresario será del 15,95 por ciento en el año 2012,
-
-incrementándose anualmente en 0,45 puntos porcentuales durante el periodo 2013-2021, en
-
-0,24 puntos porcentuales durante el periodo 2022-2026 y en 0,48 puntos porcentuales
-
-durante el periodo 2027-2031, alcanzándose en 2031 el tipo del 23,60 por ciento, con arreglo
-
-a la siguiente escala:
-
-2012 - 15,95 %
-
-2013 - 16,40 %
-
-2014 - 16,85 %
-
-2015 - 17,30 %
-
-2016 - 17,75 %
-
-2017 - 18,20 %
-
-2018 - 18,65 %
-
-2019 - 19,10 %
-
-2020 - 19,55 %
-
-2021 - 20,00 %
-
-2022 - 20,24 %
-
-2023 - 20,48 %
-
-2024 - 20,72 %
-
-2025 - 20,96 %
-
-2026 - 21,20 %
-
-2027 - 21,68 %
-
-2028 - 22,16 %
-
-2029 - 22,64 %
-
-2030 - 23,12 %
-
-2031 - 23,60 %
-
-C) A partir del año 2012, se aplicarán las siguientes reducciones en la aportación
-
-empresarial a la cotización por contingencias comunes:
-
-a) Respecto a los trabajadores incluidos en el grupo 1 de cotización se aplicará, durante
-
-el período 2012-2031, una reducción de 8,10 puntos porcentuales de la base de cotización,
-
-resultando un tipo efectivo de cotización por contingencias comunes del 15,50 por ciento
-
-para dicho período.
-
-b) Respecto a los trabajadores incluidos en los grupos de cotización 2 a 11, la reducción
-
-se ajustará a las siguientes reglas:
-
-1.ª Para bases de cotización iguales o inferiores a 986,70 € mensuales o a 42,90 € por
-
-jornada realizada, las reducciones a aplicar, en puntos porcentuales de la base de
-
-cotización, serán las establecidas en la siguiente tabla:
-
-2012 - 6,15%
-
-2013 - 6,33%
-
-2014 - 6,50%
-
-2015 - 6,68%
-
-2016 - 6,83%
-
-2017 - 6,97%
-
-2018 - 7,11%
-
-2019 - 7,20%NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3726 –
-
-2020 - 7,29%
-
-2021 - 7,36%
-
-2022 - 7,40%
-
-2023 - 7,40%
-
-2024 - 7,40%
-
-2025 - 7,40%
-
-2026 - 7,40%
-
-2027 - 7,60%
-
-2028 - 7,75%
-
-2029 - 7,90%
-
-2030 - 8,00%
-
-2031 - 8,10%
-
-2.ª Para bases de cotización superiores a las cuantías indicadas en la regla anterior y
-
-hasta 1.800 euros mensuales o 78,26 euros por jornada realizada, les será de aplicación,
-
-durante el período 2012-2021, el porcentaje resultante de aplicar las siguientes fórmulas:
-
-Para bases mensuales de cotización la fórmula a aplicar será:
-
-X = año natural entre 2012 y 2021 para el que se calcula la reducción.
-
-Para bases de cotización por jornadas reales la fórmula a aplicar será:
-
-X = año natural entre 2012 y 2021 para el que se calcula la reducción.
-
-Para el período 2022-2030, las reducciones a aplicar en puntos porcentuales de la base
-
-de cotización serán las resultantes de la siguiente fórmula:
-
-X = año natural entre 2022 y 2030 para el que se calcula la reducción.
-
-Las reducciones para el año 2031 serán del 8,10 por ciento en todos los casos.
-
-En los supuestos de cotización por bases mensuales, cuando los trabajadores inicien o
-
-finalicen su actividad sin coincidir con el principio o fin de un mes natural, las reducciones a
-
-que se refiere esta letra C) serán proporcionales a los días trabajados en el mes.
-
-2. Durante las situaciones de incapacidad temporal, riesgo durante el embarazo y riesgo
-
-durante la lactancia natural, así como de maternidad y paternidad causadas durante los
-
-períodos de actividad, la aportación empresarial a la cotización será objeto de las siguientes
-
-reducciones:
-
-a) En la cotización por contingencias comunes, una reducción en el año 2012 de 13,20
-
-puntos porcentuales de la base de cotización que se incrementará anualmente en 0,45
-
-puntos porcentuales durante el periodo 2013-2021, en 0,24 puntos porcentuales durante el
-
-periodo 2022-2026 y en 0,48 puntos porcentuales durante el periodo 2027-2031,
-
-alcanzándose en 2031 una reducción de 20,85 puntos porcentuales, con arreglo a la
-
-siguiente escala:
-
-2012 - 13,20
-
-2013 - 13,65NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3727 –
-
-2014 - 14,10
-
-2015 - 14,55
-
-2016 - 15,00
-
-2017 - 15,45
-
-2018 - 15,90
-
-2019 - 16,35
-
-2020 - 16,80
-
-2021 - 17,25
-
-2022 - 17,49
-
-2023 - 17,73
-
-2024 - 17,97
-
-2025 - 18,21
-
-2026 - 18,45
-
-2027 - 18,93
-
-2028 - 19,41
-
-2029 - 19,89
-
-2030 - 20,37
-
-2031 - 20,85
-
-b) En la cotización por desempleo, una reducción en la cuota equivalente a 2,75 puntos
-
-porcentuales de la base de cotización.
-
-3. Las reducciones en la cotización establecidas en esta disposición podrán actualizarse
-
-cada tres años mediante las futuras Leyes de Presupuestos Generales del Estado, en
-
-función de la evolución del Índice de Precios de Consumo experimentado en tales períodos
-
-de tiempo.
-
-Disposición transitoria decimonovena.  Régimen de encuadramiento de determinados
-
-socios de trabajo.
-
-Sin perjuicio de lo dispuesto en el artículo 14.2 de esta ley, las cooperativas que, al
-
-amparo de la disposición transitoria séptima de la Ley 3/1987, de 2 de abril, General de
-
-Cooperativas, optaron por mantener la asimilación de sus socios de trabajo a trabajadores
-
-autónomos, a efectos de Seguridad Social, conservarán ese derecho de opción en los
-
-términos establecidos en el artículo 14.1.
+## Ficha `sub_n_001` — Ley 58/2003, de 17 de diciembre, General Tributaria.
+<!-- hash:8c6d38fb6d68 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 1. Objeto y ámbito de aplicación.
+1. Esta ley establece los principios y las normas jurídicas generales del sistema tributario español y será de aplicación a todas las Administraciones tributarias en virtud y con el alcance que se deriva del artículo 149.1.1.ª, 8.ª, 14.ª y 18.ª de la Constitución.
+Lo establecido en esta ley se entenderá sin perjuicio de lo dispuesto en las leyes que aprueban el Convenio y el Concierto Económico en vigor, respectivamente, en la Comunidad Foral de Navarra y en los Territorios Históricos del País Vasco.
+2. Esta ley establece, asimismo, los principios y las normas jurídicas generales que regulan las actuaciones de la Administración tributaria por aplicación en España de la normativa sobre asistencia mutua entre los Estados miembros de la Unión Europea o en el marco de los convenios para evitar la doble imposición o de otros convenios internacionales.
+A los efectos de esta ley, se entenderá por asistencia mutua el conjunto de acciones de asistencia, colaboración, cooperación y otras de naturaleza análoga que el Estado español preste, reciba o desarrolle con la Unión Europea y otras entidades internacionales o supranacionales, y con otros Estados en virtud de la normativa sobre asistencia mutua entre los Estados miembros de la Unión Europea o en el marco de los convenios para evitar la doble imposición o de otros convenios internacionales. La asistencia mutua podrá comprender la realización de actuaciones ante obligados tributarios.
+La asistencia mutua a la que se refiere este apartado participa de la naturaleza jurídica de las relaciones internacionales a las que se refiere el artículo 149.1.3.ª de la Constitución.
+Se modifica, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.1 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
+
+Artículo 2. Concepto, fines y clases de los tributos.
+1. Los tributos son los ingresos públicos que consisten en prestaciones pecuniarias exigidas por una Administración pública como consecuencia de la realización del supuesto de hecho al que la ley vincula el deber de contribuir, con el fin primordial de obtener los ingresos necesarios para el sostenimiento de los gastos públicos.
+Los tributos, además de ser medios para obtener los recursos necesarios para el sostenimiento de los gastos públicos, podrán servir como instrumentos de la política económica general y atender a la realización de los principios y fines contenidos en la Constitución.
+2. Los tributos, cualquiera que sea su denominación, se clasifican en tasas, contribuciones especiales e impuestos:
+a) Tasas son los tributos cuyo hecho imponible consiste en la utilización privativa o el aprovechamiento especial del dominio público, la prestación de servicios o la realización de actividades en régimen de derecho público que se refieran, afecten o beneficien de modo particular al obligado tributario, cuando los servicios o actividades no sean de solicitud o recepción voluntaria para los obligados tributarios o no se presten o realicen por el sector privado.
+b) Contribuciones especiales son los tributos cuyo hecho imponible consiste en la obtención por el obligado tributario de un beneficio o de un aumento de valor de sus bienes como consecuencia de la realización de obras públicas o del establecimiento o ampliación de servicios públicos.
+c) Impuestos son los tributos exigidos sin contraprestación cuyo hecho imponible está constituido por negocios, actos o hechos que ponen de manifiesto la capacidad económica del contribuyente.
+Se modifica la letra a) del apartado 2 por la disposición final 58 de la Ley 2/2011, de 4 de marzo.Ref. BOE-A-2011-4117.
+
+Artículo 3. Principios de la ordenación y aplicación del sistema tributario.
+1. La ordenación del sistema tributario se basa en la capacidad económica de las personas obligadas a satisfacer los tributos y en los principios de justicia, generalidad, igualdad, progresividad, equitativa distribución de la carga tributaria y no confiscatoriedad.
+A estos efectos, se prohíbe el establecimiento de cualquier instrumento extraordinario de regularización fiscal que pueda suponer una minoración de la deuda tributaria devengada de acuerdo con la normativa vigente.
+2. La aplicación del sistema tributario se basará en los principios de proporcionalidad, eficacia y limitación de costes indirectos derivados del cumplimiento de obligaciones formales y asegurará el respeto de los derechos y garantías de los obligados tributarios.
+Se modifica el apartado 1 por el art. 13.1 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3
+
+Artículo 4. Potestad tributaria.
+1. La potestad originaria para establecer tributos corresponde exclusivamente al Estado, mediante ley.
+2. Las comunidades autónomas y las entidades locales podrán establecer y exigir tributos, de acuerdo con la Constitución y las leyes.
+3. Las demás entidades de derecho público podrán exigir tributos cuando una ley así lo determine.
+
+## Ficha `sub_n_002` — Ley 58/2003, de 17 de diciembre, General Tributaria.
+<!-- hash:d1f9fc9bb471 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 5. La Administración tributaria.
+1. A los efectos de esta Ley, la Administración Tributaria estará integrada por los órganos y entidades de derecho público que desarrollen las funciones reguladas en sus títulos III, IV, V, VI y VII.
+2. En el ámbito de competencias del Estado, la aplicación de los tributos, el ejercicio de la potestad sancionadora y la función revisora en vía administrativa corresponde al Ministerio de Economía y Hacienda, en tanto no haya sido expresamente encomendada por Ley a otro órgano o entidad de derecho público.
+En los términos previstos en su Ley de creación, dichas competencias corresponden a la Agencia Estatal de Administración Tributaria, salvo la declaración de nulidad de pleno derecho regulada en el artículo 217 y las reclamaciones económico-administrativas reguladas en el capítulo IV del título V de la presente Ley.
+3. Las Comunidades Autónomas y las entidades locales ejercerán las competencias relativas a la aplicación de los tributos y el ejercicio de la potestad sancionadora derivada de dicha aplicación, así como la función revisora en vía administrativa de los actos dictados en el ejercicio de aquellas, con el alcance y en los términos previstos en la normativa que resulte aplicable y su sistema de fuentes.
+Corresponden a la Agencia Estatal de Administración Tributaria las competencias en materia de aplicación de los tributos derivadas o atribuidas por la normativa sobre asistencia mutua.
+4. El Estado y las Comunidades Autónomas y las Ciudades con Estatuto de Autonomía podrán suscribir acuerdos de colaboración para la aplicación de los tributos y para el ejercicio de las funciones de revisión en vía administrativa.
+5. Asimismo, podrán establecerse fórmulas de colaboración para la aplicación de los tributos entre las entidades locales, así como entre éstas y el Estado o las Comunidades Autónomas.
+Se modifica el apartado 1 por el art. único.1 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#aunico. Se modifica el apartado 3, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.2 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638. Se modifica por la disposición final 3.1 de la Ley 22/2009, de 18 de diciembre. Ref. BOE-A-2009-20375
+
+Artículo 6. Impugnabilidad de los actos de aplicación de los tributos y de imposición de sanciones.
+El ejercicio de la potestad reglamentaria y los actos de aplicación de los tributos y de imposición de sanciones tienen carácter reglado y son impugnables en vía administrativa y jurisdiccional en los términos establecidos en las leyes.
+
+Artículo 7. Fuentes del ordenamiento tributario.
+1. Los tributos se regirán:
+a) Por la Constitución.
+b) Por los tratados o convenios internacionales que contengan cláusulas de naturaleza tributaria y, en particular, por los convenios para evitar la doble imposición, en los términos previstos en el artículo 96 de la Constitución.
+c) Por las normas que dicte la Unión Europea y otros organismos internacionales o supranacionales a los que se atribuya el ejercicio de competencias en materia tributaria de conformidad con el artículo 93 de la Constitución.
+d) Por esta ley, por las leyes reguladoras de cada tributo y por las demás leyes que contengan disposiciones en materia tributaria.
+e) Por las disposiciones reglamentarias dictadas en desarrollo de las normas anteriores y, específicamente en el ámbito tributario local, por las correspondientes ordenanzas fiscales.
+En el ámbito de competencias del Estado, corresponde al Ministro de Hacienda dictar disposiciones de desarrollo en materia tributaria, que revestirán la forma de orden ministerial, cuando así lo disponga expresamente la ley o reglamento objeto de desarrollo. Dicha orden ministerial podrá desarrollar directamente una norma con rango de ley cuando así lo establezca expresamente la propia ley.
+2. Tendrán carácter supletorio las disposiciones generales del derecho administrativo y los preceptos del derecho común.
+
+Artículo 8. Reserva de ley tributaria.
+Se regularán en todo caso por ley:
+a) La delimitación del hecho imponible, del devengo, de la base imponible y liquidable, la fijación del tipo de gravamen y de los demás elementos directamente determinantes de la cuantía de la deuda tributaria, así como el establecimiento de presunciones que no admitan prueba en contrario.
+b) Los supuestos que dan lugar al nacimiento de las obligaciones tributarias de realizar pagos a cuenta y su importe máximo.
+c) La determinación de los obligados tributarios previstos en el apartado 2 del artículo 35 de esta ley y de los responsables.
+d) El establecimiento, modificación, supresión y prórroga de las exenciones, reducciones, bonificaciones, deducciones y demás beneficios o incentivos fiscales.
+e) El establecimiento y modificación de los recargos y de la obligación de abonar intereses de demora.
+f) El establecimiento y modificación de los plazos de prescripción y caducidad, así como de las causas de interrupción del cómputo de los plazos de prescripción.
+g) El establecimiento y modificación de las infracciones y sanciones tributarias.
+h) La obligación de presentar declaraciones y autoliquidaciones referidas al cumplimiento de la obligación tributaria principal y la de pagos a cuenta.
+i) Las consecuencias del incumplimiento de las obligaciones tributarias respecto de la eficacia de los actos o negocios jurídicos.
+j) Las obligaciones entre particulares resultantes de los tributos.
+k) La condonación de deudas y sanciones tributarias y la concesión de moratorias y quitas.
+l) La determinación de los actos susceptibles de reclamación en vía económico-administrativa.
+m) Los supuestos en que proceda el establecimiento de las intervenciones tributarias de carácter permanente.
+
+Artículo 9. Identificación y derogación expresa de las normas tributarias.
+1. Las leyes y los reglamentos que contengan normas tributarias deberán mencionarlo expresamente en su título y en la rúbrica de los artículos correspondientes.
+2. Las leyes y los reglamentos que modifiquen normas tributarias contendrán una relación completa de las normas derogadas y la nueva redacción de las que resulten modificadas.
+
+## Ficha `sub_n_003` — Ley 58/2003, de 17 de diciembre, General Tributaria.
+<!-- hash:97f93e6225fd · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 10. Ámbito temporal de las normas tributarias.
+1. Las normas tributarias entrarán en vigor a los veinte días naturales de su completa publicación en el boletín oficial que corresponda, si en ellas no se dispone otra cosa, y se aplicarán por plazo indefinido, salvo que se fije un plazo determinado.
+2. Salvo que se disponga lo contrario, las normas tributarias no tendrán efecto retroactivo y se aplicarán a los tributos sin período impositivo devengados a partir de su entrada en vigor y a los demás tributos cuyo período impositivo se inicie desde ese momento.
+No obstante, las normas que regulen el régimen de infracciones y sanciones tributarias y el de los recargos tendrán efectos retroactivos respecto de los actos que no sean firmes cuando su aplicación resulte más favorable para el interesado.
+
+Artículo 11. Criterios de sujeción a las normas tributarias.
+Los tributos se aplicarán conforme a los criterios de residencia o territorialidad que establezca la ley en cada caso. En su defecto, los tributos de carácter personal se exigirán conforme al criterio de residencia y los demás tributos conforme al criterio de territorialidad que resulte más adecuado a la naturaleza del objeto gravado.
+
+Artículo 12. Interpretación de las normas tributarias.
+1. Las normas tributarias se interpretarán con arreglo a lo dispuesto en el apartado 1 del artículo 3 del Código Civil.
+2. En tanto no se definan por la normativa tributaria, los términos empleados en sus normas se entenderán conforme a su sentido jurídico, técnico o usual, según proceda.
+3. En el ámbito de las competencias del Estado, la facultad de dictar disposiciones interpretativas o aclaratorias de las leyes y demás normas en materia tributaria corresponde al Ministro de Hacienda y Administraciones Públicas y a los órganos de la Administración Tributaria a los que se refiere el artículo 88.5 de esta Ley.
+Las disposiciones interpretativas o aclaratorias dictadas por el Ministro serán de obligado cumplimiento para todos los órganos de la Administración Tributaria.
+Las disposiciones interpretativas o aclaratorias dictadas por los órganos de la Administración Tributaria a los que se refiere el artículo 88.5 de esta Ley tendrán efectos vinculantes para los órganos y entidades de la Administración Tributaria encargados de la aplicación de los tributos.
+Las disposiciones interpretativas o aclaratorias previstas en este apartado se publicarán en el boletín oficial que corresponda.
+Con carácter previo al dictado de las resoluciones a las que se refiere este apartado, y una vez elaborado su texto, cuando la naturaleza de las mismas lo aconseje, podrán ser sometidas a información pública.
+Se modifica el apartado 3 por el art. único.2 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#aunico.
+
+Artículo 13. Calificación.
+Las obligaciones tributarias se exigirán con arreglo a la naturaleza jurídica del hecho, acto o negocio realizado, cualquiera que sea la forma o denominación que los interesados le hubieran dado, y prescindiendo de los defectos que pudieran afectar a su validez.
+
+Artículo 14. Prohibición de la analogía.
+No se admitirá la analogía para extender más allá de sus términos estrictos el ámbito del hecho imponible, de las exenciones y demás beneficios o incentivos fiscales.
+
+Artículo 15. Conflicto en la aplicación de la norma tributaria.
+1. Se entenderá que existe conflicto en la aplicación de la norma tributaria cuando se evite total o parcialmente la realización del hecho imponible o se minore la base o la deuda tributaria mediante actos o negocios en los que concurran las siguientes circunstancias:
+a) Que, individualmente considerados o en su conjunto, sean notoriamente artificiosos o impropios para la consecución del resultado obtenido.
+b) Que de su utilización no resulten efectos jurídicos o económicos relevantes, distintos del ahorro fiscal y de los efectos que se hubieran obtenido con los actos o negocios usuales o propios.
+2. Para que la Administración tributaria pueda declarar el conflicto en la aplicación de la norma tributaria será necesario el previo informe favorable de la Comisión consultiva a que se refiere el artículo 159 de esta ley.
+3. En las liquidaciones que se realicen como resultado de lo dispuesto en este artículo se exigirá el tributo aplicando la norma que hubiera correspondido a los actos o negocios usuales o propios o eliminando las ventajas fiscales obtenidas, y se liquidarán intereses de demora.
+Se modifica el apartado 3 por el art. único.3 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#aunico. Téngase en cuenta para su aplicación la disposición transitoria única.1 de la citada Ley.
+
+Artículo 16. Simulación.
+1. En los actos o negocios en los que exista simulación, el hecho imponible gravado será el efectivamente realizado por las partes.
+2. La existencia de simulación será declarada por la Administración tributaria en el correspondiente acto de liquidación, sin que dicha calificación produzca otros efectos que los exclusivamente tributarios.
+3. En la regularización que proceda como consecuencia de la existencia de simulación se exigirán los intereses de demora y, en su caso, la sanción pertinente.
+
+Artículo 17. La relación jurídico-tributaria.
+1. Se entiende por relación jurídico-tributaria el conjunto de obligaciones y deberes, derechos y potestades originados por la aplicación de los tributos.
+2. De la relación jurídico-tributaria pueden derivarse obligaciones materiales y formales para el obligado tributario y para la Administración, así como la imposición de sanciones tributarias en caso de su incumplimiento.
+3. Son obligaciones tributarias materiales las de carácter principal, las de realizar pagos a cuenta, las establecidas entre particulares resultantes del tributo y las accesorias. Son obligaciones tributarias formales las definidas en el apartado 1 del artículo 29 de esta ley.
+4. En el marco de la asistencia mutua podrán establecerse obligaciones tributarias a los obligados tributarios, cualquiera que sea su objeto, de acuerdo con lo establecido en el artículo 29 bis de esta Ley.
+5. Los elementos de la obligación tributaria no podrán ser alterados por actos o convenios de los particulares, que no producirán efectos ante la Administración, sin perjuicio de sus consecuencias jurídico-privadas.
+Se renumera el apartado 4 como 5 y se añade el apartado 4, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.3 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
+
+Artículo 18. Indisponibilidad del crédito tributario.
+El crédito tributario es indisponible salvo que la ley establezca otra cosa.
+
+## Ficha `sub_n_004` — Ley 58/2003, de 17 de diciembre, General Tributaria.
+<!-- hash:8a72be5cb247 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 19. Obligación tributaria principal.
+La obligación tributaria principal tiene por objeto el pago de la cuota tributaria.
+
+Artículo 20. Hecho imponible.
+1. El hecho imponible es el presupuesto fijado por la ley para configurar cada tributo y cuya realización origina el nacimiento de la obligación tributaria principal.
+2. La ley podrá completar la delimitación del hecho imponible mediante la mención de supuestos de no sujeción.
+
+Artículo 21. Devengo y exigibilidad.
+1. El devengo es el momento en el que se entiende realizado el hecho imponible y en el que se produce el nacimiento de la obligación tributaria principal.
+La fecha del devengo determina las circunstancias relevantes para la configuración de la obligación tributaria, salvo que la ley de cada tributo disponga otra cosa.
+2. La ley propia de cada tributo podrá establecer la exigibilidad de la cuota o cantidad a ingresar, o de parte de la misma, en un momento distinto al del devengo del tributo.
+
+Artículo 22. Exenciones.
+Son supuestos de exención aquellos en que, a pesar de realizarse el hecho imponible, la ley exime del cumplimiento de la obligación tributaria principal.
+
+Artículo 23. Obligación tributaria de realizar pagos a cuenta.
+1. La obligación tributaria de realizar pagos a cuenta de la obligación tributaria principal consiste en satisfacer un importe a la Administración tributaria por el obligado a realizar pagos fraccionados, por el retenedor o por el obligado a realizar ingresos a cuenta.
+Esta obligación tributaria tiene carácter autónomo respecto de la obligación tributaria principal.
+2. El contribuyente podrá deducir de la obligación tributaria principal el importe de los pagos a cuenta soportados, salvo que la ley propia de cada tributo establezca la posibilidad de deducir una cantidad distinta a dicho importe.
+
+Artículo 24. Obligaciones entre particulares resultantes del tributo.
+1. Son obligaciones entre particulares resultantes del tributo las que tienen por objeto una prestación de naturaleza tributaria exigible entre obligados tributarios.
+2. Entre otras, son obligaciones de este tipo las que se generan como consecuencia de actos de repercusión, de retención o de ingreso a cuenta previstos legalmente.
+
+Artículo 25. Obligaciones tributarias accesorias.
+1. Son obligaciones tributarias accesorias aquellas distintas de las demás comprendidas en esta sección que consisten en prestaciones pecuniarias que se deben satisfacer a la Administración tributaria y cuya exigencia se impone en relación con otra obligación tributaria.
+Tienen la naturaleza de obligaciones tributarias accesorias las obligaciones de satisfacer el interés de demora, los recargos por declaración extemporánea y los recargos del período ejecutivo, así como aquellas otras que imponga la ley.
+2. Las sanciones tributarias no tienen la consideración de obligaciones accesorias.
+
+## Ficha `sub_n_005` — Ley 58/2003, de 17 de diciembre, General Tributaria.
+<!-- hash:db8ccf9c0c45 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 26. Interés de demora.
+1. El interés de demora es una prestación accesoria que se exigirá a los obligados tributarios y a los sujetos infractores como consecuencia de la realización de un pago fuera de plazo o de la presentación de una autoliquidación o declaración de la que resulte una cantidad a ingresar una vez finalizado el plazo establecido al efecto en la normativa tributaria, del cobro de una devolución improcedente o en el resto de casos previstos en la normativa tributaria.
+La exigencia del interés de demora tributario no requiere la previa intimación de la Administración ni la concurrencia de un retraso culpable en el obligado.
+2. El interés de demora se exigirá, entre otros, en los siguientes supuestos:
+a) Cuando finalice el plazo establecido para el pago en período voluntario de una deuda resultante de una liquidación practicada por la Administración o del importe de una sanción, sin que el ingreso se hubiera efectuado.
+b) Cuando finalice el plazo establecido para la presentación de una autoliquidación o declaración sin que hubiera sido presentada o hubiera sido presentada incorrectamente, salvo lo dispuesto en el apartado 2 del artículo 27 de esta ley relativo a la presentación de declaraciones extemporáneas sin requerimiento previo.
+c) Cuando se suspenda la ejecución del acto, salvo en el supuesto de recursos y reclamaciones contra sanciones durante el tiempo que transcurra hasta la finalización del plazo de pago en período voluntario abierto por la notificación de la resolución que ponga fin a la vía administrativa.
+d) Cuando se inicie el período ejecutivo, salvo lo dispuesto en el apartado 5 del artículo 28 de esta ley respecto a los intereses de demora cuando sea exigible el recargo ejecutivo o el recargo de apremio reducido.
+e) Cuando se reciba una petición de cobro de deudas de titularidad de otros Estados o de entidades internacionales o supranacionales conforme a la normativa sobre asistencia mutua, salvo que dicha normativa establezca otra cosa.
+f) Cuando el obligado tributario haya obtenido una devolución improcedente, salvo que voluntariamente regularice su situación tributaria sin perjuicio de lo dispuesto en el apartado 2 del artículo 27 de esta Ley relativo a la presentación de declaraciones extemporáneas sin requerimiento previo.
+3. El interés de demora se calculará sobre el importe no ingresado en plazo o sobre la cuantía de la devolución cobrada improcedentemente, y resultará exigible durante el tiempo al que se extienda el retraso del obligado, salvo lo dispuesto en el apartado siguiente.
+4. No se exigirán intereses de demora desde el momento en que la Administración tributaria incumpla por causa imputable a la misma alguno de los plazos fijados en esta ley para resolver hasta que se dicte dicha resolución o se interponga recurso contra la resolución presunta. Entre otros supuestos, no se exigirán intereses de demora a partir del momento en que se incumplan los plazos máximos para notificar la resolución de las solicitudes de compensación, el acto de liquidación o la resolución de los recursos administrativos, siempre que, en este último caso, se haya acordado la suspensión del acto recurrido.
+Lo dispuesto en este apartado no se aplicará al incumplimiento del plazo para resolver las solicitudes de aplazamiento o fraccionamiento del pago.
+5. En los casos en que resulte necesaria la práctica de una nueva liquidación como consecuencia de haber sido anulada otra liquidación por una resolución administrativa o judicial, se conservarán íntegramente los actos y trámites no afectados por la causa de anulación, con mantenimiento íntegro de su contenido, y exigencia del interés de demora sobre el importe de la nueva liquidación. En estos casos, la fecha de inicio del cómputo del interés de demora será la misma que, de acuerdo con lo establecido en el apartado 2 de este artículo, hubiera correspondido a la liquidación anulada y el interés se devengará hasta el momento en que se haya dictado la nueva liquidación, sin que el final del cómputo pueda ser posterior al plazo máximo para ejecutar la resolución.
+6. El interés de demora será el interés legal del dinero vigente a lo largo del período en el que aquél resulte exigible, incrementado en un 25 por ciento, salvo que la Ley de Presupuestos Generales del Estado establezca otro diferente.
+Téngase en cuenta que el interés de demora a que se refiere el apartado 6 será el 4,0625 por ciento hasta el 31 de diciembre de 2023, según establece la disposición adicional 42.2 de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023. Ref. BOE-A-2022-22128#da-42
+No obstante, en los supuestos de aplazamiento, fraccionamiento o suspensión de deudas garantizadas en su totalidad mediante aval solidario de entidad de crédito o sociedad de garantía recíproca o mediante certificado de seguro de caución, el interés de demora exigible será el interés legal.
+El interés de demora a que se refiere el apartado 6 será el el 4,0625 por ciento hasta el 31 de diciembre de 2023, según establece la disposición adicional 42.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#da-42 El interés de demora a que se refiere el apartado 6 será el 3,75 por ciento hasta el 31 de diciembre de 2022, según establece la disposición adicional 46 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#da-46 Se modifica la letra f) del apartado 2 por el art. 13.2 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3 Se reordena el párrafo e) como f) y se añade el párrafo e) del apartado 2, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.4 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
+
+## Ficha `sub_n_006` — Ley 58/2003, de 17 de diciembre, General Tributaria.
+<!-- hash:0998e8924265 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 27. Recargos por declaración extemporánea sin requerimiento previo.
+1. Los recargos por declaración extemporánea son prestaciones accesorias que deben satisfacer los obligados tributarios como consecuencia de la presentación de autoliquidaciones o declaraciones fuera de plazo sin requerimiento previo de la Administración tributaria.
+A los efectos de este artículo, se considera requerimiento previo cualquier actuación administrativa realizada con conocimiento formal del obligado tributario conducente al reconocimiento, regularización, comprobación, inspección, aseguramiento o liquidación de la deuda tributaria.
+2. El recargo será un porcentaje igual al 1 por ciento más otro 1 por ciento adicional por cada mes completo de retraso con que se presente la autoliquidación o declaración respecto al término del plazo establecido para la presentación e ingreso.
+Dicho recargo se calculará sobre el importe a ingresar resultante de las autoliquidaciones o sobre el importe de la liquidación derivado de las declaraciones extemporáneas y excluirá las sanciones que hubieran podido exigirse y los intereses de demora devengados hasta la presentación de la autoliquidación o declaración.
+Si la presentación de la autoliquidación o declaración se efectúa una vez transcurridos 12 meses desde el término del plazo establecido para la presentación, el recargo será del 15 por ciento y excluirá las sanciones que hubieran podido exigirse. En estos casos, se exigirán los intereses de demora por el período transcurrido desde el día siguiente al término de los 12 meses posteriores a la finalización del plazo establecido para la presentación hasta el momento en que la autoliquidación o declaración se haya presentado.
+En las liquidaciones derivadas de declaraciones presentadas fuera de plazo sin requerimiento previo no se exigirán intereses de demora por el tiempo transcurrido desde la presentación de la declaración hasta la finalización del plazo de pago en período voluntario correspondiente a la liquidación que se practique, sin perjuicio de los recargos e intereses que corresponda exigir por la presentación extemporánea.
+No obstante lo anterior, no se exigirán los recargos de este apartado si el obligado tributario regulariza, mediante la presentación de una declaración o autoliquidación correspondiente a otros períodos del mismo concepto impositivo, unos hechos o circunstancias idénticos a los regularizados por la Administración, y concurren las siguientes circunstancias:
+a) Que la declaración o autoliquidación se presente en el plazo de seis meses a contar desde el día siguiente a aquél en que la liquidación se notifique o se entienda notificada.
+b) Que se produzca el completo reconocimiento y pago de las cantidades resultantes de la declaración o autoliquidación en los términos previstos en el apartado 5 de este artículo.
+c) Que no se presente solicitud de rectificación de la declaración o autoliquidación, ni se interponga recurso o reclamación contra la liquidación dictada por la Administración.
+d) Que de la regularización efectuada por la Administración no derive la imposición de una sanción.
+El incumplimiento de cualquiera de estas circunstancias determinará la exigencia del recargo correspondiente sin más requisito que la notificación al interesado.
+Lo dispuesto en los párrafos anteriores no impedirá el inicio de un procedimiento de comprobación o investigación en relación con las obligaciones tributarias regularizadas mediante las declaraciones o autoliquidaciones a que los mismos se refieren.
+3. Cuando los obligados tributarios no efectúen el ingreso ni presenten solicitud de aplazamiento, fraccionamiento o compensación al tiempo de la presentación de la autoliquidación extemporánea, la liquidación administrativa que proceda por recargos e intereses de demora derivada de la presentación extemporánea según lo dispuesto en el apartado anterior no impedirá la exigencia de los recargos e intereses del período ejecutivo que correspondan sobre el importe de la autoliquidación.
+4. Para que pueda ser aplicable lo dispuesto en este artículo, las autoliquidaciones extemporáneas deberán identificar expresamente el período impositivo de liquidación al que se refieren y deberán contener únicamente los datos relativos a dicho período.
+5. El importe de los recargos a que se refiere el apartado 2 anterior se reducirá en el 25 por ciento siempre que se realice el ingreso total del importe restante del recargo en el plazo del apartado 2 del artículo 62 de esta Ley abierto con la notificación de la liquidación de dicho recargo y siempre que se realice el ingreso total del importe de la deuda resultante de la autoliquidación extemporánea o de la liquidación practicada por la Administración derivada de la declaración extemporánea, al tiempo de su presentación o en el plazo del apartado 2 del artículo 62 de esta Ley, respectivamente, o siempre que se realice el ingreso en el plazo o plazos fijados en el acuerdo de aplazamiento o fraccionamiento de dicha deuda que la Administración tributaria hubiera concedido con garantía de aval o certificado de seguro de caución y que el obligado al pago hubiera solicitado al tiempo de presentar la autoliquidación extemporánea o con anterioridad a la finalización del plazo del apartado 2 del artículo 62 de esta Ley abierto con la notificación de la liquidación resultante de la declaración extemporánea.
+El importe de la reducción practicada de acuerdo con lo dispuesto en este apartado se exigirá sin más requisito que la notificación al interesado, cuando no se hayan realizado los ingresos a que se refiere el párrafo anterior en los plazos previstos incluidos los correspondientes al acuerdo de aplazamiento o fraccionamiento.
+Se modifica el apartado 2 por el art. 13.3 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3 Téngase en cuenta, para su aplicación, la disposición transitoria primera.1 de la citada Ley. Se añade el apartado 5 por el art. 5.1 de la Ley 36/2006, de 29 de noviembre. Ref. BOE-A-2006-20843
+
+## Ficha `sub_n_007` — Ley 58/2003, de 17 de diciembre, General Tributaria.
+<!-- hash:5ee4ca7f5258 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 28. Recargos del período ejecutivo.
+1. Los recargos del período ejecutivo se devengan con el inicio de dicho período, de acuerdo con lo establecido en el artículo 161 de esta ley.
+Los recargos del período ejecutivo son de tres tipos: recargo ejecutivo, recargo de apremio reducido y recargo de apremio ordinario.
+Dichos recargos son incompatibles entre sí y se calculan sobre la totalidad de la deuda no ingresada en período voluntario.
+2. El recargo ejecutivo será del cinco por ciento y se aplicará cuando se satisfaga la totalidad de la deuda no ingresada en periodo voluntario antes de la notificación de la providencia de apremio.
+3. El recargo de apremio reducido será del 10 por ciento y se aplicará cuando se satisfaga la totalidad de la deuda no ingresada en periodo voluntario y el propio recargo antes de la finalización del plazo previsto en el apartado 5 del artículo 62 de esta ley para las deudas apremiadas.
+4. El recargo de apremio ordinario será del 20 por ciento y será aplicable cuando no concurran las circunstancias a las que se refieren los apartados 2 y 3 de este artículo.
+5. El recargo de apremio ordinario es compatible con los intereses de demora. Cuando resulte exigible el recargo ejecutivo o el recargo de apremio reducido no se exigirán los intereses de demora devengados desde el inicio del período ejecutivo.
+6. No se devengarán los recargos del periodo ejecutivo en el caso de deudas de titularidad de otros Estados o de entidades internacionales o supranacionales cuya actuación recaudatoria se realice en el marco de la asistencia mutua, salvo que la normativa sobre dicha asistencia establezca otra cosa.
+Se añade el apartado 6, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.5 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
+
+Artículo 29. Obligaciones tributarias formales.
+1. Son obligaciones tributarias formales las que, sin tener carácter pecuniario, son impuestas por la normativa tributaria o aduanera a los obligados tributarios, deudores o no del tributo, y cuyo cumplimiento está relacionado con el desarrollo de actuaciones o procedimientos tributarios o aduaneros.
+2. Además de las restantes que puedan legalmente establecerse, los obligados tributarios deberán cumplir las siguientes obligaciones:
+a) La obligación de presentar declaraciones censales por las personas o entidades que desarrollen o vayan a desarrollar en territorio español actividades u operaciones empresariales y profesionales o satisfagan rendimientos sujetos a retención.
+b) La obligación de solicitar y utilizar el número de identificación fiscal en sus relaciones de naturaleza o con trascendencia tributaria.
+c) La obligación de presentar declaraciones, autoliquidaciones y comunicaciones.
+d) La obligación de llevar y conservar libros de contabilidad y registros, así como los programas, ficheros y archivos informáticos que les sirvan de soporte y los sistemas de codificación utilizados que permitan la interpretación de los datos cuando la obligación se cumpla con utilización de sistemas informáticos. Se deberá facilitar la conversión de dichos datos a formato legible cuando la lectura o interpretación de los mismos no fuera posible por estar encriptados o codificados.
+En todo caso, los obligados tributarios que deban presentar autoliquidaciones o declaraciones por medios telemáticos deberán conservar copia de los programas, ficheros y archivos generados que contengan los datos originarios de los que deriven los estados contables y las autoliquidaciones o declaraciones presentadas.
+e) La obligación de expedir y entregar facturas o documentos sustitutivos y conservar las facturas, documentos y justificantes que tengan relación con sus obligaciones tributarias.
+f) La obligación de aportar a la Administración tributaria libros, registros, documentos o información que el obligado tributario deba conservar en relación con el cumplimiento de las obligaciones tributarias propias o de terceros, así como cualquier dato, informe, antecedente y justificante con trascendencia tributaria, a requerimiento de la Administración o en declaraciones periódicas. Cuando la información exigida se conserve en soporte informático deberá suministrarse en dicho soporte cuando así fuese requerido.
+g) La obligación de facilitar la práctica de inspecciones y comprobaciones administrativas.
+h) La obligación de entregar un certificado de las retenciones o ingresos a cuenta practicados a los obligados tributarios perceptores de las rentas sujetas a retención o ingreso a cuenta.
+i) Las obligaciones de esta naturaleza que establezca la normativa aduanera.
+j) La obligación, por parte de los productores, comercializadores y usuarios, de que los sistemas y programas informáticos o electrónicos que soporten los procesos contables, de facturación o de gestión de quienes desarrollen actividades económicas, garanticen la integridad, conservación, accesibilidad, legibilidad, trazabilidad e inalterabilidad de los registros, sin interpolaciones, omisiones o alteraciones de las que no quede la debida anotación en los sistemas mismos. Reglamentariamente se podrán establecer especificaciones técnicas que deban reunir dichos sistemas y programas, así como la obligación de que los mismos estén debidamente certificados y utilicen formatos estándar para su legibilidad.
+Téngase en cuenta que la letra j) del apartado 2, añadida por el art. 13.4 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3, entra en vigor el 11 de octubre de 2021, según establece la disposición final 7.a) de la citada Ley.
+3. En desarrollo de lo dispuesto en este artículo, las disposiciones reglamentarias podrán regular las circunstancias relativas al cumplimiento de las obligaciones tributarias formales.
+En particular, se determinarán los casos en los que la aportación o llevanza de los libros registro se deba efectuar de forma periódica y por medios telemáticos.
+Se añade la letra j) al apartado 2 por el art. 13.4 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3 Esta modificación entra en vigor el 11 de octubre de 2021, transcurridos tres meses desde la entrada en vigor de la citada Ley, según establece su disposición final 7.a). Se modifica el apartado 3 por el art. único.4 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#aunico. Se modifica el apartado 3 por el art. 5.2 de la Ley 36/2006, de 29 de noviembre. Ref. BOE-A-2006-20843
+
+## Ficha `sub_n_008` — Ley 58/2003, de 17 de diciembre, General Tributaria.
+<!-- hash:58c8aa21c006 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 29 bis. Obligaciones tributarias en el marco de la asistencia mutua.
+Son obligaciones tributarias aquellas que deriven de la normativa sobre asistencia mutua. En el caso de su incumplimiento por los obligados tributarios, podrán imponerse las sanciones tributarias establecidas en la ley.
+Se añade, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.6 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
+
+Artículo 30. Obligaciones y deberes de la Administración tributaria.
+1. La Administración tributaria está sujeta al cumplimiento de las obligaciones de contenido económico establecidas en esta ley. Tienen esta naturaleza la obligación de realizar las devoluciones derivadas de la normativa de cada tributo, la de devolución de ingresos indebidos, la de reembolso de los costes de las garantías y la de satisfacer intereses de demora.
+2. La Administración tributaria está sujeta, además, a los deberes establecidos en esta ley en relación con el desarrollo de los procedimientos tributarios y en el resto del ordenamiento jurídico.
+
+Artículo 31. Devoluciones derivadas de la normativa de cada tributo.
+1. La Administración tributaria devolverá las cantidades que procedan de acuerdo con lo previsto en la normativa de cada tributo.
+Son devoluciones derivadas de la normativa de cada tributo las correspondientes a cantidades ingresadas o soportadas debidamente como consecuencia de la aplicación del tributo.
+2. Transcurrido el plazo fijado en las normas reguladoras de cada tributo y, en todo caso, el plazo de seis meses, sin que se hubiera ordenado el pago de la devolución por causa imputable a la Administración Tributaria, ésta abonará el interés de demora regulado en el artículo 26 de esta Ley, sin necesidad de que el obligado lo solicite. A estos efectos, el interés de demora se devengará desde la finalización de dicho plazo hasta la fecha en que se ordene el pago de la devolución.
+A efectos del cálculo de los intereses a que se refiere el párrafo anterior, no se computarán las dilaciones en el procedimiento por causa no imputable a la Administración. En el caso en que se acuerde la devolución en un procedimiento de inspección, a efectos del cálculo de intereses no se computarán los días a los que se refiere el apartado 4 del artículo 150 de esta Ley, ni los periodos de extensión a los que se refiere el apartado 5 de dicho artículo.
+Se modifica el apartado 2 por el art. 13.5 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3
+
+Artículo 32. Devolución de ingresos indebidos.
+1. La Administración tributaria devolverá a los obligados tributarios, a los sujetos infractores o a los sucesores de unos y otros, los ingresos que indebidamente se hubieran realizado en el Tesoro Público con ocasión del cumplimiento de sus obligaciones tributarias o del pago de sanciones, conforme a lo establecido en el artículo 221 de esta ley.
+2. Con la devolución de ingresos indebidos la Administración Tributaria abonará el interés de demora regulado en el artículo 26 de esta Ley, sin necesidad de que el obligado tributario lo solicite. A estos efectos, el interés de demora se devengará desde la fecha en que se hubiese realizado el ingreso indebido hasta la fecha en que se ordene el pago de la devolución.
+A efectos del cálculo de los intereses a que se refiere el párrafo anterior, no se computarán las dilaciones en el procedimiento por causa no imputable a la Administración. En el caso en que se acuerde la devolución en un procedimiento de inspección, a efectos del cálculo de los intereses, no se computarán los días a los que se refiere el apartado 4 del artículo 150 de esta Ley, ni los periodos de extensión a los que se refiere el apartado 5 de dicho artículo.
+3. Cuando se proceda a la devolución de un ingreso indebido derivado de una autoliquidación ingresada en varios plazos, se entenderá que la cantidad devuelta se ingresó en el último plazo y, de no resultar cantidad suficiente, la diferencia se considerará satisfecha en los plazos inmediatamente anteriores.
+Se modifica el apartado 2 por el art. 13.6 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3
+
+Artículo 33. Reembolso de los costes de las garantías.
+1. La Administración tributaria reembolsará, previa acreditación de su importe, el coste de las garantías aportadas para suspender la ejecución de un acto o para aplazar o fraccionar el pago de una deuda si dicho acto o deuda es declarado improcedente por sentencia o resolución administrativa firme. Cuando el acto o la deuda se declare parcialmente improcedente, el reembolso alcanzará a la parte correspondiente del coste de las garantías.
+Reglamentariamente se regulará el procedimiento de reembolso y la forma de determinar el coste de las garantías.
+2. Con el reembolso de los costes de las garantías, la Administración tributaria abonará el interés legal vigente a lo largo del período en el que se devengue sin necesidad de que el obligado tributario lo solicite. A estos efectos, el interés legal se devengará desde la fecha debidamente acreditada en que se hubiese incurrido en dichos costes hasta la fecha en que se ordene el pago.
+3. Lo dispuesto en el presente artículo no será de aplicación respecto de las garantías establecidas por la normativa propia de cada tributo para responder del cumplimiento de las obligaciones tributarias.
+
+## Ficha `sub_n_009` — Ley 58/2003, de 17 de diciembre, General Tributaria.
+<!-- hash:4f8284d33b86 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 34. Derechos y garantías de los obligados tributarios.
+1. Constituyen derechos de los obligados tributarios, entre otros, los siguientes:
+a) Derecho a ser informado y asistido por la Administración tributaria sobre el ejercicio de sus derechos y el cumplimiento de sus obligaciones tributarias.
+b) Derecho a obtener, en los términos previstos en esta ley, las devoluciones derivadas de la normativa de cada tributo y las devoluciones de ingresos indebidos que procedan, con abono del interés de demora previsto en el artículo 26 de esta ley, sin necesidad de efectuar requerimiento al efecto.
+c) Derecho a ser reembolsado, en la forma fijada en esta ley, del coste de los avales y otras garantías aportados para suspender la ejecución de un acto o para aplazar o fraccionar el pago de una deuda, si dicho acto o deuda es declarado total o parcialmente improcedente por sentencia o resolución administrativa firme, con abono del interés legal sin necesidad de efectuar requerimiento al efecto, así como a la reducción proporcional de la garantía aportada en los supuestos de estimación parcial del recurso o de la reclamación interpuesta.
+d) Derecho a utilizar las lenguas oficiales en el territorio de su comunidad autónoma, de acuerdo con lo previsto en el ordenamiento jurídico.
+e) Derecho a conocer el estado de tramitación de los procedimientos en los que sea parte.
+f) Derecho a conocer la identidad de las autoridades y personal al servicio de la Administración tributaria bajo cuya responsabilidad se tramitan las actuaciones y procedimientos tributarios en los que tenga la condición de interesado.
+g) Derecho a solicitar certificación y copia de las declaraciones por él presentadas, así como derecho a obtener copia sellada de los documentos presentados ante la Administración, siempre que la aporten junto a los originales para su cotejo, y derecho a la devolución de los originales de dichos documentos, en el caso de que no deban obrar en el expediente.
+h) Derecho a no aportar aquellos documentos ya presentados por ellos mismos y que se encuentren en poder de la Administración actuante, siempre que el obligado tributario indique el día y procedimiento en el que los presentó.
+i) Derecho, en los términos legalmente previstos, al carácter reservado de los datos, informes o antecedentes obtenidos por la Administración tributaria, que sólo podrán ser utilizados para la aplicación de los tributos o recursos cuya gestión tenga encomendada y para la imposición de sanciones, sin que puedan ser cedidos o comunicados a terceros, salvo en los supuestos previstos en las leyes.
+j) Derecho a ser tratado con el debido respeto y consideración por el personal al servicio de la Administración tributaria.
+k) Derecho a que las actuaciones de la Administración tributaria que requieran su intervención se lleven a cabo en la forma que le resulte menos gravosa, siempre que ello no perjudique el cumplimiento de sus obligaciones tributarias.
+l) Derecho a formular alegaciones y a aportar documentos que serán tenidos en cuenta por los órganos competentes al redactar la correspondiente propuesta de resolución.
+m) Derecho a ser oído en el trámite de audiencia, en los términos previstos en esta ley.
+n) Derecho a ser informado de los valores de los bienes inmuebles que vayan a ser objeto de adquisición o transmisión.
+ñ) Derecho a ser informado, al inicio de las actuaciones de comprobación o inspección sobre la naturaleza y alcance de las mismas, así como de sus derechos y obligaciones en el curso de tales actuaciones y a que las mismas se desarrollen en los plazos previstos en esta ley.
+o) Derecho al reconocimiento de los beneficios o regímenes fiscales que resulten aplicables.
+p) Derecho a formular quejas y sugerencias en relación con el funcionamiento de la Administración tributaria.
+q) Derecho a que las manifestaciones con relevancia tributaria de los obligados se recojan en las diligencias extendidas en los procedimientos tributarios.
+r) Derecho de los obligados a presentar ante la Administración tributaria la documentación que estimen conveniente y que pueda ser relevante para la resolución del procedimiento tributario que se esté desarrollando.
+s) Derecho a obtener copia a su costa de los documentos que integren el expediente administrativo en el trámite de puesta de manifiesto del mismo en los términos previstos en esta ley.
+Este derecho podrá ejercitarse en cualquier momento en el procedimiento de apremio.
+2. Integrado en el Ministerio de Hacienda, el Consejo para la Defensa del Contribuyente velará por la efectividad de los derechos de los obligados tributarios, atenderá las quejas que se produzcan por la aplicación del sistema tributario que realizan los órganos del Estado y efectuará las sugerencias y propuestas pertinentes, en la forma y con los efectos que reglamentariamente se determinen.
+
+## Ficha `sub_n_010` — Ley 58/2003, de 17 de diciembre, General Tributaria.
+<!-- hash:0ba68796721f · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 35. Obligados tributarios.
+1. Son obligados tributarios las personas físicas o jurídicas y las entidades a las que la normativa tributaria impone el cumplimiento de obligaciones tributarias.
+2. Entre otros, son obligados tributarios:
+a) Los contribuyentes.
+b) Los sustitutos del contribuyente.
+c) Los obligados a realizar pagos fraccionados.
+d) Los retenedores.
+e) Los obligados a practicar ingresos a cuenta.
+f) Los obligados a repercutir.
+g) Los obligados a soportar la repercusión.
+h) Los obligados a soportar la retención.
+i) Los obligados a soportar los ingresos a cuenta.
+j) Los sucesores.
+k) Los beneficiarios de supuestos de exención, devolución o bonificaciones tributarias, cuando no tengan la condición de sujetos pasivos.
+3. También tendrán el carácter de obligados tributarios aquellos a quienes la normativa tributaria impone el cumplimiento de obligaciones tributarias formales.
+4. Tendrán la consideración de obligados tributarios, en las leyes en que así se establezca, las herencias yacentes, comunidades de bienes y demás entidades que, carentes de personalidad jurídica, constituyan una unidad económica o un patrimonio separado susceptibles de imposición.
+5. Tendrán asimismo el carácter de obligados tributarios los responsables a los que se refiere el artículo 41 de esta ley.
+6. También tendrán la consideración de obligados tributarios aquellos a los que se pueda imponer obligaciones tributarias conforme a la normativa sobre asistencia mutua.
+7. La concurrencia de varios obligados tributarios en un mismo presupuesto de una obligación determinará que queden solidariamente obligados frente a la Administración tributaria al cumplimiento de todas las prestaciones, salvo que por ley se disponga expresamente otra cosa.
+Las leyes podrán establecer otros supuestos de solidaridad distintos del previsto en el párrafo anterior.
+Cuando la Administración sólo conozca la identidad de un titular practicará y notificará las liquidaciones tributarias a nombre del mismo, quien vendrá obligado a satisfacerlas si no solicita su división. A tal efecto, para que proceda la división será indispensable que el solicitante facilite los datos personales y el domicilio de los restantes obligados al pago, así como la proporción en que cada uno de ellos participe en el dominio o derecho trasmitido.
+Se renumera el apartado 6 como 7 y se añade el apartado 6, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.7 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
+
+## Ficha `sub_n_011` — Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos.
+<!-- hash:a017cb4a1a3f · fuente: BOE legislación consolidada BOE-A-1989-8508 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 1. Objeto.
+La presente Ley tiene por objeto la regulación del régimen jurídico de los siguientes recursos de Derecho público.
+a) Tasas.
+b) Precios públicos.
+
+Artículo 2. Delimitación del ámbito de aplicación de la Ley.
+Los preceptos de esta Ley no serán aplicables a:
+a) Las cotizaciones al sistema de la Seguridad Social y las de naturaleza idéntica que se recauden conjuntamente con aquéllas.
+b) La contraprestación por las actividades que realicen y los servicios que presten las Entidades u Organismos públicos que actúen según normas de derecho privado.
+c) Los recursos de las Cámaras de Comercio, Industria y Navegación, que continuarán regulándose por su legislación específica.
+c) [Sic] Las tarifas que abonen los usuarios por la utilización de la obra o por la prestación del servicio a los concesionarios de obras y de servicios conforme a la legislación de contratos del sector público, que son prestaciones patrimoniales de carácter público no tributarias.
+Téngase en cuenta que la letra c) [Sic] añadida por la disposición final 9 de la Ley 9/2017, de 8 de noviembre. Ref. BOE-A-2017-12902#df-9 entra en vigor el 9 de marzo de 2018, según determina su disposición final 16.
+Se añade una letra c) [Sic], con efectos de 9 de marzo de 2018, por la disposición final 9 de la Ley 9/2017, de 8 de noviembre. Ref. BOE-A-2017-12902#df-9
+
+Artículo 3. Medidas Presupuestarias.
+1. Los recursos regulados en esta Ley correspondientes al Estado y sus Organismos autónomos, se ingresarán en las cajas del Tesoro Público o en cuentas bancarias autorizadas por el Ministerio de Economía y Hacienda.
+2. La recaudación, custodia e ingreso de los derechos correspondientes a otros Entes se regirá por las normas que sean de aplicación a los mismos.
+3. El rendimiento de los recursos a que se refiere el artículo primero de esta Ley se aplicará íntegramente al Presupuesto de ingresos que corresponda, sin que pueda efectuarse detracción ni minoración alguna, salvo lo dispuesto en el artículo 12.
+4. El Ministro de Economía y Hacienda podrá proponer al Gobierno o al Ministro del ramo el establecimiento de ingresos de Derecho público regulados en la presente Ley, por parte de aquellos Organos de la Administración del Estado, Organismos o Entes que no los apliquen, así como su actualización, cuando proceda.
+
+Artículo 4. Responsabilidades.
+Las autoridades, los funcionarios públicos, agentes o asimilados que de forma voluntaria y culpable exijan indebidamente una tasa o precio público, o lo hagan en cuantía mayor que la establecida, incurrirán en falta disciplinaria muy grave, sin perjuicio de las responsabilidades de otro orden que pudieran derivarse de su actuación.
+Cuando adopten en la misma forma resoluciones o realicen actos que infrinjan la presente Ley y las demás normas que regulan esta materia, estarán obligados, además, a indemnizar a la Hacienda Pública por los perjuicios causados.
+
+Artículo 6. Concepto.
+Tasas son los tributos cuyo hecho imponible consiste en la utilización privativa o el aprovechamiento especial del dominio público, la prestación de servicios o la realización de actividades en régimen de derecho público que se refieran, afecten o beneficien de modo particular al obligado tributario, cuando los servicios o actividades no sean de solicitud o recepción voluntaria para los obligados tributarios o no se presten o realicen por el sector privado.
+Se modifica por la disposición final 1 de la Ley 58/2003, de 17 de diciembre. Ref. BOE-A-2003-23186 Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
+
+Artículo 7. Principio de equivalencia.
+Las tasas tenderán a cubrir el coste del servicio o de la actividad que constituya su hecho imponible.
+
+Artículo 8. Principio de capacidad económica.
+En la fijación de las tasas se tendrá en cuenta, cuando lo permitan las características del tributo, la capacidad económica de las personas que deben satisfacerlas.
+
+Artículo 9. Fuentes normativas de las tasas.
+1. Las tasas se regirán:
+a) Por los Tratados o Convenios Internacionales que contengan cláusulas en materia de tasas, publicados oficialmente en España.
+b) Por la presente Ley, por la Ley General Tributaria y la Ley General Presupuestaria, en cuanto no preceptúen lo contrario.
+c) En su caso, por la Ley propia de cada tasa.
+d) Por las normas reglamentarias dictadas en desarrollo de estas Leyes.
+2. La presente Ley se aplicará supletoriamente respecto de la legislación que regula las tasas de las Comunidades Autónomas y las Haciendas Locales.
+
+Artículo 10. Establecimiento y regulación.
+1. El establecimiento de las tasas, así como la regulación de los elementos esenciales de cada una de ellas, deberá realizarse con arreglo a Ley.
+2. Son elementos esenciales de las tasas los determinados por la presente Ley en el capítulo siguiente.
+3. Cuando se autorice por Ley, con subordinación a los criterios o elementos de cuantificación que determine la misma, se podrán concretar mediante norma reglamentaria las cuantías exigibles para cada tasa.
+Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
+
+Artículo 11. Previsión presupuestaria.
+La exacción de las tasas ha de estar prevista en los Presupuestos de los Entes públicos.
+
+Artículo 12. Devolución.
+Procederá la devolución de las tasas que se hubieran exigido, cuando no se realice su hecho imponible por causas no imputables al sujeto pasivo.
+
+## Ficha `sub_n_012` — Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos.
+<!-- hash:6628f7b1098d · fuente: BOE legislación consolidada BOE-A-1989-8508 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 13. Hecho imponible.
+Podrán establecerse tasas por la prestación de servicios o realización de actividades en régimen de Derecho público consistentes en:
+a) La tramitación o expedición de licencias, visados, matrículas o autorizaciones administrativas.
+b) La expedición de certificados o documentos a instancia de parte.
+c) Legalización y sellado de libros.
+d) Actuaciones técnicas y facultativas de vigilancia, dirección, inspección, investigación, estudios, informes, asesoramiento, comprobación, reconocimiento o prospección.
+e) Examen de proyectos, verificaciones, con traslaciones, ensayos u homologaciones.
+f) Valoraciones y tasaciones.
+g) Inscripciones y anotaciones en Registros oficiales y públicos.
+h) Servicios académicos y complementarios.
+i) Servicios portuarios y aeroportuarios.
+j) Servicios sanitarios.
+k) Actividades o servicios relacionados con los controles aduaneros.
+l) La participación como aspirantes en oposiciones, concursos o pruebas selectivas de acceso a la Administración Pública, así como en pruebas de aptitud que organice la Administración como requisito previo para el ejercicio de profesiones reguladas de la Unión Europea.
+m) Por el ejercicio de la potestad jurisdiccional en los órdenes civil, contencioso-administrativo y social.
+n) Servicios o actividades en general que se refieran, afecten o beneficien a personas determinadas o que hayan sido motivados por éstas, directa o indirectamente.
+Se modifica la letra m) por la disposición final 1 de la Ley 10/2012, de 20 de noviembre. Ref. BOE-A-2012-14301. Se reordena la letra m) como n) y se añade una nueva letra m) por el art. 36 de la Ley 53/2002, de 30 de diciembre. Ref. BOE-A-2002-25412 Se reordena la letra l) como m) y se añade una nueva letra l) por el art. 43.1 y 2 de la Ley 13/1996, de 30 de diciembre. Ref. BOE-A-1996-29117
+
+Artículo 14. Aplicación territorial.
+Las tasas por servicios o actividades públicos se exigirán por el hecho de la prestación o realización de los mismos, sin que tenga relevancia a estos efectos que el lugar donde se preste el servicio o se realice la actividad se encuentre fuera del territorio nacional.
+
+Artículo 15. Devengo.
+1. Las tasas podrán devengarse, según la naturaleza de su hecho imponible:
+a) Cuando se conceda la utilización privativa o el aprovechamiento especial o cuando se inicie la prestación del servicio o la realización de la actividad, sin perjuicio de la posibilidad de exigir su depósito previo.
+b) Cuando se presente la solicitud que inicie la actuación o el expediente, que no se realizará o tramitará sin que se haya efectuado el pago correspondiente.
+2. Cuando las tasas se devenguen periódicamente, una vez notificada la liquidación correspondiente al alta en el respectivo registro, padrón o matrícula, podrán notificarse colectivamente las sucesivas liquidaciones mediante anuncios en el "Boletín Oficial del Estado".
+Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
+
+Artículo 16. Sujeto pasivo.
+1. Serán sujetos pasivos de las tasas, las personas físicas o jurídicas beneficiarias de la utilización privativa o aprovechamiento especial del dominio público o a quienes afecten o beneficien, personalmente o en sus bienes, los servicios o actividades públicos que constituyen su hecho imponible.
+2. En su caso, tendrán la consideración de sujetos pasivos las herencias yacentes, comunidades de bienes y demás entidades que, carentes de personalidad jurídica, constituyan una unidad económica o un patrimonio separado susceptible de imposición.
+Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
+
+Artículo 17. Responsables.
+1. Sin perjuicio de lo previsto en la Ley General Tributaria en materia de responsabilidad y garantías de la deuda tributaria, responderán solidariamente de las tasas, las Entidades o Sociedades aseguradoras de riesgos que motiven actuaciones o servicios administrativos que constituyan el hecho imponible de una tasa.
+2. En las tasas establecidas por razón de servicios o actividades que beneficien a los usuarios u ocupantes de viviendas, naves, locales o, en general, de inmuebles, serán responsables subsidiarios los propietarios de dicho inmuebles.
+
+Artículo 18. Exenciones y bonificaciones.
+Sin perjuicio de lo previsto en el artículo 8, no se admitirá, en materia de tasas, beneficio tributario alguno, salvo a favor del Estado y los demás Entes públicos territoriales o institucionales o como consecuencia de lo establecido en los Tratados o Acuerdos Internacionales.
+
+Artículo 19. Elementos cuantitativos de la tasa.
+1. El importe de las tasas por la utilización privativa o aprovechamiento especial del dominio público se fijará tomando como referencia el valor de mercado correspondiente o el de la utilidad derivada de aquélla.
+2. En general y con arreglo a lo previsto en el párrafo siguiente, el importe de las tasas por la prestación de un servicio o por la realización de una actividad no podrá exceder, en su conjunto, del coste real o previsible del servicio o actividad de que se trate o, en su defecto, del valor de la prestación recibida.
+3. Para la determinación de dicho importe se tomarán en consideración los costes directos e indirectos, inclusive los de carácter financiero, amortización del inmovilizado y, en su caso, los necesarios para garantizar el mantenimiento y un desarrollo razonable del servicio o actividad por cuya prestación o realización se exige la tasa, todo ello con independencia del presupuesto con cargo al cual se satisfagan.
+4. La cuota tributaria podrá consistir en una cantidad fija señalada al efecto, determinarse en función de un tipo de gravamen aplicable sobre elementos cuantitativos que sirvan de base imponible o establecerse conjuntamente por ambos procedimientos.
+5. Las Leyes de Presupuestos Generales del Estado podrán modificar la cuantía de las tasas.
+Se añade el apartado 5 por el art. 14 de la Ley 4/2004, de 29 de diciembre. Ref. BOE-A-2004-21831 Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
+
+## Ficha `sub_n_013` — Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos.
+<!-- hash:d0d1fca9381d · fuente: BOE legislación consolidada BOE-A-1989-8508 · ingesta: 2026-12-12T19:40:13.260745 -->
+
+Artículo 20. Memoria económico-financiera.
+1. Toda propuesta de establecimiento de una nueva tasa o de modificación específica de las cuantías de una preexistente deberá incluir, entre los antecedentes y estudios previos para su elaboración, una memoria económico-financiera sobre el coste o valor del recurso o actividad de que se trate y sobre la justificación de la cuantía de la tasa propuesta.
+La falta de este requisito determinará la nulidad de pleno derecho de las disposiciones reglamentarias que determinen las cuantías de las tasas.
+2. Cuando la utilización privativa o aprovechamiento especial del dominio público lleve aparejada una destrucción o deterioro del mismo no prevista en la memoria económico-financiera a que se refiere el apartado anterior, el sujeto pasivo de la tasa, sin perjuicio del pago de la misma, estará obligado al reintegro del coste total de los respectivos gastos de reconstrucción o reparación. Si los daños fuesen irreparables, la indemnización consistirá en una cuantía igual al valor de los bienes destruidos o al importe del deterioro de los dañados.
+Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
+
+Artículo 21. Pago.
+El pago de las tasas podrá hacerse en efectivo o mediante el empleo de efectos timbrados, según se disponga reglamentariamente.
+
+Artículo 22. Gestión.
+1. La gestión de las tasas corresponde al Ministerio de Economía y Hacienda, sin perjuicio de lo dispuesto en la normativa reguladora de la Hacienda de las Comunidades Autónomas y de las demás Haciendas Territoriales o en las Leyes reguladoras de cada tasa.
+2. De acuerdo con la naturaleza y características de cada tasa, podrá establecerse reglamentariamente la participación en el procedimiento de gestión tributaria, de otros Departamentos ministeriales, Entes u Organismos distintos del Ministerio de Economía y Hacienda.
+3. En la gestión de las tasas se aplicarán, en todo caso, los principios y procedimientos de la Ley General Tributaria y, en particular, las normas reguladoras de las liquidaciones tributarias, la recaudación, la inspección de los tributos y la revisión de actos en vía administrativa.
+
+Artículo 23. Autoliquidación.
+Los sujetos pasivos de las tasas estarán obligados a practicar operaciones de autoliquidación tributaria y a realizar el ingreso de su importe en el Tesoro, cuando así se prevea reglamentariamente.
+
+Artículo 24. Concepto.
+Tendrán la consideración de precios públicos las contraprestaciones pecuniarias que se satisfagan por la prestación de servicios o la realización de actividades efectuadas en régimen de Derecho público cuando, prestándose también tales servicios o actividades por el sector privado, sean de solicitud voluntaria por parte de los administrados.
+Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
+
+Artículo 25. Cuantía.
+1. Los precios públicos se determinarán a un nivel que cubra, como mínimo, los costes económicos originados por la realización de las actividades o la prestación de los servicios o a un nivel que resulte equivalente a la utilidad derivada de los mismos.
+2. Cuando existan razones sociales, benéficas, culturales o de interés público que así lo aconsejen, podrán señalarse precios públicos que resulten inferiores a los parámetros previstos en el apartado anterior, previa adopción de las previsiones presupuestarias oportunas para la cobertura de la parte del precio subvencionada.
+Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
+
+Artículo 26. Establecimiento y modificación.
+1. El establecimiento o modificación de la cuantía de los precios públicos se hará:
+a) Por Orden del Departamento ministerial del que dependa el órgano que ha de percibirlos y a propuesta de éste.
+b) Directamente por los organismos públicos, previa autorización del Departamento ministerial del que dependan.
+2. Toda propuesta de establecimiento o modificación de la cuantía de precios públicos deberá ir acompañada de una memoria económico-financiera que justificará el importe de los mismos que se proponga y el grado de cobertura financiera de los costes correspondientes.
+Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
+
+Artículo 27. Administración y cobro de los precios públicos.
+1. La administración y cobro de los precios públicos se realizará por los Departamentos y organismos públicos que hayan de percibirlos.
+2. Los precios públicos podrán exigirse desde que se inicie la prestación de servicios que justifica su exigencia.
+3. El pago de los precios públicos se realizará en efectivo o mediante el empleo de efectos timbrados.
+4. Podrá exigirse la anticipación o el depósito previo del importe total o parcial de los precios públicos.
+5. Cuando por causas no imputables al obligado al pago del precio público no se preste el servicio o no se realice la actividad, procederá la devolución del importe que corresponda o, tratándose de espectáculos, el canje de las entradas cuando ello fuera posible.
+6. Las deudas por precios públicos podrán exigirse mediante el procedimiento administrativo de apremio, conforme a la normativa vigente.
+7. En lo no previsto expresamente en la presente Ley, la administración y cobro de los precios públicos se realizará de conformidad con lo previsto en la Ley General Presupuestaria y demás normas que resulten de aplicación a los mismos.
+Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714

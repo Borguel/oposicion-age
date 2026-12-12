@@ -1,1003 +1,7 @@
-# Negociación colectiva, representación y participación institucional. Derecho de huelga.
+# Negociación colectiva, representación y participación institucional de los empleados públicos. El derecho de huelga y su ejercicio.
 
 - Oposición: **GACE** · bloque: `bloque_05` (Administración de recursos humanos) · tema: `tema_08`
-- Publicado: sí · fichas: 36
-
-## Ficha `sub_div_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:b548ebad19ae · fuente: - · ingesta: - -->
-
-Artículo 31.  Principios generales.
-1. Los empleados públicos tienen derecho a la negociación colectiva, representación y 
-participación institucional para la determinación de sus condiciones de trabajo.
-2. Por negociación colectiva, a los efectos de esta ley, se entiende el derecho a negociar 
-la determinación de condiciones de trabajo de los empleados de la Administración Pública.
-3. Por representación, a los efectos de esta ley, se entiende la facultad de elegir 
-representantes y constituir órganos unitarios a través de los cuales se instrumente la 
-interlocución entre las Administraciones Públicas y sus empleados.
-4. Por participación institucional, a los efectos de esta ley, se entiende el derecho a 
-participar, a través de las organizaciones sindicales, en los órganos de control y seguimiento 
-de las entidades u organismos que legalmente se determine.
-5. El ejercicio de los derechos establecidos en este artículo se garantiza y se lleva a 
-cabo a través de los órganos y sistemas específicos regulados en el presente capítulo, sin 
-perjuicio de otras formas de colaboración entre las Administraciones Públicas y sus 
-empleados públicos o los representantes de éstos.
-6. Las organizaciones sindicales más representativas en el ámbito de la Función Pública 
-están legitimadas para la interposición de recursos en vía administrativa y jurisdiccional 
-contra las resoluciones de los órganos de selección.
-7. El ejercicio de los derechos establecidos en este capítulo deberá respetar en todo 
-caso el contenido del presente Estatuto y las leyes de desarrollo previstas en el mismo.
-8. Los procedimientos para determinar condiciones de trabajo en las Administraciones 
-Públicas tendrán en cuenta las previsiones establecidas en los convenios y acuerdos de 
-carácter internacional ratificados por España.
-
-Artículo 32.  Negociación colectiva, representación y participación del personal laboral.
-1. La negociación colectiva, representación y participación de los empleados públicos 
-con contrato laboral se regirá por la legislación laboral, sin perjuicio de los preceptos de este 
-capítulo que expresamente les son de aplicación.
-2. Se garantiza el cumplimiento de los convenios colectivos y acuerdos que afecten al 
-personal laboral, salvo cuando excepcionalmente y por causa grave de interés público 
-derivada de una alteración sustancial de las circunstancias económicas, los órganos de 
-gobierno de las Administraciones Públicas suspendan o modifiquen el cumplimiento de 
-convenios colectivos o acuerdos ya firmados en la medida estrictamente necesaria para 
-salvaguardar el interés público.
-En este supuesto, las Administraciones Públicas deberán informar a las organizaciones 
-sindicales de las causas de la suspensión o modificación.
-
-Artículo 33.  Negociación colectiva.
-1. La negociación colectiva de condiciones de trabajo de los funcionarios públicos que 
-estará sujeta a los principios de legalidad, cobertura presupuestaria, obligatoriedad, buena fe 
-negocial, publicidad y transparencia, se efectuará mediante el ejercicio de la capacidad NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-– 2235 –
-representativa reconocida a las organizaciones sindicales en los artículos 6.3.c); 7.1 y 7.2 de 
-la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y lo previsto en este capítulo.
-A este efecto, se constituirán Mesas de Negociación en las que estarán legitimados para 
-estar presentes, por una parte, los representantes de la Administración Pública 
-correspondiente, y por otra, las organizaciones sindicales más representativas a nivel 
-estatal, las organizaciones sindicales más representativas de comunidad autónoma, así 
-como los sindicatos que hayan obtenido el 10 por 100 o más de los representantes en las 
-elecciones para Delegados y Juntas de Personal, en las unidades electorales comprendidas 
-en el ámbito específico de su constitución.
-2. Las Administraciones Públicas podrán encargar el desarrollo de las actividades de 
-negociación colectiva a órganos creados por ellas, de naturaleza estrictamente técnica, que 
-ostentarán su representación en la negociación colectiva previas las instrucciones políticas 
-correspondientes y sin perjuicio de la ratificación de los acuerdos alcanzados por los órganos 
-de gobierno o administrativos con competencia para ello.
-
-Artículo 34.  Mesas de Negociación.
-1. A los efectos de la negociación colectiva de los funcionarios públicos, se constituirá 
-una Mesa General de Negociación en el ámbito de la Administración General del Estado, así 
-como en cada una de las Comunidades Autónomas, ciudades de Ceuta y Melilla y Entidades 
-Locales.
-2. Se reconoce la legitimación negocial de las asociaciones de municipios, así como la 
-de las Entidades Locales de ámbito supramunicipal. A tales efectos, los municipios podrán 
-adherirse con carácter previo o de manera sucesiva a la negociación colectiva que se lleve a 
-cabo en el ámbito correspondiente.
-Asimismo, una Administración o Entidad Pública podrá adherirse a los acuerdos 
-alcanzados dentro del territorio de cada comunidad autónoma, o a los acuerdos alcanzados 
-en un ámbito supramunicipal.
-3. Son competencias propias de las Mesas Generales la negociación de las materias 
-relacionadas con condiciones de trabajo comunes a los funcionarios de su ámbito.
-4. Dependiendo de las Mesas Generales de Negociación y por acuerdo de las mismas 
-podrán constituirse Mesas Sectoriales, en atención a las condiciones específicas de trabajo 
-de las organizaciones administrativas afectadas o a las peculiaridades de sectores concretos 
-de funcionarios públicos y a su número.
-5. La competencia de las Mesas Sectoriales se extenderá a los temas comunes a los 
-funcionarios del sector que no hayan sido objeto de decisión por parte de la Mesa General 
-respectiva o a los que ésta explícitamente les reenvíe o delegue.
-6. El proceso de negociación se abrirá, en cada Mesa, en la fecha que, de común 
-acuerdo, fijen la Administración correspondiente y la mayoría de la representación sindical. A 
-falta de acuerdo, el proceso se iniciará en el plazo máximo de un mes desde que la mayoría 
-de una de las partes legitimadas lo promueva, salvo que existan causas legales o pactadas 
-que lo impidan.
-7. Ambas partes estarán obligadas a negociar bajo el principio de la buena fe y 
-proporcionarse mutuamente la información que precisen relativa a la negociación.
-
-## Ficha `sub_div_002` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:a1b6a67c4920 · fuente: - · ingesta: - -->
-
-Artículo 35.  Constitución y composición de las Mesas de Negociación.
-1. Las Mesas a que se refieren los artículos 34, 36.3 y disposición adicional duodécima 
-de este Estatuto quedarán válidamente constituidas cuando, además de la representación de 
-la Administración correspondiente, y sin perjuicio del derecho de todas las organizaciones 
-sindicales legitimadas a participar en ellas en proporción a su representatividad, tales 
-organizaciones sindicales representen, como mínimo, la mayoría absoluta de los miembros 
-de los órganos unitarios de representación en el ámbito de que se trate.
-2. Las variaciones en la representatividad sindical, a efectos de modificación en la 
-composición de las Mesas de Negociación, serán acreditadas por las organizaciones 
-sindicales interesadas, mediante el correspondiente certificado de la Oficina Pública de 
-Registro competente, cada dos años a partir de la fecha inicial de constitución de las citadas 
-Mesas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-– 2236 –
-3. La designación de los componentes de las Mesas corresponderá a las partes 
-negociadoras que podrán contar con la asistencia en las deliberaciones de asesores, que 
-intervendrán con voz, pero sin voto.
-4. En las normas de desarrollo del presente Estatuto se establecerá la composición 
-numérica de las Mesas correspondientes a sus ámbitos, sin que ninguna de las partes pueda 
-superar el número de quince miembros.
-
-Artículo 36.  Mesas Generales de Negociación.
-1. Se constituye una Mesa General de Negociación de las Administraciones Públicas. La 
-representación de éstas será unitaria, estará presidida por la Administración General del 
-Estado y contará con representantes de las Comunidades Autónomas, de las ciudades de 
-Ceuta y Melilla y de la Federación Española de Municipios y Provincias, en función de las 
-materias a negociar.
-La representación de las organizaciones sindicales legitimadas para estar presentes de 
-acuerdo con lo dispuesto en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, 
-de Libertad Sindical, se distribuirá en función de los resultados obtenidos en las elecciones a 
-los órganos de representación del personal, Delegados de Personal, Juntas de Personal y 
-Comités de Empresa, en el conjunto de las Administraciones Públicas.
-2. Serán materias objeto de negociación en esta Mesa las relacionadas en el artículo 37 
-de este Estatuto que resulten susceptibles de regulación estatal con carácter de norma 
-básica, sin perjuicio de los acuerdos a que puedan llegar las comunidades autónomas en su 
-correspondiente ámbito territorial en virtud de sus competencias exclusivas y compartidas en 
-materia de Función Pública.
-Será específicamente objeto de negociación en el ámbito de la Mesa General de 
-Negociación de las Administraciones Públicas el incremento global de las retribuciones del 
-personal al servicio de las Administraciones Públicas que corresponda incluir en el Proyecto 
-de Ley de Presupuestos Generales del Estado de cada año.
-3. Para la negociación de todas aquellas materias y condiciones de trabajo comunes al 
-personal funcionario, estatutario y laboral de cada Administración Pública, se constituirá en 
-la Administración General del Estado, en cada una de las comunidades autónomas, 
-ciudades de Ceuta y Melilla y entidades locales una Mesa General de Negociación.
-Son de aplicación a estas Mesas Generales los criterios establecidos en el apartado 
-anterior sobre representación de las organizaciones sindicales en la Mesa General de 
-Negociación de las Administraciones Públicas, tomando en consideración en cada caso los 
-resultados obtenidos en las elecciones a los órganos de representación del personal 
-funcionario y laboral del correspondiente ámbito de representación.
-Además, también estarán presentes en estas Mesas Generales, las organizaciones 
-sindicales que formen parte de la Mesa General de Negociación de las Administraciones 
-Públicas siempre que hubieran obtenido el 10 por 100 de los representantes a personal 
-funcionario o personal laboral en el ámbito correspondiente a la Mesa de que se trate.
-
-## Ficha `sub_div_003` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:7aca0d3bfa50 · fuente: - · ingesta: - -->
-
-Artículo 38.  Pactos y Acuerdos.
-1. En el seno de las Mesas de Negociación correspondientes, los representantes de las 
-Administraciones Públicas podrán concertar Pactos y Acuerdos con la representación de las 
-organizaciones sindicales legitimadas a tales efectos, para la determinación de condiciones 
-de trabajo de los funcionarios de dichas Administraciones.
-2. Los Pactos se celebrarán sobre materias que se correspondan estrictamente con el 
-ámbito competencial del órgano administrativo que lo suscriba y se aplicarán directamente al 
-personal del ámbito correspondiente.
-3. Los Acuerdos versarán sobre materias competencia de los órganos de gobierno de las 
-Administraciones Públicas. Para su validez y eficacia será necesaria su aprobación expresa 
-y formal por estos órganos. Cuando tales Acuerdos hayan sido ratificados y afecten a temas 
-que pueden ser decididos de forma definitiva por los órganos de gobierno, el contenido de 
-los mismos será directamente aplicable al personal incluido en su ámbito de aplicación, sin 
-perjuicio de que a efectos formales se requiera la modificación o derogación, en su caso, de 
-la normativa reglamentaria correspondiente.
-Si los Acuerdos ratificados tratan sobre materias sometidas a reserva de ley que, en 
-consecuencia, sólo pueden ser determinadas definitivamente por las Cortes Generales o las 
-asambleas legislativas de las comunidades autónomas, su contenido carecerá de eficacia 
-directa. No obstante, en este supuesto, el órgano de gobierno respectivo que tenga iniciativa 
-legislativa procederá a la elaboración, aprobación y remisión a las Cortes Generales o 
-asambleas legislativas de las comunidades autónomas del correspondiente proyecto de ley 
-conforme al contenido del Acuerdo y en el plazo que se hubiera acordado.
-Cuando exista falta de ratificación de un Acuerdo o, en su caso, una negativa expresa a 
-incorporar lo acordado en el proyecto de ley correspondiente, se deberá iniciar la 
-renegociación de las materias tratadas en el plazo de un mes, si así lo solicitara al menos la 
-mayoría de una de las partes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-– 2238 –
-4. Los Pactos y Acuerdos deberán determinar las partes que los conciertan, el ámbito 
-personal, funcional, territorial y temporal, así como la forma, plazo de preaviso y condiciones 
-de denuncia de los mismos.
-5. Se establecerán Comisiones Paritarias de seguimiento de los Pactos y Acuerdos con 
-la composición y funciones que las partes determinen.
-6. Los Pactos celebrados y los Acuerdos, una vez ratificados, deberán ser remitidos a la 
-Oficina Pública que cada Administración competente determine y la Autoridad respectiva 
-ordenará su publicación en el Boletín Oficial que corresponda en función del ámbito 
-territorial.
-7. En el supuesto de que no se produzca acuerdo en la negociación o en la 
-renegociación prevista en el último párrafo del apartado 3 del presente artículo y una vez 
-agotados, en su caso, los procedimientos de solución extrajudicial de conflictos, 
-corresponderá a los órganos de gobierno de las Administraciones Públicas establecer las 
-condiciones de trabajo de los funcionarios con las excepciones contempladas en los 
-apartados 11, 12 y 13 del presente artículo.
-8. Los Pactos y Acuerdos que, de conformidad con lo establecido en el artículo 37, 
-contengan materias y condiciones generales de trabajo comunes al personal funcionario y 
-laboral, tendrán la consideración y efectos previstos en este artículo para los funcionarios y 
-en el artículo 83 del Estatuto de los Trabajadores para el personal laboral.
-9. Los Pactos y Acuerdos en sus respectivos ámbitos y en relación con las competencias 
-de cada Administración Pública, podrán establecer la estructura de la negociación colectiva 
-así como fijar las reglas que han de resolver los conflictos de concurrencia entre las 
-negociaciones de distinto ámbito y los criterios de primacía y complementariedad entre las 
-diferentes unidades negociadoras.
-10. Se garantiza el cumplimiento de los Pactos y Acuerdos, salvo cuando 
-excepcionalmente y por causa grave de interés público derivada de una alteración sustancial 
-de las circunstancias económicas, los órganos de gobierno de las Administraciones Públicas 
-suspendan o modifiquen el cumplimiento de Pactos y Acuerdos ya firmados, en la medida 
-estrictamente necesaria para salvaguardar el interés público.
-En este supuesto, las Administraciones Públicas deberán informar a las organizaciones 
-sindicales de las causas de la suspensión o modificación.
-11. Salvo acuerdo en contrario, los Pactos y Acuerdos se prorrogarán de año en año si 
-no mediara denuncia expresa de una de las partes.
-12. La vigencia del contenido de los Pactos y Acuerdos una vez concluida su duración, 
-se producirá en los términos que los mismos hubieren establecido.
-13. Los Pactos y Acuerdos que sucedan a otros anteriores los derogan en su integridad, 
-salvo los aspectos que expresamente se acuerde mantener.
-
-## Ficha `sub_div_004` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:b6259af7e53c · fuente: - · ingesta: - -->
-
-Artículo 37.  Materias objeto de negociación.
-1. Serán objeto de negociación, en su ámbito respectivo y en relación con las 
-competencias de cada Administración Pública y con el alcance que legalmente proceda en 
-cada caso, las materias siguientes:
-a) La aplicación del incremento de las retribuciones del personal al servicio de las 
-Administraciones Públicas que se establezca en la Ley de Presupuestos Generales del 
-Estado y de las comunidades autónomas.
-b) La determinación y aplicación de las retribuciones complementarias de los 
-funcionarios.
-c) Las normas que fijen los criterios generales en materia de acceso, carrera, provisión, 
-sistemas de clasificación de puestos de trabajo, y planes e instrumentos de planificación de 
-recursos humanos.
-d) Las normas que fijen los criterios y mecanismos generales en materia de evaluación 
-del desempeño.
-e) Los planes de Previsión Social Complementaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-– 2237 –
-f) Los criterios generales de los planes y fondos para la formación y la promoción interna.
-g) Los criterios generales para la determinación de prestaciones sociales y pensiones de 
-clases pasivas.
-h) Las propuestas sobre derechos sindicales y de participación.
-i) Los criterios generales de acción social.
-j) Las que así se establezcan en la normativa de prevención de riesgos laborales.
-k) Las que afecten a las condiciones de trabajo y a las retribuciones de los funcionarios, 
-cuya regulación exija norma con rango de ley.
-l) Los criterios generales sobre ofertas de empleo público.
-m) Las referidas a calendario laboral, horarios, jornadas, vacaciones, permisos, 
-movilidad funcional y geográfica, así como los criterios generales sobre la planificación 
-estratégica de los recursos humanos, en aquellos aspectos que afecten a condiciones de 
-trabajo de los empleados públicos.
-2. Quedan excluidas de la obligatoriedad de la negociación, las materias siguientes:
-a) Las decisiones de las Administraciones Públicas que afecten a sus potestades de 
-organización.
-Cuando las consecuencias de las decisiones de las Administraciones Públicas que 
-afecten a sus potestades de organización tengan repercusión sobre condiciones de trabajo 
-de los funcionarios públicos contempladas en el apartado anterior, procederá la negociación 
-de dichas condiciones con las organizaciones sindicales a que se refiere este Estatuto.
-b) La regulación del ejercicio de los derechos de los ciudadanos y de los usuarios de los 
-servicios públicos, así como el procedimiento de formación de los actos y disposiciones 
-administrativas.
-c) La determinación de condiciones de trabajo del personal directivo.
-d) Los poderes de dirección y control propios de la relación jerárquica.
-e) La regulación y determinación concreta, en cada caso, de los sistemas, criterios, 
-órganos y procedimientos de acceso al empleo público y la promoción profesional.
-
-## Ficha `sub_div_005` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:10df026e5e98 · fuente: - · ingesta: - -->
-
-Artículo 39.  Órganos de representación.
-1. Los órganos específicos de representación de los funcionarios son los Delegados de 
-Personal y las Juntas de Personal.
-2. En las unidades electorales donde el número de funcionarios sea igual o superior a 6 
-e inferior a 50, su representación corresponderá a los Delegados de Personal. Hasta 30 
-funcionarios se elegirá un Delegado, y de 31 a 49 se elegirán tres, que ejercerán su 
-representación conjunta y mancomunadamente.
-3. Las Juntas de Personal se constituirán en unidades electorales que cuenten con un 
-censo mínimo de 50 funcionarios.
-4. El establecimiento de las unidades electorales se regulará por el Estado y por cada 
-Comunidad Autónoma dentro del ámbito de sus competencias legislativas. Previo acuerdo 
-con las Organizaciones Sindicales legitimadas en los artículos 6 y 7 de la Ley Orgánica 
-11/1985, de 2 de agosto, de Libertad Sindical, los órganos de gobierno de las 
-Administraciones Públicas podrán modificar o establecer unidades electorales en razón del 
-número y peculiaridades de sus colectivos, adecuando la configuración de las mismas a las 
-estructuras administrativas o a los ámbitos de negociación constituidos o que se constituyan.
-5. Cada Junta de Personal se compone de un número de representantes, en función del 
-número de funcionarios de la Unidad electoral correspondiente, de acuerdo con la siguiente 
-escala, en coherencia con lo establecido en el Estatuto de los Trabajadores:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-– 2239 –
-De 50 a 100 funcionarios: 5.
-De 101 a 250 funcionarios: 9.
-De 251 a 500 funcionarios: 13.
-De 501 a 750 funcionarios: 17.
-De 751 a 1.000 funcionarios: 21.
-De 1.001 en adelante, dos por cada 1.000 o fracción, con el máximo de 75.
-6. Las Juntas de Personal elegirán de entre sus miembros un Presidente y un Secretario 
-y elaborarán su propio reglamento de procedimiento, que no podrá contravenir lo dispuesto 
-en el presente Estatuto y legislación de desarrollo, remitiendo copia del mismo y de sus 
-modificaciones al órgano u órganos competentes en materia de personal que cada 
-Administración determine. El reglamento y sus modificaciones deberán ser aprobados por 
-los votos favorables de, al menos, dos tercios de sus miembros.
-
-Artículo 40.  Funciones y legitimación de los órganos de representación.
-1. Las Juntas de Personal y los Delegados de Personal, en su caso, tendrán las 
-siguientes funciones, en sus respectivos ámbitos:
-a) Recibir información, sobre la política de personal, así como sobre los datos referentes 
-a la evolución de las retribuciones, evolución probable del empleo en el ámbito 
-correspondiente y programas de mejora del rendimiento.
-b) Emitir informe, a solicitud de la Administración Pública correspondiente, sobre el 
-traslado total o parcial de las instalaciones e implantación o revisión de sus sistemas de 
-organización y métodos de trabajo.
-c) Ser informados de todas las sanciones impuestas por faltas muy graves.
-d) Tener conocimiento y ser oídos en el establecimiento de la jornada laboral y horario de 
-trabajo, así como en el régimen de vacaciones y permisos.
-e) Vigilar el cumplimiento de las normas vigentes en materia de condiciones de trabajo, 
-prevención de riesgos laborales, Seguridad Social y empleo y ejercer, en su caso, las 
-acciones legales oportunas ante los organismos competentes.
-f) Colaborar con la Administración correspondiente para conseguir el establecimiento de 
-cuantas medidas procuren el mantenimiento e incremento de la productividad.
-2. Las Juntas de Personal, colegiadamente, por decisión mayoritaria de sus miembros y, 
-en su caso, los Delegados de Personal, mancomunadamente, estarán legitimados para 
-iniciar, como interesados, los correspondientes procedimientos administrativos y ejercitar las 
-acciones en vía administrativa o judicial en todo lo relativo al ámbito de sus funciones.
-
-Artículo 41.  Garantías de la función representativa del personal.
-1. Los miembros de las Juntas de Personal y los Delegados de Personal, en su caso, 
-como representantes legales de los funcionarios, dispondrán en el ejercicio de su función 
-representativa de las siguientes garantías y derechos:
-a) El acceso y libre circulación por las dependencias de su unidad electoral, sin que se 
-entorpezca el normal funcionamiento de las correspondientes unidades administrativas, 
-dentro de los horarios habituales de trabajo y con excepción de las zonas que se reserven 
-de conformidad con lo dispuesto en la legislación vigente.
-b) La distribución libre de las publicaciones que se refieran a cuestiones profesionales y 
-sindicales.
-c) La audiencia en los expedientes disciplinarios a que pudieran ser sometidos sus 
-miembros durante el tiempo de su mandato y durante el año inmediatamente posterior, sin 
-perjuicio de la audiencia al interesado regulada en el procedimiento sancionador.
-d) Un crédito de horas mensuales dentro de la jornada de trabajo y retribuidas como de 
-trabajo efectivo, de acuerdo con la siguiente escala:
-Hasta 100 funcionarios: 15.
-De 101 a 250 funcionarios: 20.
-De 251 a 500 funcionarios: 30.
-De 501 a 750 funcionarios: 35.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-– 2240 –
-De 751 en adelante: 40.
-Los miembros de la Junta de Personal y Delegados de Personal de la misma 
-candidatura que así lo manifiesten podrán proceder, previa comunicación al órgano que 
-ostente la Jefatura de Personal ante la que aquélla ejerza su representación, a la 
-acumulación de los créditos horarios.
-e) No ser trasladados ni sancionados por causas relacionadas con el ejercicio de su 
-mandato representativo, ni durante la vigencia del mismo, ni en el año siguiente a su 
-extinción, exceptuando la extinción que tenga lugar por revocación o dimisión.
-2. Los miembros de las Juntas de Personal y los Delegados de Personal no podrán ser 
-discriminados en su formación ni en su promoción económica o profesional por razón del 
-desempeño de su representación.
-3. Cada uno de los miembros de la Junta de Personal y ésta como órgano colegiado, así 
-como los Delegados de Personal, en su caso, observarán sigilo profesional en todo lo 
-referente a los asuntos en que la Administración señale expresamente el carácter reservado, 
-aún después de expirar su mandato. En todo caso, ningún documento reservado entregado 
-por la Administración podrá ser utilizado fuera del estricto ámbito de la Administración para 
-fines distintos de los que motivaron su entrega.
-
-## Ficha `sub_div_006` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:20f91723c4de · fuente: - · ingesta: - -->
-
-Artículo 42.  Duración de la representación.
-El mandato de los miembros de las Juntas de Personal y de los Delegados de Personal, 
-en su caso, será de cuatro años, pudiendo ser reelegidos. El mandato se entenderá 
-prorrogado si, a su término, no se hubiesen promovido nuevas elecciones, sin que los 
-representantes con mandato prorrogado se contabilicen a efectos de determinar la 
-capacidad representativa de los Sindicatos.
-
-Artículo 43.  Promoción de elecciones a Delegados y Juntas de Personal.
-1. Podrán promover la celebración de elecciones a Delegados y Juntas de Personal, 
-conforme a lo previsto en el presente Estatuto y en los artículos 6 y 7 de la Ley Orgánica 
-11/1985, de 2 de agosto, de Libertad Sindical:
-a) Los Sindicatos más representativos a nivel estatal.
-b) Los sindicatos más representativos a nivel de comunidad autónoma, cuando la unidad 
-electoral afectada esté ubicada en su ámbito geográfico.
-c) Los sindicatos que, sin ser más representativos, hayan conseguido al menos el 10 por 
-100 de los representantes a los que se refiere este Estatuto en el conjunto de las 
-Administraciones Públicas.
-d) Los sindicatos que hayan obtenido al menos un porcentaje del 10 por 100 en la unidad 
-electoral en la que se pretende promover las elecciones.
-e) Los funcionarios de la unidad electoral, por acuerdo mayoritario.
-2. Los legitimados para promover elecciones tendrán, a este efecto, derecho a que la 
-Administración Pública correspondiente les suministre el censo de personal de las unidades 
-electorales afectadas, distribuido por organismos o centros de trabajo.
-
-Artículo 44.  Procedimiento electoral.
-El procedimiento para la elección de las Juntas de Personal y para la elección de 
-Delegados de Personal se determinará reglamentariamente teniendo en cuenta los 
-siguientes criterios generales:
-a) La elección se realizará mediante sufragio personal, directo, libre y secreto que podrá 
-emitirse por correo o por otros medios telemáticos.
-b) Serán electores y elegibles los funcionarios que se encuentren en la situación de 
-servicio activo. No tendrán la consideración de electores ni elegibles los funcionarios que 
-ocupen puestos cuyo nombramiento se efectúe a través de real decreto o por decreto de los 
-consejos de gobierno de las comunidades autónomas y de las ciudades de Ceuta y Melilla.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-– 2241 –
-c) Podrán presentar candidaturas las organizaciones sindicales legalmente constituidas o 
-las coaliciones de éstas, y los grupos de electores de una misma unidad electoral, siempre 
-que el número de ellos sea equivalente, al menos, al triple de los miembros a elegir.
-d) Las Juntas de Personal se elegirán mediante listas cerradas a través de un sistema 
-proporcional corregido, y los Delegados de Personal mediante listas abiertas y sistema 
-mayoritario.
-e) Los órganos electorales serán las Mesas Electorales que se constituyan para la 
-dirección y desarrollo del procedimiento electoral y las oficinas públicas permanentes para el 
-cómputo y certificación de resultados reguladas en la normativa laboral.
-f) Las impugnaciones se tramitarán conforme a un procedimiento arbitral, excepto las 
-reclamaciones contra las denegaciones de inscripción de actas electorales que podrán 
-plantearse directamente ante la jurisdicción social.
-
-Artículo 45.  Solución extrajudicial de conflictos colectivos.
-1. Con independencia de las atribuciones fijadas por las partes a las comisiones 
-paritarias previstas en el artículo 38.5 para el conocimiento y resolución de los conflictos 
-derivados de la aplicación e interpretación de los Pactos y Acuerdos, las Administraciones 
-Públicas y las organizaciones sindicales a que se refiere el presente capítulo podrán acordar 
-la creación, configuración y desarrollo de sistemas de solución extrajudicial de conflictos 
-colectivos.
-2. Los conflictos a que se refiere el apartado anterior podrán ser los derivados de la 
-negociación, aplicación e interpretación de los Pactos y Acuerdos sobre las materias 
-señaladas en el artículo 37, excepto para aquellas en que exista reserva de ley.
-3. Los sistemas podrán estar integrados por procedimientos de mediación y arbitraje. La 
-mediación será obligatoria cuando lo solicite una de las partes y las propuestas de solución 
-que ofrezcan el mediador o mediadores podrán ser libremente aceptadas o rechazadas por 
-las mismas.
-Mediante el procedimiento de arbitraje las partes podrán acordar voluntariamente 
-encomendar a un tercero la resolución del conflicto planteado, comprometiéndose de 
-antemano a aceptar el contenido de la misma.
-4. El acuerdo logrado a través de la mediación o de la resolución de arbitraje tendrá la 
-misma eficacia jurídica y tramitación de los Pactos y Acuerdos regulados en el presente 
-Estatuto, siempre que quienes hubieran adoptado el acuerdo o suscrito el compromiso 
-arbitral tuviesen la legitimación que les permita acordar, en el ámbito del conflicto, un Pacto o 
-Acuerdo conforme a lo previsto en este Estatuto.
-Estos acuerdos serán susceptibles de impugnación. Específicamente cabrá recurso 
-contra la resolución arbitral en el caso de que no se hubiesen observado en el desarrollo de 
-la actuación arbitral los requisitos y formalidades establecidos al efecto o cuando la 
-resolución hubiese versado sobre puntos no sometidos a su decisión, o que ésta contradiga 
-la legalidad vigente.
-5. La utilización de estos sistemas se efectuará conforme a los procedimientos que 
-reglamentariamente se determinen previo acuerdo con las organizaciones sindicales 
-representativas.
-
-Artículo 46.  Derecho de reunión.
-1. Están legitimados para convocar una reunión, además de las organizaciones 
-sindicales, directamente o a través de los Delegados Sindicales:
-a) Los Delegados de Personal.
-b) Las Juntas de Personal.
-c) Los Comités de Empresa.
-d) Los empleados públicos de las Administraciones respectivas en número no inferior al 
-40 por 100 del colectivo convocado.
-2. Las reuniones en el centro de trabajo se autorizarán fuera de las horas de trabajo, 
-salvo acuerdo entre el órgano competente en materia de personal y quienes estén 
-legitimados para convocarlas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-– 2242 –
-La celebración de la reunión no perjudicará la prestación de los servicios y los 
-convocantes de la misma serán responsables de su normal desarrollo.
-CAPÍTULO V
-Derecho a la jornada de trabajo, permisos y vacaciones
-
-## Ficha `sub_div_007` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:fcfdf51f46a2 · fuente: - · ingesta: - -->
-
-febrero, los artículos 1, 2, 3, 4, 5.2, 7, 29, 30, 36, 37, 38, 39.2, 40, 41, 42, 44, 47, 48, 49, 50,
-
-59, 60, 61, 63, 64, 65, 68, 71, 76, 77, 78, 79, 80, 87, 89, 90, 91, 92, 93, 102, 104 y 105.
-
-b) De la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función
-
-Pública, los artículos 3.2.e) y f); 6; 7; 8; 11; 12; 13.2, 3 y 4; 14.4 y 5; 16; 17; 18.1 a 5; 19.1 y
-
-3; 20.1.a), b) párrafo primero, c), e) y g) en sus párrafos primero a cuarto, e i), 2 y 3; 21; 22.1
-
-a excepción de los dos últimos párrafos; 23; 24; 25; 26; 29, a excepción del último párrafo de
-
-sus apartados 5, 6 y 7; 30.3 y 5; 31; 32; 33; disposiciones adicionales tercera.2 y 3, cuarta,
-
-duodécima y decimoquinta, disposiciones transitorias segunda, octava y novena.
-
-c) La Ley 9/1987, de 12 de junio, de órganos de representación, determinación de las
-
-condiciones de trabajo y participación del personal al servicio de las Administraciones
-
-Públicas, excepto su artículo 7 y con la excepción contemplada en la disposición transitoria
-
-quinta de este Estatuto.
-
-d) De la Ley 7/1985, de 2 de abril, reguladora de las bases del Régimen Local, el
-
-capítulo III del título VII.
-
-e) Del Real Decreto Legislativo 781/1986, de 18 de abril, texto refundido de las
-
-disposiciones legales vigentes en materia de Régimen Local, el capítulo III del título VII.
-
-f) Todas las normas de igual o inferior rango que contradigan o se opongan a lo
-
-dispuesto en este Estatuto.
-
-Disposición final primera.  Habilitación competencial.
-
-Las disposiciones de este Estatuto se dictan al amparo del artículo 149.1.18.ª de la
-
-Constitución, constituyendo aquellas bases del régimen estatutario de los funcionarios; al
-
-amparo del artículo 149.1.7.ª de la Constitución, por lo que se refiere a la legislación laboral,
-
-y al amparo del artículo 149.1.13.ª de la Constitución, bases y coordinación de la
-
-planificación general de la actividad económica.
-
-Disposición final segunda.
-
-Las previsiones de esta ley son de aplicación a todas las comunidades autónomas
-
-respetando en todo caso las posiciones singulares en materia de sistema institucional y las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-
-– 2275 –
-
-competencias exclusivas y compartidas en materia de función pública y de autoorganización
-
-que les atribuyen los respectivos Estatutos de Autonomía, en el marco de la Constitución.
-
-Disposición final tercera.  Modificación de la Ley 53/1984, de 26 de diciembre, de
-
-incompatibilidades del personal al servicio de las Administraciones Públicas.
-
-Se modifica el apartado 1 del artículo 16, que queda redactado de la siguiente forma:
-
-«No podrá autorizarse o reconocerse compatibilidad al personal funcionario, al
-
-personal eventual y al personal laboral cuando las retribuciones complementarias
-
-que tengan derecho a percibir del apartado b) del artículo 24 del presente Estatuto
-
-incluyan el factor de incompatibilidad al retribuido por arancel y al personal directivo,
-
-incluido el sujeto a la relación laboral de carácter especial de alta dirección.»
-
-Disposición final cuarta.  Entrada en vigor.
-
-1. Lo establecido en los capítulos II y III del título III, excepto el artículo 25.2, y en el
-
-capítulo III del título V producirá efectos a partir de la entrada en vigor de las leyes de
-
-Función Pública que se dicten en desarrollo de este Estatuto.
-
-La disposición final tercera del presente Estatuto producirá efectos en cada
-
-Administración Pública a partir de la entrada en vigor del capítulo III del título III con la
-
-aprobación de las leyes de Función Pública de las Administraciones Públicas que se dicten
-
-en desarrollo de este Estatuto. Hasta que se hagan efectivos esos supuestos la autorización
-
-o denegación de compatibilidades continuará rigiéndose por la actual normativa.
-
-2. Hasta que se dicten las leyes de Función Pública y las normas reglamentarias de
-
-desarrollo se mantendrán en vigor en cada Administración Pública las normas vigentes sobre
-
-ordenación, planificación y gestión de recursos humanos en tanto no se opongan a lo
-
-establecido en este Estatuto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-
-– 2276 –
-
-## Ficha `sub_div_008` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:4fdc692688ad · fuente: - · ingesta: - -->
-
-Disposición adicional decimoquinta.  Registro de Órganos de Representación del
-
-Personal.
-
-Las Administraciones Públicas dispondrán de un Registro de Órganos de
-
-Representación del Personal al servicio de las mismas y de sus organismos, agencias,
-
-universidades y entidades dependientes en el que serán objeto de inscripción o anotación, al
-
-menos, los actos adoptados en su ámbito que afecten a la creación, modificación o
-
-supresión de órganos de representación del personal funcionario, estatutario o laboral, la
-
-creación modificación o supresión de secciones sindicales, los miembros de dichos órganos
-
-y delegados sindicales. Así mismo, serán objeto de anotación los créditos horarios, sus
-
-cesiones y liberaciones sindicales que deriven de la aplicación de normas o pactos que
-
-afecten a la obligación o al régimen de asistencia al trabajo. La creación de dichos registros
-
-se ajustará la normativa vigente en materia de protección de datos de carácter personal.
-
-Disposición adicional decimosexta.  Permiso retribuido para las funcionarias en estado de
-
-gestación.
-
-Cada Administración Pública, en su ámbito, podrá establecer a las funcionarias en
-
-estado de gestación, un permiso retribuido, a partir del día primero de la semana 37 de
-
-embarazo, hasta la fecha del parto.
-
-En el supuesto de gestación múltiple, este permiso podrá iniciarse el primer día de la
-
-semana 35 de embarazo, hasta la fecha de parto.
-
-Disposición adicional decimoséptima.  Medidas dirigidas al control de la temporalidad en
-
-el empleo público.
-
-1. Las Administraciones Públicas serán responsables del cumplimiento de las
-
-previsiones contenidas en la presente norma y, en especial, velarán por evitar cualquier tipo
-
-de irregularidad en la contratación laboral temporal y los nombramientos de personal
-
-funcionario interino.
-
-Asimismo, las Administraciones Públicas promoverán, en sus ámbitos respectivos, el
-
-desarrollo de criterios de actuación que permitan asegurar el cumplimiento de esta
-
-disposición, así como una actuación coordinada de los distintos órganos con competencia en
-
-materia de personal.
-
-2. Las actuaciones irregulares en la presente materia darán lugar a la exigencia de las
-
-responsabilidades que procedan de conformidad con la normativa vigente en cada una de
-
-las Administraciones Públicas.
-
-3. Todo acto, pacto, acuerdo o disposición reglamentaria, así como las medidas que se
-
-adopten en su cumplimiento o desarrollo, cuyo contenido directa o indirectamente suponga
-
-el incumplimiento por parte de la Administración de los plazos máximos de permanencia
-
-como personal temporal será nulo de pleno derecho.
-
-4. El incumplimiento del plazo máximo de permanencia dará lugar a una compensación
-
-económica para el personal funcionario interino afectado, que será equivalente a veinte días
-
-de sus retribuciones fijas por año de servicio, prorrateándose por meses los períodos de
-
-tiempo inferiores a un año, hasta un máximo de doce mensualidades. El derecho a esta
-
-compensación nacerá a partir de la fecha del cese efectivo y la cuantía estará referida
-
-exclusivamente al nombramiento del que traiga causa el incumplimiento. No habrá derecho a
-
-compensación en caso de que la finalización de la relación de servicio sea por causas
-
-disciplinarias ni por renuncia voluntaria.
-
-5. En el caso del personal laboral temporal, el incumplimiento de los plazos máximos de
-
-permanencia dará derecho a percibir la compensación económica prevista en este apartado,
-
-sin perjuicio de la indemnización que pudiera corresponder por vulneración de la normativa
-
-laboral específica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-
-– 2272 –
-
-Dicha compensación consistirá, en su caso, en la diferencia entre el máximo de veinte
-
-días de su salario fijo por año de servicio, con un máximo de doce mensualidades, y la
-
-indemnización que le correspondiera percibir por la extinción de su contrato, prorrateándose
-
-por meses los períodos de tiempo inferiores a un año. El derecho a esta compensación
-
-nacerá a partir de la fecha del cese efectivo, y la cuantía estará referida exclusivamente al
-
-contrato del que traiga causa el incumplimiento. En caso de que la citada indemnización
-
-fuere reconocida en vía judicial, se procederá a la compensación de cantidades.
-
-No habrá derecho a la compensación descrita en caso de que la finalización de la
-
-relación de servicio sea por despido disciplinario declarado procedente o por renuncia
-
-voluntaria.
-
-Disposición transitoria primera.  Garantía de derechos retributivos.
-
-1. El desarrollo del presente Estatuto no podrá comportar para el personal incluido en su
-
-ámbito de aplicación, la disminución de la cuantía de los derechos económicos y otros
-
-complementos retributivos inherentes al sistema de carrera vigente para los mismos en el
-
-momento de su entrada en vigor, cualquiera que sea la situación administrativa en que se
-
-encuentren.
-
-2. Si el personal incluido en el ámbito de aplicación del presente Estatuto no se
-
-encontrase en la situación de servicio activo, se le reconocerán los derechos económicos y
-
-complementos retributivos a los que se refiere el apartado anterior a partir del momento en el
-
-que se produzca su reingreso al servicio activo.
-
-Disposición transitoria segunda.  Personal laboral fijo que desempeña funciones o
-
-puestos clasificados como propios de personal funcionario.
-
-El personal laboral fijo que a la entrada en vigor de la Ley 7/2007, de 12 de abril,
-
-estuviere desempeñando funciones de personal funcionario, o pasare a desempeñarlos en
-
-virtud de pruebas de selección o promoción convocadas antes de dicha fecha, podrá seguir
-
-desempeñándolos.
-
-Asimismo, podrá participar en los procesos selectivos de promoción interna convocados
-
-por el sistema de concurso-oposición, de forma independiente o conjunta con los procesos
-
-selectivos de libre concurrencia, en aquellos Cuerpos y Escalas a los que figuren adscritos
-
-las funciones o los puestos que desempeñe, siempre que posea la titulación necesaria y
-
-reúna los restantes requisitos exigidos, valorándose a estos efectos como mérito los
-
-servicios efectivos prestados como personal laboral fijo y las pruebas selectivas superadas
-
-para acceder a esta condición.
-
-Disposición transitoria tercera.  Entrada en vigor de la nueva clasificación profesional.
-
-1. Hasta tanto no se generalice la implantación de los nuevos títulos universitarios a que
-
-se refiere el artículo 76, para el acceso a la función pública seguirán siendo válidos los títulos
-
-universitarios oficiales vigentes a la entrada en vigor de este Estatuto.
-
-2. Transitoriamente, los Grupos de clasificación existentes a la entrada en vigor de la Ley
-
-7/2007, de 12 de abril, se integrarán en los Grupos de clasificación profesional de
-
-funcionarios previstos en el artículo 76, de acuerdo con las siguientes equivalencias:
-
-Grupo A: Subgrupo A1.
-
-Grupo B: Subgrupo A2.
-
-Grupo C: Subgrupo C1.
-
-Grupo D: Subgrupo C2.
-
-Grupo E: Agrupaciones Profesionales a que hace referencia la disposición adicional
-
-sexta.
-
-## Ficha `sub_div_009` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:b95220f6654c · fuente: - · ingesta: - -->
-
-Artículo 19.  Subcomisiones Paritarias.
-1. Dependiente de la Comisión Paritaria, y como órgano delegado de la misma, en el 
-ámbito de cada Departamento y en el del Consejo de Seguridad Nuclear, CSIC, CIEMAT, 
-Entidades Gestoras de la Seguridad Social, Administración de Justicia e Instituciones 
-Penitenciarias, existirá una Subcomisión Paritaria, encargada de la vigilancia, estudio y 
-aplicación del mismo en el respectivo ámbito.
-Por acuerdo de la Comisión Paritaria podrán crearse otras Subcomisiones Paritarias 
-cuando concurran circunstancias especiales que así lo aconsejen.
-2. Las Subcomisiones Paritarias estarán integradas por representantes de cada una de 
-las partes firmantes del Convenio, cuyo número, por cada una de las partes, no podrá ser 
-superior a quince.
-La constitución de las Subcomisiones no afectará a las competencias que tienen 
-atribuidas en su ámbito los órganos unitarios de representación del personal.
-3. La representación de la parte social de las Subcomisiones Paritarias será designada 
-por las organizaciones sindicales firmantes en función de la representación obtenida en las 
-elecciones sindicales a representantes del personal laboral en el ámbito del Convenio, 
-garantizándose a los mismos, en todo caso, una persona representante.
-4. Si se produjeran restructuraciones Departamentales, cambios de dependencia 
-orgánica o desaparición o creación de Ministerios u Organismos, las Subcomisiones 
-Paritarias existentes seguirá realizando todas las funciones con respecto a los organismos 
-afectados hasta la creación de las nuevas Subcomisiones.
-5. En el plazo de dos meses desde su constitución, la Subcomisión Paritaria elaborará 
-un reglamento de funcionamiento que deberá contener al menos sus criterios básicos de 
-actuación. Si en el plazo de dos meses el Reglamento no se hubiese aprobado, le resultará 
-de aplicación hasta la aprobación del mismo el Reglamento de la Comisión Paritaria.
-6. Las Subcomisiones Paritarias tendrán en su ámbito las funciones que les delegue la 
-Comisión Paritaria, y específicamente las siguientes:
-a) De carácter general: Aplicar y hacer cumplir los acuerdos de la Comisión Paritaria.
-b) En materia de calendario laboral y jornada:
-– Recibir comunicación y ser consultada sobre la distribución anual de la jornada y la 
-fijación diaria y semanal de los horarios y turnos de trabajo.
-– Recibir información trimestralmente sobre la realización de las horas extraordinarias.
-c) En materia de ordenación de recursos humanos y movilidad:
-– Negociar los planes para la adecuación de los recursos humanos regulados en el 
-artículo 26 del presente Convenio.
-– Recibir comunicación previa en lo relativo a movilidad funcional y geográfica.
-– Recibir información sobre las vacantes que serán incluidas en el concurso abierto y 
-permanente y los criterios para su determinación.
-d) En materia de ropa de trabajo y uniformidad: La determinación concreta de la ropa de 
-trabajo y/o uniformidad se negociará en el seno de las Subcomisiones Paritarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 58  IV Convenio colectivo único para el personal laboral de la AGE
-– 2536 –
-La Administración facilitará al personal laboral, cuando fuere necesario, la ropa de 
-trabajo y/o la uniformidad. Dicho personal estará obligado a utilizarla.
-e) En materia de Relación de Puestos de Trabajo: Recibir, previo trámite ante los 
-órganos competentes para su aprobación, información de la modificación de las relaciones 
-de puestos de trabajo.
-f) Los expedientes que hayan de resolver tanto la Comisión Paritaria como la 
-Subcomisión Paritaria deberán resolverse en el plazo máximo de tres meses. Una vez 
-transcurrido dicho plazo sin resolución, se entenderán desestimados y el trabajador podrá 
-acudir a la vía judicial para que el Juez resuelva sobre el asunto.
-g) Cualquier otra función que expresamente se le atribuya en el Convenio.
-
-## Ficha `sub_div_010` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:ea2346868634 · fuente: - · ingesta: - -->
-
-Artículo 88.  Reuniones y asambleas.
-1. Los Delegados y Delegadas de Personal, los Comités de Empresa, las Secciones 
-Sindicales o un número de trabajadores y/o trabajadoras no inferior al 40 %, podrán 
-convocar reuniones y asambleas en los centros de trabajo fuera de la jornada de trabajo 
-siempre que no afecte a la prestación de servicios y se comunique, al menos, con 
-veinticuatro horas de antelación.
-2. Asimismo, los Delegados y Delegadas de Personal, los Comités de Empresa y las 
-Secciones Sindicales podrán convocar asambleas en los centros de trabajo dentro del 
-horario laboral, y previa autorización de la dirección del centro, en las condiciones siguientes:
-a) Únicamente se concederá autorización hasta un máximo de veinte horas anuales, de 
-las cuales diez corresponderán a los Delegados y Delegadas de Personal, Comités de 
-Empresa o personal laboral y diez a las Secciones Sindicales.
-b) En ningún caso, la realización de estas asambleas debe perjudicar a la prestación de 
-servicios. La denegación por este motivo deberá ser por escrito y motivada.
-c) El preaviso de convocatoria deberá presentarse ante la Dirección del centro con una 
-antelación mínima de cuarenta y ocho horas.
-Las asambleas se celebrarán en locales facilitados por la Administración y adecuados a 
-tal fin. Los convocantes de las asambleas garantizarán en todo momento el orden de las 
-mismas.
-En los centros con varios turnos de trabajo se facilitará la reunión en aquellas horas en 
-las que coincidan mayor número de trabajadores.
-3. Respetando lo contemplado en los apartados anteriores, en el seno de las 
-Subcomisiones Paritarias, y de forma motivada, podrá modificarse lo aquí establecido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 58  IV Convenio colectivo único para el personal laboral de la AGE
-– 2574 –
-
-Artículo 89.  Representación sindical.
-1. La representación sindical en el ámbito de este Convenio estará integrada por las 
-Secciones Sindicales que constituyan los sindicatos de acuerdo con sus Estatutos, la Ley 
-Orgánica de Libertad Sindical y el presente Convenio.
-La constitución de Secciones Sindicales en el supuesto a que se refiere el número 
-siguiente se llevará a cabo de conformidad con lo previsto en el artículo 84.3 de este 
-Convenio.
-2. Las Secciones Sindicales tendrán las competencias, funciones y garantías 
-reconocidas en la LOLS, en el presente Convenio, así como en el Convenio 135 y en la 
-recomendación 143 de la OIT.
-3. Las Secciones Sindicales que se constituyan en centros de trabajo que ocupen a más 
-de 250 empleados públicos por los sindicatos con presencia en los Comités de Empresa que 
-hayan obtenido el 10 % en la elección de los mismos estarán representados ante la 
-Administración en su correspondiente ámbito, a todos los efectos, por Delegados o 
-Delegadas sindicales elegidos por y entre sus afiliados en el número que resulte de aplicar la 
-siguiente escala:
-– De 250 a 750 trabajadores y/o trabajadoras, 1.
-– De 751 a 2.000 trabajadores y/o trabajadoras, 2.
-– De 2.001 a 5.000 trabajadores y/o trabajadoras, 3.
-– De 5.001 en adelante, 4.
-Además, las Secciones Sindicales a que se refiere este apartado tendrán derecho a 
-utilizar un local adecuado que les permita desarrollar su función representativa, así como a 
-utilizar uno o varios tablones de anuncios, físico o telemático en el centro de trabajo con el 
-fin de facilitar la difusión de la información que pueda interesar a las respectivas personas 
-afiliadas o a otro personal en general. La utilización de estos servicios podrá disponerse que 
-sea conjunta por parte de todas las Secciones Sindicales de un mismo sindicato en la 
-provincia.
-4. Las secciones sindicales de aquellos sindicatos que no hayan obtenido el 10  % de los 
-votos estarán representados por un solo delegado sindical.
-
-Artículo 90.  Derechos y garantías de los Delegados y Delegadas Sindicales.
-1. Los Delegados y Delegadas Sindicales a los que se refiere el punto 3 del artículo 
-anterior, deberán ser personal laboral en activo del respectivo centro de trabajo, y disfrutarán 
-de los mismos derechos y garantías que quienes representan a los trabajadores y 
-trabajadoras en los Comités de Empresa o Delegados y Delegadas de Personal. Los 
-Delegados Sindicales a los que se refiere el artículo 89.4 tendrán las garantías que se 
-establecen en el artículo 10.3 de la Ley Orgánica de Libertad Sindical.
-2. La Administración y las organizaciones sindicales, individual o conjuntamente, podrán 
-acordar sistemas de acumulación de horas sindicales a favor de uno o varios Delegados 
-Sindicales que pertenezcan a alguna de dichas organizaciones sindicales.
-En ningún caso se podrán sumar créditos de horas de Delegado Sindical con las que 
-pudieran corresponder en su posible condición de miembro del Comité de Empresa o 
-Delegado de personal.
-Asimismo, en ningún caso los créditos de horas de los Delegados Sindicales podrán 
-acumularse a las de miembros de Comités de Empresa o Delegados de Personal o 
-viceversa.
-3. Ningún Delegado o Delegada Sindical podrá sufrir discriminación en los derechos que 
-como trabajador tenga a elección de turno de trabajo, traslado, promoción, formación 
-retribuciones complementarias, prestaciones sociales y, en general, cualquier otra condición 
-de trabajo.
-4. Los Delegados y Delegadas Sindicales representan a las personas afiliadas de su 
-respectiva organización sindical en todas las gestiones necesarias ante la Administración y 
-tienen derecho a ser oídas por la Administración en el tratamiento de aquellos problemas de 
-carácter colectivo que afecten al personal laboral en general y a las personas afiliadas al 
-sindicato en particular.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 58  IV Convenio colectivo único para el personal laboral de la AGE
-– 2575 –
-Asimismo, tienen derecho a ser informadas y oídas por la Administración con carácter 
-previo acerca de las medidas disciplinarias que se vayan a adoptar y se adopten que afecten 
-a las personas afiliadas del sindicato.
-En materia de reestructuración de plantillas y traslados se estará a lo dispuesto en el 
-título VII.
-
-## Ficha `sub_div_011` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:e430aa7c589f · fuente: - · ingesta: - -->
-
-Artículo 86.  Derechos e infraestructura de los Comités de Empresa y de los Delegados y 
-Delegadas de Personal.
-1. Los Delegados y Delegadas de Personal y Comités de Empresa, sin perjuicio de las 
-competencias, funciones, garantías y derechos en general reconocidos por las disposiciones 
-legales, tendrán los siguientes derechos:
-a) Los Comités de Empresa dispondrán, en su ámbito, de un local adecuado y apto para 
-desarrollar las actividades propias de su representación, provisto de teléfono y el 
-correspondiente mobiliario y material informático y de oficina, así como la utilización de 
-fotocopiadora.
-b) Se facilitarán a los Comités de Empresa y Delegados y Delegadas de Personal los 
-tablones de anuncios, físicos o telemáticos, necesarios para que bajo su responsabilidad, 
-coloquen cuantos avisos y comunicaciones hayan de efectuar y estimen pertinentes, sin más 
-limitaciones que las expresamente señaladas por la Ley.
-Dichos tablones se instalarán en lugares claramente visibles para permitir que la 
-información llegue al personal laboral fácilmente.
-c) Se facilitará a los miembros de los comités de empresa y delegados de personal un 
-documento identificativo que permita su acreditación como representantes de los 
-trabajadores en el ámbito en el que realizan sus funciones.
-d) Las personas que conforman los Comités de Empresa y los Delegados y Delegadas 
-de Personal dispondrán de un crédito de horas mensuales retribuidas para poder ejercer su 
-función de representación, que se ajustará a la siguiente escala:
-– Hasta 100 trabajadores y/o trabajadoras, quince horas.
-– De 101 a 250 trabajadores y/o trabajadoras, veinte horas.
-– De 251 a 500 trabajadores y/o trabajadoras, treinta horas.
-– De 501 a 750 trabajadores y/o trabajadoras, treinta y cinco horas.
-– De 751 en adelante, cuarenta horas.
-La utilización del crédito horario tendrá carácter preferente, con la única limitación de la 
-obligación de comunicar previamente su número así como la incorporación al trabajo en el 
-momento en el que finalice la utilización del citado crédito horario.
-Los Comités de Empresa y Delegados y Delegadas de personal podrán acordar la 
-acumulación de todas o parte de las horas sindicales que les correspondan en uno o varios 
-de ellos.
-Cuando la acumulación de horas sindicales en una o varias personas de las que 
-conforman el Comité sin rebasar el máximo total, suponga, de hecho, la liberación de esas 
-personas representantes durante todo o parte del mandato representativo, será necesaria la 
-comunicación al órgano competente en materia de personal con la suficiente antelación. Si la 
-acumulación responde a necesidades imprevistas que imposibiliten la comunicación previa y 
-no suponga la liberación de la persona representante, aquélla se producirá mediante escrito 
-firmado por los representantes cedentes inmediatamente después de efectuarse la cesión.
-2. En el desarrollo de su función representativa, las personas que conforman los Comités 
-y Delegados y Delegadas de personal tendrán derecho a percibir las dietas y gastos de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 58  IV Convenio colectivo único para el personal laboral de la AGE
-– 2573 –
-locomoción por la asistencia a reuniones convocadas por la Administración. El tiempo de 
-estas reuniones no se computará a efectos de crédito horario.
-3. Los Comités y Delegados y Delegadas de personal tendrán las competencias 
-establecidas en la legislación vigente.
-
-Artículo 87.  Garantías de las personas que ostentan la representación.
-1. Los trabajadores que conforman los Comités de Empresa y Delegados y Delegadas 
-de Personal, como representación legal del personal laboral, disfrutarán según lo establecido 
-en el artículo 68 del texto refundido de la Ley del Estatuto de los Trabajadores de las 
-siguientes garantías:
-a) Apertura de expediente contradictorio en el supuesto de sanciones por faltas graves, o 
-muy graves, en el que serán oídos, aparte de la persona interesada, el Comité de Empresa o 
-restantes Delegados o Delegadas de personal.
-b) Prioridad de permanencia en el organismo o centro de trabajo respecto de los demás 
-trabajadores y trabajadoras en los supuestos de suspensión o extinción de contratos por 
-causas técnicas u organizativas.
-c) No ser despedidos o despedidas ni sancionados o sancionadas durante el ejercicio de 
-sus funciones desde el momento de la proclamación como persona candidata hasta cuatro 
-años después de concluido el mandato, siempre que el despido o sanción se base en la 
-acción del trabajador o trabajadora en el ejercicio de su representación, sin perjuicio, por 
-tanto de lo establecido en el artículo 54 del Estatuto de los Trabajadores. Asimismo, no 
-podrá ser discriminado o discriminada en su promoción económica profesional en razón, 
-precisamente, del desempeño de su representación.
-d) Expresar colegiadamente, si se trata del Comité, con libertad sus opiniones en las 
-materias concernientes a la esfera de su representación, pudiendo publicar y distribuir sin 
-perturbar el normal desenvolvimiento del trabajo, los documentos de interés laboral o social, 
-comunicándolo previamente al responsable de la unidad administrativa correspondiente.
-2. Ninguna persona que conforme el Comité de Empresa ni Delegados o Delegadas de 
-Personal podrán sufrir discriminación en los derechos que como trabajador o trabajadora 
-tenga a elección de turno de trabajo, traslado, promoción, formación, retribuciones 
-complementarias, prestaciones sociales y, en general, cualquier otra condición de trabajo.
+- Publicado: sí · fichas: 32
 
 ## Ficha `sub_div_012` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo
 <!-- hash:10959d4e9b50 · fuente: - · ingesta: - -->
@@ -3854,63 +2858,305 @@ de los Trabajadores.
 
 e) El apartado nueve del artículo tercero, por el que se introduce, en el texto refundido de
 
-## Ficha `sub_div_036` — Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recup
-<!-- hash:2241569456b0 · fuente: - · ingesta: - -->
+## Ficha `sub_n_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:63a6e4a06f8e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:51.870508 -->
 
-servicios de confianza para las transacciones electrónicas en el mercado interior y por el que
+Artículo 31. Principios generales.
+1. Los empleados públicos tienen derecho a la negociación colectiva, representación y participación institucional para la determinación de sus condiciones de trabajo.
+2. Por negociación colectiva, a los efectos de esta ley, se entiende el derecho a negociar la determinación de condiciones de trabajo de los empleados de la Administración Pública.
+3. Por representación, a los efectos de esta ley, se entiende la facultad de elegir representantes y constituir órganos unitarios a través de los cuales se instrumente la interlocución entre las Administraciones Públicas y sus empleados.
+4. Por participación institucional, a los efectos de esta ley, se entiende el derecho a participar, a través de las organizaciones sindicales, en los órganos de control y seguimiento de las entidades u organismos que legalmente se determine.
+5. El ejercicio de los derechos establecidos en este artículo se garantiza y se lleva a cabo a través de los órganos y sistemas específicos regulados en el presente capítulo, sin perjuicio de otras formas de colaboración entre las Administraciones Públicas y sus empleados públicos o los representantes de éstos.
+6. Las organizaciones sindicales más representativas en el ámbito de la Función Pública están legitimadas para la interposición de recursos en vía administrativa y jurisdiccional contra las resoluciones de los órganos de selección.
+7. El ejercicio de los derechos establecidos en este capítulo deberá respetar en todo caso el contenido del presente Estatuto y las leyes de desarrollo previstas en el mismo.
+8. Los procedimientos para determinar condiciones de trabajo en las Administraciones Públicas tendrán en cuenta las previsiones establecidas en los convenios y acuerdos de carácter internacional ratificados por España.
 
-se deroga la Directiva 1999/93/CE, un sello electrónico avanzado que se crea mediante un
+Artículo 32. Negociación colectiva, representación y participación del personal laboral.
+1. La negociación colectiva, representación y participación de los empleados públicos con contrato laboral se regirá por la legislación laboral, sin perjuicio de los preceptos de este capítulo que expresamente les son de aplicación.
+2. Se garantiza el cumplimiento de los convenios colectivos y acuerdos que afecten al personal laboral, salvo cuando excepcionalmente y por causa grave de interés público derivada de una alteración sustancial de las circunstancias económicas, los órganos de gobierno de las Administraciones Públicas suspendan o modifiquen el cumplimiento de convenios colectivos o acuerdos ya firmados en la medida estrictamente necesaria para salvaguardar el interés público.
+En este supuesto, las Administraciones Públicas deberán informar a las organizaciones sindicales de las causas de la suspensión o modificación.
+Se suprime el último párrafo del apartado 2 por la disposición final 24.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-24
 
-dispositivo cualificado de creación de sellos electrónicos y que se basa en un certificado
+Artículo 33. Negociación colectiva.
+1. La negociación colectiva de condiciones de trabajo de los funcionarios públicos que estará sujeta a los principios de legalidad, cobertura presupuestaria, obligatoriedad, buena fe negocial, publicidad y transparencia, se efectuará mediante el ejercicio de la capacidad representativa reconocida a las organizaciones sindicales en los artículos 6.3.c); 7.1 y 7.2 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y lo previsto en este capítulo.
+A este efecto, se constituirán Mesas de Negociación en las que estarán legitimados para estar presentes, por una parte, los representantes de la Administración Pública correspondiente, y por otra, las organizaciones sindicales más representativas a nivel estatal, las organizaciones sindicales más representativas de comunidad autónoma, así como los sindicatos que hayan obtenido el 10 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal, en las unidades electorales comprendidas en el ámbito específico de su constitución.
+2. Las Administraciones Públicas podrán encargar el desarrollo de las actividades de negociación colectiva a órganos creados por ellas, de naturaleza estrictamente técnica, que ostentarán su representación en la negociación colectiva previas las instrucciones políticas correspondientes y sin perjuicio de la ratificación de los acuerdos alcanzados por los órganos de gobierno o administrativos con competencia para ello.
 
-cualificado de sello electrónico.
+Artículo 34. Mesas de Negociación.
+1. A los efectos de la negociación colectiva de los funcionarios públicos, se constituirá una Mesa General de Negociación en el ámbito de la Administración General del Estado, así como en cada una de las Comunidades Autónomas, ciudades de Ceuta y Melilla y Entidades Locales.
+2. Se reconoce la legitimación negocial de las asociaciones de municipios, así como la de las Entidades Locales de ámbito supramunicipal. A tales efectos, los municipios podrán adherirse con carácter previo o de manera sucesiva a la negociación colectiva que se lleve a cabo en el ámbito correspondiente.
+Asimismo, una Administración o Entidad Pública podrá adherirse a los acuerdos alcanzados dentro del territorio de cada comunidad autónoma, o a los acuerdos alcanzados en un ámbito supramunicipal.
+3. Son competencias propias de las Mesas Generales la negociación de las materias relacionadas con condiciones de trabajo comunes a los funcionarios de su ámbito.
+4. Dependiendo de las Mesas Generales de Negociación y por acuerdo de las mismas podrán constituirse Mesas Sectoriales, en atención a las condiciones específicas de trabajo de las organizaciones administrativas afectadas o a las peculiaridades de sectores concretos de funcionarios públicos y a su número.
+5. La competencia de las Mesas Sectoriales se extenderá a los temas comunes a los funcionarios del sector que no hayan sido objeto de decisión por parte de la Mesa General respectiva o a los que ésta explícitamente les reenvíe o delegue.
+6. El proceso de negociación se abrirá, en cada Mesa, en la fecha que, de común acuerdo, fijen la Administración correspondiente y la mayoría de la representación sindical. A falta de acuerdo, el proceso se iniciará en el plazo máximo de un mes desde que la mayoría de una de las partes legitimadas lo promueva, salvo que existan causas legales o pactadas que lo impidan.
+7. Ambas partes estarán obligadas a negociar bajo el principio de la buena fe y proporcionarse mutuamente la información que precisen relativa a la negociación.
 
-Sellado de tiempo: acreditación a cargo de un tercero de confianza de la fecha y hora de
+## Ficha `sub_n_002` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:db97ce4c1944 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:51.870508 -->
 
-realización de cualquier operación o transacción por medios electrónicos.
+Artículo 35. Constitución y composición de las Mesas de Negociación.
+1. Las Mesas a que se refieren los artículos 34, 36.3 y disposición adicional duodécima de este Estatuto quedarán válidamente constituidas cuando, además de la representación de la Administración correspondiente, y sin perjuicio del derecho de todas las organizaciones sindicales legitimadas a participar en ellas en proporción a su representatividad, tales organizaciones sindicales representen, como mínimo, la mayoría absoluta de los miembros de los órganos unitarios de representación en el ámbito de que se trate.
+2. Las variaciones en la representatividad sindical, a efectos de modificación en la composición de las Mesas de Negociación, serán acreditadas por las organizaciones sindicales interesadas, mediante el correspondiente certificado de la Oficina Pública de Registro competente, cada dos años a partir de la fecha inicial de constitución de las citadas Mesas.
+3. La designación de los componentes de las Mesas corresponderá a las partes negociadoras que podrán contar con la asistencia en las deliberaciones de asesores, que intervendrán con voz, pero sin voto.
+4. En las normas de desarrollo del presente Estatuto se establecerá la composición numérica de las Mesas correspondientes a sus ámbitos, sin que ninguna de las partes pueda superar el número de quince miembros.
 
-Sello de tiempo: la asignación por medios electrónicos de una fecha y hora a un
+Artículo 36. Mesas Generales de Negociación.
+1. Se constituye una Mesa General de Negociación de las Administraciones Públicas. La representación de éstas será unitaria, estará presidida por la Administración General del Estado y contará con representantes de las Comunidades Autónomas, de las ciudades de Ceuta y Melilla y de la Federación Española de Municipios y Provincias, en función de las materias a negociar.
+La representación de las organizaciones sindicales legitimadas para estar presentes de acuerdo con lo dispuesto en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, se distribuirá en función de los resultados obtenidos en las elecciones a los órganos de representación del personal, Delegados de Personal, Juntas de Personal y Comités de Empresa, en el conjunto de las Administraciones Públicas.
+2. Serán materias objeto de negociación en esta Mesa las relacionadas en el artículo 37 de este Estatuto que resulten susceptibles de regulación estatal con carácter de norma básica, sin perjuicio de los acuerdos a que puedan llegar las comunidades autónomas en su correspondiente ámbito territorial en virtud de sus competencias exclusivas y compartidas en materia de Función Pública.
+Será específicamente objeto de negociación en el ámbito de la Mesa General de Negociación de las Administraciones Públicas el incremento global de las retribuciones del personal al servicio de las Administraciones Públicas que corresponda incluir en el Proyecto de Ley de Presupuestos Generales del Estado de cada año.
+3. Para la negociación de todas aquellas materias y condiciones de trabajo comunes al personal funcionario, estatutario y laboral de cada Administración Pública, se constituirá en la Administración General del Estado, en cada una de las comunidades autónomas, ciudades de Ceuta y Melilla y entidades locales una Mesa General de Negociación.
+Son de aplicación a estas Mesas Generales los criterios establecidos en el apartado anterior sobre representación de las organizaciones sindicales en la Mesa General de Negociación de las Administraciones Públicas, tomando en consideración en cada caso los resultados obtenidos en las elecciones a los órganos de representación del personal funcionario y laboral del correspondiente ámbito de representación.
+Además, también estarán presentes en estas Mesas Generales, las organizaciones sindicales que formen parte de la Mesa General de Negociación de las Administraciones Públicas siempre que hubieran obtenido el 10 por 100 de los representantes a personal funcionario o personal laboral en el ámbito correspondiente a la Mesa de que se trate.
 
-documento electrónico con la intervención de un prestador de servicios de certificación que
+Artículo 37. Materias objeto de negociación.
+1. Serán objeto de negociación, en su ámbito respectivo y en relación con las competencias de cada Administración Pública y con el alcance que legalmente proceda en cada caso, las materias siguientes:
+a) La aplicación del incremento de las retribuciones del personal al servicio de las Administraciones Públicas que se establezca en la Ley de Presupuestos Generales del Estado y de las comunidades autónomas.
+b) La determinación y aplicación de las retribuciones complementarias de los funcionarios.
+c) Las normas que fijen los criterios generales en materia de acceso, carrera, provisión, sistemas de clasificación de puestos de trabajo, y planes e instrumentos de planificación de recursos humanos.
+d) Las normas que fijen los criterios y mecanismos generales en materia de evaluación del desempeño.
+e) Los planes de Previsión Social Complementaria.
+f) Los criterios generales de los planes y fondos para la formación y la promoción interna.
+g) Los criterios generales para la determinación de prestaciones sociales y pensiones de clases pasivas.
+h) Las propuestas sobre derechos sindicales y de participación.
+i) Los criterios generales de acción social.
+j) Las que así se establezcan en la normativa de prevención de riesgos laborales.
+k) Las que afecten a las condiciones de trabajo y a las retribuciones de los funcionarios, cuya regulación exija norma con rango de ley.
+l) Los criterios generales sobre ofertas de empleo público.
+m) Las referidas a calendario laboral, horarios, jornadas, vacaciones, permisos, movilidad funcional y geográfica, así como los criterios generales sobre la planificación estratégica de los recursos humanos, en aquellos aspectos que afecten a condiciones de trabajo de los empleados públicos.
+2. Quedan excluidas de la obligatoriedad de la negociación, las materias siguientes:
+a) Las decisiones de las Administraciones Públicas que afecten a sus potestades de organización.
+Cuando las consecuencias de las decisiones de las Administraciones Públicas que afecten a sus potestades de organización tengan repercusión sobre condiciones de trabajo de los funcionarios públicos contempladas en el apartado anterior, procederá la negociación de dichas condiciones con las organizaciones sindicales a que se refiere este Estatuto.
+b) La regulación del ejercicio de los derechos de los ciudadanos y de los usuarios de los servicios públicos, así como el procedimiento de formación de los actos y disposiciones administrativas.
+c) La determinación de condiciones de trabajo del personal directivo.
+d) Los poderes de dirección y control propios de la relación jerárquica.
+e) La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y la promoción profesional.
 
-asegure la exactitud e integridad de la marca de tiempo del documento.
+## Ficha `sub_n_003` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:0fa3bdc24027 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:51.870508 -->
 
-Sistema de información: conjunto organizado de recursos para que la información se
+Artículo 38. Pactos y Acuerdos.
+1. En el seno de las Mesas de Negociación correspondientes, los representantes de las Administraciones Públicas podrán concertar Pactos y Acuerdos con la representación de las organizaciones sindicales legitimadas a tales efectos, para la determinación de condiciones de trabajo de los funcionarios de dichas Administraciones.
+2. Los Pactos se celebrarán sobre materias que se correspondan estrictamente con el ámbito competencial del órgano administrativo que lo suscriba y se aplicarán directamente al personal del ámbito correspondiente.
+3. Los Acuerdos versarán sobre materias competencia de los órganos de gobierno de las Administraciones Públicas. Para su validez y eficacia será necesaria su aprobación expresa y formal por estos órganos. Cuando tales Acuerdos hayan sido ratificados y afecten a temas que pueden ser decididos de forma definitiva por los órganos de gobierno, el contenido de los mismos será directamente aplicable al personal incluido en su ámbito de aplicación, sin perjuicio de que a efectos formales se requiera la modificación o derogación, en su caso, de la normativa reglamentaria correspondiente.
+Si los Acuerdos ratificados tratan sobre materias sometidas a reserva de ley que, en consecuencia, sólo pueden ser determinadas definitivamente por las Cortes Generales o las asambleas legislativas de las comunidades autónomas, su contenido carecerá de eficacia directa. No obstante, en este supuesto, el órgano de gobierno respectivo que tenga iniciativa legislativa procederá a la elaboración, aprobación y remisión a las Cortes Generales o asambleas legislativas de las comunidades autónomas del correspondiente proyecto de ley conforme al contenido del Acuerdo y en el plazo que se hubiera acordado.
+Cuando exista falta de ratificación de un Acuerdo o, en su caso, una negativa expresa a incorporar lo acordado en el proyecto de ley correspondiente, se deberá iniciar la renegociación de las materias tratadas en el plazo de un mes, si así lo solicitara al menos la mayoría de una de las partes.
+4. Los Pactos y Acuerdos deberán determinar las partes que los conciertan, el ámbito personal, funcional, territorial y temporal, así como la forma, plazo de preaviso y condiciones de denuncia de los mismos.
+5. Se establecerán Comisiones Paritarias de seguimiento de los Pactos y Acuerdos con la composición y funciones que las partes determinen.
+6. Los Pactos celebrados y los Acuerdos, una vez ratificados, deberán ser remitidos a la Oficina Pública que cada Administración competente determine y la Autoridad respectiva ordenará su publicación en el Boletín Oficial que corresponda en función del ámbito territorial.
+7. En el supuesto de que no se produzca acuerdo en la negociación o en la renegociación prevista en el último párrafo del apartado 3 del presente artículo y una vez agotados, en su caso, los procedimientos de solución extrajudicial de conflictos, corresponderá a los órganos de gobierno de las Administraciones Públicas establecer las condiciones de trabajo de los funcionarios con las excepciones contempladas en los apartados 11, 12 y 13 del presente artículo.
+8. Los Pactos y Acuerdos que, de conformidad con lo establecido en el artículo 37, contengan materias y condiciones generales de trabajo comunes al personal funcionario y laboral, tendrán la consideración y efectos previstos en este artículo para los funcionarios y en el artículo 83 del Estatuto de los Trabajadores para el personal laboral.
+9. Los Pactos y Acuerdos en sus respectivos ámbitos y en relación con las competencias de cada Administración Pública, podrán establecer la estructura de la negociación colectiva así como fijar las reglas que han de resolver los conflictos de concurrencia entre las negociaciones de distinto ámbito y los criterios de primacía y complementariedad entre las diferentes unidades negociadoras.
+10. Se garantiza el cumplimiento de los Pactos y Acuerdos, salvo cuando excepcionalmente y por causa grave de interés público derivada de una alteración sustancial de las circunstancias económicas, los órganos de gobierno de las Administraciones Públicas suspendan o modifiquen el cumplimiento de Pactos y Acuerdos ya firmados, en la medida estrictamente necesaria para salvaguardar el interés público.
+En este supuesto, las Administraciones Públicas deberán informar a las organizaciones sindicales de las causas de la suspensión o modificación.
+11. Salvo acuerdo en contrario, los Pactos y Acuerdos se prorrogarán de año en año si no mediara denuncia expresa de una de las partes.
+12. La vigencia del contenido de los Pactos y Acuerdos una vez concluida su duración, se producirá en los términos que los mismos hubieren establecido.
+13. Los Pactos y Acuerdos que sucedan a otros anteriores los derogan en su integridad, salvo los aspectos que expresamente se acuerde mantener.
+Se suprime el último párrafo del apartado 10 por la disposición final 24.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-24
 
-pueda recoger, almacenar, procesar o tratar, mantener, usar, compartir, distribuir, poner a
+## Ficha `sub_n_004` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:190f5490b0d9 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:51.870508 -->
 
-disposición, presentar o transmitir.
+Artículo 39. Órganos de representación.
+1. Los órganos específicos de representación de los funcionarios son los Delegados de Personal y las Juntas de Personal.
+2. En las unidades electorales donde el número de funcionarios sea igual o superior a 6 e inferior a 50, su representación corresponderá a los Delegados de Personal. Hasta 30 funcionarios se elegirá un Delegado, y de 31 a 49 se elegirán tres, que ejercerán su representación conjunta y mancomunadamente.
+3. Las Juntas de Personal se constituirán en unidades electorales que cuenten con un censo mínimo de 50 funcionarios.
+4. El establecimiento de las unidades electorales se regulará por el Estado y por cada Comunidad Autónoma dentro del ámbito de sus competencias legislativas. Previo acuerdo con las Organizaciones Sindicales legitimadas en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, los órganos de gobierno de las Administraciones Públicas podrán modificar o establecer unidades electorales en razón del número y peculiaridades de sus colectivos, adecuando la configuración de las mismas a las estructuras administrativas o a los ámbitos de negociación constituidos o que se constituyan.
+5. Cada Junta de Personal se compone de un número de representantes, en función del número de funcionarios de la Unidad electoral correspondiente, de acuerdo con la siguiente escala, en coherencia con lo establecido en el Estatuto de los Trabajadores:
+De 50 a 100 funcionarios: 5.
+De 101 a 250 funcionarios: 9.
+De 251 a 500 funcionarios: 13.
+De 501 a 750 funcionarios: 17.
+De 751 a 1.000 funcionarios: 21.
+De 1.001 en adelante, dos por cada 1.000 o fracción, con el máximo de 75.
+6. Las Juntas de Personal elegirán de entre sus miembros un Presidente y un Secretario y elaborarán su propio reglamento de procedimiento, que no podrá contravenir lo dispuesto en el presente Estatuto y legislación de desarrollo, remitiendo copia del mismo y de sus modificaciones al órgano u órganos competentes en materia de personal que cada Administración determine. El reglamento y sus modificaciones deberán ser aprobados por los votos favorables de, al menos, dos tercios de sus miembros.
 
-Sistemas de Código Seguro de Verificación: procedimientos basados en un código que
+Artículo 40. Funciones y legitimación de los órganos de representación.
+1. Las Juntas de Personal y los Delegados de Personal, en su caso, tendrán las siguientes funciones, en sus respectivos ámbitos:
+a) Recibir información, sobre la política de personal, así como sobre los datos referentes a la evolución de las retribuciones, evolución probable del empleo en el ámbito correspondiente y programas de mejora del rendimiento.
+b) Emitir informe, a solicitud de la Administración Pública correspondiente, sobre el traslado total o parcial de las instalaciones e implantación o revisión de sus sistemas de organización y métodos de trabajo.
+c) Ser informados de todas las sanciones impuestas por faltas muy graves.
+d) Tener conocimiento y ser oídos en el establecimiento de la jornada laboral y horario de trabajo, así como en el régimen de vacaciones y permisos.
+e) Vigilar el cumplimiento de las normas vigentes en materia de condiciones de trabajo, prevención de riesgos laborales, Seguridad Social y empleo y ejercer, en su caso, las acciones legales oportunas ante los organismos competentes.
+f) Colaborar con la Administración correspondiente para conseguir el establecimiento de cuantas medidas procuren el mantenimiento e incremento de la productividad.
+2. Las Juntas de Personal, colegiadamente, por decisión mayoritaria de sus miembros y, en su caso, los Delegados de Personal, mancomunadamente, estarán legitimados para iniciar, como interesados, los correspondientes procedimientos administrativos y ejercitar las acciones en vía administrativa o judicial en todo lo relativo al ámbito de sus funciones.
 
-identifica a un documento electrónico y cuya finalidad es garantizar el origen e integridad de
+Artículo 41. Garantías de la función representativa del personal.
+1. Los miembros de las Juntas de Personal y los Delegados de Personal, en su caso, como representantes legales de los funcionarios, dispondrán en el ejercicio de su función representativa de las siguientes garantías y derechos:
+a) El acceso y libre circulación por las dependencias de su unidad electoral, sin que se entorpezca el normal funcionamiento de las correspondientes unidades administrativas, dentro de los horarios habituales de trabajo y con excepción de las zonas que se reserven de conformidad con lo dispuesto en la legislación vigente.
+b) La distribución libre de las publicaciones que se refieran a cuestiones profesionales y sindicales.
+c) La audiencia en los expedientes disciplinarios a que pudieran ser sometidos sus miembros durante el tiempo de su mandato y durante el año inmediatamente posterior, sin perjuicio de la audiencia al interesado regulada en el procedimiento sancionador.
+d) Un crédito de horas mensuales dentro de la jornada de trabajo y retribuidas como de trabajo efectivo, de acuerdo con la siguiente escala:
+Hasta 100 funcionarios: 15.
+De 101 a 250 funcionarios: 20.
+De 251 a 500 funcionarios: 30.
+De 501 a 750 funcionarios: 35.
+De 751 en adelante: 40.
+Los miembros de la Junta de Personal y Delegados de Personal de la misma candidatura que así lo manifiesten podrán proceder, previa comunicación al órgano que ostente la Jefatura de Personal ante la que aquélla ejerza su representación, a la acumulación de los créditos horarios.
+e) No ser trasladados ni sancionados por causas relacionadas con el ejercicio de su mandato representativo, ni durante la vigencia del mismo, ni en el año siguiente a su extinción, exceptuando la extinción que tenga lugar por revocación o dimisión.
+2. Los miembros de las Juntas de Personal y los Delegados de Personal no podrán ser discriminados en su formación ni en su promoción económica o profesional por razón del desempeño de su representación.
+3. Cada uno de los miembros de la Junta de Personal y ésta como órgano colegiado, así como los Delegados de Personal, en su caso, observarán sigilo profesional en todo lo referente a los asuntos en que la Administración señale expresamente el carácter reservado, aún después de expirar su mandato. En todo caso, ningún documento reservado entregado por la Administración podrá ser utilizado fuera del estricto ámbito de la Administración para fines distintos de los que motivaron su entrega.
 
-los documentos mediante el acceso a la sede electrónica correspondiente; el carácter único
+Artículo 42. Duración de la representación.
+El mandato de los miembros de las Juntas de Personal y de los Delegados de Personal, en su caso, será de cuatro años, pudiendo ser reelegidos. El mandato se entenderá prorrogado si, a su término, no se hubiesen promovido nuevas elecciones, sin que los representantes con mandato prorrogado se contabilicen a efectos de determinar la capacidad representativa de los Sindicatos.
 
-del código generado para cada documento; su vinculación con el documento generado, de
+## Ficha `sub_n_005` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:bd83ac4b898d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:51.870508 -->
 
-forma que cualquier modificación del documento generado dará lugar a un nuevo documento
+Artículo 43. Promoción de elecciones a Delegados y Juntas de Personal.
+1. Podrán promover la celebración de elecciones a Delegados y Juntas de Personal, conforme a lo previsto en el presente Estatuto y en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical:
+a) Los Sindicatos más representativos a nivel estatal.
+b) Los sindicatos más representativos a nivel de comunidad autónoma, cuando la unidad electoral afectada esté ubicada en su ámbito geográfico.
+c) Los sindicatos que, sin ser más representativos, hayan conseguido al menos el 10 por 100 de los representantes a los que se refiere este Estatuto en el conjunto de las Administraciones Públicas.
+d) Los sindicatos que hayan obtenido al menos un porcentaje del 10 por 100 en la unidad electoral en la que se pretende promover las elecciones.
+e) Los funcionarios de la unidad electoral, por acuerdo mayoritario.
+2. Los legitimados para promover elecciones tendrán, a este efecto, derecho a que la Administración Pública correspondiente les suministre el censo de personal de las unidades electorales afectadas, distribuido por organismos o centros de trabajo.
 
-con un código seguro de verificación diferente; la posibilidad de verificar el documento en la
+Artículo 44. Procedimiento electoral.
+El procedimiento para la elección de las Juntas de Personal y para la elección de Delegados de Personal se determinará reglamentariamente teniendo en cuenta los siguientes criterios generales:
+a) La elección se realizará mediante sufragio personal, directo, libre y secreto que podrá emitirse por correo o por otros medios telemáticos.
+b) Serán electores y elegibles los funcionarios que se encuentren en la situación de servicio activo. No tendrán la consideración de electores ni elegibles los funcionarios que ocupen puestos cuyo nombramiento se efectúe a través de real decreto o por decreto de los consejos de gobierno de las comunidades autónomas y de las ciudades de Ceuta y Melilla.
+c) Podrán presentar candidaturas las organizaciones sindicales legalmente constituidas o las coaliciones de éstas, y los grupos de electores de una misma unidad electoral, siempre que el número de ellos sea equivalente, al menos, al triple de los miembros a elegir.
+d) Las Juntas de Personal se elegirán mediante listas cerradas a través de un sistema proporcional corregido, y los Delegados de Personal mediante listas abiertas y sistema mayoritario.
+e) Los órganos electorales serán las Mesas Electorales que se constituyan para la dirección y desarrollo del procedimiento electoral y las oficinas públicas permanentes para el cómputo y certificación de resultados reguladas en la normativa laboral.
+f) Las impugnaciones se tramitarán conforme a un procedimiento arbitral, excepto las reclamaciones contra las denegaciones de inscripción de actas electorales que podrán plantearse directamente ante la jurisdicción social.
 
-sede electrónica como mínimo por el tiempo que se establezca en la resolución que autorice
+Artículo 45. Solución extrajudicial de conflictos colectivos.
+1. Con independencia de las atribuciones fijadas por las partes a las comisiones paritarias previstas en el artículo 38.5 para el conocimiento y resolución de los conflictos derivados de la aplicación e interpretación de los Pactos y Acuerdos, las Administraciones Públicas y las organizaciones sindicales a que se refiere el presente capítulo podrán acordar la creación, configuración y desarrollo de sistemas de solución extrajudicial de conflictos colectivos.
+2. Los conflictos a que se refiere el apartado anterior podrán ser los derivados de la negociación, aplicación e interpretación de los Pactos y Acuerdos sobre las materias señaladas en el artículo 37, excepto para aquellas en que exista reserva de ley.
+3. Los sistemas podrán estar integrados por procedimientos de mediación y arbitraje. La mediación será obligatoria cuando lo solicite una de las partes y las propuestas de solución que ofrezcan el mediador o mediadores podrán ser libremente aceptadas o rechazadas por las mismas.
+Mediante el procedimiento de arbitraje las partes podrán acordar voluntariamente encomendar a un tercero la resolución del conflicto planteado, comprometiéndose de antemano a aceptar el contenido de la misma.
+4. El acuerdo logrado a través de la mediación o de la resolución de arbitraje tendrá la misma eficacia jurídica y tramitación de los Pactos y Acuerdos regulados en el presente Estatuto, siempre que quienes hubieran adoptado el acuerdo o suscrito el compromiso arbitral tuviesen la legitimación que les permita acordar, en el ámbito del conflicto, un Pacto o Acuerdo conforme a lo previsto en este Estatuto.
+Estos acuerdos serán susceptibles de impugnación. Específicamente cabrá recurso contra la resolución arbitral en el caso de que no se hubiesen observado en el desarrollo de la actuación arbitral los requisitos y formalidades establecidos al efecto o cuando la resolución hubiese versado sobre puntos no sometidos a su decisión, o que ésta contradiga la legalidad vigente.
+5. La utilización de estos sistemas se efectuará conforme a los procedimientos que reglamentariamente se determinen previo acuerdo con las organizaciones sindicales representativas.
 
-la aplicación de este procedimiento; así como un acceso al documento restringido a quien
+Artículo 46. Derecho de reunión.
+1. Están legitimados para convocar una reunión, además de las organizaciones sindicales, directamente o a través de los Delegados Sindicales:
+a) Los Delegados de Personal.
+b) Las Juntas de Personal.
+c) Los Comités de Empresa.
+d) Los empleados públicos de las Administraciones respectivas en número no inferior al 40 por 100 del colectivo convocado.
+2. Las reuniones en el centro de trabajo se autorizarán fuera de las horas de trabajo, salvo acuerdo entre el órgano competente en materia de personal y quienes estén legitimados para convocarlas.
+La celebración de la reunión no perjudicará la prestación de los servicios y los convocantes de la misma serán responsables de su normal desarrollo.
 
-disponga del código seguro de verificación.
+## Ficha `sub_n_006` — Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical.
+<!-- hash:1307dcf0cd8e · fuente: BOE legislación consolidada BOE-A-1985-16660 · ingesta: 2026-12-12T19:36:51.870508 -->
 
-Trazabilidad: propiedad o característica consistente en que las actuaciones de una
+Artículo primero.
+1. Todos los trabajadores tienen derecho a sindicarse libremente para la promoción y defensa de sus intereses económicos y sociales.
+2. A los efectos de esta Ley, se consideran trabajadores tanto aquellos que sean sujetos de una relación laboral como aquellos que lo sean de una relación de carácter administrativo o estatutario al servicio de las Administraciones públicas.
+3. Quedan exceptuados del ejercicio de este derecho los miembros de las Fuerzas Armadas y de los Institutos Armados de carácter militar.
+4. De acuerdo con lo dispuesto en el artículo 127.1 de la Constitución, los Jueces, Magistrados y Fiscales no podrán pertenecer a sindicato alguno mientras se hallen en activo.
+5. El ejercicio del derecho de sindicación de los miembros de Cuerpos y Fuerzas de Seguridad que no tengan carácter militar, se regirá por su normativa específica, dado el carácter armado y la organización jerarquizada de estos Institutos.
 
-entidad pueden ser imputadas exclusivamente a dicha entidad.
+Artículo segundo.
+1. La libertad sindical comprende:
+a) El derecho a fundar sindicatos sin autorización previa, así como el derecho a suspenderlos o a extinguirlos, por procedimientos democráticos.
+b) El derecho del trabajador a afiliarse al sindicato de su elección con la sola condición de observar los estatutos del mismo o a separarse del que estuviese afiliado, no pudiendo nadie ser obligado a afiliarse a un sindicato.
+c) El derecho de los afiliados a elegir libremente a sus representantes dentro de cada sindicato.
+d) El derecho a la actividad sindical.
+2. Las organizaciones sindicales en el ejercicio de la libertad sindical, tienen derecho a:
+a) Redactar sus estatutos y reglamento, organizar su administración interna y sus actividades y formular su programa de acción.
+b) Constituir federaciones, confederaciones y organizaciones internacionales, así como afiliarse a ellas y retirarse de las mismas.
+c) No ser suspendidas ni disueltas sino mediante resolución firme de la Autoridad Judicial, fundada en incumplimiento grave de las Leyes.
+d) El ejercicio de la actividad sindical en la empresa o fuera de ella, que comprenderá, en todo caso, el derecho a la negociación colectiva, al ejercicio del derecho de huelga, al planteamiento de conflictos individuales y colectivos y a la presentación de candidaturas para la elección de Comités de Empresa y Delegados de Personal, y de los correspondientes órganos de las Administraciones Públicas, en los términos previstos en las normas correspondientes.
 
-Información relacionada
+Artículo tercero.
+1. No obstante lo dispuesto en el artículo 1.º, 2, los trabajadores por cuenta propia que no tengan trabajadores a su servicio, los trabajadores en paro y los que hayan cesado en su actividad laboral, como consecuencia de su incapacidad o jubilación, podrán afiliarse a las organizaciones sindicales constituidas con arreglo a lo expuesto en la presente Ley, pero no fundar sindicatos que tengan precisamente por objeto la tutela de sus intereses singulares, sin perjuicio de su capacidad para constituir asociaciones al amparo de la legislación específica.
+2. Quienes ostenten cargos directivos o de representación en el sindicato en que estén afiliados, no podrán desempeñar, simultáneamente, en las Administraciones públicas cargos de libre designación de categoría de Director General o asimilados, así como cualquier otro de rango superior.
 
-• El Real Decreto-ley 6/2023, de 19 de diciembre, ha sido convalidado por Acuerdo del
+Artículo cuarto.
+1. Los sindicatos constituidos al amparo de esta Ley, para adquirir la personalidad jurídica y plena capacidad de obrar, deberán depositar, por medio de sus promotores o dirigentes sus estatutos en la oficina pública establecida al efecto.
+2. Las normas estatutarias contendrán al menos:
+a) La denominación de la organización que no podrá coincidir ni inducir a confusión con otra legalmente registrada.
+b) El domicilio y ámbito territorial y funcional de actuación del sindicato.
+c) Los órganos de representación, gobierno y administración y su funcionamiento, así como el régimen de provisión electiva de sus cargos, que habrán de ajustarse a principios democráticos.
+d) Los requisitos y procedimientos para la adquisición y pérdida de la condición de afiliados, así como el régimen de modificación de estatutos, de fusión y disolución del sindicato.
+e) El régimen económico de la organización que establezca el carácter, procedencia y destino de sus recursos, así como los medios que permitan a los afiliados conocer la situación económica.
+3. La oficina pública dispondrá en el plazo de diez días, la publicidad del depósito, o el requerimiento a sus promotores, por una sola vez, para que en el plazo máximo de otros diez días subsanen los defectos observados. Transcurrido este plazo, la oficina pública dispondrá la publicidad o rechazará el depósito mediante resolución exclusivamente fundada en la carencia de alguno de los requisitos mínimos a que se refiere el número anterior.
+4. La oficina pública dará publicidad al depósito en el tablón de anuncios de la misma, en el «Boletín Oficial del Estado» y, en su caso, en el «Boletín Oficial» correspondiente indicando al menos, la denominación, el ámbito territorial y funcional, la identificación de los promotores y firmantes del acta de constitución del sindicato.
+La inserción en los respectivos «Boletines» será dispuesta por la oficina pública en el plazo de diez días y tendrá carácter gratuito.
+5. Cualquier persona estará facultada para examinar los estatutos depositados, debiendo además la oficina facilitar a quien así lo solicite, copia autentificada de los mismos.
+6. Tanto la Autoridad Pública, como quienes acrediten un interés directo, personal y legítimo, podrán promover ante la Autoridad Judicial la declaración de no conformidad a derecho de cualesquiera estatutos que hayan sido objeto de depósito y publicación.
+7. El sindicato adquirirá personalidad jurídica y plena capacidad de obrar, transcurridos veinte días hábiles desde el depósito de los estatutos.
+8. La modificación de los estatutos de las organizaciones sindicales ya constituidas se ajustará al mismo procedimiento de depósito y publicidad regulado en este artículo.
 
-Congreso de los Diputados, publicado por Resolución de 10 de enero de 2024. Ref. BOE-
+Artículo quinto.
+1. Los sindicatos constituidos al amparo de la presente Ley responderán por los actos o acuerdos adoptados por sus órganos estatutarios en la esfera de sus respectivas competencias.
+2. El sindicato no responderá por actos individuales de sus afiliados, salvo que aquéllos se produzcan en el ejercicio regular de las funciones representativas o se pruebe que dichos afiliados actuaban por cuenta del sindicato.
+3. Las cuotas sindicales no podrán ser objeto de embargo.
+4. Los sindicatos constituidos al amparo de esta Ley podrán beneficiarse de las exenciones y bonificaciones fiscales que legalmente se establezcan.
 
-A-2024-665NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+## Ficha `sub_n_007` — Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical.
+<!-- hash:6de59c86eb2d · fuente: BOE legislación consolidada BOE-A-1985-16660 · ingesta: 2026-12-12T19:36:51.870508 -->
 
-§ 65  Real Decreto-Ley de medidas en materia servicio público de justicia, función pública [parcial]
+Artículo sexto.
+1. La mayor representatividad sindical reconocida a determinados sindicatos les confiere una singular posición jurídica a efectos, tanto de participación institucional como de acción sindical.
+2. Tendrán la consideración de sindicatos más representativos a nivel estatal:
+a) Los que acrediten una especial audiencia, expresada en la obtención, en dicho ámbito del 10 por 100 o más del total de delegados de personal de los miembros de los comités de empresa y de los correspondientes órganos de las Administraciones públicas.
+b) Los sindicatos o entes sindicales, afiliados, federados o confederados a una organización sindical de ámbito estatal que tenga la consideración de más representativa de acuerdo con lo previsto en la letra a).
+3. Las organizaciones que tengan la consideración de sindicato más representativo según el número anterior, gozarán de capacidad representativa a todos los niveles territoriales y funcionales para:
+a) Ostentar representación institucional ante las Administraciones públicas u otras entidades y organismos de carácter estatal o de Comunidad Autónoma que la tenga prevista.
+b) La negociación colectiva, en los términos previstos en el Estatuto de los Trabajadores.
+c) Participar como interlocutores en la determinación de las condiciones de trabajo en las Administraciones públicas a través de los oportunos procedimientos de consulta o negociación.
+d) Participar en los sistemas no jurisdiccionales de solución de conflictos de trabajo.
+e) Promover elecciones para delegados de personal y comités de empresa y órganos correspondientes de las Administraciones públicas.
+f) Obtener cesiones temporales del uso de inmuebles patrimoniales públicos en los términos que se establezcan legalmente.
+g) Cualquier otra función representativa que se establezca.
 
-– 2741 –
+Artículo séptimo.
+1. Tendrán la consideración de sindicatos más representativos a nivel de Comunidad Autónoma: a) Los sindicatos de dicho ámbito que acrediten en el mismo una especial audiencia expresada en la obtención de, al menos, el 15 por 100 de los delegados de personal y de los representantes de los trabajadores en los comités de empresa, y en los órganos correspondientes de las Administraciones públicas, siempre que cuenten con un mínimo de 1.500 representantes y no estén federados o confederados con organizaciones sindicales de ámbito estatal; b) los sindicatos o entes sindicales afiliados, federados o confederados a una organización sindical de ámbito de Comunidad Autónoma que tenga la consideración de más representativa de acuerdo con lo previsto en la letra a).
+Estas organizaciones gozarán de capacidad representativa para ejercer en el ámbito específico de la Comunidad Autónoma las funciones y facultades enumeradas en el número 3 del artículo anterior, así como la capacidad para ostentar representación institucional ante las Administraciones públicas u otras entidades u organismos de carácter estatal.
+2. Las organizaciones sindicales que aun no teniendo la consideración de más representativas hayan obtenido, en un ámbito territorial y funcional específico, el 10 por 100 o más de delegados de personal y miembros de comité de empresa y de los correspondientes órganos de las Administraciones públicas, estarán legitimadas para ejercitar, en dicho ámbito funcional y territorial, las funciones y facultades a que se refieren los apartados b), c), d), e) y g) del número 3 del artículo 6.º de acuerdo con la normativa aplicable a cada caso.
+
+Artículo octavo.
+1. Los trabajadores afiliados a un sindicato podrán, en el ámbito de la empresa o centro de trabajo:
+a) Constituir Secciones Sindicales de conformidad con lo establecido en los Estatutos del Sindicato.
+b) Celebrar reuniones, previa notificación al empresario, recaudar cuotas y distribuir información sindical, fuera de las horas de trabajo y sin perturbar la actividad normal de la empresa.
+c) Recibir la información que le remita su sindicato.
+2. Sin perjuicio de lo que se establezca mediante convenio colectivo, las Secciones Sindicales de los sindicatos más representativos y de los que tengan representación en los comités de empresa y en los órganos de representación que se establezcan en las Administraciones públicas o cuenten con delegados de personal, tendrán los siguientes derechos:
+a) Con la finalidad de facilitar la difusión de aquellos avisos que puedan interesar a los afiliados al sindicato y a los trabajadores en general, la empresa pondrá a su disposición un tablón de anuncios que deberá situarse en el centro de trabajo y en lugar donde se garantice un adecuado acceso al mismo de los trabajadores.
+b) A la negociación colectiva, en los términos establecidos en su legislación específica.
+c) A la utilización de un local adecuado en el que puedan desarrollar sus actividades en aquellas empresas o centros de trabajo con más de 250 trabajadores.
+
+Artículo noveno.
+1. Quienes ostenten cargos electivos a nivel provincial, autonómico o estatal, en las organizaciones sindicales más representativas, tendrán derecho:
+a) Al disfrute de los permisos no retribuidos necesarios para el desarrollo de las funciones sindicales propias de su cargo, pudiéndose establecer, por acuerdo, limitaciones al disfrute de los mismos en función de las necesidades del proceso productivo.
+b) A la excedencia forzosa, o a la situación equivalente en el ámbito de la Función Pública, con derecho a reserva del puesto de trabajo y al cómputo de antigüedad mientras dure el ejercicio de su cargo representativo, debiendo reincorporarse a su puesto de trabajo dentro del mes siguiente a la fecha del cese.
+c) A la asistencia y el acceso a los centros de trabajo para participar en actividades propias de su sindicato o del conjunto de los trabajadores, previa comunicación al empresario, y sin que el ejercicio de ese derecho pueda interrumpir el desarrollo normal del proceso productivo.
+2. Los representantes sindicales que participen en las Comisiones negociadoras de convenios colectivos manteniendo su vinculación como trabajador en activo en alguna empresa tendrán derecho a la concesión de los permisos retribuidos que sean necesarios para el adecuado ejercicio de su labor como negociadores, siempre que la empresa esté afectada por la negociación.
+
+## Ficha `sub_n_008` — Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical.
+<!-- hash:cd104fbaef44 · fuente: BOE legislación consolidada BOE-A-1985-16660 · ingesta: 2026-12-12T19:36:51.870508 -->
+
+Artículo diez.
+1. En las empresas o, en su caso, en los centros de trabajo que ocupen a más de 250 trabajadores, cualquiera que sea la clase de su contrato, las Secciones Sindicales que puedan constituirse por los trabajadores afiliados a los sindicatos con presencia en los comités de empresa o en los órganos de representación que se establezcan en las Administraciones públicas estarán representadas, a todos los efectos, por delegados sindicales elegidos por y entre sus afiliados en la empresa o en el centro de trabajo.
+2. Bien por acuerdo, bien a través de la negociación colectiva, se podrá ampliar el número de delegados establecidos en la escala a la que hace referencia este apartado, que atendiendo a la plantilla de la empresa o, en su caso, de los centros de trabajo corresponden a cada uno de éstos.
+A falta de acuerdos específicos al respecto, el número de delegados sindicales por cada sección sindical de los sindicatos que hayan obtenido el 10 por 100 de los votos en la elección al Comité de Empresa o al órgano de representación en las Administraciones públicas se determinará según la siguiente escala:
+De 250 a 750 trabajadores: Uno.
+De 751 a 2.000 trabajadores: Dos.
+De 2.001 a 5.000 trabajadores: Tres.
+De 5.001 en adelante: Cuatro.
+Las Secciones Sindicales de aquellos sindicatos que no hayan obtenido el 10 por 100 de los votos estarán representadas por un solo delegado sindical.
+3. Los delegados sindicales, en el supuesto de que no formen parte del comité de empresa, tendrán las mismas garantías que las establecidas legalmente para los miembros de los comités de empresa o de los órganos de representación que se establezcan en las Administraciones públicas, así como los siguientes derechos a salvo de lo que se pudiera establecer por convenio colectivo:
+1.º Tener acceso a la misma información y documentación que la empresa ponga a disposición del comité de empresa, estando obligados los delegados sindicales a guardar sigilo profesional en aquellas materias en las que legalmente proceda.
+2.º Asistir a las reuniones de los comités de empresa y de los órganos internos de la empresa en materia de seguridad e higiene o de los órganos de representación que se establezcan en las Administraciones públicas, con voz pero sin voto.
+3.º Ser oídos por la empresa previamente a la adopción de medidas de carácter colectivo que afecten a los trabajadores en general y a los afiliados a su sindicato en particular, y especialmente en los despidos y sanciones de estos últimos.
+
+Artículo once.
+1. En los convenios colectivos podrán establecerse cláusulas por las que los trabajadores incluidos en su ámbito de aplicación atiendan económicamente la gestión de los sindicatos representados en la comisión negociadora, fijando un canon económico y regulando las modalidades de su abono. En todo caso, se respetará la voluntad individual del trabajador, que deberá expresarse por escrito en la forma y plazos que se determinen en la negociación colectiva.
+2. El empresario procederá al descuento de la cuota sindical sobre los salarios y a la correspondiente transferencia a solicitud del sindicato del trabajador afiliado y previa conformidad, siempre, de éste.
+
+Artículo doce.
+Serán nulos y sin efecto los preceptos reglamentarios, las cláusulas de los convenios colectivos, los pactos individuales y las decisiones unilaterales del empresario que contengan o supongan cualquier tipo de discriminación en el empleo o en las condiciones de trabajo, sean favorables o adversas, por razón de la adhesión o no a un sindicato, a sus acuerdos o al ejercicio en general de actividades sindicales.
+
+Artículo trece.
+Cualquier trabajador o sindicato que considere lesionados los derechos de libertad sindical, por actuación del empleador, asociación patronal, Administraciones públicas o cualquier otra persona, entidad o corporación pública o privada, podrá recabar la tutela del derecho ante la jurisdicción competente a través del proceso de protección jurisdiccional de los derechos fundamentales de la persona.
+Expresamente serán consideradas lesiones a la libertad sindical los actos de injerencia consistentes en fomentar la constitución de sindicatos dominados o controlados por un empleador o una asociación empresarial, o en sostener económicamente o en otra forma sindicatos con el mismo propósito de control.
+
+Artículo catorce.
+El sindicato a que pertenezca el trabajador presuntamente lesionado, así como cualquier sindicato que ostente la condición de más representativo, podrá personarse como coadyuvante en el proceso incoado por aquél.
+
+Artículo quince.
+Si el órgano judicial entendiese probada la violación del derecho de libertad sindical decretará el cese inmediato del comportamiento antisindical, así como la reparación consiguiente de sus consecuencias ilícitas, remitiendo las actuaciones al Ministerio Fiscal, a los efectos de depuración de eventuales conductas delictivas.

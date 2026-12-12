@@ -1,349 +1,7 @@
-# Las leyes anuales de presupuestos. Contenido. Presupuesto del Estado: elaboración, estructura y desglose de aplicaciones presupuestarias.
+# Las leyes anuales de presupuestos. Su contenido. El presupuesto del Estado. Principios de programación y de gestión. Contenido, elaboración y estructura. Desglose de aplicaciones presupuestarias.
 
 - Oposición: **GACE** · bloque: `bloque_06` (Gestión financiera y Seguridad Social) · tema: `tema_02`
-- Publicado: sí · fichas: 14
-
-## Ficha `sub_div_001` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:9deb436b7b12 · fuente: - · ingesta: - -->
-
-Artículo 33.  Alcance subjetivo y contenido.
-1. Los Presupuestos Generales del Estado estarán integrados por:
-a) Los presupuestos de los órganos a que se refiere el artículo 2.3 de esta Ley y de las 
-entidades del sector público estatal a las que resulte de aplicación el régimen de 
-especificaciones y de modificaciones regulado en la presente Ley o cuya normativa 
-específica confiera a su presupuesto carácter limitativo.
-b) Los presupuestos estimativos de las entidades de los sectores empresarial y 
-fundacional, los consorcios, las universidades no transferidas, los fondos sin personalidad 
-jurídica y las restantes entidades del sector público administrativo no incluidas en la letra 
-anterior.
-2. Los Presupuestos Generales del Estado determinarán:
-a) Las obligaciones económicas que, como máximo, pueden reconocer los sujetos 
-referidos en el párrafo a) del apartado anterior.
-b) Los derechos a reconocer durante el correspondiente ejercicio por los entes 
-mencionados en el párrafo anterior.
-c) Las operaciones no financieras y financieras a realizar por las entidades contempladas 
-en el párrafo b) del apartado anterior.
-d) Los objetivos a alcanzar en el ejercicio por cada uno de los gestores responsables de 
-los programas con los recursos que el respectivo presupuesto les asigna.
-e) La estimación de los beneficios fiscales que afecten a los tributos del Estado.
-
-Artículo 34.  Ámbito temporal.
-1. El ejercicio presupuestario coincidirá con el año natural, y a él se imputarán:
-a) Los derechos económicos liquidados durante el ejercicio, cualquiera que sea el 
-período del que deriven.
-b) Las obligaciones económicas reconocidas hasta el fin del mes de diciembre, siempre 
-que correspondan a adquisiciones, obras, servicios, prestaciones o, en general, gastos 
-realizados dentro del ejercicio y con cargo a los respectivos créditos.
-2. No obstante lo dispuesto en el apartado anterior, se aplicarán a los créditos del 
-presupuesto vigente en el momento de la expedición de las órdenes de pago, las 
-obligaciones que resulten de la liquidación de atrasos a favor del personal que perciba sus 
-retribuciones con cargo a los Presupuestos Generales del Estado así como las que tengan 
-su origen en resoluciones judiciales.
-3. Podrán aplicarse a créditos del ejercicio corriente obligaciones contraídas en ejercicios 
-anteriores, de conformidad con el ordenamiento jurídico, para las que se anulara crédito en 
-el ejercicio de procedencia.
-Asimismo, podrán atenderse con cargo a créditos del presupuesto del ejercicio corriente 
-obligaciones pendientes de ejercicios anteriores, en los casos en que figure dotado un 
-crédito específico destinado a dar cobertura a dichas obligaciones, con independencia de la 
-existencia de saldo de crédito anulado en el ejercicio de procedencia.
-4. En el caso de obligaciones de ejercicios anteriores que fuera necesario imputar a 
-presupuesto y no se hallen comprendidas en los supuestos previstos en los apartados 
-anteriores, la imputación requerirá norma con rango de ley que la autorice.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2783 –
-5. Los créditos iniciales dotados en los Presupuestos Generales del Estado para atender 
-obligaciones de ejercicios anteriores solo podrán modificarse mediante el procedimiento 
-previsto en los artículos 55, 56 y 57 de esta ley.
-
-Artículo 35.  Los créditos y programas presupuestarios.
-1. Son créditos presupuestarios cada una de las asignaciones individualizadas de gasto, 
-que figuran en los presupuestos de los órganos y entidades a que se refiere el artículo 
-33.1.ª) de esta ley, puestas a disposición de los centros gestores para la cobertura de las 
-necesidades para las que hayan sido aprobados. Su especificación vendrá determinada, de 
-acuerdo con la agrupación orgánica, por programas y económica que en cada caso proceda, 
-conforme a lo establecido en los artículos 40, 43 y 44 de esta ley, sin perjuicio de los 
-desgloses necesarios a efectos de la adecuada contabilización de su ejecución.
-2. Los programas presupuestarios de carácter plurianual y bajo la responsabilidad del 
-titular del centro gestor del gasto, consisten en el conjunto de gastos que se considera 
-necesario realizar en el desarrollo de actividades orientadas a la consecución de 
-determinados objetivos preestablecidos que pueden tener por finalidad:
-a) la producción de bienes y servicios,
-b) el cumplimiento de obligaciones específicas o
-c) la realización de las demás actividades encomendadas a los centros gestores del 
-gasto.
-3. Las actividades propias de servicios horizontales y las instrumentales podrán 
-configurarse como programas de apoyo para una mejor ordenación y gestión de los créditos 
-necesarios para su realización.
-4. Constituye un programa de gasto del presupuesto anual el conjunto de créditos que, 
-para el logro de los objetivos anuales que el mismo establezca, se ponen a disposición del 
-gestor responsable de su ejecución.
-Los mismos constituyen la concreción anual de los programas presupuestarios de 
-carácter plurianual.
-La comprobación del grado de cumplimiento de un programa presupuestario se 
-efectuará en función de los resultados cuando éstos sean mensurables e identificables. 
-Cuando los resultados no sean mensurables la efectividad del programa se hará mediante 
-indicadores que permitan su medición indirecta.
-Sección 2.ª Elaboración del presupuesto
-
-## Ficha `sub_div_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:491f82e66a5a · fuente: - · ingesta: - -->
-
-Artículo 38.  Prórroga de los Presupuestos Generales del Estado.
-1. Si la Ley de Presupuestos Generales del Estado no se aprobara antes del primer día 
-del ejercicio económico correspondiente, se considerarán automáticamente prorrogados los 
-presupuestos iniciales del ejercicio anterior hasta la aprobación y publicación de los nuevos 
-en el ‘‘Boletín Oficial del Estado’’.
-2. La prórroga no afectará a los créditos para gastos correspondientes a programas o 
-actuaciones que terminen en el ejercicio cuyos presupuestos se prorrogan o para 
-obligaciones que se extingan en el mismo.
-3. La estructura orgánica del presupuesto prorrogado se adaptará, sin alteración de la 
-cuantía total, a la organización administrativa en vigor en el ejercicio en que el presupuesto 
-deba ejecutarse.
-4. El Consejo de Ministros, a propuesta del Ministerio de Hacienda, acordará los criterios 
-para instrumentar la aplicación de los apartados anteriores.
-Sección 3.ª Estructuras presupuestarias
-
-Artículo 39.  Estructura de los presupuestos del sector público estatal.
-La estructura de los Presupuestos Generales del Estado y de sus anexos se 
-determinará, de acuerdo con lo establecido en esta ley, por el Ministerio de Hacienda 
-teniendo en cuenta la organización del sector público estatal, la naturaleza económica de los 
-ingresos y de los gastos y las finalidades y objetivos que se pretenda conseguir.
-
-Artículo 40.  Estructura de los estados de gastos de los Presupuesto Generales del Estado.
-1. Los estados de gastos de los presupuestos a que se refiere el artículo 33.1.ª) de esta 
-ley se estructurarán de acuerdo con las siguientes clasificaciones:
-a) La clasificación orgánica que agrupará por secciones y servicios los créditos 
-asignados a los distintos centros gestores de gasto de los órganos con dotación diferenciada 
-en los presupuestos, la Administración General del Estado, sus organismos autónomos, 
-entidades de la Seguridad Social y otras entidades, según proceda.
-b) La clasificación por programas, que permitirá a los centros gestores agrupar sus 
-créditos conforme a lo señalado en el artículo 35 de esta ley y establecer, de acuerdo con el 
-Ministerio de Hacienda, los objetivos a conseguir como resultado de su gestión 
-presupuestaria. La estructura de programas se adecuará a los contenidos de las políticas de 
-gasto contenidas en la programación plurianual.
-c) La clasificación económica, que agrupará los créditos por capítulos separando las 
-operaciones corrientes, las de capital, las financieras y el Fondo de Contingencia de 
-ejecución presupuestaria.
-En los créditos para operaciones corrientes se distinguirán los gastos de personal, los 
-gastos corrientes en bienes y servicios, los gastos financieros y las transferencias corrientes.
-En los créditos para operaciones de capital se distinguirán las inversiones reales y las 
-transferencias de capital.
-El Fondo de Contingencia recogerá la dotación para atender necesidades imprevistas en 
-la forma establecida en el artículo 50 de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2786 –
-En los créditos para operaciones financieras se distinguirán las de activos financieros y 
-las de pasivos financieros.
-Los capítulos se desglosarán en artículos y estos, a su vez, en conceptos que podrán 
-dividirse en subconceptos.
-2. Con independencia de la estructura presupuestaria, los créditos se identificarán 
-funcionalmente de acuerdo con su finalidad, deducida del programa en que aparezcan o, 
-excepcionalmente, de su propia naturaleza, al objeto de disponer de una clasificación 
-funcional del gasto.
-
-Artículo 41.  Estructura de los estados de ingresos.
-Los estados de ingresos de los presupuestos a que se refiere el artículo 33.1.ª) de esta 
-ley se estructurarán siguiendo las clasificaciones orgánica y económica:
-a) La clasificación orgánica distinguirá los ingresos correspondientes a la Administración 
-General del Estado y los correspondientes a cada uno de los organismos autónomos, los de 
-la Seguridad Social y los de otras entidades, según proceda.
-b) La clasificación económica agrupará los ingresos, separando los corrientes, los de 
-capital, y las operaciones financieras.
-En los ingresos corrientes se distinguirán: impuestos directos y cotizaciones sociales, 
-impuestos indirectos, tasas, precios públicos y otros ingresos, transferencias corrientes e 
-ingresos patrimoniales.
-En los ingresos de capital se distinguirán: enajenación de inversiones reales y 
-transferencias de capital.
-En las operaciones financieras se distinguirán: activos financieros y pasivos financieros.
-Los capítulos se desglosarán en artículos y éstos, a su vez, en conceptos que podrán 
-dividirse en subconceptos.
-CAPÍTULO IV
-De los créditos y sus modificaciones
-Sección 1.ª Disposiciones generales
-
-Artículo 42.  Especialidad de los créditos.
-Los créditos para gastos se destinarán exclusivamente a la finalidad específica para la 
-que hayan sido autorizados por la Ley de Presupuestos o a la que resulte de las 
-modificaciones aprobadas conforme a esta ley.
-
-Artículo 43.  Especificación de los presupuestos del Estado.
-1. En el presupuesto del Estado los créditos se especificarán a nivel de concepto, salvo 
-los créditos destinados a gastos de personal y los gastos corrientes en bienes y servicios, 
-que se especificarán a nivel de artículo y las inversiones reales a nivel de capítulo.
-2. No obstante, se especificarán al nivel que corresponda conforme a su concreta 
-clasificación económica, los siguientes créditos:
-a) Los destinados a atenciones protocolarias y representativas y los gastos reservados.
-b) Los destinados a arrendamientos de edificios y otras construcciones.
-c) Los declarados ampliables conforme a lo establecido en el artículo 54 de esta Ley.
-d) Los que establezcan asignaciones identificando perceptor o beneficiario, con 
-excepción de las destinadas atender transferencias corrientes o de capital al exterior.
-e) Los que, en su caso, se establezcan en la Ley de Presupuestos de cada ejercicio.
-f) Los créditos extraordinarios que se concedan durante el ejercicio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2787 –
-
-## Ficha `sub_div_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:1a40e4b4b4fd · fuente: - · ingesta: - -->
-
-Artículo 36.  Procedimiento de elaboración.
-1. La fijación anual del límite de gasto no financiero que debe respetar el presupuesto del 
-Estado se efectuará con la extensión y de la forma prevista en el artículo 30 de la Ley 
-Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-2. El procedimiento por el cual se regirá la elaboración de los Presupuestos Generales 
-del Estado se establecerá por orden del Ministro de Hacienda y se sujetará a las normas 
-siguientes:
-Primera. Las directrices para la distribución del gasto, estableciendo los criterios de 
-elaboración de las propuestas de presupuestos y sus límites cuantitativos con las prioridades 
-y limitaciones que deban respetarse, se determinarán por el Ministro de Hacienda.
-Con este fin, se constituirá la Comisión de Políticas de Gasto, cuya composición se 
-determinará por orden del Ministro de Hacienda.
-La Comisión respetará la adecuación de los criterios de establecimiento de prioridades y 
-de elaboración de las propuestas a los límites y objetivos de política presupuestaria que los 
-presupuestos deban cumplir.
-Segunda. Los ministerios y los demás órganos del Estado con dotaciones diferenciadas 
-en los Presupuestos Generales del Estado, remitirán al Ministerio de Hacienda sus 
-correspondientes propuestas de presupuesto, ajustadas a los límites que las directrices 
-hayan establecido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2784 –
-Del mismo modo, los distintos ministerios remitirán al de Hacienda las propuestas de 
-presupuestos de ingresos y gastos de cada uno de los organismos autónomos y otras 
-Entidades a ellos adscritos.
-El Ministerio de Sanidad y Consumo enviará las propuestas de presupuesto de ingresos 
-y de gastos del Instituto Nacional de Gestión Sanitaria al Ministerio de Hacienda que formará 
-el anteproyecto definitivo y lo remitirá al Ministerio de Trabajo y Asuntos Sociales para su 
-incorporación al de la Seguridad Social.
-El Ministerio de Trabajo y Asuntos Sociales enviará las propuestas de presupuesto de 
-ingresos y de gastos del Instituto de Migraciones y Servicios Sociales al Ministerio de 
-Hacienda que formará el anteproyecto definitivo y lo remitirá al Ministerio de Trabajo y 
-Asuntos Sociales para su incorporación al de la Seguridad Social.
-El Ministerio de Trabajo y Asuntos Sociales, con los anteproyectos elaborados por las 
-entidades gestoras, servicios comunes y mutuas de accidentes de trabajo y enfermedades 
-profesionales, formará el anteproyecto de Presupuesto de la Seguridad Social, al que se 
-incorporarán los anteproyectos de Presupuestos del Instituto Nacional de Gestión Sanitaria y 
-del Instituto de Migraciones y Servicios Sociales y lo remitirá al Ministerio de Hacienda.
-Los Ministros de Trabajo y Asuntos Sociales y de Hacienda elevarán el anteproyecto de 
-Presupuesto de la Seguridad Social al Gobierno para su aprobación.
-Asimismo, los ministerios remitirán las propuestas que contengan los presupuestos de 
-operaciones corrientes y de operaciones de capital y financieras de las entidades públicas 
-empresariales, de las sociedades mercantiles estatales y de las fundaciones del sector 
-público estatal que dependan funcionalmente de cada uno de ellos, acompañadas de la 
-documentación a que se refiere el artículo 29 de esta ley.
-Tercera. Las propuestas de presupuesto de gastos se acompañarán, para cada 
-programa, de su correspondiente memoria de objetivos anuales fijados, conforme al 
-programa plurianual respectivo, dentro de los límites que resulten alcanzables con las 
-dotaciones previstas para cada uno de los programas.
-Cuarta. En el marco de este procedimiento, por orden del Ministro de Trabajo y Asuntos 
-Sociales se establecerán las especificaciones propias del procedimiento de elaboración de 
-los Presupuestos de la Seguridad Social.
-3. El presupuesto de ingresos de la Administración General del Estado será elaborado 
-por el Ministerio de Hacienda, de forma que se ajuste a la distribución de recursos de la 
-programación plurianual prevista en el artículo 29 y al cumplimiento de los objetivos de 
-política económica establecidos por el Gobierno para el ejercicio.
-4. Las propuestas y demás documentación necesaria para la elaboración de los 
-Presupuestos Generales del Estado se formularán y tramitarán sirviéndose de los medios 
-informáticos que establezca al efecto el Ministerio de Hacienda quien asimismo fijará los 
-plazos para su presentación en la orden que establezca el procedimiento de elaboración del 
-anteproyecto.
-5. Corresponderá al Ministro de Hacienda elevar al acuerdo del Gobierno el anteproyecto 
-de la Ley de Presupuestos Generales del Estado.
-
-Artículo 37.  Remisión a las Cortes Generales.
-1. El proyecto de Ley de Presupuestos Generales del Estado, integrado por el articulado 
-con sus anexos y los estados de ingresos y de gastos, con el nivel de especificación de 
-créditos establecido en los artículos 40 y 41 de esta ley, será remitido a las Cortes Generales 
-antes del día 1 de octubre del año anterior al que se refiera.
-2. Al proyecto de Ley de Presupuestos Generales del Estado se acompañará la siguiente 
-documentación complementaria:
-a) Las memorias descriptivas de los programas de gasto y sus objetivos anuales.
-b) El informe de impacto de género.
-c) El informe del impacto en la infancia, en la adolescencia y en la familia.
-d) El informe de alineamiento de los Presupuestos Generales del Estado con los 
-Objetivos de Desarrollo Sostenible de la Agenda 2030.
-e) Un anexo con el desarrollo económico de los créditos, por centros gestores de gasto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 69  Ley General Presupuestaria
-– 2785 –
-f) Un anexo, de carácter plurianual de los proyectos de inversión pública, que incluirá su 
-clasificación territorial.
-g) La liquidación de los presupuestos del año anterior y un avance de la liquidación del 
-ejercicio corriente.
-h) Las cuentas y balances de la Seguridad Social del año anterior.
-i) Los estados consolidados de los presupuestos.
-j) Un informe económico y financiero, que incluirá una explicación de los contenidos de 
-cada presupuesto, con especificación de las principales modificaciones que presenten en 
-relación con los vigentes.
-k) Una memoria de los beneficios fiscales.
-
-## Ficha `sub_div_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria
-<!-- hash:903ae9384f31 · fuente: - · ingesta: - -->
-
-desarrollo y ejecución de esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 69  Ley General Presupuestaria
-
-– 2857 –
-
-Disposición final quinta.
-
-Se faculta a la Secretaría de Estado de Presupuestos y Gastos a aprobar, mediante
-
-Resolución de la Secretaría de Estado, la metodología para la elaboración del Informe de
-
-Impacto de Género previsto en el artículo 37.j) de esta ley.
-
-Disposición final sexta.  Entrada en vigor.
-
-La presente ley entrará en vigor el día 1 de enero de 2005.
-
-No obstante lo anterior, entrarán en vigor el día 1 de enero de 2004 los apartados y
-
-artículos de esta ley que a continuación se relacionan:
-
-Del título I de la ley:
-
-Los artículos 2 y 3 del capítulo I, a efectos de la elaboración de los Presupuestos
-
-Generales del Estado para 2005.
-
-Del título II de la ley:
-
-El capítulo I.
-
-El capítulo II, a efectos de la elaboración de los Presupuestos Generales del Estado para
-
-2005.
-
-El capítulo III, a excepción del artículo 34, a efectos de la elaboración de los
-
-Presupuestos Generales del Estado para 2005.
-
-La sección 1.ª del capítulo IV "Disposiciones generales", excepto el artículo 49 y por lo
-
-que se refiere a los artículos 43 y 44, a efectos de la elaboración de los Presupuestos
-
-Generales del Estado para 2005.
-
-La sección 2.ª del capítulo IV "De las modificaciones de los créditos".
-
-La sección 3.ª del capítulo IV "De las competencias en materia de modificaciones de
-
-crédito".
-
-El capítulo V.
-
-Del título III de la ley:
-
-El artículo 86.2.Sexta, del capítulo II.
-
-Del título IV de la ley:
-
-El capítulo I.
-
-El capítulo II.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 69  Ley General Presupuestaria
-
-– 2858 –
+- Publicado: sí · fichas: 9
 
 ## Ficha `sub_div_005` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
 <!-- hash:65b43aa68de8 · fuente: - · ingesta: - -->
@@ -988,785 +646,191 @@ ligados a la concesión de becas.
 – Todos los artículos de este capítulo se desagregarán a nivel de concepto y/o 
 subconcepto para recoger el agente receptor y/o la finalidad de la transferencia.
 
-## Ficha `sub_div_008` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:b0bf13ec9b13 · fuente: - · ingesta: - -->
-
-5. El artículo 63 de la Ley 33/1987, de 23 de diciembre, de Presupuestos Generales del
-
-Estado para 1988.
-
-6. El artículo 55 de la Ley 37/1988, de 28 de diciembre, de Presupuestos Generales del
-
-Estado para 1989.
-
-7. Disposición final tercera de la Ley 4/1990, de 29 de junio, de Presupuestos Generales
-
-del Estado para 1990.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-
-– 3397 –
-
-8. Disposición adicional novena de la Ley 31/1991, de 30 de diciembre, de Presupuestos
-
-Generales del Estado para 1992.
-
-9. Disposición adicional duodécima de la Ley 42/1994, de 30 de diciembre, de Medidas
-
-fiscales, administrativas y del orden social.
-
-10. Los artículos 75 y 133 de la Ley 13/1996, de 30 de diciembre, de Medidas fiscales,
-
-administrativas y del orden social.
-
-11. Disposición final segunda de la Ley 24/1997, de 15 de julio, de Consolidación y
-
-Racionalización del sistema de la Seguridad Social.
-
-12. Disposiciones adicionales quinta y decimoséptima de la Ley 66/1997, de 30 de
-
-diciembre, de Medidas fiscales, administrativas y del orden social.
-
-13. Los artículos 44 y 62 de la Ley 50/1998, de 30 de diciembre, de Medidas fiscales,
-
-administrativas y del orden social.
-
-14. El artículo 50 de la Ley 55/1999, de 29 de diciembre, de Medidas fiscales,
-
-administrativas y del orden social.
-
-Disposición final primera.  Armonización con la Ley de Consolidación y Racionalización del
-
-sistema de la Seguridad Social.
-
-Se autoriza al Gobierno para proceder a la armonización de la normativa especial del
-
-mutualismo administrativo, en lo referente a sus sistemas de recursos económicos, con las
-
-previsiones del artículo 86.2 de la Ley General de la Seguridad Social, en la redacción dada
-
-por el artículo 1 de la Ley 24/1997, de 17 de julio, de Consolidación y Racionalización del
-
-sistema de la Seguridad Social, previa consulta con las organizaciones sindicales más
-
-representativas en el ámbito de la función pública. Y ello, sin perjuicio del mantenimiento de
-
-las peculiaridades que en cuanto a la forma de realizar la prestación de la asistencia
-
-sanitaria se contienen en aquella normativa especial.
-
-Disposición final segunda.  Aplicación de la Ley.
-
-La regulación contenida en esta Ley será de aplicación general, en relación con los
-
-funcionarios incluidos en su ámbito de aplicación, al amparo de lo previsto en el artículo
-
-149.1.17.a y 18.a de la Constitución.
-
-Disposición final tercera.  Desarrollo reglamentario.
-
-Se faculta al Ministro de Administraciones Públicas, previo informe, en su caso, de los
-
-Ministerios de Hacienda y de Trabajo y Asuntos Sociales, en el ámbito de sus respectivas
-
-competencias, para dictar o proponer al Gobierno, según proceda, las normas de aplicación
-
-y desarrollo de la presente Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 83  Texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado
-
-– 3398 –
-
-## Ficha `sub_div_009` — Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del g
-<!-- hash:6dc7abdfd972 · fuente: - · ingesta: - -->
-
-§ 86  Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado
-
-– 3444 –
-
-Sección 3.ª De la creación y desglose de aplicaciones presupuestarias
-
-Regla 9.  Creación de aplicaciones presupuestarias.
-
-Cuando, existiendo dotación presupuestaria para una o varias aplicaciones
-
-presupuestarias, se pretenda imputar gastos a otras aplicaciones dentro del mismo nivel de
-
-vinculación que no figuren en la contabilidad del seguimiento del Presupuesto de Gastos por
-
-no contar con dotación presupuestaria, el Servicio gestor solicitará a la oficina de
-
-contabilidad la creación de la correspondiente aplicación presupuestaria, sin necesidad de
-
-efectuar una operación de transferencia de crédito.
-
-La anterior solicitud, de la que deberá dar cuenta a la oficina presupuestaria, podrá
-
-sustituirse por una diligencia en el primer documento contable que se expida con cargo a la
-
-nueva aplicación en la que se indicará: "Primera operación imputada a la aplicación...., al
-
-amparo de la regla 9 de la Instrucción de operatoria contable a seguir en la ejecución del
-
-gasto del Estado-Orden ministerial de... (fecha de su aprobación)".
-
-Regla 10.  Desglose de aplicaciones presupuestarias y reasignación de créditos.
-
-1. La operación de desglose de aplicaciones presupuestarias, que puede afectar a
-
-cualesquiera de las clasificaciones orgánica, funcional o económica, permite a los servicios
-
-gestores ejecutar sus créditos presupuestarios a un mayor nivel de desagregación que el
-
-que figuraba en el presupuesto aprobado, sin perjuicio del nivel de vinculación jurídica de
-
-dichos créditos.
-
-2. Para efectuar esta operación, los Servicios gestores expedirán el oportuno documento
-
-de «Desglose», que remitirán a la oficina de contabilidad. Asimismo, deberán comunicar la
-
-operación a la oficina presupuestaria del Departamento.
-
-3. La operación de "Reasignación de créditos" permite a los servicios gestores realizar
-
-modificaciones en los créditos desglosados.
-
-Dichas modificaciones pueden consistir en reponer todo o parte del crédito a la
-
-aplicación origen del desglose o en reasignar crédito entre aplicaciones desglosadas, dentro
-
-del mismo nivel de desglose.
-
-Para efectuar esta operación, los servicios gestores expedirán el oportuno documento de
-
-"Reasignación", que remitirán a la oficina de contabilidad. Asimismo, deberán comunicar la
-
-operación a la oficina presupuestaria del Departamento.
-
-Sección 4.ª De la delegación y de la desconcentración de competencias en los
-
-Servicios Territoriales
-
-Regla 11.  Delegación de competencias en los Servicios Territoriales.
-
-1. En caso de delegación de competencias de gestión de gastos en favor de los servicios
-
-periféricos del Ministerio, los centros gestores del gasto podrán distribuir entre dichos
-
-servicios los correspondientes créditos presupuestarios, pudiendo seguir el procedimiento
-
-indicado en los siguientes apartados de esta regla.
-
-2. Cuando el centro gestor quiera utilizar el sistema de información contable para realizar
-
-el seguimiento contable de los créditos distribuidos, deberá expedir el documento
-
-"Desglose", que será remitido a la oficina de contabilidad del Departamento ministerial.
-
-3. En el caso de que el centro gestor no distribuya los créditos o cuando no utilice el
-
-sistema de información contable para realizar el seguimiento contable de los créditos
-
-distribuidos, deberá comunicar la delegación de competencias a las oficinas de contabilidad
-
-de las delegaciones de Economía y Hacienda afectadas, a los efectos de que por aquéllas
-
-se puedan registrar las operaciones que se deriven de dicha delegación. Dicha
-
-comunicación se realizará a través de la oficina de contabilidad del Departamento ministerial.
-
-4. En relación con los créditos cuyas competencias de gasto hubieran sido objeto de
-
-delegación, la respectiva oficina de contabilidad de la Delegación de Economía y Hacienda
-
-podrá registrar "Retenciones de crédito para gastar" a las que se refiere la regla 14, así
-
-como cualquiera de las operaciones de ejecución de gastos a que se refiere el capítulo II de
-
-esta Instrucción.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 86  Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado
-
-– 3445 –
-
-5. La oficina contable del Departamento ministerial seguirá teniendo acceso a cualquier
-
-consulta relativa a los créditos que hubieran sido objeto de distribución, así como al registro
-
-de las modificaciones presupuestarias, desgloses, retenciones para transferencia, o
-
-acuerdos de no disponibilidad que afecten a dichos créditos.
-
-Regla 12.  Desconcentración de competencias en los Servicios Territoriales.
-
-En caso de desconcentración de competencias de gestión de gastos en favor de los
-
-servicios periféricos del Ministerio, los centros gestores del gasto podrán realizar el
-
-seguimiento contable de los correspondientes créditos presupuestarios mediante el
-
-procedimiento regulado en la regla anterior.
-
-Sección 5.ª Del cambio de situación de los créditos
-
-Regla 13.  Delimitación.
-
-Los créditos consignados en el Presupuesto de Gastos tendrán la consideración de
-
-disponibles para el servicio gestor al que se le asignen, en tanto no se realice alguna de las
-
-operaciones indicadas en las reglas siguientes de esta Sección o se produzca la autorización
-
-de gastos, a que se refiere la regla 21.
-
-Regla 14.  Retención de créditos para gastar.
-
-1. Al inicio de la tramitación de un expediente de gasto, el Servicio Gestor competente
-
-solicitará que se certifique la existencia de crédito disponible para su realización. En aquellos
-
-casos contemplados en el Capítulo III de esta Instrucción, en que tal solicitud no sea
-
-obligatoria, el Servicio Gestor valorará la conveniencia de formular tal solicitud.
-
-Para la solicitud del certificado a que se refiere el párrafo anterior, el Servicio Gestor
-
-expedirá un documento RC, de retención de créditos para gastar, que remitirá a la oficina de
-
-contabilidad.
-
-Una vez efectuado su registro, y por el importe solicitado mediante el documento RC, el
-
-crédito quedará retenido para su posterior utilización en el gasto de que se trate,
-
-obteniéndose del sistema un certificado de existencia de crédito que será remitido al Servicio
-
-Gestor para su incorporación al respectivo expediente.
-
-2. La Intervención General de la Administración del Estado podrá autorizar, mediante
-
-Resolución, al Servicio Gestor acceder al Sistema de Información Contable a efectos de
-
-capturar los documentos RC. En este caso, dichos documentos contables no tendrán que
-
-ser remitidos a la oficina de contabilidad, procediéndose a su registro por el propio Servicio
-
-Gestor. Seguidamente, el Servicio Gestor incorporará al expediente de gasto el certificado
-
-que acredite la existencia de crédito que obtendrá del Sistema de Información Contable.
-
-Cuando los documentos RC indicados en el párrafo anterior se refieran a operaciones
-
-vinculadas a proyectos de gasto, previamente al registro de dichos documentos RC, el
-
-Servicio Gestor registrará en el Sistema de Información Contable las altas de los
-
-## Ficha `sub_div_010` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:79ddd1820447 · fuente: - · ingesta: - -->
-
-Artículo 59.  Complementos para pensiones inferiores a la mínima.
-1. Los beneficiarios de pensiones contributivas del sistema de la Seguridad Social que 
-no perciban rendimientos del trabajo, del capital, de actividades económicas, de régimen de 
-atribución de rentas y ganancias patrimoniales, de acuerdo con el concepto establecido para 
-dichas rentas en el Impuesto sobre la Renta de las Personas Físicas, o que, percibiéndolos, 
-no excedan de la cuantía que anualmente establezca la correspondiente Ley de 
-Presupuestos Generales del Estado, tendrán derecho a percibir los complementos 
-necesarios para alcanzar la cuantía mínima de las pensiones, siempre que residan en 
-territorio español en los términos que legal o reglamentariamente se determinen.
-Los complementos por mínimos serán incompatibles con la percepción por el pensionista 
-de los rendimientos indicados en el párrafo anterior cuando la suma de todas las 
-percepciones mencionadas, excluida la pensión que se vaya a complementar, exceda el 
-límite fijado en la correspondiente Ley de Presupuestos Generales del Estado para cada 
-ejercicio.
-A efectos del reconocimiento de los complementos por mínimos de las pensiones 
-contributivas de la Seguridad Social, de los rendimientos íntegros procedentes del trabajo, 
-de capital y de actividades económicas percibidos por el pensionista y computados en los 
-términos establecidos en la legislación fiscal, se excluirán los gastos deducibles de acuerdo 
-con dicha legislación.
-2. A las pensiones prorrateadas reconocidas en virtud de normas internacionales, una 
-vez revalorizadas conforme a lo dispuesto en el artículo 58.5, se les añadirá, cuando 
-proceda, el complemento por mínimos que corresponda. Dicho complemento consistirá en la 
-diferencia entre la cuantía resultante de aplicar el tanto por ciento a cargo de la Seguridad 
-Social española a la cuantía mínima establecida en cada ejercicio para la pensión de que se 
-trate y la suma de la pensión prorrateada española más el importe de las pensiones públicas 
-extranjeras que tenga reconocidas el beneficiario en el caso de que sean concurrentes.
-3. Si después de haber aplicado lo dispuesto en el apartado anterior la suma de los 
-importes de las pensiones reconocidas al amparo de una norma internacional y, en su caso, 
-del importe del complemento, calculado según lo previsto en el apartado anterior, fuese 
-inferior al importe mínimo de la pensión de que se trate vigente en cada momento en 
-España, se garantizará al beneficiario, en tanto resida en territorio español y reúna los 
-requisitos exigidos al efecto, la diferencia entre la suma de las pensiones reconocidas, 
-españolas y extranjeras, y el referido importe mínimo. A estos efectos, las cuantías fijas del 
-extinguido Seguro Obligatorio de Vejez e Invalidez tendrán la consideración de importes 
-mínimos.
-4. El importe de los complementos en ningún caso podrá superar la cuantía establecida 
-en cada ejercicio para las pensiones no contributivas de jubilación e invalidez. Cuando exista 
-cónyuge a cargo del pensionista, el importe de tales complementos no podrá rebasar la 
-cuantía que correspondería a la pensión no contributiva por aplicación de lo establecido en el 
-artículo 364.1.a) para las unidades económicas en las que concurran dos beneficiarios con 
-derecho a pensión.
-Cuando la pensión de orfandad se incremente en la cuantía de la pensión de viudedad, 
-el límite del importe de los complementos por mínimos a que se refiere el párrafo anterior 
-solo quedará referido al de la pensión de viudedad que genera el incremento de la pensión 
-de orfandad.
-Los pensionistas de gran incapacidad que tengan reconocido el complemento destinado 
-a remunerar a la persona que les atiende no resultarán afectados por los límites establecidos 
-en este apartado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3512 –
-
-## Ficha `sub_div_011` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:8b2422c5927b · fuente: - · ingesta: - -->
-
-Artículo 56.  Consideración como pensiones públicas.
-Las pensiones abonadas por el Régimen General y los regímenes especiales, así como 
-las no contributivas de la Seguridad Social, tendrán, a efectos de lo previsto en la presente 
-sección, la consideración de pensiones públicas, a tenor de lo establecido en el artículo 42 
-de la Ley 37/1988, de 28 de diciembre, de Presupuestos Generales del Estado para 1989.
-Subsección 2.ª Pensiones contributivas
-
-Artículo 57.  Limitación de la cuantía inicial de las pensiones.
-El importe inicial de las pensiones contributivas de la Seguridad Social no podrá superar 
-la cuantía íntegra mensual que establezca anualmente la correspondiente Ley de 
-Presupuestos Generales del Estado.
-Cuando el importe inicial de la pensión quede limitado en el ejercicio en el que se cause 
-en la cuantía máxima de las pensiones contributivas establecida en el párrafo anterior, dicho 
-importe se revalorizará el año siguiente mediante la aplicación del porcentaje previsto en el 
-artículo 58.2 y las sucesivas revalorizaciones anuales se efectuarán sobre el importe 
-resultante de la revalorización del año anterior.
-En el caso de pensiones concurrentes, la suma de todas ellas no podrá superar el 
-importe de la cuantía máxima vigente en la fecha del hecho causante de la nueva pensión, 
-sin perjuicio de las revalorizaciones ulteriores conforme al artículo 58.2.
-Si se extinguiera una de las pensiones concurrentes, la suma de las restantes no podrá 
-superar la cuantía máxima vigente en el ejercicio en el que se reconoció la última pensión en 
-vigor, sin perjuicio de las revalorizaciones ulteriores.
-
-Artículo 58.  Revalorización y garantía de mantenimiento del poder adquisitivo de las 
-pensiones.
-1. Las pensiones contributivas de la Seguridad Social mantendrán su poder adquisitivo 
-en los términos previstos en esta ley.
-2. A estos efectos, todas las pensiones de Seguridad Social, en su modalidad 
-contributiva, incluido el complemento de brecha de género, se revalorizarán al comienzo de 
-cada año en el porcentaje equivalente al valor medio de las tasas de variación interanual 
-expresadas en tanto por ciento del Índice de Precios al Consumo de los doce meses previos 
-a diciembre del año anterior.
-En ese mismo porcentaje se actualizarán anualmente en la correspondiente Ley de 
-Presupuestos Generales del Estado la cuantía máxima de las pensiones a que se refiere el 
-artículo 57 y la cuantía mínima de las pensiones prevista en el artículo 59.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3511 –
-3. Si el valor medio al que se refiere el apartado anterior fuera negativo, el importe de las 
-pensiones no variará al comienzo del año.
-4. (Derogado)
-5. La revalorización de pensiones reconocidas en virtud de normas internacionales de las 
-que esté a cargo de la Seguridad Social española un tanto por ciento de su cuantía teórica 
-se llevará a cabo aplicando dicho tanto por ciento al incremento que hubiera correspondido 
-de hallarse a cargo de la Seguridad Social española el cien por cien de la citada pensión.
-
-## Ficha `sub_div_012` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:fc503a7bdbb5 · fuente: - · ingesta: - -->
-
-regule, en el ámbito del campo de aplicación del sistema de la Seguridad Social y de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3680 –
-
-regímenes que conforman el mismo, el alcance del encuadramiento de la pareja de hecho
-
-del empresario o del titular del negocio industrial o mercantil o de la explotación agraria o
-
-marítimo-pesquera.
-
-Disposición adicional decimoséptima.  Adecuación del Régimen Especial de la Seguridad
-
-Social de los Trabajadores por Cuenta Propia o Autónomos.
-
-De acuerdo con lo previsto en la disposición adicional novena de la Ley 27/2011, de 1 de
-
-agosto, sobre actualización, adecuación y modernización del sistema de Seguridad Social, al
-
-objeto de hacer converger la intensidad de la acción protectora de los trabajadores por
-
-cuenta propia con la de los trabajadores por cuenta ajena, las bases medias de cotización
-
-del Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o
-
-Autónomos experimentarán un crecimiento al menos similar al de las medias del Régimen
-
-General.
-
-Las previsiones en materia de cotización del citado régimen especial recogidas en las
-
-Leyes de Presupuestos Generales del Estado se debatirán, con carácter previo, en el marco
-
-del diálogo social.
-
-Se tendrá en cuenta la posibilidad, prevista en los artículos 25.3 y 27.2.c) de la Ley del
-
-Estatuto del trabajo autónomo, de establecer exenciones, reducciones o bonificaciones en
-
-las cotizaciones de la Seguridad Social para determinados colectivos de trabajadores
-
-autónomos que, por su naturaleza, tienen especiales dificultades para aumentar su
-
-capacidad económica y de generación de rentas, o para aquellos sectores profesionales que
-
-de forma temporal puedan sufrir recortes importantes en sus ingresos habituales.
-
-Disposición adicional decimoctava.  Encuadramiento de los profesionales colegiados.
-
-1. Quienes ejerzan una actividad por cuenta propia, en las condiciones establecidas en
-
-esta ley y en el Decreto 2530/1970, de 20 de agosto, por el que se regula el régimen
-
-especial de la Seguridad Social de los trabajadores por cuenta propia o autónomos, que
-
-requiera la incorporación a un colegio profesional cuyo colectivo no hubiera sido integrado en
-
-el Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o
-
-Autónomos, se entenderán incluidos en el campo de aplicación del mismo, debiendo
-
-solicitar, en su caso, la afiliación y, en todo caso, el alta en dicho régimen en los términos
-
-reglamentariamente establecidos.
-
-Si el inicio de la actividad por el profesional colegiado se hubiera producido entre el 10
-
-de noviembre de 1995 y el 31 de diciembre de 1998, el alta en el citado régimen especial, de
-
-no haber sido exigible con anterioridad a esta última fecha, deberá solicitarse durante el
-
-primer trimestre de 1999 y surtirá efectos desde el día primero del mes en que se hubiere
-
-formulado la correspondiente solicitud. De no formularse esta en el mencionado plazo, los
-
-efectos de las altas retrasadas serán los reglamentariamente establecidos, fijándose como
-
-fecha de inicio de la actividad el 1 de enero de 1999.
-
-No obstante lo establecido en los párrafos anteriores, quedan exentos de la obligación
-
-de alta en dicho régimen especial los colegiados que opten o hubieren optado por
-
-incorporarse a la mutualidad de previsión social que pudiera tener establecida el
-
-correspondiente colegio profesional, siempre que la citada mutualidad sea alguna de las
-
-constituidas con anterioridad al 10 de noviembre de 1995 al amparo del apartado 2 del
-
-artículo 1 del Reglamento de Entidades de Previsión Social, aprobado por el Real Decreto
-
-2615/1985, de 4 de diciembre. Si el interesado, teniendo derecho, no optara por incorporarse
-
-a la mutualidad correspondiente, no podrá ejercitar dicha opción con posterioridad.
-
-2. Quedarán exentos de la obligación de alta prevista en el primer párrafo del apartado
-
-anterior los profesionales colegiados que hubieran iniciado su actividad con anterioridad al
-
-10 de noviembre de 1995, cuyos colegios profesionales no tuvieran establecida en tal fecha
-
-una mutualidad de las amparadas en el apartado 2 del artículo 1 del citado Reglamento de
-
-Entidades de Previsión Social, y que no hubieran sido incluidos antes de la citada fecha en
-
-este régimen especial. No obstante, los interesados podrán voluntariamente optar, por una
-
-sola vez y durante 1999, por solicitar el alta en el mencionado régimen especial, la cual
-
-tendrá efectos desde el día primero del mes en que se formule la solicitud.
-
-Los profesionales colegiados que hubieran iniciado su actividad con anterioridad al 10 de
-
-noviembre de 1995 y estuvieran integrados en tal fecha en una mutualidad de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3681 –
-
-mencionadas en el apartado anterior, deberán solicitar el alta en dicho régimen especial en
-
-caso de que decidan no permanecer incorporados en la misma en el momento en que se
-
-lleve a término la adaptación prevenida en el apartado 3 de la disposición transitoria quinta
-
-de la Ley 30/1995, de 8 de noviembre, de Ordenación y Supervisión de los Seguros
-
-Privados. Si la citada adaptación hubiese tenido lugar antes del 1 de enero de 1999,
-
-mantendrá su validez la opción ejercitada por el interesado al amparo de lo establecido en la
-
-mencionada disposición transitoria.
-
-3. En cualquiera de los supuestos contemplados en los apartados anteriores, la inclusión
-
-en el citado régimen especial se llevará a cabo sin necesidad de mediar solicitud previa de
-
-los órganos superiores de representación de los respectivos colegios profesionales.
-
-4. Las mutualidades de previsión social autorizadas para actuar como alternativas al
-
-Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o
-
-Autónomos, desde el 1 de marzo de 2021, deberán poner a disposición de la Tesorería
-
-General de la Seguridad Social antes de finalizar el mes natural siguiente a la situación de
-
-alta o de baja, de forma telemática, una relación de los profesionales colegiados integrados
-
-en las mismas como alternativas al citado régimen especial en la que se indique
-
-expresamente la fecha en que quedó incluido cada uno de ellos, cuál es su actividad
-
-profesional y, en su caso, la fecha de baja en la mutualidad por cese de actividad.
-
-Disposición adicional decimonovena.  Ámbito de protección de las mutualidades de
-
-previsión social alternativas al Régimen Especial de la Seguridad Social de los Trabajadores
-
-por Cuenta Propia o Autónomos.
-
-1. Las mutualidades de previsión social que, en virtud de lo establecido en la disposición
-
-adicional decimoctava son alternativas al alta en el Régimen Especial de la Seguridad Social
-
-## Ficha `sub_div_013` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:267f79b1c35e · fuente: - · ingesta: - -->
-
-1. En aras de hacer efectiva la separación de fuentes de financiación en cumplimiento de
-
-la recomendación primera del Pacto de Toledo, y de acuerdo con lo dispuesto en el artículo
-
-109.1.a) de esta ley, la Ley de Presupuestos Generales del Estado contemplará anualmente
-
-una transferencia del Estado al Presupuesto de la Seguridad Social para la financiación de
-
-los beneficios y exenciones en cotización a la Seguridad Social de determinados regímenes
-
-y colectivos, el coste del reconocimiento de la prestación anticipada de jubilación por
-
-aplicación de coeficientes reductores cuando no se haya previsto cotización adicional, el
-
-coste de la integración de los periodos no cotizados en la determinación de la base
-
-reguladora y de la cuantía de las prestaciones del sistema, las reducciones legalmente
-
-establecidas en la cotización a la Seguridad Social, el coste de la pensión de jubilación
-
-anticipada involuntaria en edades inferiores a la edad ordinaria de jubilación, así como el
-
-incremento de la cuantía de las prestaciones contributivas sujetas a límites de ingresos.
-
-Asimismo, y de conformidad con lo dispuesto en el inciso final del artículo 109.2, en la
-
-Ley de Presupuestos Generales del Estado se fijará, todos los años, el importe de las
-
-prestaciones que serán financiadas con una transferencia del Estado a la Seguridad Social,
-
-entre las que se incluirá la prestación contributiva de nacimiento y cuidado de menor, el
-
-complemento de pensiones contributivas para la reducción de la brecha de género, las
-
-pensiones y subsidios en favor de familiares, así como la prestación de orfandad cuando la
-
-causante hubiera fallecido como consecuencia de violencia contra la mujer.
-
-2. Cualquiera otra transferencia del Estado al Presupuesto de la Seguridad Social
-
-destinada a la financiación de las prestaciones contributivas y no contributivas del Sistema
-
-de Seguridad Social deberá contar con informe previo del Ministerio de Hacienda y Función
-
-Pública para poder ser incorporado a la Ley de Presupuestos Generales del Estado.
-
-Disposición adicional trigésima tercera.  Modificación de la competencia territorial de
-
-órganos provinciales de las entidades gestoras y servicios comunes de la Seguridad Social.
-
-1. La competencia de las Direcciones Provinciales de las entidades gestoras y servicios
-
-comunes de la Seguridad Social y de las unidades dependientes de las mismas se podrá
-
-extender a procedimientos y actuaciones correspondientes a ámbitos territoriales diferentes
-
-al de su demarcación provincial, en las condiciones y términos establecidos mediante
-
-Resolución del máximo órgano de dirección de la entidad o servicio común, que habrá de ser
-
-objeto de publicación en el Boletín Oficial del Estado.
-
-2. En los supuestos de extensión de la competencia territorial acordada de conformidad
-
-con lo establecido en el apartado anterior, a efectos de impugnaciones y recursos, se
-
-entenderá que el acto administrativo se ha adoptado por el órgano o unidad territorial al que
-
-le hubiere correspondido dictarlo de no haberse producido la extensión competencial
-
-referida.
-
-Disposición adicional trigésima cuarta.  Habilitación a los autorizados del Sistema RED.
-
-Conforme a lo previsto en el artículo 131 de esta ley, los autorizados para actuar a través
-
-del Sistema de remisión electrónica de datos en el ámbito de la Seguridad Social (Sistema
-
-RED) estarán habilitados para efectuar por medios electrónicos las solicitudes y demás NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3687 –
-
-trámites relativos a la afiliación de los trabajadores, a los aplazamientos en el pago de
-
-deudas, a las moratorias en el pago de cotizaciones y a las devoluciones de ingresos
-
-indebidos con la Seguridad Social correspondientes a los sujetos responsables del
-
-cumplimiento de la obligación de cotizar en cuyo nombre actúen.
-
-Los autorizados a los que se refiere esta disposición también podrán facilitar a la
-
-Administración de la Seguridad Social, a través del Sistema RED y previo consentimiento de
-
-los interesados, el teléfono móvil de los trabajadores o asimilados a ellos que causen alta en
-
-cualquiera de los regímenes del sistema de la Seguridad Social. En tal consentimiento
-
-deberá incluirse de manera expresa la autorización para el uso del teléfono móvil como
-
-medio de identificación fehaciente de aquellos, así como la aceptación por su parte del envío
-
-de comunicaciones y avisos por la Administración de la Seguridad Social.
-
-Disposición adicional trigésima quinta.  Convenios del Instituto Nacional de la Seguridad
-
-Social o del Instituto Social de la Marina con las Comunidades Autónomas y con el Instituto
-
-Nacional de Gestión Sanitaria.
-
-El Instituto Nacional de la Seguridad Social o del Instituto Social de la Marina incluirán en
-
-los correspondientes convenios que suscriba con las Comunidades Autónomas y, en su
-
-caso, con el Instituto Nacional de Gestión Sanitaria, objetivos específicos relacionados con el
-
-acceso electrónico a la historia clínica de los trabajadores previsto en el artículo 71.3 de la
-
-presente ley, así como con el intercambio de información y el seguimiento de dichos
-
-accesos.
-
-Disposición adicional trigésima sexta.  Financiación del complemento de pensiones
-
-contributivas para la reducción de la brecha de género.
-
-La financiación del complemento de pensiones contributivas para la reducción de la
-
-brecha de género del artículo 60, se realizará mediante una transferencia del Estado al
-
-presupuesto de la Seguridad Social.
-
-Disposición adicional trigésima séptima.  Alcance temporal de las acciones positivas para
-
-la reducción de la brecha de género en las pensiones contributivas.
-
-1. A los efectos de esta ley, se entiende por brecha de género de las pensiones de
-
-jubilación el porcentaje que representa la diferencia entre el importe medio de las pensiones
-
-de jubilación contributiva causadas en un año por las mujeres respecto del importe de las
-
-pensiones causadas por los hombres.
-
-El derecho al reconocimiento del complemento de pensiones contributivas, para la
-
-reducción de la brecha de género, previsto en el artículo 60 se mantendrá en tanto la brecha
-
-de género de las pensiones de jubilación, causadas en el año anterior, sea superior al 5 por
-
-ciento.
-
-2. Además del complemento por brecha de género del artículo 60, en el marco del
-
-diálogo social, se podrán fijar con carácter temporal otras medidas de acción positiva para el
-
-cálculo de las prestaciones en favor de las mujeres.
-
-3. Con el objetivo de garantizar la adecuación de la medida de corrección introducida
-
-para la reducción de la brecha de género en pensiones el Gobierno de España, en el marco
-
-del diálogo social, deberá realizar una evaluación periódica, cada cinco años, de sus efectos.
-
-4. Una vez que la brecha de género de las pensiones de jubilación de un año sea igual o
-
-inferior al 5 por ciento, el Gobierno remitirá a las Cortes Generales un proyecto de ley para
-
-derogar el artículo 60 y las demás medidas que hayan podido ser adoptadas en dicha
-
-materia, previa consulta con los interlocutores sociales.
-
-Disposición adicional trigésima octava.  Gastos de manutención y gastos y pluses de
-
-## Ficha `sub_div_014` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:d06cf752639c · fuente: - · ingesta: - -->
-
-Disposición transitoria trigésima séptima.  Inspección médica del Instituto Nacional de la 
-Seguridad Social.
-Las referencias efectuadas en esta ley a la inspección médica del Instituto Nacional de la 
-Seguridad Social se entenderán realizadas al órgano que realice las mismas funciones en la 
-comunidad autónoma donde el Instituto Nacional de la Seguridad Social aun no disponga de 
-inspección médica, hasta tanto no se constituya y entre en funcionamiento la misma.
-Disposición transitoria trigésima octava.  Norma transitoria para la aplicación del tope 
-máximo de la base de cotización.
-1. Desde el año 2024 hasta el año 2050, las sucesivas leyes de Presupuestos Generales 
-del Estado aprobadas para ese período fijarán el tope máximo de las bases de cotización de 
-los distintos regímenes de Seguridad de Social conforme a lo establecido en el artículo 19.3, 
-si bien al porcentaje al que se refiere dicho artículo se le sumará una cuantía fija anual de 
-1,2 puntos porcentuales.
-2. Cada cinco años, el Gobierno evaluará, en el marco del diálogo social, el impacto de 
-esta subida de la base máxima y remitirá un informe a la Comisión no Permanente de 
-Seguimiento y Evaluación de los Acuerdos del Pacto de Toledo.
-
-Disposición transitoria trigésima novena.  Norma transitoria para la determinación del 
-límite máximo para la pensión inicial desde 1 de enero de 2025.
-1. A fin de determinar la cuantía máxima inicial prevista en el artículo 57 a las pensiones 
-que se causen desde el año 2025, las sucesivas leyes de presupuestos generales del 
-Estado, comenzando con la correspondiente al año 2025 y finalizando con la del año 2050, 
-aplicarán a la cuantía máxima establecida en el año anterior el porcentaje previsto en el 
-artículo 58.2 más un incremento adicional de 0,115 puntos porcentuales acumulativos cada 
-año hasta 2050.
-2. Las pensiones iniciales causadas desde 2025, cuyo importe se haya determinado 
-conforme a lo dispuesto en al apartado 1, se revalorizarán en años sucesivos de acuerdo 
-con lo establecido en el artículo 58.2.
-3. Las pensiones causadas antes de 2025 cuya cuantía a 31 de diciembre de 2024 
-estuviese limitada por aplicación del límite máximo establecido en la Ley de Presupuestos 
-Generales del Estado para ese año, se actualizarán en lo sucesivo aplicando al importe que 
-tuvieran establecido en 2024 lo dispuesto en el artículo 58.2, efectuándose las sucesivas 
-revalorizaciones anuales sobre el importe revalorizado el año anterior.
-4. Desde 2051, el incremento anual adicional aplicable para determinar la cuantía 
-máxima inicial de las pensiones causadas desde ese año hasta 2065 será el recogido en la 
-siguiente tabla:
-2051 3,2NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3737 –
-2052 3,6
-2053 4,1
-2054 4,8
-2055 5,5
-2056 6,4
-2057 7,4
-2058 8,5
-2059 9,8
-2060 11,2
-2061 12,7
-2062 14,3
-2063 16,1
-2064 18,0
-2065 20,0
-En 2065, se valorará en el marco del diálogo social la conveniencia de mantener el 
-proceso de convergencia hasta alcanzar un incremento total de 30 puntos porcentuales.
+## Ficha `sub_n_001` — Constitución Española.
+<!-- hash:ac636e313ed6 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T19:37:37.517777 -->
+
+Artículo 134
+
+1. Corresponde al Gobierno la elaboración de los Presupuestos Generales del Estado y a las Cortes Generales, su examen, enmienda y aprobación.
+
+2. Los Presupuestos Generales del Estado tendrán carácter anual, incluirán la totalidad de los gastos e ingresos del sector público estatal y en ellos se consignará el importe de los beneficios fiscales que afecten a los tributos del Estado.
+
+3. El Gobierno deberá presentar ante el Congreso de los Diputados los Presupuestos Generales del Estado al menos tres meses antes de la expiración de los del año anterior.
+
+4. Si la Ley de Presupuestos no se aprobara antes del primer día del ejercicio económico correspondiente, se considerarán automáticamente prorrogados los Presupuestos del ejercicio anterior hasta la aprobación de los nuevos.
+
+5. Aprobados los Presupuestos Generales del Estado, el Gobierno podrá presentar proyectos de ley que impliquen aumento del gasto público o disminución de los ingresos correspondientes al mismo ejercicio presupuestario.
+
+6. Toda proposición o enmienda que suponga aumento de los créditos o disminución de los ingresos presupuestarios requerirá la conformidad del Gobierno para su tramitación.
+
+7. La Ley de Presupuestos no puede crear tributos. Podrá modificarlos cuando una ley tributaria sustantiva así lo prevea.
+
+## Ficha `sub_n_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+<!-- hash:bce838e74229 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:37.517777 -->
+
+Artículo 26. Principios y reglas de programación presupuestaria.
+1. La programación presupuestaria se regirá por los principios de estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia, eficiencia en la asignación y utilización de los recursos públicos, responsabilidad y lealtad institucional, conforme a lo dispuesto en la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
+2. Las disposiciones legales y reglamentarias, en fase de elaboración y aprobación, los actos administrativos, los contratos y los convenios de colaboración y cualquier otra actuación de los sujetos que componen el sector público estatal que afecte a los gastos públicos, deben valorar sus repercusiones y efectos, y supeditarse de forma estricta a las disponibilidades presupuestarias y a los límites de los escenarios presupuestarios plurianuales.
+Se modifica el apartado 1 por la disposición final 5.1 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
+
+Artículo 27. Principios y reglas de gestión presupuestaria.
+1. La gestión del sector público estatal está sometida al régimen de presupuesto anual aprobado por las Cortes Generales y enmarcado en los límites de un escenario plurianual.
+2. Los créditos presupuestarios de la Administración General del Estado, sus organismos autónomos y de las entidades integrantes del sector público estatal con presupuesto limitativo se destinarán exclusivamente a la finalidad específica para la que hayan sido autorizados por la Ley de Presupuestos Generales del Estado o por las modificaciones realizadas conforme a esta ley.
+El carácter limitativo y vinculante de dichos créditos será el correspondiente al nivel de especificación con que aparezcan en aquéllos.
+3. Los recursos del Estado, los de cada uno de sus organismos autónomos y los de las entidades integrantes del sector público estatal con presupuesto limitativo se destinarán a satisfacer el conjunto de sus respectivas obligaciones, salvo que por ley se establezca su afectación a fines determinados.
+4. Los derechos liquidados y las obligaciones reconocidas se aplicarán a los presupuestos por su importe íntegro, sin que puedan atenderse obligaciones mediante minoración de los derechos a liquidar o ya ingresados, salvo que la ley lo autorice de modo expreso.
+Se exceptúan de la anterior disposición las devoluciones de ingresos que se declaren indebidos por el tribunal o autoridad competentes y las previstas en la normativa reguladora de dichos ingresos, el reembolso del coste de las garantías aportadas por los administrados para obtener la suspensión cautelar del pago de los ingresos presupuestarios, en cuanto adquiera firmeza la declaración de su improcedencia, y las participaciones en la recaudación de los tributos cuando así esté previsto legalmente.
+Los importes por impagados, retrocesiones o reintegros de pagos indebidos de prestaciones económicas del Sistema de la Seguridad Social y los correspondientes a los reintegros de transferencias corrientes efectuadas entre entidades del Sistema de la Seguridad Social se imputarán al presupuesto de gastos corrientes en el ejercicio en que se reintegren, como minoración de las obligaciones satisfechas en cualquier caso.
+A los efectos de este apartado se entenderá por importe íntegro el resultante después de aplicar las exenciones y bonificaciones que sean procedentes.
+Téngase en cuenta que la modificación de este apartado 4, establecida por la disposición final 6 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. entra en vigor el 1 de enero de 2016. Redacción anterior: "4. Los derechos liquidados y las obligaciones reconocidas se aplicarán a los presupuestos por su importe íntegro, sin que puedan atenderse obligaciones mediante minoración de los derechos a liquidar o ya ingresados, salvo que la ley lo autorice de modo expreso. Se exceptúan de la anterior disposición las devoluciones de ingresos que se declaren indebidos por el tribunal o autoridad competentes y las previstas en la normativa reguladora de dichos ingresos, el reembolso del coste de las garantías aportadas por los administrados para obtener la suspensión cautelar del pago de los ingresos presupuestarios, en cuanto adquiera firmeza la declaración de su improcedencia, y las participaciones en la recaudación de los tributos cuando así esté previsto legalmente. A los efectos de este apartado se entenderá por importe íntegro el resultante después de aplicar las exenciones y bonificaciones que sean procedentes."
+5. El presupuesto y sus modificaciones contendrán información suficiente y adecuada para permitir la verificación del cumplimiento de los principios y reglas que los rigen y de los objetivos que se proponga alcanzar.
+Se modifica el apartado 4, con efectos de 1 de enero de 2016, por la disposición final 6 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644.
+
+## Ficha `sub_n_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+<!-- hash:006033ddb96d · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:37.517777 -->
+
+Artículo 28. Escenarios presupuestarios plurianuales y objetivo de estabilidad.
+1. Los escenarios presupuestarios plurianuales en los que se enmarcarán anualmente los Presupuestos Generales del Estado, constituyen la programación de la actividad del sector público estatal con presupuesto limitativo en la que se definirán los equilibrios presupuestarios básicos, la previsible evolución de los ingresos y los recursos a asignar a las políticas de gasto, en función de sus correspondientes objetivos estratégicos y los compromisos de gasto ya asumidos. Los escenarios presupuestarios plurianuales determinarán los límites, referidos a los tres ejercicios siguientes, que la acción de gobierno debe respetar en los casos en que sus decisiones tengan incidencia presupuestaria.
+2. Los escenarios presupuestarios plurianuales se ajustarán al objetivo de estabilidad presupuestaria correspondiente al Estado y a la Seguridad Social de conformidad con lo establecido en el artículo 15 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
+3. Los escenarios presupuestarios plurianuales serán confeccionados por el Ministerio de Hacienda, que dará cuenta de los mismos al Consejo de Ministros con anterioridad a la aprobación del proyecto de Ley de Presupuestos Generales del Estado de cada año y, en su caso, contendrán la actualización de las previsiones contenidas en los escenarios presupuestarios aprobados en el ejercicio anterior.
+4. Los escenarios presupuestarios plurianuales estarán integrados por un escenario de ingresos y un escenario de gastos.
+El escenario de ingresos tendrá en cuenta los efectos tendenciales de la economía, los coyunturales que puedan estimarse y los derivados de cambios previstos en la normativa que los regula.
+El escenario de gastos asignará los recursos disponibles de conformidad con las prioridades establecidas para la realización de las distintas políticas de gasto, teniendo en cuenta en todo caso las obligaciones derivadas de la actividad del sector público que tengan su vencimiento en el período a considerar y los compromisos de gasto existentes en el momento de su elaboración que puedan generar obligaciones con vencimiento en el período que comprenda.
+Se modifica el apartado 2 por la disposición final 5.2 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
+
+Artículo 29. Programas plurianuales ministeriales.
+1. Los escenarios presupuestarios plurianuales contendrán la distribución orgánica de los recursos disponibles y se desarrollarán en programas plurianuales, referidos a los tres ejercicios siguientes, y ajustados a sus previsiones y límites, en los que por centros gestores se establecerán los objetivos a conseguir y las acciones necesarias para alcanzarlos así como las dotaciones de los programas presupuestarios.
+2. Los programas plurianuales se remitirán anualmente al Ministerio de Hacienda para la elaboración de los escenarios presupuestarios plurianuales.
+3. El programa plurianual de cada ministerio contendrá los programas de todos los centros gestores que de él dependan y se aprobará por el Ministro. El Programa plurianual de la Seguridad Social se elaborará separadamente por el Ministro de Trabajo y Asuntos Sociales.
+4. Los programas de actuación plurianual de las entidades públicas empresariales, sociedades mercantiles estatales y demás entidades integrantes del sector público estatal sin presupuesto limitativo, establecidos en el artículo 65 de esta ley se integrarán, a efectos informativos, en los programas plurianuales de los ministerios de que dependan funcionalmente.
+5. El procedimiento de elaboración y la estructura de los programas plurianuales y de actuación plurianual se establecerá por orden del Ministro de Hacienda, en la que se determinará el plazo y la forma de remisión al Ministerio de Hacienda.
+6. Los programas plurianuales establecerán su contenido referido a los extremos siguientes:
+a) Los objetivos plurianuales expresados de forma objetiva, clara y mensurable a alcanzar en el período, estructurados por programas o grupos de programas presupuestarios.
+b) La actividad a realizar para la consecución de los objetivos.
+c) Los medios económicos, materiales y personales necesarios con especificación de los créditos que, para el logro de los objetivos anuales que dichos programas establezcan, se propone poner a disposición de los centros gestores del gasto responsables de su ejecución.
+d) Las inversiones reales y financieras a realizar.
+e) Los indicadores de ejecución asociados a cada uno de los objetivos que permitan la medición, seguimiento y evaluación del resultado en términos de eficacia, eficiencia, economía y calidad.
+7. Los programas plurianuales deberán tener un contenido coherente con los planes sectoriales y otros programas de actuación existentes en el ámbito de cada departamento.
+
+Artículo 30. Programas plurianuales de los centros gestores.
+1. Los programas plurianuales de los distintos centros gestores del gasto se integran en el programa plurianual de cada ministerio y se elaborarán por los titulares de los referidos centros y su contenido se ajustará al establecido para dicho programa plurianual en el apartado 6 del artículo 29 de esta ley.
+2. El procedimiento de elaboración y la estructura de los programas plurianuales de los centros gestores del gasto se establecerá por orden del Ministro de Hacienda.
+
+Artículo 31. Asignación presupuestaria y objetivos.
+1. Los Presupuestos Generales del Estado se adecuarán a los escenarios presupuestarios plurianuales y atenderán a la consecución de los objetivos que se hayan establecido en los programas plurianuales de los distintos departamentos ministeriales, con sujeción, en todo caso, a las restricciones que en orden al cumplimiento de los objetivos de política económica determine el Gobierno para el ejercicio a que se refieran.
+2. Las asignaciones presupuestarias a los centros gestores de gasto se efectuarán tomando en cuenta, entre otras circunstancias, el nivel de cumplimiento de los objetivos en ejercicios anteriores.
+Los objetivos de carácter instrumental habrán de ponerse en relación con los objetivos finales en cuya consecución participan.
+
+Artículo 32. Definición.
+Los Presupuestos Generales del Estado constituyen la expresión cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio por cada uno de los órganos y entidades que forman parte del sector público estatal.
+
+## Ficha `sub_n_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+<!-- hash:ef138111956f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:37.517777 -->
+
+Artículo 33. Alcance subjetivo y contenido.
+1. Los Presupuestos Generales del Estado estarán integrados por:
+a) Los presupuestos de los órganos a que se refiere el artículo 2.3 de esta Ley y de las entidades del sector público estatal a las que resulte de aplicación el régimen de especificaciones y de modificaciones regulado en la presente Ley o cuya normativa específica confiera a su presupuesto carácter limitativo.
+b) Los presupuestos estimativos de las entidades de los sectores empresarial y fundacional, los consorcios, las universidades no transferidas, los fondos sin personalidad jurídica y las restantes entidades del sector público administrativo no incluidas en la letra anterior.
+2. Los Presupuestos Generales del Estado determinarán:
+a) Las obligaciones económicas que, como máximo, pueden reconocer los sujetos referidos en el párrafo a) del apartado anterior.
+b) Los derechos a reconocer durante el correspondiente ejercicio por los entes mencionados en el párrafo anterior.
+c) Las operaciones no financieras y financieras a realizar por las entidades contempladas en el párrafo b) del apartado anterior.
+d) Los objetivos a alcanzar en el ejercicio por cada uno de los gestores responsables de los programas con los recursos que el respectivo presupuesto les asigna.
+e) La estimación de los beneficios fiscales que afecten a los tributos del Estado.
+Se modifica, con efectos de 1 de enero de 2017, por la disposición final 12.1 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387
+
+Artículo 34. Ámbito temporal.
+1. El ejercicio presupuestario coincidirá con el año natural, y a él se imputarán:
+a) Los derechos económicos liquidados durante el ejercicio, cualquiera que sea el período del que deriven.
+b) Las obligaciones económicas reconocidas hasta el fin del mes de diciembre, siempre que correspondan a adquisiciones, obras, servicios, prestaciones o, en general, gastos realizados dentro del ejercicio y con cargo a los respectivos créditos.
+2. No obstante lo dispuesto en el apartado anterior, se aplicarán a los créditos del presupuesto vigente en el momento de la expedición de las órdenes de pago, las obligaciones que resulten de la liquidación de atrasos a favor del personal que perciba sus retribuciones con cargo a los Presupuestos Generales del Estado así como las que tengan su origen en resoluciones judiciales.
+3. Podrán aplicarse a créditos del ejercicio corriente obligaciones contraídas en ejercicios anteriores, de conformidad con el ordenamiento jurídico, para las que se anulara crédito en el ejercicio de procedencia.
+Asimismo, podrán atenderse con cargo a créditos del presupuesto del ejercicio corriente obligaciones pendientes de ejercicios anteriores, en los casos en que figure dotado un crédito específico destinado a dar cobertura a dichas obligaciones, con independencia de la existencia de saldo de crédito anulado en el ejercicio de procedencia.
+4. En el caso de obligaciones de ejercicios anteriores que fuera necesario imputar a presupuesto y no se hallen comprendidas en los supuestos previstos en los apartados anteriores, la imputación requerirá norma con rango de ley que la autorice.
+5. Los créditos iniciales dotados en los Presupuestos Generales del Estado para atender obligaciones de ejercicios anteriores solo podrán modificarse mediante el procedimiento previsto en los artículos 55, 56 y 57 de esta ley.
+Se modifican los apartados 3 y 5 por la disposición final 8.2 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Redactado conforme a la corrección de errores publicada en BOE núm. 71, de 24 de marzo de 2015. Ref. BOE-A-2015-3106. Se modifica el apartado 3 y se añade el apartado 5 por la disposición final 15.1 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
+
+Artículo 35. Los créditos y programas presupuestarios.
+1. Son créditos presupuestarios cada una de las asignaciones individualizadas de gasto, que figuran en los presupuestos de los órganos y entidades a que se refiere el artículo 33.1.ª) de esta ley, puestas a disposición de los centros gestores para la cobertura de las necesidades para las que hayan sido aprobados. Su especificación vendrá determinada, de acuerdo con la agrupación orgánica, por programas y económica que en cada caso proceda, conforme a lo establecido en los artículos 40, 43 y 44 de esta ley, sin perjuicio de los desgloses necesarios a efectos de la adecuada contabilización de su ejecución.
+2. Los programas presupuestarios de carácter plurianual y bajo la responsabilidad del titular del centro gestor del gasto, consisten en el conjunto de gastos que se considera necesario realizar en el desarrollo de actividades orientadas a la consecución de determinados objetivos preestablecidos que pueden tener por finalidad:
+a) la producción de bienes y servicios,
+b) el cumplimiento de obligaciones específicas o
+c) la realización de las demás actividades encomendadas a los centros gestores del gasto.
+3. Las actividades propias de servicios horizontales y las instrumentales podrán configurarse como programas de apoyo para una mejor ordenación y gestión de los créditos necesarios para su realización.
+4. Constituye un programa de gasto del presupuesto anual el conjunto de créditos que, para el logro de los objetivos anuales que el mismo establezca, se ponen a disposición del gestor responsable de su ejecución.
+Los mismos constituyen la concreción anual de los programas presupuestarios de carácter plurianual.
+La comprobación del grado de cumplimiento de un programa presupuestario se efectuará en función de los resultados cuando éstos sean mensurables e identificables. Cuando los resultados no sean mensurables la efectividad del programa se hará mediante indicadores que permitan su medición indirecta.
+
+## Ficha `sub_n_005` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+<!-- hash:8d1951862517 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:37.517777 -->
+
+Artículo 36. Procedimiento de elaboración.
+1. La fijación anual del límite de gasto no financiero que debe respetar el presupuesto del Estado se efectuará con la extensión y de la forma prevista en el artículo 30 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
+2. El procedimiento por el cual se regirá la elaboración de los Presupuestos Generales del Estado se establecerá por orden del Ministro de Hacienda y se sujetará a las normas siguientes:
+Primera. Las directrices para la distribución del gasto, estableciendo los criterios de elaboración de las propuestas de presupuestos y sus límites cuantitativos con las prioridades y limitaciones que deban respetarse, se determinarán por el Ministro de Hacienda.
+Con este fin, se constituirá la Comisión de Políticas de Gasto, cuya composición se determinará por orden del Ministro de Hacienda.
+La Comisión respetará la adecuación de los criterios de establecimiento de prioridades y de elaboración de las propuestas a los límites y objetivos de política presupuestaria que los presupuestos deban cumplir.
+Segunda. Los ministerios y los demás órganos del Estado con dotaciones diferenciadas en los Presupuestos Generales del Estado, remitirán al Ministerio de Hacienda sus correspondientes propuestas de presupuesto, ajustadas a los límites que las directrices hayan establecido.
+Del mismo modo, los distintos ministerios remitirán al de Hacienda las propuestas de presupuestos de ingresos y gastos de cada uno de los organismos autónomos y otras Entidades a ellos adscritos.
+El Ministerio de Sanidad y Consumo enviará las propuestas de presupuesto de ingresos y de gastos del Instituto Nacional de Gestión Sanitaria al Ministerio de Hacienda que formará el anteproyecto definitivo y lo remitirá al Ministerio de Trabajo y Asuntos Sociales para su incorporación al de la Seguridad Social.
+El Ministerio de Trabajo y Asuntos Sociales enviará las propuestas de presupuesto de ingresos y de gastos del Instituto de Migraciones y Servicios Sociales al Ministerio de Hacienda que formará el anteproyecto definitivo y lo remitirá al Ministerio de Trabajo y Asuntos Sociales para su incorporación al de la Seguridad Social.
+El Ministerio de Trabajo y Asuntos Sociales, con los anteproyectos elaborados por las entidades gestoras, servicios comunes y mutuas de accidentes de trabajo y enfermedades profesionales, formará el anteproyecto de Presupuesto de la Seguridad Social, al que se incorporarán los anteproyectos de Presupuestos del Instituto Nacional de Gestión Sanitaria y del Instituto de Migraciones y Servicios Sociales y lo remitirá al Ministerio de Hacienda.
+Los Ministros de Trabajo y Asuntos Sociales y de Hacienda elevarán el anteproyecto de Presupuesto de la Seguridad Social al Gobierno para su aprobación.
+Asimismo, los ministerios remitirán las propuestas que contengan los presupuestos de operaciones corrientes y de operaciones de capital y financieras de las entidades públicas empresariales, de las sociedades mercantiles estatales y de las fundaciones del sector público estatal que dependan funcionalmente de cada uno de ellos, acompañadas de la documentación a que se refiere el artículo 29 de esta ley.
+Tercera. Las propuestas de presupuesto de gastos se acompañarán, para cada programa, de su correspondiente memoria de objetivos anuales fijados, conforme al programa plurianual respectivo, dentro de los límites que resulten alcanzables con las dotaciones previstas para cada uno de los programas.
+Cuarta. En el marco de este procedimiento, por orden del Ministro de Trabajo y Asuntos Sociales se establecerán las especificaciones propias del procedimiento de elaboración de los Presupuestos de la Seguridad Social.
+3. El presupuesto de ingresos de la Administración General del Estado será elaborado por el Ministerio de Hacienda, de forma que se ajuste a la distribución de recursos de la programación plurianual prevista en el artículo 29 y al cumplimiento de los objetivos de política económica establecidos por el Gobierno para el ejercicio.
+4. Las propuestas y demás documentación necesaria para la elaboración de los Presupuestos Generales del Estado se formularán y tramitarán sirviéndose de los medios informáticos que establezca al efecto el Ministerio de Hacienda quien asimismo fijará los plazos para su presentación en la orden que establezca el procedimiento de elaboración del anteproyecto.
+5. Corresponderá al Ministro de Hacienda elevar al acuerdo del Gobierno el anteproyecto de la Ley de Presupuestos Generales del Estado.
+Se modifica el apartado 1 por la disposición final 5.3 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
+
+Artículo 37. Remisión a las Cortes Generales.
+1. El proyecto de Ley de Presupuestos Generales del Estado, integrado por el articulado con sus anexos y los estados de ingresos y de gastos, con el nivel de especificación de créditos establecido en los artículos 40 y 41 de esta ley, será remitido a las Cortes Generales antes del día 1 de octubre del año anterior al que se refiera.
+2. Al proyecto de Ley de Presupuestos Generales del Estado se acompañará la siguiente documentación complementaria:
+a) Las memorias descriptivas de los programas de gasto y sus objetivos anuales.
+b) El informe de impacto de género.
+c) El informe del impacto en la infancia, en la adolescencia y en la familia.
+d) El informe de alineamiento de los Presupuestos Generales del Estado con los Objetivos de Desarrollo Sostenible de la Agenda 2030.
+e) Un anexo con el desarrollo económico de los créditos, por centros gestores de gasto.
+f) Un anexo, de carácter plurianual de los proyectos de inversión pública, que incluirá su clasificación territorial.
+g) La liquidación de los presupuestos del año anterior y un avance de la liquidación del ejercicio corriente.
+h) Las cuentas y balances de la Seguridad Social del año anterior.
+i) Los estados consolidados de los presupuestos.
+j) Un informe económico y financiero, que incluirá una explicación de los contenidos de cada presupuesto, con especificación de las principales modificaciones que presenten en relación con los vigentes.
+k) Una memoria de los beneficios fiscales.
+Se modifica el apartado 2 por la disposición final 17.2 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18
+
+## Ficha `sub_n_006` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+<!-- hash:664939b0602e · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:37.517777 -->
+
+Artículo 38. Prórroga de los Presupuestos Generales del Estado.
+1. Si la Ley de Presupuestos Generales del Estado no se aprobara antes del primer día del ejercicio económico correspondiente, se considerarán automáticamente prorrogados los presupuestos iniciales del ejercicio anterior hasta la aprobación y publicación de los nuevos en el ‘‘Boletín Oficial del Estado’’.
+2. La prórroga no afectará a los créditos para gastos correspondientes a programas o actuaciones que terminen en el ejercicio cuyos presupuestos se prorrogan o para obligaciones que se extingan en el mismo.
+3. La estructura orgánica del presupuesto prorrogado se adaptará, sin alteración de la cuantía total, a la organización administrativa en vigor en el ejercicio en que el presupuesto deba ejecutarse.
+4. El Consejo de Ministros, a propuesta del Ministerio de Hacienda, acordará los criterios para instrumentar la aplicación de los apartados anteriores.
+Se modifica por la disposición final 17.3 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18
+
+Artículo 39. Estructura de los presupuestos del sector público estatal.
+La estructura de los Presupuestos Generales del Estado y de sus anexos se determinará, de acuerdo con lo establecido en esta ley, por el Ministerio de Hacienda teniendo en cuenta la organización del sector público estatal, la naturaleza económica de los ingresos y de los gastos y las finalidades y objetivos que se pretenda conseguir.
+
+Artículo 40. Estructura de los estados de gastos de los Presupuesto Generales del Estado.
+1. Los estados de gastos de los presupuestos a que se refiere el artículo 33.1.ª) de esta ley se estructurarán de acuerdo con las siguientes clasificaciones:
+a) La clasificación orgánica que agrupará por secciones y servicios los créditos asignados a los distintos centros gestores de gasto de los órganos con dotación diferenciada en los presupuestos, la Administración General del Estado, sus organismos autónomos, entidades de la Seguridad Social y otras entidades, según proceda.
+b) La clasificación por programas, que permitirá a los centros gestores agrupar sus créditos conforme a lo señalado en el artículo 35 de esta ley y establecer, de acuerdo con el Ministerio de Hacienda, los objetivos a conseguir como resultado de su gestión presupuestaria. La estructura de programas se adecuará a los contenidos de las políticas de gasto contenidas en la programación plurianual.
+c) La clasificación económica, que agrupará los créditos por capítulos separando las operaciones corrientes, las de capital, las financieras y el Fondo de Contingencia de ejecución presupuestaria.
+En los créditos para operaciones corrientes se distinguirán los gastos de personal, los gastos corrientes en bienes y servicios, los gastos financieros y las transferencias corrientes.
+En los créditos para operaciones de capital se distinguirán las inversiones reales y las transferencias de capital.
+El Fondo de Contingencia recogerá la dotación para atender necesidades imprevistas en la forma establecida en el artículo 50 de esta Ley.
+En los créditos para operaciones financieras se distinguirán las de activos financieros y las de pasivos financieros.
+Los capítulos se desglosarán en artículos y estos, a su vez, en conceptos que podrán dividirse en subconceptos.
+2. Con independencia de la estructura presupuestaria, los créditos se identificarán funcionalmente de acuerdo con su finalidad, deducida del programa en que aparezcan o, excepcionalmente, de su propia naturaleza, al objeto de disponer de una clasificación funcional del gasto.
+Se modifica el apartado 1.c) por la disposición final 5.4 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
+
+Artículo 41. Estructura de los estados de ingresos.
+Los estados de ingresos de los presupuestos a que se refiere el artículo 33.1.ª) de esta ley se estructurarán siguiendo las clasificaciones orgánica y económica:
+a) La clasificación orgánica distinguirá los ingresos correspondientes a la Administración General del Estado y los correspondientes a cada uno de los organismos autónomos, los de la Seguridad Social y los de otras entidades, según proceda.
+b) La clasificación económica agrupará los ingresos, separando los corrientes, los de capital, y las operaciones financieras.
+En los ingresos corrientes se distinguirán: impuestos directos y cotizaciones sociales, impuestos indirectos, tasas, precios públicos y otros ingresos, transferencias corrientes e ingresos patrimoniales.
+En los ingresos de capital se distinguirán: enajenación de inversiones reales y transferencias de capital.
+En las operaciones financieras se distinguirán: activos financieros y pasivos financieros.
+Los capítulos se desglosarán en artículos y éstos, a su vez, en conceptos que podrán dividirse en subconceptos.
