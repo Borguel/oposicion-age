@@ -1,3514 +1,5802 @@
-# La expropiación forzosa: concepto, naturaleza y elementos. Procedimientos y garantías jurisdiccionales.
+# Régimen patrimonial de las Administraciones públicas. Dominio público y bienes patrimoniales del Estado. Patrimonio Nacional. Bienes comunales.
 
 - Oposición: **GACE** · bloque: `bloque_04` (Derecho administrativo general) · tema: `tema_08`
-- Publicado: sí · fichas: 38
+- Publicado: sí · fichas: 60
 
-## Ficha `sub_div_001` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:40cfa6345c24 · fuente: - · ingesta: - -->
+## Ficha `sub_div_001` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:89360b076deb · fuente: - · ingesta: - -->
 
-§ 42
-Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+De esta manera, la globalidad u omnicomprensividad del enfoque, que constituye uno de
+
+los rasgos básicos de la ley, se ha extendido tanto a la delimitación subjetiva de su ámbito de
+
+aplicación, como al tratamiento que da a su objeto de regulación.
+
+Así, desde el punto de vista subjetivo, la ley ha optado por considerar de forma conjunta
+
+el régimen patrimonial de la Administración General del Estado y el de los organismos
+
+públicos dependientes de ella, opción metodológica que empieza a edificarse a partir del
+
+mismo dato formal de su contemplación en un único cuerpo legal superando la escisión en
+
+dos textos que existen actualmente y del desarrollo paralelo de las normas propias de cada
+
+uno. Con ello se ha querido superar el carácter fraccionario y, en cierta medida, residual que
+
+tradicionalmente ha tenido la regulación de los bienes de los organismos públicos,
+
+abordando de forma integral y homogénea su problemática patrimonial.
+
+Adicionalmente, y con un alcance más sustantivo, la generalidad del enfoque legal
+
+encuentra su vehículo de expresión más acabado en el nuevo significado de que se dota al
+
+término tradicional "Patrimonio del Estado" que, en la ley, pasa a designar el conjunto de
+
+bienes de titularidad de la Administración General del Estado y sus organismos públicos. Ha
+
+de precisarse, sin embargo, que la reconducción conceptual de estas masas patrimoniales a
+
+la nueva categoría así definida no se ha realizado con el propósito de absorber la titularidad
+
+separada que corresponde a la Administración General del Estado y a los organismos
+
+públicos sobre sus respectivos patrimonios, o erosionar su autonomía de gestión. El
+
+concepto no pretende hacer referencia a una relación de titularidad, de difícil construcción
+
+jurídica desde el momento en que falta el referente subjetivo, sino que su acuñación tiene
+
+una finalidad meramente instrumental, y sirve a los objetivos de permitir un tratamiento
+
+conjunto de esos conjuntos de bienes a determinados efectos de regulación, y destacar la
+
+afectación global de los patrimonios de la Administración General del Estado y de sus
+
+organismos públicos, como organizaciones subordinadas al cumplimiento de los fines del
+
+Estado.
+
+En lo que se refiere al ámbito objetivo de regulación, la ley se aparta de la tradición
+
+encarnada en el Decre to 1022/1964, de 15 de abril, por el que se aprueba el texto articulado
+
+de la Ley de Bases del Patrimonio del Estado, y se inclina por considerar que los bienes
+
+demaniales se encuentran plenamente incardinados en el patrimonio de las
+
+Administraciones Públicas. El patrimonio público pasa así a definirse como un conjunto de
+
+bienes y derechos que pueden estar sujetos a un doble régimen: de carácter jurídico público,
+
+los bienes y derechos demaniales, y de carácter jurídico privado, los patrimoniales.
+
+Este nuevo tratamiento de los bienes y derechos públicos, en línea con el que reciben en
+
+las diversas legislaciones autonómicas y en el Real Decreto 1372/1986, de 13 de junio, por
+
+el que se aprueba el Reglamento de Bienes de las Entidades Locales, destaca los elementos
+
+de gestión comunes a ambas categorías, al tiempo que parece responder de forma más
+
+adecuada al carácter abierto o variable por el juego de las instituciones de la afectación y
+
+desafectación de su calificación jurídica, mutabilidad que se manifiesta de forma
+
+especialmente acusada en relación con los edificios administrativos.
+
+En todo caso, la regulación de los bienes y derechos de dominio público notoriamente
+
+más extensa, por otra parte, que la que se contiene en el Decreto 1022/1964, de 15 de abril,
+
+por el que se aprueba el texto articulado de la Ley de Bases del Patrimonio del Estado está
+
+pensada para operar con carácter supletorio respecto de la legislación especial. La
+
+aplicación en primer grado de sus normas se producirá, por tanto, sólo en relación con
+
+aquellos bienes demaniales por afectación que carecen de una disciplina específica,
+
+señaladamente, los edificios administrativos, cuyos problemas de gestión son objeto de
+
+particular consideración en el texto, y que han servido de guía para la regulación efectuada.
+
+Apoyándose en el nuevo concepto de Patrimonio del Estado, el texto elaborado ha
+
+pretendido reforzar la coordinación de la gestión de bienes en todo el ámbito estatal. En
+
+cualquier caso, y al igual que ocurre con la definición de aquella categoría, la idea de
+
+coordinación parte de un pleno respeto a la autonomía de gestión que corresponde a los
+
+diferentes titulares de bienes para, desde esta base, establecer mecanismos que permitan
+
+hacer efectiva la común y general afectación de los bienes y derechos de la Administración
+
+General del Estado y sus organismos públicos a la realización de los fines y al ejercicio de
+
+las competencias estatales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 1974 –
+
+En cuanto a los medios instrumentales, la coordinación se ha construido, en lo que atañe
+
+a su vertiente organizativa, sobre la sistematización y clarificación de las competencias del
+
+Consejo de Ministros y del Ministro de Hacienda, la institucionalización de la Comisión de
+
+Coordinación Financiera de Actuaciones Inmobiliarias y Patrimoniales, y el refuerzo del papel
+
+de la Junta Coordinadora de Edificios Administrativos. La transposición del principio a las
+
+normas de funcionamiento ha llevado a una revisión de las figuras que sirven de cauce para
+
+las transferencias de bienes y derechos entre la Administración General del Estado y sus
+
+organismos públicos, con el fin de ampliar las posibilidades de utilización de los mismos por
+
+sujetos distintos de sus titulares, y permitir así su más eficiente asignación.
+
+La articulación de la política patrimonial se cierra con la enunciación de los principios a
+
+que ha de sujetarse la gestión de los bienes y derechos, principios que responden en última
+
+instancia a la consideración de estos bienes y derechos como activos que deben ser
+
+administrados de forma integrada con los restantes recursos públicos, de acuerdo con los
+
+criterios constitucionales de eficiencia y economía, y haciendo efectiva su vocación de ser
+
+aplicados al cumplimiento de funciones y fines públicos. Avanzando en esta idea respecto de
+
+los bienes patrimoniales, la ley reclama una gestión de los mismos plenamente integrada
+
+con las restantes políticas públicas y, en particular, con la política de vivienda, lo que obligará
+
+a tener en cuenta, en la movilización de dichos activos, las directrices derivadas de aquéllas.
+
+III
+
+En materia de relaciones interadministrativas resultaba inaplazable la identificación
+
+precisa de las normas que configuran el régimen patrimonial general de todas las
+
+Administraciones públicas.
+
+Este régimen tiene su núcleo fundamental en las normas que se declaran básicas en
+
+ejercicio de la competencia atribuida al Estado por el artículo 149.1.18.ª de la Constitución
+
+para aprobar las "bases del régimen jurídico de las Administraciones Públicas", materia de la
+
+que el régimen patrimonial no constituye sino una parcela, y la "legislación básica sobre
+
+contratos y concesiones administrativas".
+
+## Ficha `sub_div_002` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:4ad8109df83e · fuente: - · ingesta: - -->
+
+§ 44
+
+Ley 33/2003, de 3 de noviembre, del Patrimonio de las
+
+Administraciones Públicas
+
 Jefatura del Estado
-«BOE» núm. 351, de 17 de diciembre de 1954
-Última modificación: 31 de octubre de 2015
-Referencia: BOE-A-1954-15431
-I. Justificación de la reforma y nuevo ámbito legal de la expropiación
-La expropiación forzosa contempla el supuesto en que, decidida la colisión entre el 
-interés público y el privado, en consideración a la lógica prevalencia del primero, resulta 
-obligado arbitrar el procedimiento legal adecuado para promover jurídicamente la 
-transmisión imperativa del derecho expropiado y para hacer, consecuentemente, efectiva en 
-favor del particular la justa indemnización correspondiente. Implicando la expropiación un 
-resultado jurídico siempre idéntico, las modificaciones de sus bases legislativas proceden 
-fundamentalmente ya de la concepción más o menos amplia del campo a que el interés 
-público se extiende, ya de los progresos técnicos que permiten perfeccionar el procedimiento 
-calculado, y esto, de un lado, a fin de que encuentren satisfacción las exigencias de la 
-eficacia administrativa, y de otro, para hacer efectivas las garantías del particular, así en el 
-orden de la defensa contra una expropiación irregular, como el del reconocimiento y pago de 
-la justa indemnización que por principio se reconoce.
-La simple indicación de que la expropiación forzosa se rige en nuestro país por una Ley 
-promulgada en diez de enero de mil ochocientos setenta y nueve justifica sobradamente la 
-preocupación en torno a un posible y grave desajuste entre el orden real de fines y medios 
-que enmarca hoy —casi setenta y cinco años más tarde— la acción de la Administración y el 
-sistema de preceptos que integran la normativa vigente. Verdad es que la subsistencia 
-prolongada de una Ley de orden básico no es de suyo argumento contra su calidad técnica y 
-ni siquiera contra su validez político-legal, pero aquélla y ésta están dominadas por el 
-supuesto de que permanezcan relativamente incólumes la configuración de los intereses en 
-juego y los principios fundamentales que a la Ley sirven de premisas obligadas.
-En cuanto a la expropiación forzosa se refiere, el más somero análisis de los factores de 
-varia índole que hay que considerar tras el bosquejo técnico de la institución pone de 
-manifiesto la general desarticulación de las circunstancias políticas, administrativas y de todo 
-orden que sirvieron de plataforma a la Ley hasta ahora vigente. En orden a la flexibilidad, 
-agilidad y eficacia que dicha Ley permite a la Administración, siquiera no sea éste el aspecto 
-más importante que la actual situación suscita, es suficiente recordar cómo mediante la Ley 
-de siete de octubre de mil novecientos treinta y nueve hubo de improvisarse, un tanto bajo el 
-apremio de circunstancias de excepción, un procedimiento de urgencia, a fin de conseguir 
-evitar que la utilización de mecanismos legales fuera de fase pusiera trabas o entorpeciera la 
-acción administrativa impulsada al ritmo exigido por la urgencia de la reconstrucción 
-nacional. Pero la Ley de mil novecientos treinta y nueve, que de cualquier modo ha sido un 
-acierto innegable de política legislativa que aún puede dar buenos frutos, eludió 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
+
+«BOE» núm. 264, de 4 de noviembre de 2003
+
+Última modificación: 9 de mayo de 2023
+
+Referencia: BOE-A-2003-20254
+
+JUAN CARLOS I
+
+REY DE ESPAÑA
+
+A todos los que la presente vieren y entendieren.
+
+Sabed: Que las Cortes Generales han aprobado y Yo vengo en sancionar la siguiente
+
+ley.
+
+EXPOSICIÓN DE MOTIVOS
+
+I
+
+Las disposiciones fundamentales de la legislación estatal sobre patrimonio se aproximan
+
+a los cuarenta años de vigencia: el texto articulado de la Ley de Bases del Patrimonio del
+
+Estado se aprobó por Decreto 1022/1964, de 15 de abril, y su Reglamento por Decreto
+
+3588/1964, de 5 de noviembre.
+
+Durante las casi cuatro décadas transcurridas desde su promulgación, el contexto
+
+político y jurídico en que se insertan estas normas, y aun la misma realidad que pretenden
+
+regular, han experimentado cambios trascendentales. Factores destacados de esta
+
+evolución han sido, entre otros de menor importancia, la aprobación de la Constitución de
+
+1978 que, por una parte, dedica un artículo específico, el 132, a los bienes públicos
+
+demandando leyes para regular "el Patrimonio del Estado" y "el régimen jurídico de los
+
+bienes de dominio público" y, por otra, articula territorialmente el Estado sobre la base de
+
+comunidades autónomas, competentes, cada una de ellas para regular su patrimonio
+
+propio ; cabe destacar también el proceso general de renovación normativa que ha afectado
+
+a los cuerpos legales básicos que pautan la actividad de la Administración ; la proliferación
+
+de regímenes especiales de gestión patrimonial, a través de los cuales se canaliza la
+
+administración de amplias masas de bienes ; y, por último, la notoria amplia ción del parque
+
+inmobiliario público, especialmente en lo que se refiere a los edificios destinados a usos
+
+administrativos, con el correlativo incremento de su participación en el gasto público y la
+
+consiguiente necesidad de considerar con mayor detenimiento las implicaciones
+
+presupuestarias de su gestión. De igual forma, el sector público empresarial ha
+
+experimentado un notable crecimiento y diversificación tipológica, adquiriendo una
+
+progresiva complejidad el marco de sus relaciones con la Administración General del Estado.
+
+NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
+
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 1906 –
-conscientemente los problemas capitales que la expropiación plantea, no sólo cuando se 
-pretende la actualización del interés político, sin otras demoras que las inevitables, sino, 
-sobre todo, cuando una concepción más justa desde el punto de vista social de la estructura 
-económica, altera sensiblemente la base técnica de la expropiación y los procedimientos 
-valorativos de la indemnización. El hecho de que el legislador, consciente de las obligadas 
-limitaciones de la Ley de mil novecientos treinta y nueve, no haya promovido hasta ahora la 
-reforma es sólo indicio de la magnitud de los problemas que implica; mas, al propio tiempo, 
-el reiterado uso que de la autorización de urgencia se ha hecho en los últimos años viene a 
-poner de manifiesto la deficiencia con que la norma aún en vigor sirve a las exigencias del 
-momento.
-Desde mil ochocientos setenta y nueve no es exagerado afirmar que las bases políticas, 
-sociales, económicas y de otra índole, condicionantes de la acción de Gobierno, han 
-experimentado desplazamientos tan significativos, que todas las instituciones del Derecho 
-Administrativo clásico, aun sin resultad deformadas en su esquema técnico, han tenido que 
-ser readaptadas convenientemente, a fin de poder operar con ellas como medios idóneos al 
-servicio de una acción administrativa de signo e intensidad muy diferentes a los que se 
-consideraron óptimos en la época en que surgió. Con respecto a la expropiación, esto viene 
-a ser tanto más apremiante precisamente por cuanto por definición en el grado que significa 
-un considerable sacrificio del interés privado, resulta el punto donde inmediatamente 
-repercuten las crecientes exigencias del interés público.
-Sobre el radio de acción que a la expropiación fijaba el orden político liberal, ha venido a 
-actuar, en primer término, el principio que expresa la conciencia social del nuevo Estado y 
-que hoy se proyecta sobre toda su obra legislativa. El artículo diez de la Constitución de mil 
-ochocientos setenta y seis, del que el artículo primero de la hasta ahora vigente Ley de 
-Expropiación trae su principio de autorización, se expresa en los términos de que «…nadie 
-podrá ser privado de su propiedad, sino por autoridad competente y por causa justificada de 
-utilidad pública, previa siempre la correspondiente indemnización». El artículo treinta y dos 
-del Fuero de los Españoles, de diecisiete de julio de mil novecientos cuarenta y cinco, en su 
-párrafo segundo, amplía significativamente el principio, sin perjuicio de conseguir una más 
-rígida formulación de los límites de legalidad. «Nadie podrá —dice— ser expropiado, sino 
-por causa de utilidad pública o de interés social, previa la correspondiente indemnización, y 
-de conformidad con lo dispuesto en las leyes». Al consagrar la expropiación por interés 
-social, la Ley fundamental viene a incorporar jurídicamente una concepción que, habiendo 
-superado el agrio individualismo del sistema jurídico de la propiedad privada de la economía 
-liberal, viene a entender implícita, tras toda relación de dominio, una función social de la 
-propiedad. Consecuentemente, la expropiación tiene ahora que ser configurada desde esta 
-nueva perspectiva, a fin de brindar a la Administración medios aptos para hacer efectivo el 
-principio obtenido en el estatuto fundamental de derechos y deberes de los españoles.
-Esta concepción más amplia de la expropiación ha sido proyectada sobre la legislación 
-hoy en vigor, al menos en aspectos parciales. Toda la legislación del nuevo Estado en 
-materia de colonización, materia tan sensible a las urgencias del interés social, está 
-inspirada en este giro tan significativo. Se ha estimado que la Ley no estaría a la altura de 
-los principios que hoy conforman nuestra legislación, de plantear sus problemas desde el 
-ángulo visual angosto que da perspectiva a la de mil ochocientos setenta y nu
 
-## Ficha `sub_div_002` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:9dabd8a0d82f · fuente: - · ingesta: - -->
+– 1972 –
 
-toma de posesión. Estos cuatro períodos 
-corresponden a los cuatro momentos lógicos que cabe descubrir en la operación jurídico-
-administrativa, que lleva consigo: a) su autorización; b) su aplicación a un bien o derecho en 
-concreto; c) la fijación de la indemnización, y d) la consumación de la relación que se 
-establece entre la Administración y el expropiado por el pago y la toma de posesión. Pero 
-desde el punto de vista de los intereses protegidos al concebir el procedimiento, cabe hacer 
-la distinción de que mientras la declaración formal de legalidad de la medida desarrolla el 
-principio general que exige la actuación regular de los órganos de la Administración, los 
-demás requisitos de actuación protegen al particular ya individualizado contra una lesión 
-jurídica excesiva derivada de la expropiación. Así, pues, cabe aligerar la formalización del 
-requisito de actualización protegen al particular ya individualizado contra una lesión jurídica 
-excesiva derivada de la expropiación. Así, pues, cabe aligerar la formalización del requisito 
-de legalidad, en el grado que sea posible entender implícita la autorización en un acto previo 
-de un órgano jurídicamente competente, pero en cambio deben dejarse intactas las 
-garantías de protección de derecho del particular, sin perjuicio de un ágil técnica procesal. 
-Estos criterios han servido de orientadores en la redacción de la Ley, como comprueba el 
-examen en concreto del procedimiento adoptado.
-A) Declaración de utilidad pública o de interés social.
-Ya la Ley de mil ochocientos setenta y nueve había aliviado la producción de este 
-requisito, para el que el artículo diez exigía forma de ley, al exceptuar de la formalidad, en el 
-artículo once, a las obras que se llevase a cabo con arreglo a las prescripciones del Capítulo 
-II de la Ley de Obras Públicas las comprendidas en los planes generales provinciales y 
-municipales mencionados en dicha Ley, todas aquellas cuya ejecución hubiere sido 
-autorizada por una ley, las designadas en las leyes especiales que se mencionan, todas las 
-de policía urbana, y en particular las de ensanche y reforma interior de las poblaciones. El 
-criterio de la Ley es que deben agotarse las posibilidades de entender implícita la 
-autorización para expropiar, en el cumplimiento de los requisitos que condicionan la 
-aprobación del proyecto de obra o servicio como decisión administrativa, en la medida en 
-que tales requisitos tengan idéntica relevancia jurídica y administrativa, que la propia 
-declaración de utilidad. A este criterio responden los preceptos que integran el Capítulo I del 
-Título II. Estas normas son expresión del lógico principio de que en el grado en que los 
-requisitos establecidos en cada caso para la autorización de obras y servicios, aseguran su 
-oportunidad y conveniencia, ya en sí, ya desde el punto de vista del gasto público, implican 
-que su ejecución es de utilidad pública, desde el momento en que no hay posibilidad de 
-establecer sobre bases jurídicas una distinción dentro del concepto de utilidad pública, de tal 
-sentido que en algún caso moviera a no llevar a cabo la obra o el servicio para no herir el 
-interés patrimonial del particular.
-En cuanto a la expropiación de bienes muebles, se mantiene en todo su rigor el principio 
-de la declaración «ex lege» de la utilidad pública, salvando también el supuesto de que, 
-tratándose de determinadas categorías de bienes, hubiera declarado con anterioridad una 
-ley la posibilidad en abstracto de su expropiación por razones de utilidad pública, supuesto 
-en el que para la expropiación en concreto, el requisito se entiende producido por el acuerdo 
-del Consejo de Ministros. Asimismo, el principio y la salvedad se hacen extensivos a los 
-supuestos de expropiación por interés social a que la ley se abre paso.
-B) Necesidad de ocupación de bienes o de adquisición de derechos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1909 –
-En este punto, la experiencia de la Ley de mil ochocientos setenta y nueve tenía que 
-valorarse desde los resultados de la Ley de siete de octubre de mil novecientos treinta y 
-nueve. En síntesis, esta Ley integra, en la declaración de urgencia, expedida por Decreto 
-aprobado en Consejo de Ministros, la necesidad de ocupación, y dejando indemne el 
-procedimiento general para los períodos tercero y cuarto de la expropiación, habilita uno 
-sumario integrado por la notificación a los propietarios y titulares de los derechos afectados, 
-acta previa a la ocupación, depósito sobre bases tasadas y ocupación de inmuebles, 
-trámites que se llevan a cabo en plazos muy rigurosos y que en total no exceden de 
-dieciocho o veintidós días, según los casos. Justificada esta Ley en las circunstancias de 
-excepción en que surgió, no puede ser generalizada sin grave detrimento de garantías de 
-máximo interés. El legislador la consideró desde su promulgación como instrumento 
-normativo de utilización excepcional por razones de urgencia, ya que para todos los demás 
-supuestos se mantuvo el pleno vigor de la Ley de mil ochocientos setenta y nueve.
-Se ha estudiado tanto la conveniencia de generalizar los criterios de esta Ley como la de 
-derogarla, excluyendo la dualidad de procedimientos: uno, de carácter ordinario, y otro 
-aplicable previa declaración de urgencia. Las dos posibilidades han sido rechazadas por las 
-razones que seguidamente se exponen.
-La apreciación acerca de si es o no necesaria la ocupación de un bien en concreto es 
-una garantía fundamental para el particular. La declaración de utilidad pública explícita o 
-implícita garantiza la concurrencia del interés general, que viene a justificar la expropiación, 
-pero no entra ni de lejos en apreciación alguna acerca de la necesidad de que para llevarlo a 
-cabo se ocupe un bien determinado con preferencia a otro. Ciertamente, la Administración 
-puede tomar como referencia el proyecto y los replanteos afectados, pero no siempre 
-constarán con la precisión obligada los derechos e intereses afectados. En todo caso, es 
-preciso dar una intervención al interesado, cuando menos para conseguir una indemnización 
-suficiente desde el punto de vista jurídico del bien o derecho afectado.
-Pero aun cuando la Ley se ha inspirado en lo posible en la de mil novecientos treinta y 
-nueve, incorporando sus criterios y construyendo los esquemas procesales a la vista de esa 
-notable experiencia legislativa, se ha estimado que el proceder por ello a la derogación pura 
-y simple de dicha Ley, suprimiendo el procedimiento de urgencia, hubiera sido forzar la 
-solución al amparo de razones de pura técnica legal, adoptando una base legislativa rígida, 
-capaz de servir de freno o de contención a la acción administrativa que puede ser solicitada 
-por las necesidades con imperativos de la máxima urgencia. Se ha optado, pues, por 
-incorporar prácticamente la Ley de mil novecientos treinta y nueve a la presente, y a ello 
-responde el artículo cincuenta y dos. Ha de tenerse en cuenta que, merced a la actualización 
-de la legislación en esta materia, la utilización del procedimiento de urgencia podrá 
-atemperarse a su cará
+La adaptación de la legislación patrimonial a este nuevo escenario se ha tratado de llevar
 
-## Ficha `sub_div_003` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:4142fc8296c5 · fuente: - · ingesta: - -->
+a cabo a través de modificaciones parciales del Decreto 1022/1964, de 15 de abril, por el
 
-eve. 
-Consecuentemente, se ha desarrollado, con la precisión posible, aquella fundamental 
-distinción entre la expropiación de utilidad pública y la expropiación de interés social del 
-artículo treinta y dos del Fuero de los Españoles, y se ha generalizado, con las garantías 
-formales obligadas, la posibilidad –insólita en el concepto clásico de la expropiación– de 
-referir sus beneficios a particulares por razones de interés social.
-Mas, junto a este ensanchamiento del campo de fines, el ámbito de la expropiación 
-debía ser considerado de nuevo, en forma que pudiera acoger las ampliaciones tan notables 
-que ha experimentado al amparo de la legislación especial, en orden al objeto expropiable y 
-a la índole de los intereses afectados por el sacrificio, y llamados, por ende, a ser tenidos en 
-cuenta en la indemnización. Baste aludir a la expropiación de participaciones en el capital 
-social, expropiación de explotaciones afectadas por la acción del Estado sobre la economía, 
-por exigencias de la gestión de los servicios públicos, al preferirse establecerlos bajo el 
-patrón de la nacionalización, municipalización o provincialización. Por otra parte, junto a la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1907 –
-expropiación típica han surgido figuras como el consorcio o el arrendamiento forzoso, en las 
-que se aprecia la nota común de la satisfacción del interés público por una acción imperativa 
-sobre el aprovechamiento del bien objeto de la misma, que no llega a ser tan radical y 
-enérgica que alcance a la transmisión obligada de la propiedad, pero que implica una 
-limitación individualizada del dominio a la que hay que buscar su adecuada y justa 
-compensación. También los casos en que la acción administrativa exige la expropiación de 
-grandes zonas requerían el arbitrar un procedimiento para hacer aquélla efectiva dentro de 
-una tramitación unitaria. En consecuencia, la Ley refleja una concepción de la expropiación, 
-según la cual debe ser el estatuto legal básico de todas las formas de acción administrativa 
-que impliquen una lesión individualizada de los contenidos económicos del derecho del 
-particular por razones de interés general, y como tal se estructura, sin perjuicio del obligado 
-respeto a las peculiares características de cada figura en particular.
-Llevando este principio a sus lógicas consecuencias, se ha intentado, finalmente, llamar 
-la atención sobre la oportunidad que esta Ley ofrece, y que no debiera malograrse, de poner 
-remedio a una de las más graves deficiencias de nuestro régimen jurídico-administrativo, 
-cual es la ausencia de una pauta legal idónea, que permita hacer efectiva la responsabilidad 
-por daños causados por la Administración. Bajo el imperio de criterios jurídicoadministrativos 
-que habían caducado ya cuando fueron adoptados por nuestro ordenamiento, los límites 
-técnicos dentro de los cuales se desenvuelve entre nosotros la responsabilidad por daños de 
-la Administración, resultan hoy tan angostos, por no decir prácticamente prohibitivos, que los 
-resultados de la actividad administrativa, que lleva consigo una inevitable secuela accidental 
-de daños residuales y una constante creación de riesgos, revierten al azar sobre un 
-patrimonio particular en verdaderas injusticias, amparadas por injustificado privilegio de 
-exoneración. Se ha estimado que es ésta una ocasión ideal para abrir, al menos, una brecha 
-en la rígida base legal que, perjudicando el interés general, no puede proteger intereses de 
-la administración insolidarios con aquél, como sin más ha venido a demostrar la legislación 
-de régimen local vigente al incorporar, en esta importante materia, los criterios más 
-progresivos sugeridos por la legislación comparada y la doctrina científica. Se ha entendido 
-así, no sin hacerse cargo de que la Ley de Expropiación Forzosa no puede ser, desde luego, 
-la base normativa en que se integren todos los preceptos jurídicos rectores a este respecto, 
-pero sí, al menos, una norma que puede muy bien recoger una serie de supuestos realmente 
-importantes, en los que, al margen de un estrecho dogmatismo académico, cabe apreciar 
-siempre el mismo fenómeno de lesión de un interés patrimonial privado, que, aun cuando 
-resulte obligada por exigencias del interés o del orden público, no es justo que sea soportada 
-a sus solas expensas por el titular del bien jurídico dañado.
-Únicamente edificando sobre esta amplia base, y dominándola desde una preocupación 
-de eficacia, puede la Administración española contar con un instrumento capaz para que su 
-acción no resulte frenada por la rigidez de concepciones dogmáticas de las relaciones 
-jurídico-privadas, y al propio tiempo para que no quede sin justa compensación la lesión 
-acarreada, siquiera sea por motivos fundados, al particular. Es claro, pues, que desde tal 
-punto de vista ha de considerarse el contenido del artículo primero, pues es meramente una 
-norma delimitadora del campo objetivo de aplicación a que la Ley se extiende, y no una 
-expresión conceptual de la figura jurídica de la expropiación.
-II. Procedimiento
-Junto a la preocupación por alcanzar los horizontes actuales de la expropiación ha sido 
-concebida la Ley bajo el signo de la eficacia. Se ha tenido en cuenta, ante todo, que el 
-imperativo del interés público que gobierna toda la institución no se agota en la transmisión 
-imperativa del derecho o bien expropiado, sino que da por supuesto que esto ha de 
-conseguirse en plazo que no perjudique la oportunidad de la medida. Las dificultades en este 
-orden proceden de que, por otra parte, la Ley de Expropiación ha de concebirse en forma 
-que proporcione al particular interesado un adecuado sistema de garantías, lo que exige 
-medios procesales proporcionados. Una solución simplista, que sacrifique este último 
-aspecto, viene a ignorar el hecho de que aquí no lucha el interés público, que impulsa a 
-consumar la expropiación, y el interés privado, que tiende a demorarla. Planteada de esta 
-forma la oposición de intereses, no se ofrecería duda acerca del criterio llamado a 
-prevalecer. Mas, en realidad, el legislador ha de arbitrar aquí entre las exigencias del ritmo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1908 –
-de la ejecución de la obra o servicio y las de no menor interés público, ni inferior rango, de 
-conseguir la justa indemnización que por principio se reconoce al particular afectado.
-La Ley procura eliminar todos los obstáculos procesales que pudieran alzarse, siquiera 
-sea lateralmente, contra el hecho de la expropiación; modera los utilizables contra la 
-necesidad de ocupación y, finalmente, tiende a asegurarse contra un empleo malicioso de 
-los medios reconocidos, evitando su utilización con ánimo meramente perturbador. Un 
-análisis, siquiera sea somero, de nuestra actual situación legislativa en relación con los 
-supuestos de esta Ley, resulta sumamente esclarecedor en este punto.
-La Ley de 1879 adopta la estructura de cuatro períodos: declaración de utilidad pública, 
-necesidad de ocupación, justiprecio, pago y
+que se aprueba el texto articulado de la Ley de Bases del Patrimonio del Estado y la
 
-## Ficha `sub_div_004` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:caa58aa0632c · fuente: - · ingesta: - -->
+promulgación de normas que han regulado aspectos concretos de la administración de los
 
-cter estrictamente excepcional, lo que no ocurre en la actualidad, ya 
-que, por las razones que han quedado expuestas de desajuste de la legislación a los 
-problemas del día, se ha visto forzada la Administración a la utilización frecuente de dicha 
-Ley. De hecho, en los casos en que del proyecto resultan perfectamente determinados los 
-intereses afectados, se generaliza cuando menos el fin de la Ley de mil novecientos treinta y 
-nueve, y en los demás, el procedimiento, dentro del respeto obligado a elementales 
-garantías, es de tal agilidad que bien puede decirse que responde al mismo espíritu de 
-eficacia que inspiraba la aludida Ley.
-En efecto, a fin de regular procesalmente la intervención de los interesados en este 
-punto, se arbitra un trámite de información pública, procurando la máxima difusión.
-Se ha fijado el plazo de veinte días como máximo para que la Administración resuelva 
-las reclamaciones promovidas en la información.
-La decisión del recurso contra esta resolución, que deberá interponerse dentro del plazo 
-de diez días, a contar desde la notificación o publicación, decisión que zanja definitivamente 
-la cuestión debatida, lleva consigo la declaración explícita de la necesidad de ocupación y 
-levanta la suspensión provocada por las reclamaciones. En el peor de los casos, esta 
-suspensión no podrá ser superior a un mes.
-Salta a la vista la economía procesal conseguida sin más que indicar que la Ley hasta 
-ahora vigente fija los siguientes plazos: tres días para el trámite de comunicación por el 
-Gobernador a los Alcaldes de la relación nominal de interesados en la expropiación (artículo 
-dieciséis), quince o treinta días para la información (artículo diecisiete), quince días para la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1910 –
-resolución por el Gobernador (artículo dieciocho), ocho días para la interposición del recurso 
-de alzada, y treinta días para su resolución (artículo diecinueve), por lo que el procedimiento 
-puede prolongarse hasta ochenta y seis días.
-C) Justiprecio.
-La fijación de la indemnización constituye, como es obvio, el problema capital de una Ley 
-de expropiación. El criterio tradicional de someter las diferencias de apreciación 
-pericialmente establecida a una decisión motivada y preparada por una tercera estimación 
-pericial ha de reconocerse que no ha sido nunca propugnado como procedimiento ideal, sino 
-más bien como un último recurso, al que empíricamente se acude en defecto de reglas 
-tasadas que permitan una determinación automática del valor del objeto de la expropiación. 
-Los criterios automáticos añaden a su intrínseca objetividad la ventaja de eliminar gran 
-número de reclamaciones, ya que sustraen la base sobre la cual cabe plantearlas, que no es 
-otra que la pluralidad abierta indefinidamente de los medios de estimación.
-No se han escatimado esfuerzos a fin de conseguir sustituir el procedimiento de la 
-controversia pericial por otro que permitiera una determinación más objetiva del justo precio. 
-Mas ya desde un principio pudo advertirse que existen supuestos de expropiación en los que 
-bien sea por carecerse de toda clase de estimación general preconstituida, bien porque los 
-criterios generales vendrían a ofrecer resultados muy arbitrarios en más o menos respecto al 
-principio de justa indemnización de que se parte, es imposible prescindir de una tasación 
-pericial. La determinación del justo precio sobre bases fiscales ha de partir de la premisa de 
-que la riqueza imponible fiscalmente establecida, suponga una valoración no sólo objetiva y 
-bien ponderada del bien de que se trate, sino además, rigurosamente al día desde el punto 
-de vista del poder adquisitivo de la moneda. Y se comprende que esto no es siempre posible 
-por la forzosa complejidad de las operaciones evaluatorias, que no se pueden llevar a cabo 
-en plazos tan moderados que se sustraigan a oscilaciones de no escasa significación 
-económica.
-De otro lado, salvo que se entienda que la estimación fiscal constituye lo que desde 
-luego no es, es decir, una declaración administrativa de valoración, eficaz no sólo en la 
-relación fiscal, sino en toda relación con la Administración en que el valor de un bien pueda 
-jugar algún papel, esa estimación debe servir como uno de los elementos que concurran a la 
-determinación del justo precio, pero no ser el criterio de suyo, y exclusivamente, 
-determinante. Esto implicaría volver la espalda a realidades económicas elementales, en las 
-que precisamente el bien expropiado encuentra la referencia de valor más adecuado. Todo 
-ello hace que sea preciso ponderar las valoraciones fiscales con las de mercado y para 
-casos excepcionales dejar abierta la posibilidad de apreciación de circunstancias 
-específicas, que de no tenerse en cuenta provocaría una tasación por completo irrazonable. 
-Estos son los principios que en este punto inspiran la Ley.
-Desde el momento en que, por las razones aludidas, hubo de renunciarse a la 
-determinación automática del justo precio, para dar paso, en mayor o menor medida, a una 
-apreciación de circunstancias específicas del caso, pasaba al primer plano la cuestión del 
-órgano de tasación. Es evidente que el sistema del «tercer perito» que inspira la legislación 
-hasta ahora vigente, reduce en los más de los caso a un papel puramente pasivo la función 
-del órgano que formaliza la resolución, aparte de llevar consigo un juego de plazos de 
-excesivo peso para la agilidad de la acción administrativa. Como es natural, en el 
-procedimiento actual los peritajes de las partes están inspirados en el propio interés de 
-éstas, al que se sobrepone la mediación arbitral del tercer perito; teóricamente cabría pensar 
-que el tercer peritaje decidiera de derecho la cuestión, cuanto que ya, las más de las veces, 
-lo hace de hecho. Pero esta solución es insatisfactoria, tanto desde el punto de vista de los 
-principios —por cuanto supone la dejación en manos privadas de una cuestión en la que 
-están vivamente comprometidos intereses públicos e intereses privados, e implica, por lo 
-tanto, una ruptura con las bases mismas de la justicia administrativa— como en 
-consideración a los supuestos mismos del fallo. En efecto, en cuanto éste debe resultar de la 
-apreciación de bases tasadas de diferente índole y, excepcionalmente, de circunstancias 
-muy singulares que justifiquen en un caso dado el separarse de aquéllas, no es posible dejar 
-todos estos elementos a juicio de una persona calificada por la sola condición de su pericia 
-en tasaciones de cierta índole. Por otra parte, sólo una permanencia en esa función, una NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1911 –
-reiteración en los criterios, un conocimiento de la economía local puede abrir el paso a lo que 
-constituye, sin duda, el ideal en esta materia: objetivar las tasaciones en forma que sean el 
-resultado de la aplicación de criterios generalizados.
-Así se justifica una de las innovaciones más importantes de la Ley: la constitución de los 
-Jurados Provinciales de Expropiación, que vienen a se
+bienes estatales.
 
-## Ficha `sub_div_005` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:302f70d22bfd · fuente: - · ingesta: - -->
+No obstante, el carácter parcial y limitado de estos intentos ha impedido articular una
 
-r órganos en los que se componen las 
-dos funciones, pericial y judicial, escindidas en el sistema actual, pero que reúnen, además, 
-las ventajas que proporciona la permanencia y especialización en la función, la colegiación 
-(que permite llevar a su seno los intereses contrapuestos) y la preparación, al mismo tiempo 
-en los aspectos material y jurídico, de la cuestión a decidir. Ciertamente, estas ventajas 
-están supeditadas en todo al acierto que presida en la composición de estos órganos y 
-condicionadas, por otra parte, a la carga burocrática que lleven consigo. Se han estudiado 
-minuciosamente los dos aspectos, para evitar que se malograr la solución, y se cree haberlo 
-conseguido en las normas propuestas. El artículo treinta y dos fija la composición del Jurado, 
-atribuyendo su presidencia a un Magistrado, con lo que garantiza la objetividad de visión y el 
-rigor judicial del procedimiento y asegura la representación de los intereses financieros y 
-fiscales de la Administración y patrimoniales de la propiedad privada, así como de los de 
-índole técnica, incluyendo finalmente a un Notario, en atención a su conocimiento de las 
-transacciones y a la independencia de su función pública.
-En cuanto al coste de estos organismos, la Ley ha apurado todas las posibilidades para 
-reducirlos al mínimo, y prácticamente se ha conseguido.
-Sobre estas bases, el Jurado de expropiaciones puede llegar a corregir las mayores 
-deficiencias del actual sistema de tasación, del mismo modo que lo han hecho en el 
-extranjero organismos similares; pero, sobre todo, encierra las mayores posibilidades de 
-conseguir —por la preparación de índices y la fijación más precisa de las bases de 
-valoración— llegar algún día a una determinación automática del justo precio.
-Con todo, la crítica del procedimiento depende en grado considerable del acierto que 
-presida su configuración procesal. También en este punto, la comparación de esta Ley con la 
-hasta ahora vigente obliga a admitir que se ha conseguido una notable economía. En la Ley 
-de mil ochocientos setenta y nueve se señalan como plazos: el de ocho días para la 
-designación de peritos (artículo veinte); el de quince, para aceptar o rehusar la oferta de la 
-Administración (artículo veintiséis); quince, para la presentación de la hoja de tasación 
-pericial del propietario (artículo veintisiete); ocho, para la eventual conciliación (artículo 
-veintiocho); ocho, para la designación del tercer perito por el Juez (artículo treinta y uno); 
-treinta, para que éste lleve a cabo la tasación (artículo treinta y tres); treinta, para la 
-resolución por el Gobernador (artículo treinta y cuatro); treinta, para la interposición del 
-recurso, y otros tantos para la resolución que corresponda (artículo treinta y cinco). En total, 
-ciento setenta y cuatro días, sin contar el plazo de un mes para la notificación de la orden 
-resolutoria, y el de dos meses para la interposición del recurso contencioso. El procedimiento 
-que la Ley adopta comprende, en cambio, los siguientes plazos: veinte días, para que la 
-Administración acepte o rehuse y, en su caso, para que, a su vez, formule su hoja de aprecio 
-(artículo treinta), después del plazo de veinte días que para la presentación de la hoja de 
-aprecio tiene el propietario (artículo veintinueve); diez días, para que el propietario acepte o 
-rehuse la formulada por la Administración, en su caso (artículo treinta), y finalmente, en caso 
-de controversia, ocho días para la resolución ejecutoria por el Órgano al efecto establecido 
-(artículo treinta y cuatro). En total, cincuenta y ocho días como duración máxima de los 
-trámites.
-A esta significativa aligeración del procedimiento hay que añadir que, según se ha dicho, 
-cabe esperar en numerosos casos el que se consiga la conformidad de las partes desde el 
-momento en que los aspectos controvertidos vienen, de antemano, atemperados por la 
-necesaria motivación sobre las bases legales de las hojas de aprecio (artículo treinta y siete)
-Con respecto a los bienes inmuebles, se ha distinguido a estos efectos entre fincas 
-urbanas y rústicas. En las primeras se consigue una determinación automática del justiprecio 
-del solar al adoptarse como estimación la que tuvieren asignada a efectos del arbitrio 
-municipal sobre incremento del valor, corregida en un diez por ciento a favor del propietario. 
-En cuanto a los edificios, se ponderan como factores el valor en venta debidamente 
-justificado con arreglo a la situación, destino y estado de la edificación, y la capitalización al 
-interés legal del líquido imponible señalado a efectos de la contribución territorial urbana. En NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1912 –
-cuanto a las fincas rústicas, respecto a las cuales, como es notorio, las valoraciones fiscales 
-no están en general al día, a fin de no prescindir de todo factor automático, se toman en 
-consideración los líquidos imponibles, según catastro o amillaramiento, incrementados en un 
-cinco por ciento en el primer caso, y en un diez por ciento, en el segundo. Estos incrementos 
-deben considerarse teniendo en cuenta que, a efectos de depósito, la Ley de mil novecientos 
-treinta y nueve señalaba los de cinco y veinte por ciento. Del mismo modo que en el caso de 
-las fincas urbanas, la indemnización es el promedio entre este valor fiscal y el valor en venta 
-debidamente acreditado.
-Con respecto a bienes muebles, no era posible utilizar criterios idénticos por la 
-prácticamente ilimitada heterogeneidad del objeto a expropiar. Sin embargo, en el tipo de 
-riqueza mobiliaria que con más frecuencia puede quedar afectado por la expropiación, es 
-decir, la expropiación de empresas cuyo capital aparece incorporado al título de 
-participación, también se ha conseguido una determinación automática al deducir la 
-indemnización de un promedio de elementos rigurosamente precisos, como son la 
-cotización, la capitalización de los beneficios distribuidos en los tres ejercicios 
-inmediatamente anteriores a la expropiación y el valor teórico, según balance, obtenido por 
-la diferencia existente entre el activo real y el pasivo exigible.
-D) Pago y toma de posesión.
-Por lo que al último período del procedimiento se refiere, son de mucho menos alcance 
-las innovaciones de la Ley. Los artículos treinta y siete, treinta y nueve, cuarenta y cuarenta 
-y uno de la hasta ahora vigente han sido respetados, al menos en su contenido esencial, 
-limitándose las rectificaciones a detalles de redacción exigidos por la concordancia con los 
-demás preceptos de la Ley. Singular dificultad ha suscitado, sin embargo, el derecho de 
-reversión que aquélla reconoce en el artículo cuarenta y tres. Se ha visto recogido en este 
-precepto un principio de validez inconcusa, según el cual, frustrándose por una y otra razón 
-la obra o servicio que dio causa a la expropiación, deben remitir en todo lo posible al menos 
-los efectos económicos de ésta. La dificultad radica evidentemente en la determinación 
-concreta del momento a partir del cual puede estimarse que de hecho concurre el supuesto 
-de la reversión. El criterio de la legis
+respuesta integral a las exigencias planteadas por las nuevas condiciones en que ha de
 
-## Ficha `sub_div_006` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:247535f71b0e · fuente: - · ingesta: - -->
+desenvolverse la gestión patrimonial, de tal forma que, en el momento actual, la legislación
 
-lación hasta ahora vigente supedita el ejercicio del 
-derecho a la notificación por la Administración de la no ejecución de la obra, lo que tiene el 
-inconveniente de dejar indefenso al expropiado, al que no se notifica tal determinación. Pero 
-es sumamente difícil dar con una regla adecuada sin poner en peligro todo el instituto de la 
-expropiación. La ley se ha limitado a intentar superar el rígido formalismo que la norma 
-vigente supone, facilitando el ejercicio del derecho cuando la Administración lleve a cabo 
-actos que por su índole impliquen de necesidad el abandono del proyecto primitivo o la 
-imposibilidad de llevarlo a cabo, lo que, por otra parte, habrá de acreditarse en vía 
-administrativa, sin que en tanto no se declare el derecho se produzca alteración alguna en la 
-situación jurídica creada.
-III. Procedimientos especiales
-La amplia concepción que por razones al principio expuestas conviene adoptar en la 
-fijación del ámbito normativo de la Ley, lleva empero consigo no desconocer las 
-peculiaridades que la expropiación puede exigir en ciertos supuestos, sea por la índole del 
-objeto, por la del fin, e incluso en atención a la Administración que lleva a cabo la 
-expropiación.
-El criterio de la legislación hasta ahora vigente es, por supuesto otro. Al concebirse la ley 
-general de expropiación prácticamente, como limitada a las obras públicas del Estado, la 
-Provincia y el Municipio, el legislador se ha visto obligado a regular los supuestos especiales 
-de la expropiación por normas especiales, si bien con frecuencia, allí donde la excepción ha 
-parecido innecesaria, ha adoptado el procedimiento de remitirse a la legislación general. 
-Esta Ley, al ser concebida desde un principio con la pretensión de abarcar en lo posible todo 
-el campo a que pueda alcanzar la expropiación, consta de preceptos que han sido 
-redactados teniendo en cuenta los supuestos peculiares, e incluso, a veces, generalizando 
-las fórmulas que han ido surgiendo en estos procedimientos por estimarlas más valiosas, 
-desde el punto de vista técnico, que las hasta ahora admitidas con carácter general.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1913 –
-En cuanto no ha sido posible la reducción a preceptos únicos, ha parecido en todo caso 
-preferible arbitrar, dentro de la ley, procedimientos especiales en los que en general se ha 
-dejado intacta la legislación vigente, salvo en materias que ningún inconveniente hay en 
-generalizar. Y como se comprende la dificultad de recoger las singularidades de toda la 
-variada gama de expropiaciones que sea útil conservar, cual ocurre con las que llevan a 
-cabo el Patrimonio Forestal del Estado y otras administraciones institucionales, en la 
-cláusula derogatoria se prevé el procedimiento a través del cual ha de hacerse expresa 
-indicación de las disposiciones anteriores sobre la materia que han de continuar en vigor.
-El Capítulo primero del Título III responde a una necesidad que se viene haciendo 
-patente, de día en día, por el volumen de las obras que la Administración acomete: la 
-expropiación de grandes zonas. Multiplicar en estos casos los procedimientos, tomando por 
-base la unidad del bien expropiado, no sólo constituye una carga procesal considerable, sino 
-que además expone a diferencias de justiprecio tanto más sensibles cuanto que la unidad de 
-zona determina por sí sola, al menos hasta cierto punto, una unidad de valor. Por ello, la 
-valoración en abstracto sobre polígonos de terreno o grupos de bienes proporciona la base 
-objetiva de valoración que elimina aquellas diferencias o al menos las somete a los límites 
-de precios máximos y mínimos, sin que debilite las garantías del expropiado, ya que cabe 
-reclamar contra dichos límites en el trámite de información pública, así como después 
-recurrir contra la valoración del bien expropiado dentro de ellos.
-Llevando a sus obligadas consecuencias la categoría de expropiación por interés social, 
-la Ley consagra el Capítulo II de este Título III a un tipo específico dentro de aquélla, esto es, 
-a aquel en que la expropiación viene motivada jurídicamente por el incumplimiento, por parte 
-del propietario, de aquella finalidad que con generalidad ha asignado la ley a determinados 
-bienes. La peculiaridad en tales casos resulta de que la expropiación no es aquí movida por 
-el impulso administrativo, sino que es una consecuencia jurídica latente desde el momento 
-en que el particular no cumple con el fin social, no obstante conminarle con la expropiación 
-la ley que regula su propiedad. El interés de la Administración se centra en conseguir que, 
-efectivamente, el fin se cumpla sin extraer la propiedad del marco jurídico de la economía 
-privada, de modo que, en principio, la Administración vería frustrados sus propósitos si para 
-conseguir aquella aplicación hubiera de expropiar a su favor.
-La ley ha intentado, y cree haberlo conseguido, conciliar las exigencias idénticamente 
-imperativas del respeto a la propiedad privada, evitando la posibilidad de expropiaciones en 
-fraude legal, y del no menor respeto a la función social de esa propiedad, al procurar ordenar 
-un procedimiento que permita hacer posible la expropiación en favor de un particular con 
-garantía en el cumplimiento de la finalidad impuesta por la Ley.
-Los límites estrictos que configuran esta expropiación vienen decididos por la exigencia 
-de que la función social de la propiedad de que se trate, haya sido en concreto determinada 
-por una ley o a lo sumo, que haya sido una ley la que hubiera establecido el interés social 
-concreto de una categoría de bienes, facultando a la Administración para considerar los 
-casos concretos de aplicación de la propia Ley. No se trata, pues, según claramente se 
-precisa en la Ley, de dejar toda propiedad supeditada a la eventualidad de una expropiación 
-por un interés social indefinido o enunciado de modo abstracto, sino simplemente de aquel 
-caso en que la ley fija al propietario una directiva concreta y le conmina con la expropiación, 
-para el supuesto de que lo incumpla. Con ello puede asegurarse que la ley no da en ese 
-punto ni un paso más allá en el orden de las determinaciones político-sociales, sino que se 
-mantiene estrictamente en la línea que ha alcanzado ya la legislación vigente. La 
-contribución de la ley puede decirse que es, a este respecto, de orden puramente técnico, 
-viniendo a generalizar un procedimiento para todos estos casos, a fin de evitar el 
-inconveniente de que el legislador tenga que improvisarlo cada vez que con razones político-
-sociales extienda la aplicación del principio de la función social de la propiedad.
-La estructuración de este procedimiento no ha sido ni mucho menos tarea fácil. Una 
-pauta legal inteligente debe partir, en este punto, de la consideración de que sólo la 
-concurrencia, en alguna medida, del interés social legalmente establecido con el interés del 
-particular fundado en la racional expectativa de un beneficio, puede estimular la adquisición 
-del bien de que se trata en el caso de que el titular, por dejación o por cualquier otro motivo, 
-desoiga el mandato de la ley. No
+sobre bienes públicos se enfrenta al reto de integrar una serie de lagunas y solventar ciertos
 
-## Ficha `sub_div_007` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:12f4ad20629d · fuente: - · ingesta: - -->
+problemas que sólo pueden abordarse con propiedad a través de una completa reforma
 
-rmalmente, sólo la Administración impone a su costa la 
-utilización de un patrimonio, incluso con sacrificio económico, para cumplir una función de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1914 –
-interés social. Esto sentado, se ha estimado que el procedimiento de subastas progresivas 
-con tipos de licitación decreciente es el único, aun cuando en sí mismo no sea ideal, para 
-conseguir actualizar la finalidad social siempre que, siquiera sea en grado mínimo, pueda ser 
-compatible con ella un interés o beneficio del adquirente.
-Especial interés ha dedicado la ley a las expropiaciones que implican traslado de 
-poblaciones motivado por obras públicas de cierta envergadura. La materia ha sido hasta la 
-fecha objeto de medidas adoptadas ante cada caso, y la reiteración de éstos por la política 
-de transformación de nuestra economía acometida por el Estado, denuncia la necesidad de 
-normas generales. La Ley no podía eludir, puesto que entran en el ámbito de la 
-expropiación, los problemas técnicos que singularmente en orden al sistema de garantías 
-suscitan estos traslados en masa, y aun cuando haya de contarse aquí con un desarrollo 
-reglamentario muy cuidadoso, las líneas básicas de la regulación es obligado que figuren en 
-la ley.
-En otro orden de cosas, era del mayor interés considerar la posibilidad de llevar, si no a 
-una unidad de normas, sí al menos a un principio legislativo común, aquella legislación que 
-en los últimos años ha venido surgiendo como eficaz instrumento de la acción social del 
-Estado en el orden agrario. Pero hubiera sido poco conveniente intentar modificaciones de 
-gran alcance en el procedimiento expropiatorio que utiliza para el cumplimiento de sus fines 
-el Instituto Nacional de Colonización, máxime cuando recientemente, con ocasión de la Ley 
-de Transformación y Distribución de la Propiedad de las grandes zonas regables, se han 
-llevado a cabo las reformas precisas en la materia para conseguir una tramitación eficaz.
-El capítulo dedicado a la expropiación por entidades locales no altera fundamentalmente 
-la legislación hasta ahora vigente sino en cuanto ésta pudiera remitirse a la legislación 
-general de expropiación, respetándose las especialidades de la reciente ley de régimen 
-local.
-Los otros dos procedimientos especiales previstos, el de la expropiación que tenga por 
-objeto bienes de valor artístico, histórico y arqueológico, y el referente a expropiaciones por 
-la administración militar, no suponen modificaciones de alcance significativo sobre la 
-legislación hasta ahora vigente en la materia. Su inclusión en tal concepto de procedimientos 
-especiales responde exclusivamente al ya razonado criterio de moderar en lo posible la 
-dispersión de las normas legales y reglamentarias que regulan la expropiación.
-IV. Indemnizaciones por ocupación temporal y otros daños
-Asimismo, fuera de ligerísimas alteraciones de redacción para conseguir una 
-concordancia en el contexto legal o para adaptar los preceptos a la denominación y 
-competencia actual de autoridades y organismos, la materia de ocupaciones temporales 
-aparece en la Ley reproduciendo prácticamente las normas de la legislación hasta ahora 
-vigente. No obstante, en atención al mismo principio de actuación del interés social, se ha 
-configurado también como supuesto de ocupación en el caso de que la Administración, no 
-habiendo atendido el propietario a la finalidad social del bien de su propiedad, tal como 
-estuviera legalmente establecida, estimara conveniente, en vez de proceder a la 
-expropiación, ocupar aquélla a fin de realizar los trabajos precisos para hacer efectiva la 
-aplicación o destino consignados por la ley. Tampoco en este punto se hace otra cosa que 
-intentar una construcción general de numerosos preceptos aislados que han establecido 
-esta solución para casos concretos. La indemnización se determina aquí automáticamente, 
-mediante el abono de una renta apreciada en el valor del líquido imponible. La severidad que 
-en este caso rige la compensación obedece a que de una u otra manera se parte de una 
-infracción de la ley por el particular que deja incumplida la directiva social. Asimismo, se ha 
-previsto que la Administración se reintegre adecuadamente de su actividad caso de 
-conseguirse mejoras, como será lo más frecuente. También se ha incluido en este capítulo la 
-intervención estatal de empresas mercantiles, en los supuestos excepcionales que 
-contempla, de acuerdo con la legislación vigente.
-En el Capítulo segundo del Título IV es donde se ha intentado formular bases legales de 
-la teoría, razonada al principio, de la indemnización por daños. A lo dicho en aquel lugar 
-conviene añadir ahora que los criterios adoptados se inspiran en normas aisladas de nuestra 
-legislación, a la que le falta una formulación explícita del principio de responsabilidad, bien 
-que por lo demás no sean numerosas tales normas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1915 –
-Prescindiendo del artículo ciento veinte, en que se regula la indemnización por daños 
-producidos a consecuencia de las medidas que las autoridades civiles consideren 
-imprescindibles por graves razones de orden o seguridad públicos, epidemias, inundaciones, 
-etc., con lo que no se hace sino dar una forma sistemática a preceptos aislados del 
-Reglamento de epizootias y de la Ley de Aguas, intentando una generalización más 
-comprensiva, debe hacerse una advertencia importante: la previsión contenida en el artículo 
-ciento veintiuno de indemnizar las lesiones provocadas por el funcionamiento normal o 
-anormal de los servicios públicos o la adopción de medidas que, como discrecionales, no 
-sean impugnables en vía contenciosa, no se formula con alcance y términos ilimitados, sino 
-que estrictamente se contraen a las lesiones sobre los bienes y derechos objeto de la Ley de 
-Expropiación; en otra forma, no se hace sino extender el principio de la justa indemnización, 
-desde la privación jurídica de la propiedad por razón de utilidad pública a la privación o 
-menoscabo de la misma acaecida de hecho, como inevitable efecto de la acción 
-administrativa. Ir más allá hubiera sido desbordar los límites técnicos que el objeto impone a 
-una ley de expropiación.
-V. Garantías jurisdiccionales
-En la medida en que la Ley ha apreciado la necesidad de configurar la expropiación, 
-considerando todo el campo a que hay se extiende la acción de la Administración, se ha 
-hecho cargo de la necesidad de compensar jurídicamente tan amplio desarrollo con un 
-sistema eficaz de garantías, que fueran la proyección técnica del solemne principio 
-consagrado por el artículo treinta y dos del Fuero de los Españoles.
-La expropiación irregular, cuyo concepto se construye en el artículo ciento veinticinco 
-dentro de los límites de las garantías del artículo citado del Fuero, ha sido tratada, conforme 
-al criterio tradicional de nuestra legislación, como un caso en el que la normal excepción que 
-defiende a la Administración, frente a los interdictos, es a su vez objeto de excepción. Y 
-dentro d
+legal.
 
-## Ficha `sub_div_008` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:38547110d55b · fuente: - · ingesta: - -->
+Entre las cuestiones que deben afrontarse de forma perentoria se encuentra, en primer
 
-de reversión, sin embargo, en los casos siguientes:
-a) Cuando simultáneamente a la desafectación del fin que justificó la expropiación se 
-acuerde justificadamente una nueva afectación a otro fin que haya sido declarado de utilidad 
-pública o interés social. En este supuesto la Administración dará publicidad a la sustitución, 
-pudiendo el primitivo dueño o sus causahabientes alegar cuanto estimen oportuno en 
-defensa de su derecho a la reversión, si consideran que no concurren los requisitos exigidos 
-por la ley, así como solicitar la actualización del justiprecio si no se hubiera ejecutado la obra 
-o establecido el servicio inicialmente previstos.
-b) Cuando la afectación al fin que justificó la expropiación o a otro declarado de utilidad 
-pública o interés social se prolongue durante diez años desde la terminación de la obra o el 
-establecimiento del servicio.
-3. Cuando de acuerdo con lo establecido en los apartados anteriores de este artículo 
-proceda la reversión, el plazo para que el dueño primitivo o sus causahabientes puedan 
-solicitarla será el de tres meses, a contar desde la fecha en que la Administración hubiera NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1926 –
-notificado el exceso de expropiación, la desafectación del bien o derecho expropiados o su 
-propósito de no ejecutar la obra o de no implantar el servicio.
-En defecto de esta notificación, el derecho de reversión podrá ejercitarse por el 
-expropiado y sus causahabientes en los casos y con las condiciones siguientes:
-a) Cuando se hubiera producido un exceso de expropiación o la desafectación del bien o 
-derecho expropiados y no hubieran transcurrido veinte años desde la toma de posesión de 
-aquéllos.
-b) Cuando hubieran transcurrido cinco años desde la toma de posesión del bien o 
-derecho expropiados sin iniciarse la ejecución de la obra o la implantación del servicio.
-c) Cuando la ejecución de la obra o las actuaciones para el establecimiento del servicio 
-estuvieran suspendidas más de dos años por causas imputables a la Administración o al 
-beneficiario de la expropiación sin que se produjera por parte de éstos ningún acto expreso 
-para su reanudación.
-4. La competencia para resolver sobre la reversión corresponderá a la Administración en 
-cuya titularidad se halle el bien o derecho en el momento en que se solicite aquélla o a la 
-que se encuentre vinculado el beneficiario de la expropiación, en su caso, titular de los 
-mismos.
-5. En las inscripciones en el Registro de la Propiedad del dominio y demás derechos 
-reales sobre bienes inmuebles adquiridos por expropiación forzosa se hará constar el 
-derecho preferente de los reversionistas frente a terceros posibles adquirentes para 
-recuperar el bien o derecho expropiados de acuerdo con lo dispuesto en este artículo y en el 
-siguiente, sin cuya constancia registral el derecho de reversión no será oponible a los 
-terceros adquirentes que hayan inscrito los títulos de sus respectivos derechos conforme a lo 
-previsto en la Ley Hipotecaria.
-Artículo cincuenta y cinco.  
-1. Es presupuesto del ejercicio del derecho de reversión la restitución de la 
-indemnización expropiatoria percibida por el expropiado, actualizada conforme a la evolución 
-del índice de precios al consumo en el período comprendido entre la fecha de iniciación del 
-expediente de justiprecio y la de ejercicio del derecho de reversión. La determinación de este 
-importe se efectuará por la Administración en el mismo acuerdo que reconozca el derecho 
-de reversión.
-2. Por excepción, si el bien o derecho expropiado hubiera experimentado cambios en su 
-calificación jurídica que condicionaran su valor o hubieran incorporado mejoras 
-aprovechables por el titular de aquel derecho o sufrido menoscabo de valor, se procederá a 
-una nueva valoración del mismo, referida a la fecha de ejercicio del derecho, fijada con 
-arreglo a las normas contenidas en el capítulo III del Título II de esta Ley.
-3. La toma de posesión del bien o derecho revertido no podrá tener lugar sin el previo 
-pago o consignación del importe resultante conforme a los apartados anteriores. Dicho pago 
-o consignación deberá tener lugar en el plazo máximo de tres meses desde su 
-determinación en vía administrativa, bajo pena de caducidad del derecho de reversión y sin 
-perjuicio de la interposición de recurso contencioso-administrativo. En este último caso, las 
-diferencias que pudieran resultar de la sentencia que se dicte deberán, asimismo, 
-satisfacerse o reembolsarse, según proceda, incrementadas con los intereses devengados al 
-tipo de interés legal desde la fecha del primer pago en el plazo de tres meses desde la 
-notificación de la sentencia bajo pena de caducidad del derecho de reversión en el primer 
-supuesto.
-CAPÍTULO V
-Responsabilidad por demora
-Artículo cincuenta y seis.  
-Cuando hayan transcurrido seis meses desde la iniciación legal del expediente 
-expropiatorio sin haberse determinado por resolución definitiva el justo precio de las cosas o 
-derechos, la Administración expropiante culpable de la demora estará obligada a abonar al NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1927 –
-expropiado una indemnización que consistirá en el interés legal del justo precio hasta el 
-momento en que se haya determinado, que se liquidará con efectos retroactivos, una vez 
-que el justiprecio haya sido efectuado.
-Artículo cincuenta y siete.  
-La cantidad que se fije definitivamente como justo precio devengará el interés legal 
-correspondiente a favor del expropiado, hasta que se proceda a su pago y desde el 
-momento en que hayan transcurrido los seis meses a que se refiere el artículo cuarenta y 
-ocho.
-Artículo cincuenta y ocho.  
-Si transcurrieran cuatro años sin que el pago de la cantidad fijada como justo precio se 
-haga efectivo o se consigne, habrá de procederse a evaluar de nuevo las cosas o derechos 
-objeto de expropiación, con arreglo a los preceptos contenidos en el Capítulo III del presente 
-Título.
-Una vez efectuado el pago o realizada la consignación, aunque haya trascurrido el plazo 
-de cuatro años, no procederá el derecho a la retasación.
-TÍTULO III
-Procedimientos especiales
+lugar, la definición del marco estatal que debe servir de referencia a las distintas
+
+Administraciones en cuanto legislación básica en materia de bienes públicos.
+
+De igual forma, parece necesario reconducir la fragmentación normativa que aqueja a la
+
+legislación aplicable a los patrimonios públicos del sector estatal, especialmente censurable
+
+si se considera que tal fragmentación ya fue denunciada por la Ley de Bases del Patrimonio
+
+del Estado como el primero de los vicios de nuestro ordenamiento en este ámbito. El
+
+"proceso puramente administrativo", de elaboración del sistema de la legislación patrimonial,
+
+que veladamente reprobaba aquel texto de 1962, parece haberse impuesto, una vez más, a
+
+la racionalidad legislativa y, en el momento actual, el Decreto 1022/1964, de 15 de abril, por
+
+el que se aprueba el texto articulado de la Ley de Bases del Patrimonio del Estado en cuanto
+
+disposición reguladora del patrimonio de la Administración General del Estado y la Ley
+
+6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del
+
+Estado, como norma que recoge el régimen patrimonial general a que deben ajustarse los
+
+organismos públicos, se encuentran desbordadas por una multiplicidad de disposiciones que
+
+han instaurado regímenes peculiares de administración para ciertas masas integradas en el
+
+patrimonio del Estado o reglas especiales para los bienes de ciertos organismos.
+
+El relativo desfase del Decreto 1022/1964, de 15 de abril, por el que se aprueba el texto
+
+articulado de la Ley de Bases del Patrimonio del Estado, a pesar de su perfección técnica
+
+unánimemente reconocida y, en conexión con este último rasgo, el anclaje de la ley en una
+
+concepción eminentemente estática de la gestión patrimonial, ampliamente superada por las
+
+aproximaciones más dinámicas, inspiradas por el principio de movilización eficiente de los
+
+activos, que hoy informan los sistemas de administración de bienes en los países de nuestro
+
+entorno y en las grandes corporaciones, constituyen problemas cuyo tratamiento tampoco
+
+puede diferirse.
+
+El transcurso del tiempo, por último, ha generado una progresiva descoordinación,
+
+siquiera sea en aspectos jurídico-formales, entre el Decreto 1022/1964, de 15 de abril, por el
+
+que se aprueba el texto articulado de la Ley de Bases del Patrimonio del Estado y otros
+
+bloques normativos que integran el núcleo básico regulador de la actividad y funcionamiento
+
+de la Administración.
+
+Reaccionando frente a esta situación, la Ley del Patrimonio de las Administraciones
+
+Públicas pretende sentar las bases normativas para la formulación y desarrollo de una
+
+política global relativa a la gestión de los bienes públicos estatales, abordar los diferentes
+
+problemas que plantean las relaciones entre las distintas Administraciones públicas en
+
+materia patrimonial, efectuar una detenida revisión de las normas que rigen la administración
+
+de bienes y actualizar la regulación del patrimonio público empresarial.
+
+II
+
+Una de las preocupaciones fundamentales de la ley ha sido hacer posible la articulación
+
+de una política patrimonial integral para el sector estatal, que permita superar el
+
+fraccionamiento de los sistemas de administración de los bienes públicos y coordinar su
+
+gestión con el conjunto de políticas públicas señaladamente, las políticas de estabilidad
+
+presupuestaria y de vivienda.
+
+A partir de este planteamiento inicial, se ha entendido que la política patrimonial debe
+
+estar definida por la globalidad de su alcance, su coordinación centralizada y su apoyo en
+
+unos principios básicos explicitados por la propia ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 1973 –
+
+## Ficha `sub_div_003` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:a2870f289f7d · fuente: - · ingesta: - -->
+
+La aprobación de esta legislación básica satisface dos requerimientos esenciales, desde
+
+el punto de vista técnico jurídico, para el ordenamiento patrimonial: por un lado, cerrar, por
+
+su vértice superior, el bloque regulador de los bienes de las Administraciones públicas
+
+satisfaciendo una demanda planteada no sólo por normas estatales, sino también por los
+
+ordenamientos autonómicos y, por otro, eliminar la inseguridad jurídica que genera tener que
+
+extraer las bases de la legislación sobre patrimonio por vía interpretativa de unas normas
+
+que no han sido dictadas con esta finalidad, problema que ha aflorado en los contenciosos
+
+que han llegado al Tribunal Constitucional y que repercute negativamente en la labor
+
+legislativa autonómica, que ha de moverse en una zona caracterizada por su indefinición.
+
+Además de estas normas básicas, otras disposiciones de la ley serán aplicables a todas
+
+las Administraciones públicas por tratarse de normas civiles (artículo 149.1.8.ª), normas
+
+procesales (artículo l49.1.6.ª), normas sobre régimen económico de la Seguridad Social
+
+(artículo 149.1.17.ª), o legislación sobre expropiación forzosa (artículo 149.1.18.ª).
+
+Al lado de la delimitación de las normas generales del régimen patrimonial de las
+
+Administraciones públicas, la enunciación de los principios que deben informar las relaciones
+
+entre ellas en este ámbito es una novedad de la ley, cuya redacción en este punto se inspira
+
+en la Ley de Costas y en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las
+
+Administraciones Públicas y del Procedimiento Administrativo Común.
+
+La cooperación y colaboración son principios que tienen un valor central para la
+
+ordenación de estas relaciones en la medida en que su real aplicación y pleno
+
+desenvolvimiento pueden coadyuvar de forma decisiva a que los bienes y derechos públicos
+
+sean empleados de la forma más eficiente posible al servicio de los fines a que están
+
+destinados. Junto a éstos, otros principios recogidos en el texto legal son los de lealtad
+
+institucional, información mutua, asistencia, respeto a las respectivas competencias y
+
+ponderación en su ejercicio de la totalidad de los intereses públicos en presencia.
+
+Como trasunto orgánico de estos enunciados, se institucionaliza una Conferencia
+
+Sectorial de Política Patrimonial, con la misión de canalizar las relaciones de coordinación y
+
+cooperación entre la Administración General del Estado y las comunidades autónomas en
+
+esta materia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 1975 –
+
+IV
+
+La gestión patrimonial, cuyo núcleo normativo fundamental se recoge en el título V de la
+
+ley, constituye el eje central de su regulacion.
+
+En relación con la base jurídica de la gestión de los bienes y derechos públicos se ha
+
+procedido, en primer término, a revisar la integración de la legislación patrimonial con las
+
+leyes generales reguladoras de la actividad administrativa, actualizando las remisiones y
+
+reenvíos, y poniendo en concordancia las soluciones normativas adoptadas.
+
+En segundo lugar, la ley ha buscado ampliar las posibilidades de actuación de la
+
+Administración en este ámbito y la incorporación al acervo de la gestión patrimonial de
+
+nuevas categorías negociales, para lo cual ha sancionado formalmente la regulación de
+
+algunos negocios que ya gozan de una cierta tipicidad en la práctica patrimonial, y ha
+
+ofrecido cobertura expresa a determinadas actuaciones, que, siendo usuales en el tráfico, no
+
+encuentran, sin embargo, un claro acomodo en la legislación vigente.
+
+En este mismo plano jurídico-formal, finalmente, la ley ha abordado una decidida
+
+simplificación procedimental, con el objetivo de aproximar los tiempos de la gestión a la
+
+celeridad exigida por el mercado en el plano externo, y demandada internamente por los
+
+diferentes órganos de la Administración General del Estado y sus organismos públicos, en
+
+cuanto destinatarios o beneficiarios de la actuación del Ministerio de Hacienda en este
+
+ámbito. Bajo esta óptica, se han suprimido determinados trámites considerados
+
+innecesarios, redundantes o de escaso valor a la hora de aportar elementos de juicio
+
+relevantes al órgano decisor, manteniendo y potenciando los necesarios para asegurar la
+
+oportunidad (memorias e informes), adecuación de la operación a las condiciones del
+
+mercado e idoneidad del bien (tasaciones e informes periciales) y corrección jurídica
+
+(informe de la Abogacía del Estado) del negocio a concluir. En cualquier caso, esta
+
+simplificación de trámites y racionalización de los procedimientos se ha efectuado con un
+
+respeto escrupuloso a los principios de objetividad y transparencia en la gestión y sin merma
+
+de los necesarios controles.
+
+Por lo que afecta a los medios materiales, la ley se compromete sin reservas con la
+
+plena utilización de medios electrónicos, informáticos y telemáticos en todos los ámbitos de
+
+la gestión patrimonial y, especialmente, en aquellos que requieren de una fluida relación con
+
+terceros.
+
+Por último, se ha prestado una particular atención a articular un conjunto coherente de
+
+procedimientos, instrumentos técnicos y potestades de actuación enderezados a conseguir
+
+la máxima eficiencia en la utilización de los espacios destinados a alojar oficinas y
+
+dependencias administrativas. A estos efectos, se prevé el desarrollo de diversas
+
+actuaciones dirigidas a optimizar su uso sobre la base de planes aprobados por el Consejo
+
+de Ministros y ejecutados por el Ministerio de HaciendaDirección General del Patrimonio del
+
+Estado, órgano éste al que se reconocen amplias facultades para supervisar la utilización de
+
+edificios por la Administración.
+
+V
+
+Las previsiones sobre el patrimonio público empresarial emplazan dentro de ámbitos de
+
+actuación reglados tanto a sujetos de Derecho público como a agentes de Derecho privado.
+
+La amplitud con la que se definen los sujetos a los que serán de aplicación sus previsiones
+
+pretende abarcar todas las unidades económicas vinculadas a la Administración General del
+
+Estado susceptibles de ser consideradas empresas, incluyendo las sociedades mercantiles
+
+en las que el Estado ostenta posiciones de control aun sin tener la mayoría del capital.
+
+Pieza principal de este núcleo normativo es el diseño de un nuevo esquema de
+
+relaciones del Ministerio de Hacienda con las entidades públicas empresariales, del que son
+
+elementos fundamentales la consideración de los fondos propios de estas entidades como
+
+parte del patrimonio de la Administración General del Estado, análogamente al capital de las
+
+sociedades mercantiles, y la atribución al Ministro de Hacienda de determinadas decisiones
+
+en materia de gestión estratégica.
+
+Por último, dentro de las sociedades mercantiles estatales, se prevén normas especiales
+
+para aquellas cuyo capital corresponde íntegramente a la Administración General del Estado
+
+o a sus organismos públicos y que tienen una neta vocación instrumental. Debido a estas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+## Ficha `sub_div_004` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:18663be4a40f · fuente: - · ingesta: - -->
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 1976 –
+
+características, estas sociedades son exceptuadas del cumplimiento de algunas
+
+prescripciones del Real Decreto Legislativo 1564/1989, de 22 de diciembre, por el que se
+
+aprueba el texto refundido de la Ley de Sociedades Anónimas para facilitar su gestión y se
+
+someten a un régimen de funcionamiento con competencias compartidas entre el Ministerio
+
+de tutela responsable de la política instrumental y el Ministerio de Hacienda.
+
+TÍTULO PRELIMINAR
+
+Disposiciones generales
+
 CAPÍTULO I
-De la expropiación por zonas o grupos de bienes
-Artículo cincuenta y nueve.  
-Cuando la Administración tenga que expropiar grandes zonas territoriales o series de 
-bienes susceptibles de una consideración de conjunto, el Consejo de Ministros podrá 
-acordar, mediante Decreto, la aplicación del procedimiento expropiatorio especial regulado 
-en este capítulo.
-Artículo sesenta.  
-Por el acuerdo del Consejo de Ministros a que se refiere el artículo anterior, se entenderá 
-cumplido el trámite de declaración de la necesidad de la ocupación de los bienes que hayan 
-de ser expropiados según el proyecto y replanteo aprobados, y los reformados posteriores.
-Artículo sesenta y uno.  
-A efectos del justiprecio, la Administración formulará un proyecto de clasificación de las 
-zonas o clases de bienes a expropiar en polígonos o grupos determinados, según la 
-diferente naturaleza económica de los mismos
 
-## Ficha `sub_div_009` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:8eb7b841dfb2 · fuente: - · ingesta: - -->
+Objeto y ámbito de aplicación
 
-El expediente será único en los casos en que el objeto de la expropiación 
-pertenezca en comunidad a varias personas, o cuando varios bienes constituyan una unidad 
-económica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1920 –
-Artículo veintisiete.  
-Se entenderá que existe unidad económica, a los efectos del artículo anterior:
-1. Si se trata de fincas rústicas o urbanas, cuando se hallen inscritas o fueren 
-susceptibles de inscripción bajo un mismo número, de acuerdo con los dispuesto en la Ley 
-Hipotecaria.
-2. En el supuesto de cosas muebles, cuando exista una universidad de hecho o de 
-derecho.
-Artículo veintiocho.  
-Si el objeto de la expropiación forzosa estuviere constituido por valores mobiliarios, se 
-formarán tantas piezas separadas como clases de títulos hubiesen de expropiarse, 
-atendiendo a las características que puedan influir en su valoración.
-Artículo veintinueve.  
-1. En cada uno de los expediente así formados la Administración requerirá a los 
-propietarios para que en el plazo de veinte días, a contar desde el siguiente al de la 
-notificación, presenten hoja de aprecio, en la que se concrete el valor en que estimen el 
-objeto que se expropia, pudiendo aducir cuantas alegaciones estimen pertinentes.
-2. La valoración habrá de ser forzosamente motivada y podrá estar avalada por la firma 
-de un perito, cuyos honorarios habrán de acomodarse a las tarifas que apruebe la 
-Administración, siendo siempre estos gastos de cuenta de los propietarios.
-Artículo treinta.  
-1. La Administración expropiante habrá de aceptar o rechazar la valoración de los 
-propietarios en igual plazo de veinte días. En el primer caso se entenderá determinado 
-definitivamente el justo precio, y la Administración procederá al pago del mismo, como 
-requisito previo a la ocupación o disposición.
-2. En el segundo supuesto, la Administración extenderá hoja de aprecio fundada del 
-valor del objeto de la expropiación, que se notificará al propietario, el cual, dentro de los diez 
-días siguientes, podrá aceptarla lisa y llanamente o bien rechazarla, y en este segundo caso 
-tendrá derecho a hacer las alegaciones que estime pertinentes, empleando los métodos 
-valorativos que juzgue más adecuados para justificar su propia valoración a los efectos del 
-artículo cuarenta y tres, y asimismo a aportar las pruebas que considere oportunas en 
-justificación de dichas alegaciones.
-Artículo treinta y uno.  
-Si el propietario rechazara el precio fundado ofrecido por la Administración, se pasará el 
-expediente de justiprecio al Jurado provincial de expropiación.
-Artículo treinta y dos.  
-1. El Jurado provincial de expropiación, que se constituirá en cada capital de provincia, 
-estará formado por un Presidente, que lo será el Magistrado que designe el Presidente de la 
-audiencia correspondiente, y los siguientes cuatro vocales:
-a) Un Abogado del Estado de la respectiva Delegación Hacienda.
-b) Dos funcionarios técnicos designados por la Delegación de Hacienda de la provincia, 
-que serán nombrados según la naturaleza de los bienes a expropiar.
-c) Por un representante de la Cámara Agraria Provincial, cuando la expropiación se 
-refiera a propiedad rústica y en los demás casos, por un representante de la Cámara de la 
-Propiedad Urbana; Cámara de Comercio, Industria y Navegación, Colegio profesional u 
-Organización empresarial, según la índole de los bienes o derechos objeto de la 
-expropiación.
-d) Un Notario de libre designación por el Decano del Colegio Notarial correspondiente.
-e) El Interventor territorial de la provincia o persona que legalmente le sustituya.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1921 –
-2. Se constituirán Jurados de expropiación en las ciudades de Ceuta y Melilla, de 
-composición análoga a la expresada en los párrafos anteriores, y presididos por el Juez de 
-Primera Instancia de cada una de dichas plazas.
-Artículo treinta y tres.  
-1. Para que los Jurados de expropiación puedan válidamente constituirse y adoptar 
-acuerdos será precisa, en primera convocatoria, la asistencia de todos sus miembros, y en 
-segunda, la del Presidente y dos Vocales, uno de los cuales será el mencionado en el 
-apartado a) o en el b) del artículo anterior, y el otro el del apartado c) o el d) de dicho 
-artículo.
-2. Los Jurados decidirán por mayoría de votos sobre los asuntos objeto de su 
-competencia.
-3. En el Reglamento que se dicte en ejecución de esta ley se regulará todo lo relativo al 
-régimen de incompatibilidades, excusas, asistencias, dietas, que habrán de ser a cargo del 
-expropiante, sanciones y sustituciones de los miembros de los Jurados de expropiación.
-4. Las funciones administrativas y subalternas de los Jurados que se crean por esta Ley 
-estarán a cargo del personal adscrito a los Gobiernos civiles, en los que se organizarán los 
-servicios necesarios, actuando de Secretario de aquél un funcionario del Cuerpo Técnico-
-administrativo designado por el Gobernador.
-Artículo treinta y cuatro.  
-El Jurado de Expropiación, a la vista de las hojas de aprecio formuladas por los 
-propietarios y por la Administración, decidirá ejecutoriamente sobre el justo precio que 
-corresponda a los bienes o derechos objeto de la expropiación.
-Artículo treinta y cinco.  
-1. La resolución del Jurado de expropiación habrá de ser necesariamente motivada, 
-razonándose los criterios de valoración seguidos por el mismo en relación con lo dispuesto 
-en esta Ley.
-2. Esta resolución, que se notificará a la Administración y al propietario, ultimará la vía 
-gubernativa y contra la misma procederá tan sólo el recurso contencioso-administrativo.
-3. La fecha del acuerdo constituirá el término inicial para la caducidad de la valoración 
-establecida en el artículo 58 de esta Ley.
-Artículo treinta y seis.  
-1. Las tasaciones se efectuarán con arreglo al valor que tengan los bienes o derechos 
-expropiables al tiempo de iniciarse el expediente de justiprecio, sin tenerse en cuenta las 
-plusvalías que sean consecuencia directa del plano o proyecto de obras que dan lugar a la 
-expropiación y las previsibles para el futuro.
-2. Las mejoras realizadas con posterioridad a la incoación del expediente de 
-expropiación no serán objeto de indemnización, a no ser que se demuestre que eran 
-indispensables para la conservación de los bienes. Las anteriores son indemnizables, salvo 
-cuando se hubieran realizado de mala fe.
-Artículo treinta y siete.  
-Las tasaciones del propietario, la Administración expropiante y el Jurado Provincial de 
-Expropiación habrán de ajustarse en todo caso, salvo lo previsto en el artículo cuarenta y 
-tres de esta Ley, a las normas de valoración que se establecen en los artículos siguientes.
-Artículo treinta y ocho.  
-(Derogado)
-Artículo treinta y nueve.  
-(Derogado)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1922 –
-Artículo cuarenta.  
-Las obligaciones, acciones, cuotas y demás modalidades de participación en el capital o 
-en los beneficios de empresas mercantiles se estimarán en la med
+## Ficha `sub_div_005` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:daf6f3feda4b · fuente: - · ingesta: - -->
 
-## Ficha `sub_div_010` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:b7708848433e · fuente: - · ingesta: - -->
+Artículo 1.  Objeto de la ley.
+Esta ley tiene por objeto establecer las bases del régimen patrimonial de las 
+Administraciones públicas, y regular, de conformidad con lo dispuesto en el artículo 132 de la 
+Constitución, la administración, defensa y conservación del Patrimonio del Estado.
 
-ia aritmética que resulte 
-de aplicar los siguientes criterios valorativos:
-1) La cotización media en el año anterior a la fecha de apertura del expediente.
-2) La capitalización al tipo de interés legal del beneficio promedio de la Empresa en los 
-tres ejercicios sociales anteriores.
-3) El valor teórico de los títulos objeto de expropiación. Se entenderá por valor teórico la 
-diferencia entre activo real y pasivo exigible en el último balance aprobado.
-Artículo cuarenta y uno.  
-1. La determinación del justo precio de las concesiones administrativas cuya legislación 
-especial no contenga normas de valoración en casos de expropiación o de rescate, se 
-ajustará a las reglas siguientes:
-Primera. Cuando se trate de concesiones perpetuas de bienes de dominio público que 
-tengan establecido un canon concesional, se evaluará la concesión a tenor del artículo 
-treinta y nueve, descontándose de la cantidad que resulte el importe capitalizado al interés 
-legal del canon concesional.
-Segunda. Cuando se trate de concesiones de servicios público o de concesiones 
-mineras otorgadas en fecha anterior a tres años, el precio se establecerá por el importe 
-capitalizado al interés legal de los rendimientos líquidos de la concesión en los tres últimos 
-años, teniendo en cuenta, en su caso, el plazo de reversión. Sin embargo, en ningún caso el 
-precio podrá ser inferior al valor material de las instalaciones de que disponga la concesión y 
-que estén afectas a la misma, teniendo en cuenta, en el caso de concesiones temporales, el 
-valor de amortización de estas instalaciones, considerando el plazo que resta para la 
-reversión.
-Tercera. En las concesiones a que se refiere el número anterior, que llevasen menos de 
-tres años establecidas o que no estuviesen en funcionamiento por estar todavía dentro del 
-plazo de instalación, la determinación del precio se ajustará a las normas del artículo 
-cuarenta y tres.
-2. Las normas del párrafo anterior serán de aplicación para la expropiación de 
-concesiones de minas de minerales especiales de interés militar y de minerales radiactivos, 
-salvo en lo relativo, en cuanto a estos últimos, a las indemnizaciones y premios por 
-descubrimiento establecidos en la legislación especial.
-Artículo cuarenta y dos.  
-La determinación del justo precio de los derechos reales sobre bienes inmuebles se 
-practicará con arreglo a las normas de valoración señaladas por la vigente legislación del 
-impuesto sobre derechos reales.
-Artículo cuarenta y tres.  
-1. No obstante lo dispuesto en los artículos anteriores, tanto el propietario como la 
-Administración podrán llevar a cabo la tasación aplicando los criterios estimativos que 
-juzguen más adecuados, si la evaluación practicada por las normas que en aquellos 
-artículos se fijan no resultare, a su juicio, conforme con el valor real de los bienes y derechos 
-objeto de la expropiación, por ser éste superior o inferior a aquélla. El Jurado provincial de 
-expropiación también podrá hacer aplicación de este artículo cuando considere que el precio 
-obtenido con sujeción a las reglas de los anteriores resulte notoriamente inferior o superior al 
-valor real de los bienes, haciendo uso de los criterios estimativos que juzgue más 
-adecuados.
-2. El régimen estimativo a que se refiere el párrafo anterior:
-a) No será en ningún caso de aplicación a las expropiaciones de bienes inmuebles, para 
-la fijación de cuyo justiprecio se estará exclusivamente al sistema de valoración previsto en 
-la ley que regule la valoración del suelo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1923 –
-b) Solo será de aplicación a las expropiaciones de bienes muebles cuando éstos no 
-tengan criterio particular de valoración señalado por leyes especiales.
-3. En los supuestos previstos en el párrafo primero de este artículo comenzarán, desde 
-luego, por evaluar los bienes o derechos expropiados con arreglo a las normas de valoración 
-que se señalan en esta Ley, pero al mismo tiempo podrá proponer el propietario o la 
-Administración, y decidir en definitiva el Jurado, las rectificaciones que, a su juicio, deban ser 
-introducidas, en alza o en baja, en el justiprecio, fundamentado, con el mayor rigor y detalle, 
-las modificaciones propuestas.
-Artículo cuarenta y cuatro.  
-En los casos de expropiación de fincas arrendadas, la Administración o entidad 
-expropiante hará efectiva al arrendatario, previa fijación por el Jurado de Expropiación, la 
-indemnización que corresponda, aplicándose para determinar su cuantía las normas de la 
-legislación de Arrendamientos.
-Artículo cuarenta y cinco.  
-Cuando en el momento de la ocupación existan cosechas pendientes o se hubieran 
-efectuado labores de barbechera, se indemnizará de las mismas a quien corresponda.
-Artículo cuarenta y seis.  
-En el supuesto del artículo veintitrés, cuando la Administración rechace la expropiación 
-total, se incluirá en el justiprecio la indemnización por los perjuicios que se produzcan a 
-consecuencia de la expropiación parcial de la finca.
-Artículo cuarenta siete.  
-En todos los casos de expropiación se abonará al expropiado, además del justo precio 
-fijado en la forma establecida en los artículos anteriores, un cinco por ciento como premio de 
-afección.
-CAPÍTULO IV
-Del pago y toma de posesión
-Artículo cuarenta y ocho.  
-1. Una vez determinado el justo precio, se procederá al pago de la cantidad que resultare 
-en el plazo máximo de seis meses.
-2. El pago se verificará mediante talón nominativo al expropiado o por transferencia 
-bancaria, en el caso en que el expropiado haya manifestado su deseo de recibir el precio 
-precisamente por este medio.
-Artículo cuarenta y nueve.  
-El pago del precio estará exento de toda clase de gastos, de impuestos y gravámenes o 
-arbitrios del Estado, Provincia o Municipio, incluso el de pagos del Estado.
-Artículo cincuenta.  
-1. Cuando el propietario rehusare recibir el precio o cuando existiere cualquier litigio o 
-cuestión entre el interesado y la Administración, se consignará el justiprecio por la cantidad 
-que sea objeto de discordia en la Caja General de Depósitos, a disposición de la autoridad o 
-Tribunal competente.
-2. El expropiado tendrá derecho a que se le entregue, aunque exista litigio o recurso 
-pendiente, la indemnización hasta el límite en que exista conformidad entre aquél y la 
-Administración, quedando en todo caso subordinada dicha entrega provisional al resultado 
-del litigio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1924 –
-Artículo cincuenta y uno.  
-Hecho efectivo el justo precio, o consignado en la forma prevista en el artículo anterior, 
-podrá ocuparse la finca por vía administrativa o hacer ejercicio del derecho expropiado, 
-siempre que no se hubiera hecho ya en virtud del procedimiento excepcional regulado en el 
-artículo siguiente.
-A los efectos de lo dispuesto en el artículo 91.2 de la Ley Orgánica 6/1985, de 1 de julio, 
-del Poder Judicial, y 8.5 de la Ley 29/1998, de 13 de julio, de la Jurisdicción Contencioso-
-Administrativa, únicamente tendrán la consideración de lugares cuyo
+Artículo 2.  Ámbito de aplicación.
+1. El régimen jurídico patrimonial de la Administración General del Estado y de los 
+organismos públicos vinculados a ella o dependientes de la misma se regirá por esta ley.
+2. Serán de aplicación a las comunidades autónomas, entidades que integran la 
+Administración local y entidades de derecho público vinculadas o dependientes de ellas los 
+artículos o partes de los mismos enumerados en la disposición final segunda.
+CAPÍTULO II
+Patrimonio de las Administraciones públicas
 
-## Ficha `sub_div_011` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:7fd1524e5b8c · fuente: - · ingesta: - -->
+Artículo 3.  Concepto.
+1. El patrimonio de las Administraciones públicas está constituido por el conjunto de sus 
+bienes y derechos, cualquiera que sea su naturaleza y el título de su adquisición o aquel en 
+virtud del cual les hayan sido atribuidos.
+2. No se entenderán incluidos en el patrimonio de las Administraciones públicas el 
+dinero, los valores, los créditos y los demás recursos financieros de su hacienda ni, en el 
+caso de las entidades públicas empresariales y entidades análogas dependientes de las 
+comunidades autónomas o corporaciones locales, los recursos que constituyen su tesorería.
 
-el supuesto de expropiación no regular se ha incluido como caso concreto el de vicio 
-en el procedimiento expropiatorio declarado por sentencia firme, siendo aquél de tal entidad 
-que impidiere a la Administración la legal ocupación del bien.
-La especial mención de las acciones posesorias no implica imposibilidad de utilizar otros 
-medios procesales reconocidos por las Leyes, sino que, como se ha dicho, aquella mención 
-resulta obligada a fin de neutralizar la regla general prohibitiva de los interdictos contra la 
-Administración. Por ello, y por aducir un ejemplo concreto, se ha omitido toda referencia al 
-procedimiento del artículo cuarenta y uno de la Ley Hipotecaria, ya que habiéndose 
-reconocido por distintas vías que puede utilizarse contra la Administración, era innecesario 
-aludir al mismo de modo expreso.
-Cuidadosamente se ha estudiado la conveniencia de mantener o no el límite mínimo de 
-lesión económica de la indemnización, establecido por el artículo treinta y cinco de la Ley 
-hasta ahora vigente, al reconocer recursos contenciosos en cuanto al fondo, sólo para el 
-caso de que la lesión alcance cuando menos la sexta parte del verdadero justiprecio. En el 
-orden de los principios se ha estimado evidente que, en general, si bien no es deseable 
-supeditar la protección procesal a la entidad económica del daño, es, desde un punto de 
-vista de la economía procesal, negativo un sistema que obligue a poner en marcha todo el 
-aparato procesal, incluso faltando toda base de interés o siendo éste insignificante. Se trata, 
-empero, de una cuestión de apreciación en la que no pueden adoptarse criterios dogmáticos.
-En materia de ejecución de sentencias de la jurisdicción contenciosa, no era lógicamente 
-posible intentar dar un paso sobre las normas clásicas que rigen esta jurisdicción. A ellas, 
-pues, se remite la Ley sin más que precisar que de la sentencia firme se remitirán copias al 
-Departamento interesado y a los de la Presidencia del Gobierno y de Hacienda a los efectos 
-de su ejecución.
-En su virtud, y de conformidad con la propuesta elaborada por las Cortes Española.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1916 –
-DISPONGO:
+Artículo 4.  Clasificación.
+Por razón del régimen jurídico al que están sujetos, los bienes y derechos que integran el 
+patrimonio de las Administraciones públicas pueden ser de dominio público o demaniales y 
+de dominio privado o patrimoniales.
+
+Artículo 5.  Bienes y derechos de dominio público o demaniales.
+1. Son bienes y derechos de dominio público los que, siendo de titularidad pública, se 
+encuentren afectados al uso general o al servicio público, así como aquellos a los que una 
+ley otorgue expresamente el carácter de demaniales.
+2. Son bienes de dominio público estatal, en todo caso, los mencionados en el artículo 
+132.2 de la Constitución.
+3. Los inmuebles de titularidad de la Administración General del Estado o de los 
+organismos públicos vinculados a ella o dependientes de la misma en que se alojen 
+servicios, oficinas o dependencias de sus órganos o de los órganos constitucionales del 
+Estado se considerarán, en todo caso, bienes de dominio público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1977 –
+4. Los bienes y derechos de dominio público se regirán por las leyes y disposiciones 
+especiales que les sean de aplicación y, a falta de normas especiales, por esta ley y las 
+disposiciones que la desarrollen o complementen. Las normas generales del derecho 
+administrativo y, en su defecto, las normas del derecho privado, se aplicarán como derecho 
+supletorio.
+
+Artículo 6.  Principios relativos a los bienes y derechos de dominio público.
+La gestión y administración de los bienes y derechos demaniales por las 
+Administraciones públicas se ajustarán a los siguientes principios:
+a) Inalienabilidad, inembargabilidad e imprescriptibilidad.
+b) Adecuación y suficiencia de los bienes para servir al uso general o al servicio público 
+a que estén destinados.
+c) Aplicación efectiva al uso general o al servicio público, sin más excepciones que las 
+derivadas de razones de interés público debidamente justificadas.
+d) Dedicación preferente al uso común frente a su uso privativo.
+e) Ejercicio diligente de las prerrogativas que la presente ley u otras especiales otorguen 
+a las Administraciones públicas, garantizando su conservación e integridad.
+f) Identificación y control a través de inventarios o registros adecuados.
+g) Cooperación y colaboración entre las Administraciones públicas en el ejercicio de sus 
+competencias sobre el dominio público.
+
+Artículo 7.  Bienes y derechos de dominio privado o patrimoniales.
+1. Son bienes y derechos de dominio privado o patrimoniales los que, siendo de 
+titularidad de las Administraciones públicas, no tengan el carácter de demaniales.
+2. En todo caso, tendrán la consideración de patrimoniales de la Administración General 
+del Estado y sus organismos públicos los derechos de arrendamiento, los valores y títulos 
+representativos de acciones y participaciones en el capital de sociedades mercantiles o de 
+obligaciones emitidas por éstas, así como contratos de futuros y opciones cuyo activo 
+subyacente esté constituido por acciones o participaciones en entidades mercantiles, los 
+derechos de propiedad incorporal, y los derechos de cualquier naturaleza que se deriven de 
+la titularidad de los bienes y derechos patrimoniales.
+3. El régimen de adquisición, administración, defensa y enajenación de los bienes y 
+derechos patrimoniales será el previsto en esta ley y en las disposiciones que la desarrollen 
+o complementen. Supletoriamente, se aplicarán las normas del derecho administrativo, en 
+todas las cuestiones relativas a la competencia para adoptar los correspondientes actos y al 
+procedimiento que ha de seguirse para ello, y las normas del Derecho privado en lo que 
+afecte a los restantes aspectos de su régimen jurídico.
+
+Artículo 8.  Principios relativos a los bienes y derechos patrimoniales.
+1. La gestión y administración de los bienes y derechos patrimoniales por las 
+Administraciones públicas se ajustarán a los siguientes principios:
+a) Eficiencia y economía en su gestión.
+b) Eficacia y rentabilidad en la explotación de estos bienes y derechos.
+c) Publicidad, transparencia, concurrencia y objetividad en la adquisición, explotación y 
+enajenación de estos bienes.
+d) Identificación y control a través de inventarios o registros adecuados.
+e) Colaboración y coordinación entre las diferentes Administraciones públicas, con el fin 
+de optimizar la utilización y el rendimiento de sus bienes.
+2. En todo caso, la gestión de los bienes patrimoniales deberá coadyuvar al desarrollo y 
+ejecución de las distintas políticas públicas en vigor y, en particular, al de la política de 
+vivienda, en coordinación con las Administraciones competentes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1978 –
+CAPÍTULO III
+Patrimonio del Estado
+
+## Ficha `sub_div_006` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:737e7c7b33fa · fuente: - · ingesta: - -->
+
+Artículo 9.  Concepto.
+1. El Patrimonio del Estado está integrado por el patrimonio de la Administración General 
+del Estado y los patrimonios de los organismos públicos que se encuentren en relación de 
+dependencia o vinculación con la misma.
+2. La gestión, administración y explotación de los bienes y derechos del Patrimonio del 
+Estado que sean de titularidad de la Administración General del Estado corresponderán al 
+Ministerio de Hacienda, a través de la Dirección General del Patrimonio del Estado.
+3. La gestión, administración y explotación de los bienes y derechos del Patrimonio del 
+Estado que sean de titularidad de los organismos públicos corresponderán a éstos, de 
+acuerdo con lo señalado en sus normas de creación o de organización y funcionamiento o 
+en sus estatutos, con sujeción en todo caso a lo establecido para dichos bienes y derechos 
+en esta ley.
+
+## Ficha `sub_div_007` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:581bd9de2359 · fuente: - · ingesta: - -->
+
+Artículo 11.  Desconcentración y avocación de competencias.
+1. Las competencias relativas a la adquisición, gestión, administración y enajenación de 
+bienes y derechos del Patrimonio del Estado podrán ser objeto de desconcentración NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1980 –
+mediante real decreto acordado en Consejo de Ministros a propuesta del Ministro de 
+Hacienda.
+2. El Consejo de Ministros podrá avocar discrecionalmente el conocimiento y 
+autorización de cualquier acto de adquisición, gestión, administración y enajenación de 
+bienes y derechos del Patrimonio del Estado. Igualmente, el órgano competente para la 
+realización de estos actos podrá proponer al Ministro de Hacienda su elevación a la 
+consideración del Consejo de Ministros.
+
+Artículo 12.  Actuación frente a terceros.
+1. La representación de la Administración General del Estado en las actuaciones 
+relativas a sus bienes y derechos patrimoniales corresponde al Ministerio de Hacienda, que 
+la ejercerá a través de la Dirección General del Patrimonio del Estado y las Delegaciones de 
+Economía y Hacienda. La representación de la Administración General del Estado en 
+materia patrimonial que corresponde al Ministro de Hacienda se ejercerá en el exterior por 
+medio del representante diplomático, que podrá delegarla de manera expresa en 
+funcionarios de la correspondiente embajada o representación.
+2. La representación de los organismos públicos vinculados a la Administración General 
+del Estado en las actuaciones relativas a sus bienes y derechos patrimoniales corresponderá 
+a los órganos que legal o estatutariamente la tengan atribuida y, en defecto de atribución 
+expresa, a sus presidentes o directores.
+3. La representación en juicio para cuantas cuestiones afecten al Patrimonio del Estado 
+se regirá por lo dispuesto en la Ley 52/1997, de 27 de diciembre, de Asistencia Jurídica al 
+Estado e Instituciones Públicas.
+
+Artículo 13.  Coordinación.
+1. En todos los departamentos ministeriales y organismos públicos existirán unidades 
+encargadas de la administración, gestión y conservación de los bienes y derechos del 
+Patrimonio del Estado que tengan afectados o adscritos o cuya administración y gestión les 
+corresponda.
+2. Estas unidades coordinarán sus actuaciones con la Dirección General del Patrimonio 
+del Estado para la adecuada administración y optimización del uso de dichos bienes y 
+derechos.
+3. El Ministerio de Hacienda se hallará representado en todas las corporaciones, 
+instituciones, empresas, consejos, organismos y otras entidades públicas que utilicen bienes 
+o derechos del patrimonio de la Administración General del Estado.
+
+Artículo 14.  Colaboración.
+1. El Ministerio de Hacienda, los departamentos ministeriales y los organismos públicos 
+dependientes de la Administración General del Estado colaborarán recíprocamente para la 
+eficaz gestión y utilización de los bienes y derechos integrados en el Patrimonio del Estado.
+2. A tales efectos, los departamentos ministeriales y los organismos públicos 
+dependientes de la Administración General del Estado podrán solicitar del Ministerio de 
+Hacienda cuantos datos estimen necesarios para la mejor utilización de los bienes que 
+tuvieran afectados o adscritos.
+3. Igualmente, el Ministerio de Hacienda y Administraciones Públicas a través de la 
+Comisión de Coordinación financiera de Actuaciones Inmobiliarias y Patrimoniales o de la 
+Dirección General de Patrimonio del Estado, podrá solicitar de los departamentos 
+ministeriales, organismos públicos dependientes de la Administración General del Estado y 
+entidades previstas en el artículo 166.2 cuantos datos considere necesarios sobre el uso y 
+situación de los bienes y derechos que tuvieran afectados o adscritos, que utilicen en 
+arrendamiento o, que fueran de su propiedad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1981 –
 TÍTULO I
-Principios generales
+Adquisición de bienes y derechos
 CAPÍTULO ÚNICO
-Artículo primero.  
-1. Es objeto de la presente Ley la expropiación forzosa por causa de utilidad pública o 
-interés social a que se refiere el artículo treinta y dos del Fuero de los Españoles, en la que 
-se entenderá comprendida cualquier forma de privación singular de la propiedad privada o 
-de derechos o intereses patrimoniales legítimos, cualesquiera que fueren las personas o 
-Entidades a que pertenezcan, acordada imperativamente, ya implique venta, permuta, 
-censo, arrendamiento, ocupación temporal o mera cesación de su ejercicio.
-2. Quedan fuera del ámbito de esta Ley las ventas forzosas reguladas por la legislación 
-especial sobre abastecimientos, comercio exterior y divisas.
-Artículo segundo.  
-1. La expropiación forzosa sólo podrá ser acordada por el Estado, la Provincia o el 
-Municipio.
-2. Además podrán ser beneficiarios de la expropiación forzosa por causa de utilidad 
-pública las entidades y concesionarios a los que se reconozca legalmente esta condición.
-3. Por causa de interés social podrá ser beneficiario, aparte de las indicadas, cualquier 
-persona natural o jurídica en la que concurran los requisitos señalados por la Ley especial 
-necesaria a estos efectos.
-Artículo tercero.  
-1. Las actuaciones del expediente expropiatorio se entenderán, en primer lugar, con el 
-propietario de la cosa o titular del derecho objeto de la expropiación.
-2. Salvo prueba en contrario, la Administración expropiante considerará propietario o 
-titular a quien con este carácter conste en registros públicos que produzcan presunción de 
-titularidad, que sólo puede ser destruida judicialmente, o, en su defecto, a quien aparezca 
-con tal carácter en registro fiscales, o, finalmente, al que lo sea pública y notoriamente.
-Artículo cuarto.  
-1. Siempre que lo soliciten, acreditando su condición debidamente, se entenderán 
-también las diligencias con los titulares de derechos reales e intereses económicos directos 
-sobre la cosa expropiable, así como con los arrendatarios cuando se trate de inmuebles 
-rústicos o urbanos. En este último caso se iniciará para cada uno de los arrendatarios el 
-respectivo expediente incidental para fijar la indemnización que pueda corresponderle.
-2. Si de los registros que menciona el artículo tercero resultare la existencia de los 
-titulares a que se refiere el párrafo anterior, será preceptiva su citación en el expediente de 
-expropiación.
-Artículo quinto.  
-1. Se entenderán las diligencias con el Ministerio Fiscal cuando, efectuada la publicación 
-a que se refiere el artículo dieciocho, no comparecieren en el expediente los propietarios o 
-titulares, o estuvieren incapacitados y sin tutor o persona que les represente, o fuere la 
-propiedad litigiosa.
-2. También serán parte en el expediente quienes presenten títulos contradictorios sobre 
-el objeto que se trata de expropiar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1917 –
-Artículo sexto.  
-Los que no puedan enajenar sin permiso o resolución judicial los bienes que administren 
-o disfruten se considerarán, sin embargo, autorizados para verificarlo en los supuestos de la 
-presente Ley. Las cantidades a que ascienda el justo precio se depositarán a disposición de 
-la autoridad judicial para que les dé el destino previsto en las Leyes vigentes.
-Artículo séptimo.  
-Las transmisiones de dominio o de cualesquiera otros derechos o intereses no impedirán 
-la continuación de los expedientes de expropiación forzosa. Se considerará subrogado el 
-nuevo titular en las obligaciones y derechos del anterior.
-Artículo octavo.  
-La cosa expropiada se adquirirá libre de cargas. Sin embargo, podrá conservarse algún 
-derecho real sobre el objeto expropiado, si resultase compatible con el nuevos destino que 
-haya de darse al mismo y existiera acuerdo entre el expropiante y el titular del derecho.
-TÍTULO II
-Procedimiento general
-CAPÍTULO I
-De los requisitos previos a la expropiación forzosa
-Artículo noveno.  
-Para proceder a la expropiación forzosa será indispensable la previa declaración de 
-utilidad pública o interés social del fin a que haya de afectarse el objeto expropiado.
-Artículo diez.  
-La utilidad pública se entiende implícita, en relación con la expropiación de inmuebles, en 
-todos los planes de obras y servicios del Estado, Provincia y Municipio. En los demás casos 
-en que por Ley se haya declarado genéricamente la utilidad pública, su reconocimiento en 
-cada caso concreto deberá hacerse por acuerdo del Consejo de Ministros, salvo que para 
-categorías determinadas de obras, servicios o concesiones las Leyes que las regulan 
-hubieren dispuesto otra cosa.
-Artículo once.  
-En todos los casos no previstos en el artículo anterior y relativos a bienes inmuebles, 
-siempre que no se trate de los que con arreglo a esta Ley se regulan por disposición 
-especial, la declaración de utilidad
 
-## Ficha `sub_div_012` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:7ccce71c66a0 · fuente: - · ingesta: - -->
+Artículo 15.  Modos de adquirir.
+Las Administraciones públicas podrán adquirir bienes y derechos por cualquiera de los 
+modos previstos en el ordenamiento jurídico y, en particular, por los siguientes:
+a) Por atribución de la ley.
+b) A título oneroso, con ejercicio o no de la potestad de expropiación.
+c) Por herencia, legado o donación.
+d) Por prescripción.
+e) Por ocupación.
 
-pública deberá hacerse mediante Ley aprobada en 
-Cortes.
-Artículo doce.  
-Respecto a los bienes muebles, la utilidad pública habrá de ser declarada expresa y 
-singularmente mediante Ley en cada caso, a no ser que ésta u otra Ley hayan autorizado la 
-expropiación para una categoría especial de bienes, en cuyo supuesto bastará el acuerdo 
-del Consejo de Ministros.
-Artículo trece.  
-El interés social determinante de transmisiones forzosas de cosas o derechos, a los fines 
-específicos de los artículos treinta y treinta y uno del Fuero de los Españoles, se sujetará, en 
-cuanto a su declaración, al mismo procedimiento previsto en el artículo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1918 –
-Artículo catorce.  
-La concesión del título de Empresa de interés nacional llevará aneja, sin más, la 
-declaración de utilidad pública a efectos expropiatorios respecto a las obras y servicios que 
-requiera el cumplimiento de sus fines.
-CAPÍTULO II
-De la necesidad de ocupación de bienes o de adquisición de derechos
-Artículo quince.  
-Declarada la utilidad pública o el interés social, la Administración resolverá sobre la 
-necesidad concreta de ocupar los bienes o adquirir los derechos que sean estrictamente 
-indispensables para el fin de la expropiación. Mediante acuerdo del Consejo de Ministros 
-podrán incluirse también entre los bienes de necesaria ocupación los que sean 
-indispensables para previsibles ampliaciones de la obra o finalidad de que se trate.
-Artículo dieciséis.  
-Cuando se trate de expropiar bienes de la Iglesia, se observará el régimen establecido al 
-efecto en el Concordato vigente, ajustándose en lo demás a lo preceptuado en esta ley.
-Artículo diecisiete.  
-1. A los efectos del artículo quince, el beneficiario de la expropiación estará obligado a 
-formular una relación concreta e individualizada, en la que se describan, en todos los 
-aspectos, material y jurídico, los bienes o derechos que considere de necesaria 
-expropiación.
-2. Cuando el proyecto de obras y servicios comprenda la descripción material detallada a 
-que se refiere el párrafo anterior, la necesidad de ocupación se entenderá implícita en la 
-aprobación del proyecto, pero el beneficiario estará igualmente obligado a formular la 
-mencionada relación a los solos efectos de la determinación de los interesados.
-Artículo dieciocho.  
-1. Recibida la relación señalada en el artículo anterior, el Gobernador civil abrirá 
-información pública durante un plazo de quince días.
-2. Cuando se trate de expropiaciones realizadas por el Estado, dicha relación habrá de 
-publicarse en el «Boletín Oficial del Estado» y en el de la provincia respectiva y en uno de 
-los diarios de mayor circulación de la provincia, si lo hubiere, comunicándose además a los 
-Ayuntamientos en cuyo término radique la cosa a expropiar para que la fijen en el tablón de 
-anuncios.
-Artículo diecinueve.  
-1. Cualquier persona podrá aportar por escrito los datos oportunos para rectificar 
-posibles errores de la relación publicada u oponerse, por razones de fondo o forma, a la 
-necesidad de la ocupación. En este caso, indicará los motivos por los que deba considerarse 
-preferente la ocupación de otros bienes o la adquisición de otros derechos distintos y no 
-comprendidos en la relación, como más conveniente al fin que se persigue.
-2. En el caso previsto en el párrafo segundo del artículo diecisiete, cualquier persona 
-podrá formular alegaciones, a los solos efectos de subsanar posibles errores en la relación.
-Artículo veinte.  
-A la vista de las alegaciones formuladas por quienes comparezcan en la información 
-pública, el Gobernador civil, previas las comprobaciones que estime oportunas, resolverá, en 
-el plazo máximo de veinte días, sobre la necesidad de la ocupación, describiendo en la 
-resolución detalladamente los bienes y derechos a que afecta la expropiación, y designando 
-nominalmente a los interesados con los que hayan de entenderse los sucesivos trámites. NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1919 –
-Sólo tendrán la condición de interesados a estos efectos las personas definidas en los 
-artículos tercero y cuarto.
-Artículo veintiuno.  
-1. El acuerdo de necesidad de ocupación inicia el expediente expropiatorio.
-2. Dicho acuerdo se publicará en igual forma que la prevista en el artículo dieciocho para 
-el acto por el que se ordene la apertura de la información pública.
-3. Además habrá de notificarse individualmente a cuantas personas aparezcan como 
-interesadas en el procedimiento expropiatorio, si bien en la exclusiva parte que pueda 
-afectarlas.
-Artículo veintidós.  
-1. Contra el acuerdo de necesidad de ocupación se dará recurso de alzada ante el 
-Ministerio correspondiente, que podrán interponer los interesados en el procedimiento 
-expropiatorio, así como las personas que hubieran comparecido en la información pública.
-2. El plazo para la interposición del recurso será de diez días, a contar desde la 
-notificación personal o desde la publicación en los «Boletines Oficiales», según los casos.
-3. El recurso habrá de resolverse en el plazo de veinte días. La interposición del recurso 
-de alzada surtirá efectos suspensivos hasta tanto se dicte la resolución expresa. Contra la 
-orden ministerial resolutoria del recurso no cabrá reclamar en la vía contencioso-
-administrativa.
-Artículo veintitrés.  
-Cuando la expropiación implique sólo la necesidad de ocupación de una parte de finca 
-rústica o urbana, de tal modo que a consecuencia de aquélla resulte antieconómica para el 
-propietario la conservación de la parte de finca no expropiada, podrá éste solicitar de la 
-Administración que dicha expropiación comprenda la totalidad de la finca, debiendo decidirse 
-sobre ello en el plazo de diez días. Dicha resolución es susceptible del recurso de alzada 
-previsto en el artículo anterior, y no se dará el recurso contencioso-administrativo, estándose 
-a lo dispuesto en el artículo cuarenta y seis.
-CAPÍTULO III
-De la determinación del justo precio
-Artículo veinticuatro.  
-La Administración y el particular a quien se refiera la expropiación podrán convenir la 
-adquisición de los bienes o derechos que son objeto de aquélla libremente y por mutuo 
-acuerdo, en cuyo caso, una vez convenidos los términos de la adquisición amistosa, se dará 
-por concluido el expediente iniciado. En caso de que en el plazo de quince días no se llegara 
-a tal acuerdo se seguirá el procedimiento que se establece en los artículos siguientes, sin 
-perjuicio de que en cualquier estado posterior de su tramitación puedan ambas parte llegar a 
-dicho mutuo acuerdo.
-Artículo veinticinco.  
-Una vez firme el acuerdo por el que se declara la necesidad de ocupación de bienes o 
-adquisición de derechos expropiables, se procederá a determinar su justo precio.
-Artículo veintiséis.  
-1. La fijación del justo precio se tramitará como pieza separada, encabezada por la 
-exacta descripción del bien concreto que haya de expropiarse.
-2. A tal fin se abrirá un expediente individual a cada uno de los propietarios de bienes 
-expropiables.
+Artículo 16.  Carácter patrimonial de los bienes adquiridos.
+Salvo disposición legal en contrario, los bienes y derechos de la Administración General 
+del Estado y sus organismos públicos se entienden adquiridos con el carácter de 
+patrimoniales, sin perjuicio de su posterior afectación al uso general o al servicio público.
 
-## Ficha `sub_div_013` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:f58d6491b7e3 · fuente: - · ingesta: - -->
+Artículo 17.  Inmuebles vacantes.
+1. Pertenecen a la Administración General del Estado los inmuebles que carecieren de 
+dueño.
+2. La adquisición de estos bienes se producirá por ministerio de la ley, sin necesidad de 
+que medie acto o declaración alguna por parte de la Administración General del Estado. No 
+obstante, de esta atribución no se derivarán obligaciones tributarias o responsabilidades 
+para la Administración General del Estado por razón de la propiedad de estos bienes, en 
+tanto no se produzca la efectiva incorporación de los mismos al patrimonio de aquélla a 
+través de los trámites prevenidos en el párrafo d) del artículo 47 de esta ley.
+3. La Administración General del Estado podrá tomar posesión de los bienes así 
+adquiridos en vía administrativa, siempre que no estuvieren siendo poseídos por nadie a 
+título de dueño, y sin perjuicio de los derechos de tercero.
+4. Si existiese un poseedor en concepto de dueño, la Administración General del Estado 
+habrá de entablar la acción que corresponda ante los órganos del orden jurisdiccional civil.
 
-acceso depende del 
-consentimiento del titular, en relación con la ocupación de los bienes inmuebles expropiados, 
-además del domicilio de las personas físicas y jurídicas en los términos del artículo 18.2 de 
-la Constitución Española, los locales cerrados sin acceso al público.
-Respecto de los demás inmuebles o partes de los mismos en los que no concurran las 
-condiciones expresadas en el párrafo anterior, la Administración expropiante podrá entrar y 
-tomar posesión directamente de ellos, una vez cumplidas las formalidades establecidas en 
-esta Ley, recabando del Delegado del Gobierno, si fuera preciso, el auxilio de las Fuerzas y 
-Cuerpos de Seguridad del Estado para proceder a su ocupación.
-Artículo cincuenta y dos.  
-Excepcionalmente y mediante acuerdo del Consejo de Ministros, podrá declararse 
-urgente la ocupación de los bienes afectados por la expropiación a que dé lugar la 
-realización de una obra o finalidad determinada. En el expediente que se eleve al Consejo 
-de Ministros deberá figurar, necesariamente, la oportuna retención de crédito, con cargo al 
-ejercicio en que se prevea la conclusión del expediente expropiatorio y la realización efectiva 
-del pago, por el importe a que ascendería el justiprecio calculado en virtud de las reglas 
-previstas para su determinación en esta Ley. Esta declaración podrá hacerse en cualquier 
-momento e implicará las siguientes consecuencias:
-1. Se entenderá cumplido el trámite de declaración de necesidad de la ocupación de los 
-bienes que hayan de ser expropiados, según el proyecto y replanteo aprobados y los 
-reformados posteriormente, y dará derecho a su ocupación inmediata.
-2. Se notificará a los interesados afectados, según los artículos tercero y cuarto de esta 
-Ley, el día y hora en que ha de levantarse el acta previa a la ocupación. Esta notificación se 
-llevará a efecto con una antelación mínima de ocho días y mediante cédula. Caso de que no 
-conste o no se conozca el domicilio del interesado o interesados, se entregará la cédula al 
-inquilino, colono y ocupante del bien de que se trate, sin perjuicio de dar cumplimiento a lo 
-dispuesto en el artículo quinto de esta Ley. Con la misma anticipación se publicarán edictos 
-en los tablones oficiales y, en resumen, en el Boletín Oficial del Estado y en el de la 
-Provincia, en un periódico de la localidad y en dos diarios de la capital de la provincia, si los 
-hubiere.
-3. En el día y hora anunciados se constituirán en la finca que se trate de ocupar, el 
-representante de la Administración, acompañado de un perito y del Alcalde o Concejal en 
-que delegue, y reunidos con los propietarios y demás interesados que concurran, levantarán 
-un acta, en la que describirán el bien o derecho expropiable y se harán constar todas las 
-manifestaciones y datos que aporten unos y otros y que sean útiles para determinar los 
-derechos afectados, sus titulares, el valor de aquéllos y los perjuicios determinantes de la 
-rápida ocupación. Tratándose de terrenos cultivados se hará constar el estado y extensión 
-de la cosechas, los nombres de los cultivadores y el precio del arrendamiento o pactos de 
-aparcería en su caso. Si son fincas urbanas se reseñará el nombre de los arrendatarios, el 
-precio de alquiler y, en su caso, la industria que ejerzan. Los interesados pueden hacerse 
-acompañar de sus peritos y un Notario.
-4. A la vista del acta previa a la ocupación y de los documentos que obren o se aporten 
-el expediente, y dentro del plazo que se fije al efecto, la Administración formulará las hojas 
-de depósito previo a la ocupación. El depósito equivaldrá a la capitalización, al interés legal 
-del líquido imponible, declarado con dos años de antelación, aumentado en un veinte por 
-ciento en el caso de propiedades amillaradas. En la riqueza catastrada el importe del 
-depósito habrá de ser equivalente a la cantidad obtenida capitalizando al interés legal o 
-líquido imponible o la renta líquida, según se trate de fincas urbanas o rústicas, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1925 –
-respectivamente. En los casos de que la finca en cuestión no se expropie más que 
-parcialmente, se prorrateará el valor señalado por esta misma Regla. Si el bien no tuviera 
-asignada riqueza imponible, servirá de módulo la fijada a los bienes análogos del mismo 
-término municipal. La cantidad así fijada, que devengará a favor del titular expropiado el 
-interés legal, será consignada en la Caja de Depósitos. Al efectuar el pago del justiprecio se 
-hará la liquidación definitiva de intereses.
-5. La Administración fijará igualmente las cifras de indemnización por el importe de los 
-perjuicios derivados de la rapidez de la ocupación, tales como mudanzas, cosechas 
-pendiente y otras igualmente justificadas, contra cuya determinación no cabrá recurso 
-alguno, si bien, caso de disconformidad del expropiado, el Jurado Provincial reconsiderará la 
-cuestión en el momento de la determinación del justiprecio.
-6. Efectuado el depósito y abonada o consignada, en su caso, la previa indemnización 
-por perjuicios, la Administración procederá a la inmediata ocupación del bien de que se trate, 
-teniendo en cuenta lo dispuesto en los párrafos segundo y tercero del artículo 51 de esta 
-Ley, lo que deberá hacer en el plazo máximo de quince días, sin que sea admisible al 
-poseedor entablar interdictos de retener y recobrar.
-7. Efectuada la ocupación de las fincas se tramitará el expediente de expropiación en 
-sus fases de justiprecio y pago según la regulación general establecida en los artículos 
-anteriores, debiendo darse preferencia a estos expediente para su rápida resolución.
-8. En todo caso, sobre el justiprecio acordado definitivamente para los bienes objeto de 
-este artículo, se girará la indemnización establecida en el artículo cincuenta y seis de esta 
-Ley, con la especialidad de que será fecha inicial para el cómputo correspondiente la 
-siguiente a aquélla en que se hubiera producido la ocupación de que se trata.
-Artículo cincuenta y tres.  
-El acta de ocupación que se extenderá a continuación del pago, acompañada de los 
-justificantes del mismo, será título bastante para que en el Registro de la Propiedad y en los 
-demás Registros públicos se inscriba o tome razón de la transmisión de dominio y se 
-verifique, en su caso, la cancelación de las cargas, gravámenes y derechos reales de toda 
-clase a que estuviere afectada la cosa expropiada
-El acta de ocupación, acompañada del justificante de la consignación del precio o del 
-correspondiente resguardo de depósito, surtirá iguales efectos.
-Los expresados documentos serán también títulos de inmatriculación en el Registro de la 
-Propiedad.
-Artículo cincuenta y cuatro.  
-1. En el caso de no ejecutarse la obra o no establecerse el servicio que motivó la 
-expropiación, así como si hubiera alguna parte sobrante de los bienes expropiados, o 
-desapareciese la afectación, el primitivo dueño o sus causahabientes podrán recobrar la 
-totalidad o la parte sobrante de lo expropiado, mediante el abono a quien fuera su titular de 
-la indemnización que se determina en el artículo siguiente.
-2. No habrá derecho
+## Ficha `sub_div_008` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:0fe441eaecde · fuente: - · ingesta: - -->
 
-## Ficha `sub_div_014` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:8a8443c5a812 · fuente: - · ingesta: - -->
+Artículo 10.  Competencias.
+1. Corresponde al Consejo de Ministros, a propuesta del Ministro de Hacienda:
+a) Definir la política aplicable a los bienes y derechos del Patrimonio del Estado.
+b) Establecer los criterios de actuación coordinada para la adecuada gestión de tales 
+bienes y derechos.
+c) Acordar o autorizar los actos de disposición, gestión y administración que esta ley le 
+atribuye.
+d) Ejercer las competencias que le atribuye esta ley en relación con la optimización del 
+uso de los edificios administrativos y la gestión del sector público empresarial de la 
+Administración General del Estado.
+2. (Suprimido)
+3. Corresponde al Ministro de Hacienda:
+a) Proponer al Gobierno la aprobación de los reglamentos precisos para el desarrollo de 
+esta ley y dictar, en su caso, las disposiciones y resoluciones necesarias para su aplicación.
+b) Velar por el cumplimiento de la política patrimonial definida por el Gobierno, para lo 
+cual dictará instrucciones y directrices.
+c) Verificar la correcta utilización de los recursos inmobiliarios del Patrimonio del Estado y 
+del gasto público asociado a los mismos.
+d) Aprobar, a propuesta de la Dirección General del Patrimonio del Estado, los índices de 
+ocupación y criterios básicos de utilización de los edificios administrativos del Patrimonio del 
+Estado.
+e) Elevar al Consejo de Ministros o a la Comisión Delegada del Gobierno para Asuntos 
+Económicos las propuestas relativas a la política patrimonial y a los criterios de actuación 
+coordinada para la adecuada gestión de los bienes y derechos del Patrimonio del Estado.
+f) Acordar o autorizar los actos de disposición, administración y explotación que esta ley 
+le atribuye.
+g) Ejercer las competencias que le atribuye esta ley en relación con la optimización del 
+uso de los edificios administrativos y la gestión del sector público empresarial de la 
+Administración General del Estado.
+4. Corresponde a los departamentos ministeriales:
+a) Ejecutar, en el ámbito de sus competencias, la política patrimonial aprobada por el 
+Gobierno, y aplicar las directrices e instrucciones dictadas por el Ministro de Hacienda.
+b) Ejercer las funciones relativas a la vigilancia, protección jurídica, defensa, inventario, 
+administración, conservación, y demás actuaciones que requiera el correcto uso de los 
+bienes y derechos del Patrimonio del Estado que tengan afectados o cuya administración y 
+gestión les corresponda. De acuerdo con ello, y en relación con los tributos que graven estos 
+bienes y derechos, cada Departamento tendrá la consideración de obligado tributario, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1979 –
+conforme a lo previsto en el artículo 35.4 de la Ley 58/2003, de 17 de diciembre, General 
+Tributaria.
+c) Ejercer las funciones de administración, gestión e ingreso en el Tesoro Público de los 
+derechos que deban percibirse por la utilización privativa del dominio público que tengan 
+afectado o cuya administración y gestión les corresponda.
+d) Solicitar del Ministro de Hacienda la afectación de los bienes y derechos necesarios 
+para el cumplimiento de los fines y funciones que tengan encomendados, y su desafectación 
+cuando dejen de serles necesarios.
+e) Solicitar del Ministerio de Hacienda la adquisición de bienes y derechos necesarios 
+para el cumplimiento de los fines y funciones públicas que tengan atribuidos.
+5. Corresponde a la Dirección General del Patrimonio del Estado:
+a) Elevar al Ministro de Hacienda las propuestas que estime convenientes para la 
+adecuada gestión, administración y utilización de los bienes y derechos del Patrimonio del 
+Estado.
+b) Supervisar, bajo la dirección del Ministro de Hacienda, la ejecución de la política 
+patrimonial fijada por el Gobierno.
+c) Acordar o autorizar los actos de disposición, administración y explotación que esta ley 
+le atribuye.
+d) Ejercer las competencias que le atribuye esta ley en relación con la optimización del 
+uso de los edificios administrativos y la gestión del sector público empresarial de la 
+Administración General del Estado.
+e) Ejercer la coordinación ejecutiva de las operaciones inmobiliarias en que intervengan 
+varios agentes vinculados a la Administración General del Estado cuando así le sea 
+encomendado por el Consejo de Ministros o por la Comisión de Coordinación Financiera de 
+Actuaciones Inmobiliarias y Patrimoniales.
+f) Ejercer las funciones relativas a la vigilancia, protección jurídica, defensa, inventario, 
+administración, conservación, y demás actuaciones que requiera la correcta gestión de los 
+bienes y derechos patrimoniales de la Administración General del Estado. En relación con 
+los tributos que graven estos bienes y derechos, tendrá la consideración de obligado 
+tributario, conforme a lo previsto en el artículo 35.4 de la Ley 58/2003, de 17 de diciembre, 
+General Tributaria.
+6. Corresponde a los organismos públicos dependientes de la Administración General 
+del Estado:
+a) Ejecutar, en el ámbito de sus competencias, la política patrimonial aprobada por el 
+Gobierno y aplicar las directrices e instrucciones dictadas por el Ministro de Hacienda.
+b) Ejercer las funciones relativas a la vigilancia, protección jurídica, defensa, inventario, 
+administración, conservación, y demás actuaciones que requiera el correcto uso de los 
+bienes y derechos propios del organismo o adscritos al mismo, o cuya administración y 
+gestión les corresponda. De acuerdo con ello, y en relación con los tributos que graven estos 
+bienes, los Organismos tendrán la consideración de obligados tributarios.
+c) Ejercer la administración, gestión y recaudación de los derechos económicos que 
+perciban por la utilización privativa del dominio público propio o adscrito o cuya 
+administración y gestión les corresponda.
+d) Solicitar del Ministro de Hacienda la adscripción de bienes y derechos para el 
+cumplimiento de los fines y funciones públicos que tengan encomendados, y su 
+desadscripción cuando dejen de serles necesarios.
+e) Gestionar sus bienes propios de acuerdo con lo establecido en la ley reguladora del 
+organismo, en esta ley y en sus normas de desarrollo.
+f) Instar la incorporación al patrimonio de la Administración General del Estado de sus 
+bienes inmuebles cuando éstos dejen de ser necesarios para el cumplimiento de sus fines y 
+así sea procedente conforme a lo señalado en el artículo 80 de esta ley.
 
-, asignando precios máximos y mínimos de 
-valoración para cada uno de estos polígonos o grupos así distinguidos, con módulos de 
-aplicación en su caso.
-Artículo sesenta y dos.  
-Sobre este proyecto de precios máximos y mínimos por polígonos o grupos debidamente 
-razonados, se abrirá información pública por el plazo de un mes, a cuyo efecto la 
-Administración publicará edictos en el «Boletín Oficial» de la provincia, donde radican los 
-bienes, y, el extracto, en el «Boletín Oficial del Estado» y en dos diarios de la capital de la 
-misma provincia, si los hubiere, notificando igualmente este proyecto a los Ayuntamientos y 
-Entidades corporativas y sindicales con jurisdicción sobre las zonas e intereses afectados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1928 –
-Artículo sesenta y tres.  
-Las entidades notificadas según el artículo anterior y cualquiera otra que justificara un 
-interés directo, podrán presentar reclamaciones en la información pública únicamente por lo 
-que hace a la clasificación en polígonos o grupos. Sobre los precios máximos y mínimos 
-únicamente estarán legitimados para reclamar los que sean titulares directos de los bienes o 
-intereses expropiables según el Título primero de esta Ley.
-Artículo sesenta y cuatro.  
-Si no se presentan reclamaciones en el período de información pública, la Administración 
-elevará el proyecto de precios máximo y mínimos a acuerdo definitivo, que será firme a 
-todos los efectos.
-Artículo sesenta y cinco.  
-Las reclamaciones sobre la clasificación de los bienes a expropiar en polígonos o grupos 
-serán considerados por la Administración, antes de tomar acuerdo definitivo sobre este 
-extremo, que deberá recaer antes del mes siguiente al cierre de la información y que será 
-firme a todos los efectos.
-Artículo sesenta y seis.  
-Las reclamaciones sobre los precios máximos y mínimos darán lugar a la formulación de 
-una hoja de aprecio definitivo por parte de la Administración, sobre los precios 
-controvertidos, la cual, notificada al reclamante, podrá rechazarse por él lisa y llanamente 
-dentro de los diez días siguientes.
-Artículo sesenta y siete.  
-Si el reclamante rechazara la hoja de aprecio de la Administración, se pasará el 
-expediente al Jurado Provincial de Expropiación, que fijará definitivamente los precios 
-máximos y mínimos controvertidos. Contra este acuerdo podrá reclamarse en vía 
-contenciosa en los términos comunes del artículo ciento veintiséis.
-Artículo sesenta y ocho.  
-Los precios máximos y mínimos del proyecto referentes a polígonos o grupos sobre los 
-que no se hubiese suscitado discordias serán acordados como firmes por la Administración.
-Artículo sesenta y nueve.  
-Fijados definitivamente los precios máximos y mínimos con sus correspondientes 
-módulos de aplicación, serán preceptivos para la valoración de las fincas o bienes 
-comprendidos en los polígonos o grupos respectivos. Únicamente serán admisibles 
-diferencias entre las partes en cuanto a su aplicación, que se llevará a cabo por el mismo 
-procedimiento establecido por los artículos veintiséis y siguientes de esta Ley.
-Artículo setenta.  
-Los precios máximos y mínimos conservarán su vigencia durante los cinco años 
-siguientes a la fecha de su acuerdo. En casos de extraordinaria alteración del valor de la 
-moneda, el Consejo de Ministros, con audiencia del Consejo de Estado, podrá acordar la 
-revisión global o pormenorizada de los precios máximos y mínimos antes del vencimiento de 
-la fecha de caducidad establecida en el párrafo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1929 –
-CAPÍTULO II
-De la expropiación por incumplimiento de la función social de la propiedad
-Artículo setenta y uno.  
-Existirá causa de interés social para la expropiación forzosa, además de en los casos en 
-que haya lugar con arreglo a las Leyes, cuando con esta estimación expresa se haya 
-declarado específicamente por una Ley la oportunidad de que un bien o una clase de bienes 
-se utilicen en el sentido positivo de una determinada función social y el propietario incumpla 
-esta directiva.
-Artículo setenta y dos.  
-Son requisitos necesarios para la aplicación del supuesto anterior:
-Primero. La declaración positiva de que un determinado bien o categoría de bienes 
-deben sufrir determinadas transformaciones o ser utilizados de manera específica.
-Segundo. Que dicha declaración sea formulada por Ley o por Decreto acordado en 
-Consejo de Ministros.
-Tercero. Que la Ley contenga inequívocamente la intimación de expropiación forzosa 
-frente al incumplimiento.
-Cuarto. Que para la realización de la específica función señalada se haya fijado un plazo 
-y a su vencimiento aquella función resultare total o sustancialmente incumplida por el 
-propietario.
-Artículo setenta y tres.  
-La expropiación forzosa a que se refiere este capítulo impone al beneficiario la carga de 
-cumplir la función desatendida, causa de la expropiación, en un plazo de no podrá exceder 
-del que se señaló al expropiado. Únicamente cuando el beneficiario sea la Administración, y 
-proceda incluir el cumplimiento de dicha función en un plan de conjunto más extenso, podrá 
-excederse el límite del referido plazo.
-Artículo setenta y cuatro.  
-Cuando el beneficiario de la expropiación incumpla a su vez la función señalada la 
-Administración tendrá la opción a que se refiere el apartado d) del artículo siguiente, y el 
-Gobierno podrá sancionar al beneficiario con multa hasta el límite de quinientas mil pesetas.
-Artículo setenta y cinco.  
-El procedimiento para la expropiación, objeto de este capítulo, será el general, con las 
-siguientes particularidades:
-a) La declaración de necesidad de ocupación se sustituirá por la declaración de que en 
-el caso que se contempla, concurran los requisitos del artículo setenta y dos, debiendo 
-observar, por lo demás, las mismas garantías de información pública, notificación, audiencia 
-de interesados y recursos que se regulan en el título segundo de esta Ley.
-b) Cuando por virtud de la Ley puedan los particulares ser beneficiarios de la 
-expropiación, la Administración podrá expropiar la cosa directamente, por su justo precio, 
-para adjudicarla posteriormente a tales particulares o bien sacarla a subasta pública, en cuyo 
-caso la determinación del justo precio jugará a los solos efectos de fijación del tipo de 
-licitación.
-A esta subasta se admitirá a cuantos, amparados en la determinación de la Ley, presten 
-las garantías que la Administración fije para la realización de la función desatendida sobre la 
-cosa de que se trate, arbitrándose al efecto un trámite previo al acto de subasta. Si de esta 
-subasta resultara un precio de venta superior al fijado en el expediente de expropiación, la 
-diferencia quedará a beneficio del propietario expropiado.
-c) Si la subasta fuese declarada desierta, se anunciará una segunda licitación rebajando 
-el tipo de la primera en un veinticinco por ciento, y procediendo a la apertura de un nuevo 
-período de admisión de licitadores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACI
+## Ficha `sub_div_009` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:2327fc7183c9 · fuente: - · ingesta: - -->
 
-## Ficha `sub_div_015` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:da91911cdd32 · fuente: - · ingesta: - -->
+Artículo 20 bis.  Procedimiento para la declaración de la Administración del Estado como 
+heredera abintestato.
+1. El procedimiento para la declaración de la Administración como heredera abintestato 
+se iniciará de oficio, por acuerdo del órgano competente, adoptado por iniciativa propia o 
+como consecuencia de orden superior, petición razonada de otros órganos o denuncia, o en 
+virtud de las comunicaciones a las que se refieren el artículo 791.2 de la Ley 1/2000, de 7 de 
+enero, de Enjuiciamiento Civil, y el artículo 56.4 de la Ley de 28 de mayo de 1862 del 
+Notariado.
+En el caso de que el llamamiento corresponda a la Administración General del Estado, el 
+órgano competente para acordar la incoación será el Director General del Patrimonio del 
+Estado.
+2. El expediente será instruido por la Delegación de Economía y Hacienda 
+correspondiente al lugar del último domicilio conocido del causante en territorio español. De NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1983 –
+no haber tenido nunca domicilio en España, será competente la correspondiente al lugar 
+donde estuviere la mayor parte de sus bienes.
+En caso de que se considere que la tramitación del expediente no corresponde a la 
+Administración General del Estado, se dará traslado a la Administración autonómica 
+competente para ello.
+3. El acuerdo de incoación del procedimiento se publicará gratuitamente en el "Boletín 
+Oficial del Estado" y, cuando la tramitación se efectúe por la Administración General del 
+Estado, en la página web del Ministerio de Hacienda y Administraciones Públicas, sin 
+perjuicio de la posibilidad de utilizar otros medios adicionales de difusión. Una copia del 
+acuerdo será remitida para su publicación en los tablones de anuncios de los Ayuntamientos 
+correspondientes al último domicilio del causante, al del lugar del fallecimiento y donde 
+radiquen la mayor parte de sus bienes. Los edictos deberán estar expuestos durante el plazo 
+de un mes.
+Cualquier interesado podrá presentar alegaciones o aportar documentos u otros 
+elementos de juicio con anterioridad a la resolución del procedimiento.
+4. La Delegación de Economía y Hacienda realizará los actos y comprobaciones que 
+resulten necesarios para determinar la procedencia de los derechos sucesorios de la 
+Administración General del Estado, e incluirá en el expediente cuantos datos pueda obtener 
+sobre el causante y sus bienes y derechos.
+A estos efectos, si dicha documentación no hubiere sido remitida por el órgano judicial o 
+el Notario, se solicitará de las autoridades y funcionarios públicos, registros y demás 
+archivos públicos, la información sobre el causante y los bienes y derechos de su titularidad 
+que se estime necesaria para la mejor instrucción del expediente. Dicha información, de 
+acuerdo con lo establecido en el artículo 64, será facilitada de forma gratuita.
+Asimismo se podrá recabar de los ciudadanos la colaboración a que se refiere el 
+artículo 62.
+5. La Abogacía del Estado de la provincia deberá emitir informe sobre la adecuación y 
+suficiencia de las actuaciones practicadas para declarar a la Administración General del 
+Estado como heredero abintestato.
+6. La resolución del expediente y, en su caso, la declaración de heredero abintestato a 
+favor del Estado en la que se contendrá la adjudicación administrativa de los de bienes y 
+derechos de la herencia, corresponde al Director General del Patrimonio del Estado, previo 
+informe de la Abogacía General del Estado-Dirección del Servicio Jurídico del Estado.
+El plazo máximo para la resolución del procedimiento será de un año. No obstante, si el 
+inventario judicial de bienes del causante no se hubiera comunicado a la administración 
+antes de transcurridos diez meses desde el inicio del procedimiento, el plazo para resolver 
+se entenderá ampliado hasta dos meses después de su recepción.
+7. La resolución que se dicte deberá publicarse en los mismos sitios en los que se 
+hubiera anunciado el acuerdo de incoación del expediente y comunicarse, en su caso, al 
+órgano judicial que estuviese conociendo de la intervención del caudal hereditario. La 
+resolución que declare la improcedencia de declarar heredera a la Administración deberá, 
+además, notificarse a las personas con derecho a heredar.
+8. Los actos administrativos dictados en el procedimiento previsto en esta sección sólo 
+podrán ser recurridos ante la jurisdicción contencioso-administrativa por infracción de las 
+normas sobre competencia y procedimiento, previo agotamiento de la vía administrativa. 
+Quienes se consideren perjudicados en cuanto a su mejor derecho a la herencia u otros de 
+carácter civil por la declaración de heredero abintestato o la adjudicación de bienes a favor 
+de la Administración podrán ejercitar las acciones pertinentes ante los órganos del orden 
+jurisdiccional civil, previa reclamación en vía administrativa conforme a las normas del Título 
+VIII de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones 
+Públicas y del Procedimiento Administrativo Común.
 
-ÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1930 –
-d) De quedar desierta la segunda subasta, la Administración podrá optar por adquirir la 
-cosa en el tipo que en la misma hubiera servido de base de licitación, asumiendo la carga 
-correspondiente, o dejarla en estado público de venta. El derecho a la adquisición de la cosa 
-se determinará por la prioridad de solicitud de los correspondientes Registros oficiales.
-e) El expediente de expropiación caducará a los seis meses de declarada desierta la 
-segunda subasta, en el caso de que la Administración no hubiera optado por adquirir la cosa.
-CAPÍTULO III
-De la expropiación de bienes de valor artístico, histórico y arqueológico
-Artículo setenta y seis.  
-La expropiación de bienes, muebles o inmuebles, de valor artístico, histórico o 
-arqueológico, se llevará a cabo con arreglo a lo dispuesto en la presente Ley, con las 
-particularidades que se establecen en los artículos siguientes.
-Artículo setenta y siete.  
-Acordada la expropiación, el Gobernador civil de la provincia podrá adoptar cuantas 
-medidas sean necesarias para que no se alteren las condiciones características de la cosa o 
-bien afectado.
-Artículo setenta y ocho.  
-El justo precio de los bienes se determinará mediante tasación pericial por una Comisión 
-compuesta por tres académicos, designados, uno por la Mesa del Instituto de España, otro 
-por el Ministerio de Educación y Cultura y el tercero por el propietario del bien afectado. La 
-designación podrá recaer en académicos de las Academias de Distrito, presidiendo el 
-primero de los indicados y decidiendo los empates con voto de calidad.
-Artículo setenta y nueve.  
-La Comisión prevista en el artículo anterior se reunirá en el plazo de un mes, a contar 
-desde la fecha de la Orden ministerial por la que se acuerde la expropiación. En el mes 
-siguiente deberá formular, con informe motivado, el justo precio que haya de abonarse, que 
-tendrá carácter ejecutorio para la Administración y para el expropiado. El justo precio en 
-ningún caso será inferior al que resulte de aplicar las disposiciones del Título II de la 
-presente Ley.
-Artículo ochenta.  
-La determinación del justo precio a los efectos del precio que la legislación concede a los 
-descubridores de objetos de interés para el Patrimonio histórico, artístico y arqueológico de 
-la Nación, se llevará a efecto conforme a lo dispuesto en los anteriores artículos, 
-manteniéndose los porcentajes de participación que se reconocen en la legislación del 
-Ramo.
-Artículo ochenta y uno.  
-1. En los casos de expropiación, venta pública, subasta o liquidación de los bienes a que 
-se refiere el presente capítulo, el Estado podrá ejercer, para sí o para otra persona pública, 
-el derecho de tanteo, obligándose al pago del precio en un período no superior a dos 
-ejercicios económicos, salvo que el particular interesado acepte otras formas de pago.
-2. Igualmente el Estado podrá ejercer, para sí o para otra persona pública, el derecho de 
-retracto en un plazo de seis meses, a partir de la fecha en que tenga conocimiento 
-fehaciente de la transmisión, en las condiciones de pago señaladas en el párrafo anterior.
-Artículo ochenta y dos.  
-Se aplicará el procedimiento general establecido en esta Ley a las expropiaciones de 
-edificios y terrenos que impidan la contemplación de monumentos histórico-artísticos, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1931 –
-constituyan causa de riesgo o de cualquier perjuicio para el mismo, y cuantos puedan 
-destruir o aminorar la belleza o seguridad de los conjuntos de interés histórico-artístico.
-Artículo ochenta y tres.  
-La determinación de la indemnización que preceda abonar por la ocupación temporal de 
-inmuebles por causa de excavaciones arqueológicas se verificará con arreglo a lo dispuesto 
-en el capítulo séptimo de este título.
-Artículo ochenta y cuatro.  
-Las cuestiones derivadas de la aplicación de lo dispuesto en este capítulo se reservan a 
-la jurisdicción contencioso-administrativa, con arreglo al título quinto de esta Ley.
+## Ficha `sub_div_010` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:ffcae214b417 · fuente: - · ingesta: - -->
+
+Artículo 35.  Control de la inscripción en el Inventario General de Bienes y Derechos del 
+Estado.
+1. No se podrán realizar actos de gestión o disposición sobre los bienes y derechos del 
+Patrimonio del Estado si éstos no se encuentran debidamente inscritos en el Inventario 
+General de Bienes y Derechos del Estado.
+2. La verificación de los datos relativos a la inclusión, baja o cualquier otra modificación 
+que afecte a bienes o derechos que deban ser inventariados se incluirá dentro del alcance 
+del control financiero ejercido por la Intervención General de la Administración del Estado, de 
+acuerdo con el Real Decreto Legislativo 1091/1988, de 23 de septiembre, por el que se 
+aprueba el texto refundido de la Ley General Presupuestaria, y su normativa de desarrollo.
+3. Las Abogacías del Estado advertirán específicamente en cuantos informes emitan en 
+relación con los bienes y derechos del Patrimonio del Estado acerca de la obligatoriedad de 
+inclusión en los citados inventarios, si ésta no les constase.
 CAPÍTULO IV
-De la expropiación por Entidades locales o por razón de urbanismo
-Artículo ochenta y cinco.  
-Las expropiaciones que se lleven a cabo por razón de urbanismo y las que en cualquier 
-caso realicen las entidades locales, se ajustarán a lo expresamente dispuesto en la Ley de 
-Régimen Local y demás aplicables, y en lo no previsto en ellas, al contenido de la presente, 
-con las modificaciones siguientes.
-Primera. Para la determinación del justo precio se seguirán las reglas y el procedimiento 
-establecidos en el capítulo tercero del título segundo de esta Ley.
-Segunda. En el Jurado Provincial de Expropiación el funcionario técnico a que se refiere 
-el apartado b) del artículo treinta y dos será designado por la Corporación local interesada.
-Tercera. Las facultades atribuidas en esta Ley a la Administración o autoridades 
-gubernativas que en ella se mencionan, corresponderán íntegramente, en los asuntos de las 
-Corporaciones Locales, a ésta o a los organismos especiales que en los mismos intervienen, 
-y sin limitación de la autonomía que se les concede en las disposiciones vigentes.
-CAPÍTULO V
-De la expropiación que dé lugar a traslado de poblaciones
-Artículo ochenta y seis.  
-Cuando fuere preciso expropiar las tierras que sirvan de base principal de sustento a 
-todas o a la mayor parte de las familias de un Municipio o de una Entidad local menor, el 
-Consejo de Ministros acordará, de oficio o a instancia de las Corporaciones públicas 
-interesadas, el traslado de la población.
-Los preceptos del presente capítulo serán de aplicación en los casos de expropiación de 
-instalaciones industriales, siempre que concurran las circunstancias que en este artículo se 
-requieren.
-Artículo ochenta y siete.  
-La expropiación se llevará a cabo con arreglo a lo dispuesto en la presente Ley, y se 
-entenderá no sólo a las tierras de necesaria ocupación, sino a la totalidad de los bienes 
-inmuebles que estén sitos en el territorio de la Entidad afectada, salvo que los interesados 
-soliciten que la expropiación se limite a aquéllas.
-Artículo ochenta y ocho.  
-Los vecinos de la Entidad local tendrán derecho a una indemnización por los perjuicios 
-que les ocasione el traslado y a ser instalados en una porción de terreno de características 
-similares al territorio de la Entidad afectada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1932 –
-Artículo ochenta y nueve.  
-A los efectos del artículo anterior, se estimarán como perjuicios indemnizables los 
-definidos en los conceptos siguientes:
-A) Cambio forzoso de residencia.
-a) Gastos de viaje por traslado familiar.
-b) Transportes de ajuar y elementos de trabajo.
-c) Jornales perdidos durante el tiempo a invertir en los referidos transportes.
-B) Reducción del patrimonio familiar, referida a las bajas en la producción agropecuaria 
-por mermas de la superficie personalmente aprovechada en los aspectos de propiedad, 
-arrendamiento y derecho de disfrute de terrenos comunales por razón de vecindad.
-C) Quebrantos por interr
+Del régimen registral
 
-## Ficha `sub_div_016` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:852da2fb6ae2 · fuente: - · ingesta: - -->
+Artículo 36.  Obligatoriedad de la inscripción.
+1. Las Administraciones públicas deben inscribir en los correspondientes registros los 
+bienes y derechos de su patrimonio, ya sean demaniales o patrimoniales, que sean 
+susceptibles de inscripción, así como todos los actos y contratos referidos a ellos que 
+puedan tener acceso a dichos registros. No obstante, la inscripción será potestativa para las 
+Administraciones públicas en el caso de arrendamientos inscribibles conforme a la 
+legislación hipotecaria.
+2. La inscripción deberá solicitarse por el órgano que haya adquirido el bien o derecho, o 
+que haya dictado el acto o intervenido en el contrato que deba constar en el registro o, en su 
+caso, por aquel al que corresponda su administración y gestión.
+3. En los expedientes que se instruyan para la inscripción de bienes o derechos de 
+titularidad de la Administración General del Estado o sus organismos autónomos deberá 
+emitir informe la Abogacía del Estado. Si los bienes o derechos corresponden a otras 
+entidades públicas dependientes de la Administración General del Estado, deberá emitir 
+informe el órgano al que corresponda su asesoramiento jurídico.
 
-upción de actividades profesionales, comerciales y manuales 
-ejercidas personalmente por el interesado en el lugar de su residencia.
-Artículo noventa.  
-Los tipos de indemnización abonables por cada uno de los conceptos a que se refiere el 
-artículo anterior se fijarán, a propuesta del órgano que reglamentariamente se determine por 
-el Consejo de Ministros, previo dictamen de la Comisión Permanente del Consejo de Estado.
-Artículo noventa y uno.  
-Fijados los tipos de indemnización, se anunciará por el Gobernador civil o autoridad 
-competente en cada caso, y en la forma prevista en el artículo dieciocho, que los 
-interesados, en un plazo de quince días, podrán solicitar la indemnización a que crean tener 
-derecho, precisando las circunstancias de hecho en que se fundan.
-Artículo noventa y dos.  
-Presentadas las solicitudes previstas en el artículo anterior, se fijará la indemnización 
-abonable a cada interesado. Contra el acuerdo que al efecto se adopte se podrá reclamar en 
-el plazo de quince días, contados desde el siguiente a la notificación del acuerdo, ante el 
-Jurado Provincial de expropiación, cuando se hayan aplicado indebidamente los tipos 
-aprobados por el Consejo de Ministros.
-Artículo noventa y tres.  
-El pago de la indemnización se llevará a cabo con arreglo a las normas generales 
-establecidas en esta Ley.
-Artículo noventa y cuatro.  
-Los vecinos podrán solicitar su instalación en el nuevo territorio de la Entidad, al 
-presentar la solicitud de indemnización a que se refiere el artículo noventa y uno. A tal 
-efecto, al publicarse el anuncio previsto en el mismo artículo se expresará la necesidad de 
-que dentro del plazo en él fijado, se presenten las solicitudes de los interesados acerca de 
-tal extremo.
-Artículo noventa y cinco.  
-Transcurrido el plazo a que se alude en el artículo anterior, se formará una relación de 
-vecinos con descripción detallada de las viviendas que ocupaban y de las fincas que 
-personal y directamente explotaban, la cual se expondrá al público por un plazo de quince 
-días, a fin a que puedan rectificarse errores materiales. Hechas las rectificaciones a que en 
-su caso hubiere lugar, se elevará la relación al Consejo de Ministros, para que, a través del 
-Instituto Nacional de Colonización, se proceda a la adquisición de fincas adecuadas para el 
-establecimiento de los vecinos que así lo hayan solicitado y para la erección de la nueva 
-Entidad local que venga a sustituir a la desaparecida como consecuencia de las obras 
-determinantes del traslado de la población.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1933 –
-Artículo noventa y seis.  
-1. Por el Instituto Nacional de Colonización se procederá a instalar a los vecinos en el 
-nuevo territorio de la Entidad, proporcionándose a cada uno de ellos, en arrendamiento o en 
-propiedad, una vivienda o local de negocio de características similares a la que ocupaban en 
-la zona expropiada. Se les adjudicará también una finca o fincas de características análogas 
-a las que como propietarios o a título distinto vinieren cultivando directa y personalmente, 
-pudiendo adquirir su propiedad con arreglo a lo dispuesto en la legislación especial de 
-colonización.
-2. Respecto a la nueva Entidad local, la adjudicación de los bienes que hayan de 
-constituir su patrimonio se verificará conforme a lo establecido en la legislación especial de 
-colonización, destinándose a tal objeto las cantidades que debe percibir en concepto de 
-indemnización por las expropiaciones la Corporación local desaparecida como consecuencia 
-de las obras determinantes del traslado de población.
-CAPÍTULO VI
-De las expropiaciones por causa de colonización o de obras públicas
-Sección 1.ª De las expropiaciones por causa de colonización
-Artículo noventa y siete.  
-Las expropiaciones por causa de colonización y de fincas mejorables se regularán por su 
-legislación especial, incluso en lo relativo a los órganos, medios de valoración y recursos. En 
-lo no previsto en dicha legislación especial regirá como supletoria la presente ley.
-Sección 2.ª De las expropiaciones por causa de obras públicas
-Artículo noventa y ocho.  
-Las facultades de incoación y tramitación de expedientes relacionados con los servicios 
-de Obras Públicas corresponderán a los Ingenieros Jefes de los Servicios respectivos, 
-asumiendo éstos en esa materia las facultades que en esta ley se atribuyen con carácter 
-general a los Gobernadores civiles.
-CAPÍTULO VII
-De la expropiación en materia de propiedad industrial
-Artículo noventa y nueve.  
-(Derogado)
-CAPÍTULO VIII
-De la expropiación por razones de defensa nacional y seguridad del Estado
-Sección 1.ª De las expropiaciones por necesidades militares
-Artículo ciento.  
-Cuando el Gobierno acuerde la adquisición de inmuebles situados en la zona militar de 
-costas y fronteras, o por otras necesidades urgentes de la defensa y seguridad nacional, las 
-expropiaciones que a tales fines fuere preciso realizar se ajustarán a lo dispuesto en los 
-artículos cincuenta y dos y cincuenta y tres de esta Ley, y el expediente respectivo será 
-tramitado por la Administración militar que corresponda en razón al ejército a cuyos servicios 
-queden afectos los bienes ocupados y con sujeción al reglamento que se dicte en aplicación 
-de esta Ley.
-En estas expropiaciones, el funcionario técnico comprendido en el apartado b) del 
-artículo treinta y dos será sustituido en el Jurado Provincial de Expropiación por un técnico NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1934 –
-militar del Departamento respectivo, que formará parte de aquél como Vocal siempre que al 
-ser remitido el expediente, en cumplimiento del artículo treinta y uno, se comunique al mismo 
-tiempo por el Gobierno Militar de la provincia el nombramiento correspondiente.
-Sección 2.ª De las requisas militares
-Artículo ciento uno.  
-En tiempo de guerra y en caso de movilización total o parcial que no sea para 
-maniobras, las autoridades militares podrán utilizar, previa requisa, toda clase de bienes 
-muebles, inmuebles, derechos, empresas, industrias, alojamientos, prestaciones personales 
-y, en general, todo cuanto sirva directa o indirectamente a los fines militares.
-Artículo ciento dos.  
-1. Fuera de los casos previstos en el artículo anterior, únicamente podrán ser objeto de 
-requisa: los alojamientos para personal, ganado y material; las raciones de pan, y pienso, así 
-como el combustible y el alumbrado, el alojamiento y cuanto sea necesario para la asistencia 
-a enfermos o heridos; los medios terrestres, marítimos o aéreos para locomoción o 
-transporte de personal, ganado o material de los ejércitos o sus servicios. La duración 
-máxima de estas dos últimas prestaciones no excederá de veinticuatro horas cada vez.
-2. En períodos de grandes maniobras de concentración de fuerzas se podrán también 
-requisar por la autoridad militar correspondiente propiedades rústicas y urbanas como 
-medios auxiliares para las maniobras, con las limitaciones y formas señaladas en los 
-reglamentos especiales. Las requisas a que se refiere este
+Artículo 37.  Título inscribible.
+1. La inscripción en el Registro de la Propiedad se practicará de conformidad con lo 
+prevenido en la legislación hipotecaria y en esta ley.
+2. Las operaciones de agrupación, división, agregación y segregación de fincas y demás 
+previstas en el artículo 206 de la Ley Hipotecaria de 8 de febrero de 1946 se practicarán 
+mediante traslado de la disposición administrativa en cuya virtud se verifiquen, o mediante la 
+certificación prevista en dicho artículo, siempre que no afecten a terceros.
+3. Además del medio previsto en el artículo 208 de la Ley Hipotecaria, la certificación a 
+que se refiere el artículo 206 de esta Ley será título válido para reanudar el tracto sucesivo 
+interrumpido, siempre que los titulares de las inscripciones contradictorias o sus 
+causahabientes no hayan formulado oposición dentro de los treinta días siguientes a aquel 
+en que la Administración les hubiese dado traslado de la certificación que se propone 
+inscribir, mediante notificación personal o, de no ser ésta posible, mediante publicación de 
+edictos en los términos que se expresan a continuación. Si los interesados no son 
+conocidos, podrá inscribirse la certificación cuando las inscripciones contradictorias tengan 
+más de treinta años de antigüedad, no hayan sufrido alteración durante ese plazo y se hayan 
+publicado edictos por plazo de treinta días comunicando la intención de inscribir la 
+certificación en el tablón del Ayuntamiento, y en el “Boletín Oficial del Estado”, en el de la 
+Comunidad Autónoma o en el de la provincia, según cuál sea la Administración que la haya 
+expedido, sin que se haya formulado oposición por quien acredite tener derecho sobre los 
+bienes. En la certificación se hará constar el título de adquisición del bien o derecho y el 
+tiempo que lleva la Administración titular en la posesión pacífica del mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1991 –
+Las inscripciones practicadas en esta forma estarán afectadas por la limitación de 
+efectos establecida en el artículo 207 de la Ley Hipotecaria.
+4. La certificación administrativa expedida por órgano competente de las 
+Administraciones públicas será título suficiente para proceder a la cancelación o rectificación 
+de las inscripciones a favor de la Administración pública en los siguientes supuestos:
+a) Cuando, previa la instrucción del correspondiente procedimiento en cuya tramitación 
+será preceptivo un informe técnico, se acredite la inexistencia actual o la imposibilidad de 
+localización física de la finca.
+b) Cuando se reconozca el mejor derecho o preferencia del título de un tercero sobre el 
+de la Administración pública en caso de doble inmatriculación, previo informe de la Abogacía 
+del Estado o del órgano asesor correspondiente de la Administración actuante.
+c) Cuando se reconozca la titularidad, mejor derecho o preferencia del título de un 
+tercero sobre una finca que aparezca inscrita a favor de las Administraciones públicas, 
+previo informe de la Abogacía del Estado o del órgano asesor correspondiente de la 
+Administración actuante.
+5. La orden estimatoria de una reclamación previa a la vía judicial civil interpuesta por el 
+interesado para que se reconozca su titularidad sobre una o varias fincas será título 
+bastante, una vez haya sido notificada a aquél, para que se proceda a la rectificación de la 
+inscripción registral contradictoria existente a favor de la Administración pública.
 
-## Ficha `sub_div_017` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:5ef16e8a4398 · fuente: - · ingesta: - -->
+Artículo 38.  Comunicación de ciertas inscripciones.
+1. Cuando se inscriban en el Registro de la Propiedad excesos de cabida de fincas 
+colindantes con otras pertenecientes a una Administración pública, el Registrador, sin 
+perjuicio de hacer constar en la inscripción la limitación de efectos a que se refiere el artículo 
+207 de la Ley Hipotecaria, deberá ponerlo en conocimiento de los órganos a los que 
+corresponda la administración de éstas, con expresión del nombre, apellidos y domicilio, si 
+constare, de la persona o personas a cuyo favor se practicó la inscripción, la descripción de 
+la finca y la mayor cabida inscrita.
+2. Igual comunicación deberá cursarse en los supuestos de inmatriculación de fincas que 
+sean colindantes con otras pertenecientes a una Administración pública.
+3. En el caso de que estos asientos se refieran a inmuebles colindantes con otros 
+pertenecientes a la Administración General del Estado, la comunicación se hará al Delegado 
+de Economía y Hacienda.
 
-uere posible 
-evaluar de antemano la indemnización, se intentará por la Administración, antes de la 
-ocupación, un convenio con el propietario acerca del importe de la misma. A tales efectos, se 
-hará por el representante de la Administración, o por el autorizado para la ocupación, la 
-oferta de la cantidad que se considere ajustada al caso concediéndose al interesado el plazo 
-de diez días para que conteste lisa y llanamente si acepta o rehusa la expresada oferta.
-2. De aceptarse la oferta expresamente, o de no contestar en dicho plazo, se hará el 
-pago o consignación de la cantidad ofrecida y la finca podrá ser ocupada, desde luego, sin 
-que pueda haber lugar a reclamación de índole alguna.
-Artículo ciento trece.  
-Siempre que se rechace expresamente la oferta a que se alude en el artículo anterior, las 
-partes elevarán al Jurado Provincial de Expropiación sus tasaciones, fundadas, el cual 
-resolverá con carácter ejecutorio en el plazo de diez días, siguiéndose los trámites 
-establecidos en los artículos treinta y cuatro y siguientes de esta Ley.
-Artículo ciento catorce.  
-En los casos en que no fuere posible señalar de antemano la importancia y duración de 
-la ocupación, se intentará un convenio con el propietario para fijar una cantidad alzada 
-suficiente para responder del importe de aquélla. En caso de desacuerdo, así como para 
-determinar en su día el importe definitivo, se procederá en la forma indicada en el artículo 
-anterior. Antes de que se proceda a la ocupación, sin haberse pagado el importe definitivo de 
-la indemnización, se hará constar el estado de la finca, con relación a cualquier circunstancia 
-que pudiera ofrecer dudas para la valoración definitiva de los daños causados.
-Artículo ciento quince.  
-Las tasaciones, en los casos de ocupación temporal, se referirán siempre a la 
-apreciación de los rendimientos que el propietario hubiere dejado de percibir por las rentas 
-vencidas durante la ocupación, agregando, además, los perjuicios causados en la finca, o los 
-gastos que suponga restituirla a su primitivo estado. Nunca deberá alcanzar la tasación de 
-una ocupación el valor de la finca, y la Administración, en los casos en que le parezca 
-excesiva, podrá pedir la valoración de la expropiación pura y simple por los procedimientos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1937 –
-que esta Ley determina, y optar por ella siempre que su importe no exceda de una mitad de 
-la de los daños y perjuicios causados.
-Artículo ciento dieciséis.  
-1. En los casos comprendidos en el número tercero del artículo ciento ocho, el valor de 
-los materiales recogidos en una finca o arrancados de canteras existentes en la misma, sólo 
-se abonará cuando aquéllos estuvieren recogidos y apilados por el propietario, antes de la 
-notificación de su necesidad para la Administración, o cuando las canteras se encontrasen 
-abiertas y en explotación con anterioridad a la misma fecha, acreditándose en uno y otro 
-caso la necesidad de los materiales y los productos para su uso.
-Fuera de este supuesto, para que proceda el abono del valor de los materiales que se 
-extraigan de una finca deberá acreditar el propietario:
-Primero. Que dichos materiales tienen un valor conocido en el mercado.
-Segundo. Que ha satisfecho la contribución correspondiente a la industria que por razón 
-de dicha explotación ejerza en el trimestre anterior a aquel en que fue declarada la 
-necesidad de la ocupación.
-2. No bastará, por tanto, para declarar procedente el abono de los materiales el que en 
-algún tiempo se haya podido utilizar alguno con permiso del propietario o mediante una 
-retribución cualquiera.
-3. Tampoco se tendrán en cuenta las reclamaciones por indemnización de beneficios que 
-se presuman como efecto de arriendos para establecer determinadas industrias, si no 
-estuvieran establecidos en las condiciones expresadas.
-Artículo ciento diecisiete.  
-Cuando la conservación o reparación de una obra de utilidad pública exijan, en todo o en 
-parte, la explotación permanente de una cantera, procederá la expropiación por los trámites 
-de la presente Ley.
-Artículo ciento dieciocho.  
-1. Si la ocupación a que se refiere el caso cuarto del artículo ciento ocho implicase para 
-el propietario la pérdida temporal de los beneficios que la propiedad ocupada sea susceptible 
-de producir, la Administración deberá abonarle una renta que se determinará 
-automáticamente en el valor del líquido imponible registrado.
-2. Si las obras realizadas por la Administración determinasen en el futuro un aumento de 
-los rendimientos económicos de la propiedad ocupada, la Administración ocupante tendrá 
-derecho al reembolso de la capitalización de dicho aumento, que estará garantizado 
-mediante una hipoteca legal sobre la finca.
-Este gravamen será redimible en cualquier momento por el propietario.
-Artículo ciento diecinueve.  
-1. Cuando, de acuerdo con la legislación vigente, el Estado decidiese, por razones de 
-interés público, la intervención de una empresa mercantil que por cualquier causa hubiese 
-cesado en el trabajo o que por sanción gubernativa hubiese sido temporalmente clausurada, 
-deberá indemnizarse a sus titulares el valor efectivo de los daños y deterioros extraordinarios 
-sufridos por la maquinaria e instalaciones, siempre que tales daños se produzcan 
-precisamente a causa de la intervención.
-2. Desaparecida la causa de la intervención, los titulares de la Empresa podrán solicitar 
-que cese la ocupación de la misma, pero si no encontrasen conveniente la continuación del 
-negocio, lo manifestarán así a la Administración, que podrá decretar, si ello fuese oportuno, 
-su expropiación, de acuerdo con los preceptos de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1938 –
-CAPÍTULO II
-De la indemnización por otros daños
-Artículo ciento veinte.  
-Cuando por consecuencias de graves razones de orden o seguridad públicos, 
-epidemias, inundaciones u otras calamidades, hubiesen de adoptarse por las Autoridades 
-civiles medidas que implicasen destrucción, detrimento efectivo o requisas de bienes o 
-derechos de particulares sin las formalidades que para los diversos tipos de expropiación 
-exige esta Ley, el particular dañado tendrá derecho a indemnización de acuerdo con las 
-normas que se señalan en los preceptos relativos a los daños de la ocupación temporal de 
-inmuebles y al justiprecio de los muebles, debiendo iniciarse el expediente a instancia del 
-perjudicado y de acuerdo con tales normas.
-Artículo ciento veintiuno.  
-1. Dará también lugar a indemnización con arreglo al mismo procedimiento toda lesión 
-que los particulares sufran en los bienes y derechos a que esta Ley se refiere, siempre que 
-aquélla sea consecuencia del funcionamiento normal o anormal de los servicios públicos, o 
-la adopción de medidas de carácter discrecional no fiscalizables en vía contenciosa, sin 
-perjuicio de las responsabilidades que la Administración pueda exigir de sus funcionarios con 
-tal motivo.
-2. En los servicios públicos concedidos correrá la indemnización a cargo del 
-conces
+## Ficha `sub_div_011` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:5d590023b5af · fuente: - · ingesta: - -->
 
-## Ficha `sub_div_018` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:37c259cf6ede · fuente: - · ingesta: - -->
+Artículo 18.  Saldos y depósitos abandonados.
+1. Corresponden a la Administración General del Estado los valores, dinero y demás 
+bienes muebles depositados en la Caja General de Depósitos y en entidades de crédito, 
+sociedades o agencias de valores o cualesquiera otras entidades financieras, así como los 
+saldos de cuentas corrientes, libretas de ahorro u otros instrumentos similares abiertos en 
+estos establecimientos, respecto de los cuales no se haya practicado gestión alguna por los 
+interesados que implique el ejercicio de su derecho de propiedad en el plazo de veinte años.
+2. El efectivo y los saldos de las cuentas y libretas a que se refiere el apartado anterior 
+se destinarán a financiar programas dirigidos a promover la mejora de las condiciones 
+educativas de las personas con discapacidad, así como a extender la accesibilidad universal 
+de los entornos, bienes, servicios y procesos, en la forma prevista en la disposición adicional 
+vigésima sexta.
+3. La gestión, administración y explotación de los restantes bienes que se encuentren en 
+la situación prevenida en el apartado 1 de este artículo corresponderá a la Dirección General 
+del Patrimonio del Estado, la cual podrá enajenarlos por el procedimiento que, en función de 
+la naturaleza del bien o derecho, estime más adecuado, previa justificación razonada en el 
+respectivo expediente.
+4. Las entidades depositarias estarán obligadas a comunicar al Ministerio de Hacienda la 
+existencia de tales depósitos y saldos en la forma que se determine por orden del Ministro 
+titular de este Departamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1982 –
+5. En los informes de auditoría que se emitan en relación con las cuentas de estas 
+entidades se hará constar, en su caso, la existencia de saldos y depósitos incursos en 
+abandono conforme a lo dispuesto en el apartado 1 de este artículo.
 
-párrafo sólo se podrán exigir en 
-el territorio y en el período de tiempo que previamente se señale.
-3. También se podrá acordar por Decreto la requisa, en vía de ensayo, de todos los 
-medios útiles de locomoción y transporte, tanto de índole animal como mecánica.
-Artículo ciento tres.  
-En ningún caso se podrá exigir la requisa de recursos superiores a los que posean los 
-Municipios, debiéndoseles respetar siempre los víveres necesarios para alimentación civil 
-durante un tiempo prudencial.
-Artículo ciento cuatro.  
-El derecho de requisa corresponde a la autoridad militar reglamentariamente 
-determinada, la cual podrá delegar su ejercicio dentro de los límites autorizados.
-Artículo ciento cinco.  
-1. Toda prestación por requisa da derecho a una indemnización por el importe del 
-servicio prestado, del valor objetivo de lo requisado, o de los daños y desperfectos que por 
-su causa se produzcan.
-2. Las cantidades que hayan de abonarse por este concepto y cuyo pago no se haya 
-verificado en un plazo de tres meses, a partir de la fecha en que se efectuó la requisa, 
-devengarán el interés legal.
-3. No será indemnizable la prestación de alojamiento, tanto en casas particulares como 
-en edificios públicos, de las fuerzas de los Ejércitos de Tierra, Mar y Aire y demás personas 
-afectas a los mismos.
-Artículo ciento seis.  
-1. El importe de las indemnizaciones se fijará por la Comisión Central de Valoraciones de 
-requisas y por las provinciales.
-2. La Comisión Central de Valoraciones de requisas militares, que se nombrará por 
-Decreto, estará compuesta por representantes de los Ministerios militares y de los civiles y 
-demás organismos más directamente relacionados con las requisas, formando parte de ella 
-un General y un Jefe de los Cuerpos de Intendencia e Intervención y un Auditor. Será misión 
-de esta Comisión el establecer tarifas uniformes para las prestaciones que lo requieran, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1935 –
-redactar las bases de valoración para que sirvan de norma a las Comisiones provinciales, 
-examinar y aprovechar sic las tarifas que éstas les señalen, así como fijar a las mismas los 
-precios que son objeto de consultas.
-3. Las Comisiones provinciales estarán compuestas por cinco diputados provinciales 
-designados por el Presidente de la respectiva Diputación Provincial, y un Jefe de Intendencia 
-y otro de Intervención de cualquiera de los Ejércitos, y será presidida por quien designe la 
-autoridad militar. Estas Comisiones señalarán los precios a las prestaciones para las que no 
-exista tarifa general, elevándolas a la aprobación de la Central, señalando también con 
-posterioridad las indemnizaciones de requisas que no figuren en tarifa alguna.
-4. Podrán constituirse, en su caso, en territorios ocupados, Comisiones especiales de 
-valoración, limitando su actuación en las reclamaciones que se hayan presentado, a hacer 
-las valoraciones con las comprobaciones pertinentes, a los fines de que, terminado el 
-período de guerra, se resuelva sobre el derecho a percibo de indemnización.
-Artículo ciento siete.  
-Un Reglamento especial dictado por la Presidencia del Gobierno, previo informe del 
-Consejo de Estado, desarrollará para su aplicación las normas contenidas en este capítulo.
-TÍTULO IV
-Indemnizaciones por ocupación temporal y otros daños
-CAPÍTULO I
-Ocupaciones temporales
-Artículo ciento ocho.  
-La Administración, así como las personas o entidades que se hubieran subrogado en su 
-derechos, podrán ocupar temporalmente los terrenos propiedad del particular, en los casos 
-siguientes:
-1. Con objeto de llevar a cabo estudios o practicar operaciones facultativas de corta 
-duración, para recoger datos para la formación del proyecto o para el replanteo de una obra.
-2. Para establecer estaciones y caminos provisionales, talleres, almacenes, depósitos de 
-materiales y cualesquiera otros más que requieran las obras previamente declaradas de 
-utilidad pública, así por lo que se refiere a su construcción como a su reparación o 
-conservación ordinarias.
-3. Para la extracción de materiales de toda clase necesarios para la ejecución de dichas 
-obras, que se hallen diseminados por la propiedad, o hayan de ser objeto de una explotación 
-formalmente organizada.
-4. Cuando por causa de interés social, y dándose los requisitos señalados en el artículo 
-setenta y dos, la Administración estime conveniente, no haciéndolo por sí el propietario, la 
-realización por su cuenta de los trabajos necesarios para que la propiedad cumpla con las 
-exigencias sociales de que se trate.
-Artículo ciento nueve.  
-Las viviendas quedan exceptuadas de la ocupación temporal e imposición de 
-servidumbres. En los casos en que su franqueamiento pueda ser de necesidad para los fines 
-aludidos en el artículo anterior, deberá obtenerse el permiso expreso de su morador.
-Artículo ciento diez.  
-1. En el caso primero del artículo ciento ocho, el funcionario público encargado de llevar 
-a cabo los estudios, o el particular debidamente autorizado al efecto, deberán ir provistos de 
-los documentos que acrediten la misión confiada, expedidos por la autoridad delegada del 
-Gobierno en el lugar, a fin de que se les preste toda clase de auxilio, y muy especialmente el 
-de procurar el permiso de los respectivos propietarios para que la Comisión de estudios pase NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1936 –
-por sus fincas. Los perjuicios que con las operaciones pudieran causarse en ellas serán 
-abonados en el acto, previa tasación por peritos designados por el propietario y el facultativo 
-encargado de las operaciones, y, caso de no llegar a un avenencia, por el Alcalde o persona 
-en quien éste hubiera delegado sus facultades.
-2. Si el propietario opusiese resistencia a conceder el permiso, o si después de tasados 
-los perjuicios en la forma prevista en el párrafo anterior, insistiese en su negativa, se dará 
-cuenta al Gobernador civil de la provincia o a la autoridad competente por razón del caso, 
-para que adopte las medidas pertinentes. Sin embargo, el mismo Gobernador podrá retirar, a 
-instancia de parte, la autorización otorgada, exigiendo la responsabilidad que procediese por 
-cualquier abuso cometido.
-Artículo ciento once.  
-1. A los efectos del número segundo del artículo ciento ocho, la declaración de utilidad 
-pública o de interés social lleva consigo el derecho a las ocupaciones temporales que el fin 
-concreto de la expropiación exija.
-2. La necesidad de tales ocupaciones será objeto de un procedimiento ajustado a lo 
-previsto en el capítulo II del título II, pero la resolución de la Administración, a que se alude 
-en el artículo veintiuno, será ejecutiva, sin perjuicio de los procedimientos ulteriores para 
-determinar el justo precio. Cuando se trate de una finca con cuyo dueño se hayan practicado 
-anteriores diligencias, se suprimirá la publicidad de las notificaciones, que serán personales, 
-o, en su caso, por medio del Alcalde.
-Artículo ciento doce.  
-1. Para las ocupaciones a que se refiere el artículo anterior, y siempre que f
+Artículo 19.  Adquisiciones a título oneroso.
+Las adquisiciones de bienes y derechos a título oneroso y de carácter voluntario se 
+regirán por las disposiciones de esta ley y supletoriamente por las normas del derecho 
+privado, civil o mercantil.
 
-## Ficha `sub_div_019` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:abb04b80b90a · fuente: - · ingesta: - -->
+Artículo 20.  Normas especiales para las adquisiciones hereditarias.
+1. La aceptación de las herencias, ya hayan sido deferidas testamentariamente o en 
+virtud de ley, se entenderá hecha siempre a beneficio de inventario.
+2. Cuando una disposición gratuita se hubiese efectuado a favor de una Administración 
+pública para el cumplimiento de fines o la realización de actividades que sean de la 
+competencia exclusiva de otra, se notificará la existencia de tal disposición a la 
+Administración competente a fin de que sea aceptada, en su caso, por ésta.
+3. Si la disposición se hubiese efectuado para la realización de fines de competencia de 
+las Administraciones públicas sin designación precisa del beneficiario, se entenderá 
+efectuada a favor de la Administración competente y, de haber varias con competencias 
+concurrentes, a favor de la de ámbito territorial superior de entre aquéllas a que pudiera 
+corresponder por razón del domicilio del causante.
+4. Las disposiciones por causa de muerte de bienes o derechos se entenderán deferidas 
+a favor de la Administración General del Estado en los casos en que el disponente señale 
+como beneficiario a alguno de sus órganos, a los órganos constitucionales del Estado o al 
+propio Estado. En estos supuestos, se respetará la voluntad del disponente, destinando los 
+bienes o derechos a servicios propios de los órganos o instituciones designados como 
+beneficiarios, siempre que esto fuera posible y sin perjuicio de las condiciones o cargas 
+modales a que pudiese estar supeditada la disposición, a las que se aplicarán las 
+previsiones del apartado 4 del artículo siguiente.
+5. Las disposiciones por causa de muerte a favor de organismos u órganos estatales que 
+hubiesen desaparecido en la fecha en que se abra la sucesión se entenderán hechas a favor 
+de los que, dentro del ámbito estatal, hubiesen asumido sus funciones, y, en su defecto, a 
+favor de la Administración General del Estado.
+6. La sucesión legítima de la Administración General del Estado y de las Comunidades 
+Autónomas se regirá por la presente Ley, el Código Civil y sus normas complementarias o 
+las normas de Derecho foral o especial que fueran aplicables.
+Cuando a falta de otros herederos legítimos con arreglo al Derecho civil común o foral 
+sea llamada la Administración General del Estado o las Comunidades Autónomas, 
+corresponderá a la Administración llamada a suceder en cada caso efectuar en vía 
+administrativa la declaración de su condición de heredero abintestato, una vez justificado 
+debidamente el fallecimiento de la persona de cuya sucesión se trate, la procedencia de la 
+apertura de la sucesión intestada y constatada la ausencia de otros herederos legítimos.
 
-ionario, salvo en el caso en que el daño tenga su origen en alguna cláusula impuesta 
-por la Administración al concesionario y que sea de ineludible cumplimiento para éste.
-Artículo ciento veintidós.  
-1. En todo caso, el daño habrá de ser efectivo, evaluado económicamente e 
-individualizado con relación a una persona o grupo de personas.
-2. El derecho de reclamar prescribe al año del hecho que lo motivó. Presentada 
-reclamación, se entenderá desestimada por el transcurso de cuatro meses sin que la 
-Administración resuelva. A partir de este momento, o de la notificación de la resolución 
-expresa, en su caso, empezará a correr el plazo para el procedente recurso contencioso-
-administrativo.
-Artículo ciento veintitrés.  
-Cuando se trate de servicios concedidos, la reclamación se dirigirá a la Administración 
-que otorgó la concesión, en la forma prevista en el párrafo segundo del artículo ciento 
-veintidós, la cual resolverá tanto sobre la procedencia de la indemnización como sobre quién 
-debe pagarla, de acuerdo con el párrafo segundo del artículo ciento veintiuno. Esta 
-resolución dejará abierta la vía contencioso-administrativa, que podrá utilizar el particular o el 
-concesionario, en su caso.
-TÍTULO V
-Garantías jurisdiccionales
-Artículo ciento veinticuatro.  
-Con arreglo a lo previsto en el artículo treinta y dos, párrafo segundo, del Fuero de los 
-Españoles, nadie podrá ser expropiado, sino por causas de utilidad pública o interés social, 
-previa la correspondiente indemnización y de conformidad con lo dispuesto en las Leyes.
-Artículo ciento veinticinco.  
-Siempre que sin haberse cumplido los requisitos sustanciales de declaración de utilidad 
-pública o interés social, necesidad de ocupación y previo pago o depósito, según proceda, 
-en los términos establecidos en esta Ley, la Administración ocupare o intentase ocupar la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1939 –
-cosa objeto de la expropiación, el interesado podrá utilizar, aparte de los demás medios 
-legales procedentes, los interdictos de retener y recobrar, para que los Jueces le amparen y, 
-en su caso, le reintegren en su posesión amenazada o perdida.
-Artículo ciento veintiséis.  
-1. Contra la resolución administrativa que ponga fin al expediente de expropiación o a 
-cualquiera de las piezas separadas, se podrá interponer recurso contencioso-administrativo, 
-con excepción del caso previsto en el número tercero del artículo veintidós.
-2. Asimismo ambas partes podrán interponer recurso contencioso-administrativo contra 
-los acuerdos que sobre el justo precio se adopten. En este caso el recurso deberá fundarse 
-en lesión cuando la cantidad fijada como justo precio sea inferior o superior en más de una 
-sexta parte al que en tal concepto se haya alegado por el recurrente o en trámite oportuno.
-3. En todo caso, el recurso podrá fundarse en vicio sustancial de forma o en la violación 
-u omisión de los preceptos establecidos en la presente Ley.
-4. Se considerarán de turno preferente los recursos comprendidos en este artículo.
-Artículo ciento veintisiete.  
-Firme la sentencia dictada en vía contencioso-administrativa, se remitirán copias de la 
-misma al Ministerio interesado, a la Presidencia del Gobierno y al de Hacienda, a los efectos 
-oportunos.
-Si la sentencia se refiere a Entidades locales, se ejecutará con arreglo a su legislación 
-especial.
-Artículo ciento veintiocho.  
-En todos aquellos casos en que, con arreglo a esta Ley, la Administración esté obligada 
-a indemnizar daños y perjuicios, la jurisdicción competente será la contencioso-
-administrativa.
-Disposición adicional.  
-En caso de nulidad del expediente expropiatorio, independientemente de la causa última 
-que haya motivado dicha nulidad, el derecho del expropiado a ser indemnizado estará 
-justificado siempre que éste acredite haber sufrido por dicha causa un daño efectivo e 
-indemnizable en la forma y condiciones del artículo 139 de la Ley 30/1992, de 26 de 
-noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento 
-Administrativo Común.
+## Ficha `sub_div_012` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:a3bdd3453f9d · fuente: - · ingesta: - -->
 
-## Ficha `sub_div_020` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:b6ae99083c96 · fuente: - · ingesta: - -->
-
-Artículo 25.  
-Una vez reconocida formalmente la necesidad de ocupación, la adquisición por mutuo 
-acuerdo con cargo a fondos públicos se ajustará a los trámites siguientes:
-a) Propuesta de la Jefatura del servicio encargado de la expropiación, en la que se 
-concrete el acuerdo a que se ha llegado con el propietario, con remisión de los antecedentes 
-y características que permitan apreciar el valor del bien objeto de la expropiación.
-b) Informe de los servicios técnicos correspondientes en relación con el valor del bien 
-objeto de la expropiación.
-c) Fiscalización del gasto por la Intervención.
-d) Acuerdo del Ministro o, en su caso, del órgano competente de la Corporación Local o 
-Entidad respectiva.
-
-Artículo 26.  
-El acuerdo de adquisición se entenderá como partida alzada por todos conceptos, y el 
-pago del precio, libre de toda clase de gastos e impuestos, a tenor de lo dispuesto en el 
-artículo 49 de la Ley, sin que proceda el pago del premio de afección a que se refiere el 
+Artículo 20 ter.  Efectos de la declaración de heredero abintestato.
+1. Realizada la declaración administrativa de heredero abintestato, que supondrá la 
+aceptación de la herencia a beneficio de inventario, se podrá proceder a tomar posesión de 
+los bienes y derechos del causante y, en su caso, a recabar de la autoridad judicial la 
+entrega de los que se encuentren bajo su custodia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1984 –
+2. Los bienes y derechos del causante no incluidos en el inventario judicial y que se 
+identifiquen con posterioridad a la declaración de la Administración General del Estado como 
+heredera abintestato y a la adjudicación de los bienes y derechos hereditarios, se 
+incorporaran al caudal hereditario y se adjudicarán por resolución del Director General del 
+Patrimonio del Estado y mediante el procedimiento de investigación regulado en el 
 artículo 47.
+No obstante, en los casos en que el derecho de propiedad del causante constase en 
+registros públicos o sistemas de anotaciones en cuenta, o derivase de la titularidad de 
+cuentas bancarias, títulos valores, depósitos, y, en general, en cualesquiera supuestos en los 
+que su derecho sea indubitado por estar asentado en una titularidad formal, la incorporación 
+de los bienes se realizará por acuerdo del Delegado de Economía y Hacienda.
+3. A efectos de estas actuaciones de investigación, las autoridades y funcionarios, 
+registros y demás archivos públicos, deberán suministrar gratuitamente la información de 
+que dispongan sobre los bienes y derechos de titularidad del causante. Igual obligación de 
+colaborar y suministrar la información de que dispongan tendrán los órganos de la 
+Administración tributaria.
+4. A los efectos previstos en los artículos 14 y 16 de la Ley Hipotecaria, la declaración 
+administrativa de heredero abintestato en la que se contenga la adjudicación de los bienes 
+hereditarios, o, en su caso, las resoluciones posteriores del Director General del Patrimonio 
+del Estado o del Delegado de Economía y Hacienda acordando la incorporación de bienes y 
+derechos al caudal relicto y su adjudicación, serán título suficiente para inscribir a favor de la 
+Administración en el Registro de la Propiedad los inmuebles o derechos reales que figurasen 
+en las mismas a nombre del causante. Si los inmuebles o derechos reales no estuviesen 
+previamente inscritos, dicho título será bastante para proceder a su inmatriculación.
+5. No se derivarán responsabilidades para la Administración General del Estado por 
+razón de la titularidad de los bienes y derechos integrantes del caudal hereditario hasta el 
+momento en que éstos le sean entregados por el órgano judicial, o se tome posesión 
+efectiva de los mismos.
+6. La herencia se considerará en administración hasta que se apruebe la cuenta de 
+liquidación del abintestato por el Director General del Patrimonio del Estado y se acuerde la 
+aplicación del caudal líquido obtenido. Hasta ese momento, los gastos ocasionados por la 
+administración de los bienes o que se deriven de la titularidad o tenencia de los mismos 
+como impuestos, tasas, cuotas de comunidad de propietarios y cualesquiera otros 
+semejantes, se considerarán deudas y cargas de la herencia a los efectos previstos en el 
+apartado 1.º del artículo 1023 del Código Civil.
+Artículo 20 quáter.  Liquidación del caudal hereditario.
+1. Una vez se encuentre en posesión de la herencia, la Administración General del 
+Estado procederá a la liquidación de los bienes y derechos de la misma, distribuyéndose la 
+cantidad obtenida en la forma prevista en el artículo 956 del Código Civil.
+2. No obstante, el Consejo de Ministros, atendidas las características de los bienes y 
+derechos incluidos en el caudal relicto, podrá excluir de la liquidación y reparto, todos o 
+algunos de ellos.
+3. Asimismo, el Director General del Patrimonio del Estado podrá excluir de la liquidación 
+aquellos bienes que convenga conservar en el patrimonio de la Administración General del 
+Estado para su afectación o adscripción a fines o servicios propios de sus órganos o de los 
+Organismos públicos dependientes. En este caso, de ser el valor de esos bienes superior al 
+del tercio que corresponda a la Administración General del Estado, se compensará el exceso 
+al resto del caudal mediante la correspondiente modificación presupuestaria.
+4. Una vez aprobada la cuenta de liquidación del abintestato y realizado el ingreso de las 
+cantidades pertinentes en el Tesoro, se generará crédito por un importe equivalente a las dos 
+terceras partes del valor del caudal relicto en la partida consignada en los Presupuestos 
+Generales del Estado para atender las transferencias para fines de interés social que se dota 
+con la asignación tributaria para esta finalidad derivada de la cuota íntegra del Impuesto 
+sobre la Renta de las Personas Físicas.
+5. A los exclusivos efectos de la cuantificación del premio por denuncia, en los casos en 
+que la Administración General del Estado haya sido declarada heredera abintestato y, por NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1985 –
+aplicación del artículo 1.006 del Código Civil, haya aceptado la herencia de quien por 
+testamento instituyó heredero a la persona de la que la Administración General del Estado 
+fue declarada heredera abintestato, se considerará que existe un único caudal hereditario 
+resultante de la suma de los de ambas sucesiones.
+Esta misma regla se aplicará en los casos en que la Administración General del Estado 
+haya sido declarada heredera abintestato y, por aplicación del artículo 1.006 del Código Civil, 
+haya aceptado la herencia de la persona a quien debería haber sucedido por abintestato 
+aquella de la que la Administración General del Estado fue declarada heredera por este 
+título.
+Será de aplicación al devengo y pago de la parte del premio que corresponda a los 
+bienes obtenidos en ejercicio del derecho reconocido por el artículo 1006 del Código Civil lo 
+previsto en los apartados 3 y 4 del artículo 48 de la Ley 33/2003, de 3 de noviembre, del 
+Patrimonio de las Administraciones Públicas.
 
-Artículo 27.  
-1. Transcurridos quince días sin resolver acerca de la adquisición por mutuo acuerdo, se 
-iniciará el expediente ordinario a que se refieren los artículos siguientes. A tal fin, los 
-beneficiarios de la expropiación propondrán al Gobernador civil de la provincia o autoridad 
-competente, en su caso, la iniciación del expediente de justiprecio, remitiéndole las 
-actuaciones a que se refiere el párrafo primero del artículo 29.
-2. Sin embargo, la fijación del precio por mutuo acuerdo puede verificarse en cualquier 
-momento del expediente hasta que el Jurado de Expropiación decida acerca del justo precio 
-y, producido el mutuo acuerdo, quedarán sin efecto las actuaciones que se hubieran 
-verificado, relativas a la determinación del mismo.
-Sección 2.ª Del expediente ordinario para la determinación del justo precio
+## Ficha `sub_div_013` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:08af3620031e · fuente: - · ingesta: - -->
 
-Artículo 28.  
-El expediente de justiprecio a que se refiere el capítulo III de la Ley se entenderá 
-iniciado, a todos los efectos legales, el día siguiente a aquél en que haya adquirido firmeza el 
-acuerdo declaratorio de la necesidad de la ocupación, con independencia de la fecha en que 
-la Administración expropiante extienda la correspondiente diligencia de apertura. En 
-consecuencia, a continuación de la misma, se fijará por la Administración la fecha legal de 
-iniciación del expediente, a la que deberán referirse todas las tasaciones de los bienes o 
-derechos expropiados, con arreglo a lo ordenado por el párrafo primero del artículo 36 de la 
-Ley.
+Artículo 26.  Adjudicaciones de bienes y derechos en otros procedimientos judiciales o 
+administrativos.
+1. Las adjudicaciones judiciales o administrativas de bienes o derechos en supuestos 
+distintos de los previstos en el artículo anterior se regirán por lo establecido en las 
+disposiciones que las prevean y por esta ley.
+2. En defecto de previsiones especiales, en las adjudicaciones de bienes a favor de la 
+Administración General del Estado se observarán las siguientes reglas:
+a) No podrán acordarse adjudicaciones a favor de la Administración General del Estado 
+sin previo informe del Delegado de Economía y Hacienda. A estos efectos, deberá cursarse 
+la correspondiente comunicación a este órgano en la que se hará constar una descripción 
+suficientemente precisa del bien o derecho objeto de adjudicación, con indicación de las 
+cargas que recaigan sobre él y su situación posesoria.
+b) La adjudicación deberá notificarse a la Delegación de Economía y Hacienda, con 
+traslado del auto, providencia o acuerdo respectivo.
+c) La Delegación de Economía y Hacienda dispondrá lo necesario para que se proceda a 
+la identificación de los bienes adjudicados y a su tasación pericial.
+d) Practicadas estas diligencias se formalizará, en su caso, la incorporación al patrimonio 
+de la Administración General del Estado de los bienes y derechos adjudicados.
+3. A falta de previsiones específicas, en las adjudicaciones a favor de los organismos 
+públicos dependientes de la Administración General del Estado o vinculados a ella se 
+observarán las reglas establecidas en el apartado anterior, en cuanto fueren de aplicación, si 
+bien la adjudicación deberá autorizarse por el presidente o director del organismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1987 –
 
-Artículo 29.  
-1. La pieza separada a que se refiere el artículo 26 de la Ley se iniciará con un extracto 
-de las actuaciones practicadas para la fijación por mutuo acuerdo del precio de adquisición, 
-así como del resultado del mismo.
-2. A continuación figurará la descripción exacta del bien concreto que haya de 
-expropiarse, a tenor de lo dispuesto en el artículo 26 de la Ley. Esta descripción deberá ser 
-idéntica a la contenida en el acuerdo de necesidad de ocupación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1949 –
-
-Artículo 30.  
-A los efectos del artículo 29 de la Ley, y al requerir la Administración a los propietarios 
-para que presenten su hoja de apremio deberá darles traslado igualmente de la fecha legal 
-de iniciación del expediente de justiprecio, pudiendo aquéllos, al presentarle, discutir la 
-procedencia de adoptar la expresada fecha, razonando, en su caso, la fijación de otra.
-
-Artículo 31.  
-Los peritos de que trata el número segundo del artículo 29 de la Ley habrán de tener 
-título profesional expedido por el Estado, de acuerdo con la especialidad de la materia sobre 
-que hayan de dictaminar. Todos ellos deberán haber ejercido su profesión por espacio de un 
-año con anterioridad a la fecha en que sean requeridos por el particular para la confección 
-de la hoja de aprecio. Si el nombramiento no reuniera estas condiciones, la Administración la 
-admitirá como si estuviere firmada exclusivamente por el propietario.
-Sección 3.ª Del Jurado de expropiación
-
-Artículo 32.  
-1. Cuando los bienes objeto de la expropiación fueren distintos de los enumerados en el 
-apartado b) del artículo 32 de la Ley será Vocal del Jurado de Expropiación el Ingeniero 
-industrial designado por la respectiva Delegación de Industria, si se tratare de instalaciones 
-industriales, y, en los demás casos, aquel funcionario técnico más idóneo, a juicio de la 
-entidad expropiante.
-2. A los efectos de lo dispuesto en el artículo 33 de la Ley, apartado tercero, los 
-miembros de los Jurados de Expropiación serán compatibles con la defensa o el 
-asesoramiento de los particulares en los expedientes de expropiación. Los funcionarios a 
-que se refieren los apartados a), b) y d) del artículo 32 de la Ley no podrán prestar servicio 
-en las Cámaras Oficiales Sindicales Agrarias o en la C.N.S.
-3. Aparte de estas incompatibilidades de carácter general, los miembros del Jurado de 
-Expropiación deberán abstenerse de intervenir en las valoraciones cuando el expediente 
-sometido al mismo afecte a parientes dentro de cuarto grado de consanguinidad o segundo 
-de afinidad con aquéllos, o cuando tengan algún derecho o interés sobre los bienes objeto 
-de expropiación.
-4. En el supuesto previsto en el párrafo anterior, se procederá a su sustitución, bien de 
-oficio o a instancia de parte, con arreglo a lo dispuesto en el artículo siguiente.
-
-## Ficha `sub_div_021` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:ac5ec90203b3 · fuente: - · ingesta: - -->
-
-§ 43
-Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento 
-de la Ley de Expropiación Forzosa
-Ministerio de Justicia
-«BOE» núm. 160, de 20 de junio de 1957
-Última modificación: 6 de noviembre de 1999
-Referencia: BOE-A-1957-7998
-La Ley de Expropiación Forzosa, aprobada el dieciséis de diciembre de mil novecientos 
-cincuenta y cuatro, determinó, en su disposición final segunda, la publicación del 
-Reglamento general para el desarrollo de las normas sustantivas y de su adecuada 
-aplicación.
-En su virtud, a propuesta del Ministro de Justicia, de conformidad con el dictamen 
-emitido por el Consejo de Estado y previa deliberación del Consejo de Ministros,
-DISPONGO:
-Artículo único.  
-Se aprueba el Reglamento de la Ley de Expropiación Forzosa, de fecha dieciséis de 
-diciembre de mil novecientos cincuenta y cuatro, que a continuación se inserta.
-REGLAMENTO DE LA LEY DE EXPROPIACIÓN FORZOSA
-TÍTULO I
-Principios generales
-CAPÍTULO ÚNICO
-
-Artículo 1.  
-1. Toda la intervención administrativa que implique privación singular de la propiedad, 
-derechos o intereses patrimoniales legítimos, a que se refiere el artículo primero de la Ley, 
-es una expropiación forzosa a todos los efectos, y específicamente, a los de exigencia de 
-habilitación legal, de sometimiento a procedimiento formal y de garantía jurisdiccional frente 
-a la misma.
-2. La enumeración de los supuestos de privación singular de la propiedad, derechos o 
-intereses patrimoniales legítimos que hace el artículo primero de la Ley, tiene carácter 
-enunciativo y no excluye la posibilidad de otros distintos, a los fines de la calificación del 
-párrafo anterior.
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
-– 1942 –
-3. En las excepciones del párrafo segundo del artículo primero de la Ley, se comprenden 
-las relativas a ventas forzosas de cualquier artículo objeto de intervención económica.
-
-Artículo 2.  
-Las expropiaciones de facultades parciales del dominio o de derechos o intereses 
-legítimos que, no habiendo sido reguladas por los títulos III y IV de la Ley, estén autorizadas 
-por normas con rango de Ley, se regirán:
-1.° Por tales disposiciones especiales, en cuanto a la extensión, procedimiento y, en su 
-caso, normas de valoración.
-2.° Por la Ley general y por este Reglamento, preceptivamente, en cuanto a garantías 
-jurisdiccionales, intervención del Jurado de Expropiación, responsabilidad por demora y 
-reversión.
-3.° Subsidiariamente, cuando se apliquen las normas especiales referidas en el número 
-primero, por las disposiciones generales de la Ley y de este Reglamento.
-
-Artículo 3.  
-1. A los efectos del presente Reglamento, se entiende por expropiante el titular de la 
-potestad expropiatoria; por beneficiario, el sujeto que representa el interés público o social 
-para cuya realización está autorizado a instar de la Administración expropiante el ejercicio de 
-la potestad expropiatoria, y que adquiere el bien o derecho expropiados, y por expropiado, el 
-propietario o titular de derechos reales e intereses económicos directos sobre la cosa 
-expropiable, o titular del derecho objeto de la expropiación.
-2. El Estado, la Provincia y el Municipio, dentro de sus respectivas competencias, son los 
-únicos titulares de la potestad de expropiar.
-3. El Estado ejercita esta potestad por medio de sus órganos competentes en cada caso. 
-Corresponde al Gobernador civil la representación ordinaria del Estado en los expedientes 
-expropiatorios, salvo en los casos en que la Ley, este Reglamento o norma especial con 
-rango de Decreto hayan establecido la competencia de autoridad distinta.
-4. Cuando expropie la Provincia o el Municipio, corresponde, respectivamente, a la 
-Diputación Provincial o al Ayuntamiento en pleno, adoptar los acuerdos en materia de 
-expropiación que conforme a la Ley o a este Reglamento tengan carácter de recurribles vía 
-administrativa o contenciosa. En los demás casos, la representación de estas entidades 
-corresponde al Presidente de la Diputación y al Alcalde, sin perjuicio de la competencia del 
-Gobernador civil en el supuesto regulado por el artículo 18 de la Ley general. Estos 
-principios no serán de aplicación en cuanto las normas de régimen local o de urbanismo, a 
-que se refiere el artículo 85 de la Ley, establezcan criterios especiales de competencia.
-
-Artículo 4.  
-Cuando no concurran en el mismo sujeto las cualidades de expropiante y beneficiario, el 
-titular de la potestad expropiatoria corresponderá ejercerla en favor del beneficiario, a 
-instancia del mismo; decidir ejecutoriamente en cuanto a la procedencia y extensión de las 
-obligaciones del beneficiario respecto al expropiado y adoptar todas las demás resoluciones 
-que impliquen ejercicio de dicha potestad, sin perjuicio de la intervención, facultades y 
-obligaciones que al beneficiario atribuye el artículo siguiente.
-
-## Ficha `sub_div_022` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:c13cdc0567f8 · fuente: - · ingesta: - -->
-
-Disposición final primera.  
-La presente Ley entrará en vigor a los cuatro meses de su promulgación.
-Disposición final segunda.  
-Dentro de los seis meses de la entrada en vigor se dictará el Reglamento general para la 
-aplicación de la Ley.
-Disposición final tercera.  
-Quedan derogadas cuantas disposiciones se opongan a lo dispuesto en la misma, y 
-autorizado el Gobierno para que, a propuesta de una Comisión designada por el Ministro de 
-Justicia, determine mediante Decreto cuáles de las disposiciones vigentes sobre 
-expropiación forzosa habrán de continuar en vigor.
-Disposición transitoria.  
-Los expedientes de expropiación iniciados antes de la entrada en vigor de la presente 
-Ley se regirán por la legislación anterior. No obstante, si el particular y la Entidad afectados 
-por la expropiación lo solicitaren durante la tramitación del expediente, y una vez en vigor NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1940 –
-esta Ley, será aplicable la nueva legislación, siguiéndose en ese supuesto los trámites y 
-normas que en la misma se establecen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1941 –
-
-## Ficha `sub_div_023` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:505d978948e9 · fuente: - · ingesta: - -->
-
-Artículo 13.  
-Si la expropiación afectare a bienes muebles, la utilidad pública o interés social deberá 
-declararse expresa y concretamente en cada caso, mediante Ley, salvo que en otra se haya 
-autorizado la expropiación para una categoría o clase especial de bienes, en cuyo supuesto 
-bastará Decreto acordado en Consejo de Ministros.
-
-Artículo 14.  
-La declaración de industria de interés nacional llevará aneja, sin otro requisito, la de 
-utilidad pública de las obras o servicios necesarios para el emplazamiento, instalación o 
-ampliación de la misma, en los términos y con las condiciones que establece la Ley de 24 de 
-octubre de 1939.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1945 –
-CAPÍTULO II
-La necesidad de ocupación de los bienes o de adquisición de derechos
-
-Artículo 15.  
-1. La declaración de utilidad pública o interés social, de un fin, obra o servicio, autoriza a 
-la Administración para resolver sobre la necesidad concreta de ocupar los bienes o adquirir 
-los derechos que resulten estrictamente indispensables para la realización de aquéllos, 
-ajustándose al procedimiento que se establece en el presente capítulo.
-2. Si la ocupación hubiere de extenderse a bienes que puedan resultar indispensables 
-para previsibles ampliaciones, se entenderá que los mismos quedan afectos al fin, obra o 
-servicio determinantes de la expropiación, sin que puedan ser calificados de partes 
-sobrantes a los efectos del artículo 54 de la Ley.
-
-Artículo 16.  
-1. La Administración expropiante o el beneficiario de la expropiación, en su caso, a 
-través de aquélla, deberá formular una relación concreta e individualizada de los bienes o 
-derechos cuya ocupación o disposición se consideren necesarias, así como, si procediere, 
-de los imprescindibles para las ampliaciones de la obra, servicio o finalidad determinante de 
-la expropiación. Se exceptúan de este trámite los proyectos aprobados reglamentariamente, 
-cuando los mismos comprendieran la descripción material de los bienes o derechos 
-necesarios.
-2. En la relación se expresará el estado material y jurídico de cada uno de los bienes o 
-derechos, los nombres de los propietarios o de sus representantes, con indicación de su 
-residencia y domicilio, y los de cuantos sean titulares de algún derecho o interés 
-indemnizable, afectados a la expropiación.
-3. Cuando la ejecución de la obra o servicio requiera la comprobación previa de los 
-bienes que hayan de resultar afectados por la ocupación, la relación se formulará una vez 
-realizadas las operaciones que permitan la individualización concreta de las cosas o 
-derechos necesarios, así como la de sus titulares, según lo dispuesto en el párrafo anterior.
-4. En este último caso, las autoridades gubernativas, como las entidades y particulares 
-afectados, deberán prestar su colaboración y permitir las operaciones de replanteo y 
-comprobación que los técnicos de la Administración consideren convenientes realizar.
-
-Artículo 17.  
-1. La Administración expropiante, a través del Gobernador civil o de la autoridad 
-competente en cada caso, hará pública la relación de los bienes y derechos, para que dentro 
-de un plazo de quince días, contados a partir de la última de las publicaciones a que se 
-refiere el párrafo siguiente, puedan los interesados formular alegaciones sobre la 
-procedencia de la ocupación o disposición de los bienes y su estado material o legal.
-2. A los expresados efectos, cuando las expropiaciones sean realizadas por el Estado, la 
-relación de los bienes y derechos de necesaria ocupación o disposición deberá publicarse en 
-el «Boletín Oficial del Estado», en el de la provincia o provincias respectivas y en uno de los 
-diarios de mayor circulación en éstas, si los hubiere. Igualmente, se remitirá copia de la 
-relación a los Ayuntamientos en cuyo término radiquen las cosas objeto de la expropiación, 
-para que la fijen en el tablón de anuncios.
-
-Artículo 18.  
-1. Los titulares de derechos afectados por la expropiación podrán, durante el transcurso 
-del plazo fijado en el artículo anterior, aportar cuantos datos permitan la rectificación de los 
-posibles errores que se estimen cometidos en la relación que se hubiere hecho pública.
-2. En los casos de oposición a la ocupación o a la disposición de los bienes o derechos, 
-por motivos de forma o de fondo, deberán señalarse los fundamentos de la misma y los 
-razonamientos que puedan aconsejar la estimación como preferentes y convenientes al fin 
-de la expropiación de otros bienes y derechos no figurados en la relación publicada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1946 –
-3. A los solos efectos de la subsanación de errores en la descripción material y legal de 
-los bienes, cualquier persona natural o jurídica, podrá comparecer ante la Alcaldía, Gobierno 
-civil u organismo competente para alegar y ofrecer cuantos antecedentes o referencias 
-sirvan de fundamento para las rectificaciones que procedan.
-
-Artículo 19.  
-1. Al finalizar el plazo de alegaciones, se abrirá otro de veinte días en el que se 
-cumplirán los siguientes trámites:
-a) Examen y calificación de los fundamentos de la oposición a la necesidad de la 
-ocupación de los bienes o derechos afectados por la relación hecha pública.
-b) Rectificación y complemento de los datos que, sobre la titularidad de los bienes o 
-derechos, y sus características materiales o legales, procediere como resultado de las 
-alegaciones de los particulares comparecientes.
-c) Incorporación al expediente, cuando hubiere lugar, de certificaciones u otros 
-documentos de comprobación que, al efecto, se extienden por los Registros de la Propiedad, 
-Fiscales u otras dependencias públicas.
-2. Cumplidos los trámites a que se refiere el párrafo anterior, y dentro del plazo fijado en 
-el mismo, se resolverá, previo informe de la Abogacía del Estado, sobre la necesidad de la 
-ocupación, debiendo relacionarse detalladamente en el acuerdo los bienes y derechos 
-afectados, así como los titulares de los mismos con los que hayan de entenderse los 
-sucesivos trámites del expediente.
-3. La condición de interesados, sólo se reconocerá a las personas definidas en los 
-artículos 3 y 4 de la Ley y 6 y 7 de este Reglamento.
-
-## Ficha `sub_div_024` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:facc544706f4 · fuente: - · ingesta: - -->
-
-Artículo 20.  
-1. El acuerdo de necesidad de ocupación, que será publicado y notificado a los 
-expropiados, inicia el expediente expropiatorio.
-2. La publicación de dicho acuerdo tendrá lugar en igual forma que la establecida en el 
-artículo 17 para el trámite de información pública.
-3. La notificación individual será preceptiva respecto de los expropiados, en la parte 
-exclusiva que pueda afectarles, y podrá realizarse en las formas siguientes:
-a) Por entrega al interesado o a su representante, en su domicilio, por agente público, 
-del traslado de la resolución administrativa; si no fuere hallado, se hará la notificación al 
-familiar, empleado o sirviente, mayor de edad, que se encontrare en el domicilio del 
-destinatario de la notificación, o a un vecino, a presencia y firma en uno y otro caso, de otros 
-dos vecinos.
-b) Por el Servicio de Correos en la modalidad denominada de certificado con acuse de 
-recibo.
-4. En los casos de indeterminación o desconocimiento de los titulares o de sus 
-domicilios, la notificación habrá de realizarse simultáneamente por edictos en el «Boletín 
-Oficial» de la provincia y en el tablón de anuncios del Ayuntamiento, en cuyo término 
-radiquen los bienes.
-5. La notificación individual, en cualquiera de las formas enumeradas, deberá contener el 
-texto íntegro de la resolución a que se refiere y especificar los recursos que, en su caso, 
-procedan contra la misma, autoridad u Organismo ante que hayan de formularse y plazo 
-concedido para su interposición.
-6. La omisión o error en la notificación de cualquiera de los requisitos expresados 
-producirá su nulidad, salvo que el particular interesado hubiera utilizado en tiempo y forma 
-los recursos procedentes.
-7. Los particulares afectados por la resolución administrativa que acuerde la necesidad 
-de la ocupación de bienes o derechos, podrán deducir los recursos que estimen 
-procedentes, aunque no fuera de los expresados en la notificación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1947 –
-
-Artículo 21.  
-1. El acuerdo de necesidad de ocupación podrá impugnarse mediante recurso alzada 
-ante el titular del Departamento al que pertenezca la competencia de la obra, fin o servicio 
-determinante de la expropiación.
-2. El recurso podrán deducirlo los interesados en el respectivo procedimiento 
-expropiatorio y cuantos hubieren comparecido en el trámite anterior de información pública.
-3. El plazo para la interposición del recurso será de diez días, contando a partir de la 
-fecha de notificación del acuerdo.
-4. El recurso habrá de resolverse en el plazo de veinte días.
-5. La interposición del recurso de alzada producirá efectos suspensivos en tanto no se 
-notifique su resolución, que habrá de ser expresa en todo caso.
-6. El procedimiento continuará su tramitación en cuanto se refiera a los bienes o 
-derechos cuyos titulares no hubieren deducido el recurso de alzada contra el acuerdo de la 
-necesidad de ocupación.
-
-Artículo 22.  
-1. En los casos en que la finalidad de la expropiación sólo requiera la necesidad de 
-ocupación de parte de una finca rústica o urbana de tal modo que, a consecuencia de la 
-misma, resulte antieconómico para el propietario la conservación de la parte de la finca no 
-afectada, podrá el titular interesado solicitar de la Administración que la expropiación 
-comprenda su totalidad.
-2. En la solicitud deberán exponerse las causas concretas determinantes de los 
-perjuicios económicos, tanto por la alteración de las condiciones fundamentales de la finca, 
-como de sus posibilidades de aprovechamiento rentable.
-3. El Gobernador civil o la autoridad competente, en su caso, resolverá la solicitud en el 
-plazo de diez días.
-4. La resolución podrá impugnarse mediante recurso de alzada, que se regirá por lo 
-dispuesto en el artículo anterior.
-5. Contra la resolución ministerial no se dará el recurso contencioso-administrativo, pero 
-se estará a lo dispuesto en el artículo 46 de la Ley en cuanto se refiera a la valoración de los 
-perjuicios derivados de la expropiación parcial.
-
-Artículo 23.  
-1. En las ocupaciones y expropiaciones de bienes de la Iglesia católica se estará a lo 
-dispuesto en el artículo XXII del vigente Concordato. A tal fin, además de aplicarse el 
-procedimiento regulado en este Reglamento, el Jurado de Expropiación antes de resolver 
-definitivamente sobre el justiprecio, dará audiencia por plazo de ocho días a la autoridad 
-eclesiástica, manifestando la cuantía de la indemnización que se propone fijar.
-2. Cuando la Iglesia fuere beneficiaria de la expropiación con arreglo a lo previsto en el 
-artículo 2 de la Ley, se aplicará el procedimiento regulado en este título y tendrá en el mismo 
-las facultades previstas en el artículo quinto.
-
-Artículo 24.  
-1. Las normas del presente capítulo sobre publicación de edictos en los «Boletines 
-Oficiales» y tablón de anuncios de los Ayuntamientos; anuncios en periódicos; notificaciones; 
-plazos y su cómputo, que será siempre de días hábiles y a contar desde el día siguiente al 
-de notificación o publicación y las que se refieren a interposición, trámite y resolución de 
-recursos, serán observadas y aplicadas en distintas actuaciones a que se refiere este 
-Reglamento, salvo que expresamente se disponga lo contrario.
-2. Los periódicos diarios en que se inserten los edictos o anuncios a que se refiere la Ley 
-y este Reglamento, percibirán solamente el 50 por 100 del importe de las tarifas oficiales 
-aprobadas por la Dirección General de Prensa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1948 –
-CAPÍTULO III
-De la determinación del justo precio
-Sección 1.ª De la determinación por mutuo acuerdo
-
-## Ficha `sub_div_025` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:01505d7d63b3 · fuente: - · ingesta: - -->
-
-Artículo 5.  
-1. Corresponderá a las personas o entidades que ostenten la condición de beneficiarios 
-de la expropiación forzosa solicitar de la respectiva Administración expropiante la iniciación 
-del expediente expropiatorio en su favor, para lo que deberán justificar plenamente la 
-procedencia legal de la expropiación y su cualidad de beneficiarios, pudiendo la 
-Administración expropiante pedirles cuantas justificaciones estime pertinentes y efectuar por 
-sus propios medios las comprobaciones necesarias.
-2. En el curso del expediente tendrán atribuidas los beneficiarios las siguientes 
-facultades y obligaciones:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1943 –
-1.° Como parte en el expediente expropiatorio, impulsar el procedimiento e informar a su 
-arbitrio sobre las incidencias y pronunciamientos del mismo.
-2.° Formular la relación a que se refiere el artículo 17 de la Ley.
-3.° Convenir libremente con el expropiado la adquisición amistosa a que se refiere el 
-artículo 24 de la Ley.
-4.° Actuar en la pieza separada de justiprecio, a los efectos de presentar la hoja de 
-aprecio a que se refiere el artículo 30 de la Ley, y de aceptar o rechazar la valoración 
-propuesta por los propietarios.
-5.° Pagar o consignar, en su caso, la cantidad fijada como justo precio.
-6.° Abonar las indemnizaciones de demora que legalmente procedan por retrasos que le 
-sean imputables.
-7.° Las obligaciones y derechos derivados de la reversión; y
-8.° Los demás derechos y obligaciones establecidos en la Ley y en este Reglamento.
-
-Artículo 6.  
-1. La determinación de la persona o entidad a la que conviene el carácter de expropiado 
-en los expedientes expropiatorios se ajustará a lo dispuesto en los artículos 3 a 7 de la Ley.
-2. Los titulares de derechos o intereses sobre el bien expropiado, salvo los arrendatarios 
-rústicos o urbanos, no percibirán indemnización independiente, sin perjuicio de que puedan 
-hacerlos valer sobre el justo precio derivado de la expropiación principal.
-
-Artículo 7.  
-Para que, conforme al artículo 7 de la Ley, se opere formalmente en el expediente 
-expropiatorio la subrogación del adquirente de un bien o derecho en curso de expropiación, 
-deberá ponerse en conocimiento de la Administración el hecho de la transmisión y el nombre 
-y domicilio del nuevo titular. A estos efectos únicamente serán tomadas en consideración las 
-transmisiones judiciales, las inter vivos que consten en documento público y las mortis causa 
-respecto de los herederos o legatarios.
-
-Artículo 8.  
-1. Conforme al artículo octavo de la Ley, la expropiación extingue todas las cargas y 
-derechos anteriores sobre el bien expropiado, que se convierten, por ministerio de la ley, en 
-derechos sobre el justo precio, con la salvedad consignada en el artículo 6 de este 
-Reglamento.
-2. Cuando no exista acuerdo en la distribución del justo precio entre los distintos titulares 
-de derecho o intereses, la Administración procederá a consignar la cantidad total en la Caja 
-General de Depósitos hasta que se resuelvan las discrepancias entre los mismos.
-
-Artículo 9.  
-1. No obstante lo dispuesto en el artículo anterior, podrá conservarse algún derecho 
-sobre el bien expropiado, siempre que resultase compatible con el fin a que tal bien haya de 
-quedar afectado como consecuencia de la expropiación.
-2. Corresponde a la Administración la decisión sobre la subsistencia del derecho, 
-debiendo oír previamente al titular expropiado principal y al del derecho cuya continuación se 
-propone. Su valoración es de la competencia del Jurado con arreglo a las normas generales.
-3. Las reglas de este artículo no serán de aplicación en los casos en que directamente 
-se promueva una expropiación parcial de facultades limitadas del dominio o de derechos, en 
-cuyo caso se estará a lo dispuesto en el artículo 2 de este Reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1944 –
+Artículo 27.  Toma de posesión de los bienes adjudicados.
+La Administración podrá tomar posesión de los bienes adjudicados en vía administrativa, 
+ejercitando, en su caso, la potestad de desahucio regulada en la sección 5.ª del capítulo V 
+del título II de esta ley.
 TÍTULO II
-Procedimiento general
+Protección y defensa del patrimonio
 CAPÍTULO I
-De los requisitos previos a la expropiación forzosa
-
-Artículo 10.  
-La declaración de utilidad pública e interés social a que se refiere el artículo noveno de la 
-Ley llevará consigo la autorización para expropiar los bienes o derechos necesarios para la 
-realización de las obras o el establecimiento de los servicios.
-
-Artículo 11.  
-1. Si los bienes objeto de la expropiación fueren inmuebles, la declaración de utilidad 
-pública deberá hacerse mediante Ley aprobada en Cortes.
-2. No será necesaria la promulgación de una Ley formal, en los siguientes casos:
-a) Cuando se trate de obras y servicios comprendidos en los planes del Estado, 
-Provincia o Municipio aprobados con los requisitos legales, en los que se entenderá implícita 
-aquella declaración. La realización concreta de los planes del Estado deberá ser acordada 
-por Orden ministerial, y los de la Provincia o Municipio, por los Organismos competentes.
-b) Cuando por Ley se haya declarado genéricamente la utilidad pública para categorías o 
-clases determinadas de obras, servicios o concesiones, bastará el reconocimiento de la 
-utilidad pública en cada caso concreto, mediante Decreto acordado en Consejo de Ministros, 
-salvo que las Leyes que las regulen hubieran dispuesto otra cosa.
-c) Cuando en las disposiciones especiales que regulen las expropiaciones a que se 
-refieren los artículos 85 y 97 de la Ley se establezca forma distinta en cuanto a la 
-declaración de utilidad pública.
-
-Artículo 12.  
-1. El interés social como causa legitimadora de la expropiación deberá ser declarado 
-expresa y singularmente mediante Ley en cada caso.
-2. No obstante, cuando en virtud de Ley se hubiere declarado genéricamente el interés 
-social de categorías o clases determinadas de obras, servicios o concesiones, a los fines 
-específicos del artículo 31 del Fuero de los Españoles, aquella declaración llevará implícita la 
-facultad expropiatoria y bastará el Decreto acordado en Consejo de Ministros para su 
-aplicación en cada caso concreto.
-3. Asimismo, se entenderá que existe causa de interés social a los efectos expropiatorios 
-y, por tanto, no será necesario el requisito de su previa declaración formal en los supuestos 
-previstos en los artículos 71 y 72 de la Ley.
-
-## Ficha `sub_div_026` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:6ac2e6dee0d4 · fuente: - · ingesta: - -->
-
-Artículo 33.  
-1. Las causas de abstención señaladas en el párrafo 3 del artículo anterior, lo serán de 
-recusación, pudiendo ser alegadas por el expropiado o el beneficiario. El escrito de 
-recusación habrá de presentarse por quien sea parte en el expediente de expropiación, 
-debidamente razonado y con expresión de la causa en que se ampare.
-2. Si el miembro a que se refiera encuentra justificada la misma, y el Jurado lo aprobara, 
-se tendrá por recusado sin más trámites. La adopción de tal acuerdo se tomará por el Jurado 
-constituido por los demás miembros y el suplente del presunto recusado.
-3. Cuando el afectado no estimara justificada la causa, se tramitará en pieza separada el 
-incidente, al que se podrán aportar cuantos datos y pruebas conduzcan a su justa 
-resolución. Paralelamente se proseguirá el expediente de justiprecio, que no podrá 
-resolverse antes que el incidente de recusación, suspendiéndose a tal fin cuando llegue el 
-momento de su resolución por el Jurado.
-4. El Jurado, constituido con el suplente o suplentes de los presuntos recusados, 
-tramitará el expediente de justiprecio y fallará el incidente de recusación, pudiendo ordenar 
-la práctica de cuantas pruebas estime convenientes a tal fin. El incidente deberá resolverse 
-en el plazo de veinte días.
-5. Cuando se dé lugar a la recusación, se tendrá por definitivamente separado del 
-expediente principal al miembro a que afecte, no pudiéndose interponer recurso alguno.
-6. Cuando se declare no haber lugar a la misma, continuará conociendo del expediente 
-principal. Tal acuerdo será impugnable conjuntamente con el que fije el justiprecio en vía NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1950 –
-contencioso-administrativa, y será resuelto por esta jurisdicción con carácter previo, 
-debiendo anularse el acuerdo de justiprecio cuando se dé la causa de recusación y no se 
-obtenga el quórum exigido para la constitución del Jurado y la adopción del mismo sin el 
-voto del miembro afectado, retrotrayendo las actuaciones a dicho momento procesal.
-
-Artículo 34.  
-1. En los casos previstos en el artículo 32 y en los de imposibilidad física o material de 
-asistencia de cualquiera de los miembros del Jurado de Expropiación, el Presidente 
-procederá a su sustitución. A estos efectos, los Vocales mencionados en el artículo 32 de la 
-Ley, deberán tener designado, por el mismo procedimiento que para su nombramiento se 
-determina en el citado precepto, un Vocal sustituto. En consecuencia, la falta de asistencia 
-será suplida mediante la sustitución, quedando prohibida la representación de un Vocal 
-ausente por otro presente.
-2. El Presidente de la Audiencia, al designar el Magistrado Presidente del Jurado, 
-procederá al nombramiento de un suplente, cargo que deberá recaer igualmente en un 
-Magistrado de la Audiencia respectiva.
-
-Artículo 35.  
-Los Vocales comprendidos en el apartado c) del artículo 32 de la Ley se considerarán 
-funcionarios públicos en cuanto afecte al desempeño de su función en el Jurado de 
-Expropiación.
-
-Artículo 36.  
-1. La ausencia injustificada a las sesiones del Jurado de Expropiación se reputará falta 
-leve para los funcionarios del mismo cuando no sea reiterada; grave, en caso de reiteración, 
-corregida con apercibimiento, y muy grave, si la ausencia implicase abandono del servicio. 
-En todo caso, el funcionario que estuviere imposibilitado física, legal o materialmente para la 
-asistencia a cualquier sesión deberá hacerlo saber así al Presidente del Jurado o al de la 
-Audiencia, en su caso, con la suficiente antelación a fin de que se proceda a la citación del 
-sustituto.
-2. La revelación de datos que los miembros del Jurado de Expropiación conozcan por 
-razón de su cargo se considerará falta leve cuando se trate de indiscreción manifiesta, pero 
-irrelevante y no repetida, que no produzca daño al servicio o las personas; grave, cuando 
-exista reincidencia o produzca evidente perjuicio a los particulares o a la Administración o 
-entrañe riesgo notorio para el prestigio de función o el interés público, y muy grave, cuando 
-fuese evidente el daño al servicio público o al prestigio de la función, sin perjuicio de la 
-responsabilidad penal que proceda.
-3. En lo no previsto en los párrafos anteriores se aplicarán los preceptos de la Ley y del 
-Reglamento de Funcionarios Públicos relativos al régimen disciplinario.
-
-Artículo 37.  
-1. Corresponderá al Presidente del Jurado imponer la sanción de apercibimiento, de lo 
-que, en su caso, dará cuenta al Ministerio del que dependa el Vocal.
-2. En los demás casos, el Presidente pondrá los hechos en conocimiento de dicho 
-Ministerio, a efectos de la instrucción del expediente disciplinario, sin perjuicio de acordar por 
-sí mismo la suspensión preventiva del funcionario de que se trate, si lo estima conveniente, 
-en cuanto a su participación en el Jurado.
-3. Cuando la falta hubiere sido cometida por el Presidente, las facultades a que se 
-refieren los párrafos anteriores corresponderán al de la Audiencia respectiva.
-
-## Ficha `sub_div_027` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:55647a5b720c · fuente: - · ingesta: - -->
-
-Artículo 38.  
-1. El Presidente y los Vocales de los Jurados de Expropiación tendrán derecho al percibo 
-de las asistencias por las sesiones del Jurado en que participen, así como, en su caso, a las 
-dietas y gastos de viaje en las comisiones que desempeñen en cumplimento de los fines del 
-Jurado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1951 –
-2. La cuantía de las asistencias será para el Presidente y todos los Vocales, 
-respectivamente, la máxima autorizada en el vigente Reglamento de Dietas.
-3. En cuanto a las dietas y gastos de viaje, se devengarán por el Presidente y los 
-Vocales designados en los apartados a) y b) del artículo 32 de la Ley con arreglo a su 
-respectiva categoría administrativa. Los Notarios Vocales de Jurado gozarán, a estos 
-efectos, de las siguientes asimilaciones: Los de Madrid y Barcelona y los de primera se 
-considerarán incluidos en el segundo grupo del Anexo del vigente Reglamento de Dietas; los 
-de segunda y tercera, en el tercer grupo.
-4. Los Vocales a que se refiere el apartado c) del artículo 32 de la Ley quedarán 
-asimilados, a los mismos efectos, a los funcionarios del segundo o tercer grupo del vigente 
-Reglamento de Dietas, según que la ciudad sede del Jurado tenga una población igual o 
-superior a trescientos mil habitantes o sea inferior a la misma.
-5. El pago de los emolumentos o indemnizaciones a que se refieren los párrafos 1 y 2 de 
-este artículo será anticipado por los Gobiernos Civiles, a cuyo efecto se consignarán en los 
-presupuestos correspondientes los créditos necesarios, sin perjuicio de que los costos de la 
-intervención del Jurado de Expropiación en cada expediente de justiprecio sean satisfechos 
-en definitiva por las entidades expropiantes o por los beneficiarios de la expropiación, en su 
-caso.
-6. A tales efectos, las asistencias correspondientes a cada sesión del Jurado se 
-prorratearán, en su caso, entre los expedientes de justiprecio que se hayan resuelto en la 
-misma; y los gastos de viaje y las dietas se imputarán como costo del expediente de 
-justiprecio con cuyo motivo se hayan devengado.
-7. El costo definitivo de la intervención del Jurado por cada expediente de justiprecio a 
-efectos de reembolso de los Gobiernos Civiles, será determinado por el Secretario del 
-Jurado, con el visto bueno del Presidente.
-8. Los demás gastos del Jurado, tanto personales como materiales, correrán a cargo de 
-los presupuestos generales del Estado en los créditos consignados para los Gobiernos 
-Civiles.
-Sección 4.ª De la valoración
-
-Artículo 39.  
-A los efectos del artículo 34 de la Ley, el plazo para la decisión ejecutoria sobre el justo 
-precio se entenderá de ocho días hábiles y comenzará a contarse desde el siguiente al en 
-que el expediente de justo precio haya sido registrado de entrada en el Jurado Provincial de 
-Expropiación.
-
-Artículo 40.  
-La fecha límite para determinar la procedencia de abonar las mejoras efectuadas en los 
-bienes objeto de expropiación, con arreglo a los módulos señalados en el párrafo segundo 
-del artículo 36 de la Ley, será la de iniciación del expediente expropiatorio, de conformidad 
-con lo dispuesto en el artículo 28 de este Reglamento.
-
-Artículo 41.  
-1. Siempre que los bienes o derechos objeto de expropiación forzosa sean algunos de 
-los determinados específicamente en los artículos 39 a 43 de la Ley, las tasaciones del 
-propietario, de la Administración expropiante y del Jurado Provincial de Expropiación habrán 
-de practicarse según los criterios estimativos señalados en los mismos, con arreglo a su 
-respectiva naturaleza.
-2. En las hojas de aprecio se clasificarán los bienes o derechos de naturaleza distinta por 
-el mismo orden en que aparecen relacionados en los artículos citados de la Ley.
-
-Artículo 42.  
-1. Cuando se trate de expropiación de fincas rústicas, el valor de venta de las mismas 
-será el que tengan otras fincas análogas por su clase y situación en el mismo término 
-municipal o en la comarca.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1952 –
-2. Se entenderá por comarca la zona de características geográficas y económicas 
-similares en que se encuentren situados los bienes.
-
-Artículo 43.  
-En la aplicación del artículo 40 de la Ley se tendrán en cuenta las siguientes reglas:
-a) Las cotizaciones de títulos serán las que se hayan registrado en la Bolsa en que se 
-encuentre domiciliada estatutaria o legalmente la respectiva Empresa mercantil, salvo 
-cuando los títulos estén admitidos a cotización en más de una Bolsa y exista una diferencia 
-igual o superior al diez por 100 en los valores medios resultantes durante el año anterior en 
-una u otra, en que se justificarán por la cotización media del último año en todas las Bolsas 
-en que se hayan cotizado.
-b) El beneficio promedio de las Empresas utilizado como criterio valorativo en el 
-apartado 2) será el resultante según el balance en los tres ejercicios sociales anteriores, 
-debidamente capitalizado al interés legal.
-
-Artículo 44.  
-La indemnización prevista a favor de arrendatarios de fincas por el artículo 44 de la Ley 
-procederá exclusivamente cuando la expropiación lleve consigo la privación definitiva del uso 
-y disfrute de la finca por el titular arrendaticio, pero no cuando la privación de derechos 
-inherentes a la expropiación sea compatible con la continuidad del contrato arrendaticio 
-entre sus primitivas partes, en cuyo caso la indemnización a los arrendatarios será la 
-determinada para las ocupaciones temporales, sin perjuicio de la posible aplicación en 
-cualquier hipótesis de lo determinado en los párrafos primero y tercero del artículo 43 de la 
-Ley.
-
-Artículo 45.  
-Las indemnizaciones previstas en el artículo 45 de la Ley corresponderán a los que por 
-cualquier título hubieren de percibir los frutos o cosechas pendientes o realizado los trabajos 
-de barbechera u otras labores análogas en la proporción que les corresponda en su caso.
-
-Artículo 46.  
-El justiprecio a que se refiere el artículo 46 de la Ley en ningún caso podrá ser igual o 
-superior al que la Administración habría debido satisfacer de haber expropiado la totalidad 
-de la finca de que se trate.
-
-## Ficha `sub_div_028` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:7828c8f21d29 · fuente: - · ingesta: - -->
-
-Artículo 47.  
-El cinco por ciento del premio de afección se incluirá siempre como última partida de las 
-hojas de aprecio de los propietarios y de la Administración o de la valoración practicada por 
-el Jurado, y se calculará exclusivamente sobre el importe final del justiprecio de los bienes o 
-derechos expropiables, sin que proceda, por tanto, su abono sobre las indemnizaciones 
-complementarias señaladas en otros artículos de la Ley a favor de titulares de derechos 
-posiblemente distintos del propietario, con la sola excepción de las indemnizaciones debidas 
-a los arrendatarios en caso de privación definitiva para los mismos del uso y disfrute de los 
-bienes o derechos arrendados, en cuya hipótesis sus indemnizaciones se incrementarán en 
-el premio de afección.
-Los propietarios carecerán, en cambio, de derecho al premio de afección cuando por la 
-naturaleza de la expropiación conservan el uso y disfrute de los bienes o derechos 
-expropiados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1953 –
-CAPÍTULO IV
-Del pago y toma de posesión
-Sección 1.ª Del pago
-
-Artículo 48.  
-1. Determinado el justo precio por cualquiera de los procedimientos previstos en el 
-capítulo III del título II de la Ley, se remitirá el expediente al Ministerio que corresponda o a la 
-Diputación Provincial o Ayuntamiento que hayan acordado la expropiación. En el primero de 
-los caso, el Ministro adoptará las medidas oportunas a fin de que por la Ordenación de 
-Pagos se expida el libramiento para el pago del precio de cada expropiación. Tratándose de 
-expropiaciones simultáneamente realizadas para una misma obra o plan y correspondientes 
-a objetos situados en un mismo término municipal, el libramiento podrá comprender a todos 
-ellos.
-2. Cuando la expropiación beneficia a organismos autónomos oficiales, el libramiento 
-para el pago del precio que deban realizar se ajustará a lo previsto en su legislación 
-específica. Tanto en este caso como cuando la expropiación se haya realizado en beneficio 
-de particulares o empresas privadas, la Administración expropiante, una vez firme el precio 
-de la expropiación, se dirigirá a los beneficiarios, notificándoles el lugar y fecha en que 
-habrán de realizar el pago, estándose a lo que dispone el párrafo siguiente en cuanto a la 
-notificación a los perceptores del mismo.
-
-Artículo 49.  
-1. Recibido en la provincia el libramiento para el pago de la expropiación y hecho 
-efectivo por el pagador, se señalará por el Gobernador o Delegado de la Administración que 
-tenga expresamente atribuidas las facultades expropiatorias el día en que se haya de 
-proceder al pago, el cual se anunciará en el «Boletín Oficial» de la provincia con la debida 
-antelación, dándole también el oportuno aviso al alcalde del término correspondiente, al que 
-se remitirá la lista de los interesados. El Alcalde se dirigirá a cada uno de éstos, dándoles 
-conocimiento del día, hora y local en que se haya de verificar el pago.
-2. En el día, hora y lugar señalados se reunirá el Alcalde, el representante del 
-expropiante o delegado autorizado por el mismo al efecto, el Pagador, el Secretario del 
-Ayuntamiento y los interesados que hubieran acudido al llamamiento, y se procederá al pago 
-de las cantidades asignadas, siguiendo el orden de la lista remitida por el Gobernador civil o 
-Delegado de la Administración competente.
-3. Con independencia de lo que se dice en los párrafos anteriores, los expropiados 
-podrán dirigirse al Gobernador civil o autoridad competente, exponiendo que desean percibir 
-el precio de la expropiación en la capital de la provincia. Las circunstancias podrán aconsejar 
-que, en determinados casos, se pueda acceder a que el pago se realice en otro lugar que 
-designe el interesado.
-4. El pago se hará en dinero y precisamente a quienes figuren como dueños de la cosa o 
-titulares del derecho expropiado, de acuerdo con lo previsto en el artículo tercero de la Ley, 
-no admitiéndose representación sino por medio de poder debidamente autorizado, ya sea 
-general, ya especial, para este caso. Los interesados deberán identificar su persona con la 
-documentación oportuna, y en su defecto, por el conocimiento directo que testifiquen el 
-Alcalde o el Secretario del Ayuntamiento.
-
-Artículo 50.  
-1. No se admitirá a ninguno de los interesados protesta ni observación alguna al firmar el 
-«Recibí» de la cantidad que les corresponde, cuyo recibo habrá de constar en la hora 
-respectiva. En caso de que alguno de ellos tuviese algo que objetar, se suspenderá el pago 
-de la expropiación de su parte, advirtiéndosele del derecho a elevar la reclamación que 
-proceda.
-2. Las incidencias del pago se reflejarán en el acta que oportunamente habrá de 
-levantarse.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1954 –
-
-## Ficha `sub_div_029` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:ff0ad9f79d29 · fuente: - · ingesta: - -->
-
-Artículo 51.  
-1. Se consignará la cantidad a que asciende el justo precio en los casos siguientes:
-a) Cuando no concurra al acto del pago el propietario o el titular interesado, por sí o por 
-persona que acredite fehacientemente su representación, o cuando rehusaren recibir el 
-precio.
-b) Si fueren varios los interesados y no se pusieren de acuerdo sobre la cantidad que a 
-cada uno corresponde, o existiere cualquier cuestión o litigio entre ellos, o entre ellos y la 
-Administración.
-c) Cuando comparezca el Ministerio fiscal, de acuerdo con lo dispuesto en el artículo 
-quinto de la Ley.
-d) Cuando comparezcan personas que no puedan enajenar sin permiso o resolución de 
-la autoridad judicial, a que se refiere el artículo sexto de la Ley.
-e) Cuando, tratándose de bienes inmuebles, los titulares de cargas o derechos reales 
-inscritos en el Registro de la Propiedad no comparecieren al acto del pago.
-f) En los demás casos previstos por las leyes.
-2. Será objeto de consignación la cantidad a que ascienda el justo precio a la parte del 
-mismo objeto de discordia, según los casos, más la cantidad que proceda por el interés legal 
-liquidado, conforme a los artículos cincuenta y seis y cincuenta y siete de la Ley.
-3. La consignación se efectuará en la Caja General de Depósitos en metálico y en 
-concepto de depósito necesario sin interés a disposición del expropiado.
-4. Cuando exista litigio pendiente con la Administración el interesado tendrá derecho a 
-que se le entregue la indemnización hasta el límite en que exista conformidad, quedando en 
-todo caso subordinada dicha entrega provisional al resultado del litigio.
-Sección 2.ª De la toma de posesión
-
-Artículo 52.  
-1. La expropiación forzosa produce la extinción de los arrendamientos y de cualesquiera 
-otros derechos relativos a la posesión y ocupación de los bienes expropiados.
-2. La ocupación administrativa de la cosa expropiada sólo podrá realizarse cuando los 
-titulares de los derechos hayan percibido la indemnización que pudiera corresponderles en 
-aplicación del capítulo III del título II de la Ley, o consignada en la Caja General de Depósitos 
-en los supuestos previstos en el artículo 51.
-
-Artículo 53.  
-Cumplido, cuando proceda, el requisito anterior, el Gobernador civil o la autoridad a 
-quien corresponda, notificará a los ocupantes de la finca expropiada el plazo en que deben 
-desalojarla, de acuerdo con las circunstancias, y respetando en cualquier caso los plazos 
-mínimos señalados en la Ley de Arrendamientos Urbanos y demás disposiciones legales.
-
-Artículo 54.  
-Los desahucios y lanzamientos que exija la ocupación de las fincas expropiadas tendrán 
-carácter administrativo.
-
-Artículo 55.  
-1. Se extenderá acta de ocupación de la cosa o derecho expropiados a continuación de 
-la de pago o consignación.
-2. Si se tratase de bienes o derechos reales inscribibles en el Registro de la Propiedad, 
-el acta de ocupación deberá contener las prevenciones siguientes:
-a) Nombres, apellidos y estado civil del beneficiario, si es persona natural, y si es 
-persona jurídica, la denominación con que fuese conocida, domicilio y nombre y 
-circunstancias de las personas que en su representación intervinieren en el acta de 
-ocupación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1955 –
-b) Las mismas circunstancias de la persona o personas que, según el acta de pago, 
-reciben el justo precio, y si tuvo lugar la consignación, la razón por la que se llevó a cabo 
-ésta, según el artículo 51 de este Reglamento.
-c) La naturaleza, situación y linderos de los bienes inmueble objeto de la expropiación o 
-a los cuales afecte el derecho que debe inscribirse o cuya inscripción cancele, y su medida 
-superficial.
-d) La naturaleza y extensión del derecho a que la expropiación se refiera.
-e) La obra o servicio que motivó la expropiación.
-
-Artículo 56.  
-1. El acuerdo en que se declare la urgente ocupación de bienes afectados por una 
-expropiación, deberá estar debidamente motivado, con la exposición de las circunstancias 
-que, en su caso, justifican el excepcional procedimiento previsto en el artículo 52 de la Ley y 
-conteniendo referencia expresa a los bienes a que la ocupación afecta o al proyecto de 
-obras en que se determina, así como al resultado de la información pública en la que por 
-imposición legal, o en su defecto, por plazo de quince días, se haya oído a los afectados por 
-la expropiación de que se trate.
-2. En estos casos no será procedente recurso alguno, pero los interesados, una vez 
-publicada la relación y hasta el momento del levantamiento del acta previa, podrán formular 
-por escrito ante el Organismo expropiante alegaciones a los solos efectos de subsanar 
-posibles errores que se hayan padecido al relacionar los bienes afectados por la urgente 
-ocupación.
-
-Artículo 57.  
-1. Si al levantamiento del acta previa a la ocupación a que se refiere el número 3 del 
-artículo 52 de la Ley, al que deberá asistir, en todo caso, el beneficiario de la expropiación o 
-quien lo represente, no acudiese el Alcalde o su delegado, se suspenderá la diligencia, 
-acordándose seguidamente por quien corresponda nueva citación, también con antelación a 
-ocho días naturales y dándose cuenta al Gobernador civil de la provincia para que ordene a 
-la autoridad municipal la asistencia al nuevo acto con prevención de las responsabilidades 
-en que, caso de desobediencia, pueda incurrir.
-2. En el supuesto de que el beneficiario no tenga reparos que oponer, la pasará a su 
-Perito para que en el plazo que se fije formule a tasación que sirva de base a las hojas de 
-depósito previo a la ocupación, de acuerdo con lo que se dispone en la regla cuarta del 
-artículo 52 de la Ley. En los casos no previstos en dicha regla, la tasación se ajustará a los 
-criterios contenidos en el capítulo III del título II de la Ley.
-
-## Ficha `sub_div_030` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:0599051105a5 · fuente: - · ingesta: - -->
-
-Artículo 58.  
-1. La cantidad determinada deberá consignarse inmediatamente en la Caja de 
-Depósitos, a no ser que el expropiado, cuando no hubiese cuestión sobre su titularidad, 
-prefiera percibirla renunciando a los intereses legales de la misma que se establecen en la 
-regla cuarta del artículo 52 de la Ley. Si por cualquier causa la cantidad percibida resultase 
-mayor que la que se fija definitivamente como justo precio, el expropiado habrá de reintegrar 
-el exceso, que podrá exigírsele por vía de apremio a través del Gobernador civil o autoridad 
-competente.
-2. En el plazo señalado al Perito para formular las hojas de aprecio deberá consignarse 
-en hoja aparte la cuantía de la indemnización a que se refiere el número quinto del artículo 
-52 de la Ley. Una copia de ambas se comunicará a cada interesado, quien —sin carácter de 
-recurso— podrá objetar sobre la existencia de errores materiales en la determinación del 
-depósito o inadecuada apreciación de las indemnizaciones procedentes. Si la Administración 
-no rectifica, la cuestión quedará diferida al momento en que el Jurado Provisional conozca 
-del expediente.
-
-Artículo 59.  
-Caso de que alguien opusiere resistencia a la ocupación acordada, el beneficiario se 
-dirigirá al Gobernador civil de la provincia, quien, después de cerciorarse de que han sido NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1956 –
-cumplidos los trámites de la Ley, le prestará el auxilio de la fuerza pública para efectuar el 
-lanzamiento y ocupación, sin perjuicio de las responsabilidades penales exigibles.
-Sección 3.ª De la inscripción en los Registros públicos
-
-Artículo 60.  
-1. Cuando los bienes objeto de la expropiación sean inscribibles en algún Registro 
-público, el expropiante o el beneficiario solicitarán la inscripción en el mismo de la 
-transmisión, constitución o extinción de los derechos que hayan tenido lugar para la 
-expropiación forzosa.
-2. A tal efecto, será título bastante el acta de pago o resguardo de depósito a que se 
-refiere el artículo 50 de la Ley, en su caso, y el acta de ocupación.
-3. En los supuestos excepcionales de urgencia, a que se refiere el artículo 52 de la Ley 
-de Expropiación Forzosa, se suspenderá la inscripción hasta que, fijado definitivamente el 
-justo precio, se haya verificado el pago o su consignación, sin perjuicio de que pueda 
-practicarse en el Registro de la Propiedad anotación preventiva mediante la presentación del 
-acta previa de ocupación y el resguardo de depósito provisional, cuya anotación se 
-convertirá en inscripción cuando se acredite el pago o la consignación del justo precio.
-
-Artículo 61.  
-1. Cuando se trate de la expropiación de patentes o modelos de utilidad a que se refiere 
-el párrafo primero del artículo 99 de la Ley se hará constar expresamente en el Registro de 
-la Propiedad Industrial si la misma se ha llevado a cabo para uso exclusivo del Estado o para 
-lograr la difusión del invento. En este último supuesto se cancelará la inscripción, cesando 
-los efectos de la misma.
-2. En estos casos bastará presentar en el Registro el «Boletín Oficial del Estado» en que 
-se publique la Ley prevista en el artículo citado en el párrafo anterior y el acta de pago o 
-consignación de la cantidad en aquélla fijada.
-3. La expropiación de las restantes modalidades de la propiedad industrial se inscribirá 
-con arreglo a lo dispuesto en el artículo anterior.
-
-Artículo 62.  
-1. Si la expropiación tuviese por objeto bienes inmuebles o derechos reales sobre los 
-mismos, la inscripción a que se refiere el artículo 60 tendrá lugar en el Registro de la 
-Propiedad.
-2. Cuando la finca expropiada no estuviere inscrita se practicará la correspondiente 
-inmatriculación, excepto si ha adquirido la condición de dominio público como consecuencia 
-de la expropiación.
-3. En los demás casos se inscribirá la transmisión, constitución o extinción de los 
-derechos objeto de la expropiación.
-4. Si la expropiación tuviere por objeto el dominio del inmueble se inscribirá la 
-correspondiente transmisión y se verificará en su caso la cancelación de cargas, 
-gravámenes y derechos reales a que estuviere afecta la cosa expropiada, excepto de 
-aquéllos que por ser compatibles con el mismo destino que haya de darse al inmueble sean 
-conservados, a tenor de lo dispuesto en el artículo tercero de la Ley.
-5. Si la expropiación tuviere por objeto un derecho real limitativo del dominio:
-a) En el caso de que el titular registral del dominio fuera el beneficiario de la 
-expropiación, se procederá a la cancelación del derecho expropiado.
-b) En los demás casos se inscribirá el derecho expropiado a nombre del beneficiario.
-Sección 4.ª Reversión de bienes y derechos expropiados
-
-Artículo 63.  
-Procederá la reversión de los bienes o derechos expropiados en los siguientes casos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1957 –
-a) Cuando no se ejecute la obra o no se establezca el servicio que motivó la 
-expropiación.
-b) Cuando realizada la obra o establecido el servicio quede alguna parte sobrante de los 
-bienes expropiados.
-c) Cuando desaparezca la afectación de los bienes o derechos a las obras o servicios 
-que motivaron la expropiación.
-
-## Ficha `sub_div_031` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:3d60c7ce5db5 · fuente: - · ingesta: - -->
-
-Artículo 64.  
-1. Se entenderá no ejecutada la obra o establecido el servicio cuando no habiéndolo sido 
-de hecho manifestare la Administración su propósito de no llevarla a cabo o de no 
-implantarlo, bien sea por notificación directa a los expropiados, bien por declaraciones o 
-actos administrativos que impliquen la inejecución de la obra que motivó la expropiación o el 
-no llevar a cabo el establecimiento del servicio.
-2. En todo caso, transcurridos cinco años desde la fecha en que los bienes o derechos 
-expropiados quedaron a disposición de la Administración sin que se hubiere iniciado la 
-ejecución de la obra o establecido el servicio o dos años desde la fecha prevista a este 
-efecto, los titulares de aquellos bienes o derechos o sus causahabientes, podrán advertir a la 
-Administración expropiante de su propósito de ejercitar la reversión, pudiendo efectivamente 
-ejercitarla si transcurren otros dos años desde la fecha de aviso sin que se hubiere iniciado 
-la ejecución de la obra o establecido el servicio.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
-resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
-por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
-según establece su disposición derogatoria 2.
-
-Artículo 65.  
-En los casos b) y c) del artículo 63, la notificación por parte de la Administración de la 
-existencia de terrenos o bienes sobrantes o de la desafectación, facultará a los titulares de 
-los bienes o derechos expropiados o a sus causahabientes para solicitar la reversión. 
-Asimismo, procederá ésta, en defecto de aquella notificación, cuando quedaren de hecho 
-bienes o terrenos sobrantes y hubieran transcurrido cinco años desde la terminación de la 
-obra o establecimiento de servicio.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
-resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
-por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
-según establece su disposición derogatoria 2.
-
-Artículo 66.  
-1. Se prohíbe la realización de obras o el establecimiento de servicios distintos en 
-relación con los terrenos o bienes expropiados a aquellos que motivaron la expropiación.
-2. En los casos en que como consecuencia de una alteración indebida no fuere 
-legalmente posible la reversión, se estará a lo previsto en el artículo 121 de la Ley, apartado 
-1, sin perjuicio de que se deduzcan las responsabilidades previstas en el mismo precepto.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
-resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1958 –
-por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
-según establece su disposición derogatoria 2.
-
-Artículo 67.  
-1. Los expropiados o sus causahabientes podrán solicitar del Gobernador civil la 
-declaración de procedencia de la reversión, siempre que estimen que concurre cualquiera de 
-las situaciones previstas en los artículos anteriores.
-2. El plazo de un mes a que se refiere el artículo 55 de la Ley empezará a contarse:
-a) Desde el día siguiente al de la notificación del acto que diere lugar a la reversión, 
-según el artículo 63.
-b) Desde que el expropiado compareciera en el expediente y se diera por notificado de 
-las declaraciones, disposiciones o actos administrativos que implicaren la inejecución de la 
-obra o no establecimiento del servicio que motivaron la expropiación.
-c) Una vez transcurran los plazos previstos en el artículo 64, párrafo 2.
-3. El Gobernador civil resolverá, previo informe de la Administración interesada, y previas 
-las comprobaciones que estime oportunas, contra cuya resolución cabrá recurso de alzada 
-ante el Ministro competente por razón de la materia, contra cuyo acuerdo será admisible el 
-recurso contencioso-administrativo.
-4. Si la Administración no notificare la decisión de la petición o del recurso de alzada a 
-que se refieren los párrafos anteriores, en el plazo de tres meses, podrán entenderse 
-denegados en la forma y con los requisitos previstos en el artículo 38 de la Ley de la 
-jurisdicción contencioso-administrativa.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
-resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
-por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
-según establece su disposición derogatoria 2.
-
-Artículo 68.  
-Declarada la reversión a favor de determinada persona se procederá de oficio a la 
-valoración de los bienes o derechos objeto de la misma, con arreglo a las normas contenidas 
-en el capítulo III, título II, de la Ley y a las disposiciones concordantes de este Reglamento. 
-En el caso previsto en el párrafo 2) del artículo 54 de la Ley, tan sólo intervendrá el Jurado 
-de Expropiación si no hubiera acuerdo entre el beneficiario de la expropiación y los que 
-hubieren promovido la reversión acerca de las mejoras realizadas o de los daños 
-producidos.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
-resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
-por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
-según establece su disposición derogatoria 2.
-
-## Ficha `sub_div_032` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:e948a31563fe · fuente: - · ingesta: - -->
-
-Artículo 69.  
-1. Cuando se dé alguna de las causas legitimadoras de la reversión, procederá ésta, aún 
-cuando los bienes o derechos hayan pasado a poder de terceros adquirentes por la 
-presunción del artículo 34 de la Ley Hipotecaria, sin perjuicio del derecho de repetición de 
-los mismos contra quien proceda por los daños y perjuicios ocasionados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1959 –
-2. En todo caso, los terceros adquirentes tendrán derecho a ser oídos en el expediente 
-de reversión, para aportar los datos y alegaciones que consideren oportunos en contra de la 
-misma.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
-resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
-por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
-según establece su disposición derogatoria 2.
-
-Artículo 70.  
-1. Tan sólo será preciso el otorgamiento de escritura pública para formalizar la reversión 
-si lo solicitasen los interesados. En caso contrario, será suficiente y servirá como título 
-inscribible si ha de surtir efectos en los Registros públicos la resolución administrativa que la 
-declare según lo dispuesto en los artículos anteriores, y el acta de pago que se levantará por 
-el Gobernador civil respectivo al hacerse el mismo.
-2. Cuando surgieran discrepancias sobre mejoras, daños o incremento del valor y haya 
-de intervenir el Jurado de Expropiación se consignará el valor percibido por los interesados, 
-salvo que el expropiante prefiera recibirlo sin perjuicio de lo que se resuelva, levantándose 
-acta en la forma dispuesta en el párrafo anterior, siendo título inscribible dicha acta en unión 
-de la resolución prevista en el citado párrafo.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
-resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
-por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
-según establece su disposición derogatoria 2.
-CAPÍTULO V
-Responsabilidad por demora
-
-Artículo 71.  
-1. A los efectos del artículo 56 de la Ley, la situación de mora se entenderá iniciada 
-después de transcurrir seis meses contados desde la fecha en que sea firme el acuerdo de 
-necesidad de ocupación.
-2. No existirá mora si el beneficiario o el expropiado han recurrido contra el acuerdo del 
-Jurado provincial fijando el justo precio y éste hubiere sido dictado antes del transcurso de 
-seis meses a que se refiere el apartado anterior.
-
-Artículo 72.  
-1. La responsabilidad por demora se imputará al causante de la misma. Si lo fuere el 
-beneficiario de la expropiación, decidirá el Jurado sobre su procedencia y cuantía la fijar el 
-justiprecio.
-2. Cuando el retraso sea imputable a la Administración expropiante o al propio Jurado de 
-expropiación, la responsabilidad exigible quedará comprendida en el párrafo primero del 
-artículo 121 de la Ley y se hará efectiva con arreglo al procedimiento previsto en este 
-Reglamento para tal supuesto.
-3. En ningún caso habrá lugar al pago de intereses de demora si ésta fuere imputable al 
-expropiado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1960 –
-
-Artículo 73.  
-1. A los efectos del artículo 57 de la Ley, se entenderá definitivamente fijado el justo 
-precio cuando lo haya sido en vía administrativa.
-2. Si la fijación del justo precio hubiera sido impugnada los intereses se devengarán 
-sobre la cantidad determinada en la sentencia firme, liquidándose con efectos retroactivos 
-desde la fecha legal de iniciación de la mora, con arreglo a lo dispuesto en el artículo 71, 
-hasta la determinación definitiva del justiprecio en vía administrativa.
-
-Artículo 74.  
-1. En relación con lo dispuesto en el artículo 58 de la Ley se entenderá por justo precio el 
-fijado administrativamente.
-2. La nueva evaluación prevista en dicho artículo de la Ley se hará a instancia del 
-expropiado, por quien se formulará nueva hoja de aprecio en la forma prevista en su artículo 
-29, sin necesidad de requerimiento de la Administración. Presentada esta instancia se 
-seguirán los trámites previstos en el capítulo III del título II.
-TÍTULO III
-Procedimientos especiales
-CAPÍTULO PRIMERO
-De la expropiación por zonas o grupos de bienes
-
-Artículo 75.  
-Cuando la ejecución de una obra exija la expropiación de grandes zonas territoriales o 
-series de bienes susceptibles de una consideración de conjunto, el Ministerio del que 
-dependa la obra redactará y aprobará el correspondiente proyecto, que someterá al Consejo 
-de Ministros, para que, mediante Decreto, pueda acordar la aplicación del procedimiento 
-expropiatorio especial regulado en el capítulo primero del título III de la Ley.
-
-Artículo 76.  
-El acuerdo del Consejo de Ministros, a que se refiere el artículo anterior, llevará implícita 
-la declaración de la necesidad de la ocupación de los bienes afectados por dicho proyecto y 
-sus reformas posteriores.
-
-Artículo 77.  
-1. En la formulación del proyecto de clasificación de los terrenos o grupos de bienes a 
-que se refiere el artículo 61 de la Ley, se tendrán en cuenta, además de su naturaleza 
-económica, la situación, calidad o clase de los terrenos o de los bienes, su producción, 
-cultivos, rendimiento, valor en venta, riqueza imponible, cuota de contribución que les 
-corresponda y demás características que les sean homogéneas.
-2. La clasificación de los bienes comprenderá forzosamente un cuadro razonado de los 
-precios máximos y mínimos de valoración por cada polígono o grupo de bienes, con sus 
-correspondientes módulos de aplicación, cuyos precios se fijarán por peritos designados por 
-el beneficiario, tomando por base lo dispuesto en el artículo anterior y lo que disponen los 
-artículos 37 y siguientes de la Ley y concordantes de este Reglamento.
-
-## Ficha `sub_div_033` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:cb46f6b9e1d2 · fuente: - · ingesta: - -->
-
-Artículo 141.  
-De conformidad con lo dispuesto en el artículo 128 de la Ley, corresponderá a la 
-Jurisdicción Contencioso-administrativa, el conocimiento de los recursos sobre 
-indemnización de daños y perjuicios.
-DISPOSICIONES FINALES
-Primera.  
-Quedan derogados el Reglamento de 13 de junio de 1879 y cuantas disposiciones se 
-opongan a lo dispuesto en este Reglamento.
-Segunda.  
-El orden de prelación de fuentes establecido en el artículo segundo de este Reglamento 
-para los supuestos a que se refiere, se aplicarán igualmente a las expropiaciones reguladas 
-por las disposiciones relacionadas en el artículo 2 del Decreto de 23 de diciembre de 1955, 
-que se entenderán en vigor a los solos efectos previstos en el apartado primero del 
-expresado artículo de este Reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1971 –
-
-## Ficha `sub_div_034` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:3a1cd4f898e5 · fuente: - · ingesta: - -->
-
-Artículo 78.  
-1. Los edictos que han de publicarse en el «Boletín Oficial» de la provincia, según el 
-artículo 62 de la Ley, se referirán a la apertura del trámite de información pública, y en los 
-mismos se expresará el lugar, días y horas en que podrá ser examinado el proyecto por los 
-interesados.
-2. En el «Boletín Oficial del Estado» se publicará un extracto de los edictos a que se 
-refiere el artículo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1961 –
-3. La notificación del proyecto a los Ayuntamientos y entidades corporativas y sindicales, 
-a que se refiere el artículo 62 de la Ley, se les hará remitiendo una copia del mismo a los 
-organismos referidos, para que éstos le den la publicidad necesaria para que llegue a 
-conocimiento de los vecinos o miembros de la Entidad o corporación y puedan examinar la 
-copia del proyecto.
-4. Los periódicos diarios en que se inserten edictos para la información pública del 
-proyecto de precios máximos y mínimos percibirán sus tarifas en la forma prevista en el 
-artículo 24.
-
-Artículo 79.  
-Las reclamaciones que se presenten contra el proyecto de clasificación de los bienes a 
-expropiar en polígonos o grupos durante el plazo de información pública serán resueltas por 
-la Administración dentro del mes siguiente, sin que contra este acuerdo proceda recurso 
-alguno, salvo lo dispuesto en el artículo 81.
-
-Artículo 80.  
-Si no se presentase reclamación contra el proyecto de precios máximos y mínimos 
-durante la información pública, la Administración lo elevará a definitivo mediante acuerdo, 
-que no será susceptible de recurso alguno.
-
-Artículo 81.  
-1. Si se hubiesen presentado reclamaciones contra los precios máximos y mínimos, la 
-Administración formulará una hoja de aprecio definitiva y motivada, en la que 
-necesariamente habrá de constar la clasificación del bien y precios máximos aplicables al 
-mismo, que será notificada al reclamante, el cual contestará lisa y llanamente, en el plazo de 
-diez días, si la acepta o la rechaza. El silencio del interesado se estimará como aceptación 
-de la oferta de la Administración.
-2. Si el reclamante rechazase la hoja de aprecio de la Administración, se enviará el 
-expediente dentro del plazo de diez días, a partir del en que se produzca la discordia, al 
-Jurado Provincial de Expropiación, que fijará definitivamente en vía administrativa la 
-clasificación y los precios controvertidos. Contra este acuerdo se dará el recurso contencioso 
-en los términos comunes del artículo 126 de la Ley.
-
-Artículo 82.  
-Las clasificaciones de precios máximos y mínimos del proyecto correspondiente, 
-referentes a polígonos o grupos, que no hubiesen sido objeto de controversia se reputarán 
-firmes y definitivos a todos los efectos.
-
-Artículo 83.  
-1. Una vez firmes y definitivos los precios, con sus correspondientes módulos de 
-aplicación, en su caso, serán preceptivos para la valoración de las fincas o bienes 
-comprendidos en cada grupo o polígono respectivo.
-2. Sin embargo, si se produjeren discrepancias entre la Administración y los interesados, 
-en cuanto a la aplicación de aquellos precios, se tramitarán y resolverán por el procedimiento 
-establecido en los artículos 26 y siguientes de la Ley y los concordantes de este 
-Reglamento.
-
-Artículo 84.  
-Transcurridos cinco años desde que se fijaron los cuadros de precios máximos y 
-mínimos, los interesados en la expropiación podrán solicitar de la Administración expropiante 
-la revisión y actualización de dichos precios, que se llevará a efecto por el mismo 
-procedimiento y con las garantías señaladas en los artículos anteriores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1962 –
-
-Artículo 85.  
-La Administración resolverá dichas peticiones en el plazo de un mes, y contra el acuerdo 
-expreso o tácito desestimándolas, podrán utilizar los interesados o sus causahabientes la vía 
-contenciosa, en los términos previstos en el artículo 126 de la Ley.
-
-Artículo 86.  
-Serán aplicables a los expedientes tramitados por este procedimiento especial las 
-disposiciones generales de la Ley y de este Reglamento sobre garantías jurisdiccionales, 
-responsabilidad por demora, reversión, beneficiarios de la expropiación y pago y toma de 
-posesión de los bienes expropiados.
+De la obligación de proteger y defender el patrimonio
+
+Artículo 28.  Extensión.
+Las Administraciones públicas están obligadas a proteger y defender su patrimonio. A tal 
+fin, protegerán adecuadamente los bienes y derechos que lo integran, procurarán su 
+inscripción registral, y ejercerán las potestades administrativas y acciones judiciales que 
+sean procedentes para ello.
+
+Artículo 29.  Deber de custodia.
+1. Los titulares de los órganos competentes que tengan a su cargo bienes o derechos del 
+Patrimonio del Estado están obligados a velar por su custodia y defensa, en los términos 
+establecidos en este título.
+2. Iguales obligaciones competen a los titulares de concesiones y otros derechos sobre 
+los bienes de dominio público.
 CAPÍTULO II
-De la expropiación por incumplimiento de la función social de la propiedad
+De las limitaciones a la disponibilidad de los bienes y derechos
 
-Artículo 87.  
-El incumplimiento de la función social de la propiedad, conforme a lo dispuesto por el 
-artículo 71 de la Ley, es una de las causas de interés social que legitiman la expropiación 
-forzosa.
+Artículo 30.  Régimen de disponibilidad de los bienes y derechos.
+1. Los bienes y derechos de dominio público o demaniales son inalienables, 
+imprescriptibles e inembargables.
+2. Los bienes y derechos patrimoniales podrán ser enajenados siguiendo el 
+procedimiento y previo el cumplimiento de los requisitos legalmente establecidos. De igual 
+forma, estos bienes y derechos podrán ser objeto de prescripción adquisitiva por terceros de 
+acuerdo con lo dispuesto en el Código Civil y en las leyes especiales.
+3. Ningún tribunal ni autoridad administrativa podrá dictar providencia de embargo ni 
+despachar mandamiento de ejecución contra los bienes y derechos patrimoniales cuando se 
+encuentren materialmente afectados a un servicio público o a una función pública, cuando 
+sus rendimientos o el producto de su enajenación estén legalmente afectados a fines 
+determinados, o cuando se trate de valores o títulos representativos del capital de 
+sociedades estatales que ejecuten políticas públicas o presten servicios de interés 
+económico general. El cumplimiento de las resoluciones judiciales que determinen 
+obligaciones a cargo de la Administración General del Estado o sus organismos se efectuará 
+de conformidad con lo dispuesto en los artículos 44 de la Ley General Presupuestaria, texto 
+refundido aprobado por Real Decreto Legislativo 1091/1988, de 23 de septiembre, y 106 de 
+la Ley 29/1998, de 13 de julio, Reguladora de la Jurisdicción Contencioso-Administrativa.
+4. Cuando para hacer efectivas obligaciones económicas de la Administración General 
+del Estado se haya procedido al embargo y realización forzosa de un bien o derecho 
+patrimonial deberá compensarse la pérdida del elemento o valor patrimonial con cargo a los 
+créditos del Departamento responsable, mediante reasignación presupuestaria. A estos 
+efectos, se procederá a tramitar una transferencia de crédito, aprobada por el Ministro de 
+Hacienda y Función Pública, a iniciativa de la Dirección General del Patrimonio del Estado y 
+a propuesta de la Subsecretaria de Hacienda y Función Pública, por un importe equivalente 
+al valor de tasación del bien o derecho adjudicado, desde los créditos presupuestarios del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1988 –
+Departamento responsable y a los créditos del programa presupuestario 923A “Gestión del 
+Patrimonio del Estado”, que se hará efectiva dentro del primer trimestre del ejercicio 
+siguiente a aquél en que se haya producido la pérdida del bien o derecho. Estas 
+transferencias no estarán sujetas a las restricciones previstas en el artículo 52 de la 
+Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+5. En las diligencias de embargo contra bienes y derechos patrimoniales de la 
+Administración General del Estado por deudas tributarias sólo podrán acumularse deudas 
+correspondientes a un único obligado tributario.
 
-Artículo 88.  
-1. Son requisitos necesarios para la aplicación de esta causa de expropiación los 
-determinados por el artículo 72 de la Ley.
-2. La declaración a que se refiere el párrafo 1 de dicho artículo debe ser hecha mediante 
-Ley, bien específicamente, bien por clases o categorías de bienes, supuesto este último en 
-el cual será preciso un Decreto acordado en Consejo de Ministros para formular la 
-declaración particular que proceda en cada caso concreto.
-
-Artículo 89.  
-La subasta a que se refiere el artículo 75 de la Ley, apartados b) y c), será anunciada 
-mediante edictos, que se publicarán en el «Boletín Oficial del Estado» y en un periódico, al 
-menos, de gran circulación en la provincia donde los bienes están situados con la tarifa a 
-que se refiere el artículo 24. Los gastos de estas inserciones se descontarán del precio de 
-licitación, antes de ser entregado al expropiado.
-
-Artículo 90.  
-Cuando un bien se encuentre en el estado público de venta a que se refiere el artículo 
-75, apartado d), de la Ley, constará en el Registro especial, si existiere, y se publicará en 
-edictos, que se repetirán mensualmente desde la caducidad final del expediente, conforme a 
-lo dispuesto en el apartado e) del mismo artículo. Estos edictos se ajustarán a lo dispuesto 
-en el artículo anterior.
-
-## Ficha `sub_div_035` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:c9cc8026c0da · fuente: - · ingesta: - -->
-
-Artículo 91.  
-Cuando las leyes especiales de calificación de una determinada función social de la 
-propiedad con intimación de expropiación forzosa, establezcan normas especiales de 
-procedimiento para la misma, las normas de la Ley general de Expropiación Forzosa y las de 
-este Reglamento serán de aplicación subsidiaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1963 –
+Artículo 31.  Transacción y sometimiento a arbitraje.
+No se podrá transigir judicial ni extrajudicialmente sobre los bienes y derechos del 
+Patrimonio del Estado, ni someter a arbitraje las contiendas que se susciten sobre los 
+mismos, sino mediante real decreto acordado en Consejo de Ministros, a propuesta del de 
+Hacienda, previo dictamen del Consejo de Estado en pleno.
 CAPÍTULO III
-De la expropiación de bienes de valor artístico, histórico y arqueológico
-Sección 1.ª De la expropiación en general
+Del inventario patrimonial
 
-Artículo 92.  
-1. La expropiación de bienes, muebles e inmuebles, de valor artístico, histórico y 
-arqueológico se regirá por el procedimiento especial de este capítulo y el correspondiente de 
-la Ley.
-2. En cuanto a los bienes inmuebles, la expropiación únicamente se ajustará al 
-procedimiento especial dispuesto por la Ley cuando dichos bienes hubieran obtenido la 
-correspondiente declaración oficial de su carácter artístico, histórico y arqueológico, con 
-antelación mínima de un año a la fecha de iniciarse el expediente expropiatorio.
+## Ficha `sub_div_014` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:8332550efeae · fuente: - · ingesta: - -->
 
-Artículo 93.  
-El Gobernador civil, una vez acordada la expropiación, podrá adoptar cuantas medidas 
-estime necesarias para que no se alteren las características de la cosa o bien afectado por 
-aquélla, manteniéndose la continuidad del destino funcional del inmueble sujeto a 
-expropiación, o del en que radiquen los objetos expropiables.
+Artículo 21.  Adquisiciones a título gratuito.
+1. Corresponde al Ministro de Hacienda aceptar las herencias, legados y donaciones a 
+favor de la Administración General del Estado, salvo los casos en que, con arreglo a la Ley 
+del Patrimonio Histórico Español, la competencia esté atribuida al Ministro de Educación, 
+Cultura y Deporte. No obstante, las donaciones de bienes muebles serán aceptadas por el 
+Ministro titular del departamento competente cuando el donante hubiera señalado el fin a 
+que deben destinarse.
+2. Serán competentes para aceptar las disposiciones a título gratuito a favor de los 
+organismos públicos vinculados o dependientes de la Administración General del Estado sus 
+presidentes o directores.
+3. La Administración General del Estado y los organismos públicos vinculados o 
+dependientes de ella sólo podrán aceptar las herencias, legados o donaciones que lleven 
+aparejados gastos o estén sometidos a alguna condición o modo onerosos si el valor del 
+gravamen impuesto no excede del valor de lo que se adquiere, según tasación pericial. Si el 
+gravamen excediese el valor del bien, la disposición sólo podrá aceptarse si concurren 
+razones de interés público debidamente justificadas.
+4. Si los bienes se hubieran adquirido bajo condición o modo de su afectación 
+permanente a determinados destinos, se entenderá cumplida y consumada cuando durante 
+30 años hubieren servido a tales destinos, aunque luego dejaren de estarlo por 
+circunstancias sobrevenidas de interés público.
+5. Los que, por razón de su cargo o empleo público, tuvieren noticia de la existencia de 
+algún testamento u oferta de donación a favor de la Administración General del Estado 
+estarán obligados a ponerlo en conocimiento de los servicios patrimoniales del Ministerio de 
+Hacienda. Si la disposición fuese a favor de un organismo público, deberán comunicarlo a 
+éste.
 
-Artículo 94.  
-1. La designación de los académicos que han de constituir la Comisión pericial, a que se 
-refiere el artículo 78 de la Ley, habrá de recaer, si fuera posible, en quienes estén 
-especializados en el estudio de bienes u objetos de la misma clase que los afectados por la 
-expropiación.
-2. Cuando los bienes u objetos que hayan de ocuparse o expropiarse pertenezcan a la 
-Iglesia católica serán designados, con preferencia, los académicos que formen parte de la 
-Comisión diocesana correspondiente, si estuviere constituida, que se establece en el artículo 
-XXI del vigente Concordato.
+Artículo 22.  Prescripción adquisitiva.
+Las Administraciones públicas podrán adquirir bienes por prescripción con arreglo a lo 
+establecido en el Código Civil y en las leyes especiales.
 
-Artículo 95.  
-1. En la misma fecha de la Orden ministerial por la que se acuerde la expropiación, el 
-Ministerio de Educación y Nacional designará al académico que ha de representarle, cuyo 
-nombramiento se notificará al interesado y al Instituto de España.
-2. El propietario del bien u objeto afectado por la expropiación, en el plazo de diez días, a 
-contar desde el día siguiente al de recepción de la notificación a que se refiere el párrafo 
-anterior, deberá poner en conocimiento del Instituto de España el nombre y residencia del 
-académico que ha designado, acompañando escrito de este último por el que manifieste la 
-aceptación del cargo.
-3. El académico que designe la Mesa del Instituto de España, que será Presidente de la 
-Comisión, tendrá voto de calidad en las decisiones y las facultades de convocatoria y 
-dirección de las actuaciones que haya de practicar la Comisión, la cual habrá de constituirse 
-formalmente en el plazo de un mes.
+Artículo 23.  Ocupación.
+La ocupación de bienes muebles por las Administraciones públicas se regulará por lo 
+establecido en el Código Civil y en las leyes especiales.
 
-Artículo 96.  
-1. La Comisión formulará su dictamen dentro del mes siguiente a la fecha de su 
-constitución.
-2. El justo precio se determinará por acuerdo motivado de la Comisión en el que se 
-expresarán cuantos elementos, cualquiera que sea su naturaleza, hubieran justificado la 
-peritación. En ningún caso el justo precio podrá ser inferior del que resultare si se aplicaren 
-las disposiciones del título segundo de la Ley.
-3. En los casos en que no exista acuerdo unánime la propuesta particular del académico 
-disidente será unida a la pieza del justo precio.
-4. El acuerdo de la Comisión podrá ser impugnado ante la jurisdicción contencioso-
-administrativa, conforme a lo dispuesto en el artículo 126 de la Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1964 –
-Sección 2.ª De los derechos de tanteo y retracto
+Artículo 24.  Adquisiciones derivadas del ejercicio de la potestad expropiatoria.
+1. Las adquisiciones que se produzcan en ejercicio de la potestad de expropiación se 
+regirán por la Ley de 16 de diciembre de 1954, de Expropiación Forzosa, y por la Ley 
+6/1998, de 13 de abril, sobre Régimen del Suelo y Valoraciones u otras normas especiales.
+2. En estos casos, la afectación del bien o derecho al uso general, al servicio público, o a 
+fines y funciones de carácter público se entenderá implícita en la expropiación.
+3. La posterior desafectación del bien o derecho o la mutación de su destino no darán 
+derecho a instar su reversión cuando se produzcan en la forma y con los requisitos previstos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1986 –
+en el apartado 2 del artículo 54 de la Ley de 16 de diciembre de 1954, de Expropiación 
+Forzosa, y en el apartado 2 del artículo 40 de la Ley 6/1998, de 13 de abril, sobre Régimen 
+del Suelo y Valoraciones.
+4. El ofrecimiento y tramitación de los derechos de reversión, cuando proceda, serán 
+efectuados, previa depuración de la situación física y jurídica de los bienes, por el ministerio 
+u organismo que hubiera instado la expropiación, aunque el bien hubiera sido posteriormente 
+afectado o adscrito a otro distinto. A estos efectos, el ministerio u organismo a que 
+posteriormente se hubie sen afectado o adscrito los bienes comunicará al que hubiese 
+instado la expropiación el acaecimiento del supuesto que dé origen al derecho de reversión.
+El reconocimiento del derecho de reversión llevará implícita la desafectación del bien o 
+derecho a que se refiera. No obstante, hasta tanto se proceda a la ejecución del acuerdo, 
+corresponderá al departamento ministerial u organismo a que estuviese afectado o adscrito 
+el bien o derecho objeto de la reversión proveer lo necesario para su defensa y 
+conservación.
+De no consumarse la reversión, la desafectación del bien o derecho se efectuará de 
+conformidad con lo dispuesto en el artículo 69.
 
-Artículo 97.  
-1. Sin perjuicio de la posibilidad de actuación de la potestad expropiatoria, con arreglo a 
-lo dispuesto en los artículos anteriores, el Estado podrá ejercer, para sí o para otra persona 
-pública, el derecho de tanteo y retracto a que se refiere el artículo 81 de la Ley, en los casos 
-de exportación, venta pública, subasta o liquidación de bienes de valor artístico, histórico y 
-arqueológico.
-2. El ejercicio de los derechos de tanteo y retracto se ajustará a las condiciones y plazo 
-que se señalan en el artículo 81 de la Ley.
-3. En garantía de la efectividad del pago del precio correspondiente al titular de la cosa o 
-bien objeto de uno u otro derecho, el Ministerio de Educación Nacional y la Intervención de la 
-Administración del Estado estarán obligados a expedir el libramiento oportuno con cargo a 
-los créditos consignados en los presupuestos para la adquisición de bienes en los que 
-concurren las citadas características. Si el beneficiario fuera otra persona pública, el 
-Ministerio de Educación Nacional adoptará las medidas convenientes para que el pago del 
-precio se efectúe en las condiciones y plazos legales.
-4. La misma obligación corresponderá a los citados órganos del Estado en los casos en 
-que por el particular interesado se acepten otras formas de pago del precio o plazos para su 
-efectividad.
+Artículo 25.  Adjudicación de bienes y derechos en procedimientos de ejecución.
+1. Las adquisiciones de bienes y derechos en virtud de adjudicaciones acordadas en 
+procedimientos de apremio administrativo se regirán por lo dispuesto en la Ley 230/1963, de 
+28 de diciembre, General Tributaria, y en el Real Decreto 1684/1990, de 20 de diciembre, por 
+el que se aprueba el Reglamento General de Recaudación.
+2. En los procedimientos judiciales de ejecución de los que puedan seguirse 
+adjudicaciones de bienes y derechos a favor de la Administración General del Estado, el 
+Abogado del Estado pondrá inmediatamente en conocimiento del Delegado de Economía y 
+Hacienda la apertura de los plazos para pedir la adjudicación de los bienes embargados, a 
+fin de que por el referido órgano se acuerde lo que proceda sobre la oportunidad de solicitar 
+dicha adjudicación.
 
-Artículo 98.  
-La demora superior a seis meses en el pago del precio total o de la anualidad 
-correspondiente dará lugar a un recargo equivalente al interés legal.
+## Ficha `sub_div_015` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:cffee57f12da · fuente: - · ingesta: - -->
 
-Artículo 99.  
-En tanto se hace efectivo el precio de la cosa o bien sobre el que se hubiera ejercitado el 
-derecho de tanteo o de retracto, se respetará al propietario de aquél en la posesión del 
-mismo.
+Artículo 32.  Obligación de formar inventario.
+1. Las Administraciones públicas están obligadas a inventariar los bienes y derechos que 
+integran su patrimonio, haciendo constar, con el suficiente detalle, las menciones necesarias 
+para su identificación y las que resulten precisas para reflejar su situación jurídica y el 
+destino o uso a que están siendo dedicados.
+2. El Inventario General de Bienes y Derechos del Estado incluirá la totalidad de los 
+bienes y derechos que integran el Patrimonio del Estado, con excepción de aquellos que 
+hayan sido adquiridos por los organismos públicos con el propósito de devolverlos al tráfico 
+jurídico patrimonial de acuerdo con sus fines peculiares o para cumplir con los requisitos 
+sobre provisiones técnicas obligatorias, y de aquellos otros bienes y derechos cuyo 
+inventario e identificación corresponda a los departamentos ministeriales u organismos 
+públicos, de conformidad con lo establecido en el artículo 33.3 de esta ley.
+Respecto de cada bien o derecho se harán constar en el Inventario General aquellos 
+datos que se consideren necesarios para su gestión y, en todo caso, los correspondientes a 
+las operaciones que, de acuerdo con el Plan General de Contabilidad Pública, den lugar a 
+anotaciones en las rúbricas correspondientes del mismo.
+3. Las acciones y títulos representativos del capital de sociedades mercantiles propiedad 
+de la Administración General del Estado y de los organismos públicos de ella dependientes 
+quedarán reflejados en la correspondiente contabilidad patrimonial, de acuerdo con los 
+principios y normas que les sean de aplicación, y se incluirán en un inventario de carácter 
+auxiliar que deberá estar coordinado con el sistema de contabilidad patrimonial.
+4. El inventario patrimonial de las comunidades autónomas, entidades locales y 
+entidades de Derecho público vinculadas o dependientes de ellas incluirá, al menos, los 
+bienes inmuebles y los derechos reales sobre los mismos.
 
-Artículo 100.  
-1. Si transcurrieren los plazos previsto en el artículo 81 de la Ley sin que por el Estado 
-se ejercitasen los derechos de tanteo o retracto, el bien o la cosa afectados quedarán de 
-libre disposición de su titular, sin perjuicio de las facultades reconocidas al Ministerio de 
-Educación Nacional por la Ley del Tesoro Artístico y disposiciones complementarias, así 
-como de la posibilidad de aplicar las normas contenidas en la sección primera de este 
-capítulo.
-2. La reclamación de daños y perjuicios originados por el ejercicio de los derechos de 
-tanteo o de retracto o por la demora en el pago del precio del bien sujeto a los mismos se 
-ajustará, cuando proceda, a lo dispuesto en el capítulo general de indemnización por daños.
-CAPÍTULO IV
-De la expropiación por Entidades locales o por razón de urbanismo
+Artículo 33.  Estructura y organización del Inventario General de Bienes y Derechos del 
+Estado.
+1. El Inventario General de Bienes y Derechos del Estado está a cargo del Ministerio de 
+Hacienda, su llevanza corresponderá a la Dirección General del Patrimonio del Estado y a 
+las unidades con competencia en materia de gestión patrimonial de los departamentos 
+ministeriales y organismos públicos vinculados a la Administración General del Estado o 
+dependientes de ella, que actuarán como órganos auxiliares.
+2. La Dirección General del Patrimonio del Estado llevará directamente el inventario 
+correspondiente a los siguientes bienes y derechos del Patrimonio del Estado, ya sean 
+demaniales o patrimoniales:
+a) Los bienes inmuebles y derechos reales sobre los mismos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1989 –
+b) Los derechos de arrendamiento y cualesquiera otros de carácter personal en virtud de 
+los cuales se atribuya a la Administración General del Estado el uso o disfrute de inmuebles 
+ajenos.
+c) Los bienes muebles y las propiedades incorporales cuyo inventario no corresponda 
+llevar a los departamentos ministeriales o a los organismos públicos dependientes de la 
+Administración General del Estado o vinculados a ella.
+d) Los valores mobiliarios y los títulos representativos de acciones y participaciones en el 
+capital de sociedades mercantiles, o de obligaciones emitidas por éstas.
+3. Por las unidades competentes en materia patrimonial de los departamentos 
+ministeriales y organismos públicos vinculados a la Administración General del Estado o 
+dependientes de ella, y sin perjuicio de los registros, catálogos o inventarios de bienes y 
+derechos que estén obligados a llevar en virtud de normas especiales, se llevará el 
+inventario de los siguientes bienes y derechos del Patrimonio del Estado:
+a) Los bienes de dominio público sometidos a una legislación especial cuya 
+administración y gestión tengan encomendadas.
+b) Las infraestructuras de titularidad estatal sobre las que ostenten competencias de 
+administración y gestión.
+c) Los bienes muebles adquiridos o utilizados por ellos.
+d) Los derechos de propiedad incorporal adquiridos o generados por la actividad del 
+departamento u organismo o cuya gestión tenga encomendada.
+Igualmente, los departamentos ministeriales y organismos públicos mantendrán un 
+catálogo permanentemente actualizado de los bienes inmuebles y derechos reales que 
+tengan afectados o adscritos, y de los arrendamientos concertados para alojar a sus 
+órganos.
+4. El Inventario General de Bienes y Derechos del Estado no tiene la consideración de 
+registro público y los datos reflejados en el mismo, así como los resultados de su agregación 
+o explotación estadística, constituyen información de apoyo para la gestión interna y la 
+definición de políticas de la Administración General del Estado y sus organismos públicos.
+Estos datos no surtirán efectos frente a terceros ni podrán ser utilizados para hacer valer 
+derechos frente a la Administración General del Estado y sus organismos públicos.
+La consulta por terceros de los datos del Inventario General sólo será procedente 
+cuando formen parte de un expediente y de conformidad con las reglas generales de acceso 
+a éstos.
+5. Reglamentariamente se regularán las condiciones en que las Administraciones 
+públicas podrán tener acceso al Inventario General de Bienes y Derechos del Estado 
+respecto de los datos correspondientes a los bienes sitos en el territorio a que se extiendan 
+sus competencias.
+6. De igual forma, se regularán reglamentariamente los términos en que el Ministerio de 
+Hacienda facilitará, a efectos informativos, el acceso de los ciudadanos a los datos más 
+relevantes del Inventario General de Bienes y Derechos del Estado.
 
-## Ficha `sub_div_036` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:e6a886bfe7a0 · fuente: - · ingesta: - -->
+Artículo 34.  Formación y actualización del Inventario General de Bienes y Derechos del 
+Estado.
+1. De acuerdo con lo señalado en el artículo 33 de esta ley, las unidades competentes en 
+materia de gestión patrimonial adoptarán las medidas oportunas para la inmediata 
+constancia en el Inventario General de Bienes y Derechos del Estado de los hechos, actos o 
+negocios relativos a sus bienes y derechos, y notificarán a la Dirección General del 
+Patrimonio del Estado los hechos, actos y negocios que puedan afectar a la situación jurídica 
+y física de los bienes y derechos cuyo inventario corresponda al referido centro directivo, o al 
+destino o uso de los mismos.
+2. El Ministerio de Hacienda podrá dirigir instrucciones sobre cualquier cuestión 
+relacionada con la formación y actualización del Inventario General de Bienes y Derechos 
+del Estado, y recabar igualmente cuantos datos o documentos considere necesarios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1990 –
 
-Artículo 127.  
-Las ocupaciones temporales que traigan su causa de una declaración de utilidad pública 
-o interés social y que resulten necesarias, por razón de fin de una expropiación, se regirán 
-por las siguientes reglas.
-1.ª El beneficiario de la expropiación vendrá obligado a formular una relación concreta e 
-individualizada en la que se describan en todos los aspectos material y jurídico, los terrenos 
-cuya ocupación temporal se considere necesaria a los fines de la expropiación.
-2.ª Recibida la relación señalada en la regla anterior el Gobernador civil abrirá 
-información pública durante un plazo de diez días.
-3.ª Cuando se trate de expropiaciones realizadas por el Estado, dicha relación habrá de 
-publicarse en el «Boletín Oficial del Estado» y en el de la provincia respectiva, y en uno de 
-los diarios de mayor circulación de la provincia, si lo hubiere, comunicándose, además, a los 
-Ayuntamientos en cuyo término radique, el terreno a ocupar para que la fije en el tablón de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1969 –
-anuncios. A la inserción en el periódico de mayor circulación se aplicará la tarifa a que se 
-refiere el artículo 24.
-4.ª Cualquier persona podrá aportar por escrito los datos oportunos para rectificar 
-posibles errores de la relación publicada u oponerse, por razones de fondo o forma, a la 
-necesidad de la ocupación temporal. En este caso, indicará los motivos por los que debe 
-considerarse preferente la ocupación temporal de otros terrenos no comprendidos en la 
-relación como más convenientes al fin de la ocupación.
-5.ª A la vista de las alegaciones formuladas por quienes comparezcan en la información 
-pública, el Gobernador civil, previas las comprobaciones que estime oportunas, resolverá 
-con carácter ejecutivo acerca de las ocupaciones temporales precisas.
+## Ficha `sub_div_016` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:f17dbf43dedc · fuente: - · ingesta: - -->
 
-Artículo 128.  
-La indemnización procedente por las ocupaciones temporales reguladas por el artículo 
-anterior se regirá por las normas contenidas en los artículos 112 y siguientes de la Ley. En el 
-caso de que el particular discrepe de la Administración acerca de la posibilidad de evaluar de 
-antemano la indemnización, deberá hacerlo constar así expresamente al rechazar la oferta 
-que se le haga, y en el trámite previsto en el artículo 113 de la Ley deberá alegar ante el 
-Jurado Provincial de Expropiación las razones por las que estime imposible la evaluación en 
-ese momento. Dicho Jurado dará traslado al beneficiario del escrito del particular y en el 
-plazo de diez días, evacuado o no el trámite de contestación por el mismo, resolverá acerca 
-de la cuestión suscitada como previa. Decidido este punto, se estará, según los casos, a lo 
-dispuesto en el artículo 113 o en el 114 de la Ley.
+Artículo 47.  Procedimiento de investigación.
+Reglamentariamente se regulará el procedimiento que ha de seguirse para la 
+investigación de los bienes y derechos, con sujeción a las siguientes normas:
+a) El procedimiento se iniciará de oficio, por iniciativa propia o por denuncia de 
+particulares. En el caso de denuncia, la Dirección General del Patrimonio del Estado 
+resolverá sobre su admisibilidad y ordenará, en su caso, el inicio del procedimiento de 
+investigación.
+b) El acuerdo de incoación del procedimiento de investigación se publicará gratuitamente 
+en el "Boletín Oficial del Estado", sin perjuicio de la posibilidad de utilizar adicionalmente 
+otros medios de difusión.
+Una copia del acuerdo será remitida al ayuntamiento en cuyo término radique el bien, 
+para su exposición al público en el tablón de edictos.
+c) La Abogacía del Estado o los órganos a los que corresponda el asesoramiento jurídico 
+de las entidades públicas dependientes de la Administración General del Estado deberán 
+emitir informe sobre la admisibilidad de las pruebas propuestas por los interesados.
+d) Cuando se considere suficientemente acreditada la titularidad de la Administración 
+General del Estado sobre el bien o derecho, se declarará así en la resolución que ponga fin 
+al procedimiento y se procederá a su tasación, a su inclusión en el Inventario General de 
+Bienes y Derechos del Estado y a su inscripción en el Registro de la Propiedad, así como a 
+la adopción, en su caso, de cuantas medidas sean procedentes para obtener su posesión.
+e) Si el expediente de investigación no fuese resuelto en el plazo de dos años contados 
+desde el día siguiente al de la publicación prevista en el párrafo b) de este artículo, el órgano 
+instructor acordará sin más trámite el archivo de las actuaciones.
 
-Artículo 129.  
-En los casos en que el beneficiario, por considerar excesiva la tasación por ocupación 
-temporal, decidiere recurrir a la expropiación, concurriendo el requisito de que la fijación del 
-justo precio por los procedimientos previstos en la Ley no exceda de una mitad de los daños 
-y perjuicios causados, el particular afectado estará asistido de todos los derechos que la Ley 
-y este Reglamento reconocen al titular expropiado.
+Artículo 48.  Premio por denuncia.
+1. A las personas que, sin venir obligadas a ello por razón de su cargo o funciones 
+promuevan el procedimiento de investigación denunciando, con los requisitos 
+reglamentariamente establecidos, la existencia de bienes y derechos que presumiblemente 
+sean de titularidad pública, se les abonará como premio el diez por ciento del valor de los 
+bienes o derechos denunciados, siempre que el procedimiento concluya con su 
+incorporación al Patrimonio del Estado y esta incorporación no sea revocada posteriormente.
+2. La resolución que ponga fin al procedimiento de investigación se pronunciará sobre si 
+la denuncia reúne los requisitos subjetivos y objetivos necesarios para la percepción del 
+premio.
+3. El premio se devengará una vez se hayan vendido los bienes investigados, 
+calculándose sobre el importe líquido obtenido por su venta.
+4. Si los bienes no se hubieran vendido, el denunciante podrá reclamar el abono del 
+premio una vez transcurrido un plazo de cinco años desde la incorporación de los bienes 
+siempre que no se encuentre pendiente un procedimiento administrativo o judicial del que 
+pueda derivarse la revocación de la titularidad sobre el inmueble incorporado. En este NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1994 –
+supuesto, el importe del premio se calculará tomando como base el valor catastral de los 
+bienes o derechos.
 
-Artículo 130.  
-1. En los casos de las ocupaciones temporales previstas en el artículo 116 de la Ley, el 
-beneficiario notificará al propietario la necesidad de la ocupación, haciendo constar las 
-razones por las cuales se considera necesario el uso de materiales y productos.
-2. En el plazo de cinco días, a partir de la notificación, podrá el propietario impugnar la 
-necesidad de la ocupación ante el Gobernador civil de la provincia, el cual resolverá con 
-carácter ejecutivo.
-3. En el mismo plazo deberá acreditar el propietario la concurrencia de los requisitos 
-señalados en el citado artículo de la Ley para que haya lugar a indemnización.
-4. Acreditados dichos requisitos se intentará por el beneficiario un convenio con el 
-propietario acerca del importe de la indemnización, ofreciéndole en tal concepto la cantidad 
-que se considere ajustada al caso y concediéndose al interesado el plazo de diez días para 
-que conteste lisa y llanamente si acepta o rechaza la oferta.
-5. En los casos en que el beneficiario estimara imposible evaluar de antemano la 
-indemnización, o cuando el particular discrepara del mismo acerca de este extremo, se 
-seguirán las reglas previstas en el artículo 126.
+Artículo 49.  Asignación de fincas de reemplazo en procedimientos de concentración 
+parcelaria.
+No será necesario tramitar el procedimiento de investigación cuando con motivo de 
+concentraciones parcelarias se asignen a la Administración General del Estado fincas de 
+reemplazo carentes de titular.
+El acto o acuerdo de asignación constituirá título suficiente para la toma de posesión e 
+inscripción de las mismas a favor de la Administración.
+Sección 3.ª Del deslinde
 
-Artículo 131.  
-Las discrepancias que pudieran surgir entre el particular y la Administración en relación 
-con las ocupaciones a que se refiere el artículo 118 de la Ley y con el aumento de los 
-rendimientos económicos obtenidos como consecuencia de las obras realizadas por el 
-beneficiario, serán resueltas por el Gobernador civil de la provincia, cuya resolución será 
-recurrible ante el Jurado Provincial de Expropiación, en el plazo de quince días, a contar 
-desde la notificación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1970 –
+Artículo 50.  Potestad de deslinde.
+1. Las Administraciones públicas podrán deslindar los bienes inmuebles de su patrimonio 
+de otros pertenecientes a terceros cuando los límites entre ellos sean imprecisos o existan 
+indicios de usurpación.
+2. Una vez iniciado el procedimiento administrativo de deslinde, y mientras dure su 
+tramitación, no podrá instarse procedimiento judicial con igual pretensión.
 
-Artículo 132.  
-La indemnización prevista en el artículo 119 de la Ley será evaluada mediante Peritos 
-designados por el beneficiario y el particular, elevándose en caso de discrepancias las 
-respectivas tasaciones al Jurado Provincial de Expropiación.
+Artículo 51.  Órganos competentes.
+1. La incoación del procedimiento para deslindar los bienes patrimoniales de la 
+Administración General del Estado se acordará por el Director General del Patrimonio del 
+Estado, y corresponderá al Ministro de Hacienda la resolución del mismo. La instrucción del 
+procedimiento corresponderá a los Delegados de Economía y Hacienda.
+2. En el caso de bienes demaniales de la Administración General del Estado, la 
+incoación del procedimiento se acordará por el titular del departamento ministerial que los 
+tenga afectados o al que corresponda su gestión o administración.
+3. Respecto de los bienes propios de los organismos públicos o adscritos a los mismos, 
+la competencia se ejercerá por sus presidentes o directores.
+
+## Ficha `sub_div_017` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:3757fceb73b2 · fuente: - · ingesta: - -->
+
+Artículo 39.  Promoción de la inscripción.
+Los registradores de la propiedad, cuando tuvieren conocimiento de la existencia de 
+bienes o derechos pertenecientes a las Administraciones públicas que no estuvieran 
+inscritos debidamente, lo comunicarán a los órganos a los que corresponda su 
+administración, para que por éstos se inste lo que proceda.
+
+Artículo 40.  Aranceles aplicables por los registradores de la propiedad.
+El arancel a que esté sujeta la práctica de los asientos se reducirá en el porcentaje 
+previsto en la normativa arancelaria registral cuando los obligados al pago sean 
+Administraciones públicas.
+CAPÍTULO V
+De las facultades y prerrogativas para la defensa de los patrimonios públicos
+Sección 1.ª Normas generales
+
+Artículo 41.  Facultades y prerrogativas.
+1. Para la defensa de su patrimonio, las Administraciones públicas tendrán las siguientes 
+facultades y prerrogativas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1992 –
+a) Investigar la situación de los bienes y derechos que presumiblemente pertenezcan a 
+su patrimonio.
+b) Deslindar en vía administrativa los inmuebles de su titularidad.
+c) Recuperar de oficio la posesión indebidamente perdida sobre sus bienes y derechos.
+d) Desahuciar en vía administrativa a los poseedores de los inmuebles demaniales, una 
+vez extinguido el título que amparaba la tenencia.
+2. El conocimiento de las cuestiones de naturaleza civil que se susciten con ocasión del 
+ejercicio por la Administración de estas potestades corresponderá a los órganos de este 
+orden jurisdiccional.
+3. Las entidades públicas empresariales dependientes de la Administración General del 
+Estado o vinculadas a ella y las entidades asimilables a las anteriores vinculadas a las 
+administraciones de las comunidades autónomas y corporaciones locales sólo podrán 
+ejercer las potestades enumeradas en el apartado 1 de este artículo para la defensa de 
+bienes que tengan el carácter de demaniales.
+
+Artículo 42.  Adopción de medidas cautelares.
+1. Iniciado el procedimiento para el ejercicio de las facultades y potestades expresadas 
+en el artículo anterior, el órgano competente para resolverlo podrá, de acuerdo con lo 
+previsto en el artículo 72 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las 
+Administraciones Públicas y del Procedimiento Administrativo Común, adoptar las medidas 
+provisionales que considere necesarias para asegurar la eficacia del acto que en su 
+momento pueda dictarse.
+2. En los casos en que exista un peligro inminente de pérdida o deterioro del bien, estas 
+medidas provisionales podrán ser adoptadas, con los requisitos señalados en el artículo 72.2 
+de la citada ley, antes de la iniciación del procedimiento.
+
+Artículo 43.  Régimen de control judicial.
+1. Frente a las actuaciones que, en ejercicio de las facultades y potestades enumeradas 
+en el artículo 41 de esta ley y de acuerdo con el procedimiento establecido, realicen las 
+Administraciones públicas no cabrá la acción para la tutela sumaria de la posesión prevista 
+en el artículo 250.4.º de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil. Las demandas 
+en las que se ejercite esta pretensión no serán admitidas a trámite.
+2. Los actos administrativos dictados en los procedimientos que se sigan para el ejercicio 
+de estas facultades y potestades que afecten a titularidades y derechos de carácter civil sólo 
+podrán ser recurridos ante la jurisdicción contencioso-administrativa por infracción de las 
+normas sobre competencia y procedimiento, previo agotamiento de la vía administrativa.
+Quienes se consideren perjudicados en cuanto a su derecho de propiedad u otros de 
+naturaleza civil por dichos actos podrán ejercitar las acciones pertinentes ante los órganos 
+del orden jurisdiccional civil, previa reclamación en vía administrativa conforme a las normas 
+del título VIII de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las 
+Administraciones Públicas y del Procedimiento Administrativo Común.
+
+Artículo 44.  Comunicación de hechos punibles.
+Si con ocasión de la instrucción de estos procedimientos se descubren indicios de delito 
+o falta penal, y previo informe de la Abogacía del Estado o del órgano al que corresponda el 
+asesoramiento jurídico en las entidades públicas, se pondrán los hechos en conocimiento del 
+Ministerio Fiscal, sin perjuicio de continuar con la tramitación de aquéllos.
+Sección 2.ª De la investigación de bienes y derechos
+
+Artículo 45.  Facultad de investigación.
+Las Administraciones públicas tienen la facultad de investigar la situación de los bienes y 
+derechos que presumiblemente formen parte de su patrimonio, a fin de determinar la 
+titularidad de los mismos cuando ésta no les conste de modo cierto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1993 –
+
+Artículo 46.  Órganos competentes.
+1. Respecto de los bienes y derechos que presumiblemente sean de la titularidad de la 
+Administración General del Estado, el órgano competente para acordar la incoación del 
+procedimiento de investigación y resolver el mismo será el Director General del Patrimonio 
+del Estado.
+2. Cuando se trate de bienes presuntamente pertenecientes al patrimonio de los 
+organismos públicos dependientes de la Administración General del Estado o vinculados a 
+ella, las referidas competencias corresponderán a sus presidentes o directores.
+3. En los expedientes de investigación de bienes o derechos de titularidad de la 
+Administración General del Estado o sus organismos autónomos, será preceptivo el informe 
+de la Abogacía General del Estado-Dirección del Servicio Jurídico del Estado antes de 
+adoptar la resolución que proceda, salvo si ésta fuera la de archivo del expediente.
+Si los expedientes de investigación se refieren a bienes o derechos de titularidad de 
+otras entidades públicas dependientes de la Administración General del Estado, será 
+necesario el informe previo del órgano al que corresponda su asesoramiento jurídico.
+
+## Ficha `sub_div_018` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:ebfbab676e0e · fuente: - · ingesta: - -->
+
+Artículo 52.  Procedimiento de deslinde.
+Reglamentariamente se regulará el procedimiento que ha de seguirse para el ejercicio de 
+la potestad de deslinde, con sujeción a las siguientes normas:
+a) El procedimiento se iniciará de oficio, por iniciativa propia o a petición de los 
+colindantes. En este caso, serán a su costa los gastos generados, debiendo constar en el 
+expediente su conformidad expresa con ellos. Para el cobro de dichos gastos podrá seguirse 
+la vía de apremio.
+b) El acuerdo de iniciación del procedimiento se comunicará al Registro de la Propiedad 
+correspondiente a fin de que, por medio de nota al margen de la inscripción de dominio, se 
+tome razón de su incoación.
+c) El inicio del procedimiento se publicará gratuitamente en el "Boletín Oficial del Estado" 
+y en el tablón de edictos del ayuntamiento en cuyo término radique el inmueble a deslindar, 
+sin perjuicio de la posibilidad de utilizar adicionalmente otros medios de difusión.
+Igualmente, el acuerdo de iniciación se notificará a cuantas personas se conozca 
+ostenten derechos sobre las fincas colindantes que puedan verse afectadas por el deslinde.
+d) La resolución por la que se apruebe el deslinde se dictará previo informe de la 
+Abogacía del Estado o del órgano al que corresponda el asesoramiento jurídico de las 
+entidades públicas vinculadas a la Administración General del Estado, y deberá notificarse a 
+los afectados por el procedimiento de deslinde y publicarse en la forma prevista en el 
+apartado anterior. Una vez el acuerdo resolutorio del deslinde sea firme, y si resulta 
+necesario, se procederá al amojonamiento, con la intervención de los interesados que lo 
+soliciten, y se inscribirá en el Registro de la Propiedad correspondiente.
+e) El plazo máximo para resolver el procedimiento de deslinde será de 18 meses, 
+contados desde la fecha del acuerdo de iniciación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1995 –
+Transcurrido este plazo sin haberse dictado y notificado la correspondiente resolución, 
+caducará el procedimiento y se acordará el archivo de las actuaciones.
+
+Artículo 53.  Inscripción.
+1. Si la finca deslindada se hallare inscrita en el Registro de la Propiedad, se inscribirá 
+igualmente el deslinde administrativo referente a la misma, una vez que sea firme.
+2. En todo caso, la resolución aprobatoria del deslinde será título suficiente para que la 
+Administración proceda a la inmatriculación de los bienes siempre que contenga los demás 
+extremos exigidos por el artículo 206 de la Ley Hipotecaria.
+
+Artículo 54.  Sobrantes de deslindes de dominio público.
+1. Los terrenos sobrantes de los deslindes de inmuebles demaniales podrán 
+desafectarse en la forma prevista en el capítulo I del título III de esta ley.
+2. A estos deslindes acudirá un representante del Ministerio de Hacienda, si la 
+competencia para efectuarlo no correspondiese a este departamento, a cuyos efectos el 
+órgano competente para el deslinde cursará la oportuna citación a la Delegación de 
+Economía y Hacienda en cuya demarcación radiquen los bienes de que se trate.
+3. El Director General del Patrimonio del Estado podrá instar de los departamentos 
+ministeriales y organismos públicos competentes el deslinde de los inmuebles demaniales, a 
+efectos de determinar con precisión la extensión de éstos y la eventual existencia de 
+terrenos sobrantes.
+Sección 4.ª De la recuperación de la posesión de los bienes y derechos del 
+patrimonio
+
+Artículo 55.  Potestad de recuperación posesoria.
+1. Las Administraciones públicas podrán recuperar por sí mismas la posesión 
+indebidamente perdida sobre los bienes y derechos de su patrimonio.
+2. Si los bienes y derechos cuya posesión se trata de recuperar tienen la condición de 
+demaniales, la potestad de recuperación podrá ejercitarse en cualquier tiempo.
+3. Si se trata de bienes y derechos patrimoniales la recuperación de la posesión en vía 
+administrativa requiere que la iniciación del procedimiento haya sido notificada antes de que 
+transcurra el plazo de un año, contado desde el día siguiente al de la usurpación. Pasado 
+dicho plazo, para recuperar la posesión de estos bienes deberán ejercitarse las acciones 
+correspondientes ante los órganos del orden jurisdiccional civil.
+
+Artículo 56.  Ejercicio de la potestad de recuperación.
+Reglamentariamente se regulará el procedimiento para el ejercicio de potestad de 
+recuperación, con sujeción a las siguientes normas:
+a) Previa audiencia al interesado y una vez comprobado el hecho de la usurpación 
+posesoria y la fecha en que ésta se inició, se requerirá al ocupante para que cese en su 
+actuación, señalándole un plazo no superior a ocho días para ello, con la prevención de 
+actuar en la forma señalada en los apartados siguientes si no atendiere voluntariamente el 
+requerimiento.
+b) En caso de resistencia al desalojo, se adoptarán cuantas medidas sean conducentes 
+a la recuperación de la posesión del bien o derecho, de conformidad con lo dispuesto en el 
+capítulo V del título VI de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las 
+Administraciones Públicas y del Procedimiento Administrativo Común. Para lanzamiento 
+podrá solicitarse el auxilio de las Fuerzas y Cuerpos de Seguridad, o imponerse multas 
+coercitivas de hasta un cinco por 100 del valor de los bienes ocupados, reiteradas por 
+períodos de ocho días hasta que se produzca el desalojo.
+En estos supuestos, serán de cuenta del usurpador los gastos derivados de la 
+tramitación del procedimiento de recuperación, cuyo importe, junto con el de los daños y 
+perjuicios que se hubiesen ocasionado a los bienes usurpados, podrá hacerse efectivo por el 
+procedimiento de apremio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1996 –
+
+## Ficha `sub_div_019` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:63b822c7dadc · fuente: - · ingesta: - -->
+
+Artículo 70.  Procedimiento para la desafectación de los bienes y derechos demaniales.
+1. Los bienes y derechos afectados a fines o servicios de los departamentos 
+ministeriales serán desafectados por el Ministro de Hacienda.
+La incoación e instrucción del procedimiento compete a la Dirección General del 
+Patrimonio del Estado, a iniciativa propia o a propuesta del departamento que tuviera 
+afectados los bienes o derechos o al que correspondiese su gestión y administración, previa 
+depuración de su situación física y jurídica.
+2. La desafectación de los bienes y derechos integrados en el patrimonio de la 
+Administración General del Estado requerirá, para su efectividad, de su recepción formal por 
+el Ministerio de Hacienda, bien mediante acta de entrega suscrita por un representante 
+designado por el departamento al que hubiesen estado afectados los bienes o derechos y 
+otro designado por la Dirección General del Patrimonio del Estado, o bien mediante acta de 
+toma de posesión levantada por la Dirección General del Patrimonio del Estado.
+3. Los bienes y derechos demaniales de titularidad de los organismos públicos que éstos 
+tengan afectados para el cumplimiento de sus fines serán desafectados por el Ministro titular 
+del departamento del que dependan, a propuesta de su Presidente o Director.
+4. La desafectación de los bienes muebles adquiridos por los departamentos 
+ministeriales, o que tuvieran afectados, será competencia del titular del departamento.
+
+Artículo 71.  Mutaciones demaniales.
+1. La mutación demanial es el acto en virtud del cual se efectúa la desafectación de un 
+bien o derecho del Patrimonio del Estado, con simultánea afectación a otro uso general, fin o 
+servicio público de la Administración General del Estado o de los organismos públicos 
+vinculados o dependientes de ella.
+2. Las mutaciones demaniales deberán efectuarse de forma expresa, salvo lo previsto en 
+el apartado siguiente para el caso de reestructuración de órganos.
+3. En los casos de reestructuración orgánica se estará, en lo que respecta al destino de 
+los bienes y derechos que tuviesen afectados o adscritos los órganos u organismos que se 
+supriman o reformen, a lo que se establezca en la correspondiente disposición. Si no se 
+hubiese previsto nada sobre este particular, se entenderá que los bienes y derechos 
+continúan vinculados a los mismos fines y funciones, considerándose afectados al órgano u 
+organismo al que se hayan atribuido las respectivas competencias sin necesidad de 
+declaración expresa.
+4. Reglamentariamente se regularán los términos y condiciones en que los bienes y 
+derechos demaniales de la Administración General del Estado y sus organismos públicos 
+podrán afectarse a otras Administraciones públicas para destinarlos a un determinado uso o 
+servicio público de su competencia. Este supuesto de mutación entre Administraciones 
+públicas no alterará la titularidad de los bienes ni su carácter demanial, y será aplicable a las 
+comunidades autónomas cuando éstas prevean en su legislación la posibilidad de afectar 
+bienes demaniales de su titularidad a la Administración General del Estado o sus organismos 
+públicos para su dedicación a un uso o servicio de su competencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2000 –
+
+Artículo 72.  Procedimiento para la mutación demanial.
+1. La mutación de destino de los bienes inmuebles de la Administración General del 
+Estado o afectos al cumplimiento de fines o servicios de ésta, compete al Ministro de 
+Hacienda. La incoación e instrucción del correspondiente procedimiento se acordará por la 
+Dirección General del Patrimonio del Estado, a iniciativa propia o a propuesta del 
+departamento u organismo interesado.
+2. La orden de mutación demanial requerirá para su efectividad, de la firma de un acta, 
+con intervención de la Dirección General del Patrimonio del Estado y los departamentos u 
+organismos interesados.
+3. La mutación de destino de los bienes muebles del Patrimonio del Estado se realizará 
+por los propios departamentos u organismos interesados en la misma.
+Para ello se formalizarán por las partes las correspondientes actas de entrega y 
+recepción, que perfeccionarán el cambio de destino de los bienes de que se trate, y 
+constituirán título suficiente para las respectivas altas y bajas en los inventarios de bienes 
+muebles de los departamentos.
+4. La mutación de destino de los bienes y derechos demaniales propios de los 
+organismos públicos para el cumplimiento dentro del organismo de sus fines o servicios 
+públicos, se acordará por el ministro titular del departamento del que dependan, a propuesta 
+de su presidente o director. Las mutaciones de destino de bienes y derechos demaniales 
+propios o adscritos de un organismo, para el cumplimiento de fines o servicios de otro 
+organismo o de la Administración General del Estado, serán acordadas por el Ministro de 
+Hacienda, a propuesta conjunta de las dos entidades.
+5. En el caso previsto en el apartado 3 del artículo anterior, los departamentos 
+ministeriales o los organismos públicos a que queden afectados los bienes o derechos 
+comunicarán a la Dirección General del Patrimonio del Estado la mutación operada, para 
+que se proceda a tomar razón de la misma en el Inventario General de Bienes y Derechos 
+del Estado.
+Si la adaptación de la situación patrimonial a la reforma orgánica producida exigiese una 
+distribución de los bienes entre varios departamentos u organismos, esta comunicación 
+deberá cursarse con el acuerdo expreso de todos ellos. A falta de acuerdo, cada 
+departamento u organismo remitirá a la Dirección General del Patrimonio del Estado una 
+propuesta de distribución de los bienes y el Ministro de Hacienda resolverá en último término 
+sobre la afectación.
 CAPÍTULO II
-Indemnización por otros daños
-Artículos 133 a 138.  
-(Derogados)
+Adscripción y desadscripción de bienes y derechos
+
+Artículo 73.  Adscripción.
+1. Los bienes y derechos patrimoniales de la Administración General del Estado podrán 
+ser adscritos a los organismos públicos dependientes de aquélla para su vinculación directa 
+a un servicio de su competencia, o para el cumplimiento de sus fines propios. En ambos 
+casos, la adscripción llevará implícita la afectación del bien o derecho, que pasará a 
+integrarse en el dominio público.
+2. Igualmente, los bienes y derechos propios de un organismo público podrán ser 
+adscritos al cumplimiento de fines propios de otro.
+3. La adscripción no alterará la titularidad sobre el bien.
+
+## Ficha `sub_div_020` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:887b5f9d88c3 · fuente: - · ingesta: - -->
+
+Artículo 65.  Afectación de bienes y derechos patrimoniales al uso general o al servicio 
+público.
+La afectación determina la vinculación de los bienes y derechos a un uso general o a un 
+servicio público, y su consiguiente integración en el dominio público.
+
+Artículo 66.  Forma de la afectación.
+1. Salvo que la afectación derive de una norma con rango legal, ésta deberá hacerse en 
+virtud de acto expreso por el órgano competente, en el que se indicará el bien o derecho a 
+que se refiera, el fin al que se destina, la circunstancia de quedar aquél integrado en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1998 –
+dominio público y el órgano al que corresponda el ejercicio de las competencias demaniales, 
+incluidas las relativas a su administración, defensa y conservación.
+2. Sin perjuicio de lo señalado en el apartado anterior y de lo dispuesto en el artículo 73 
+de esta ley, surtirán los mismos efectos de la afectación expresa los hechos y actos 
+siguientes:
+a) La utilización pública, notoria y continuada por la Administración General del Estado o 
+sus organismos públicos de bienes y derechos de su titularidad para un servicio público o 
+para un uso general.
+b) La adquisición de bienes o derechos por usucapión, cuando los actos posesorios que 
+han determinado la prescripción adquisitiva hubiesen vinculado el bien o derecho al uso 
+general o a un servicio público, sin perjuicio de los derechos adquiridos sobre ellos por 
+terceras personas al amparo de las normas de derecho privado.
+c) La adquisición de bienes y derechos por expropiación forzosa, supuesto en el que, de 
+conformidad con lo dispuesto en el artículo 24.2 de esta ley, los bienes o derechos 
+adquiridos se entenderán afectados al fin determinante de la declaración de utilidad pública o 
+interés social.
+d) La aprobación por el Consejo de Ministros de programas o planes de actuación 
+general, o proyectos de obras o servicios, cuando de ellos resulte la vinculación de bienes o 
+derechos determinados a fines de uso o servicio público.
+e) La adquisición de los bienes muebles necesarios para el desenvolvimiento de los 
+servicios públicos o para la decoración de dependencias oficiales.
+3. El departamento ministerial u organismo público que tuviese conocimiento de los 
+hechos o realizase actuaciones de las previstas en los párrafos a) a d) del apartado anterior, 
+deberá comunicarlo a la Dirección General del Patrimonio del Estado para su adecuada 
+regularización, sin perjuicio del ejercicio de las funciones de administración, protección y 
+defensa que le correspondan.
+4. Los inmuebles en construcción se entenderán afectados al departamento con cargo a 
+cuyos créditos presupuestarios se efectúe la edificación.
+Una vez finalizada la obra se dará cuenta a la Dirección General del Patrimonio del 
+Estado de su recepción y de la inscripción de la obra nueva. Este centro directivo procederá 
+a dictar los actos de regularización necesarios.
+5. Podrá acordarse la afectación a un departamento ministerial u organismo público de 
+bienes y derechos que no vayan a dedicarse de forma inmediata a un servicio público, 
+cuando sea previsible su utilización para estos fines tras el transcurso de un plazo o el 
+cumplimiento de determinadas condiciones que se harán constar en la resolución que 
+acuerde la afectación.
+
+Artículo 67.  Afectaciones concurrentes.
+1. Los bienes y derechos del Patrimonio del Estado podrán ser objeto de afectación a 
+más de un uso o servicio de la Administración General del Estado o de sus organismos 
+públicos, siempre que los diversos fines concurrentes sean compatibles entre sí.
+2. La resolución en que se acuerde la afectación a más de un fin o servicio determinará 
+las facultades que corresponden a los diferentes departamentos u organismos, respecto de 
+la utilización, administración y defensa de los bienes y derechos afectados.
+
+Artículo 68.  Procedimiento para la afectación de bienes y derechos.
+1. La afectación de los bienes y derechos del Patrimonio del Estado a los departamentos 
+ministeriales compete al Ministro de Hacienda. La instrucción del procedimiento compete a la 
+Dirección General del Patrimonio del Estado, que lo incoará de oficio, a iniciativa propia o a 
+propuesta del departamento ministerial interesado en la afectación.
+2. La orden ministerial de afectación, que deberá contener las menciones requeridas por 
+el artículo 66.1 de esta ley, surtirá efectos a partir de la recepción de los bienes por el 
+departamento a que se destinen y mediante suscripción de la correspondiente acta por el 
+representante designado por dicho departamento y el nombrado por la Dirección General del 
+Patrimonio del Estado. Una vez suscrita el acta, el departamento al que se hayan afectado NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1999 –
+los bienes o derechos utilizará los mismos de acuerdo con el fin señalado, y ejercerá 
+respecto de ellos las correspondientes competencias demaniales.
+3. La afectación de los bienes y derechos de los organismos públicos al cumplimiento de 
+los fines, funciones o servicios que tengan encomendados será acordada por el ministro 
+titular del departamento del que dependan, a propuesta de su presidente o director.
+
+Artículo 69.  Desafectación de los bienes y derechos de dominio público.
+1. Los bienes y derechos demaniales perderán esta condición, adquiriendo la de 
+patrimoniales, en los casos en que se produzca su desafectación, por dejar de destinarse al 
+uso general o al servicio público.
+2. Salvo en los supuestos previstos en esta ley, la desafectación deberá realizarse 
+siempre de forma expresa.
+
+## Ficha `sub_div_021` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:6c47f44288c4 · fuente: - · ingesta: - -->
+
+Artículo 57.  Órganos competentes.
+1. Respecto de los bienes y derechos de la Administración General del Estado, las 
+medidas expresadas en el artículo anterior se acordarán por el Delegado de Economía y 
+Hacienda del lugar donde radiquen, y se dará cuenta al Director General del Patrimonio del 
+Estado, o directamente por éste mismo.
+Si los bienes o derechos se encontrasen adscritos a un organismo público, o afectados a 
+un departamento ministerial, la competencia corresponderá al presidente o director de aquél 
+o al ministro titular de éste, si bien deberá darse cuenta de las medidas adoptadas a dicha 
+Dirección General.
+2. En relación con los bienes de los organismos públicos vinculados a la Administración 
+General del Estado o dependientes de ella, la competencia para adoptar dichas medidas 
+corresponderá a sus directores o presidentes.
+Sección 5.ª Del desahucio administrativo
+
+Artículo 58.  Potestad de desahucio.
+Las Administraciones públicas podrán recuperar en vía administrativa la posesión de sus 
+bienes demaniales cuando decaigan o desaparezcan el título, las condiciones o las 
+circunstancias que legitimaban su ocupación por terceros.
+
+Artículo 59.  Ejercicio de la potestad de desahucio.
+1. Para el ejercicio de la potestad de desahucio será necesaria la previa declaración de 
+extinción o caducidad del título que otorgaba el derecho de utilización de los bienes de 
+dominio público.
+2. Esta declaración, así como los pronunciamientos que sean pertinentes en relación con 
+la liquidación de la correspondiente situación posesoria y la determinación de la 
+indemnización que, en su caso, sea procedente, se efectuarán en vía administrativa, previa 
+instrucción del pertinente procedimiento, en el que deberá darse audiencia al interesado.
+3. La resolución que recaiga, que será ejecutiva sin perjuicio de los recursos que 
+procedan, se notificará al detentador, y se le requerirá para que desocupe el bien, a cuyo fin 
+se le concederá un plazo no superior a ocho días para que proceda a ello.
+4. Si el tenedor no atendiera el requerimiento, se procederá en la forma prevista en el 
+capítulo V del título VI de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las 
+Administraciones Públicas y del Procedimiento Administrativo Común. Se podrá solicitar para 
+el lanzamiento el auxilio de las Fuerzas y Cuerpos de Seguridad, o imponer multas 
+coercitivas de hasta un cinco por 100 del valor de los bienes ocupados, reiteradas por 
+períodos de ocho días hasta que se produzca el desalojo.
+5. Los gastos que ocasione el desalojo serán a cargo del detentador, pudiendo hacerse 
+efectivo su importe por la vía de apremio.
+
+Artículo 60.  Órganos competentes.
+La competencia para el desahucio corresponderá al ministro titular del departamento o al 
+presidente o director del organismo público que tenga afectados o adscritos los bienes.
+CAPÍTULO VI
+De la cooperación en la defensa de los patrimonios públicos
+
+Artículo 61.  Colaboración del personal al servicio de la Administración.
+1. El personal al servicio de las Administraciones públicas está obligado a colaborar en la 
+protección, defensa y administración de los bienes y derechos de los patrimonios públicos. A 
+tal fin facilitarán a los órganos competentes en materia patrimonial cuantos informes y 
+documentos soliciten en relación con los mismos, prestarán el auxilio y cooperación que 
+precisen para el adecuado ejercicio de sus competencias, y pondrán en su conocimiento los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 1997 –
+hechos que pudiesen ser lesivos para la integridad física de los bienes o conculcar los 
+derechos que pudiesen ostentar las Administraciones públicas sobre los mismos.
+2. En particular, las Fuerzas y Cuerpos de Seguridad, de acuerdo con lo previsto en la 
+Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad, prestarán a los 
+órganos competentes para el ejercicio de las potestades previstas en el artículo 41 de esta 
+ley la asistencia que precisen para la ejecución forzosa de los actos que dicten.
+
+Artículo 62.  Colaboración ciudadana.
+Los ciudadanos estarán obligados a aportar a las Administraciones públicas, a 
+requerimiento de éstas, cuantos datos, documentos e informes obren en su poder que sean 
+relevantes para la gestión y defensa de sus bienes y derechos, así como a facilitarles la 
+realización de inspecciones y otros actos de investigación referidos a los mismos.
+
+Artículo 63.  Notificación de determinados actos y contratos.
+1. Los notarios que intervengan en cualquier acto o contrato no otorgado por el Ministro 
+de Hacienda, el Director General del Patrimonio del Estado o los Delegados de Economía y 
+Hacienda sobre bienes o derechos cuya titularidad corresponda a la Administración General 
+del Estado o a los organismos públicos vinculados a la misma o dependientes de ella, 
+remitirán a dicho centro directivo una copia simple de la correspondiente escritura, y dejarán 
+manifestación en la escritura matriz de haberse procedido a tal comunicación. El registrador 
+de la propiedad no inscribirá ninguna escritura en la que falte esta manifestación del notario.
+2. Cuando la práctica de los asientos registrales pueda efectuarse en virtud de 
+documento administrativo, los registradores de la propiedad estarán obligados a cursar igual 
+comunicación, con remisión de copia del documento presentado e indicación de la fecha del 
+asiento de presentación, cuando aquél no haya sido otorgado por los órganos expresados en 
+el apartado anterior.
+
+Artículo 64.  Facilitación de información.
+La Dirección General del Catastro, los Registros de la Propiedad y los restantes registros 
+o archivos públicos deberán facilitar, de forma gratuita, a la Dirección General del Patrimonio 
+del Estado, a requerimiento de ésta, la información de que dispongan sobre los bienes o 
+derechos cuya titularidad corresponda a la Administración General del Estado o a los 
+organismos públicos vinculados a la misma o dependientes de ella, así como todos aquellos 
+datos o informaciones que sean necesarios para la adecuada gestión o actualización del 
+Inventario General, o para el ejercicio de las potestades enumeradas en el artículo 41 de 
+esta ley. De igual forma, podrán recabar esta información las Administraciones públicas y los 
+organismos públicos, a través de sus presidentes o directores, respecto de sus bienes.
+TÍTULO III
+De los bienes y derechos públicos
+CAPÍTULO I
+Afectación, desafectación y mutación de destino de los bienes y derechos
+
+## Ficha `sub_div_022` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:5f9d909d0e78 · fuente: - · ingesta: - -->
+
+Artículo 83.  Régimen de publicidad registral.
+1. Si los actos a que se refiere el artículo anterior tuviesen por objeto bienes inmuebles o 
+derechos reales sobre ellos, se tomará razón de los mismos en el Registro de la Propiedad 
+mediante nota marginal o inscripción a favor del nuevo titular, según proceda. Para la 
+práctica de este asiento será título suficiente el acta correspondiente.
+2. Tratándose de bienes del Patrimonio del Estado, el registrador no practicará la 
+inscripción, cuando no sea firmante del acta un representante de la Dirección General del 
+Patrimonio del Estado, si no se acredita que se ha efectuado la preceptiva comunicación del 
+acto a este Centro directivo para su constancia en el Inventario General.
+3. En el caso de supresión de organismos públicos, la inscripción en el Registro de la 
+Propiedad a favor de la Administración General del Estado se practicará con la presentación 
+de la disposición en cuya virtud se hubiese producido la supresión del organismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2003 –
+TÍTULO IV
+Uso y explotación de los bienes y derechos
+CAPÍTULO I
+Utilización de los bienes y derechos de dominio público
+Sección 1.ª Disposición general
+
+Artículo 84.  Necesidad de título habilitante.
+1. Nadie puede, sin título que lo autorice otorgado por la autoridad competente, ocupar 
+bienes de dominio público o utilizarlos en forma que exceda el derecho de uso que, en su 
+caso, corresponde a todos.
+2. Las autoridades responsables de la tutela y defensa del dominio público vigilarán el 
+cumplimiento de lo establecido en el apartado anterior y, en su caso, actuarán contra 
+quienes, careciendo de título, ocupen bienes de dominio público o se beneficien de un 
+aprovechamiento especial sobre ellos, a cuyo fin ejercitarán las facultades y prerrogativas 
+previstas en el artículo 41 de esta ley.
+3. Las concesiones y autorizaciones sobre bienes de dominio público se regirán en 
+primer término por la legislación especial reguladora de aquéllas y, a falta de normas 
+especiales o en caso de insuficiencia de éstas, por las disposiciones de esta ley.
+Sección 2.ª Utilización de los bienes destinados al uso general
+
+Artículo 85.  Tipos de uso de los bienes de dominio público.
+1. Se considera uso común de los bienes de dominio público el que corresponde por 
+igual y de forma indistinta a todos los ciudadanos, de modo que el uso por unos no impide el 
+de los demás interesados.
+2. Es uso que implica un aprovechamiento especial del dominio público el que, sin 
+impedir el uso común, supone la concurrencia de circunstancias tales como la peligrosidad o 
+intensidad del mismo, preferencia en casos de escasez, la obtención de una rentabilidad 
+singular u otras semejantes, que determinan un exceso de utilización sobre el uso que 
+corresponde a todos o un menoscabo de éste.
+3. Es uso privativo el que determina la ocupación de una porción del dominio público, de 
+modo que se limita o excluye la utilización del mismo por otros interesados.
+
+Artículo 86.  Títulos habilitantes.
+1. El uso común de los bienes de dominio público podrá realizarse libremente, sin más 
+limitaciones que las derivadas de su naturaleza, lo establecido en los actos de afectación o 
+adscripción, y en las disposiciones que sean de aplicación.
+2. El aprovechamiento especial de los bienes de dominio público, así como su uso 
+privativo, cuando la ocupación se efectúe únicamente con instalaciones desmontables o 
+bienes muebles, estarán sujetos a autorización o, si la duración del aprovechamiento o uso 
+excede de cuatro años, a concesión.
+3. El uso privativo de los bienes de dominio público que determine su ocupación con 
+obras o instalaciones fijas deberá estar amparado por la correspondiente concesión 
+administrativa.
+Sección 3.ª Utilización de los bienes y derechos destinados a un servicio 
+público
+
+Artículo 87.  Bienes destinados a la prestación de servicios públicos reglados.
+La utilización de los bienes y derechos destinados a la prestación de un servicio público 
+se supeditará a lo dispuesto en las normas reguladoras del mismo y, subsidiariamente, se 
+regirá por esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2004 –
+
+Artículo 88.  Bienes destinados a otros servicios públicos.
+Los bienes destinados a otros servicios públicos se utilizarán de conformidad con lo 
+previsto en el acto de afectación o adscripción y, en su defecto, por lo establecido en esta ley 
+y sus disposiciones de desarrollo.
+
+Artículo 89.  Ocupación de espacios en edificios administrativos.
+La ocupación por terceros de espacios en los edificios administrativos del patrimonio del 
+Estado podrá admitirse, con carácter excepcional, cuando se efectúe para dar soporte a 
+servicios dirigidos al personal destinado en ellos o al público visitante, como cafeterías, 
+oficinas bancarias, cajeros automáticos, oficinas postales u otros análogos, o para la 
+explotación marginal de espacios no necesarios para los servicios administrativos.
+Esta ocupación no podrá entorpecer o menoscabar la utilización del inmueble por los 
+órganos o unidades alojados en él, y habrá de estar amparada por la correspondiente 
+autorización, si se efectúa con bienes muebles o instalaciones desmontables, o concesión, si 
+se produce por medio de instalaciones fijas, o por un contrato que permita la ocupación 
+formalizado de acuerdo con lo previsto en el Real Decreto Legislativo 2/2000, de 16 de junio, 
+por el que se aprueba el texto refundido de la Ley de Contratos de las Administraciones 
+Públicas.
+
+## Ficha `sub_div_023` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:b48ead7c2f25 · fuente: - · ingesta: - -->
+
+Artículo 74.  Procedimiento para la adscripción.
+1. La adscripción se acordará por el Ministro de Hacienda. La instrucción del 
+correspondiente procedimiento compete a la Dirección General del Patrimonio del Estado, 
+que lo incoará de oficio o a propuesta del organismo u organismos públicos interesados, 
+cursada a través del departamento del que dependan.
+2. La adscripción requerirá, para su efectividad, de la firma de la correspondiente acta, 
+otorgada por representantes de la Dirección General del Patrimonio del Estado y del 
+organismo u organismos respectivos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2001 –
+
+Artículo 75.  Carácter finalista de la adscripción.
+1. Los bienes y derechos deberán destinarse al cumplimiento de los fines que motivaron 
+su adscripción, y en la forma y con las condiciones que, en su caso, se hubiesen establecido 
+en el correspondiente acuerdo. La alteración posterior de estas condiciones deberá 
+autorizarse expresamente por el Ministro de Hacienda.
+2. La Dirección General del Patrimonio del Estado verificará la aplicación de los bienes y 
+derechos al fin para el que fueron adscritos, y podrá adoptar a estos efectos cuantas 
+medidas sean necesarias.
+
+Artículo 76.  Competencias de los organismos públicos en relación con los bienes adscritos.
+Respecto a los bienes y derechos que tengan adscritos, corresponde a los organismos 
+públicos el ejercicio de las competencias demaniales, así como la vigilancia, protección 
+jurídica, defensa, administración, conservación, mantenimiento y demás actuaciones que 
+requiera el correcto uso y utilización de los mismos.
+
+Artículo 77.  Desadscripción por incumplimiento del fin.
+1. Si los bienes o derechos adscritos no fuesen destinados al fin previsto dentro del plazo 
+que, en su caso, se hubiese fijado, o dejaran de serlo posteriormente, o se incumpliesen 
+cualesquiera otras condiciones establecidas para su utilización, el Director General del 
+Patrimonio del Estado podrá cursar un requerimiento al organismo al que se adscribieron los 
+bienes o derechos para que se ajuste en su uso a lo señalado en el acuerdo de adscripción, 
+o proponer al Ministro de Hacienda la desadscripción de los mismos.
+2. Igual opción se dará en el caso de que el organismo que tenga adscritos los bienes no 
+ejercite las competencias que le corresponden de acuerdo con el artículo anterior.
+3. En el caso en que se proceda a la desadscripción de los bienes por incumplimiento del 
+fin, el titular del bien o derecho podrá exigir el valor de los detrimentos o deterioros 
+experimentados por ellos, actualizados al momento en que se produzca la desadscripción, o 
+el coste de su rehabilitación, previa tasación.
+
+Artículo 78.  Desadscripción por innecesariedad de los bienes.
+1. Cuando los bienes o derechos adscritos dejen de ser necesarios para el cumplimiento 
+de los fines que motivaron la adscripción, se procederá a su desadscripción previa 
+regularización, en su caso, de su situación física y jurídica por el organismo correspondiente.
+2. A estos efectos, la Dirección General del Patrimonio del Estado incoará y tramitará el 
+correspondiente procedimiento, por propia iniciativa o en virtud de la comunicación que, 
+comprobada la innecesariedad de tales bienes o derechos, está obligado a cursar el 
+organismo que los tuviera adscritos, y elevará al Ministro de Hacienda la propuesta que sea 
+procedente.
+
+Artículo 79.  Recepción de los bienes.
+La desadscripción, que llevará implícita la desafectación, requerirá, para su efectividad, 
+de la recepción formal del bien o derecho que se documentará en la correspondiente acta de 
+entrega, suscrita por representantes de la Dirección General del Patrimonio del Estado y del 
+organismo u organismos, o en acta de toma de posesión levantada por la Dirección General 
+del Patrimonio del Estado.
+CAPÍTULO III
+Incorporación al patrimonio de la Administración General del Estado de bienes 
+de los organismos públicos
+
+Artículo 80.  Supuestos de incorporación.
+1. Los bienes inmuebles y derechos reales de los organismos públicos vinculados a la 
+Administración General del Estado que no les sean necesarios para el cumplimiento de sus 
+fines se incorporarán, previa desafectación, en su caso, al patrimonio de ésta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2002 –
+2. Se exceptúan de lo dispuesto en el apartado anterior y, en consecuencia, podrán ser 
+enajenados por los organismos públicos los bienes adquiridos por ellos con el propósito de 
+devolverlos al tráfico jurídico patrimonial de acuerdo con sus fines peculiares.
+3. En el caso de entidades públicas empresariales que, en virtud de sus normas de 
+creación o sus estatutos, tengan reconocidas facultades para la enajenación de sus bienes, 
+cuando los inmuebles o derechos reales dejen de serles necesarios deberán comunicar esta 
+circunstancia al Director General del Patrimonio del Estado.
+
+Artículo 81.  Procedimiento para la incorporación de bienes.
+1. Serán de aplicación a la incorporación las normas sobre competencia y procedimiento 
+establecidas en el artículo 78 de esta ley. La recepción formal de los bienes se documentará 
+por el Ministerio de Hacienda en la forma prevista en el artículo 79 de esta ley.
+2. En el caso de supresión de organismos públicos, la incorporación de sus bienes al 
+patrimonio de la Administración General del Estado se efectuará mediante la toma de 
+posesión de los mismos por el Ministerio de Hacienda, que se documentará en la 
+correspondiente acta. A estos efectos, el departamento del que dependiera el organismo 
+comunicará su supresión a la Dirección General del Patrimonio del Estado, y acompañará a 
+dicha comunicación una relación de los bienes propios de aquél.
+3. Respecto de los bienes y derechos de los organismos autónomos que, en virtud de 
+sus normas de creación o sus estatutos, tengan atribuidas facultades para su enajenación, el 
+Ministro de Hacienda podrá acordar la no incorporación del inmueble o derecho al patrimonio 
+de la Administración General del Estado, supuesto en el que el organismo titular quedará 
+facultado para proceder a su enajenación conforme a lo previsto en la sección 2.ª del 
+capítulo V del título V de esta ley.
+CAPÍTULO IV
+Publicidad del tráfico jurídico de los bienes y derechos
+
+Artículo 82.  Constancia en el inventario.
+Los actos de afectación, mutación demanial, desafectación, adscripción, desadscripción 
+e incorporación se harán constar en el correspondiente inventario patrimonial.
+
+## Ficha `sub_div_024` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:bb4bbe53023f · fuente: - · ingesta: - -->
+
+Artículo 92.  Autorizaciones.
+1. Las autorizaciones se otorgarán directamente a los peticionarios que reúnan las 
+condiciones requeridas, salvo si, por cualquier circunstancia, se encontrase limitado su 
+número, en cuyo caso lo serán en régimen de concurrencia y si ello no fuere procedente, por 
+no tener que valorarse condiciones especiales en los solicitantes, mediante sorteo, si otra 
+cosa no se hubiese establecido en las condiciones por las que se rigen.
+2. No serán transmisibles las autorizaciones para cuyo otorgamiento deban tenerse en 
+cuenta circunstancias personales del autorizado o cuyo número se encuentre limitado, salvo 
+que las condiciones por las que se rigen admitan su transmisión.
+3. Las autorizaciones habrán de otorgarse por tiempo determinado. Su plazo máximo de 
+duración, incluidas las prórrogas, será de cuatro años.
+4. Las autorizaciones podrán ser revocadas unilateralmente por la Administración 
+concedente en cualquier momento por razones de interés público, sin generar derecho a 
+indemnización, cuando resulten incompatibles con las condiciones generales aprobadas con 
+posterioridad, produzcan daños en el dominio público, impidan su utilización para actividades 
+de mayor interés público o menoscaben el uso general.
+5. Las autorizaciones podrán ser gratuitas, otorgarse con contraprestación o con 
+condiciones, o estar sujetas a la tasa por utilización privativa o aprovechamiento especial de 
+bienes del dominio público estatal regulada en el capítulo VIII del título I de la Ley 25/1998, 
+de 13 de julio, de Modificación del Régimen Legal de las Tasas Estatales y Locales y de 
+Reordenación de las Prestaciones Patrimoniales de Carácter Público, o a las tasas previstas 
+en sus normas especiales.
+No estarán sujetas a la tasa cuando la utilización privativa o aprovechamiento especial 
+de bienes de dominio público no lleve aparejada una utilidad económica para la persona 
+autorizada o, aun existiendo dicha utilidad, la utilización o aprovechamiento suponga 
+condiciones o contraprestaciones para el beneficiario que anulen o hagan irrelevante 
+aquélla.
+En los casos previstos en el párrafo anterior, se hará constar tal circunstancia en los 
+pliegos de condiciones o clausulado de la autorización.
+6. Al solicitante de autorizaciones de uso privativo o aprovechamiento especial del 
+dominio público, cualquiera que sea el régimen económico que les resulte de aplicación, 
+podrá exigírsele garantía, en la forma que se estime más adecuada, del uso del bien y de su 
+reposición o reparación, o indemnización de daños, en caso de alteración. El cobro de los 
+gastos generados, cuando excediese de la garantía prestada, podrá hacerse efectivo por la 
+vía de apremio.
+7. Sin perjuicio de los demás extremos que puedan incluir las condiciones generales o 
+particulares, el acuerdo de autorización de uso de bienes y derechos demaniales incluirá, al 
+menos:
+a) El régimen de uso del bien o derecho.
+b) El régimen económico a que queda sujeta la autorización.
+c) La garantía a prestar, en su caso.
+d) La asunción de los gastos de conservación y mantenimiento, impuestos, tasas y 
+demás tributos, así como el compromiso de utilizar el bien según su naturaleza y de 
+entregarlo en el estado en que se recibe.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2006 –
+e) El compromiso de previa obtención a su costa de cuantas licencias y permisos 
+requiera el uso del bien o la actividad a realizar sobre el mismo.
+f) La asunción de la responsabilidad derivada de la ocupación, con mención, en su caso, 
+de la obligatoriedad de formalizar la oportuna póliza de seguro, aval bancario, u otra garantía 
+suficiente.
+g) La aceptación de la revocación unilateral, sin derecho a indemnizaciones, por razones 
+de interés público en los supuestos previstos en el apartado 4 de este artículo.
+h) La reserva por parte del ministerio u organismo cedente de la facultad de inspeccionar 
+el bien objeto de autorización, para garantizar que el mismo es usado de acuerdo con los 
+términos de la autorización.
+i) El plazo y régimen de prórroga y subrogación que, en todo caso, requerirá la previa 
+autorización.
+j) Las causas de extinción.
+8. Lo dispuesto en este precepto será de aplicación a las autorizaciones especiales de 
+uso previstas en el artículo 90 de esta ley, en lo que no sea incompatible con su objeto y 
+finalidad.
+
+## Ficha `sub_div_025` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:c5453befe781 · fuente: - · ingesta: - -->
+
+Artículo 98.  Transmisión de derechos reales.
+1. Los derechos sobre las obras, construcciones e instalaciones de carácter inmobiliario 
+a que se refiere el artículo precedente sólo pueden ser cedidos o transmitidos mediante 
+negocios jurídicos entre vivos o por causa de muerte o mediante la fusión, absorción o 
+escisión de sociedades, por el plazo de duración de la concesión, a personas que cuenten 
+con la previa conformidad de la autoridad competente para otorgar la concesión.
+2. Los derechos sobre las obras, construcciones e instalaciones sólo podrán ser 
+hipotecados como garantía de los préstamos contraídos por el titular de la concesión para 
+financiar la realización, modificación o ampliación de las obras, construcciones e 
+instalaciones de carácter fijo situadas sobre la dependencia demanial ocupada.
+En todo caso, para constituir la hipoteca será necesaria la previa autorización de la 
+autoridad competente para el otorgamiento de la concesión. Si en la escritura de constitución NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2008 –
+de la hipoteca no constase esta autorización, el registrador de la propiedad denegará la 
+inscripción.
+Las hipotecas constituidas sobre dichos bienes y derechos se extinguen con la extinción 
+del plazo de la concesión.
+
+Artículo 99.  Titulización de derechos de cobro.
+1. Los derechos de cobro de los créditos con garantía hipotecaria a que se refiere el 
+segundo apartado del artículo precedente podrán ser cedidos total o parcialmente mediante 
+la emisión de participaciones hipotecarias a fondos de titulización hipotecaria, que se regirán 
+por lo dispuesto en la Ley 19/1992, de 7 de julio, de Instituciones de Inversión colectiva y las 
+disposiciones que la desarrollen.
+2. Podrán incorporarse a fondos de titulización de activos, previa autorización del 
+Consejo de Ministros, a propuesta conjunta del de Economía y del competente por razón de 
+la materia, previo informe de la Comisión Nacional del Mercado de Valores, valores que 
+representen participaciones en derechos de cobro del concesionario derivados de la 
+explotación económica de la concesión de acuerdo con las condiciones establecidas en el 
+título concesional y conforme a lo previsto en la legislación aplicable a dichos fondos de 
+titulización de activos.
+
+Artículo 100.  Extinción de las autorizaciones y concesiones demaniales.
+Las concesiones y autorizaciones demaniales se extinguirán por las siguientes causas:
+a) Muerte o incapacidad sobrevenida del usuario o concesionario individual o extinción 
+de la personalidad jurídica.
+b) Falta de autorización previa en los supuestos de transmisión o modificación, por 
+fusión, absorción o escisión, de la personalidad jurídica del usuario o concesionario.
+c) Caducidad por vencimiento del plazo.
+d) Rescate de la concesión, previa indemnización, o revocación unilateral de la 
+autorización.
+e) Mutuo acuerdo.
+f) Falta de pago del canon o cualquier otro incumplimiento grave de las obligaciones del 
+titular de la concesión, declarados por el órgano que otorgó la concesión o autorización.
+g) Desaparición del bien o agotamiento del aprovechamiento.
+h) Desafectación del bien, en cuyo caso se procederá a su liquidación conforme a lo 
+previsto en el artículo 102 de esta ley.
+i) Cualquier otra causa prevista en las condiciones generales o particulares por las que 
+se rijan.
+
+Artículo 101.  Destino de las obras a la extinción del título.
+1. Cuando se extinga la concesión, las obras, construcciones e instalaciones fijas 
+existentes sobre el bien demanial deberán ser demolidas por el titular de la concesión o, por 
+ejecución subsidiaria, por la Administración a costa del concesionario, a menos que su 
+mantenimiento hubiera sido previsto expresamente en el título concesional o que la 
+autoridad competente para otorgar la concesión así lo decida.
+2. En tal caso, las obras, construcciones e instalaciones serán adquiridas gratuitamente y 
+libres de cargas y gravámenes por la Administración General del Estado o el organismo 
+público que hubiera otorgado la concesión.
+3. En caso de rescate anticipado de la concesión conforme a lo previsto en el párrafo d) 
+del artículo anterior, el titular será indemnizado del perjuicio material surgido de la extinción 
+anticipada. Los derechos de los acreedores hipotecarios cuya garantía aparezca inscrita en 
+el Registro de la Propiedad en la fecha en que se produzca el rescate serán tenidos en 
+cuenta para determinar la cuantía y receptores de la indemnización.
+4. Los acreedores hipotecarios serán notificados de la apertura de los expedientes que 
+se sigan para extinguir la concesión por incumplimiento de sus cláusulas y condiciones 
+conforme a lo previsto en el párrafo f) del artículo anterior, para que puedan comparecer en 
+defensa de sus derechos y, en su caso, propongan un tercero que pueda sustituir al 
+concesionario que viniere incumpliendo las cláusulas de la concesión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2009 –
+
+## Ficha `sub_div_026` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:4c0da1dec933 · fuente: - · ingesta: - -->
+
+Artículo 90.  Autorizaciones especiales de uso sobre bienes afectados o adscritos.
+1. El ministro titular del departamento o el presidente o director del organismo que 
+tuviese afectados o adscritos bienes del Patrimonio del Estado, podrá autorizar su uso por 
+personas físicas o jurídicas, públicas o privadas para el cumplimiento esporádico o temporal 
+de fines o funciones públicas, previo informe favorable de la Dirección General del 
+Patrimonio del Estado, por cuatro años, prorrogables por igual plazo.
+2. Dichas autorizaciones se otorgarán por el Consejo de Ministros, a propuesta del 
+Ministro de Hacienda, cuando se trate de fundaciones estatales y organismos 
+internacionales, sin sujeción a las limitaciones de plazo y destino expresados en el apartado 
+anterior.
+3. Igualmente, no se sujetarán a los requisitos previstos en el apartado 1 de este artículo, 
+las autorizaciones de uso por plazo inferior a 30 días, o para la organización de 
+conferencias, seminarios, presentaciones u otros eventos. El órgano competente deberá fijar 
+en el acto de autorización, tanto las condiciones de utilización del inmueble, estableciendo lo 
+necesario para que la misma no interfiera su uso por los órganos administrativos que lo 
+tuvieran afectado o adscrito, como la contraprestación a satisfacer por el solicitante, de 
+acuerdo con lo señalado en el apartado 5 del artículo 92 de esta ley.
+Sección 4.ª Autorizaciones y concesiones demaniales
+
+Artículo 91.  Condiciones de las autorizaciones y concesiones.
+1. El Ministro de Hacienda, a propuesta de la Dirección General del Patrimonio del 
+Estado, podrá aprobar condiciones generales para el otorgamiento de categorías 
+determinadas de concesiones y autorizaciones sobre bienes y derechos del Patrimonio del 
+Estado, que deberán ser publicadas en el "Boletín Oficial del Estado".
+2. En defecto de condiciones generales, las concesiones y autorizaciones se ajustarán a 
+las que se establezcan por el Ministro titular del departamento al que se encuentren 
+afectados los bienes o del que dependan los organismos públicos que sean sus titulares o 
+que los tengan adscritos. Estas condiciones podrán tener un alcance general, para 
+categorías determinadas de autorizaciones y concesiones de competencia del 
+departamento, o establecerse para supuestos concretos, y su aprobación requerirá, en todo 
+caso, informe previo favorable del Ministro de Hacienda, que será igualmente preceptivo y 
+vinculante cuando se pretenda establecer excepciones a las condiciones aprobadas con 
+carácter general por éste.
+3. Las condiciones para el otorgamiento de autorizaciones y concesiones podrán 
+contemplar la imposición al titular de obligaciones accesorias, tales como la adquisición de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2005 –
+valores, la adopción y mantenimiento de determinados requisitos societarios, u otras de 
+análoga naturaleza, cuando así se considere necesario por razones de interés público.
+4. Las autorizaciones y concesiones que habiliten para una ocupación de bienes de 
+dominio público que sea necesaria para la ejecución de un contrato administrativo deberán 
+ser otorgadas por la Administración que sea su titular, y se considerarán accesorias de 
+aquél. Estas autorizaciones y concesiones estarán vinculadas a dicho contrato a efectos de 
+otorgamiento, duración y vigencia y transmisibilidad, sin perjuicio de la aprobación e informes 
+a que se refieren los apartados anteriores de este artículo.
+No será necesario obtener estas autorizaciones o concesiones cuando el contrato 
+administrativo habilite para la ocupación de los bienes de dominio público.
+
+## Ficha `sub_div_027` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:79847a9cfa8f · fuente: - · ingesta: - -->
+
+Artículo 93.  Concesiones demaniales.
+1. El otorgamiento de concesiones sobre bienes de dominio público se efectuará en 
+régimen de concurrencia. No obstante, podrá acordarse el otorgamiento directo en los 
+supuestos previstos en el artículo 137.4 de esta ley, cuando se den circunstancias 
+excepcionales, debidamente justificadas, o en otros supuestos establecidos en las leyes.
+2. Cualquiera que haya sido el procedimiento seguido para la adjudicación, una vez 
+otorgada la concesión deberá procederse a su formalización en documento administrativo. 
+Este documento será título suficiente para inscribir la concesión en el Registro de la 
+Propiedad.
+3. Las concesiones se otorgarán por tiempo determinado. Su plazo máximo de duración, 
+incluidas las prórrogas, no podrá exceder de 75 años, salvo que se establezca otro menor en 
+las normas especiales que sean de aplicación.
+4. Las concesiones de uso privativo o aprovechamiento especial del dominio público 
+podrán ser gratuitas, otorgarse con contraprestación o condición o estar sujetas a la tasa por 
+utilización privativa o aprovechamiento especial de bienes del dominio público estatal 
+regulada en el capítulo VIII del título I de la Ley 25/1998, de 13 de julio, de Modificación del 
+Régimen Legal de las Tasas Estatales y Locales y de Reordenación de las Prestaciones 
+Patrimoniales de Carácter Público, o a las tasas previstas en sus normas especiales.
+No estarán sujetas a la tasa cuando la utilización privativa o aprovechamiento especial 
+de bienes de dominio público no lleve aparejada una utilidad económica para el 
+concesionario, o, aun existiendo dicha utilidad, la utilización o aprovechamiento entrañe 
+condiciones o contraprestaciones para el beneficiario que anulen o hagan irrelevante 
+aquélla.
+En los casos previstos en el párrafo anterior, se hará constar tal circunstancia en los 
+pliegos de condiciones o clausulado de la concesión.
+5. Sin perjuicio de los demás extremos que puedan incluir las condiciones generales o 
+particulares que se aprueben, el acuerdo de otorgamiento de la concesión, incluirá al menos 
+las menciones establecidas para las autorizaciones en el apartado 7 del artículo 92 de esta 
+ley, salvo la relativa a la revocación unilateral sin derecho a indemnización.
+
+Artículo 94.  Prohibiciones para ser titular de concesiones demaniales.
+En ningún caso podrán ser titulares de concesiones sobre bienes y derechos demaniales 
+las personas en quienes concurra alguna de las prohibiciones de contratar reguladas en el 
+Real Decreto Legislativo 2/2000, de 16 de junio, por el que se aprueba el texto refundido de 
+la Ley de Contratos de las Administraciones Públicas.
+Cuando, posteriormente al otorgamiento de la concesión, el titular incurra en alguna de 
+las prohibiciones de contratación se producirá la extinción de la concesión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2007 –
+
+Artículo 95.  Competencia para el otorgamiento de autorizaciones y concesiones.
+Las concesiones y autorizaciones sobre los bienes y derechos demaniales del 
+Patrimonio del Estado se otor garán por los ministros titulares de los departamentos a que se 
+encuentren afectados, o corresponda su gestión o administración, o por los presidentes o 
+directores de los organismos públicos que los tengan adscritos o a cuyo patrimonio 
+pertenezcan.
+
+Artículo 96.  Otorgamiento de autorizaciones y concesiones en régimen de concurrencia.
+1. El procedimiento para el otorgamiento de las autorizaciones y concesiones en régimen 
+de concurrencia podrá iniciarse de oficio o a solicitud de persona interesada.
+2. Para la iniciación de oficio de cualquier procedimiento de otorgamiento de una 
+autorización o concesión, el órgano competente deberá justificar la necesidad o 
+conveniencia de la misma para el cumplimiento de los fines públicos que le competen, que el 
+bien ha de continuar siendo de dominio público, y la procedencia de la adjudicación directa, 
+en su caso.
+3. La iniciación de oficio se realizará mediante convocatoria aprobada por el órgano 
+competente, que se publicará en el "Boletín Oficial del Estado", o en el de la comunidad 
+autónoma, o provincia, según cual sea la Administración actuante, sin perjuicio de la 
+posibilidad de usar otros medios adicionales de difusión. Los interesados dispondrán de un 
+plazo de treinta días para presentar las correspondientes peticiones.
+4. En los procedimientos iniciados de oficio a petición de particulares, la Administración 
+podrá, por medio de anuncio público, invitar a otros posibles interesados a presentar 
+solicitudes. Si no media este acto de invitación, se dará publicidad a las solicitudes que se 
+presenten, a través de su publicación en el "Boletín Oficial del Estado", de la comunidad 
+autónoma o de la provincia, dependiendo del ámbito competencial de la Administración 
+actuante, y sin perjuicio de la posible utilización de otros medios adicionales de difusión, y se 
+abrirá un plazo de 30 días durante el cual podrán presentarse solicitudes alternativas por 
+otros interesados.
+5. Para decidir sobre el otorgamiento de la concesión o autorización, se atenderá al 
+mayor interés y utilidad pública de la utilización o aprovechamiento solicitado, que se 
+valorarán en función de los criterios especificados en los pliegos de condiciones.
+6. El plazo máximo para resolver el procedimiento será de seis meses. Podrá 
+considerarse desestimada la solicitud en caso de no notificarse resolución dentro de ese 
+plazo.
+
+Artículo 97.  Derechos reales sobre obras en dominio público.
+1. El titular de una concesión dispone de un derecho real sobre las obras, construcciones 
+e instalaciones fijas que haya construido para el ejercicio de la actividad autorizada por el 
+título de la concesión.
+2. Este título otorga a su titular, durante el plazo de validez de la concesión y dentro de 
+los límites establecidos en la presente sección de esta ley, los derechos y obligaciones del 
+propietario.
+
+## Ficha `sub_div_028` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:582711734dde · fuente: - · ingesta: - -->
+
+Artículo 106.  Contratos para la explotación de bienes patrimoniales.
+1. La explotación de los bienes o derechos patrimoniales podrá efectuarse a través de 
+cualquier negocio jurídico, típico o atípico.
+2. Serán de aplicación a estos negocios las normas contenidas en el capítulo I del título 
+V de esta ley.
+3. Los contratos para la explotación de los bienes o derechos patrimoniales no podrán 
+tener una duración superior a 20 años, incluidas las prórrogas, salvo causas excepcionales 
+debidamente justificadas.
+4. Podrán concertarse contratos de arrendamiento con opción de compra sobre 
+inmuebles del Patrimonio del Estado con sujeción a las mismas normas de competencia y 
+procedimiento aplicables a las enajenaciones.
+
+Artículo 107.  Procedimiento de adjudicación.
+1. Los contratos para la explotación de los bienes y derechos patrimoniales se 
+adjudicarán por concurso salvo que, por las peculiaridades del bien, la limitación de la 
+demanda, la urgencia resultante de acontecimientos imprevisibles o la singularidad de la 
+operación, proceda la adjudicación directa. Las circunstancias determinantes de la 
+adjudicación directa deberán justificarse suficientemente en el expediente.
+2. Las bases del correspondiente concurso o las condiciones de la explotación de los 
+bienes patrimoniales se someterán a previo informe de la Abogacía del Estado o del órgano 
+al que corresponda el asesoramiento jurídico de las entidades públicas vinculadas a la 
+Administración General del Estado.
+3. Los contratos y demás negocios jurídicos para la explotación de bienes se 
+formalizarán en la forma prevenida en el artículo 113 de esta ley y se regirán por las normas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2011 –
+de Derecho privado correspondientes a su naturaleza, con las especialidades previstas en 
+esta ley.
+4. A petición del adjudicatario podrá prorrogarse el contrato para la explotación de bienes 
+patrimoniales, por un plazo que no podrá exceder de la mitad del inicial, si el resultado de la 
+explotación hiciera aconsejable esta medida.
+5. La subrogación de un tercero en los derechos y obligaciones del adjudicatario 
+requerirá la autorización expresa del órgano competente para adjudicar el contrato.
+
+Artículo 108.  Frutos y rentas patrimoniales.
+1. Las rentas, frutos o percepciones de cualquier clase o naturaleza producidos por los 
+bienes patrimoniales de la Administración General del Estado se ingresarán en el Tesoro 
+Público con aplicación a los pertinentes conceptos del presupuesto de ingresos, haciéndose 
+efectivos con sujeción a las normas y procedimientos del derecho privado.
+2. Si la explotación conllevase la entrega de otros bienes, derechos o servicios, éstos se 
+integrarán en el patrimonio de la Administración General del Estado o del organismo público 
+con el carácter de patrimoniales.
+
+Artículo 109.  Administración y explotación de propiedades incorporales.
+1. Corresponde al Ministerio de Hacienda, a propuesta, en su caso, del Ministerio que las 
+haya generado, la administración y explotación de las propiedades incorporales de la 
+Administración General del Estado, salvo que por acuerdo del Consejo de Ministros se 
+encomienden a otro departamento ministerial u organismo público.
+2. Los presidentes o directores de los organismos públicos serán los órganos 
+competentes para disponer la administración y explotación de las propiedades incorporales 
+de que aquéllos sean titulares.
+3. La utilización de propiedades incorporales que, por aplicación de la legislación 
+especial, hayan entrado en el dominio público, no devengará derecho alguno en favor de las 
+Administraciones públicas.
 TÍTULO V
-Garantías jurisdiccionales
+Gestión patrimonial
+CAPÍTULO I
+Disposiciones generales
 
-Artículo 139.  
-Si la Administración pública intentare la expropiación con infracción de lo dispuesto en 
-las Leyes, el expropiado podrá utilizar, ante la Jurisdicción correspondiente, las acciones 
-previstas en el título V de la Ley de Expropiación Forzosa.
+Artículo 110.  Régimen jurídico de los negocios patrimoniales.
+1. Los contratos, convenios y demás negocios jurídicos sobre bienes y derechos 
+patrimoniales se regirán, en cuanto a su preparación y adjudicación, por esta ley y sus 
+disposiciones de desarrollo y, en lo no previsto en estas normas, por la legislación de 
+contratos de las Administraciones públicas. Sus efectos y extinción se regirán por esta ley y 
+las normas de derecho privado.
+2. En las entidades públicas empresariales y en los organismos públicos Puertos del 
+Estado y Autoridades Portuarias, la preparación y adjudicación de estos negocios, así como 
+la competencia para adoptar los correspondientes actos, se regirán, en primer término, por lo 
+establecido en sus normas de creación o en sus estatutos, con aplicación, en todo caso, de 
+las previsiones recogidas en el artículo 147 de esta ley.
+3. El orden jurisdiccional civil será el competente para resolver las controversias que 
+surjan sobre estos contratos entre las partes. No obstante, se considerarán actos jurídicos 
+separables los que se dicten en relación con su preparación y adjudicación y, en 
+consecuencia, podrán ser impugnados ante el orden jurisdiccional contencioso-
+administrativo de acuerdo con su normativa reguladora.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2012 –
 
-Artículo 140.  
-1. El recurso contencioso-administrativo a que se refiere el artículo 126 de la Ley podrá 
-ser interpuesto por el beneficiario o por cualquiera que hubiera sido parte en el expediente y 
-se regirá por las disposiciones generales sobre la jurisdicción y procedimiento contencioso-
+Artículo 111.  Libertad de pactos.
+1. Los contratos, convenios y demás negocios jurídicos sobre los bienes y derechos 
+patrimoniales están sujetos al principio de libertad de pactos. La Administración pública 
+podrá, para la consecución del interés público, concertar las cláusulas y condiciones que 
+tenga por conveniente, siempre que no sean contrarias al ordenamiento jurídico, o a los 
+principios de buena administración.
+2. En particular, los negocios jurídicos dirigidos a la adquisición, explotación, 
+enajenación, cesión o permuta de bienes o derechos patrimoniales podrán contener la 
+realización por las partes de prestaciones accesorias relativas a los bienes o derechos objeto 
+de los mismos, o a otros integrados en el patrimonio de la Administración contratante, 
+siempre que el cumplimiento de tales obligaciones se encuentre suficientemente 
+garantizado. Estos negocios complejos se tramitarán en expediente único, y se regirán por 
+las normas correspondientes al negocio jurídico patrimonial que constituya su objeto 
+principal.
+
+## Ficha `sub_div_029` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:f178646ae3a6 · fuente: - · ingesta: - -->
+
+Artículo 112.  Expediente patrimonial.
+1. Podrán establecerse pliegos generales de pactos y condiciones para determinadas 
+categorías de contratos que deberán ser informados, con carácter previo a su aprobación, 
+por la Abogacía del Estado o por el órgano al que corresponda el asesoramiento jurídico de 
+las entidades públicas vinculadas a la Administración General del Estado.
+2. En todo caso, los actos aprobatorios de los negocios patrimoniales incorporarán los 
+pactos y condiciones reguladores de los derechos y obligaciones de las partes, que deberán 
+ser informados previamente por la Abogacía del Estado o por el órgano al que corresponda 
+el asesoramiento jurídico de las entidades públicas vinculadas a la Administración General 
+del Estado.
+3. La Intervención General de la Administración del Estado emitirá informe previo en los 
+procedimientos de enajenación directa y permuta de bienes o derechos cuyo valor supere 
+1.000.000 de euros, en los de explotación cuya renta anual exceda dicha cuantía, y en los de 
+cesión gratuita que hayan de ser autorizados por el Consejo de Ministros. Este informe 
+examinará especialmente las implicaciones presupuestarias y económico-financieras de la 
+operación.
+4. Cuando el contrato origine gastos para la Administración General del Estado o sus 
+organismos autónomos, deberá constar en el expediente el certificado de existencia de 
+crédito o documento que legalmente le sustituya y, en su caso, ser objeto de fiscalización 
+previa de acuerdo con el Real Decreto Legislativo 1091/1988, de 23 de septiembre, por el 
+que se aprueba el texto refundido de la Ley General Presupuestaria, y sus disposiciones de 
+desarrollo.
+5. Los informes previstos en los apartados anteriores deberán emitirse en el plazo de 10 
+días.
+6. Los expedientes de enajenación, permuta o cesión gratuita de bienes del Patrimonio 
+del Estado podrán tramitarse aún cuando los bienes se mantengan afectados a un uso o a 
+un servicio público durante la instrucción del mismo, siempre que se proceda a su 
+desafectación antes de dictar la resolución o acto aprobatorio de la correspondiente 
+operación patrimonial.
+
+Artículo 113.  Formalización.
+1. Con las salvedades establecidas en el apartado siguiente, los negocios jurídicos de 
+adquisición o enajenación de bienes inmuebles y derechos reales se formalizarán en 
+escritura pública. Los arrendamientos y demás negocios jurídicos de explotación de 
+inmuebles, cuando sean susceptibles de inscripción en el Registro de la Propiedad, deberán 
+formalizarse en escritura pública, para poder ser inscritos. Los gastos generados por ello 
+serán a costa de la parte que haya solicitado la citada formalización.
+2. Las cesiones gratuitas de bienes inmuebles o derechos reales sobre los mismos, 
+cuando el cesionario sea otra Administración pública, organismo o entidad vinculada o 
+dependiente, así como las enajenaciones de inmuebles rústicos cuyo precio de venta sea NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2013 –
+inferior a 150.000 euros se formalizarán en documento administrativo, que será título 
+suficiente para su inscripción en el Registro de la Propiedad.
+3. Compete a la Dirección General del Patrimonio del Estado realizar los trámites 
+conducentes a la formalización notarial de los contratos y demás negocios jurídicos sobre 
+bienes y derechos de la Administración General del Estado a que se refiere este título.
+En el otorgamiento de las escrituras ostentará la representación de la Administración 
+General del Estado el Director General del Patrimonio del Estado o funcionario en quien 
+delegue.
+4. Los actos de formalización que, en su caso, se requieran en las adquisiciones 
+derivadas del ejercicio de la potestad de expropiación y del derecho de reversión, serán 
+efectuados por el ministerio u organismo que los inste.
+5. El arancel notarial que deba satisfacer la Administración pública por la formalización 
+de los negocios patrimoniales se reducirá en el porcentaje previsto en la normativa 
+arancelaria notarial.
+
+Artículo 114.  Tasaciones periciales e informes técnicos.
+1. Las valoraciones, tasaciones, informes técnicos y demás actuaciones periciales que 
+deban realizarse para el cumplimiento de lo dispuesto en esta ley deberán explicitar los 
+parámetros en que se fundamentan, y podrán ser efectuadas por personal técnico 
+dependiente del departamento u organismo que administre los bienes o derechos o que 
+haya interesado su adquisición o arrendamiento, o por técnicos facultativos del Ministerio de 
+Hacienda. Estas actuaciones podrán igualmente encargarse a sociedades de tasación 
+debidamente inscritas en el Registro de Sociedades de Tasación del Banco de España y 
+empresas legalmente habilitadas, con sujeción a lo establecido en la legislación de 
+contratos.
+2. En todo caso, las tasaciones periciales y los informes técnicos requeridos para la 
+adquisición o el arrendamiento de inmuebles deberán aportarse por el departamento 
+interesado en la apertura del correspondiente procedimiento, sin perjuicio de que la 
+Dirección General del Patrimonio del Estado pueda revisar las valoraciones efectuadas.
+3. La tasación deberá ser aprobada por el Director General del Patrimonio del Estado, o 
+en el caso de organismos públicos, por el órgano competente para concluir el negocio 
+correspondiente. Cuando en un expediente constaren tasaciones discrepantes, la 
+aprobación recaerá sobre la que se considere más ajustada al valor del bien.
+4. De forma motivada, podrá modificarse la tasación cuando ésta no justifique 
+adecuadamente la valoración de algunos elementos determinantes, cuando razones de 
+especial idoneidad del inmueble le otorguen un valor para la Administración distinto del valor 
+de mercado, o cuando concurran hechos o circunstancias no apreciados en la tasación.
+5. Las tasaciones tendrán un plazo de validez de un año, contado desde su aprobación.
+CAPÍTULO II
+Adquisiciones a título oneroso
+
+Artículo 115.  Negocios jurídicos de adquisición.
+1. Para la adquisición de bienes o derechos la Administración podrá concluir 
+cualesquiera contratos, típicos o atípicos.
+2. La Administración podrá, asimismo, concertar negocios jurídicos que tengan por 
+objeto la constitución a su favor de un derecho a la adquisición de bienes o derechos. Serán 
+de aplicación a estos contratos las normas de competencia y procedimiento establecidas 
+para la adquisición de los bienes o derechos a que se refieran, aunque el expediente de 
+gasto se tramitará únicamente por el importe correspondiente a la prima que, en su caso, se 
+hubiese establecido para conceder la opción.
+
+## Ficha `sub_div_030` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:1072d66b7f13 · fuente: - · ingesta: - -->
+
+Artículo 120.  Adquisición de bienes muebles.
+1. La adquisición de bienes muebles por la Administración General del Estado o sus 
+organismos autónomos se regirá por la legislación que regula la contratación de las 
+Administraciones públicas.
+2. Asimismo la adquisición de bienes muebles por las entidades públicas empresariales 
+vinculadas a la Administración General del Estado se regirá por la legislación que regula la 
+contratación de las Administraciones públicas en los supuestos en que ésta resulte de 
+aplicación, y en su defecto, por lo establecido en sus normas de creación o en sus estatutos.
+
+Artículo 121.  Adquisición de derechos de propiedad incorporal.
+1. La adquisición de los derechos de propiedad incorporal por la Administración General 
+del Estado se efectuará por el Ministro de Hacienda, a propuesta, en su caso, del titular del 
+departamento interesado en la misma.
+2. En el caso de organismos públicos vinculados a la Administración General del Estado, 
+serán órganos competentes para la adquisición de los derechos de propiedad incorporal sus 
+presidentes o directores.
+3. En cuanto no sea incompatible con la naturaleza de estos derechos, será de 
+aplicación a estas adquisiciones lo establecido en esta ley para la adquisición de inmuebles 
+y derechos sobre los mismos.
+4. Cuando la adquisición de derechos de propiedad incorporal tenga lugar en virtud de 
+contratos administrativos, se aplicará lo dispuesto en la legislación de contratos de las 
+Administraciones públicas. La adquisición de estos derechos por medio de convenios de 
+colaboración se ajustará a sus normas especiales y a lo establecido en los propios 
+convenios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2016 –
+CAPÍTULO III
+Arrendamiento de inmuebles
+
+Artículo 122.  Arrendamiento de inmuebles por la Administración General del Estado.
+1. Compete al Ministro de Hacienda arrendar los bienes inmuebles que la Administración 
+General del Estado precise para el cumplimiento de sus fines, a petición, en su caso, del 
+departamento interesado. Igualmente, compete al Ministro de Hacienda declarar la prórroga, 
+novación, resolución anticipada o cambio de órgano u organismo ocupante. La instrucción de 
+estos procedimientos corresponderá a la Dirección General del Patrimonio del Estado.
+2. Una vez concertado el arrendamiento, corresponderá al departamento u organismo 
+que ocupe el inmueble el ejercicio de los derechos y facultades y el cumplimiento de las 
+obligaciones propias del arrendatario.
+
+Artículo 123.  Arrendamiento de inmuebles por organismos públicos.
+1. El arrendamiento de bienes inmuebles por los organismos públicos vinculados a la 
+Administración General del Estado o dependientes de ella, así como la prórroga, novación, o 
+resolución anticipada de los correspondientes contratos se efectuará por los presidentes o 
+directores de aquéllos, a los que también corresponderá su formalización.
+2. En el caso de que dichos contratos se refieran a edificios administrativos, será 
+necesario para su conclusión el previo informe favorable de la Dirección General del 
+Patrimonio del Estado.
+3. Será de aplicación a estos contratos lo previsto en el artículo 126.1 de esta ley.
+
+Artículo 124.  Procedimiento para el arrendamiento de inmuebles.
+1. Los arrendamientos se concertarán mediante concurso público o mediante el 
+procedimiento de licitación restringida regulado en el apartado 4 de la disposición adicional 
+decimoquinta, salvo que, de forma justificada y por las peculiaridades de la necesidad a 
+satisfacer, las condiciones del mercado inmobiliario, la urgencia de la contratación debida a 
+acontecimientos imprevisibles, o la especial idoneidad del bien, se considere necesario o 
+conveniente concertarlos de modo directo.
+2. Las propuestas de arrendamiento, así como las de novación y prórroga, serán 
+sometidas a informe técnico, que recogerá el correspondiente estudio de mercado, y de la 
+Abogacía del Estado o del órgano al que corresponda el asesoramiento jurídico de las 
+entidades públicas vinculadas a la Administración General del Estado.
+3. En el caso de arrendamientos a concertar por la Administración General del Estado, la 
+solicitud del Ministerio vendrá acompañada de la oferta del arrendador y del informe técnico 
+previsto en el apartado anterior.
+4. La formalización de los contratos de arrendamiento de la Administración General del 
+Estado y sus modificaciones se efectuará por el Director General del Patrimonio del Estado o 
+funcionario en quien delegue. No obstante, el Ministro de Hacienda, al acordar el 
+arrendamiento, o su novación, podrá encomendar la formalización de estos contratos a los 
+subsecretarios de los departamentos ministeriales.
+
+Artículo 125.  Arrendamiento de parte del derecho de uso o utilización compartida de 
+inmuebles.
+Lo establecido en este capítulo será de aplicación a los arrendamientos que permitan el 
+uso de una parte a definir o concretar de un inmueble o la utilización de un inmueble de 
+forma compartida con otros usuarios, sin especificar el espacio físico a utilizar por cada uno 
+en cada momento.
+
+Artículo 126.  Utilización del bien arrendado.
+1. Los contratos de arrendamiento se concertarán con expresa mención de que el 
+inmueble arrendado podrá ser utilizado por cualquier órgano de la Administración General 
+del Estado o de los organismos públicos de ella dependientes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2017 –
+2. La Dirección General del Patrimonio del Estado, a propuesta del ministerio 
+correspondiente, podrá autorizar la concertación del arrendamiento para la utilización 
+exclusiva del inmueble por un determinado órgano de la Administración General del Estado o 
+de sus organismos públicos cuando existan razones de interés público que así lo aconsejen.
+
+Artículo 127.  Resolución anticipada del contrato.
+1. Cuando el departamento ministerial u organismo público que ocupe el inmueble 
+arrendado prevea dejarlo libre con anterioridad al término pactado o a la expiración de las 
+prórrogas legales o contractuales, lo comunicará a la Dirección General del Patrimonio del 
+Estado con una antelación mínima de tres meses a la fecha prevista para el desalojo.
+2. De considerarlo procedente, la Dirección General del Patrimonio del Estado dará 
+traslado de dicha comunicación a los diferentes departamentos ministeriales, que podrán 
+solicitar, en el plazo de un mes, la puesta a disposición del inmueble.
+La Dirección General del Patrimonio del Estado resolverá sobre el departamento u 
+organismo que haya de ocupar el inmueble.
+Esta resolución se notificará al arrendador, para el que será obligatoria la novación 
+contractual sin que proceda el incremento de la renta.
+
+## Ficha `sub_div_031` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:4e912807ec9d · fuente: - · ingesta: - -->
+
+Artículo 128.  Contratos mixtos.
+1. Para la conclusión de contratos de arrendamiento financiero y otros contratos mixtos 
+de arrendamiento con opción de compra se aplicarán las normas de competencia y 
+procedimiento establecidas para la adquisición de inmuebles.
+2. A los efectos previstos en el artículo 61 del Real Decreto Legislativo 1091/1988, de 23 
+de septiembre, por el que se aprueba el texto refundido de la Ley General Presupuestaria, 
+los contratos de arrendamiento con opción de compra, arrendamiento financiero y contratos 
+mixtos a que se refieren los apartados precedentes se reputarán contratos de 
+arrendamiento.
+CAPÍTULO IV
+Conservación de los bienes
+
+Artículo 129.  Conservación de los bienes y derechos demaniales.
+1. La conservación de los bienes y derechos de dominio público compete al ministerio u 
+organismo público al que se encuentren afectados o adscritos, o al que corresponda su 
+administración.
+2. En el caso de que sobre el bien se hayan impuesto una o varias afectaciones 
+concurrentes conforme al artículo 67 de esta ley, la participación de los diversos 
+departamentos u organismos en la conservación se podrá determinar mediante acuerdos o 
+protocolos de actuación entre los mismos. En defecto de acuerdo, la forma de participación 
+de cada uno de ellos se fijará por el Ministro de Hacienda.
+
+Artículo 130.  Conservación de los bienes y derechos patrimoniales.
+1. La conservación de los bienes y derechos patrimoniales de la Administración General 
+del Estado compete a la Dirección General del Patrimonio del Estado a través de las 
+Delegaciones de Economía y Hacienda.
+2. La conservación de los bienes y derechos patrimoniales de los organismos públicos 
+dependientes de la Administración General del Estado o vinculados a ella compete a los 
+organismos que sean sus titulares.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2018 –
+CAPÍTULO V
+Enajenación y gravamen
+Sección 1.ª Normas generales
+
+Artículo 131.  Bienes y derechos enajenables.
+1. Los bienes y derechos patrimoniales del Patrimonio del Estado que no sean 
+necesarios para el ejercicio de las competencias y funciones propias de la Administración 
+General del Estado o de sus organismos públicos podrán ser enajenados conforme a las 
+normas establecidas en este capítulo.
+2. No obstante, podrá acordarse la enajenación de bienes del Patrimonio del Estado con 
+reserva del uso temporal de los mismos cuando, por razones excepcionales, debidamente 
+justificadas, resulte conveniente para el interés público. Esta utilización temporal podrá 
+instrumentarse a través de la celebración de contratos de arrendamiento o cualesquiera 
+otros que habiliten para el uso de los bienes enajenados, simultáneos al negocio de 
+enajenación y sometidos a las mismas normas de competencia y procedimiento que éste.
+
+Artículo 132.  Negocios jurídicos de enajenación.
+1. La enajenación de los bienes y derechos del Patrimonio del Estado podrá efectuarse 
+en virtud de cualquier negocio jurídico traslativo, típico o atípico, de carácter oneroso. La 
+enajenación a título gratuito sólo será admisible en los casos en que, conforme a las normas 
+de la sección 5.ª de este capítulo, se acuerde su cesión.
+2. La aportación de bienes o derechos de la Administración General del Estado a 
+sociedades mercantiles, entes públicos o fundaciones públicas estatales se acordará por el 
+Ministro de Hacienda, a propuesta de la Dirección General del Patrimonio del Estado previa 
+tasación aprobada del bien o derecho e informe de la Abogacía del Estado, y sin perjuicio de 
+lo establecido en la legislación mercantil y en el título VII de esta ley.
+
+Artículo 133.  Ingresos por enajenaciones.
+El producto de la enajenación de los bienes y derechos patrimoniales de la 
+Administración General del Estado se ingresará en el Tesoro y, de conformidad con lo 
+previsto en el artículo 71 del Real Decreto Legislativo 1091/1988, de 23 de septiembre, por el 
+que se aprueba el texto refundido de la Ley General Presupuestaria, podrá generar crédito 
+en los correspondientes estados de gastos de la Dirección General del Patrimonio del 
+Estado.
+
+Artículo 134.  Aplazamiento de pago.
+El órgano competente para enajenar los bienes o derechos podrá admitir el pago 
+aplazado del precio de venta, por un período no superior a 10 años y siempre que el pago de 
+las cantidades aplazadas se garantice suficientemente mediante condición resolutoria 
+explícita, hipoteca, aval bancario, seguro de caución u otra garantía suficiente usual en el 
+mercado. El interés de aplazamiento no podrá ser inferior al interés legal del dinero.
+Sección 2.ª Enajenación de inmuebles
+
+Artículo 135.  Competencia.
+1. El órgano competente para enajenar los bienes inmuebles de la Administración 
+General del Estado será el Ministro de Hacienda. La incoación y tramitación del expediente 
+corresponderá a la Dirección General del Patrimonio del Estado.
+2. En relación con los inmuebles y derechos reales pertenecientes a los organismos 
+públicos serán competentes para acordar su enajenación sus presidentes o directores o, si 
+así está previsto en sus normas de creación o en sus estatutos, los órganos colegiados de 
+dirección.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2019 –
+3. En los supuestos previstos en los dos apartados anteriores, cuando el valor del bien o 
+derecho, según tasación, exceda de 20 millones de euros, la enajenación deberá ser 
+autorizada por el Consejo de Ministros, a propuesta del Ministro de Hacienda.
+
+Artículo 136.  Trámites previos a la enajenación.
+1. Antes de la enajenación del inmueble o derecho real se procederá a depurar la 
+situación física y jurídica del mismo, practicándose el deslinde si fuese necesario, e 
+inscribiéndose en el Registro de la Propiedad si todavía no lo estuviese.
+2. No obstante, podrán venderse sin sujeción a lo dispuesto en el apartado anterior 
+bienes a segregar de otros de titularidad de quien los enajene, o en trámite de inscripción, 
+deslinde o sujetos a cargas o gravámenes, siempre que estas circunstancias se pongan en 
+conocimiento del adquirente y sean aceptadas por éste.
+
+## Ficha `sub_div_032` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:8b23609841c5 · fuente: - · ingesta: - -->
+
+Artículo 102.  Liquidación de concesiones y autorizaciones sobre bienes desafectados.
+1. La propuesta de desafectación de bienes y derechos del patrimonio de la 
+Administración General del Estado sobre los que existan autorizaciones o concesiones, 
+deberá acompañarse de la oportuna memoria justificativa de la conveniencia o necesidad de 
+la supresión del carácter de dominio público del bien y de los términos, condiciones y 
+consecuencias de dicha pérdida sobre la concesión.
+2. Si se desafectasen los bienes objeto de concesiones o autorizaciones, se procederá a 
+la extinción de éstas conforme a las siguientes reglas:
+a) Se declarará la caducidad de aquéllas en que se haya cumplido el plazo para su 
+disfrute o respecto de las cuales la Administración se hubiere reservado la facultad de libre 
+rescate sin señalamiento de plazo.
+b) Respecto de las restantes, se irá dictando su caducidad a medida que venzan los 
+plazos establecidos en los correspondientes acuerdos.
+3. En tanto no se proceda a su extinción, se mantendrán con idéntico contenido las 
+relaciones jurídicas derivadas de dichas autorizaciones y concesiones. No obstante, dichas 
+relaciones jurídicas pasarán a regirse por el Derecho privado, y corresponderá al orden 
+jurisdiccional civil conocer de los litigios que surjan en relación con las mismas.
+4. Cuando los bienes desafectados pertenezcan al patrimonio de la Administración 
+General del Estado, el órgano competente para declarar la caducidad de las relaciones 
+jurídicas derivadas de las concesiones y autorizaciones otorgadas cuando los bienes eran de 
+dominio público será el Ministro de Hacienda. En este mismo caso, corresponderá a la 
+Dirección General del Patrimonio del Estado exigir los derechos y cumplir los deberes que se 
+deriven de dichas relaciones jurídicas, mientras mantengan su vigencia.
+5. El Ministerio de Hacienda podrá acordar la expropiación de los derechos si estimare 
+que su mantenimiento durante el término de su vigencia legal perjudica el ulterior destino de 
+los bienes o los hace desmerecer considerablemente a efectos de su enajenación.
+
+Artículo 103.  Derecho de adquisición preferente.
+1. Cuando se acuerde la enajenación onerosa de bienes patrimoniales, los titulares de 
+derechos vigentes sobre ellos que resulten de concesiones otorgadas cuando los bienes 
+tenían la condición de demaniales tendrán derecho preferente a su adquisición. La 
+adquisición se concretará en el bien o derecho, o la parte del mismo, objeto de la concesión, 
+siempre que sea susceptible de enajenación.
+2. Este derecho podrá ser ejercitado dentro de los 20 días naturales siguientes a aquel 
+en que se les notifiquen en forma fehaciente la decisión de enajenar la finca, el precio y las 
+demás condiciones esenciales de la transmisión. En caso de falta de notificación, o si la 
+enajenación se efectúa en condiciones distintas de las notificadas, el derecho podrá 
+ejercitarse dentro de los 30 días naturales siguientes a aquel en que se haya inscrito la venta 
+en el Registro de la Propiedad.
+3. El derecho de adquisición preferente no surgirá en caso de cesión gratuita del bien o 
+de transferencia de titularidad, por cualquier negocio jurídico, a favor de Administraciones 
+públicas, organismos de ellas dependientes, fundaciones o instituciones públicas u 
+organismos internacionales. En este supuesto, quienes hayan recibido los bienes sobre los 
+que recaigan los derechos establecidos en favor de beneficiarios de concesiones o 
+autorizaciones podrán liberarlos, a su costa, en los mismos términos que la Administración 
+General del Estado. Si se produjera la reversión de los bienes o derechos cedidos, los 
+cesionarios no tendrán derecho alguno por razón de las indemnizaciones satisfechas con 
+motivo de aquella liberación.
+
+Artículo 104.  Reservas demaniales.
+1. La Administración General del Estado podrá reservarse el uso exclusivo de bienes de 
+su titularidad destinados al uso general para la realización de fines de su competencia, 
+cuando existan razones de utilidad pública o interés general que lo justifiquen.
+2. La duración de la reserva se limitará al tiempo necesario para el cumplimiento de los 
+fines para los que se acordó.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2010 –
+3. La declaración de reserva se efectuará por acuerdo del Consejo de Ministros, que 
+deberá publicarse en el "Boletín Oficial del Estado" e inscribirse en el Registro de la 
+Propiedad.
+4. La reserva prevalecerá frente a cualesquiera otros posibles usos de los bienes y 
+llevará implícita la declaración de utilidad pública y la necesidad de ocupación, a efectos 
+expropiatorios, de los derechos preexistentes que resulten incompatibles con ella.
+CAPÍTULO II
+Aprovechamiento y explotación de los bienes y derechos patrimoniales
+
+Artículo 105.  Órganos competentes.
+1. La explotación de los bienes y derechos patrimoniales de la Administración General 
+del Estado que no estén destinados a ser enajenados y sean susceptibles de 
+aprovechamiento rentable será acordada por el Ministro de Hacienda, a propuesta de la 
+Dirección General del Patrimonio del Estado, cuando el plazo por el que se concede dicha 
+explotación sea superior a un año. Si el plazo inicial de explotación no excede de un año, la 
+referida competencia corresponderá al Director General del Patrimonio del Estado.
+2. Los presidentes o directores de los organismos públicos determinarán la forma de 
+explotación de los bienes y derechos patrimoniales que sean de la propiedad de éstos.
+3. La atribución del uso de bienes o derechos patrimoniales por plazo inferior a 30 días o 
+para la organización de conferencias, seminarios, presentaciones u otros eventos no se 
+sujetará a los requisitos del presente capítulo. El órgano competente fijará en el acto de 
+autorización, tanto las condiciones de la utilización como la contraprestación a satisfacer por 
+el solicitante.
+4. Las Administraciones públicas territoriales pueden instar la mejora del 
+aprovechamiento y explotación de los bienes y derechos patrimoniales mediante la 
+presentación de proyectos que afecten a estos bienes y derechos. Los proyectos seguirán 
+los principios a los que se refiere el artículo 8 de esta ley y los órganos competentes 
+estudiarán y, en su caso, resolverán las peticiones contenidas en estos proyectos que 
+afecten a estos bienes y derechos.
+
+## Ficha `sub_div_033` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:d247a827ee9e · fuente: - · ingesta: - -->
+
+Artículo 116.  Procedimiento de adquisición de inmuebles o derechos sobre los mismos.
+1. En el ámbito de la Administración General del Estado, la competencia para adquirir a 
+título oneroso bienes inmuebles o derechos sobre los mismos corresponde al Ministro de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2014 –
+Hacienda, que podrá ejercerla por propia iniciativa, cuando lo estime conveniente para 
+atender a las necesidades que, según las previsiones efectuadas, puedan surgir en el futuro, 
+o a petición razonada del departamento interesado, a la que deberá acompañar, cuando se 
+proponga la adquisición directa de inmuebles o derechos, la correspondiente tasación. La 
+tramitación del procedimiento corresponderá a la Dirección General del Patrimonio del 
+Estado.
+2. La adquisición de inmuebles o derechos sobre los mismos por los organismos 
+públicos vinculados a la Administración General del Estado o dependientes de ella se 
+efectuará por su presidente o director, previo informe favorable del Ministro de Hacienda.
+3. Al expediente de adquisición deberán incorporarse los siguientes documentos:
+a) Una memoria en la que se justificará la necesidad o conveniencia de la adquisición, el 
+fin o fines a que pretende destinarse el inmueble y el procedimiento de adjudicación que, 
+conforme a lo establecido en el apartado siguiente y de forma justificada, se proponga 
+seguir.
+b) El informe de la Abogacía del Estado, o del órgano al que corresponda el 
+asesoramiento jurídico de las entidades públicas vinculadas a la Administración General del 
+Estado sobre las condiciones de la adquisición proyectada.
+c) La tasación del bien o derecho, debidamente aprobada, que incorporará el 
+correspondiente estudio de mercado.
+4. La adquisición podrá realizarse mediante concurso público o mediante el 
+procedimiento de licitación restringida regulado en el apartado 4 de la disposición adicional 
+decimoquinta, salvo que se acuerde la adquisición directa por las peculiaridades de la 
+necesidad a satisfacer, las condiciones del mercado inmobiliario, la urgencia de la 
+adquisición resultante de acontecimientos imprevisibles, o la especial idoneidad del bien.
+Igualmente, se podrá acordar la adquisición directa en los siguientes supuestos:
+a) Cuando el vendedor sea otra Administración pública o, en general, cualquier persona 
+jurídica de derecho público o privado perteneciente al sector público.
+A estos efectos, se entenderá por persona jurídica de Derecho privado perteneciente al 
+sector público la sociedad mercantil en cuyo capital sea mayoritaria la participación directa o 
+indirecta de una o varias Administraciones públicas o personas jurídicas de Derecho público.
+b) Cuando fuera declarado desierto el concurso promovido para la adquisición.
+c) Cuando se adquiera a un copropietario una cuota de un bien, en caso de condominio.
+d) Cuando la adquisición se efectúe en virtud del ejercicio de un derecho de adquisición 
+preferente.
+5. Si la adquisición se hubiese de realizar mediante concurso, la correspondiente 
+convocatoria se publicará en el "Boletín Oficial del Estado", sin perjuicio de los demás 
+medios de publicidad que pudieran utilizarse.
+6. El importe de la adquisición podrá ser objeto de un aplazamiento de hasta cuatro 
+años, con sujeción a los trámites previstos para los compromisos de gastos futuros.
+
+Artículo 117.  Adquisición de edificios en construcción.
+1. La adquisición de inmuebles en construcción por la Administración General del Estado 
+o sus organismos públicos podrá acordarse excepcionalmente por causas debidamente 
+justificadas y siempre que se cumplan las siguientes condiciones:
+a) El valor del suelo y de la parte del edificio ya edificada debe ser superior al de la 
+porción que se encuentra pendiente de construcción.
+b) La adquisición deberá acordarse por un precio determinado o determinable según 
+parámetros ciertos.
+c) En el momento de firma de la escritura pública de adquisición, sin perjuicio de los 
+aplazamientos que puedan concertarse, sólo podrá abonarse el importe correspondiente al 
+suelo y a la obra realizada, según certificación de los servicios técnicos correspondientes.
+d) El resto del precio podrá abonarse a la entrega del inmueble o contra las 
+correspondientes certificaciones de obra conformadas por los servicios técnicos.
+e) El plazo previsto para su terminación y entrega a la Administración adquirente no 
+podrá exceder de dos años.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2015 –
+f) El vendedor deberá garantizar suficientemente la entrega del edificio terminado en el 
+plazo y condiciones pactados.
+g) El adquirente deberá establecer los mecanismos necesarios para asegurar que el 
+inmueble se ajusta a las condiciones estipuladas.
+2. La adquisición de inmuebles en construcción por la Administración General del Estado 
+será acordada por el Ministro de Hacienda. La adquisición de estos inmuebles por los 
+organismos públicos requerirá el previo informe favorable del Ministro de Hacienda.
+3. Podrán adquirirse edificios en construcción mediante la entrega, total o parcial, de 
+otros bienes inmuebles o derechos sobre los mismos, en las condiciones señaladas en el 
+apartado 1 anterior.
+
+Artículo 118.  Adquisición de bienes inmuebles en el extranjero.
+La adquisición por la Administración General del Estado de bienes inmuebles sitos en el 
+extranjero y derechos sobre los mismos será acordada por el Ministro de Hacienda o por el 
+Ministro de Asuntos Exteriores, previo informe favorable de aquél, según el departamento en 
+cuyo presupuesto se hallen consignados los créditos con cargo a los cuales vaya a 
+efectuarse la adquisición.
+
+Artículo 119.  Adquisición de bienes por reducción de capital o fondos propios.
+1. La Administración General del Estado y los organismos públicos vinculados o 
+dependientes de ella podrán adquirir bienes y derechos por reducción de capital de 
+sociedades o de fondos propios de organismos públicos, o por restitución de aportaciones a 
+fundaciones.
+2. La incorporación al patrimonio de la Administración General del Estado requerirá la 
+firma de un acta de entrega entre un representante de la Dirección General del Patrimonio 
+del Estado y otro de la sociedad, entidad o fundación de cuyo capital o fondos propios 
+proceda el bien o derecho.
+
+## Ficha `sub_div_034` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:01ad77f848b7 · fuente: - · ingesta: - -->
+
+Artículo 138.  Procedimiento de enajenación.
+1. El expediente de enajenación de bienes inmuebles y derechos sobre los mismos 
+pertenecientes al patrimonio de la Administración General del Estado será instruido por la 
+Dirección General del Patrimonio del Estado que lo iniciará de oficio, por iniciativa propia o a 
+solicitud de parte interesada en la adquisición, siempre que considere, justificándolo 
+debidamente en el expediente, que el bien o derecho no es necesario para el uso general o 
+el servicio público ni resulta conveniente su explotación. El acuerdo de incoación del 
+procedimiento llevará implícita la declaración de alienabilidad de los bienes a que se refiera.
+Podrá acordarse la enajenación de los inmuebles por lotes y, en los supuestos de 
+enajenación directa, admitirse la entrega de otros inmuebles o derechos sobre los mismos 
+en pago de parte del precio de venta, valorados de conformidad con el artículo 114 de esta 
+ley.
+2. El tipo de la subasta o el precio de la enajenación directa se fijarán por el órgano 
+competente para la enajenación de acuerdo con la tasación aprobada. De igual forma, los 
+pliegos que han de regir el concurso determinarán los criterios que hayan de tenerse en 
+cuenta en la adjudicación, atendiendo a las directrices que resulten de las políticas públicas 
+de cuya aplicación se trate. En todo caso, los pliegos harán referencia a la situación física, 
+jurídica y registral de la finca.
+3. La convocatoria del procedimiento de enajenación se publicará gratuitamente en el 
+"Boletín Oficial del Estado" y en el de la provincia en que radique el bien y se remitirá al 
+ayuntamiento del correspondiente término municipal para su exhibición en el tablón de 
+anuncios, sin perjuicio de la posibilidad de utilizar, además, otros medios de publicidad, 
+atendida la naturaleza y características del bien.
+La Dirección General del Patrimonio del Estado podrá establecer otros mecanismos 
+complementarios tendentes a difundir información sobre los bienes inmuebles en proceso de 
+venta, incluida la creación, con sujeción a las previsiones de la Ley Orgánica 15/1999, de 13 
+de diciembre, de Protección de Datos de Carácter Personal, de ficheros con los datos de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2021 –
+personas que voluntaria y expresamente soliciten les sea remitida información sobre dichos 
+bienes.
+4. La suspensión del procedimiento, una vez efectuado el anuncio, sólo podrá efectuarse 
+por Orden del Ministro de Hacienda, cuando se trate de bienes de la Administración General 
+del Estado, o por acuerdo de los presidentes o directores de los organismos públicos, 
+cuando se trate de bienes propios de éstos, con fundamento en documentos fehacientes o 
+hechos acreditados que prueben la improcedencia de la venta.
+5. El Ministro de Hacienda, a propuesta de la Dirección General del Patrimonio del 
+Estado, o los presidentes o directores de los organismos públicos acordarán, previo informe 
+de la Abogacía del Estado o del órgano al que corresponda el asesoramiento jurídico de las 
+entidades públicas, la enajenación o su improcedencia, si considerasen perjudicial para el 
+interés público la adjudicación en las condiciones propuestas o si, por razones sobrevenidas, 
+considerasen necesario el bien para el cumplimiento de fines públicos, sin que la instrucción 
+del expediente, la celebración de la subasta o la valoración de las proposiciones presentadas 
+generen derecho alguno para quienes optaron a su compra.
+
+Artículo 139.  Aportación a juntas de compensación.
+1. La incorporación de la Administración General del Estado o sus organismos públicos a 
+juntas de compensación con la aportación de inmuebles o derechos sobre los mismos 
+pertenecientes al Patrimonio del Estado se regirá por la legislación urbanística vigente, 
+previa adhesión expresa. Corresponderá la realización de los distintos actos que requiera 
+dicha participación al órgano competente para su administración y gestión.
+2. En el caso de inmuebles afectados o adscritos que resulten incluidos en el ámbito de 
+una junta de compensación en la que los usos previstos no resulten compatibles con los 
+fines que motivaron la afectación o adscripción, los departamentos u organismos titulares 
+deberán proponer su desafectación o desadscripción a la Dirección General del Patrimonio 
+del Estado, siempre que no sean imprescindibles para el cumplimiento de sus fines.
+
+Artículo 140.  Enajenación de inmuebles litigiosos.
+1. Podrán enajenarse bienes litigiosos del Patrimonio del Estado siempre que en la venta 
+se observen las siguientes condiciones:
+a) En el caso de venta por concurso o por subasta, en el pliego de bases se hará 
+mención expresa y detallada del objeto, partes y referencia del litigio concreto que afecta al 
+bien y deberá preverse la plena asunción, por quien resulta adjudicatario, de los riesgos y 
+consecuencias que se deriven del litigio.
+b) En los supuestos legalmente previstos de venta directa deberá constar en el 
+expediente documentación acreditativa de que el adquirente conoce el objeto y el alcance 
+del litigio y que conoce y asume las consecuencias y riesgos derivados de tal litigio.
+En ambos casos, la asunción por el adquirente de las consecuencias y riesgos derivados 
+del litigio figurará necesariamente en la escritura pública en que se formalice la enajenación.
+2. Si el litigio se plantease una vez iniciado el procedimiento de enajenación y éste se 
+encontrase en una fase en la que no fuera posible el cumplimiento de lo establecido en el 
+apartado anterior, se retrotraerán las actuaciones hasta la fase que permita el cumplimiento 
+de lo indicado en los citados números.
+3. El bien se considerará litigioso desde que el órgano competente para la enajenación 
+tenga constancia formal del ejercicio, ante la jurisdicción que proceda, de la acción 
+correspondiente y de su contenido.
+
+Artículo 141.  Enajenación de bienes inmuebles en el extranjero.
+La enajenación de bienes inmuebles y derechos sobre los mismos de la Administración 
+General del Estado en el extranjero será acordada por el Ministro de Asuntos Exteriores, 
+previo informe favorable del Ministro de Hacienda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2022 –
+Sección 3.ª Enajenación de muebles
+
+## Ficha `sub_div_035` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:de368fdd1f5b · fuente: - · ingesta: - -->
+
+Artículo 137.  Formas de enajenación.
+1. La enajenación de los inmuebles podrá realizarse mediante subasta, concurso o 
+adjudicación directa.
+2. La subasta podrá celebrarse al alza o a la baja, y, en su caso, con presentación de 
+posturas en sobre cerrado; podrá acudirse igualmente a sistemas de subasta electrónica. La 
+modalidad de la subasta se determinará atendiendo a las circunstancias de la enajenación, y 
+la adjudicación se efectuará a favor de quien presente la oferta económica más ventajosa.
+En el caso de que la adjudicación resultase fallida por no poder formalizarse el contrato 
+por causa imputable al adjudicatario, podrá realizarse la enajenación a favor del licitador que 
+hubiese presentado la siguiente oferta más ventajosa o procederse a la enajenación directa 
+del bien.
+3. Se seguirá el procedimiento de concurso respecto de aquéllos bienes que hayan sido 
+expresamente calificados como adecuados para ser enajenados tomando en consideración 
+criterios que, por su conexión con las directrices de políticas públicas específicas, puedan 
+determinar que la venta coadyuve sustantivamente a su implementación. A estos efectos, el 
+Consejo de Ministros, a propuesta del Departamento responsable de la política pública 
+considerada, identificará los bienes que deben ser enajenados mediante este procedimiento 
+y fijará los criterios que deben tomarse en cuenta en el concurso y su ponderación.
+4. Se podrá acordar la adjudicación directa en los siguientes supuestos:
+a) Cuando el adquirente sea otra Administración pública o, en general, cualquier persona 
+jurídica de derecho público o privado perteneciente al sector público.
+A estos efectos, se entenderá por persona jurídica de derecho privado perteneciente al 
+sector público la sociedad mercantil en cuyo capital sea mayoritaria la participación directa o 
+indirecta de una o varias Administraciones públicas o personas jurídicas de Derecho público.
+b) Cuando el adquirente sea una entidad sin ánimo de lucro, declarada de utilidad 
+pública, o una iglesia, confesión o comunidad religiosa legalmente reconocida.
+c) Cuando el inmueble resulte necesario para dar cumplimiento a una función de servicio 
+público o a la realización de un fin de interés general por persona distinta de las previstas en 
+los párrafos a) y b).
+d) Cuando fuera declarada desierta la subasta o concurso promovidos para la 
+enajenación o éstos resultasen fallidos como consecuencia del incumplimiento de sus 
+obligaciones por parte del adjudicatario, siempre que no hubiese transcurrido más de un año 
+desde la celebración de los mismos. En este caso, las condiciones de la enajenación no 
+podrán ser inferiores de las anunciadas previamente o de aquellas en que se hubiese 
+producido la adjudicación.
+e) Cuando se trate de solares que por su forma o pequeña extensión resulten 
+inedificables y la venta se realice a un propietario colindante.
+f) Cuando se trate de fincas rústicas que no lleguen a constituir una superficie 
+económicamente explotable o no sean susceptibles de prestar una utilidad acorde con su 
+naturaleza, y la venta se efectúe a un propietario colindante.
+g) Cuando la titularidad del bien o derecho corresponda a dos o más propietarios y la 
+venta se efectúe a favor de uno o más copropietarios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2020 –
+h) Cuando la venta se efectúe a favor de quien ostente un derecho de adquisición 
+preferente reconocido por disposición legal.
+i) Cuando por razones excepcionales se considere conveniente efectuar la venta a favor 
+del ocupante del inmueble.
+5. Cuando varios interesados se encontraran en un mismo supuesto de adjudicación 
+directa, se resolverá la misma atendiendo al interés general concurrente en el caso concreto.
+6. La participación en procedimientos de adjudicación de inmuebles requerirá la 
+constitución de una garantía de un 5 por 100 del valor de tasación en caso de ventas 
+directas o del tipo de salida de los bienes en caso de procedimientos concurrenciales. En 
+casos especiales, atendidas las características del inmueble y la forma o circunstancias de la 
+enajenación, el órgano competente para la tramitación del expediente podrá elevar el 
+importe de la garantía hasta un 10 por 100 del valor de tasación.
+El requisito de constitución de garantía podrá suprimirse, a criterio del órgano gestor, en 
+el supuesto de enajenación mediante subasta pública de inmuebles cuando el tipo de salida 
+no supere la cantidad de 10.000 euros.
+De igual forma, en las enajenaciones cuyo tipo de salida supere la cantidad de 2 millones 
+de euros, se podrá establecer una garantía de cuantía inferior al 5 % del valor de tasación, 
+con un mínimo de 100.000 euros.
+La garantía podrá constituirse en cualquier modalidad prevista en la legislación de 
+contratos del sector público, depositándola en la Caja General de Depósitos o en sus 
+sucursales de las Delegaciones de Economía y Hacienda. En caso de que así se prevea en 
+los pliegos, la garantía también podrá constituirse mediante cheque conformado o cheque 
+bancario, en la forma y lugar que se señalen por el órgano competente para tramitar el 
+expediente.
+Cuando así se prevea en el pliego, la acreditación de la constitución de la garantía podrá 
+hacerse mediante medios electrónicos, informáticos o telemáticos.
+La garantía constituida en efectivo o en cheque conformado o bancario por el 
+adjudicatario se aplicará al pago del precio de venta.
+
+## Ficha `sub_div_036` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:0a1861c2161c · fuente: - · ingesta: - -->
+
+Artículo 148.  Vinculación al fin.
+1. Los bienes y derechos objeto de la cesión sólo podrán destinarse a los fines que la 
+justifican, y en la forma y con las condiciones que, en su caso, se hubiesen establecido en el 
+correspondiente acuerdo.
+2. Corresponde a la Dirección General del Patrimonio del Estado controlar la aplicación 
+de los bienes y derechos de la Administración General del Estado al fin para el que fueron 
+cedidos, pudiendo adoptar para ello cuantas medidas de control sean necesarias.
+3. A estos efectos, y sin perjuicio de otros sistemas de control que puedan arbitrarse, los 
+cesionarios de bienes inmuebles o derechos sobre ellos deberán remitir cada tres años a la 
+Dirección General del Patrimonio del Estado la documentación que acredite el destino de los 
+bienes. La Dirección General del Patrimonio del Estado, atendidas las circunstancias 
+concurrentes en cada caso, podrá exonerar de esta obligación a determinados cesionarios 
+de bienes, o señalar plazos más amplios para la remisión de la documentación.
+4. En el caso de los bienes muebles, el acuerdo de cesión determinará el régimen de 
+control. No obstante, si los muebles cedidos hubiesen sido destinados al fin previsto durante 
+un plazo de cuatro años se entenderá cumplido el modo y la cesión pasará a tener el 
+carácter de pura y simple, salvo que otra cosa se hubiese establecido en el pertinente 
+acuerdo.
+5. Iguales controles deberán efectuar los organismos públicos respecto de los bienes y 
+derechos que hubiesen cedido.
+
+Artículo 149.  Procedimiento.
+1. La solicitud de cesión gratuita de bienes o derechos del patrimonio de la 
+Administración General del Estado se dirigirá a la Dirección General del Patrimonio del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2024 –
+Estado, con indicación del bien o derecho cuya cesión se solicita y el fin o fines a que se 
+destinará, acompañado de la acreditación de la persona que formula la solicitud, así como 
+de que se cuenta con los medios necesarios para el cumplimiento de los fines previstos.
+2. La solicitud de cesión gratuita de bienes o derechos propios de los organismos 
+públicos vinculados o dependientes de la Administración General del Estado se dirigirán a 
+éstos, con iguales menciones a las señaladas en el apartado anterior.
+
+Artículo 150.  Resolución.
+1. Si los bienes cedidos no fuesen destinados al fin o uso previsto dentro del plazo 
+señalado en el acuerdo de cesión o dejaran de serlo posteriormente, se incumplieran las 
+cargas o condiciones impuestas, o llegase el término fijado, se considerará resuelta la 
+cesión, y revertirán los bienes a la Administración cedente. En este supuesto será de cuenta 
+del cesionario el detrimento o deterioro sufrido por los bienes cedidos, sin que sean 
+indemnizables los gastos en que haya incurrido para cumplir las cargas o condiciones 
+impuestas.
+2. La resolución de la cesión se acordará por el Ministro de Hacienda, respecto de los 
+bienes y derechos de la Administración General del Estado, y por los presidentes o 
+directores de los organismos públicos, cuando se trate de bienes o derechos del patrimonio 
+de éstos. En la resolución que acuerde la cesión se determinará lo que proceda acerca de la 
+reversión de los bienes y derechos y la indemnización por los deterioros que hayan sufrido.
+
+Artículo 151.  Publicidad de la cesión.
+1. La cesión y la reversión, en su caso, se harán constar en el Inventario General de 
+Bienes y Derechos del Patrimonio del Estado.
+2. Si la cesión tuviese por objeto bienes inmuebles o derechos reales sobre ellos, se 
+procederá a la práctica del correspondiente asiento a favor del cesionario en el Registro de 
+la Propiedad, y no surtirá efecto la cesión en tanto no se cumplimente este requisito, para lo 
+cual el cesionario deberá comunicar a la Dirección General del Patrimonio del Estado la 
+práctica del asiento.
+En la inscripción se hará constar el fin a que deben dedicarse los bienes y cualesquiera 
+otras condiciones y cargas que lleve aparejada la cesión, así como la advertencia de que el 
+incumplimiento de las mismas dará lugar a su resolución.
+3. La Orden por la que se acuerde la resolución de la cesión y la reversión del bien o 
+derecho será título suficiente para la inscripción de la misma en el Registro de la Propiedad o 
+en los registros que procedan, así como para la reclamación, en su caso, del importe de los 
+detrimentos o deterioros actualizado al momento en que se ejecute el acuerdo de reversión.
+4. Semestralmente se publicará en el "Boletín Oficial del Estado" una relación de las 
+cesiones efectuadas durante dicho período.
+Sección 6.ª Gravamen de los bienes y derechos
+
+Artículo 152.  Imposición de cargas y gravámenes.
+No podrán imponerse cargas o gravámenes sobre los bienes o derechos del Patrimonio 
+del Estado sino con los requisitos exigidos para su enajenación.
+CAPÍTULO VI
+Permuta de bienes y derechos
+
+Artículo 153.  Admisibilidad.
+Los bienes y derechos del Patrimonio del Estado podrán ser permutados cuando por 
+razones debidamente justificadas en el expediente resulte conveniente para el interés 
+público, y la diferencia de valor entre los bienes o derechos que se trate de permutar, según 
+tasación, no sea superior al 50 por ciento de los que lo tengan mayor. Si la diferencia fuese 
+mayor, el expediente se tramitará como enajenación con pago de parte del precio en 
+especie.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2025 –
+La permuta podrá tener por objeto edificios a construir.
+
+## Ficha `sub_div_037` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:3d85bbce1408 · fuente: - · ingesta: - -->
+
+Artículo 158.  Comisión de Coordinación financiera de Actuaciones Inmobiliarias y 
+Patrimoniales.
+1. La Comisión de Coordinación financiera de Actuaciones Inmobiliarias y Patrimoniales 
+es el órgano colegiado interministerial de asistencia al Ministro de Hacienda y 
+Administraciones Públicas en la coordinación de la gestión de los edificios administrativos, la 
+aprobación de directrices y la adopción de medidas para una utilización más eficiente y 
+racional de los mismos.
+Las directrices y medidas que apruebe esta Comisión para racionalizar el uso o mejorar 
+la eficiencia de la gestión del patrimonio serán también de aplicación a las entidades 
+mencionadas en el artículo 166.2.
+La Comisión de Coordinación financiera de Actuaciones Inmobiliarias y Patrimoniales 
+podrá actuar en Pleno o en Comisión Permanente.
+2. El Pleno de la Comisión de Coordinación financiera de Actuaciones Inmobiliarias y 
+Patrimoniales estará formado por los siguientes miembros:
+a. Presidente: Ministro de Hacienda y Administraciones Públicas.
+b. Vicepresidente: Subsecretario de Hacienda y Administraciones Públicas.
+c. Vocales: Secretario de Estado de Presupuestos y Gastos, Secretario de Estado de 
+Defensa, Secretario de Estado de Seguridad, Secretario de Estado de Infraestructuras, 
+Secretario de Estado de la Seguridad Social, Subsecretario de Presidencia, Subsecretario de 
+Asuntos Exteriores y de Cooperación, Subsecretario de Economía y Competitividad, y el 
+Presidente de la Sociedad Estatal de Participaciones Industriales.
+d. Secretario: Director General del Patrimonio del Estado.
+Podrán ser convocados al Pleno aquellos altos cargos, funcionarios o técnicos que se 
+considere conveniente por razón de los temas a tratar.
+3. El pleno de la Comisión de Coordinación financiera de Actuaciones Inmobiliarias y 
+Patrimoniales se reunirá al menos una vez cada tres meses, y ejercerá las siguientes 
+funciones:
+a. Aprobar líneas directrices, planes y medias de desarrollo de los principios y criterios 
+fijados en el artículo 156.
+b. Analizar las implicaciones financieras y presupuestarias de las operaciones 
+inmobiliarias y urbanísticas de la Administración General del Estado y sus organismos 
+públicos y, en su caso, efectuar las propuestas que se estimen convenientes.
+c. Conocer los planes y propuestas de inversión y desinversión de la Administración 
+General del Estado y sus organismos públicos cuando, por sus implicaciones 
+presupuestarias o por afectar a distintos agentes, sea conveniente establecer 
+compensaciones o imputaciones especiales de ingresos a determinados organismos y 
+promover las medidas necesarias para su concreción.
+d. Coordinar la actuación de los agentes inmobiliarios vinculados a la Administración 
+General del Estado en operaciones urbanísticas complejas.
+e. Orientar las actuaciones inmobiliarias públicas al cumplimiento de los objetivos 
+generales de otras políticas en vigor, especialmente, las de consolidación presupuestaria, 
+modernización administrativa y vivienda.
+f. Aprobar las normas internas de funcionamiento de la Comisión Permanente.
+4. La Comisión Permanente de la Comisión de Coordinación financiera de Actuaciones 
+Inmobiliarias y Patrimoniales tendrá la composición que se determine por el Pleno, formando NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2027 –
+parte de la misma como presidente el Subsecretario de Hacienda y Administraciones 
+Públicas y como vicepresidente el Director General del Patrimonio del Estado. En su 
+composición estarán adecuadamente representados los intereses de los Ministerios que son 
+mayoritariamente titulares de edificios administrativos y los principales usuarios de los 
+mismos.
+5. La Comisión Permanente, que se reunirá al menos mensualmente, emitirá informe 
+preceptivo en relación con las operaciones de gestión y los instrumentos de programación y 
+planificación de los edificios administrativos en los términos definidos por el Pleno de la 
+Comisión y, en todo caso, respecto de los siguientes:
+a. Establecimiento de los índices de ocupación y criterios básicos de utilización de los 
+edificios administrativos del Patrimonio del Estado, cuya aprobación compete al Ministro de 
+Hacienda y Administraciones Públicas.
+b. Afectaciones, mutaciones demaniales y adscripciones de edificios administrativos, 
+cuando estuvieren interesados en su uso varios departamentos ministeriales u organismos 
+públicos.
+c. Desafectaciones y desadscripciones de edificios administrativos, cuando el 
+departamento ministerial o el organismo público que los tuviese afectados o adscritos se 
+opusiesen.
+d. Actuaciones de gestión patrimonial que, por razón de sus características especiales, 
+sean sometidas a su consideración por el Ministro de Hacienda y Administraciones Públicas 
+o el Director General del Patrimonio del Estado.
+La Comisión Permanente podrá, por propia iniciativa o a solicitud del Ministro de 
+Hacienda y Administraciones Públicas o de la Comisión de Coordinación financiera de 
+Actuaciones Inmobiliarias y Patrimoniales, elevar informes o propuestas relativos a los 
+principios y criterios fijados en el artículo 156.
+
+Artículo 159.  Delegados del Gobierno y Subdelegados del Gobierno.
+1. La coordinación de la utilización de los edificios de uso administrativo por la 
+organización territorial de la Administración General del Estado y de los organismos públicos 
+de ella dependientes en el ámbito de las comunidades autónomas y de las Ciudades de 
+Ceuta y Melilla corresponde a los Delegados del Gobierno, de acuerdo con las directrices 
+establecidas por el Ministro de Hacienda y el Director General del Patrimonio del Estado.
+2. Bajo la dependencia del Delegado del Gobierno, los Subdelegados del Gobierno 
+coordinarán la utilización de los edificios administrativos en el ámbito territorial de su 
+competencia.
+CAPÍTULO III
+Actuaciones de optimización
+
+Artículo 160.  Concepto de optimización.
+A los efectos previstos en esta ley, se entiende por optimización de la utilización de los 
+edificios de uso administrativo el resultado del conjunto de análisis técnicos y económicos 
+sobre inmuebles existentes, de previsión de la evolución de la demanda inmobiliaria por los 
+servicios públicos, de programación de la cobertura de necesidades y de intervenciones de 
+verificación y control, que tienen por objeto identificar, en un ámbito territorial o sectorial 
+determinado, la mejor solución para satisfacer las necesidades contrastadas de edificios de 
+uso administrativo en el ámbito geográfico o sectorial considerado, con asunción de las 
+restricciones económicas, funcionales o de naturaleza cultural o medioambientales que se 
+determinen.
+
+## Ficha `sub_div_038` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:1e4fc6d2159a · fuente: - · ingesta: - -->
+
+Artículo 142.  Competencia.
+1. La competencia para enajenar los bienes muebles del Patrimonio del Estado 
+corresponde al titular del departamento o al presidente o director del organismo público que 
+los tuviese afectados o adscritos o los hubiera venido utilizando.
+2. El acuerdo de enajenación implicará la desafectación de los bienes y su baja en 
+inventario.
+
+Artículo 143.  Procedimiento.
+1. La enajenación tendrá lugar mediante subasta pública por bienes individualizados o 
+por lotes. No obstante, cuando el ministerio u organismo considere de forma razonada que 
+se trata de bienes obsoletos, perecederos o deteriorados por el uso o concurra alguna de las 
+circunstancias previstas en el artículo 137.4 de esta ley, la enajenación podrá efectuarse de 
+forma directa.
+2. Se considerarán obsoletos o deteriorados por el uso, a efectos del número anterior, 
+aquellos bienes cuyo valor en el momento de su tasación para venta sea inferior al 25 por 
+ciento del de adquisición.
+3. Los bienes muebles podrán ser cedidos gratuitamente por el departamento u 
+organismo respectivo a otras Administraciones públicas o a organismos o instituciones 
+públicas o privadas sin ánimo de lucro, sin las limitaciones previstas en la sección 5.ª, 
+cuando no hubiera sido posible venderlos o entregarlos como parte del precio de otra 
+adquisición, o cuando se considere de forma razonada que no alcanzan el 25 por ciento del 
+valor que tuvieron en el momento de su adquisición.
+Si no fuese posible o no procediese su venta o cesión, podrá acordarse su destrucción, 
+inutilización o abandono. El acuerdo de cesión llevará implícita la desafectación de los 
+bienes.
+4. Se aplicarán supletoriamente a las subastas de muebles las normas de procedimiento 
+establecidas en el artículo 137 de esta ley.
+5. La enajenación de bienes muebles por las entidades públicas empresariales 
+vinculadas a la Administración General del Estado se regirá, en primer término, por lo 
+establecido en sus normas de creación o en sus estatutos.
+Sección 4.ª Enajenación de derechos de propiedad incorporal
+
+Artículo 144.  Enajenación de derechos de propiedad incorporal.
+1. El órgano competente para la enajenación de los derechos de propiedad incorporal de 
+titularidad de la Administración General del Estado será el Ministro de Hacienda, a iniciativa, 
+en su caso, del titular del departamento que los hubiese generado o que tuviese 
+encomendada su administración y explotación.
+2. La enajenación de los derechos de propiedad incorporal de los organismos públicos 
+se efectuará por su presidente o director.
+3. La enajenación se verificará mediante subasta pública. No obstante, cuando concurra 
+alguna de las circunstancias previstas en el artículo 137.4 de esta ley, la enajenación podrá 
+efectuarse de forma directa.
+4. Se aplicarán supletoriamente a las subastas de estos derechos las normas de 
+procedimiento establecidas en el artículo 137 de esta ley.
+Sección 5.ª Cesión gratuita de bienes o derechos
+
+Artículo 145.  Concepto.
+1. Los bienes y derechos patrimoniales de la Administración General del Estado cuya 
+afectación o explotación no se juzgue previsible podrán ser cedidos gratuitamente, para la 
+realización de fines de utilidad pública o interés social de su competencia, a comunidades 
+autónomas, entidades locales, fundaciones públicas o asociaciones declaradas de utilidad 
+pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2023 –
+2. Igualmente, estos bienes y derechos podrán ser cedidos a Estados extranjeros y 
+organizaciones internacionales, cuando la cesión se efectúe en el marco de operaciones de 
+mantenimiento de la paz, cooperación policial o ayuda humanitaria y para la realización de 
+fines propios de estas actuaciones.
+3. La cesión podrá tener por objeto la propiedad del bien o derecho o sólo su uso. En 
+ambos casos, la cesión llevará aparejada para el cesionario la obligación de destinar los 
+bienes al fin expresado en el correspondiente acuerdo. Adicionalmente, esta transmisión 
+podrá sujetarse a condición, término o modo, que se regirán por lo dispuesto en el Código 
+Civil.
+4. Cuando la cesión tenga por objeto la propiedad del bien o derecho sólo podrán ser 
+cesionarios las comunidades autónomas, entidades locales o fundaciones públicas.
+
+Artículo 146.  Competencia.
+1. La cesión de bienes de la Administración General del Estado se acordará por el 
+Ministro de Hacienda, a propuesta de la Dirección General del Patrimonio del Estado y 
+previo informe de la Abogacía del Estado.
+2. No obstante, cuando la cesión se efectúe a favor de fundaciones públicas y 
+asociaciones declaradas de utilidad pública la competencia para acordarla corresponderá al 
+Consejo de Ministros.
+
+Artículo 147.  Cesión de bienes de los organismos públicos.
+1. Con independencia de las cesiones previstas en el artículo 143.3 de esta ley, los 
+organismos públicos vinculados a la Administración General del Estado sólo podrán ceder 
+gratuitamente la propiedad o el uso de bienes o derechos de su titularidad cuando tuviesen 
+atribuidas facultades para su enajenación y no se hubiese estimado procedente su 
+incorporación al patrimonio de la Administración General del Estado. Sólo podrán ser 
+cesionarios aquellas entidades y organizaciones previstas en el artículo 145 de esta ley.
+2. Serán competentes para acordar la cesión de los bienes los órganos que lo fueran 
+para su enajenación, previo informe favorable de la Dirección General del Patrimonio del 
+Estado o, en los casos previstos en el apartado 2 del artículo anterior, previa autorización del 
+Consejo de Ministros.
+
+## Ficha `sub_div_039` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:0a5d8f08274f · fuente: - · ingesta: - -->
+
+Artículo 154.  Procedimiento para la permuta de bienes y derechos.
+1. Serán de aplicación a la permuta las normas previstas para la enajenación de bienes y 
+derechos, salvo lo dispuesto en cuanto a la necesidad de convocar concurso o subasta 
+pública para la adjudicación.
+2. No obstante, el órgano competente para la permuta podrá instar la presentación de 
+ofertas de inmuebles o derechos para permutar, mediante un acto de invitación al público al 
+que se dará difusión a través del "Boletín Oficial del Estado" y de cualesquiera otros medios 
+que se consideren adecuados.
+3. En el caso de presentación de ofertas a través del procedimiento previsto en el 
+apartado anterior, la selección de la adjudicataria se realizará de acuerdo con lo establecido 
+en el pliego de condiciones previamente elaborado.
+4. La diferencia de valor entre los bienes a permutar podrá ser abonada en metálico o 
+mediante la entrega de otros bienes o derechos de naturaleza distinta.
+TÍTULO VI
+Coordinación y optimización de la utilización de los edificios administrativos
+CAPÍTULO I
+Normas generales
+
+Artículo 155.  Edificios administrativos.
+1. Tendrán la consideración de edificios administrativos los siguientes:
+a) Los edificios destinados a oficinas y dependencias auxiliares de los órganos 
+constitucionales del Estado y de la Administración General del Estado y sus organismos 
+públicos.
+b) Los destinados a otros servicios públicos que se determinen reglamentariamente.
+c) Los edificios del Patrimonio del Estado que fueren susceptibles de ser destinados a 
+los fines expresados en los párrafos anteriores, independientemente del uso a que 
+estuvieren siendo dedicados.
+2. A los efectos previstos en este título, se asimilan a los edificios administrativos los 
+terrenos adquiridos por la Administración General del Estado y sus organismos públicos para 
+la construcción de inmuebles destinados a alguno de los fines señalados en los párrafos a) y 
+b) anteriores.
+
+Artículo 156.  Principios de la gestión de los edificios administrativos.
+La gestión de los edificios administrativos por la Administración General del Estado y sus 
+organismos públicos se inspirará en el principio de adecuación a las necesidades de los 
+servicios públicos y se realizará con sujeción a los siguientes criterios y principios:
+a) Planificación global e integrada de las necesidades de inmuebles de uso 
 administrativo.
-2. La demanda deberá fundarse en todo caso en alguno de los motivos siguientes:
-a) Lesión, cuando la cantidad fijada como justo precio sea inferior o superior en más de 
-una sexta parte al que en tal concepto se haya alegado por el demandante en el expediente 
-de justiprecio.
-b) Vicio sustancial de forma o violación u omisión de los preceptos establecidos en la 
+b) Eficiencia y racionalidad en su utilización.
+c) Rentabilidad de las inversiones, considerando el impacto de las características de los 
+inmuebles en su utilización por los ciudadanos y en la productividad de los servicios 
+administrativos vinculados a los mismos.
+d) De imagen unificada, que evidencie la titularidad de los edificios, y que transmita los 
+valores de austeridad, eficiencia y dignidad inherentes al servicio público.
+e) De coordinación por el Ministerio de Hacienda de los aspectos económicos de los 
+criterios anteriores y de verificación por dicho departamento del cumplimiento de los mismos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2026 –
+CAPÍTULO II
+Órganos de coordinación
+
+Artículo 157.  Ministro de Hacienda y Administraciones Públicas.
+La coordinación de la gestión de los edificios administrativos utilizados por la 
+Administración General del Estado y sus organismos públicos corresponde al Ministro de 
+Hacienda y Administraciones Públicas con la asistencia de la Comisión de Coordinación 
+financiera de Actuaciones Inmobiliarias y Patrimoniales.
+
+## Ficha `sub_div_040` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:ea82d1861122 · fuente: - · ingesta: - -->
+
+Artículo 170.  Competencias del Ministerio de Hacienda.
+1. Corresponde al Ministro de Hacienda la fijación de criterios para la gestión de los 
+bienes y derechos del patrimonio empresarial de la Administración General del Estado, de 
+acuerdo con las políticas sectoriales que, en su caso, adopte el Ministerio a que estén 
+vinculados o adscritos o al que corresponda la tutela de las sociedades previstas en el 
+artículo 166.2 de esta ley, de conformidad con los principios de eficiencia económica en la 
+prosecución del interés público, así como proponer al Consejo de Ministros el otorgamiento 
+de las autorizaciones a que se refiere el artículo anterior.
+2. El Ministerio de Hacienda ejercerá, en la forma que reglamentariamente se determine 
+y sin perjuicio de las competencias en materia presupuestaria y de control financiero, la 
+representación de los intereses económicos generales de la Administración General del 
+Estado en las Entidades a que se refieren los párrafos a) y b) del artículo 166.1 de esta ley, 
+para la adecuada acomodación de la gestión de los patrimonios públicos que les han sido 
+atribuidos a las estrategias generales fijadas por el Gobierno y a los criterios definidos según 
+lo dispuesto en el apartado anterior de este artículo.
+3. El Ministro de Hacienda podrá dar instrucciones a quienes ostenten en la Junta 
+General de las sociedades mercantiles la representación de las acciones de titularidad de la 
+Administración General del Estado y sus organismos públicos sobre la aplicación de las 
+reservas disponibles o del resultado del ejercicio de las citadas sociedades cuando, de 
+acuerdo con lo previsto en el Real Decreto Legislativo 1564/1989, de 22 de diciembre, por el 
+que se aprueba el texto refundido de la Ley de Sociedades Anónimas, sea posible dicha 
+aplicación.
+4. Corresponde a la Dirección General del Patrimonio del Estado la tenencia y 
+administración de las acciones y participaciones sociales en las sociedades mercantiles en 
+que participe la Administración General del Estado, la formalización de los negocios de 
+adquisición y enajenación de las mismas, y la propuesta de actuaciones sobre los fondos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2032 –
+propios de las entidades públicas que impliquen reducción o incremento del mismo como 
+contrapartida a operaciones que supongan la escisión o fusión de actividades o bien la 
+incorporación de bienes al Patrimonio de la Administración General del Estado o la 
+aportación de bienes de ésta a las citadas entidades públicas.
+5. Corresponde a la Intervención General de la Administración del Estado el control de 
+carácter finan ciero de las entidades integradas en el sector público empresarial, de 
+conformidad con lo previsto en el artículo 17 del Real Decreto Legislativo 1091/1988, de 23 
+de septiembre, por el que se aprueba el texto refundido de la Ley General Presupuestaria.
+
+Artículo 171.  Adquisición de títulos valores.
+1. La adquisición por la Administración General del Estado de títulos representativos del 
+capital de sociedades mercantiles, sea por suscripción o compra, así como de futuros u 
+opciones, cuyo activo subyacente esté constituido por acciones, se acordará por el Ministro 
+de Hacienda, previa autorización, en su caso, del Consejo de Ministros, en los supuestos 
+que así lo establezca esta ley u otras que resulten de aplicación, con informe previo de la 
+Dirección General del Patrimonio del Estado.
+2. Serán competentes para acordar la adquisición o suscripción de títulos representativos 
+del capital de sociedades mercantiles por organismos públicos vinculados a la 
+Administración General del Estado o dependientes de ella sus directores o presidentes, 
+previa autorización del Consejo de Ministros, cuando resulte necesaria conforme a lo 
+previsto en el artículo 169 de esta ley.
+3. El acuerdo de adquisición por compra determinará los procedimientos para fijar el 
+importe de la misma según los métodos de valoración comúnmente aceptados. Cuando los 
+títulos o valores cuya adquisición se acuerde coticen en algún mercado secundario 
+organizado, el precio de adquisición será el correspondiente de mercado en el momento y 
+fecha de la operación.
+No obstante, en el supuesto que los servicios técnicos designados por el Director 
+General del Patrimonio del Estado o por el presidente o director del organismo público que 
+efectúe la adquisición estimaran que el volumen de negociación habitual de los títulos no 
+garantiza la adecuada formación de un precio de mercado podrán proponer, motivadamente, 
+la adquisición y determinación del precio de los mismos por otro método legalmente 
+admisible de adquisición o valoración.
+Cuando la adquisición de títulos tenga por finalidad obtener la plena propiedad de 
+inmuebles o de parte de los mismos por el Estado o sus organismos públicos la valoración 
+de estas participaciones exigirá la realización de la tasación de los bienes inmuebles.
+
+Artículo 172.  Constitución y disolución de sociedades.
+Las normas del artículo anterior serán también de aplicación a la constitución o, en los 
+supuestos previstos en los números 1.º, 3.º , 6.º y 7.º del apartado 1 del artículo 260 del Real 
+Decreto Legislativo 1564/1989, de 22 de diciembre, por el que se aprueba el texto refundido 
+de la Ley de Sociedades Anónimas, a la disolución de sociedades por la Administración 
+General del Estado o sus organismos públicos.
+El órgano competente para acordar la constitución o disolución podrá autorizar la 
+aportación de bienes o derechos patrimoniales o determinar el destino del haber social de la 
+sociedad cuya disolución se acuerde.
+
+Artículo 173.  Administración de los títulos valores.
+1. Compete al Ministerio de Hacienda, a través de la Dirección General del Patrimonio 
+del Estado, el ejercicio de los derechos que correspondan a la Administración General del 
+Estado como partícipe directa de empresas mercantiles, tengan o no la condición de 
+sociedades mercantiles estatales. Asimismo, corresponde a la Dirección General del 
+Patrimonio del Estado la formalización, en nombre de la Administración General del Estado, 
+de las adquisiciones o enajenaciones de títulos representativos del capital.
+2. El Ministerio de Hacienda, por medio de dicha Dirección General, podrá dar a los 
+representantes del capital estatal en los consejos de administración de dichas empresas las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2033 –
+instrucciones que considere oportunas para el adecuado ejercicio de los derechos inherentes 
+a la titularidad de las acciones.
+3. Los títulos o los resguardos de depósito correspondientes se custodiarán en el 
+Ministerio de Hacienda.
+
+## Ficha `sub_div_041` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:614a2893a528 · fuente: - · ingesta: - -->
+
+Artículo 161.  Programas de actuación.
+El Consejo de Ministros aprobará, a propuesta del de Hacienda, programas anuales de 
+actuación para la optimización del uso de los edificios administrativos y la cobertura de las 
+nuevas necesidades a través de la construcción, adquisición o arrendamiento de inmuebles.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2028 –
+
+Artículo 162.  Planes de optimización.
+1. La elaboración de planes para la optimización del uso de los edificios de uso 
+administrativo será acordada por la Dirección General del Patrimonio del Estado, de acuerdo 
+con las previsiones del programa anual de actuación.
+2. El ámbito de los planes de optimización podrá determinarse territorial o 
+sectorialmente: en este último caso, comprenderá los inmuebles afectados o adscritos a un 
+determinado departamento u organismo, y su objetivo último será la utilización más eficiente 
+del conjunto de inmuebles incluidos en el mismo.
+3. Los planes comprenderán un análisis detallado de la situación, características y nivel 
+de ocupación de los inmuebles a que se refieran, y las medidas y actuaciones que se 
+consideren más adecuadas para la optimización de su uso, incluidas, en su caso, propuestas 
+de recolección de unidades y efectivos, afectaciones, desafectaciones, adscripciones, 
+desadscripciones o incorporaciones al patrimonio de la Administración General del Estado 
+de bienes propios de organismos públicos, con fijación del calendario para su ejecución.
+4. El plan de optimización será trasladado a los ministerios u organismos afectados, para 
+que, en el plazo de un mes, manifiesten su conformidad o formulen alegaciones. 
+Transcurrido este plazo o evacuado el trámite, el Ministro de Hacienda y Administraciones 
+Públicas, previo informe de la Comisión de Coordinación financiera de Actuaciones 
+Inmobiliarias y Patrimoniales, elevará el plan al Consejo de Ministros para su aprobación.
+5. La ejecución de las medidas contenidas en el plan competerá a las unidades a las que 
+afecte; deberá la Dirección General del Patrimonio del Estado velar por el cumplimiento de 
+los plazos previstos en el plan. A estos efectos, podrá instar de los órganos que en cada 
+caso sean competentes la adopción de las correspondientes medidas de optimización y 
+elevar al Ministro de Hacienda los informes o propuestas que estime pertinentes en relación 
+a la misma.
+6. La Dirección General del Patrimonio del Estado financiará con cargo a sus créditos 
+presupuestarios del programa de gestión del patrimonio del Estado, las actuaciones de los 
+planes de optimización, cuya financiación no se haya atribuido expresamente a ninguna de 
+las entidades incluidas en el plan.
+Cuando de la ejecución de las operaciones de optimización se deriven ahorros o gastos 
+adicionales para las entidades integrantes del plan de optimización, la Dirección General del 
+Patrimonio del Estado dará cuenta a la Dirección General de Presupuestos de la 
+cuantificación estimada, debidamente anualizada, de estos ahorros o gastos, para que sea 
+tenida en cuenta en la presupuestación anual mediante las consiguientes bajas y altas de 
+créditos.
+
+Artículo 163.  Potestades de la Dirección General del Patrimonio del Estado.
+Para la determinación del grado de utilización de los edificios de uso administrativo y 
+comprobación de su estado, así como para la elaboración de los planes de optimización 
+inmobiliaria y control y supervisión de su ejecución, la Dirección General del Patrimonio del 
+Estado podrá recabar informes a los departamentos y organismos que los tengan afectados 
+o adscritos, realizar visitas de inspección, y solicitar al Registro Central de Personal datos 
+sobre los efectivos destinados en las unidades que los ocupen.
+
+Artículo 164.  Subordinación de la gestión inmobiliaria a la ejecución de los planes.
+No se podrán concertar o autorizar nuevas adquisiciones, arrendamientos, afectaciones 
+o adscripciones de edificios de uso administrativo con destino a los ministerios u organismos 
+públicos, en tanto no se ejecuten los planes de optimización que les afecten, con 
+cumplimiento de la totalidad de sus previsiones, salvo que concurran razones de urgente 
+necesidad, apreciadas por la Comisión de Coordinación financiera de Actuaciones 
+Inmobiliarias y Patrimoniales.
+
+Artículo 165.  Verificación de proyectos de obras.
+La aprobación de proyectos de construcción, transformación o rehabilitación de edificios 
+administrativos requerirá informe favorable del Ministro de Hacienda cuando su coste exceda 
+de 10 millones de euros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2029 –
+TÍTULO VII
+Patrimonio empresarial de la Administración General del Estado
+CAPÍTULO I
+Disposiciones generales
+
+## Ficha `sub_div_042` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:ac91790e5452 · fuente: - · ingesta: - -->
+
+Artículo 174.  Competencia para la enajenación de títulos representativos de capital.
+1. La enajenación por la Administración General del Estado de títulos representativos del 
+capital de sociedades mercantiles se acordará por el Ministro de Hacienda, previa 
+autorización, en su caso, del Consejo de Ministros en los supuestos a que se refiere el 
+artículo 169 de esta ley.
+2. Respecto de los títulos que sean propiedad de los organismos públicos vinculados a la 
+Administración General del Estado o dependientes de ella, serán competentes para acordar 
+su enajenación sus directores o presidentes, previa autorización del Consejo de Ministros o 
+en los supuestos a que se refiere el artículo 169 de esta ley.
+
+Artículo 175.  Procedimiento para la enajenación de títulos representativos de capital.
+1. La enajenación de valores representativos del capital de sociedades mercantiles que 
+sean de titularidad de la Administración General del Estado o de sus organismos públicos se 
+podrá realizar en mercados secundarios organizados, o fuera de los mismos, de conformidad 
+con la legislación vigente y por medio de cualesquiera actos o negocios jurídicos.
+2. Para llevar a cabo dicha enajenación, los valores representativos de capital se podrán 
+vender por la Administración General del Estado o sus organismos públicos, o se podrán 
+aportar o transmitir a una sociedad mercantil estatal o entidad pública empresarial cuyo 
+objeto social comprenda la tenencia, administración, adquisición y enajenación de acciones y 
+participaciones en entidades mercantiles. También se podrá celebrar un convenio de gestión 
+por el que se concreten los términos en los que dicha sociedad estatal pueda proceder a la 
+venta de valores por cuenta de la Administración General del Estado o de organismos 
+públicos. La instrumentación jurídica de la venta a terceros de los títulos se realizará en 
+términos ordinarios del tráfico privado, ya sea al contado o con precio aplazado cuando 
+concurran garantías suficientes para el aplazamiento.
+3. En el supuesto de títulos o valores que coticen en mercados secundarios organizados, 
+cuando el importe de los títulos que se pretende enajenar no puedan considerarse una 
+auténtica inversión patrimonial ni represente una participación relevante en el capital de la 
+sociedad anónima, la Dirección General del Patrimonio del Estado o el organismo público 
+titular de los mismos podrá enajenarlos mediante encargo a un intermediario financiero 
+legalmente autorizado. En este supuesto, las comisiones u honorarios de la operación se 
+podrán deducir del resultado bruto de la misma, ingresándose en el Tesoro el rendimiento 
+neto de la enajenación.
+4. El importe de la enajenación se determinará según los métodos de valoración 
+comúnmente aceptados. Cuando los títulos o valores cuya enajenación se acuerde coticen 
+en algún mercado secundario organizado, el precio de enajenación será el correspondiente 
+al valor que establezca el mercado en el momento y fecha de la operación.
+No obstante, en el supuesto que los servicios técnicos designados por el Director 
+General del Patrimonio del Estado o por el presidente o director del organismo público que 
+efectúe la enajenación estimaran que el volumen de negociación habitual de los títulos no 
+garantiza la adecuada formación de un precio de mercado podrán proponer, razonadamente, 
+la enajenación y determinación del precio de los mismos por otro método legalmente 
+admisible de adquisición o valoración.
+5. Cuando los títulos y valores que se pretenda enajenar no coticen en mercados 
+secundarios organizados, o en el supuesto previsto en el segundo párrafo del apartado 4 del 
+presente artículo, el órgano competente para la autorización de la enajenación determinará 
+el procedimiento de venta que, normalmente, se realizará por concurso o por subasta. No 
+obstante, el órgano competente podrá acordar la adjudicación directa cuando concurra 
+alguno de los siguientes supuestos:
+a) Existencia de limitaciones estatutarias a la libre transmisibilidad de las acciones, o 
+existencia de derechos de adquisición preferente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2034 –
+b) Cuando el adquirente sea cualquier persona jurídica de derecho público o privado 
+perteneciente al sector público.
+c) Cuando fuera declarada desierta una subasta o ésta resultase fallida como 
+consecuencia del incumplimiento de sus obligaciones por parte del adjudicatario. En este 
+caso la venta directa deberá efectuarse en el plazo de un año desde la celebración de la 
+subasta, y sus condiciones no podrán diferir de las publicitadas para la subasta o de aquéllas 
+en que se hubiese producido la adjudicación.
+d) Cuando la venta se realice a favor de la propia sociedad en los casos y con las 
+condiciones y requisitos establecidos en el artículo 75 y siguientes del Real Decreto 
+Legislativo 1564/1989, de 22 de diciembre, por el que se aprueba el texto refundido de la Ley 
+de Sociedades Anónimas, o cuando se realice a favor de otro u otros partícipes en la 
+sociedad. En este último caso los títulos deberán ser ofrecidos a la sociedad que deberá 
+distribuirlos entre los partícipes interesados en la adquisición, en la parte proporcional que 
+les corresponda de acuerdo con su participación en el capital social.
+El precio de la enajenación se fijará por el órgano competente para autorizar la misma, 
+sin que su cuantía pueda ser inferior al importe que resulte de la valoración efectuada por la 
+Dirección General del Patrimonio del Estado o, en el supuesto previsto en el párrafo a), al 
+que resulte del procedimiento establecido por los estatutos de la sociedad para la valoración 
+de los títulos.
+6. Los valores que la Administración General del Estado o sus organismos públicos 
+transmitan o aporten a una sociedad estatal a los efectos previstos en el apartado 2 de este 
+artículo se registrarán en la contabilidad de dicha sociedad estatal al valor neto contable que 
+figure en las cuentas del transmitente, sin que sea de aplicación lo establecido en el artículo 
+38 del Real Decreto Legislativo 1564/1989, de 22 de diciembre, por el que se aprueba el 
+texto refundido de la Ley de Sociedades Anónimas.
+CAPÍTULO II
+Disposiciones especiales para las sociedades a que se refiere el artículo 166.2 
+de esta ley
+
+## Ficha `sub_div_043` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:c24c30f6d818 · fuente: - · ingesta: - -->
+
+Artículo 166.  Ámbito de aplicación.
+1. Las disposiciones de este título serán de aplicación a las siguientes entidades:
+a) Las entidades públicas empresariales, a las que se refiere la Sección 3.ª del capítulo 
+III del Título II de la Ley de Régimen Jurídico del Sector Público.
+b) Las entidades de Derecho público vinculadas a la Administración General del Estado 
+o a sus organismos públicos cuyos ingresos provengan, al menos en un 50 por ciento, de 
+operaciones realizadas en el mercado.
+c) Las sociedades mercantiles estatales, entendiendo por tales aquellas sobre la que se 
+ejerce control estatal:
+1.º Bien porque la participación directa en su capital social de la Administración General 
+del Estado o algunas de las entidades que, conforme a lo dispuesto en el artículo 84 de la 
+Ley de Régimen Jurídico del Sector Público integran el sector público institucional estatal, 
+incluidas las sociedades mercantiles estatales, sea superior al 50 por 100. Para la 
+determinación de este porcentaje, se sumarán las participaciones correspondientes a la 
+Administración General del Estado y a todas las entidades integradas en el sector público 
+institucional estatal, en el caso de que en el capital social participen varias de ellas.
+2.º Bien porque la sociedad mercantil se encuentre en el supuesto previsto en el 
+artículo 4 de la Ley 24/1988, de 28 de julio, del Mercado de Valores respecto de la 
+Administración General del Estado o de sus organismos públicos vinculados o dependientes.
+2. Las sociedades mercantiles estatales, con forma de sociedad anónima, cuyo capital 
+sea en su totalidad de titularidad, directa o indirecta, de la Administración General del Estado 
+o de sus organismos públicos, se regirán por el presente título y por el ordenamiento jurídico 
+privado, salvo en las materias en que les sean de aplicación la normativa presupuestaria, 
+contable, de control financiero y de contratación.
+3. A los efectos previstos en el presente título, formarán parte del patrimonio empresarial 
+de la Administración General del Estado o de sus organismos públicos, las acciones, títulos, 
+valores, obligaciones, obligaciones convertibles en acciones, derechos de suscripción 
+preferente, contratos financieros de opción, contratos de permuta financiera, créditos 
+participativos y otros susceptibles de ser negociados en mercados secundarios organizados 
+que sean representativos de derechos para la Administración General del Estado o sus 
+organismos públicos, aunque su emisor no esté incluido entre las personas jurídicas 
+enunciadas en el apartado 1 del presente artículo.
+4. También formarán parte del patrimonio de la Administración General del Estado los 
+fondos propios, expresivos de la aportación de capital del Estado, de las entidades públicas 
+empresariales, que se registrarán en la contabilidad patrimonial del Estado como el capital 
+aportado para la constitución de estos organismos. Estos fondos generan a favor del Estado 
+derechos de participación en el reparto de las ganancias de la entidad y en el patrimonio 
+resultante de su liquidación.
+
+Artículo 167.  Régimen patrimonial.
+1. Las entidades a que se refieren los párrafos a) y b) del apartado 1 del artículo anterior 
+ajustarán la gestión de su patrimonio a esta ley. En lo no previsto en ella, se ajustarán al 
+Derecho privado, salvo en materia de bienes de dominio público en que les serán de 
+aplicación las disposiciones reguladoras de estos bienes.
+2. Las entidades a que se refiere el párrafo c) del apartado 1 del artículo anterior 
+ajustarán la gestión de su patrimonio al Derecho privado, sin perjuicio de las disposiciones 
+de esta ley que les resulten expresamente de aplicación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2030 –
+
+## Ficha `sub_div_044` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:a5c812b9bab4 · fuente: - · ingesta: - -->
+
+Artículo 168.  Reestructuración del sector público empresarial.
+1. El Consejo de Ministros, mediante acuerdo adoptado a propuesta del Ministro de 
+Hacienda, podrá acordar la incorporación de participaciones accionariales de titularidad de la 
+Administración General del Estado a entidades de derecho público vinculadas a la 
+Administración General del Estado o a sociedades de las previstas en el artículo 166.2 de 
+esta ley cuya finalidad sea gestionar participaciones accionariales, o de éstas a aquélla. 
+Igualmente, el Consejo de Ministros podrá acordar, a propuesta conjunta del Ministro de 
+Hacienda y del Ministro del departamento al que estén adscritos o corresponda su tutela, la 
+incorporación de participaciones accionariales de titularidad de organismos públicos, 
+entidades de derecho público o de sociedades de las previstas en el artículo 166.2 de esta 
+ley a la Administración General del Estado.
+En todos estos casos, el acuerdo de Consejo de Ministros se adoptará previo informe de 
+la Comisión Delegada del Gobierno para Asuntos Económicos.
+La atribución legal o reglamentaria para que el ejercicio de la titularidad del Estado sobre 
+determinadas participaciones y las competencias inherentes a la misma correspondan a 
+determinado órgano o entidad, se entenderá sustituida a favor de la entidad u órgano que 
+reciba tales participaciones. En los acuerdos que se adopten se podrán prever los términos y 
+condiciones en que la entidad a la que se incorporan las sociedades se subroga en las 
+relaciones jurídicas, derechos y obligaciones que la entidad transmitente mantenga con tales 
+sociedades.
+2. A los efectos de lo dispuesto en el presente artículo, la Administración General del 
+Estado, las entidades de derecho público o las sociedades previstas en el artículo 166.2 de 
+esta ley, adquirirán el pleno dominio de las acciones recibidas desde la adopción del acuerdo 
+correspondiente, cuya copia será título acreditativo de la nueva titularidad, ya sea a efectos 
+del cambio de las anotaciones en cuenta y en acciones nominativas, como a efectos de 
+cualquier otra actuación administrativa, societaria y contable que sea preciso realizar. Las 
+participaciones accionariales recibidas se registrarán en la contabilidad del nuevo titular por 
+el mismo valor neto contable que tenían en el anterior titular a la fecha de dicho acuerdo, sin 
+perjuicio de las correcciones valorativas que procedan al final del ejercicio.
+3. Las operaciones de cambio de titularidad y reordenación interna en el sector público 
+estatal que se realicen en ejecución de este artículo no estarán sujetas a la legislación del 
+mercado de valores ni al régimen de oferta pública de adquisición, y no darán lugar al 
+ejercicio de derechos de tanteo, retracto o cualquier otro derecho de adquisición preferente 
+que estatutaria o contractualmente pudieran ostentar sobre dichas participaciones otros 
+accionistas de las sociedades cuyas participaciones sean transferidas o, en su caso, 
+terceros a esas sociedades. Adicionalmente, la mera transferencia y reordenación de 
+participaciones societarias que se realice en aplicación de esta norma no podrá ser 
+entendida como causa de modificación o de resolución de las relaciones jurídicas que 
+mantengan tales sociedades.
+4. Todas las operaciones societarias, cambios de titularidad y actos derivados de la 
+ejecución de este artículo estarán exentos de cualquier tributo estatal, incluidos tributos 
+cedidos a las comunidades autónomas y recargos autonómicos sobre tributos estatales, o 
+local, sin que en este último caso proceda la compensación a que se refiere el primer párrafo 
+del apartado 2 del artículo 9 de la Ley 39/1988, de 28 de diciembre, Reguladora de las 
+Haciendas Locales.
+5. Los aranceles de los Notarios y Registradores de la propiedad y mercantiles que 
+intervengan los actos derivados de la ejecución del presente artículo se reducirán en un 90 
+por ciento.
+
+Artículo 169.  Competencias del Consejo de Ministros.
+Sin perjuicio de las autorizaciones del Consejo de Ministros a que esta ley y otras 
+específicas someten determinadas actuaciones de gestión del sector público empresarial del 
+Estado, compete al Consejo de Ministros:
+a) Determinar las directrices y estrategias de gestión del sector público empresarial del 
+Estado, en coherencia con la política económica y la estabilidad presupuestaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2031 –
+b) Aprobar planes de reestructuración del sector público empresarial del Estado y 
+ordenar la ejecución de los mismos.
+c) Autorizar reasignaciones del patrimonio inmobiliario susceptible de uso administrativo 
+dentro del ámbito de la Administración General del Estado y sus organismos públicos, 
+cuando se realice como contrapartida a reducciones o incrementos de los fondos propios de 
+los organismos públicos.
+d) Atribuir la tutela de las sociedades previstas en el artículo 166.2 de esta ley a un 
+determinado departamento, o modificar el ministerio de tutela.
+e) Autorizar el objeto social de las sociedades previstas en el artículo 166.2 de esta ley y 
+sus modificaciones.
+f) Autorizar la creación, transformación, fusión, escisión y extinción de sociedades 
+mercantiles estatales, así como los actos y negocios que impliquen la pérdida o adquisición 
+de esta condición por sociedades existentes. En el expediente de autorización deberá 
+incluirse una memoria relativa a los efectos económicos previstos.
+g) Autorizar los actos de adquisición o enajenación de acciones que supongan la 
+adquisición por una sociedad de las condiciones previstas en el artículo 166.2 de esta ley o 
+la pérdida de las mismas.
+h) Autorizar los actos de adquisición o enajenación de acciones de las sociedades a que 
+se refiere el párrafo d) del artículo 166.1 de esta ley cuando impliquen la asunción de 
+posiciones de control, tal y como quedan definidas en el citado artículo, o la pérdida de las 
+mismas.
+i) Autorizar a las entidades a que se refiere el artículo 166 de esta ley y al Ministerio de 
+Hacienda para la suscripción de acuerdos, tales como pactos de sindicación de acciones, 
+que obliguen ejercer los derechos inherentes a los títulos en sociedades mercantiles de 
+común acuerdo con otros accionistas.
+j) Autorizar los actos de adquisición por compra o enajenación de acciones por la 
+Administración General del Estado o sus organismos públicos cuando el importe de la 
+transacción supere los 10 millones de euros.
+k) Autorizar las operaciones de adquisición o enajenación de acciones que conlleven 
+operaciones de saneamiento con un coste estimado superior a 10 millones de euros.
+
+## Ficha `sub_div_045` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:78810da094b1 · fuente: - · ingesta: - -->
+
+Artículo 185.  Iniciativa de las Administraciones para la gestión de bienes públicos.
+En el marco de las relaciones de cooperación y coordinación, y en relación con bienes 
+determinados, las distintas Administraciones públicas podrán solicitar a los órganos 
+competentes de las Administraciones titulares de los mismos la adopción, respecto de éstos, 
+de cuantos actos de gestión patrimonial, como afectaciones, desafectaciones, mutaciones 
+demaniales, adscripciones o desadscripciones, que consideren pueden contribuir al pleno 
+desenvolvimiento y efectividad de los principios recogidos en los artículos 6, 8 y 183 de esta 
+ley.
+CAPÍTULO II
+Convenios entre Administraciones públicas
+
+Artículo 186.  Convenios patrimoniales y urbanísticos.
+La Administración General del Estado y los organismos públicos vinculados a ella o 
+dependientes de la misma podrán celebrar convenios con otras Administraciones públicas o 
+con personas jurídicas de derecho público o de derecho privado pertenecientes al sector 
+público, con el fin de ordenar las relaciones de carácter patrimonial y urbanístico entre ellas 
+en un determinado ámbito o realizar actuaciones comprendidas en esta ley en relación con 
+los bienes y derechos de sus respectivos patrimonios.
+
+Artículo 187.  Libertad de estipulaciones.
+1. Los convenios a que se refiere el artículo anterior podrán contener cuantas 
+estipulaciones se estimen necesarias o convenientes para la ordenación de las relaciones 
+patrimoniales y urbanísticas entre las partes intervinientes, siempre que no sean contrarias al 
+interés público, al ordenamiento jurídico, o a los principios de buena administración.
+2. Los convenios podrán limitarse a recoger compromisos de actuación futura de las 
+partes, revistiendo el carácter de acuerdos marco o protocolos generales, o prever la 
+realización de operaciones concretas y determinadas, en cuyo caso podrán ser 
+inmediatamente ejecutivos y obligatorios para las partes.
+3. Cuando se trate de convenios de carácter inmediatamente ejecutivo y obligatorio, la 
+totalidad de las operaciones contempladas en el mismo se consideran integradas en un 
+único negocio complejo. Su conclusión requerirá el previo informe de la Abogacía del Estado 
+y el cumplimiento de los trámites establecidos en la Ley 30/1992, de 26 de noviembre, de 
+Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo 
+Común y en el Real Decreto Legislativo 1091/1988, de 23 de septiembre, por el que se 
+aprueba el texto refundido de la Ley General Presupuestaria, y los restantes requisitos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2037 –
+procedimentales previstos para las operaciones patrimoniales que contemplen. Una vez 
+firmados, constituirán título suficiente para inscribir en el Registro de la Propiedad u otros 
+registros las operaciones contempladas en los mismos.
+
+Artículo 188.  Competencia.
+1. En el ámbito de la Administración General del Estado será órgano competente para 
+celebrar los convenios a los que se refieren los artículos anteriores el Ministro de Hacienda, 
+a propuesta de la Dirección General del Patrimonio del Estado, y con la autorización del 
+Consejo de Ministros en los casos en que la misma sea necesaria.
+2. Los titulares de los departamentos ministeriales podrán celebrar convenios para la 
+ordenación de las facultades que les correspondan sobre los bienes que tuvieran afectados, 
+previo informe favorable del Ministro de Hacienda.
+3. En el caso de organismos públicos vinculados a la Administración General del Estado 
+o dependientes de ella, serán órganos competentes para celebrar los expresados convenios 
+sus presidentes o directores, previa comunicación al Director General del Patrimonio del 
+Estado. Esta comunicación no será necesaria cuando se trate de organismos públicos cuyos 
+bienes estén exceptuados de incorporación conforme a lo previsto en el apartado 2 del 
+artículo 80 de esta ley.
+CAPÍTULO III
+Régimen urbanístico y gestión de los bienes públicos
+
+Artículo 189.  Comunicación de actuaciones urbanísticas.
+1. Sin perjuicio de las publicaciones que fueren preceptivas, la aprobación inicial, la 
+provisional y la definitiva de instrumentos de planeamiento urbanístico que afecten a bienes 
+de titularidad pública deberán notificarse a la Administración titular de los mismos. Cuando 
+se trate de bienes de titularidad de la Administración General del Estado, la notificación se 
+efectuará al Delegado de Economía y Hacienda de la provincia en que radique el bien.
+2. Los plazos para formular alegaciones o interponer recursos frente a los actos que 
+deban ser objeto de notificación comenzarán a contarse desde la fecha de la misma.
+3. Corresponderá a los secretarios de los ayuntamientos efectuar las notificaciones 
+previstas en este artículo.
+
+Artículo 190.  Ejecución del planeamiento.
+1. Los notarios no podrán autorizar el otorgamiento de escrituras públicas de constitución 
+de juntas de compensación u otras entidades urbanísticas colaboradoras sin que 
+previamente los otorgantes justifiquen ante ellos que la totalidad de la superficie incluida en 
+la unidad de ejecución ha sido plenamente identificada, en cuanto a la titularidad de las 
+fincas que la componen, o que la Delegación de Economía y Hacienda correspondiente ha 
+sido notificada fehacientemente de la existencia de terrenos de titularidad desconocida o no 
+acreditada. Se considerará identificada la titularidad respecto a las fincas calificadas como 
+litigiosas, siempre que se aporten títulos justificativos del dominio.
+2. Las cesiones y demás operaciones patrimoniales sobre bienes y derechos del 
+Patrimonio del Estado que deriven de la ejecución del planeamiento, se regirán por lo 
+dispuesto en la legislación urbanística, con estricta aplicación del principio de 
+equidistribución de beneficios y cargas. Serán órganos competentes para acordarlas los 
+mismos previstos en esta ley para la operación patrimonial de que se trate.
+
+Artículo 190 bis.  Régimen urbanístico de los inmuebles afectados.
+Cuando los instrumentos de ordenación territorial y urbanística incluyan en el ámbito de 
+las actuaciones de urbanización o adscriban a ellas terrenos afectados o destinados a usos 
+o servicios públicos de competencia estatal, la Administración General del Estado o los 
+organismos públicos titulares de los mismos que los hayan adquirido por expropiación u otra 
+forma onerosa participarán en la equidistribución de beneficios y cargas en los términos que 
+establezca la legislación sobre ordenación territorial y urbanística.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2038 –
+
+## Ficha `sub_div_046` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:bf3fedacc6d7 · fuente: - · ingesta: - -->
+
+Artículo 191.  Régimen urbanístico de los inmuebles desafectados.
+1. Cuando los inmuebles del Patrimonio del Estado dejen de estar afectados a un uso o 
+servicio público se procederá a realizar una valoración de los mismos que constará del valor 
+del suelo calculado conforme a las reglas establecidas en la Ley 6/1998, de 13 de abril, 
+sobre Régimen del Suelo y Valoraciones, y del valor de las edificaciones existentes.
+2. El valor resultante servirá de base para convenir con otras Administraciones públicas 
+la obtención de estos inmuebles mediante la aportación de contraprestaciones equivalentes. 
+Entre los criterios que se utilicen para fijar estas contraprestaciones podrá tenerse en cuenta 
+lo previsto en el apartado 2 del artículo 8 de esta ley.
+3. La Administración General del Estado o los organismos públicos titulares de los bienes 
+comunicarán a las autoridades urbanísticas la desafectación de estos inmuebles a los 
+efectos de que por parte de las mismas se proceda a otorgarles la nueva calificación 
+urbanística que corresponda. Esta decisión, que deberá respetar el principio de 
+equidistribución de beneficios y cargas establecido en el artículo 5 de la Ley 6/1998, de 13 
+de abril, sobre Régimen del Suelo y Valoraciones, será coherente con la política urbanística 
+municipal, con el tamaño y situación de los inmuebles, y con cualesquiera otras 
+circunstancias relevantes que pudieran concurrir sobre los mismos.
+4. En el supuesto de que los usos permitidos en los inmuebles desafectados determinen 
+su utilización exclusiva por otra Administración pública, ésta convendrá con la Administración 
+General del Estado o el organismo público que ha desafectado el bien los términos para su 
+obtención, basados en las compensaciones estimadas según lo previsto en el apartado 1 de 
+este artículo, sin perjuicio de lo previsto en la sección 5.ª del capítulo V del título V de esta 
+ley.
+5. Transcurridos dos años desde que se hubiese notificado la desafectación, sin que el 
+planeamiento urbanístico haya otorgado a los inmuebles desafectados la nueva calificación 
+que corresponda de conformidad con lo dispuesto en el apartado 3 de este artículo, el 
+ayuntamiento correspondiente se responsabilizará de su custodia y mantenimiento.
+6. En cualquier caso, si transcurriere el plazo establecido por la legislación urbanística 
+aplicable para instar la expropiación por ministerio de la ley, sin que el planeamiento 
+urbanístico hubiese otorgado una nueva calificación a los bienes desafectados, la 
+Administración General del Estado o el organismo público advertirá a la Administración 
+municipal de su propósito de comenzar el expediente de justiprecio, el cual se iniciará en la 
+forma prevista en dicha legislación.
+TÍTULO IX
+Régimen sancionador
+CAPÍTULO I
+Infracciones y sanciones
+
+Artículo 192.  Infracciones.
+1. Son infracciones muy graves:
+a) La producción de daños en bienes de dominio público, cuando su importe supere la 
+cantidad de un millón de euros.
+b) La usurpación de bienes de dominio público.
+2. Son infracciones graves:
+a) La producción de daños en bienes de dominio público, cuando su importe supere la 
+cantidad de 10.000 euros y no exceda de 1.000.000 de euros.
+b) La realización de obras, trabajos u otras actuaciones no autorizadas en bienes de 
+dominio público, cuando produzcan alteraciones irreversibles en ellos.
+c) La retención de bienes de dominio público una vez extinguido el título que legitima su 
+ocupación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2039 –
+d) El uso común especial o privativo de bienes de dominio público sin la correspondiente 
+autorización o concesión.
+e) El uso de bienes de dominio público objeto de concesión o autorización sin sujetarse a 
+su contenido o para fines distintos de los que las motivaron.
+f) Las actuaciones sobre bienes afectos a un servicio público que impidan o dificulten 
+gravemente la normal prestación de aquél.
+g) El incumplimiento del deber de comunicar la existencia de saldos y depósitos 
+abandonados, conforme al artículo 18 de esta ley.
+h) El incumplimiento de los deberes de colaboración y cooperación establecidos en los 
+artículos 61 y 63 de esta ley.
+i) La utilización de bienes cedidos gratuitamente conforme a las normas de la sección 5.ª 
+del capítulo V del título V de esta ley para fines distintos de los previstos en el acuerdo de 
+cesión.
+3. Son infracciones leves:
+a) La producción de daños en los bienes de dominio público, cuando su importe no 
+exceda de 10.000 euros.
+b) El incumplimiento de las disposiciones que regulan la utilización de los bienes 
+destinados a un servicio público por los usuarios del mismo.
+c) El incumplimiento de las disposiciones que regulan el uso común general de los 
+bienes de dominio público.
+d) El incumplimiento del deber de los titulares de concesiones o autorizaciones de 
+conservar en buen estado los bienes de dominio público.
+e) El incumplimiento de los deberes de colaboración establecidos en el artículo 62 esta 
+ley.
+f) Cualquier otro incumplimiento de las obligaciones establecidas en esta ley.
+
+## Ficha `sub_div_047` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:77eb97ebd526 · fuente: - · ingesta: - -->
+
+Artículo 176.  Ministerio de tutela.
+1. Al autorizar la constitución de una sociedad de las previstas en el artículo 166.2 de 
+esta ley, el Consejo de Ministros podrá atribuir a un ministerio, cuyas competencias guarden 
+una relación específica con el objeto social de la sociedad, la tutela funcional de la misma.
+2. En ausencia de esta atribución expresa corresponderá íntegramente al Ministerio de 
+Hacienda el ejercicio de las facultades que esta ley otorga para la supervisión de la actividad 
+de la sociedad.
+
+Artículo 177.  Relaciones de la Administración General del Estado con las sociedades a que 
+se refiere el artículo 166.2 de esta ley.
+1. Sin perjuicio de las competencias de control que corresponden a la Intervención 
+General de la Administración del Estado, el ministerio de tutela ejercerá el control funcional y 
+de eficacia de las sociedades previstas en el artículo 166.2 de esta ley y será el responsable 
+de dar cuenta a las Cortes Generales de sus actuaciones, en el ámbito de su competencia.
+2. El ministerio de tutela instruirá a la sociedad respecto a las líneas de actuación 
+estratégica y establecerá las prioridades en la ejecución de las mismas, y propondrá su 
+incorporación a los Presupuestos de Explotación y Capital y Programas de Actuación 
+Plurianual, previa conformidad, en cuanto a sus aspectos financieros, de la Dirección 
+General del Patrimonio del Estado, si se trata de sociedades cuyo capital corresponda 
+íntegramente a la Administración General del Estado, o del organismo público que sea titular 
+de su capital.
+3. La Dirección General del Patrimonio del Estado, en el caso de sociedades cuyo capital 
+corresponda en su integridad a la Administración General del Estado, o el organismo público 
+titular de su capital establecerán los sistemas de control que permitan la adecuada 
+supervisión financiera de estas sociedades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2035 –
+4. Para aquellas sociedades en que sea necesario definir un escenario presupuestario, 
+financiero y de actuación a medio plazo, el marco de relaciones con la Administración 
+General del Estado se establecerá preferentemente sobre la base de un convenio o contrato-
+programa de los regulados en el artículo 91 del Real Decreto Legislativo 1091/1988, de 23 
+de septiembre, por el que se aprueba el texto refundido de la Ley General Presupuestaria, a 
+iniciativa del ministerio de tutela o de la Dirección General del Patrimonio del Estado, en el 
+caso de sociedades de la Administración General del Estado, o del organismo público que 
+sea titular de su capital.
+
+Artículo 178.  Instrucciones.
+1. En casos excepcionales, debidamente justificados, el Ministro al que corresponda su 
+tutela podrá dar instrucciones a las sociedades previstas en el artículo 166.2, para que 
+realicen determinadas actividades, cuando resulte de interés público su ejecución.
+2. Cuando las instrucciones que imparta el ministerio de tutela impliquen una variación 
+de los Presupuestos de Explotación y Capital de acuerdo con lo dispuesto en el Real 
+Decreto Legislativo 1091/1988, de 23 de septiembre, por el que se aprueba el texto 
+refundido de la Ley General Presupuestaria, el órgano de administración no podrá iniciar la 
+cumplimentación de la instrucción sin contar con la autorización del órgano competente para 
+efectuar la modificación correspondiente.
+
+Artículo 179.  Responsabilidad.
+Los administradores de las sociedades a las que se hayan impartido instrucciones en los 
+términos previstos en el artículo anterior actuarán diligentemente para su ejecución, y 
+quedarán exonerados de la responsabilidad prevista en el artículo 133 del Real Decreto 
+Legislativo 1564/1989, de 22 de diciembre, por el que se aprueba el texto refundido de la Ley 
+de Sociedades Anónimas si del cumplimiento de dichas instrucciones se derivaren 
+consecuencias lesivas.
+
+Artículo 180.  Administradores.
+1. El ministro al que corresponda la tutela de la sociedad propondrá al Ministro de 
+Hacienda o al organismo público representado en su Junta General, el nombramiento de un 
+número de administradores que represente como máximo, dentro del número de consejeros 
+que determinen los estatutos, la proporción que el Consejo de Ministros establezca cuando 
+acuerde lo previsto en el artículo 169.d) de esta ley.
+2. Los administradores de las sociedades previstas en el artículo 166.2 no se verán 
+afectados por la prohibición establecida en el segundo inciso del artículo 124 del Real 
+Decreto Legislativo 1564/1989, de 22 de diciembre, por el que se aprueba el texto refundido 
+de la Ley de Sociedades Anónimas.
+3. Las sociedades que, de acuerdo con la normativa aplicable estén obligadas a someter 
+sus cuentas a auditoría, deberán constituir una Comisión de Auditoría y Control, dependiente 
+del Consejo, con la composición y funciones que se determinen.
+
+Artículo 181.  Presidente y Consejero Delegado.
+1. Los nombramientos del presidente del consejo de administración y del consejero 
+delegado o puesto equivalente que ejerza el máximo nivel ejecutivo de la sociedad se 
+efectuarán por el consejo de administración, a propuesta del ministro de tutela.
+
+Artículo 182.  Especialidades en las aportaciones no dinerarias.
+En el caso de aportaciones no dinerarias efectuadas por la Administración General del 
+Estado o sus organismos públicos a las sociedades previstas en el artículo 166.2 de esta ley, 
+no será necesario el informe de expertos independientes previsto en el artículo 38 del Real 
+Decreto Legislativo 1564/1989, de 22 de diciembre, por el que se aprueba el Texto 
+Refundido de la Ley de Sociedades Anónimas, que será sustituido por la tasación prevista 
+en el artículo 114 de esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2036 –
+TÍTULO VIII
+Relaciones interadministrativas
+CAPÍTULO I
+Normas generales
+
+Artículo 183.  Principios de las relaciones entre las Administraciones públicas.
+Las Administraciones públicas ajustarán sus relaciones recíprocas en materia patrimonial 
+al principio de lealtad institucional, observando las obligaciones de información mutua, 
+cooperación, asistencia y respeto a las respectivas competencias, y ponderando en su 
+ejercicio la totalidad de los intereses públicos implicados.
+
+Artículo 184.  Conferencia Sectorial de Política Patrimonial.
+Como órgano de cooperación y coordinación entre la Administración General del Estado 
+y las comunidades autónomas en materia patrimonial, se crea la Conferencia Sectorial de 
+Política Patrimonial, que será convocada por el Ministro de Hacienda.
+
+## Ficha `sub_div_048` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:2270c0cf711c · fuente: - · ingesta: - -->
+
+Artículo 193.  Sanciones.
+1. Las infracciones muy graves serán sancionadas con multa de hasta 10 millones de 
+euros, las graves con multa de hasta un millón de euros, y las leves con multa de hasta cien 
+mil euros.
+La infracción contemplada en el párrafo g) del apartado 2 del artículo anterior se 
+sancionará con una multa de hasta 10 euros por cada día de retraso en el cumplimiento del 
+deber de comunicar la existencia de los saldos y depósitos abandonados, a contar desde el 
+trigésimo día natural posterior a aquél en que nazca esa obligación.
+Para graduar la cuantía de la multa se atenderá al importe de los daños causados, al 
+valor de los bienes o derechos afectados, a la reiteración por parte del responsable, y al 
+grado de culpabilidad de éste ; se considerará circunstancia atenuante, que permitirá reducir 
+la cuantía de la multa hasta la mitad, la corrección por el infractor de la situación creada por 
+la comisión de la infracción en el plazo que se señale en el correspondiente requerimiento.
+2. En caso de reincidencia en infracciones graves o muy graves se podrá declarar la 
+inhabilitación del infractor para ser titular de autorizaciones y concesiones por un plazo de 
+uno a tres años.
+3. Con independencia de las sanciones que puedan imponérsele, el infractor estará 
+obligado a la restitución y reposición de los bienes a su estado anterior, con la indemnización 
+de los daños irreparables y perjuicios causados, en el plazo que en cada caso se fije en la 
+resolución correspondiente. El importe de estas indemnizaciones se fijará ejecutoriamente 
+por el órgano competente para imponer la sanción.
+
+Artículo 194.  Prescripción.
+1. Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y 
+las leves a los seis meses.
+Las sanciones impuestas por faltas muy graves prescribirán a los tres años, las 
+impuestas por faltas graves a los dos años y las impuestas por faltas leves al año.
+2. El cómputo de estos plazos se efectuará de conformidad con lo establecido en el 
+artículo 132 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las 
+Administraciones Públicas y del Procedimiento Administrativo Común.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2040 –
+CAPÍTULO II
+Normas procedimentales
+
+Artículo 195.  Órganos competentes.
+1. Las sanciones pecuniarias cuyo importe supere un millón de euros serán impuestas 
+por el Consejo de Ministros.
+2. Corresponde al Ministro de Hacienda imponer las sanciones por las infracciones 
+contempladas en los párrafos g), h) e i) del apartado 2 del artículo 192 y en el párrafo e) del 
+apartado 3 del mismo artículo, cuando las mismas se refieran a bienes y derechos de la 
+Administración General del Estado.
+3. Serán competentes para imponer las sanciones correspondientes a las restantes 
+infracciones los Ministros titulares de los departamentos a los que se encuentren afectados 
+los bienes o derechos, y los presidentes o directores de los organismos públicos que sean 
+sus titulares o que los tengan adscritos.
+
+Artículo 196.  Procedimiento sancionador.
+Para la imposición de las sanciones previstas en este título se seguirá el procedimiento 
+previsto en el Reglamento del procedimiento para el ejercicio de la potestad sancionadora, 
+aprobado por Real Decreto 1398/1993, de 4 de agosto.
+
+## Ficha `sub_div_049` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:3b503c7bd748 · fuente: - · ingesta: - -->
+
+Patrimonio Sindical Acumulado y a las Entidades Gestoras y Servicios Comunes de la
+
+Seguridad Social.
+
+9. El Ministerio de Hacienda y Función Pública podrá acordar la delimitación de ámbitos
+
+de gestión integral referidos a bienes y derechos del Patrimonio del Estado para su ejecución
+
+a través de SEGIPSA, que podrá comprender la realización de cualesquiera actuaciones
+
+previstas en esta ley. Estas actuaciones le serán encargadas conforme al procedimiento
+
+previsto en los apartados anteriores.
+
+10. Las resoluciones por las que se aprueben las tarifas, a las que se refiere el apartado
+
+5 anterior, serán objeto de publicación en el “Boletín Oficial del Estado”, cuando las tarifas
+
+aprobadas resulten aplicables a encargos que puedan ser atribuidos por distintos órganos,
+
+organismos o entidades del sector público estatal, o cuando por su relevancia así lo estime
+
+necesario la autoridad que aprueba las tarifas.
+
+Disposición adicional undécima.  Actualización de cuantías.
+
+Las cuantías de las sanciones pecuniarias reguladas en esta ley y las establecidas, por
+
+razón del valor de los bienes y derechos, para la atribución de competencias de gestión
+
+patrimonial, podrán ser modificadas por las Leyes de Presupuestos Generales del Estado.
+
+Disposición adicional duodécima.  Subrogación del usuario a efectos de contratos de
+
+seguro y responsabilidad civil.
+
+La afectación, adscripción o cesión del uso de un inmueble del Patrimonio del Estado
+
+implicará, en relación con los contratos de seguro que en su caso se hubiesen suscrito sobre NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 2044 –
+
+el bien, la aplicación de lo dispuesto en los artículos 34 y 35 de la Ley 8/1980, de 8 de
+
+octubre, de Contrato de Seguro y conllevará la asunción por aquéllos a cuyo favor se
+
+efectúen las referidas operaciones de la responsabilidad civil que pudiera derivarse de la
+
+titularidad del inmueble.
+
+Disposición adicional decimotercera.  Viviendas oficiales.
+
+Los inmuebles del Patrimonio del Estado utilizados como vivienda oficial tendrán la
+
+consideración de bienes demaniales.
+
+Disposición adicional decimocuarta.  Bienes del Patrimonio Histórico Español.
+
+1. Los bienes pertenecientes al Patrimonio del Estado que tengan la consideración de
+
+bienes del Patrimonio Histórico Español se incluirán en el Inventario General, y se regirán
+
+por esta ley y sus normas de desarrollo, sin perjuicio de las previsiones establecidas en su
+
+legislación especial.
+
+2. Para la adopción de decisiones de carácter patrimonial respecto de estos bienes será
+
+preceptivo el informe del Ministerio de Educación, Cultura y Deporte.
+
+Disposición adicional decimoquinta.  Sistemas especiales de gestión.
+
+1. La adquisición, enajenación y administración de los bienes se podrán encomendar a
+
+sociedades o entidades de carácter público o privado, seleccionadas en la forma prevista por
+
+el Real Decreto Legislativo 2/2000, de 16 de junio, por el que se aprueba el texto refundido
+
+de la Ley de Contratos de las Administraciones Públicas.
+
+Quedarán en todo caso excluidas de la encomienda las actuaciones que supongan el
+
+ejercicio de potestades administrativas.
+
+2. En el caso de enajenación de bienes, se podrá prever que la sociedad a quien se
+
+encomiende la gestión adelante la totalidad o parte del precio fijado para la venta, a reserva
+
+de la liquidación que proceda en el momento en que se consume la operación.
+
+3. En la forma prevista en esta ley para el correspondiente negocio podrán concluirse
+
+acuerdos marco en los que se determinen las condiciones que han de regir las concretas
+
+operaciones de adquisición, enajenación o arrendamiento de bienes que se prevea realizar
+
+durante un período de tiempo determinado. Las operaciones patrimoniales que se realicen al
+
+amparo del acuerdo marco no se someterán a los trámites ya cumplimentados al concluirse
+
+aquél.
+
+4. La adquisición y el arrendamiento de inmuebles podrán efectuarse mediante una
+
+licitación competitiva entre operadores preseleccionados, mediante un procedimiento basado
+
+en la formación de una bolsa permanente de ofertas y la realización de procesos restringidos
+
+de selección entre las incorporadas al sistema. La articulación del sistema y la selección de
+
+ofertas en el seno del mismo se regirán por las siguientes normas:
+
+a) La implementación del sistema se acordará por Orden del Ministro de Hacienda y
+
+Administraciones Públicas en la que se especificarán el tipo de operaciones patrimoniales a
+
+que se refiere; las condiciones particulares de las mismas, de ser procedente; la duración del
+
+sistema, que podrá ser indefinida; y las características y condiciones técnicas, urbanísticas y
+
+jurídicas de los inmuebles susceptibles de incorporarse al sistema y su ubicación.
+
+b) La Orden se publicará en el ''Boletín Oficial del Estado'' y en la sede electrónica del
+
+Ministerio de Hacienda y Administraciones Públicas, sin perjuicio de la posibilidad de utilizar
+
+otros medios de difusión, facilitándose en el anuncio toda la información necesaria para
+
+incorporarse al sistema. El sistema se articulará por medios electrónicos, accediendo al
+
+mismo a través de la sede electrónica del Ministerio de Hacienda y Administraciones
+
+Públicas, y en la Orden Ministerial se facilitarán los datos relativos al equipo electrónico
+
+utilizado y las especificaciones técnicas de conexión, así como los programas y aplicaciones
+
+necesarios para hacer uso del sistema, que serán de descarga gratuita.
+
+c) Durante la vigencia del sistema, y a efectos de ser incluido en él, todo interesado
+
+podrá presentar ofertas indicativas. Sólo se admitirá una oferta por cada inmueble o parte del
+
+mismo susceptible de aprovechamiento independiente y la presentación deberá hacerse por
+
+quien tenga su disponibilidad y capacidad jurídica suficiente para concluir el negocio de que
+
+se trate. El sistema deberá garantizar la confidencialidad de las ofertas presentadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 2045 –
+
+La participación en el sistema de licitación restringida será gratuita para los interesados.
+
+d) Las ofertas indicativas serán evaluadas, a efectos de comprobar su conformidad con
+
+las bases del sistema, en un plazo máximo de quince días a partir de su presentación,
+
+comunicándose al interesado la admisión o el rechazo de la misma.
+
+e) Las ofertas indicativas podrán modificarse, siempre que sigan siendo conformes a las
+
+especificaciones requeridas, o retirarse en cualquier momento, sin penalización.
+
+Cada adquisición o arrendamiento que se pretenda adjudicar será objeto de una
+
+licitación específica dentro del sistema. A estos efectos, deberán definirse las características
+
+concretas del inmueble que se pretende adquirir, las condiciones especiales del contrato, en
+
+su caso, el precio máximo considerado admisible, y los criterios que se aplicarán en la
+
+valoración de las ofertas.
+
+## Ficha `sub_div_050` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:61f86fad4533 · fuente: - · ingesta: - -->
+
+importe neto que corresponda, una vez deducida la comisión pactada.
+
+Téngase en cuenta que esta disposición deja de tener vigencia el 31 de diciembre de 2016,
+
+según establece la disposición final 14 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-
+
+A-2013-13616 .
+
+Disposición adicional décima.  Régimen jurídico de la Sociedad Mercantil Estatal de
+
+Gestión Inmobiliaria de Patrimonio, M.P., S.A.
+
+1. La «Sociedad Mercantil Estatal de Gestión Inmobiliaria de Patrimonio, M.P., S.A.»
+
+(SEGIPSA), cuyo capital social deberá ser íntegramente de titularidad pública, tendrá la
+
+consideración de medio propio instrumental y servicio técnico de la Administración General
+
+del Estado, de los poderes adjudicadores dependientes de ella, de las entidades
+
+pertenecientes al Sector Público estatal que no tengan la consideración de poder
+
+adjudicador, así como de las personas jurídicas de derecho público o privado del sector
+
+público estatal, controladas del mismo modo por la Administración General del Estado,
+
+siempre y cuando se cumplan las condiciones previstas en los artículo 32 y 33 de la Ley
+
+9/2017 y la totalidad del capital o patrimonio de éstas últimas sea totalmente de titularidad
+
+pública. Dicha condición de Medio Propio personificado se establece para la realización de
+
+cualesquiera trabajos o servicios que le sean encargados relativos a la gestión,
+
+administración, explotación, mantenimiento y conservación, transporte, provisión y
+
+sustitución de cajas, custodia, catalogación, tratamiento, consulta, digitalización, retirada y
+
+destrucción certificada de documentación, investigación, inventario, regularización, mejora y
+
+optimización, valoración, tasación, adquisición, enajenación y realización de otros negocios
+
+jurídicos de naturaleza patrimonial sobre cualesquiera bienes y derechos integrantes o
+
+susceptibles de integración en el Patrimonio del Estado o en otros patrimonios del sector
+
+público, así como para la construcción y reforma de inmuebles patrimoniales o de uso
+
+administrativo.
+
+2. Igualmente SEGIPSA tendrá la consideración de medio propio instrumental y servicio
+
+técnico para la realización de los trabajos de formación y mantenimiento del Catastro
+
+Inmobiliario que corresponden a la Dirección General del Catastro en virtud del Real Decreto
+
+Legislativo 1/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley del
+
+Catastro Inmobiliario, cuyo encargo y realización se efectuarán de acuerdo con lo
+
+establecido en esta disposición y en la Ley 9/2017.
+
+Para la realización de los trabajos que se le encarguen encomienden de acuerdo con la
+
+presente disposición, SEGIPSA podrá recabar de la Dirección General del Catastro, en los
+
+términos previstos en el artículo 64 de esta Ley del Catastro Inmobiliario, la información de
+
+que disponga en relación con los bienes o derechos objeto de las actuaciones que se le
+
+hayan encargado sin que sea necesario el consentimiento de los afectados.
+
+3. En virtud de dicho carácter de medio propio, SEGIPSA estará obligada a realizar los
+
+trabajos, servicios, estudios, proyectos, asistencias técnicas, obras y cuantas actuaciones le
+
+encarguen directamente la Administración General del Estado, y las demás entidades
+
+mencionadas en el apartado 1 de esta disposición, en la forma establecida en la presente
+
+disposición. La actuación de SEGIPSA no podrá suponer el ejercicio de potestades
+
+administrativas.
+
+4. El encargo, que en su otorgamiento y ejecución se regirá por lo establecido en esta
+
+disposición y por los artículos 32 y 33 de la Ley de Contratos del Sector Público, establecerá
+
+la forma, términos y condiciones de realización de los trabajos, que se efectuarán por
+
+SEGIPSA con libertad de pactos y sujeción al Derecho privado. Se podrá prever en dicho
+
+encargo que SEGIPSA actúe en nombre y por cuenta de quien le efectúe el encargo que, en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 2043 –
+
+todo momento, podrá supervisar la correcta realización del objeto del encargo. Cuando tenga
+
+por objeto la enajenación de bienes, el encargo determinará la forma de adjudicación del
+
+contrato, y podrá permitir la adjudicación directa en los casos previstos en esta ley. En caso
+
+de que su otorgamiento corresponda a un órgano o entidad que no sea el Ministerio de
+
+Hacienda y Función Pública, requerirá el previo informe favorable de la Dirección General del
+
+Patrimonio del Estado.
+
+5. El importe a pagar por los trabajos, servicios, estudios, proyectos y demás
+
+actuaciones realizadas por medio de SEGIPSA se determinará aplicando a las unidades
+
+ejecutadas las tarifas que hayan sido aprobadas por resolución de la Subsecretaría de
+
+Hacienda y Función Pública, a propuesta de la Dirección General del Patrimonio del Estado.
+
+Dichas tarifas se calcularán conforme a lo previsto en los artículos 32 y 33 de la Ley 9/2017,
+
+según proceda, de manera que representen los costes reales de realización. La
+
+compensación que proceda en los casos en los que no exista tarifa se establecerá,
+
+asimismo, por resolución de la Subsecretaría de Hacienda y Función Pública.
+
+6. Respecto de las materias señaladas en el apartado 1 de esta disposición adicional,
+
+SEGIPSA no podrá participar en los procedimientos para la adjudicación de contratos
+
+convocados por la Administración General del Estado y las demás entidades mencionadas
+
+en dicho apartado 1 de esta disposición, de las que sea medio propio. No obstante, cuando
+
+no concurra ningún licitador, podrá encargarse a SEGIPSA la actividad objeto de licitación
+
+pública.
+
+7. La ejecución mediante encargo de las actividades a que se refiere el apartado 1 de
+
+esta disposición, se realizará por SEGIPSA bien mediante la utilización de sus medios
+
+personales y técnicos, o bien adjudicando cuantos contratos de obras, suministros y
+
+servicios sean necesarios para proporcionar eficazmente las prestaciones que le han sido
+
+encargadas, recurriendo, en este caso, a la contratación externa, sin más limitaciones que
+
+las que deriven de la sujeción de estos contratos a lo previsto en esta disposición adicional y
+
+en los artículos 32.7 y 316 a 320 de la Ley 9/2017, de 8 de noviembre, de Contratos del
+
+Sector Público.
+
+Serán susceptibles de recurso especial en materia de contratación, previo a la
+
+interposición del contencioso-administrativo, la formalización del encargo a SEGIPSA como
+
+medio propio, y los actos y decisiones relacionados en el apartado 2 del artículo 44 de la Ley
+
+9/2017, de 8 de noviembre, de Contratos del sector Público, cuando se refieran a alguno de
+
+los tipos de contratos relacionados en el apartado 1 del mismo artículo.
+
+8. Lo establecido en los apartados anteriores será también de aplicación a los Ministerios
+
+de Trabajo y Economía Social, y de Inclusión, Seguridad Social y Migraciones respecto del
+
+## Ficha `sub_div_051` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:5d7b21aff740 · fuente: - · ingesta: - -->
+
+Artículo 197.  Ejecución de las sanciones.
+
+1. El importe de las sanciones y el cumplimiento de las obligaciones derivadas de las
+
+responsabilidades contraídas podrán ser exigidas por los procedimientos de ejecución
+
+forzosa previstos en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las
+
+Administraciones Públicas y del Procedimiento Administrativo Común.
+
+2. Las multas coercitivas que se impongan para la ejecución forzosa no podrán superar
+
+el veinte por ciento de la sanción impuesta o de la obligación contraída por
+
+responsabilidades, y no podrán reiterarse en plazos inferiores a ocho días.
+
+Disposición adicional primera.  Régimen patrimonial de los órganos constitucionales del
+
+Estado.
+
+La afectación de bienes y derechos del Patrimonio del Estado a los órganos
+
+constitucionales del Estado, así como su desafectación, administración y utilización, se
+
+regirán por las normas establecidas en esta ley para los departamentos ministeriales.
+
+Disposición adicional segunda.  Régimen jurídico del Patrimonio Sindical Acumulado.
+
+El régimen de gestión patrimonial de los bienes que integran el Patrimonio Sindical
+
+Acumulado será el regulado en la Ley 4/1986, de 8 de enero, y demás normas legales
+
+complementarias, aplicándose esta ley y sus normas de desarrollo en todo lo no previsto por
+
+ellas.
+
+Disposición adicional tercera.  Régimen jurídico del Patrimonio de la Seguridad Social.
+
+1. El Patrimonio de la Seguridad Social se regirá por su legislación específica, siendo de
+
+aplicación supletoria lo establecido en esta ley. No obstante lo anterior, las previsiones del
+
+título IX de la misma serán de aplicación directa, si bien los órganos competentes para
+
+imponer las sanciones serán los siguientes:
+
+a) El Consejo de Ministros, las sanciones pecuniarias cuyo importe exceda de un millón
+
+de euros.
+
+b) El Ministro de Trabajo y Asuntos Sociales, las sanciones correspondientes a las
+
+infracciones contempladas en los párrafos h) e i) del apartado 2 del artículo 191, y en el
+
+párrafo e) del apartado 3 de este mismo artículo.
+
+c) El Director General de la Tesorería General de la Seguridad Social, las sanciones
+
+correspondientes a las restantes infracciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 2041 –
+
+2. El inventario de los bienes y derechos que integran el Patrimonio de la Seguridad
+
+Social se llevará de forma que sea susceptible de consolidación con el Inventario General de
+
+Bienes y Derechos del Estado.
+
+Disposición adicional cuarta.  Régimen jurídico del Patrimonio Nacional.
+
+El régimen jurídico del Patrimonio Nacional será el establecido en la Ley 23/1982, de 16
+
+de junio y Reglamento para su aplicación, aprobado por Real Decreto 496/1987, de 18 de
+
+marzo, y disposiciones complementarias, aplicándose con carácter supletorio las
+
+disposiciones de esta ley y sus normas de desarrollo, a las que el organismo "Consejo de
+
+Administración del Patrimonio Nacional" deberá ajustarse en el régimen de gestión de sus
+
+bienes propios.
+
+Disposición adicional quinta.  Régimen patrimonial de determinados organismos públicos.
+
+1. El régimen patrimonial de los organismos públicos a que hacen referencia las
+
+disposiciones adicionales novena y décima de la Ley 6/1997, de 14 de abril, de Organización
+
+y Funcionamiento de la Administración General del Estado, del ente público Puertos del
+
+Estado y de las Autoridades Portuarias, se sujetará a las previsiones de esta ley,
+
+considerándose integrado en el Patrimonio del Estado el patrimonio de estos organismos, en
+
+los términos previstos en el artículo 9 de esta ley.
+
+2. El régimen patrimonial del Instituto Cervantes se regirá por lo establecido en la Ley
+
+7/1991, de 21 de marzo, y en el Reglamento del Instituto aprobado por Real Decreto
+
+1526/1999, de 1 de octubre, entendiéndose realizadas las referencias efectuadas en esta
+
+norma al artículo 48 de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de
+
+la Administración General del Estado a las correspondientes disposiciones de esta ley.
+
+Disposición adicional sexta.  Régimen patrimonial del Instituto para la Vivienda de las
+
+Fuerzas Armadas.
+
+El régimen patrimonial del Instituto para la Vivienda de las Fuerzas Armadas se regirá
+
+por su normativa especial, siendo de aplicación supletoria esta ley.
+
+Disposición adicional séptima.  Bienes afectados al Ministerio de Defensa y Fuerzas
+
+Armadas.
+
+1. El régimen jurídico patrimonial del organismo autónomo “Instituto de Vivienda,
+
+Infraestructura y Equipamiento de la Defensa” se regirá por su normativa especial,
+
+aplicándose supletoriamente esta ley. No obstante, la vigencia del régimen especial de
+
+gestión de bienes inmuebles afectados al Ministerio de Defensa establecido en las normas
+
+reguladoras del organismo se extinguirá transcurridos quince años desde el 1 de enero de
+
+2018.
+
+2. La enajenación de bienes muebles y productos de defensa afectados al uso de las
+
+Fuerzas Armadas se regirá por su legislación especial, aplicándose supletoriamente las
+
+disposiciones de esta Ley y sus normas de desarrollo.
+
+Disposición adicional octava.  Bienes afectados al Ministerio del Interior.
+
+La gestión patrimonial del organismo autónomo «Gerencia de Infraestructuras y
+
+Equipamiento de la Seguridad del Estado» se ajustará a su normativa especial, con
+
+aplicación supletoria de esta Ley. No obstante, la vigencia del régimen especial de gestión
+
+de bienes inmuebles afectados al Ministerio del Interior establecido en las normas
+
+reguladoras del organismo se extinguirá transcurridos 15 años desde el 1 de enero de 2018.
+
+Disposición adicional novena.  Ejecución del programa para la puesta en valor de los
+
+activos inmobiliarios del Estado.
+
+A efectos de activar el cumplimiento de los objetivos definidos por la Comisión para la
+
+Reforma de las Administraciones Públicas que se concretan en la ejecución del Programa
+
+para la Puesta en Valor de los Activos Inmobiliarios del Estado, en los negocios e
+
+instrumentos jurídicos por los que la Dirección General del Patrimonio del Estado encargue a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 2042 –
+
+un tercero la venta, administración o puesta en explotación de bienes patrimoniales, la
+
+retribución de aquél podrá fijarse por referencia a un porcentaje o comisión calculados sobre
+
+el precio de venta que se obtenga o sobre la renta o canon estipulado dentro de los límites e
+
+importes máximos que, en su caso, estuvieran legalmente establecidos. En este caso, la
+
+liquidación que deba practicarse para su ingreso en el Tesoro Público podrá realizarse por el
+
+## Ficha `sub_div_052` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:bcfcf4b2418e · fuente: - · ingesta: - -->
+
+Discapacidad un programa dirigido a promover la mejora de las condiciones educativas de
+
+las personas con discapacidad, con especial atención a los aspectos relacionados con su
+
+desarrollo profesional y a la innovación y la investigación aplicadas a estas políticas, a través
+
+de ayudas directas a los beneficiarios.
+
+En la concesión de estas ayudas, sometidas a los principios de publicidad,
+
+transparencia, concurrencia, objetividad y no discriminación, se tendrán en cuenta
+
+especialmente las necesidades de los solicitantes, así como su idoneidad para obtener el
+
+mayor aprovechamiento posible en términos de vida autónoma, participación social e
+
+inclusión en la comunidad.
+
+El efectivo y los saldos de cuentas corrientes, libretas de ahorro y otros depósitos en
+
+efectivo a que hace referencia el apartado 2 del artículo 18 de esta ley se aplicarán a un
+
+concepto específico del Presupuesto de Ingresos del Estado, pudiéndose generar crédito, de
+
+conformidad con lo establecido en la Ley General Presupuestaria, en el Ministerio de
+
+Derechos Sociales y Agenda 2030 con destino al Real Patronato sobre Discapacidad para
+
+financiar tanto el desarrollo del Programa para la Mejora de Condiciones Educativas de las
+
+Personas con Discapacidad, como para intervenciones de accesibilidad universal.
+
+Disposición transitoria primera.  Régimen transitorio de las concesiones demaniales
+
+vigentes.
+
+Las concesiones demaniales otorgadas con anterioridad a la vigencia de esta ley y cuyo
+
+plazo de duración sea superior al establecido en el artículo 93 de la misma, mantendrán su
+
+vigencia durante el plazo fijado en su otorgamiento, sin que pueda concederse prórroga del
+
+tiempo de duración de las mismas.
+
+Disposición transitoria segunda.  Aplicabilidad del artículo 21.4 de esta ley a donaciones
+
+efectuadas con anterioridad a la entrada en vigor de esta Ley.
+
+La previsión del artículo 21.4 de esta ley surtirá efecto respecto de las disposiciones
+
+gratuitas de bienes o derechos a favor de las Administraciones públicas que se hubieran
+
+perfeccionado antes de la entrada en vigor de la misma, siempre que previamente no se
+
+hubiera ejercitado la correspondiente acción revocatoria.
+
+Disposición transitoria tercera.  Régimen transitorio de los expedientes patrimoniales.
+
+Los expedientes patrimoniales que se encuentren en tramitación, pasarán a regirse por
+
+esta ley desde su entrada en vigor. Los actos de trámite dictados al amparo de la legislación
+
+anterior y bajo su vigencia conservarán su validez, siempre que su mantenimiento no
+
+produzca un efecto contrario a esta ley.
+
+Disposición transitoria cuarta.  Régimen transitorio de la Sociedad Estatal de
+
+Participaciones Industriales.
+
+En el plazo de un año desde la entrada en vigor de esta ley, el Gobierno presentará a las
+
+Cortes Generales un proyecto de ley para la adaptación del régimen jurídico de la Sociedad
+
+Estatal de Participaciones Industriales a los conceptos y principios establecidos en esta ley,
+
+sin perjuicio de sus especialidades, regulándose entre tanto dicha sociedad por sus actuales
+
+normas.
+
+Disposición transitoria quinta.  Inscripción en el Registro de la Propiedad de los bienes
+
+demaniales.
+
+Para el cumplimiento de la obligación de inscripción establecida en el artículo 36 de esta
+
+ley respecto de los bienes demaniales de los que las Administraciones públicas sean
+
+actualmente titulares, éstas tendrán un plazo de cinco años, contados a partir de la entrada
+
+en vigor de esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 2048 –
+
+Disposición derogatoria única.  Derogación normativa.
+
+Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan,
+
+contradigan o resulten incompatibles con lo dispuesto en esta ley, y, en especial, las
+
+siguientes:
+
+a) La Ley 89/1962, de 24 de diciembre, de Bases del Patrimonio del Estado, y su Texto
+
+Articulado, aprobado por Decreto 1022/1964, de 15 de abril.
+
+b) La disposición adicional segunda de la Ley 53/1999, de 28 de diciembre, por la que se
+
+modifica la Ley 13/1995, de 18 de mayo, de Contratos de las Administraciones Públicas.
+
+Disposición final primera.  Modificación de los artículos 48 y 56 y disposición adicional
+
+duodécima de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la
+
+Administración General del Estado.
+
+1. El artículo 48 de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de
+
+la Administración General del Estado queda redactado como sigue:
+
+"
+
+## Ficha `sub_div_053` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:960b93daa540 · fuente: - · ingesta: - -->
+
+f) Todos los interesados admitidos en el sistema y cuyas ofertas indicativas respondan a
+
+los requerimientos definidos para la licitación serán invitados a presentar una oferta para el
+
+contrato específico de adquisición o arrendamiento que se pretenda adjudicar, a cuyo efecto
+
+se les concederá un plazo de cinco días, con indicación de los criterios que se tomarán en
+
+cuenta para la adjudicación y su ponderación.
+
+g) En todo lo no previsto específicamente, se aplicarán las normas que regulan la
+
+celebración de concursos para la adquisición y arrendamiento de inmuebles, salvo lo
+
+establecido en cuanto la apertura pública de las ofertas.
+
+Disposición adicional decimosexta.  Informes de la Dirección General del Patrimonio del
+
+Estado.
+
+La Dirección General del Patrimonio del Estado informará preceptivamente los
+
+anteproyectos de ley y los proyectos de disposiciones de carácter general que afecten a la
+
+regulación de la gestión del Patrimonio del Estado o impliquen la redistribución de masas
+
+patrimoniales entre diversos agentes vinculados a la Administración General del Estado.
+
+Disposición adicional decimoséptima.  Bienes decomisados por tráfico ilícito de drogas y
+
+otros delitos relacionados.
+
+Los bienes decomisados y adjudicados al Estado en virtud de sentencia judicial firme, de
+
+acuerdo con lo establecido en el artículo 374 de la Ley Orgánica 10/1995, de 23 de
+
+noviembre, del Código Penal, se regirán, en primer término, por la normativa específica
+
+reguladora del fondo de bienes decomisados por tráfico ilícito de drogas y otros delitos
+
+relacionados y, de forma supletoria, por esta ley y sus normas de desarrollo.
+
+Disposición adicional decimoctava.  Gestión de la cartera de inversiones financieras y
+
+materiales de determinados organismos públicos.
+
+No serán de aplicación las previsiones de esta ley a la adquisición, administración y
+
+enajenación de los activos que integran la cartera de inversiones financieras y materiales de
+
+aquellos organismos públicos que, por mandato legal, estén obligados a la dotación de
+
+provisiones técnicas y otras reservas de carácter obligatorio.
+
+Disposición adicional decimonovena.  Gestión del Patrimonio de la Vivienda.
+
+Las viviendas y, en general, los bienes inmuebles de titularidad estatal que hubieran
+
+formado parte del patrimonio del extinguido Instituto para la Promoción Pública de la
+
+Vivienda y de la Comisión Liquidadora de Regiones Devastadas, así como las que en
+
+cumplimiento de los programas anuales de promoción pública de viviendas sean construidas
+
+por el Estado, continuarán rigiéndose por sus normas específicas y, supletoriamente, por
+
+esta ley.
+
+En particular, corresponderán a la Dirección General de la Vivienda, la Arquitectura y el
+
+Urbanismo, con sujeción a las citadas normas, las facultades de gestión y disposición de
+
+dichos bienes, incluyendo las de enajenar, arrendar, establecer y cancelar hipotecas y otras
+
+cargas sobre los mismos y, en general, todas aquellas que correspondieran al extinguido
+
+Instituto para la Promoción de la Vivienda, a excepción de la percepción de ingresos, que se
+
+regirá por las mismas normas que son de aplicación a los restantes ingresos del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 2046 –
+
+Disposición adicional vigésima.  Régimen patrimonial de SEPES.
+
+El régimen patrimonial de la Entidad pública empresarial del suelo (SEPES) se regirá por
+
+lo establecido en sus normas de creación o de organización y funcionamiento. En lo no
+
+previsto en ellas será de aplicación lo dispuesto en esta ley.
+
+Disposición adicional vigésima primera.  Bienes de determinadas entidades públicas.
+
+No se entenderán incluidos en el Patrimonio del Estado aquellos activos de entidades
+
+públicas empresariales y otras entidades análogas que estuviesen afectos a la cobertura de
+
+provisiones u otras reservas que viniesen obligadas a constituir o que tengan
+
+funcionalidades específicas según la legislación reguladora de la entidad pública de que se
+
+trate.
+
+Disposición adicional vigésima segunda.  Régimen de incorporación de bienes en
+
+determinados organismos públicos.
+
+El régimen previsto en el artículo 80.3 de esta ley será de aplicación a los organismos
+
+públicos Puertos del Estado y Autoridades Portuarias, Mutualidad General de Funcionarios
+
+Civiles del Estado, Mutualidad General Judicial, Instituto Social de las Fuerzas Armadas y
+
+Mancomunidad de los Canales del Taibilla.
+
+Disposición adicional vigésima tercera.  Régimen patrimonial de los Consorcios de Zona
+
+Franca.
+
+1. Los bienes y derechos de titularidad de los Consorcios de Zona Franca, destinados
+
+específicamente al desarrollo y dinamización económica y social de su área de influencia, no
+
+se consideran integrados en el Patrimonio del Estado y, por tanto, su adquisición, gestión,
+
+explotación, administración y enajenación no se regirá por la normativa reguladora del
+
+patrimonio de las Administraciones Públicas, debiendo respetar, en todo caso, los siguientes
+
+principios:
+
+a) Eficiencia y economía en su gestión;
+
+b) eficacia y rentabilidad en la explotación de estos bienes y derechos;
+
+c) publicidad, transparencia, concurrencia y objetividad en la adquisición explotación y
+
+enajenación;
+
+d) identificación y control a través del inventario y registro correspondiente.
+
+2. Los restantes bienes y derechos del patrimonio de los Consorcios de las Zonas
+
+Francas, tanto propios como adscritos, se regirán por lo dispuesto en la presente Ley.
+
+3. Corresponderá al Pleno acordar los actos de disposición relativos a los bienes o
+
+derechos a que se refiere el apartado 1 y en especial los de adquisición y enajenación, ya
+
+sea a título gratuito u oneroso, cesión o permuta y al Comité Ejecutivo acordar los que sean
+
+de mera administración.
+
+Disposición adicional vigésima cuarta.  Sucesión abintestato del Hospital de Nuestra
+
+Señora de Gracia de Zaragoza.
+
+La declaración como heredero abintestato del Hospital de Nuestra Señora de Gracia de
+
+Zaragoza se realizará por la Diputación General de Aragón.
+
+Disposición adicional vigésima quinta.  Sucesión abintestato de las Diputaciones forales
+
+de los territorios históricos del País Vasco.
+
+La declaración como herederas abintestato de las Diputaciones forales de los Territorios
+
+Históricos del País Vasco se realizará por la Diputación Foral correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+
+– 2047 –
+
+Disposición adicional vigésima sexta.  Programa para la Mejora de las Condiciones
+
+Educativas de las Personas con Discapacidad y destino de los saldos y depósitos
+
+abandonados.
+
+La Administración General del Estado desarrollará a través del Real Patronato sobre
+
+## Ficha `sub_div_054` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:8c144aeaa74c · fuente: - · ingesta: - -->
+
+Artículo 48.  Patrimonio de los Organismos autónomos.
+El régimen patrimonial de los Organismos autónomos será el establecido en la 
+Ley del Patrimonio de las Administraciones Públicas."
+2. El artículo 56 de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de 
+la Administración General del Estado queda redactado como sigue:
+"
+
+## Ficha `sub_div_055` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
+<!-- hash:8efdf6a396f3 · fuente: - · ingesta: - -->
+
+Artículo 56.  Patrimonio de las entidades públicas empresariales.
+El régimen patrimonial de las entidades públicas empresariales será el 
+establecido en la Ley del Patrimonio de las Administraciones Públicas."
+3. La disposición adicional duodécima de la Ley 6/1997, de 14 de abril, de Organización 
+y Funcionamiento de la Administración General del Estado queda redactada como sigue:
+"Disposición adicional duodécima.  Sociedades mercantiles estatales.
+1. Las sociedades mercantiles estatales se regirán íntegramente, cualquiera que 
+sea su forma jurídica, por el ordenamiento jurídico privado, salvo en las materias en 
+que les sean de aplicación la normativa presupuestaria, contable, patrimonial, de 
+control financiero y contratación. En ningún caso podrán disponer de facultades que 
+impliquen el ejercicio de autoridad pública.
+2. Las sociedades mercantiles estatales, con forma de sociedad anónima, cuyo 
+capital sea en su totalidad de titularidad, directa o indirecta, de la Administración 
+General del Estado o de sus Organismos públicos, se regirán por el título VII de la 
+Ley del Patrimonio de las Administraciones Públicas y por el ordenamiento jurídico 
+privado, salvo en las materias en que les sean de aplicación la normativa 
+presupuestaria, contable, de control financiero y de contratación."
+Disposición final segunda.  Títulos competenciales.
+1. Las siguientes disposiciones de esta Ley se dictan al amparo de la competencia 
+exclusiva del Estado en materia de legislación procesal del artículo 149.1.6.ª de la 
+Constitución, y son de aplicación general el artículo 20 bis, apartado 8; artículo 43; y 
+artículo 110, apartado 3.
+2. Las siguientes disposiciones de esta Ley se dictan al amparo del artículo 149.1.8.ª de 
+la Constitución, y son de aplicación general, sin perjuicio de lo dispuesto en los derechos 
+civiles forales o especiales, allí donde existan: Artículo 4; artículo 5, apartados 1, 2 y 4; 
+artículo 7, apartado 1; artículo 15; artículo 17; artículo 18; artículo 20, apartados 2, 3 y 6; 
+artículo 22; artículo 23; artículo 30, apartados 1 y 2; artículo 37, apartados 1, 2 y 3; 
+artículo 38, apartados 1 y 2; artículo 39; artículo 40; artículo 49; artículo 53; artículo 83, 
+apartado 1; artículo 97; artículo 98; y artículo 99, apartado 1.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2049 –
+3. La disposición adicional tercera de esta Ley se dicta al amparo de la competencia 
+atribuida al Estado por del artículo 149.1.17.ª de la Constitución sobre el "régimen 
+económico de la Seguridad Social", y es de aplicación general.
+4. Los apartados 1, 2 y 3 del artículo 24 de esta ley se dictan al amparo de la 
+competencia atribuida al Estado por del artículo 149.1.18.ª de la Constitución sobre la 
+"legislación de expropiación forzosa", y es de aplicación general.
+5. Tienen el carácter de la legislación básica, de acuerdo con lo preceptuado en el 
+artículo 149.1.18.ª de la Constitución, las siguientes disposiciones de esta Ley: artículo 1; 
+artículo 2; artículo 3; artículo 6; artículo 8, apartado 1; artículo 27; artículo 28; artículo 29, 
+apartado 2; artículo 32, apartados 1 y 4; artículo 36, apartado 1; artículo 41; artículo 42; 
+artículo 44; artículo 45; artículo 50; artículo 55; artículo 58; artículo 61; artículo 62; artículo 
+84; artículo 91, apartado 4; artículo 92, apartados 1, 2, y 4; artículo 93, apartados 1, 2, 3 y 4; 
+artículo 94; artículo 97; artículo 98; artículo 100; artículo 101, apartados 1, 3 y 4; artículo 102, 
+apartados 2 y 3; artículo 103, apartados 1 y 3; artículo 106, apartado 1; artículo 107, 
+apartado 1; artículo 109, apartado 3; artículo 121, apartado 4; artículo 183; artículo 184; 
+artículo 189; artículo 190; artículo 190 bis; artículo 191; disposición transitoria primera, 
+apartado 1; disposición transitoria quinta.
+Disposición final tercera.  Carácter básico de las normas de desarrollo.
+Las normas que se promulguen en desarrollo de esta ley podrán tener carácter de 
+básicas cuando constituyan el complemento necesario de artículos que tengan atribuido 
+dicho carácter conforme a lo establecido en la disposición final segunda de esta ley y así se 
+señale en la propia norma de desarrollo.
+Disposición final cuarta.  Competencias de gestión de los bienes de dominio público.
+1. Los departamentos ministeriales y organismos públicos a los que corresponda la 
+gestión y administración del dominio público estatal de carreteras, ferrocarriles, aeropuertos, 
+puertos, montes, aguas, minas, zona marítimo-terrestre, dominio público radioeléctrico y 
+demás propiedades administrativas especiales, ejercerán las competencias establecidas en 
+su legislación específica.
+2. Cuando la administración y gestión de los bienes a que se refiere el apartado anterior 
+estuviese atribuida a una entidad pública empresarial que tuviese atribuidas facultades para 
+su enajenación, o a los organismos públicos Puertos del Estado y Autoridades Portuarias, la 
+desafectación de los mismos deberá comunicarse al Director General del Patrimonio del 
+Estado.
+Disposición final quinta.  Habilitación para el desarrollo reglamentario.
+1. El Consejo de Ministros podrá dictar las normas reglamentarias y disposiciones de 
+carácter general necesarias para el desarrollo y aplicación de esta ley. De igual forma, por 
+real decreto se regularán las especialidades del régimen jurídico patrimonial de los bienes 
+informáticos.
+2. Se autoriza al Ministro de Hacienda para regular los procedimientos y sistemas que 
+permitan la aplicación de medios electrónicos, informáticos y telemáticos a la gestión 
+patrimonial y a la protección y defensa del Patrimonio del Estado.
+Disposición final sexta.  Entrada en vigor.
+La presente ley entrará en vigor a los tres meses de su publicación en el "Boletín Oficial 
+del Estado".NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 44  Ley del Patrimonio de las Administraciones Públicas
+– 2050 –
+
+## Ficha `sub_div_056` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
+<!-- hash:77ba2740f001 · fuente: - · ingesta: - -->
+
+entidades dependientes, que conlleve la formulación periódica de propuestas de
+
+transformación, mantenimiento o extinción.
+
+Ya en el ámbito de la Administración General del Estado, se establece una nueva
+
+clasificación del sector público estatal para los organismos y entidades que se creen a partir
+
+de la entrada en vigor de la Ley, más clara, ordenada y simple, pues quedan reducidos a los
+
+siguientes tipos: organismos públicos, que incluyen los organismos autónomos y las
+
+entidades públicas empresariales; autoridades administrativas independientes, sociedades
+
+mercantiles estatales, consorcios, fundaciones del sector público y fondos sin personalidad
+
+jurídica. La meta es la de sistematizar el régimen hasta ahora vigente en el ámbito estatal y
+
+mejorarlo siguiendo las pautas que se explican a continuación.
+
+En primer lugar, preservando los aspectos positivos de la regulación de los distintos tipos
+
+de entes, de modo que se favorezca la programación de objetivos, el control de eficacia de
+
+los entes públicos y el mantenimiento de los estrictamente necesarios para la realización de
+
+las funciones legalmente encomendadas al sector público.
+
+En segundo lugar, suprimiendo las especialidades que, sin mucha justificación,
+
+propiciaban la excepción de la aplicación de controles administrativos que deben existir en
+
+toda actuación pública, en lo que ha venido en denominarse la «huida del derecho
+
+administrativo». La flexibilidad en la gestión ha de ser compatible con los mecanismos de
+
+control de la gestión de fondos públicos.
+
+Y, en tercer lugar, dedicando suficiente atención a la supervisión de los entes públicos y a
+
+su transformación y extinción, materias éstas que, por poco frecuentes, no habían
+
+demandado un régimen detallado en el pasado. Con ello se resuelve una de las principales
+
+carencias de la Ley de Agencias: la ausencia de una verdadera evaluación externa a la
+
+entidad, que permita juzgar si sigue siendo la forma más eficiente y eficaz posible de cumplir
+
+los objetivos que persiguió su creación y que proponga alternativas en caso de que no sea
+
+así.
+
+De este modo, se establecen dos tipos de controles de las entidades integrantes del
+
+sector público estatal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 45  Ley de Régimen Jurídico del Sector Público
+
+– 2057 –
+
+Una supervisión continua, desde su creación hasta su extinción, a cargo del Ministerio de
+
+Hacienda y Administraciones Públicas que vigilará la concurrencia de los requisitos previstos
+
+en esta Ley.
+
+Un control de eficacia, centrado en el cumplimiento de los objetivos propios de la
+
+actividad de la entidad, que será ejercido anualmente por el Departamento al que esté
+
+adscrita la entidad u organismo público, sin perjuicio del control de la gestión económico
+
+financiera que se ejerza por la Intervención General de la Administración del Estado.
+
+Este sistema, que sigue las mejores prácticas del derecho comparado, permitirá evaluar
+
+de forma continua la pervivencia de las razones que justificaron la creación de cada entidad
+
+y su sostenibilidad futura. Así se evitará tener que reiterar en el futuro el exhaustivo análisis
+
+que tuvo que ejecutar la CORA para identificar las entidades innecesarias o redundantes y
+
+que están en proceso de extinción.
+
+Se incorpora al contenido de la Ley la regulación de los medios propios y servicios
+
+técnicos de la Administración, de acuerdo con lo que en la actualidad se establece en la
+
+normativa de contratos del sector público. Como novedad, la creación de un medio propio o
+
+su declaración como tal deberá ir precedida de una justificación, por medio de una memoria
+
+de la intervención general, de que la entidad resulta sostenible y eficaz, de acuerdo con los
+
+criterios de rentabilidad económica, y que resulta una opción más eficiente que la
+
+contratación pública para disponer del servicio o suministro cuya provisión le corresponda, o
+
+que concurren otras razones excepcionales que justifican su existencia, como la seguridad
+
+pública o la urgencia en la necesidad del servicio. Asimismo, estas entidades deberán estar
+
+identificadas a través de un acrónimo «MP», para mayor seguridad jurídica. Estos requisitos
+
+se aplicarán tanto a los medios propios que se creen en el futuro como a los ya existentes,
+
+estableciéndose un plazo de seis meses para su adaptación.
+
+Bajo la denominación de «organismos públicos», la Ley regula los organismos
+
+autónomos y las entidades públicas empresariales del sector público estatal.
+
+Los organismos públicos se definen como aquéllos dependientes o vinculados a la
+
+Administración General del Estado, bien directamente, bien a través de otro organismo
+
+público, cuyas características justifican su organización en régimen de descentralización
+
+funcional o de independencia, y que son creados para la realización de actividades
+
+administrativas, sean de fomento, prestación, gestión de servicios públicos o producción de
+
+bienes de interés público susceptibles de contraprestación, así como actividades de
+
+contenido económico reservadas a las Administraciones Públicas. Tienen personalidad
+
+jurídica pública diferenciada, patrimonio y tesorería propios, así como autonomía de gestión
+
+y les corresponden las potestades administrativas precisas para el cumplimiento de sus fines
+
+salvo la potestad expropiatoria.
+
+Se establece una estructura organizativa común en el ámbito del sector público estatal,
+
+articulada en órganos de gobierno, ejecutivos y de control de eficacia, correspondiendo al
+
+Ministro de Hacienda y Administraciones Públicas la clasificación de las entidades, conforme
+
+a su naturaleza y a los criterios previstos en el Real Decreto 451/2012, de 5 de marzo, por el
+
+que se regula el régimen retributivo de los máximos responsables y directivos en el sector
+
+público empresarial y otras entidades.
+
+En general, se hace más exigente la creación de organismos públicos al someterse a los
+
+siguientes requisitos: por un lado, la elaboración de un plan de actuación con un contenido
+
+mínimo que incluye un análisis de eficiencia y las razones que fundamentan la creación;
+
+justificación de la forma jurídica propuesta; determinación de los objetivos a cumplir y los
+
+indicadores para medirlos; acreditación de la inexistencia de duplicidades, etc. Y, por otro
+
+lado, un informe preceptivo del Ministerio de Hacienda y Administraciones Públicas.
+
+De acuerdo con el criterio de racionalización anteriormente expuesto para toda la
+
+Administración General del Estado, tanto los organismos existentes en el sector público
+
+estatal como los de nueva creación aplicarán una gestión compartida de los servicios
+
+comunes, salvo que la decisión de no hacerlo se justifique en la memoria que acompañe a la
+
+norma de creación por razones de eficiencia, conforme al artículo 7 de la Ley
+
+Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera,
+
+seguridad nacional o cuando la organización y gestión compartida afecte a servicios que
+
+deban prestarse de forma autónoma en atención a la independencia del organismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 45  Ley de Régimen Jurídico del Sector Público
+
+– 2058 –
+
+Por primera vez, se incluye para el sector público estatal un régimen de
+
+## Ficha `sub_div_057` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
+<!-- hash:2bcb889cabc2 · fuente: - · ingesta: - -->
+
+Artículo 83.  Inscripción en el Inventario de Entidades del Sector Público Estatal, 
+Autonómico y Local.
+1. El titular del máximo órgano de dirección de la entidad notificará, a través de la 
+intervención general de la Administración correspondiente, la información necesaria para la 
+inscripción definitiva en el Inventario de Entidades del Sector Público Estatal, Autonómico y 
+Local, en los términos previstos reglamentariamente, de los actos relativos a su creación, 
+transformación, fusión o extinción, en el plazo de treinta días hábiles a contar desde que 
+ocurra el acto inscribible. En la citada notificación se acompañará la documentación 
+justificativa que determina tal circunstancia.
+2. La inscripción definitiva de la creación de cualquier entidad integrante del sector 
+público institucional en el Inventario de Entidades del Sector Público Estatal, Autonómico y 
+Local se realizará de conformidad con las siguientes reglas:
+a) El titular del máximo órgano de dirección de la entidad, a través de la intervención 
+general de la Administración correspondiente, notificará, electrónicamente a efectos de su 
+inscripción, al Inventario de Entidades del Sector Público Estatal, Autonómico y Local, la 
+norma o el acto jurídico de creación en el plazo de 30 días hábiles desde la entrada en vigor 
+de la norma o del acto, según corresponda. A la notificación se acompañará la copia o 
+enlace a la publicación electrónica del Boletín Oficial en el que se publicó la norma, o copia 
+del acto jurídico de creación, así como el resto de documentación justificativa que proceda, 
+como los Estatutos o el plan de actuación.
+b) La inscripción en el Inventario de Entidades del Sector Público Estatal, Autonómico y 
+Local se practicará dentro del plazo de 15 días hábiles siguientes a la recepción de la 
+solicitud de inscripción.
+c) Para la asignación del Número de Identificación Fiscal definitivo y de la letra 
+identificativa que corresponda a la entidad, de acuerdo con su naturaleza jurídica, por parte 
+de la Administración Tributaria será necesaria la aportación de la certificación de la 
+inscripción de la entidad en el Inventario de Entidades del Sector Público Estatal, 
+Autonómico y Local.
+CAPÍTULO II
+Organización y funcionamiento del sector público institucional estatal
+
+Artículo 84.  Composición y clasificación del sector público institucional estatal.
+1. Integran el sector público institucional estatal las siguientes entidades:
+a) Los organismos públicos vinculados o dependientes de la Administración General del 
+Estado, los cuales se clasifican en:
+1. Organismos autónomos.
+2. Entidades públicas empresariales.
+3. Agencias estatales.
+b) Las autoridades administrativas independientes.
+c) Las sociedades mercantiles estatales.
+d) Los consorcios.
+e) Las fundaciones del sector público.
+f) Los fondos sin personalidad jurídica.
+g) Las universidades públicas no transferidas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 45  Ley de Régimen Jurídico del Sector Público
+– 2099 –
+2. La Administración General del Estado o entidad integrante del sector público 
+institucional estatal no podrá, por sí misma ni en colaboración con otras entidades públicas o 
+privadas, crear, ni ejercer el control efectivo, directa ni indirectamente, sobre ningún otro tipo 
+de entidad distinta de las enumeradas en este artículo, con independencia de su naturaleza 
+y régimen jurídico.
+Lo dispuesto en este apartado no será de aplicación a la participación del Estado en 
+organismos internacionales o entidades de ámbito supranacional, ni a la participación en los 
+organismos de normalización y acreditación nacionales o en sociedades creadas al amparo 
+de la Ley 27/1984, de 26 de julio, sobre reconversión y reindustrialización.
+3. Las universidades públicas no transferidas se regirán por lo dispuesto en la Ley 
+47/2003, de 26 de noviembre, que les sea de aplicación y por lo dispuesto en esta ley en lo 
+que no esté previsto en su normativa específica.
+
+Artículo 84 bis.  Presencia equilibrada entre mujeres y hombres en las entidades del sector 
+público institucional estatal.
+1. El principio de representación equilibrada entre mujeres y hombres será de aplicación 
+a las personas titulares de las presidencias, vicepresidencias, direcciones generales, 
+direcciones ejecutivas y asimilados de las entidades del sector público institucional estatal 
+que tengan la condición de máximos responsables, así como a las personas con contratos 
+de alta dirección en las citadas entidades, de tal manera que las personas de cada sexo no 
+superen el sesenta por ciento ni sean menos del cuarenta por ciento en el ámbito de cada 
+entidad.
+2. El principio de representación equilibrada se garantizará también en la composición de 
+los órganos colegiados de gobierno de las entidades.
+
+## Ficha `sub_div_058` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
+<!-- hash:a1400cd72b51 · fuente: - · ingesta: - -->
+
+Artículo 117.  Régimen presupuestario, de contabilidad, control económico-financiero y de 
+personal.
+1. Las sociedades mercantiles estatales elaborarán anualmente un presupuesto de 
+explotación y capital y un plan de actuación que forma parte del Programa Plurianual, que se 
+integrarán con el Presupuesto General del Estado. El Programa contendrá la revisión trienal 
+del plan de creación a que se refiere el artículo 85.
+2. Las sociedades mercantiles estatales formularán y rendirán sus cuentas de acuerdo 
+con los principios y normas de contabilidad recogidos en el Código de Comercio y el Plan 
+General de Contabilidad y disposiciones que lo desarrollan.
+3. Sin perjuicio de las competencias atribuidas al Tribunal de Cuentas, la gestión 
+económico financiera de las sociedades mercantiles estatales estará sometida al control de 
+la Intervención General de la Administración del Estado.
+4. El personal de las sociedades mercantiles estatales, incluido el que tenga condición 
+de directivo, se regirá por el Derecho laboral, así como por las normas que le sean de 
+aplicación en función de su adscripción al sector público estatal, incluyendo siempre entre 
+las mismas la normativa presupuestaria, especialmente lo que se establezca en las Leyes de 
+Presupuestos Generales del Estado.
+CAPÍTULO VI
+De los consorcios
+
+Artículo 118.  Definición y actividades propias.
+1. Los consorcios son entidades de derecho público, con personalidad jurídica propia y 
+diferenciada, creadas por varias Administraciones Públicas o entidades integrantes del 
+sector público institucional, entre sí o con participación de entidades privadas, para el 
+desarrollo de actividades de interés común a todas ellas dentro del ámbito de sus 
+competencias.
+2. Los consorcios podrán realizar actividades de fomento, prestacionales o de gestión 
+común de servicios públicos y cuantas otras estén previstas en las leyes.
+3. Los consorcios podrán utilizarse para la gestión de los servicios públicos, en el marco 
+de los convenios de cooperación transfronteriza en que participen las Administraciones 
+españolas, y de acuerdo con las previsiones de los convenios internacionales ratificados por 
+España en la materia.
+4. En la denominación de los consorcios deberá figurar necesariamente la indicación 
+«consorcio» o su abreviatura «C».
+
+Artículo 119.  Régimen jurídico.
+1. Los consorcios se regirán por lo establecido en esta Ley, en la normativa autonómica 
+de desarrollo y sus estatutos.
+2. En lo no previsto en esta Ley, en la normativa autonómica aplicable, ni en sus 
+Estatutos sobre el régimen del derecho de separación, disolución, liquidación y extinción, se 
+estará a lo previsto en el Código Civil sobre la sociedad civil, salvo el régimen de liquidación, 
+que se someterá a lo dispuesto en el artículo 97, y en su defecto, el Real Decreto 
+Legislativo 1/2010, de 2 de julio.
+3. Las normas establecidas en la Ley 7/1985, de 2 de abril, y en la Ley 27/2013, de 21 de 
+diciembre, de racionalización y sostenibilidad de la Administración Local sobre los 
+Consorcios locales tendrán carácter supletorio respecto a lo dispuesto en esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 45  Ley de Régimen Jurídico del Sector Público
+– 2118 –
+
+Artículo 120.  Régimen de adscripción.
+1. Los estatutos de cada consorcio determinarán la Administración Pública a la que 
+estará adscrito de conformidad con lo previsto en este artículo.
+2. De acuerdo con los siguientes criterios, ordenados por prioridad en su aplicación y 
+referidos a la situación en el primer día del ejercicio presupuestario, el consorcio quedará 
+adscrito, en cada ejercicio presupuestario y por todo este periodo, a la Administración 
+Pública que:
+a) Disponga de la mayoría de votos en los órganos de gobierno.
+b) Tenga facultades para nombrar o destituir a la mayoría de los miembros de los 
+órganos ejecutivos.
+c) Tenga facultades para nombrar o destituir a la mayoría de los miembros del personal 
+directivo.
+d) Disponga de un mayor control sobre la actividad del consorcio debido a una normativa 
+especial.
+e) Tenga facultades para nombrar o destituir a la mayoría de los miembros del órgano de 
+gobierno.
+f) Financie en más de un cincuenta por ciento, en su defecto, en mayor medida la 
+actividad desarrollada por el consorcio, teniendo en cuenta tanto la aportación del fondo 
+patrimonial como la financiación concedida cada año.
+g) Ostente el mayor porcentaje de participación en el fondo patrimonial.
+h) Tenga mayor número de habitantes o extensión territorial dependiendo de si los fines 
+definidos en el estatuto están orientados a la prestación de servicios a las personas, o al 
+desarrollo de actuaciones sobre el territorio.
+3. En el supuesto de que participen en el consorcio entidades privadas, el consorcio no 
+tendrá ánimo de lucro y estará adscrito a la Administración Pública que resulte de acuerdo 
+con los criterios establecidos en el apartado anterior.
+4. Cualquier cambio de adscripción a una Administración Pública, cualquiera que fuere 
+su causa, conllevará la modificación de los estatutos del consorcio en un plazo no superior a 
+seis meses, contados desde el inicio del ejercicio presupuestario siguiente a aquel en se 
+produjo el cambio de adscripción.
+
+Artículo 121.  Régimen de personal.
+El personal al servicio de los consorcios podrá ser funcionario o laboral y habrá de 
+proceder de las Administraciones participantes, en cuyo caso su régimen jurídico será el de 
+la Administración Pública de adscripción y sus retribuciones en ningún caso podrán superar 
+las establecidas para puestos de trabajo equivalentes en aquella.
+Excepcionalmente, cuando no resulte posible contar con personal procedente de las 
+Administraciones participantes en el consorcio en atención a la singularidad de las funciones 
+a desempeñar o cuando, tras un anuncio público de convocatoria para la cobertura de un 
+puesto de trabajo restringida a las administraciones consorciadas, no fuera posible cubrir 
+dicho puesto, el Ministerio de Hacienda y Función Pública, u órgano competente de la 
+Administración a la que se adscriba el consorcio, podrá autorizar la contratación de personal 
+por parte del consorcio para el ejercicio de dichas funciones, en los términos previstos en la 
+correspondiente Ley de Presupuestos Generales del Estado.
+
+## Ficha `sub_div_059` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
+<!-- hash:47708d58b35b · fuente: - · ingesta: - -->
+
+Artículo 122.  Régimen presupuestario, de contabilidad, control económico-financiero y 
+patrimonial.
+1. Los consorcios estarán sujetos al régimen de presupuestación, contabilidad y control 
+de la Administración Pública a la que estén adscritos, sin perjuicio de su sujeción a lo 
+previsto en la Ley Orgánica 2/2012, de 27 de abril.
+2. A efectos de determinar la financiación por parte de las Administraciones 
+consorciadas, se tendrán en cuenta tanto los compromisos estatutarios o convencionales 
+existentes como la financiación real, mediante el análisis de los desembolsos efectivos de 
+todas las aportaciones realizadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 45  Ley de Régimen Jurídico del Sector Público
+– 2119 –
+3. El órgano de control interno de la Administración a la que se haya adscrito el 
+consorcio, deberá realizar la auditoría de cuentas anuales de aquellos consorcios en los que, 
+a fecha de cierre del ejercicio, concurran, al menos, dos de las tres circunstancias siguientes:
+a) Que el total de las partidas del activo supere 2.400.000 euros.
+b) Que el importe total de sus ingresos por gestión ordinaria en el caso de los consorcios 
+del sector público administrativo, o la suma del importe de la cifra de negocios más otros 
+ingresos de gestión, en el caso de los pertenecientes al sector público empresarial, sea 
+superior a 2.400.000 euros.
+c) Que el número medio de trabajadores empleados durante el ejercicio sea superior a 
+50.
+Mediante Ley, podrán modificarse los límites anteriores cuando la estructura y 
+composición de los consorcios adscritos a una administración así lo requiera.
+Las circunstancias señaladas anteriormente se aplicarán teniendo en cuenta lo siguiente:
+a) Cuando un consorcio, en la fecha de cierre del ejercicio, pase a cumplir dos de las 
+citadas circunstancias, o bien cese de cumplirlas, tal situación únicamente producirá efectos 
+en cuanto a lo señalado si se repite durante dos ejercicios consecutivos.
+b) En el primer ejercicio económico desde su constitución o su adscripción al sector 
+público correspondiente, los consorcios cumplirán lo dispuesto en los apartados 
+anteriormente mencionados si reúnen, al cierre de dicho ejercicio, al menos dos de las tres 
+circunstancias que se señalan.
+c) Aun cuando, según las circunstancias señaladas, no exista obligación de someter las 
+cuentas anuales de un consorcio a auditoría de cuentas, los órganos de control interno 
+podrán, en todo caso, incluir su realización en sus planes anuales de control y auditoría.
+4. Los consorcios deberán formar parte de los presupuestos e incluirse en la cuenta 
+general de la Administración Pública de adscripción.
+5. Los consorcios se regirán por las normas patrimoniales de la Administración Pública a 
+la que estén adscritos.
+
+Artículo 123.  Creación.
+1. Los consorcios se crearán mediante convenio suscrito por las Administraciones, 
+organismos públicos o entidades participantes.
+2. En los consorcios en los que participe la Administración General del Estado o sus 
+organismos públicos y entidades vinculados o dependientes se requerirá:
+a) Que su creación se autorice por ley.
+b) El convenio de creación precisará de autorización previa del Consejo de Ministros. La 
+competencia para la suscripción del convenio no podrá ser objeto de delegación, y 
+corresponderá al titular del departamento ministerial participante, y en el ámbito de los 
+organismos autónomos, al titular del máximo órgano de dirección del organismo, previo 
+informe del Ministerio del que dependa o al que esté vinculado.
+c) Del convenio formarán parte los estatutos, un plan de actuación, de conformidad con 
+lo previsto en el artículo 92, y una proyección presupuestaria trienal, además del informe 
+preceptivo favorable del Ministerio de Hacienda y Administraciones Públicas. El convenio 
+suscrito junto con los estatutos, así como sus modificaciones, serán objeto de publicación en 
+el «Boletín Oficial del Estado».
+
+Artículo 124.  Contenido de los estatutos.
+Los estatutos de cada consorcio determinarán la Administración Pública a la que estará 
+adscrito, así como su régimen orgánico, funcional y financiero de acuerdo con lo previsto en 
+esta Ley, y, al menos, los siguientes aspectos:
+a) Sede, objeto, fines y funciones.
+b) Identificación de participantes en el consorcio así como las aportaciones de sus 
+miembros. A estos efectos, en aplicación del principio de responsabilidad previsto en el 
+artículo 8 de la Ley Orgánica 2/2012, de 27 de abril, los estatutos incluirán cláusulas que 
+limiten las actividades del consorcio si las entidades consorciadas incumplieran los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 45  Ley de Régimen Jurídico del Sector Público
+– 2120 –
+compromisos de financiación o de cualquier otro tipo, así como fórmulas tendentes al 
+aseguramiento de las cantidades comprometidas por las entidades consorciadas con 
+carácter previo a la realización de las actividades presupuestadas.
+c) Órganos de gobiernos y administración, así como su composición y funcionamiento, 
+con indicación expresa del régimen de adopción de acuerdos. Podrán incluirse cláusulas que 
+contemplen la suspensión temporal del derecho de voto o a la participación en la formación 
+de los acuerdos cuando las Administraciones o entidades consorciadas incumplan 
+manifiestamente sus obligaciones para con el consorcio, especialmente en lo que se refiere 
+a los compromisos de financiación de las actividades del mismo.
+d) Causas de disolución.
+
+## Ficha `sub_div_060` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
+<!-- hash:1787c918e03a · fuente: - · ingesta: - -->
+
+bienes y derechos incautados en aplicación de la normativa sobre responsabilidades
+
+políticas.
+
+El reconocimiento de los derechos previstos en la Ley 50/2007, de 26 de diciembre, de
+
+modificación de la Ley 43/1998, de 15 de diciembre, de restitución o compensación a los
+
+partidos políticos de bienes y derechos incautados en aplicación de la normativa sobre
+
+responsabilidades políticas del periodo 1936-1939, así como la tramitación y resolución de
+
+los procedimientos iniciados al amparo de dicha Ley, seguirán suspendidos hasta que se
+
+verifiquen las condiciones que permitan atender las prestaciones que la Ley reconoce sin
+
+menoscabo de la financiación de otras actuaciones públicas prioritarias.
+
+Una vez se constate la concurrencia de las expresadas condiciones, el Gobierno
+
+aprobará el Reglamento de desarrollo de la Ley, el cual fijará un nuevo plazo para la
+
+presentación de las solicitudes de restitución o compensación.
+
+Disposición final decimotercera.  Referencias normativas.
+
+Las referencias hechas a Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las
+
+Administraciones Públicas y del Procedimiento Administrativo Común se entenderán hechas
+
+a la Ley del Procedimiento Administrativo Común de las Administraciones Públicas o a la Ley
+
+de Régimen Jurídico del Sector Público, según corresponda.
+
+Disposición final decimocuarta.  Título competencial.
+
+1. Esta Ley se dicta al amparo de lo dispuesto en el artículo 149.1.18.ª de la Constitución
+
+Española que atribuye al Estado competencia exclusiva sobre las bases régimen jurídico de
+
+las Administraciones Públicas, así como al amparo de lo previsto en el artículo 149.1.13.ª,
+
+relativo a las bases y coordinación de la planificación general de la actividad económica, y
+
+del artículo 149.1.14.ª, relativo a la Hacienda Pública general.
+
+2. No tiene carácter básico y se aplica exclusivamente a la Administración General del
+
+Estado y al sector público estatal lo previsto en:
+
+a) La subsección 2.ª referida a los órganos colegiados de la Administración General del
+
+Estado de la sección 3.ª del capítulo II del Título preliminar.
+
+b) El Título I relativo a la Administración General del Estado.
+
+c) Lo dispuesto en el Capítulo II relativo a la organización y funcionamiento del sector
+
+público institucional estatal, el Capítulo III de los organismos públicos estatales, el Capítulo
+
+IV de las Autoridades administrativas independientes, el Capítulo V de las sociedades
+
+mercantiles estatales, en el artículo 123.2 del Capítulo VI relativo a los Consorcios, los
+
+artículos 128, 130, 131, 132, 133, 135 y 136 del Capítulo VII de las fundaciones del sector
+
+público estatal y el Capítulo VIII de los fondos carentes de personalidad jurídica, todos ellos
+
+del Título II relativo a la organización y funcionamiento del sector público institucional.
+
+d) Lo previsto en las disposiciones adicionales: cuarta, sobre adaptación de entidades y
+
+organismos estatales, quinta, sobre gestión compartida de servicios comunes en organismos
+
+públicos estatales, sexta, sobre medios propios, séptima, sobre el registro electrónico estatal
+
+de órganos e instrumentos de cooperación, undécima, sobre conflictos de atribuciones
+
+intraministeriales, duodécima, sobre Autoridades Portuarias y Puertos del Estado,
+
+decimotercera, relativa a las entidades de la Seguridad Social, decimocuarta, sobre la
+
+organización militar, decimoquinta, relativa al personal militar, la decimosexta, sobre
+
+Servicios territoriales integrados en las Delegaciones del Gobierno, decimoséptima, relativa
+
+a la Agencia Estatal de la Administración Tributaria, la decimoctava relativa al Centro
+
+Nacional de Inteligencia, la decimonovena relativa al Banco de España y la vigésima relativa
+
+al Fondo de Reestructuración Ordenada Bancaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+
+§ 45  Ley de Régimen Jurídico del Sector Público
+
+– 2140 –
+
+Disposición final decimoquinta.  Desarrollo normativo de la Ley.
+
+Se faculta al Consejo de Ministros y a los Ministros de Presidencia y de Hacienda y
+
+Administraciones Públicas, en el ámbito de sus competencias, para dictar cuantas
+
+disposiciones reglamentarias sean necesarias para el desarrollo de la presente Ley, así
+
+como para acordar las medidas necesarias para garantizar la efectiva ejecución e
+
+implantación de las previsiones de esta Ley.
+
+En el plazo de tres meses desde la entrada en vigor de esta Ley, mediante Orden del
+
+Ministro de Hacienda y Administraciones Públicas, se desarrollará lo previsto en el
+
+artículo 85 sobre la supervisión continua.
+
+Disposición final decimosexta.  Precedencias en actos oficiales.
+
+Por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno, se
+
+determinarán las precedencias de los titulares de los poderes constitucionales y de las
+
+instituciones nacionales, así como las de los titulares de los departamentos ministeriales y de
+
+los órganos internos de estos en relación con los actos oficiales.
+
+Disposición final decimoséptima.  Adaptación normativa.
+
+1. En el plazo de un año a partir de la entrada en vigor de la Ley, se deberán adecuar a
+
+la misma las normas estatales o autonómicas que sean incompatibles con lo previsto en esta
+
 Ley.
 
-## Ficha `sub_div_037` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:77ec4bac3173 · fuente: - · ingesta: - -->
+2. Los consorcios creados por una ley singular aprobada por las Cortes Generales con
 
-Artículo 101.  
-1. Lo dispuesto en el artículo 85 de la Ley será de aplicación a las expropiaciones 
-llevadas a cabo por las Entidades locales referentes a obras o servicios incluidos en planes o 
-proyectos municipales o provinciales.
-2. Cuando sean beneficiarias se aplicarán las disposiciones generales de la Ley de 
-Expropiación Forzosa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1965 –
+anterioridad a la aprobación de esta Ley seguirán rigiéndose por su legislación especial
 
-Artículo 102.  
-Las expropiaciones que se realicen por razón de urbanismo se ajustarán a lo dispuesto 
-en la Ley de Régimen del Suelo y disposiciones vigentes o que puedan dictarse en lo 
-sucesivo sobre dicha materia.
+hasta que se produzca la citada adaptación normativa.
 
-Artículo 103.  
-Cuando funcionen Comisiones y Organismos encargados no sólo de la aprobación de 
-planes de urbanismo, sino de su ejecución y realización, el funcionario técnico a que se 
-refiere el apartado b) del artículo 32 de la Ley de Expropiación Forzosa será designado por 
-los mismos.
-CAPÍTULO V
-De la expropiación que dé lugar a traslado de poblaciones
+Disposición final decimoctava.  Entrada en vigor.
 
-Artículo 104.  
-Siempre que fuere preciso expropiar las tierras o instalaciones industriales que sirvan de 
-base principal de sustento a todas o a la mayor parte de las familias de un Municipio o de 
-una Entidad local menor, el expropiante lo pondrá en conocimiento del Consejo de Ministros, 
-y, a la vez, remitirá al Instituto Nacional de Colonización una relación nominal de todos los 
-vecinos que deban ser trasladados, con expresión de los que sean cultivadores personales 
-de tierras en propiedad o en arrendamiento, número de familiares y bienes afectados por la 
-expropiación.
+1. La presente Ley entrará en vigor al año de su publicación en el «Boletín Oficial del
 
-Artículo 105.  
-El expediente de expropiación se llevará a cabo con arreglo a lo dispuesto en la Ley, y se 
-extenderá no sólo a las tierras de necesaria ocupación, sino a la totalidad de los bienes 
-inmuebles sitos en el territorio de la Entidad afectada, excepto aquellos en que sus dueños 
-soliciten la exclusión al ser requeridos para la presentación de la hoja de aprecio.
+Estado», a excepción del punto cuatro de la disposición final quinta, de modificación de la
 
-Artículo 106.  
-Además de la indemnización a que tienen derecho los vecinos de la Entidad por los 
-perjuicios que les ocasione el traslado, los mismos podrán pedir su instalación en el territorio 
-de la nueva Entidad local que se constituya, en las condiciones que determina el artículo 111 
-de este Reglamento.
+Ley 22/2003, de 9 de julio, Concursal, de los puntos uno a once de la disposición final
 
-Artículo 107.  
-La determinación de los tipos aplicables en las indemnizaciones por los perjuicios que 
-detalla el artículo 89 de la Ley se hará por el Consejo de Ministros, a propuesta de una 
-Comisión formada por un representante del Gobernador civil de la provincia, un Ingeniero de 
-la Jefatura Agronómica, el Alcalde de la Entidad afectada, un representante de la 
-Organización sindical nombrado por el Delegado provincial y otro del beneficiario de la 
-expropiación.
+novena, de modificación del Texto Refundido de la Ley de Contratos del Sector Público,
 
-Artículo 108.  
-Establecidos por el Consejo de Ministros los tipos de indemnización, previo dictamen del 
-de Estado, el Gobernado civil de la provincia ordenará su publicación en la forma que 
-determina el párrafo segundo del artículo 18 de la Ley, para que en el plazo de quince días 
-los interesados puedan solicitar por escrito ante dicha autoridad la indemnización a que 
-crean tener derecho, expresando las circunstancias en que fundan su petición.
+aprobado por Real Decreto Legislativo 3/2011, de 14 de noviembre y la disposición final
 
-Artículo 109.  
-Dentro de los treinta días siguientes a la terminación del plazo para la presentación de 
-instancias la Comisión a que se refiere el artículo 107 fijará la indemnización abonable a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1966 –
-cada interesado, los que podrán recurrir dentro de los quince días siguientes a la notificación 
-ante el Jurado Provincial de Expropiación cuando se hayan aplicado indebidamente los tipos 
-aprobados por el Consejo de Ministros. El pago de las indemnizaciones se efectuará en la 
-forma prevista en el capítulo IV del título II de la Ley y en las normas de este Reglamento.
+decimosegunda, de restitución o compensación a los partidos políticos de bienes y derechos
 
-Artículo 110.  
-Los vecinos que deseen ser instalados en el territorio de la nueva Entidad local lo 
-expresarán así en la instancia solicitando la indemnización a que se refiere el artículo 91 de 
-la Ley, acompañando una inscripción detallada de las viviendas que ocupaban y de las 
-fincas que personal y directamente explotaban afectadas por la expropiación.
+incautados en aplicación de la normativa sobre responsabilidades políticas que entrarán en
 
-Artículo 111.  
-Expuesta al público la relación de vecinos que deseen ser trasladados y hechas las 
-rectificaciones que procedan, después de transcurrir el plazo de quince días, se remitirá al 
-Instituto Nacional de Colonización para que éste, teniendo en cuenta los datos que figuran 
-en la relación, los que le haya facilitado el expropiante y cuantos puedan proporcionarse de 
-los informes que al efecto solicite, estudie el problema social y su posible solución mediante 
-el traslado de las familias afectadas que voluntariamente lo hayan solicitado, a las zonas de 
-regadío en las que el Instituto desarrolla su actividad o a las fincas que al efecto adquiera por 
-compra voluntaria o por expropiación forzosa, conforme a las normas que regulan la 
-actuación de este Organismo, en los casos de expropiación por razones de interés social.
+vigor a los veinte días de su publicación en el «Boletín Oficial del Estado», y el punto doce
 
-Artículo 112.  
-Las solicitudes de traslado con la propuesta del Instituto se elevarán a la aprobación del 
-Consejo de Ministros, el que podrá autorizar a dicho Organismo apara la adquisición de la 
-finca o fincas adecuadas para el establecimiento de los vecinos que haya solicitado el 
-traslado y creación de la nueva Entidad local.
+de la misma disposición final novena, que lo hará a los seis meses de la citada publicación
 
-Artículo 113.  
-La instalación de las familias que acepten el traslado a las fincas o terrenos del Instituto 
-Nacional de Colonización se hará por el mismo discrecionalmente, teniendo en cuenta las 
-circunstancias que concurren en cada caso y procediendo a adjudicar a cada uno los lotes o 
-parcelas de terrenos de independencia económica que puedan servir de base a la 
-constitución de patrimonios familiares.
+en el «Boletín Oficial del Estado».
 
-## Ficha `sub_div_038` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:a9add3790a46 · fuente: - · ingesta: - -->
+2. No obstante, entrarán en vigor el día siguiente al de su publicación en el «Boletín
 
-Artículo 114.  
-Para la amortización del valor de los bienes que se adjudiquen a cada una de las familias 
-trasladadas el Instituto Nacional de Colonización designará en primer término una cantidad 
-comprendida entre el 80 por 100 y el importe total de lo que cada expropiado deba percibir 
-como precio o indemnización de todos los bienes que se le expropien, entendiéndose 
-subrogado el Instituto en los derechos de los expropiados que voluntariamente hubieren 
-verificado el traslado a que se refiere el artículo 106 a cuyo efecto éstos, al formular la 
-petición, habrán de conferir por escrito a dicho Organismo su representación, para que éste 
-actúe en nombre de los mismos en el expediente expropiatorio desde que se inicien las 
-actuaciones para determinar el justo precio hasta el momento del pago, que habrá de 
-hacerse directamente al Instituto
+Oficial del Estado» la disposición final primera, de modificación de la Ley 23/1982, de 16 de
 
-Artículo 115.  
-Quedan exceptuadas de lo dispuesto en el artículo anterior las cantidades que se 
-abonen a los particulares como indemnización por cambio forzoso de residencia, gastos de 
-viaje por traslado familiar, transporte de ajuar y elementos de trabajo y jornales perdidos 
-durante el tiempo invertido en los referidos traslados, de las que podrán disponer libremente 
-los interesadas, reintegrándose a los mismos el sobrante, si lo hubiere, de la cantidad 
-retenida para amortización.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1967 –
+junio, reguladora del Patrimonio Nacional, la disposición final segunda, de modificación del
 
-Artículo 116.  
-Las familias que deseen ser trasladadas a fincas del Instituto podrán colocarse con el 
-carácter de cultivadores provisionales en tanto se acuerde su instalación definitiva como 
-colonos, en cuyo momento, si no les convienen los lotes o parcelas que se les ofrezcan, 
-podrán optar por percibir el importe íntegro de la expropiación de sus bienes, sin más 
-obligación por parte del Instituto.
+Real Decreto-Ley 12/1995, de 28 de diciembre, sobre medidas urgentes en materia
 
-Artículo 117.  
-En los casos en que sea necesaria la creación de nueva Entidad local, conforme a lo 
-previsto en el artículo 95 de la Ley de Expropiación Forzosa, el Instituto quedará subrogado 
-en los derechos de la Entidad desaparecida o afectada por la expropiación, interviniendo en 
-el expediente en su nombre y haciendo efectivas cuantas cantidades deban abonarse a ella 
-por el expropiante, las cuales pasarán a formar parte del patrimonio de la nueva Entidad.
-
-Artículo 118.  
-La nueva Entidad local se constituirá en la forma prevenida en el Decreto de 28 de 
-octubre de 1955 o por las disposiciones que en lo sucesivo puedan dictarse al respecto.
-CAPÍTULO VI
-De las expropiaciones por causa de colonización y de obras públicas
-Sección 1.ª De las expropiaciones por causa de colonización
-
-Artículo 119.  
-Las expropiaciones por causa de colonización y de fincas mejorables se regirán por su 
-legislación especial y por las disposiciones reglamentarias dictadas en ejecución de aquélla.
-Sección 2.ª De las expropiaciones por causa de obras públicas
-
-Artículo 120.  
-Los Ingenieros Jefes de los Servicios respectivos de Obras Públicas asumirán las 
-facultades a que se refiere el artículo 98 de la Ley.
-CAPÍTULO VII
-De la expropiación en materia de propiedad industrial
-
-Artículo 121.  
-(Derogado)
-
-Artículo 122.  
-(Derogado)
-
-Artículo 123.  
-1. Tratándose de las restantes modalidades de la propiedad industrial el Ministerio de 
-Industria, previo informe de sus Organismos técnicos, podrá incoar el oportuno expediente 
-de expropiación forzosa en la forma y con los requisitos que se previenen en la Ley y en este 
-Reglamento.
-2. El acuerdo recaído se comunicará al Registro de la Propiedad Industrial, donde se 
-efectuarán las inscripciones oportunas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1968 –
-CAPÍTULO VIII
-De la expropiación por razones de defensa nacional y seguridad del Estado
-
-Artículo 124.  
-Las expropiaciones y requisas que lleven a cabo las autoridades militares de los 
-Ministerios del Ejército, Marina y Aire, se regularán por el Reglamento especial previsto en el 
-artículo 107 de la Ley.
-TÍTULO IV
-Indemnizaciones por ocupación temporal y otros daños
-CAPÍTULO I
-Indemnización por ocupación temporal
-
-Artículo 125.  
-La Administración, así como las personas o Entidades que se hubieren subrogado en 
-sus derechos, sólo podrán ocupar, con carácter temporal, los terrenos propiedad del 
-particular en los casos previstos en el artículo 108 de la Ley.
-
-Artículo 126.  
-1. Cuando haya de solicitarse, en virtud de lo previsto en el artículo 110, número 1 de la 
-Ley, el permiso del particular con objeto de llevar a cabo, en terreno de su propiedad, 
-estudios o practicar operaciones facultativas de corta duración, se hará constar al solicitarlo, 
-la razón y fin de la ocupación, la duración de la misma y se designará el Perito de la 
-Administración a efectos de la evaluación de los daños.
-2. En el plazo de cuarenta y ocho horas el propietario requerido deberá conceder o 
-denegar el permiso y, en caso afirmativo, designar en la misma contestación el Perito 
-encargado en su nombre de la evaluación de los daños.
-3. Transcurridas las cuarenta y ocho horas sin que el propietario hubiere concedido 
-expresamente el permiso, se dará cuenta al Gobernador civil de la provincia o a la autoridad 
-competente por razón del caso, que resolverá sobre la necesidad de la ocupación.
-4. En el supuesto de que otorgada la autorización se utilizaran los terrenos con fines 
-distintos o se prolongara su ocupación por más tiempo del señalado, el particular podrá 
-solicitar la intervención del Gobernador civil, el cual, previos los trámites que estime 
-oportunos, estará facultado para retirar la autorización otorgada.
-5. La responsabilidad a que se refiere el número 2 del artículo 110 de la Ley se exigirá de 
-acuerdo con el capítulo II del título IV de la misma y las disposiciones de este Reglamento 
-que lo desarrollan.
+presupuestaria, tributaria y financiera, los puntos uno a tres de la disposición final quinta, de

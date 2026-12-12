@@ -1,174 +1,46 @@
-# El personal al servicio de las Administraciones públicas.
+# El personal al servicio de las Administraciones públicas: concepto y clases. El texto refundido del Estatuto Básico del Empleado Público y demás normativa de aplicación. Las competencias en materia de personal. El Registro Central de Personal.
 
 - Oposición: **AGE** · bloque: `bloque_04` (Gestión de personal) · tema: `tema_01`
-- Publicado: sí · fichas: 11
+- Publicado: sí · fichas: 9
 
-## Ficha `sub_div_01` — 1. EL PERSONAL AL SERVCIO DE LAS ADMINISTRACIONES PÚBLICAS
-<!-- hash:650884129e29 · fuente: - · ingesta: - -->
+## Ficha `sub_div_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:21ff057e6c7d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:24.281268 -->
 
-1.1. Regulación
-A) Constitución de 1978
-El artículo 103.3 CE dispone que: "La ley regulará el estatuto de los funcionarios públicos, el acceso a la función pública de acuerdo con los principios de mérito y capacidad, las peculiaridades del ejercicio de su derecho a sindicación, el sistema de incompatibilidades y las garantías para la imparcialidad en el ejercicio de sus funciones".
-Por su parte, el título competencial lo encontramos en el artículo 149.1.18ª CE, el cual establece que el Estado tiene competencia exclusiva sobre: "Las bases del régimen jurídico de las Administraciones públicas y del régimen estatutario de los funcionarios [...]".
-B) Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP, en adelante).
-C) Ley 30/1984, de 2 de agosto, de Medidas para la reforma de la función pública (LMRFP, en adelante).
-D) Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación, Transformación y Resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo, para el personal directivo profesional.
+Artículo 1. Objeto.
+1. El presente Estatuto tiene por objeto establecer las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito de aplicación.
+2. Asimismo tiene por objeto determinar las normas aplicables al personal laboral al servicio de las Administraciones Públicas.
+3. Este Estatuto refleja, del mismo modo, los siguientes fundamentos de actuación:
+a) Servicio a los ciudadanos y a los intereses generales.
+b) Igualdad, mérito y capacidad en el acceso y en la promoción profesional.
+c) Sometimiento pleno a la ley y al Derecho.
+d) Igualdad de trato entre mujeres y hombres.
+e) Objetividad, profesionalidad e imparcialidad en el servicio garantizadas con la inamovilidad en la condición de funcionario de carrera.
+f) Eficacia en la planificación y gestión de los recursos humanos.
+g) Desarrollo y cualificación profesional permanente de los empleados públicos.
+h) Transparencia.
+i) Evaluación y responsabilidad en la gestión.
+j) Jerarquía en la atribución, ordenación y desempeño de las funciones y tareas.
+k) Negociación colectiva y participación, a través de los representantes, en la determinación de las condiciones de empleo.
+l) Cooperación entre las Administraciones Públicas en la regulación y gestión del empleo público.
 
-1.2. Clases de personal
-El artículo 8.1 TREBEP define los empleados públicos como aquellos que "desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales".
-En el art. 8.2 del TREBEP, se relacionan las categorías de profesionales que se engloban en el concepto de empleado público:
-- Funcionarios de carrera
-- Funcionarios interinos
-- Personal laboral
-- Personal eventual
-Por otra parte, se sitúa el personal directivo profesional, cuya gestión se someterá a criterios de eficacia, eficiencia, responsabilidad y control de resultados en función de los objetivos.
-Desde el punto de vista territorial hay funcionarios del Estado, de las Comunidades Autónomas y de las Entidades Locales.
-
-1.2.1. Funcionarios de carrera
-Conforme al artículo 9 TREBEP, funcionarios de carrera son: quienes, en virtud de nombramiento legal, están vinculados a una Administración Pública por una relación estatutaria regulada por el Derecho Administrativo, para el desempeño de servicios profesionales retribuidos de carácter permanente.
-En todo caso, el ejercicio de las funciones que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas corresponden exclusivamente a los funcionarios públicos.
-* Cuerpos y escalas (C/E, en adelante)
-Los funcionarios se agrupan en cuerpos, escalas, especialidades u otros sistemas que incorporen competencias, capacidades y conocimientos comunes acreditados a través de un proceso selectivo.
-Los cuerpos y escalas de funcionarios se crean, modifican y suprimen por ley de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas.
-* Clasificación de los cuerpos y escalas
-Se clasifican en grupos y subgrupos.
-Grupo A (dividido en dos Subgrupos A1 y A2): requiere título universitario Grado. Grupo B: requiere título de Técnico Superior.
-Grupo C (dividido en dos Subgrupos, C1 y C2). Según la titulación exigida para el ingreso:
-C1: título de bachiller o técnico.
-C2: título de graduado en educación secundaria obligatoria.
-Transitoriamente, los Grupos de clasificación existentes se integrarán en los Grupos de clasificación profesional de acuerdo con las siguientes equivalencias:
-Grupo A: Subgrupo A1 Grupo B: Subgrupo A2 Grupo C: Subgrupo C1 Grupo D: Subgrupo C2
-Grupo E: Agrupaciones Profesionales (disposición adicional sexta).
-
-1.2.2. Funcionarios interinos
-En virtud de la Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público, se modificó el artículo 10 TREBEP en lo que afecta a los funcionarios interinos.
-De acuerdo con el citado artículo, serán funcionarios interinos: los que, por razones expresamente justificadas de necesidad y urgencia, son nombrados como tales con carácter temporal para el desempeño de funciones propias de funcionarios de carrera, cuando se dé alguna de las siguientes circunstancias:
-a) La existencia de plazas vacantes, cuando no sea posible su cobertura por funcionarios de carrera, por un máximo de tres años, en los términos previstos en el apartado 4 del citado artículo del TREBEP.
-b) La sustitución transitoria de los titulares, durante el tiempo estrictamente necesario.
-c) La ejecución de programas de carácter temporal, que no podrán tener una duración superior a tres años, ampliable hasta doce meses más por las leyes de Función Pública que se dicten en desarrollo de este Estatuto.
-d) El exceso o acumulación de tareas por plazo máximo de nueve meses, dentro de un periodo de dieciocho meses.
-Los procedimientos de selección del personal funcionario interino serán públicos, rigiéndose en todo caso por los principios de igualdad, mérito, capacidad, publicidad y celeridad, y tendrán por finalidad la cobertura inmediata del puesto. El nombramiento derivado de estos procedimientos de selección en ningún caso dará lugar al reconocimiento de la condición de funcionario de carrera.
-En todo caso, la Administración formalizará de oficio la finalización de la relación de interinidad por cualquiera de las siguientes causas, además de por las previstas en el artículo 63, sin derecho a compensación alguna:
-a) Por la cobertura reglada del puesto por personal funcionario de carrera a través de cualquiera de los procedimientos legalmente establecidos.
-b) Por razones organizativas que den lugar a la supresión o a la amortización de los puestos asignados.
-c) Por la finalización del plazo autorizado expresamente recogido en su nombramiento.
-d) Por la finalización de la causa que dio lugar a su nombramiento.
-En el supuesto previsto en el a), sobre existencia de plazas vacantes, cuando no sea posible su cobertura por funcionarios de carrera, por un máximo de tres años, las plazas vacantes desempeñadas por personal funcionario interino deberán ser objeto de cobertura mediante cualquiera de los mecanismos de provisión o movilidad previstos en la normativa de cada Administración Pública.
-No obstante, transcurridos tres años desde el nombramiento del personal funcionario interino se producirá el fin de la relación de interinidad, y la vacante solo podrá ser ocupada por personal funcionario de carrera, salvo que el correspondiente proceso selectivo quede desierto, en cuyo caso se podrá efectuar otro nombramiento de personal funcionario interino.
-Excepcionalmente, el personal funcionario interino podrá permanecer en la plaza que ocupe temporalmente, siempre que se haya publicado la correspondiente convocatoria dentro del plazo de los tres años, a contar desde la fecha del nombramiento del funcionario interino y sea resuelta conforme a los plazos establecidos en el artículo 70 del TREBEP. En este supuesto podrá permanecer hasta la resolución de la convocatoria, sin que su cese dé lugar a compensación económica.
-Al personal funcionario interino le será aplicable el régimen general del personal funcionario de carrera en cuanto sea adecuado a la naturaleza de su condición temporal y al carácter extraordinario y urgente de su nombramiento, salvo aquellos derechos inherentes a la condición de funcionario de carrera. Por ejemplo: cobran trienios, retribuciones complementarias del puesto de trabajo y productividad.
-Los interinos son nombrados por:
-1/ El Subsecretario del Ministerio al que figuren adscritos los correspondientes C/E.
-2/ El Director General de Función Pública (DGFP): C/E del Ministerio para la Transformación Digital y de la Función Pública y dependientes de la Secretaría de Estado de Función Pública.
-
-## Ficha `sub_div_02` — 1. EL PERSONAL AL SERVCIO DE LAS ADMINISTRACIONES PÚBLICAS (CONTINUACION)
-<!-- hash:b5952414765e · fuente: - · ingesta: - -->
-
-1.2.3. Personal laboral
-El artículo 11 TREBEP señala que es personal laboral: el que en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas.
-Se rige por la legislación laboral, por las demás normas convencionalmente aplicables y por los preceptos del Estatuto que así lo dispongan.
-En función de la duración del contrato éste podrá ser fijo, por tiempo indefinido o temporal.
-* Artículo 15.1.c) de la Ley de Medidas para la reforma de la función pública
-Con carácter general, los puestos de trabajo de la Administración del Estado y de sus Organismos Autónomos, así como los de las Entidades Gestoras y Servicios Comunes de la Seguridad Social, serán desempeñados por funcionarios públicos.
-Se exceptúan de la regla anterior y podrán desempeñarse por personal laboral:
-1.- Los puestos de naturaleza no permanente y aquéllos cuyas actividades se dirijan a satisfacer necesidades de carácter periódico y discontinuo;
-2.- Los puestos cuyas actividades sean propias de oficios, así como los de vigilancia, custodia, porteo y otros análogos;
-3.- Los puestos de carácter instrumental correspondientes a las áreas de mantenimiento y conservación de edificios, equipos e instalaciones, artes gráficas, encuestas, protección civil y comunicación social, así como los puestos de las áreas de expresión artística y los vinculados directamente a su desarrollo, servicios sociales y protección de menores;
-4.- Los puestos correspondientes a áreas de actividades que requieran conocimientos técnicos especializados cuando no existan Cuerpos o Escalas de funcionarios cuyos miembros tengan la preparación específica necesaria para su desempeño, y
-5.- Los puestos de trabajo en el extranjero con funciones administrativas de trámite y colaboración y auxiliares que comporten manejo de máquinas, archivo y similares.
-6.- Los puestos con funciones auxiliares de carácter instrumental y apoyo administrativo.
-
-1.2.4. Personal eventual
-Se considera, con arreglo al artículo 12 TREBEP, como personal eventual: aquel que en virtud de nombramiento y con carácter no permanente, sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial, siendo retribuido con cargo a los créditos presupuestarios consignados para este fin.
-El personal eventual existe en todos los niveles territoriales de Administración.
-Solo los órganos de gobierno y no otros pueden disponer de este tipo de personal, estableciendo su número máximo.
-El nombramiento y cese serán libres, y el cese tendrá lugar, en todo caso, cuando se produzca el de la autoridad a la que se preste la función de confianza o asesoramiento.
-
-## Ficha `sub_div_03` — 1. EL PERSONAL AL SERVCIO DE LAS ADMINISTRACIONES PÚBLICAS (CONTINUACION)
-<!-- hash:fce3f1f3cf94 · fuente: - · ingesta: - -->
-
-1.2.5. Personal directivo profesional
-De acuerdo con el artículo 13 TREBEP, el que desarrolla funciones directivas profesionales en las Administraciones Públicas, definidas como tales en las normas específicas de cada Administración, tienen la consideración de personal directivo profesional.
-* Concepto
-Además, entre los artículos 123 a 127 del RD-ley 6/2023 se desarrolla regulación de esta figura. De este modo, en el ámbito de la Administración del Estado tendrán la consideración de personal directivo público profesional las personas que desempeñen funciones directivas para el desarrollo de políticas y programas públicos, con margen de autonomía, de acuerdo con los criterios e instrucciones directas de sus superiores y con responsabilidad en su gestión y control del cumplimiento de los objetivos propuestos en desarrollo de los planes de actuación de la organización en la que desarrollen sus funciones.
-La Administración del Estado velará por la representación equilibrada entre mujeres y hombres en los puestos de personal directivo público profesional evaluando periódicamente la efectiva aplicación de este principio.
-En el ámbito de la Administración central, tendrán la consideración de personal directivo público profesional las personas titulares de las subdirecciones generales, con arreglo a lo dispuesto en el artículo 67 de la Ley 40/2015, de 1 de octubre. En el ámbito de la Administración periférica, tendrán la consideración de personal directivo público profesional las personas titulares de unidades que, cumpliendo los requisitos del artículo 123.1 del RD- ley 6/2023, puedan ser asimiladas por el departamento ministerial con competencias en materia de función pública.
-Los puestos correspondientes a subdirecciones generales adjuntas y aquellos que se asimilen expresamente a los anteriores tendrán la consideración de puestos predirectivos.
-El personal directivo público profesional del sector público institucional estatal, incluido en el ámbito de aplicación de este libro, se regulará por su normativa específica y supletoriamente por lo previsto en este título.
-Así, los puestos de personal directivo serán los que, de acuerdo con lo previsto en sus estatutos, figuren con tal carácter en los correspondientes instrumentos de ordenación.
-* Naturaleza jurídica
-La naturaleza jurídica de la relación de empleo del personal directivo público profesional con carácter general será la de derecho administrativo.
-En los casos de personal directivo que, de acuerdo con lo dispuesto en el artículo 123.6, reúna la condición de personal laboral, estará sometido a la relación laboral de carácter especial de alta dirección.
-En el ámbito de la Administración del Estado, el departamento ministerial competente en materia de función pública dictará las normas necesarias para adaptar los procedimientos de provisión al nombramiento de personal directivo. Se relacionarán en el repertorio de puestos de personal directivo público profesional los puestos de trabajo de naturaleza directiva a los efectos del RD-ley. Este repertorio será independiente de las relaciones de puestos de trabajo previstas en el artículo 109 del RD-ley.
-Para cada puesto de trabajo deberá determinarse en dicho repertorio el perfil requerido para su desempeño, referenciando los requerimientos de competencias y cualificaciones profesionales, entre ellas, la de dirección de personas, la experiencia profesional aplicable y la formación requerida.
-* Requisitos para la designación de personal directivo público profesional.
-Para el nombramiento como personal directivo público profesional será necesaria la acreditación de los siguientes requisitos:
-a) Ser personal funcionario de carrera del Estado, de las Comunidades Autónomas o de las Entidades Locales perteneciente al subgrupo A1. Para aquellos puestos de personal directivo público profesional cuyo régimen jurídico pueda ser laboral, de acuerdo con lo dispuesto en el artículo 125 del RD-ley 6/2023, no será preciso cumplir este requisito, si bien deberá acreditar el mismo nivel de titulación.
-b) Contar con la experiencia y antigüedad suficientes que se requieran.
-c) Poseer la formación requerida en función del perfil del puesto.
-* Nombramiento, duración del nombramiento y cese del personal directivo público.
-El nombramiento y cese en puestos de personal directivo público profesional en la Administración del Estado se realizará en todo caso por el procedimiento de libre designación, sin que quepa la cobertura de carácter provisional.
-El plazo máximo de presentación de solicitudes será de diez días naturales desde la publicación de la convocatoria y no siendo preciso evacuar los informes a que se refiere el artículo 20 de la Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública.
-Las convocatorias deberán incluir los requisitos y las competencias a valorar, debiendo las solicitudes ir acompañadas, en todo caso, de una justificación por escrito de la idoneidad de la persona candidata.
-En los casos de personal directivo que, según lo dispuesto en el artículo 125, reúna la condición de personal laboral, será de aplicación la legislación laboral, de acuerdo con las reglas previstas en este artículo.
-El nombramiento del personal directivo público tendrá una duración máxima de cinco años, que podrá ser renovable por períodos idénticos, a propuesta del órgano competente para la designación, siempre que la persona designada mantenga los requisitos para el nombramiento y no obtenga evaluaciones negativas en el desempeño de su función.
-
-## Ficha `sub_div_04` — 1. EL PERSONAL AL SERVCIO DE LAS ADMINISTRACIONES PÚBLICAS (CONTINUACION)
-<!-- hash:f4a859b8d48b · fuente: - · ingesta: - -->
-
-3. El cese del personal directivo público profesional corresponderá al mismo órgano competente para su nombramiento y se producirá por la concurrencia de alguna de las siguientes causas, que deberán ser motivadas:
-a) Por finalización del plazo máximo de su nombramiento.
-b) A petición propia.
-c) Por la existencia de una evaluación negativa de su gestión, en los términos que establezcan las normas que desarrollen la evaluación de este personal.
-d) Por supresión o modificación del puesto, con motivo de una reorganización administrativa.
-e) Como consecuencia de la separación del servicio o despido disciplinario.
-f) Por pérdida de alguno de los requisitos para la designación previstos en la convocatoria.
-g) De forma excepcional, por pérdida de la confianza.
-Las garantías tras el cese en el caso del personal funcionario de carrera serán las previstas con carácter general en la normativa de función pública en los supuestos de cese en los puestos de trabajo obtenidos por libre designación.
-* Aplicación
-Según la Disposición transitoria octava del RD-ley 6/2023, a las personas que ocupen puestos considerados como de personal directivo público profesional a la fecha de la entrada en vigor de este real decreto-ley no les serán de aplicación las reglas establecidas en los artículos 126 y 127 en tanto permanezcan en tales puestos.
-A los procedimientos de provisión ya iniciados antes de la entrada en vigor de este real decreto ley no les será de aplicación el mismo, rigiéndose por la normativa anterior.
-* Provisión
-La provisión de los puestos de libre designación de personal directivo público profesional, nombramiento y cese, se llevará a cabo en todo caso por el procedimiento de libre designación, en los términos previstos por el capítulo III del título III del Real Decreto 364/1995, de 10 de marzo, de acuerdo con las especialidades recogidas en la Orden TDF/379/2024, de 26 de abril, para la regulación de especialidades de los procedimientos de provisión de puestos del personal directivo público profesional y las herramientas para su gestión en el marco de lo dispuesto en el Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación, Transformación y Resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo.
-
-## Ficha `sub_div_05` — 2. EL TEXTO REFUNDIDO DEL ESTATUTO BÁSICO DEL EMPLEADO PÚBLICO Y DEMÁS NORMATIVA VIGENTE
-<!-- hash:964eb8c8df0b · fuente: - · ingesta: - -->
-
-.1. TREBEP (Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público)
-Se configura como normativa básica aplicable a todas las Administraciones Públicas, dictadas al amparo del art.149.1.18ª CE. No obstante, se mueve en un plano bastante general y de principios. De ahí que sea una ley que necesite de normas de desarrollo, las cuales deberán dictar el Estado para sus funcionarios y las CCAA para los suyos.
-* Aplicación
-A) Preceptos directamente aplicables del TREBEP, como norma de cabecera del ordenamiento estatal de los empleados públicos, y que son:
-- Título I (Objeto y ámbito de aplicación).
-- Título II (Clases de personal al servicio de las Administraciones Públicas).
-- Título III (Derechos y deberes. Código de conducta de los empleados públicos): o Capítulo I (Derechos de los empleados públicos).
-o Artículo 25.2 del Capítulo III (Reconocimiento de los trienios de los funcionarios interinos).
-o Capítulo IV (Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión).
-o Capítulo V (Derecho a la jornada de trabajo, permisos y vacaciones). o Capítulo VI (Deberes de los empleados públicos. Código de conducta).
-- Título IV (Adquisición y pérdida de la relación de servicio).
-- Título V (Ordenación de la actividad profesional), salvo el Capítulo III (Provisión de puestos de trabajo y movilidad).
-- Disposición final tercera, apartados 1 y 2 (Régimen de incompatibilidades).
-B) Futuro desarrollo
-Preceptos del TREBEP que producirán efectos a partir de la entrada en vigor de las leyes de Función Pública de la Administración General del Estado (AGE):
-- Título III: Capítulos II (Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño) con excepción de los artículos 17 y 20, desarrollados por el Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación, Transformación y Resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo y III (Derechos retributivos).
-- Título V: Capítulo III (Provisión de puestos de trabajo y movilidad).
-C) Normativa vigente hasta la aprobación de las leyes de Función Pública en la AGE
-1.- Situaciones administrativas de la LMRFP y del Real Decreto 365/1995 de 10 de marzo, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcionarios Civiles de la Administración General del Estado.
-2.- Vacaciones y licencia matrimonial (15 días naturales): Ley Funcionarios Civiles del Estado 1964.
-3.- Incompatibilidades: Ley 53/1984, de 26 de diciembre, de Incompatibilidades del Personal al Servicio de las Administraciones Públicas.
-4.- Indemnizaciones por razón de servicio: Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
-
-2.1.1. Ámbito de aplicación del TREBEP
-Se aplica al personal funcionario y en lo que proceda al personal laboral al servicio de las siguientes Administraciones Públicas:
+Artículo 2. Ámbito de aplicación.
+1. Este Estatuto se aplica al personal funcionario y en lo que proceda al personal laboral al servicio de las siguientes Administraciones Públicas:
 a) La Administración General del Estado.
 b) Las Administraciones de las comunidades autónomas y de las ciudades de Ceuta y Melilla.
 c) Las Administraciones de las entidades locales.
 d) Los organismos públicos, agencias y demás entidades de derecho público con personalidad jurídica propia, vinculadas o dependientes de cualquiera de las Administraciones Públicas.
 e) Las Universidades Públicas.
+2. En la aplicación de este Estatuto al personal de investigación se podrán dictar normas singulares para adecuarlo a sus peculiaridades.
+3. El personal docente y el personal estatutario de los Servicios de Salud se regirán por la legislación específica dictada por el Estado y por las comunidades autónomas en el ámbito de sus respectivas competencias y por lo previsto en el presente Estatuto, excepto el capítulo II del título III, salvo el artículo 20, y los artículos 22.3, 24 y 84.
+4. Cada vez que este Estatuto haga mención al personal funcionario de carrera se entenderá comprendido el personal estatutario de los Servicios de Salud.
+5. El presente Estatuto tiene carácter supletorio para todo el personal de las Administraciones Públicas no incluido en su ámbito de aplicación.
+Se modifica el apartado 2 por la disposición final 3 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#df-3
 
-2.1.2. Personal funcionario de las Entidades Locales
-El personal funcionario de las entidades locales se rige por la legislación estatal que resulte de aplicación, de la que forma parte este Estatuto y por la legislación de las comunidades autónomas, con respeto a la autonomía local.
+Artículo 3. Personal funcionario de las Entidades Locales.
+1. El personal funcionario de las entidades locales se rige por la legislación estatal que resulte de aplicación, de la que forma parte este Estatuto y por la legislación de las comunidades autónomas, con respeto a la autonomía local.
+2. Los Cuerpos de Policía Local se rigen también por este Estatuto y por la legislación de las comunidades autónomas, excepto en lo establecido para ellos en la Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad.
 
-2.1.3. Personal con legislación específica propia
+Artículo 4. Personal con legislación específica propia.
 Las disposiciones de este Estatuto sólo se aplicarán directamente cuando así lo disponga su legislación específica al siguiente personal:
 a) Personal funcionario de las Cortes Generales y de las asambleas legislativas de las comunidades autónomas.
 b) Personal funcionario de los demás Órganos Constitucionales del Estado y de los órganos estatutarios de las comunidades autónomas.
@@ -179,151 +51,184 @@ f) Personal retribuido por arancel.
 g) Personal del Centro Nacional de Inteligencia.
 h) Personal del Banco de España y del Fondo de Garantía de Depósitos de Entidades de Crédito.
 
-## Ficha `sub_div_06` — 2. EL TEXTO REFUNDIDO DEL ESTATUTO BÁSICO DEL EMPLEADO PÚBLICO Y DEMÁS NORMATIVA VIGENTE (CONTINUACION)
-<!-- hash:67347a6b0328 · fuente: - · ingesta: - -->
-
-2.1.4. Personal de la Sociedad Estatal Correos y Telégrafos
+Artículo 5. Personal de la Sociedad Estatal Correos y Telégrafos.
 El personal funcionario de la Sociedad Estatal Correos y Telégrafos se regirá por sus normas específicas y supletoriamente por lo dispuesto en este Estatuto.
-Su personal laboral se rige por la legislación laboral.
+Su personal laboral se regirá por la legislación laboral y demás normas convencionalmente aplicables.
 
-2.1.5. Normativa aplicable al personal laboral
+Artículo 6. Leyes de Función Pública.
+En desarrollo de este Estatuto, las Cortes Generales y las asambleas legislativas de las comunidades autónomas aprobarán, en el ámbito de sus competencias, las leyes reguladoras de la Función Pública de la Administración General del Estado y de las comunidades autónomas.
+
+Artículo 7. Normativa aplicable al personal laboral.
 El personal laboral al servicio de las Administraciones públicas se rige, además de por la legislación laboral y por las demás normas convencionalmente aplicables, por los preceptos de este Estatuto que así lo dispongan.
-No obstante, en materia de permisos de nacimiento, adopción, del progenitor diferente de la madre biológica y lactancia, el personal laboral al servicio de las Administraciones públicas se regirá por lo previsto en el presente Estatuto, no siendo de aplicación a este personal, por tanto, las previsiones del texto refundido de la Ley del Estatuto de los Trabajadores sobre las suspensiones de los contratos de trabajo que, en su caso, corresponderían por los mismos supuestos de hecho
+No obstante, en materia de permisos de nacimiento, adopción, del progenitor diferente de la madre biológica, de lactancia y parental, el personal laboral al servicio de las Administraciones públicas se regirá por lo previsto en el presente Estatuto, no siendo de aplicación a este personal, por tanto, las previsiones del texto refundido de la Ley del Estatuto de los Trabajadores sobre las suspensiones de los contratos de trabajo que, en su caso, corresponderían por los mismos supuestos de hecho.
+Se modifica el párrafo segundo por el art. 2.1 del Real Decreto-ley 9/2025, de 29 de julio. Ref. BOE-A-2025-15741 Se modifica por el art. 3.1 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a3
 
-## Ficha `sub_div_07` — 3. COMPETENCIAS EN MATERIA DE PERSONAL
-<!-- hash:9fe2fd9cf598 · fuente: - · ingesta: - -->
+Artículo 8. Concepto y clases de empleados públicos.
+1. Son empleados públicos quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales.
+2. Los empleados públicos se clasifican en:
+a) Funcionarios de carrera.
+b) Funcionarios interinos.
+c) Personal laboral, ya sea fijo, por tiempo indefinido o temporal.
+d) Personal eventual.
 
-3.1. Gobierno
-1.- El Gobierno aprueba:
-1/ La Oferta de empleo público (OEP, que es elaborada por DGFP),
-2/ La estructura de los grados del personal de la Administración del Estado,
-3/ Los intervalos de niveles de los puestos de trabajo de cada C/E y los criterios generales de promoción profesional.
-2.- Dirige la política de personal.
-3.- Fija anualmente las normas de régimen retributivo.
+Artículo 9. Funcionarios de carrera.
+1. Son funcionarios de carrera quienes, en virtud de nombramiento legal, están vinculados a una Administración Pública por una relación estatutaria regulada por el Derecho Administrativo para el desempeño de servicios profesionales retribuidos de carácter permanente.
+2. En todo caso, el ejercicio de las funciones que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas corresponden exclusivamente a los funcionarios públicos, en los términos que en la ley de desarrollo de cada Administración Pública se establezca.
 
-3.2. Persona titular del Departamento para la Transformación Digital y de la Función Pública
-Ostenta una posición de primacía al existir una dependencia orgánica de todo el personal al servicio de la Administración del Estado (funcionarios y personal laboral).
+## Ficha `sub_div_002` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:b6be2a9c2570 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:24.281268 -->
 
-3.3. Ministros
+Artículo 10. Funcionarios interinos.
+1. Son funcionarios interinos los que, por razones expresamente justificadas de necesidad y urgencia, son nombrados como tales con carácter temporal para el desempeño de funciones propias de funcionarios de carrera, cuando se dé alguna de las siguientes circunstancias:
+a) La existencia de plazas vacantes, cuando no sea posible su cobertura por funcionarios de carrera, por un máximo de tres años, en los términos previstos en el apartado 4.
+b) La sustitución transitoria de los titulares, durante el tiempo estrictamente necesario.
+c) La ejecución de programas de carácter temporal, que no podrán tener una duración superior a tres años, ampliable hasta doce meses más por las leyes de Función Pública que se dicten en desarrollo de este Estatuto.
+d) El exceso o acumulación de tareas por plazo máximo de nueve meses, dentro de un periodo de dieciocho meses.
+2. Los procedimientos de selección del personal funcionario interino serán públicos, rigiéndose en todo caso por los principios de igualdad, mérito, capacidad, publicidad y celeridad, y tendrán por finalidad la cobertura inmediata del puesto. El nombramiento derivado de estos procedimientos de selección en ningún caso dará lugar al reconocimiento de la condición de funcionario de carrera.
+3. En todo caso, la Administración formalizará de oficio la finalización de la relación de interinidad por cualquiera de las siguientes causas, además de por las previstas en el artículo 63, sin derecho a compensación alguna:
+a) Por la cobertura reglada del puesto por personal funcionario de carrera a través de cualquiera de los procedimientos legalmente establecidos.
+b) Por razones organizativas que den lugar a la supresión o a la amortización de los puestos asignados.
+c) Por la finalización del plazo autorizado expresamente recogido en su nombramiento.
+d) Por la finalización de la causa que dio lugar a su nombramiento.
+4. En el supuesto previsto en el apartado 1.a), las plazas vacantes desempeñadas por personal funcionario interino deberán ser objeto de cobertura mediante cualquiera de los mecanismos de provisión o movilidad previstos en la normativa de cada Administración Pública.
+No obstante, transcurridos tres años desde el nombramiento del personal funcionario interino se producirá el fin de la relación de interinidad, y la vacante solo podrá ser ocupada por personal funcionario de carrera, salvo que el correspondiente proceso selectivo quede desierto, en cuyo caso se podrá efectuar otro nombramiento de personal funcionario interino.
+Excepcionalmente, el personal funcionario interino podrá permanecer en la plaza que ocupe temporalmente, siempre que se haya publicado la correspondiente convocatoria dentro del plazo de los tres años, a contar desde la fecha del nombramiento del funcionario interino y sea resuelta conforme a los plazos establecidos en el artículo 70 del TREBEP. En este supuesto podrá permanecer hasta la resolución de la convocatoria, sin que su cese dé lugar a compensación económica.
+5. Al personal funcionario interino le será aplicable el régimen general del personal funcionario de carrera en cuanto sea adecuado a la naturaleza de su condición temporal y al carácter extraordinario y urgente de su nombramiento, salvo aquellos derechos inherentes a la condición de funcionario de carrera.
+Se modifica por el art. 1.1 de la Ley 20/2021, de 28 de diciembre. Ref. BOE-A-2021-21651#a1 Véase, en cuanto a los efectos, lo establecido en la disposición transitoria segunda de la citada Ley. Se modifica por el art. 1.1 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-A-2021-11233#a1 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
-3.3.1. Las funciones del artículo 61 de la Ley 40/2015
-1.- Determinar y proponer la organización interna del Ministerio.
-2.- Nombrar y separar a los titulares de los órganos directivos del Ministerio y de los Organismos públicos o entidades de derecho público dependientes del mismo, cuando la competencia no esté atribuida al Consejo de Ministros a otro órgano o al propio organismo, así como elevar a aquél las propuestas de nombramientos que le estén reservadas de órganos directivos del Ministerio y de los Organismos Públicos dependientes del mismo.
-3.- Autorizar las comisiones de servicio con derecho a indemnización por cuantía exacta para altos cargos dependientes del Ministro.
-4.- Dirigir la actuación de los titulares de los órganos superiores y directivos del Ministerio, impartirles instrucciones concretas y delegarles competencias propias.
-5.- Otorgar premios y recompensas propios del Departamento y proponer las que corresponda según sus normas reguladoras.
-6.- Proponer y ejecutar, en el ámbito de su competencia, los Planes de Empleo del Departamento y de los organismos públicos de él dependientes.
-7.- Modificar las Relaciones de Puestos de Trabajo en los casos en que esa competencia esté delegada en el propio departamento o proponer al Ministerio para la Transformación Digital y de la Función Pública las que sean de competencia de este último.
-8.- Imponer la sanción de separación del servicio por faltas muy graves.
+Artículo 11. Personal laboral.
+1. Es personal laboral el que en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas. En función de la duración del contrato éste podrá ser fijo, por tiempo indefinido o temporal.
+2. Las leyes de Función Pública que se dicten en desarrollo de este Estatuto establecerán los criterios para la determinación de los puestos de trabajo que pueden ser desempeñados por personal laboral, respetando en todo caso lo establecido en el artículo 9.2.
+3. Los procedimientos de selección del personal laboral serán públicos, rigiéndose en todo caso por los principios de igualdad, mérito y capacidad. En el caso del personal laboral temporal se regirá igualmente por el principio de celeridad, teniendo por finalidad atender razones expresamente justificadas de necesidad y urgencia.
+Se añade el apartado 3 por el art. 1.2 de la Ley 20/2021, de 28 de diciembre. Ref. BOE-A-2021-21651#a1 Téngase en cuenta que este apartado 3 ya fue añadido por el Real Decreto-ley 14/2021, de 6 de julio. Véase, en cuanto a los efectos, lo establecido en la disposición transitoria segunda de la citada Ley. Se añade el apartado 3 por el art. 1.2 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-A-2021-11233#a1 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
-3.4. Competencias de los Departamentos Ministeriales
-Contenidas en el Real Decreto 1084/1990, de 31 de agosto, de redistribución de competencias en materia de personal.
-* Funcionarios de Cuerpos y Escalas con adscripción concreta
-1.- Convocar las pruebas de acceso a dichos Cuerpos y Escalas, y a los Cuerpos y Escalas de la Administración de la Seguridad Social, previo informe favorable de la Dirección General de la Función Pública.
-2.- Ejecutar lo acordado por el Gobierno para la convocatoria de pruebas unitarias de acceso a Cuerpos y Escalas adscritos a un mismo Departamento ministerial.
-3.- Determinar los puestos a proveer por funcionarios de nuevo ingreso de los Cuerpos y Escalas adscritos a los mismos.
-4.- Conceder el reingreso al servicio activo con carácter provisional a los funcionarios pertenecientes a dichos Cuerpos y Escalas.
-5.- Convocar la provisión de puestos de trabajo con personal funcionario interino, así como proceder a su selección y nombramiento, cuando se den las condiciones previstas en la normativa vigente.
-6.- Proponer al Ministerio para la Transformación Digital y de la Función Pública cualquier modificación relativa a los Cuerpos y Escalas adscritas a los mismos.
-* Funcionarios destinados en Ministerios y con la provisión de puestos de trabajo (dependencia funcional)
-1.- Conceder la excedencia voluntaria, en sus distintas modalidades, sin perjuicio de las competencias atribuidas a los Delegados del Gobierno en relación a los funcionarios destinados en servicios periféricos de ámbito regional y provincial, respectivamente.
-2.- Reconocer la excedencia para el cuidado de hijos, sin perjuicio de las competencias de los Delegados del Gobierno en el ámbito expresado en la letra a) del presente artículo.
-3.- Conceder el reingreso al servicio activo a través de la participación en convocatorias para la provisión de puestos de trabajo por los sistemas de concurso y de libre designación.
-4.- Conceder el reingreso al servicio activo de los funcionarios procedentes de la situación de servicios especiales.
-5.- Conceder el reingreso al servicio activo desde la situación de excedencia para el cuidado de hijos a los funcionarios que tengan derecho a reserva del puesto de trabajo.
+Artículo 12. Personal eventual.
+1. Es personal eventual el que, en virtud de nombramiento y con carácter no permanente, sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial, siendo retribuido con cargo a los créditos presupuestarios consignados para este fin.
+2. Las leyes de Función Pública que se dicten en desarrollo de este Estatuto determinarán los órganos de gobierno de las Administraciones Públicas que podrán disponer de este tipo de personal. El número máximo se establecerá por los respectivos órganos de gobierno. Este número y las condiciones retributivas serán públicas.
+3. El nombramiento y cese serán libres. El cese tendrá lugar, en todo caso, cuando se produzca el de la autoridad a la que se preste la función de confianza o asesoramiento.
+4. La condición de personal eventual no podrá constituir mérito para el acceso a la Función Pública o para la promoción interna.
+5. Al personal eventual le será aplicable, en lo que sea adecuado a la naturaleza de su condición, el régimen general de los funcionarios de carrera.
 
-## Ficha `sub_div_08` — 3. COMPETENCIAS EN MATERIA DE PERSONAL (CONTINUACION)
-<!-- hash:c936b7d0ffd7 · fuente: - · ingesta: - -->
+## Ficha `sub_div_003` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:f56204b8c196 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:24.281268 -->
 
-3.5. Subsecretarios
-Son los jefes de todo el personal del Ministerio. Dirigen los servicios comunes. Le corresponden las siguientes funciones:
-1.- Jefatura e inspección del personal.
-2.- Reconocer la adquisición y cambio de grados.
-3.- Declaración servicios especiales y servicios en las Comunidades Autónomas.
-4.- Adscripción provisional, en comisión servicios, a puestos trabajo que impliquen cambio de localidad.
-5.- Autorizar la asistencia a cursos formación, perfeccionamiento y selección. 6.- Actos de administración y gestión ordinaria.
-7.- Aprueban calendario laboral antes 28 febrero cada año.
-8.- Nombramiento de funcionarios interinos a los Cuerpos y Escalas a los que figuren adscritos.
-9.- Reingreso al servicio activo provisional. 10.- Jubilación del funcionario.
-11.- Reconocimiento de trienios.
-* Funciones en Ley 40/2015
-1/ Nombramiento y cese de:
-1. Subdirectores dependientes del Subsecretario.
-      2. Resto del personal de libre designación y eventual del Departamento. 2/ Convocar y resolver:
-1. Pruebas selectivas: funcionarios y personal laboral.
-2. Concursos de funcionarios.
-3/ Autorizar las comisiones de servicio con derecho a indemnización por cuantía exacta para altos cargos dependientes del Subsecretario.
-4/ Ejercer la potestad disciplinaria del personal del Departamento por faltas graves o muy graves, salvo la separación del servicio.
+Artículo 13. Personal directivo profesional.
+El Gobierno y los órganos de gobierno de las comunidades autónomas podrán establecer, en desarrollo de este Estatuto, el régimen jurídico específico del personal directivo así como los criterios para determinar su condición, de acuerdo, entre otros, con los siguientes principios:
+1. Es personal directivo el que desarrolla funciones directivas profesionales en las Administraciones Públicas, definidas como tales en las normas específicas de cada Administración.
+2. Su designación atenderá a principios de mérito y capacidad y a criterios de idoneidad, y se llevará a cabo mediante procedimientos que garanticen la publicidad y concurrencia.
+3. El personal directivo estará sujeto a evaluación con arreglo a los criterios de eficacia y eficiencia, responsabilidad por su gestión y control de resultados en relación con los objetivos que les hayan sido fijados.
+4. La determinación de las condiciones de empleo del personal directivo no tendrá la consideración de materia objeto de negociación colectiva a los efectos de esta ley. Cuando el personal directivo reúna la condición de personal laboral estará sometido a la relación laboral de carácter especial de alta dirección.
 
-3.6. Secretario de Estado de Función Pública (SEFP)
-A) En relación con el personal funcionario 1.- Aceptar la renuncia de los funcionarios.
-2.- Aprobar las bases de las convocatorias en los concursos de provisión de puestos de trabajo.
-3.- Dirigir el control y la realización de cursos de: formación, perfeccionamiento y selección.
-4.- El impulso y la dirección en el ejercicio de las competencias atribuidas al Ministerio para la Transformación Digital y de la Función Pública.
-5.- Nombramiento (de todos) los funcionarios carrera.
-B) En relación con los Cuerpos y Escalas adscritos al Ministerio para la Transformación Digital y de la Función Pública y dependientes de SEFP
-1.- Determinar los puestos a proveer por funcionarios de nuevo ingreso de dichos Cuerpos y Escalas, previo informe del Departamento al que estén adscritos aquellos puestos.
-2.- Proponer al titular del Ministerio para la Transformación Digital y de la Función Pública cualquier modificación relativa a dichos Cuerpos y Escalas.
-* Funciones en la Ley 40/2015 (para los Secretarios de Estado en general)
-1/ Nombrar y separar a los Subdirectores Generales de la Secretaría de Estado.
-2/ Autorizar las comisiones de servicio con derecho a indemnización por cuantía exacta para los altos cargos dependientes de la Secretaría de Estado.
+## Ficha `sub_div_004` — Real Decreto 2073/1999, de 30 de diciembre, por el que se modifica el Reglamento del Registro Central de Personal y las
+<!-- hash:90861984f809 · fuente: BOE legislación consolidada BOE-A-2000-1007 · ingesta: 2026-12-12T18:47:24.281268 -->
 
-3.7. Director General de Función Pública
-A) En relación con el personal funcionario
-1.- Elabora la Oferta de Empleo Público según la petición de los diferentes Departamentos Ministeriales.
-2.- Informar las convocatorias de pruebas de acceso, y las propuestas de modificaciones relativas a los Cuerpos y Escalas adscritos a los Departamentos ministeriales que formulen los mismos.
-B) En relación con los Cuerpos y Escalas adscritos al MPTFP y dependientes de SEPTFP 1.- Conceder la jubilación voluntaria.
-2.- Elaborar convocatorias de pruebas de acceso.
-3.- El nombramiento del personal funcionario interino perteneciente a dichos Cuerpos y Escalas (no confundir con la competencia de los Ministros para funcionarios adscritos al propio Ministerio).
-4.- Conceder el reingreso al servicio activo con carácter provisional a los funcionarios pertenecientes a dichos Cuerpos y Escalas.
-La Dirección General de Función Pública tendrá rango de Subsecretaría.
+Artículo 1. Naturaleza y fines del Registro Central de Personal.
+1. El Registro Central de Personal es el registro administrativo de la Administración General del Estado en el que se inscribe el personal a que se refiere el artículo 5 del presente Reglamento, y en el que se anotan preceptivamente los actos que afecten a su vida administrativa.
+2. El Registro Central de Personal cumple las siguientes finalidades:
+a) Garantizar la constancia registral de los expedientes personales u hojas de servicio del personal en él inscrito, mediante las correspondientes inscripciones y anotaciones, como garantía para los interesados y como instrumento de ayuda a la gestión de los recursos humanos comprendidos dentro de su ámbito de inscripción.
+b) Disponer de la información sobre los recursos humanos del sector público estatal que los órganos responsables de su planificación necesiten para el análisis y seguimiento de su evolución.
+3. El Registro Central de Personal tiene la condición de registro único del personal comprendido en su ámbito de aplicación, sin perjuicio de que, dentro de dicho ámbito, aquellos órganos que ostenten competencias en materia de personal puedan establecer sistemas complementarios de información sobre recursos humanos para el adecuado ejercicio de sus funciones, garantizando en todo caso la coherencia de sus datos con los obrantes en el Registro Central de Personal.
 
-## Ficha `sub_div_09` — 3. COMPETENCIAS EN MATERIA DE PERSONAL (CONTINUACION)
-<!-- hash:83a32c94f4ba · fuente: - · ingesta: - -->
+Artículo 2. Funciones del Registro Central de Personal.
+El Registro Central de Personal realizará las siguientes funciones:
+a) Inscribir y anotar los actos administrativos relativos al personal comprendido en su ámbito de aplicación.
+b) Llevar a cabo las actuaciones precisas para que los órganos responsables de la ordenación, planificación y gestión de los recursos humanos del sector público estatal dispongan de la información necesaria al efecto.
+c) Desarrollar las acciones necesarias para coordinar el Registro Central de Personal con los Registros de Personal de las restantes Administraciones públicas.
+d) Desarrollar la gestión informática del Sistema de Información del Registro Central de Personal.
+e) Impulsar la implantación y el desarrollo de procesos informáticos de ayuda a la gestión de recursos humanos.
 
-3.8. Delegados del Gobierno en las Comunidades Autónomas
-Representan al Gobierno de la nación en el territorio de las Comunidades Autónomas, sin perjuicio de la representación ordinaria del Estado en estas a través del Presidente de la Comunidad Autónoma.
-Realizan la dirección y supervisión de los servicios de la Administración General del Estado en su territorio.
-* Funciones de recursos humanos en la Ley 40/2015
-1.- Dirigir los servicios integrados: directamente o a través de los Subdelegados del Gobierno.
-2.- Informar las medidas de optimización de recursos humanos y materiales en su ámbito territorial, especialmente las que afecten a más de un Departamento.
-3.- Informar, con carácter preceptivo, las propuestas de nombramiento de los titulares de órganos territoriales de la Administración General del Estado y los Organismos públicos estatales de ámbito autonómico y provincial en la Delegación del Gobierno.
-4.- Nombrar a los Subdelegados del Gobierno en las provincias de su ámbito de actuación y, en su caso, a los Directores Insulares, y como superior jerárquico, dirigir y coordinar su actividad.
-5.- Proponer al Ministerio para la Transformación Digital y de la Función Pública medidas para incluir en los planes de recursos humanos de la Administración General del Estado.
-* Otras
-1.- Concesión de permisos y licencias.
-2.- Reconocimiento de jubilación forzosa e incapacidad física permanente.
-3.- Posesión y cese a los funcionarios en los puestos trabajo a los que sean destinados. 4.- Reconocimiento de trienios.
-5.- Concesión de excedencia voluntaria (distintas modalidades, la de interés particular siempre por el Ministerio) y por cuidado hijos.
+Artículo 3. Organización del Registro Central de Personal.
+1. El Registro Central de Personal estará integrado en el Ministerio de Administraciones Públicas a través de la Dirección General que determine su Real Decreto de estructura.
+2. La jefatura del Registro Central de Personal corresponderá al titular del órgano que se determine en el Real Decreto de estructura del Ministerio de Administraciones Públicas.
+3. El Registro Central de Personal actúa a través de su oficina central y sus oficinas delegadas. Éstas existirán en todos los Departamentos ministeriales y en aquellos organismos públicos en los que el volumen o complejidad del trabajo así lo aconsejen.
+4. Los Ministerios y organismos deberán habilitar los medios materiales y el personal de apoyo necesarios para que las oficinas delegadas puedan ejercer adecuadamente sus funciones.
+5. Las oficinas delegadas actúan bajo la supervisión del Registro Central de Personal y en cumplimiento de sus directrices. Los jefes de dichas oficinas dependerán funcionalmente, en todo caso, de la jefatura del Registro Central de Personal.
 
-3.9. Comisión Superior de Personal
-Es el órgano colegiado de asesoramiento, coordinación y documentación en elaboración política de personal. Está adscrito al Ministerio para la Transformación Digital y de la Función Pública.
+Artículo 4. Soporte informatizado al Registro Central de Personal.
+1. El sistema de información del Registro Central de Personal es el instrumento técnico para el soporte informatizado a la gestión del Registro Central de Personal y está formado, en todo caso, por los siguientes subsistemas:
+a) Base de datos de expedientes personales.
+b) Base de datos de gestión de recursos humanos, que integrará las estructuras orgánicas y las relaciones de puestos de trabajo, catálogos y plazas de la Administración General del Estado y sus organismos públicos con los expedientes personales de los efectivos inscritos en el Registro Central de Personal.
+c) Base de datos de información sobre recursos humanos del sector público, que almacenará indicadores e información acerca de los efectivos empleados por el sector público estatal y las restantes Administraciones públicas.
+2. El Sistema de información del Registro Central de Personal establecerá y garantizará el correcto funcionamiento de los medios técnicos necesarios para:
+a) Permitir la realización de las inscripciones y anotaciones registrales y la consulta de los datos registrados por medios de transmisión electrónica, de conformidad con los procedimientos y garantías establecidos en este Reglamento.
+b) Garantizar que las certificaciones emitidas por el Registro Central de Personal se correspondan íntegra y auténticamente con el contenido de los expedientes personales conservados en soporte óptico o electrónico, y éstos, a su vez, con los documentos originales.
+c) Permitir a los órganos competentes en materia de personal la consulta y utilización de las tablas y formatos vigentes en cada momento, utilizando para ello medios de transmisión electrónica.
+d) Recoger y facilitar la información necesaria sobre los recursos humanos de las Administraciones públicas y el sector público a los órganos responsables de su planificación y gestión.
+e) Dar cumplimiento a lo dispuesto en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de datos de carácter personal y su normativa de desarrollo.
 
-## Ficha `sub_div_10` — 4. EL REGISTRO CENTRAL DE PERSONAL
-<!-- hash:76a0f7381553 · fuente: - · ingesta: - -->
+Artículo 5. Ámbito registral.
+1. De acuerdo con las previsiones de los apartados 1 y 4 del artículo 13 de la Ley 30/1984, en el Registro Central de Personal deberá inscribirse:
+a) El personal incluido en el ámbito de aplicación del artículo 1.1 de la Ley 30/1984.
+b) El personal funcionario no comprendido en el párrafo anterior, cuando ocupe puestos en las relaciones de puestos de trabajo de personal funcionario de la Administración General del Estado y sus organismos públicos, sin perjuicio de las anotaciones que procediera realizar, en su caso, en sus respectivos registros.
+c) El personal a que se refiere la disposición transitoria cuarta de la Ley 30/1984, cuando ocupe puestos en las relaciones de puestos de trabajo de personal funcionario de la Administración General del Estado y sus organismos públicos, sin perjuicio de las anotaciones que procediera realizar, en su caso, en sus respectivos registros.
+d) El personal no incluido en los párrafos a), b) y c) anteriores que se rija por la Ley 30/1984, en virtud de su normativa específica.
+2. Asimismo, se inscribirán en el Registro Central de Personal los funcionarios pertenecientes a los Cuerpos Docentes Universitarios regulados por el Estado, en tanto no se constituya el Registro de Personal específico al que hace referencia el artículo 42 de la Ley Orgánica 11/1983, de 25 de agosto, de Reforma Universitaria.
+3. El personal de órganos, organismos o universidades no dependientes de la Administración General del Estado que no estuviera incluido en los dos apartados anteriores podrá inscribirse en el Registro Central de Personal si así se acordase en convenios suscritos a tal efecto entre el Ministerio de Administraciones Públicas y la Administración de que se trate. En éstos se especificarán el régimen regulador de las inscripciones y anotaciones y los actos administrativos, resoluciones y datos que deberán ser objeto de anotación.
+Redactado el apartado 2 conforme a la corrección de erratas publicada en BOE núm. 29, de 3 de febrero de 2000. Ref. BOE-A-2000-2187
 
-EL REGISTRO CENTRAL DE PERSONAL
-Se regula por la Ley 30/1984 y el Real Decreto 2073/1999, de 30 de diciembre, por el que se modifica el Reglamento del Registro Central de Personal y las normas de coordinación con los de las restantes Administraciones públicas.
-* Naturaleza
-El Registro Central de Personal es un registro administrativo de la Administración General del Estado que tiene como finalidad dar constancia del personal que queda inscrito en el mismo y servir como instrumento de planificación y gestión de los recursos humanos dentro de la Administración General del Estado. Se encuentra adscrito al Ministerio de para la Transformación Digital y de la Función Pública.
-* Ámbito de aplicación
-Figuran en el Registro Central de Personal:
-- Personal de la Administración Civil del Estado sus organismos autónomos.
-- Personal civil de la Administración Militar y sus organismos autónomos.
-- Personal funcionario de la Administración de la Seguridad Social
-- Personal de la Seguridad Social regulado por los estatutos.
-- Personal de los cuerpos docentes universitarios.
-- Personal de organismos no dependientes de la Administración General del Estado cuando así se acuerde en convenios.
-* Funcionamiento
-El Registro se encarga de dejar constancia de actos relativos al personal que en él se encuentra inscrito, es decir, el personal que se ha mencionado justo arriba. Para ello, se utilizan las inscripciones y las anotaciones.
-A) Inscripciones: son aquellos asientos en los que se registra el establecimiento de cualquier relación laboral o funcionarial de una persona con la Administración. Son objeto de inscripción las resoluciones de:
-- Nombramiento de funcionarios de carrera, en prácticas o interinos.
-- Personal eventual.
-- Integraciones en otros Cuerpos o Escalas.
-- Formalización de contratos laborales.
-B) Anotaciones: son aquellos asientos por los que se registran los actos administrativos, resoluciones y otros datos relevantes para las personas inscritas. Las anotaciones registrales podrán ser:
-a) Ordinarias. Son las anotaciones que cobran firmeza en el Registro y que contienen actos administrativos, resoluciones y datos de las personas inscritas en él. Son objeto de anotación ordinaria los hechos contemplados en el artículo 13 del RD 2073/1999, que son:
-Para el personal funcionario de carrera, en prácticas o interino y el personal eventual:
+## Ficha `sub_div_005` — Real Decreto 2073/1999, de 30 de diciembre, por el que se modifica el Reglamento del Registro Central de Personal y las
+<!-- hash:e73fcd4ec67d · fuente: BOE legislación consolidada BOE-A-2000-1007 · ingesta: 2026-12-12T18:47:24.281268 -->
+
+Artículo 6. Delegación de competencias del Registro Central de Personal.
+La jefatura del Registro Central de Personal podrá delegar en los órganos competentes en materia de personal de los Ministerios u organismos la realización de inscripciones y anotaciones, estableciendo las medidas necesarias para que pueda aplicarse el procedimiento para la práctica de asientos establecido en este Reglamento.
+
+Artículo 7. Documentos registrales.
+1. El Secretario de Estado para la Administración Pública aprobará los formatos normalizados de los documentos registrales para facilitar los asientos y garantizar su homogeneidad.
+2. Los documentos registrales recogerán los datos personales, administrativos y de destino del interesado, la fecha de la formalización del acto o resolución, la fecha o condición de inicio de sus efectos, el plazo o condición de finalización de los mismos y la fecha de publicación en el «Boletín Oficial del Estado», si procediera, junto con todos los restantes datos que sean necesarios para que los actos, resoluciones y cualquier otra información que deba ser registrada queden perfectamente determinados.
+3. Los documentos registrales normalizados podrán adoptar la forma de transacciones informáticas o documentos informáticos susceptibles de ser firmados electrónicamente, transmitirse por medios telemáticos y conservarse en soporte óptico, magnético o electrónico, siempre que se garanticen la integridad y seguridad de las transmisiones, la inalterabilidad del contenido de los documentos, la fecha y hora de la transacción y la identidad de emisores, receptores y firmantes.
+
+Artículo 8. El número de registro de personal.
+1. La estructura del número de registro de personal se ajustará a lo establecido en el artículo 3 del Reglamento del Registro Central de Personal y normas de coordinación con los de las restantes Administraciones públicas, aprobado por el Real Decreto 1405/1986, de 6 de junio.
+2. El número de registro de personal se asigna por el Registro Central de Personal previamente a la inscripción, y sirve para identificar la relación existente entre una persona y la correspondiente Administración.
+3. A una misma persona le corresponderán tantos números de registro de personal como nombramientos como funcionario de Cuerpos o Escalas o personal eventual haya tenido, o contratos laborales haya suscrito.
+
+Artículo 9. El número de identificación personal.
+1. El Registro Central de Personal asignará un número de identificación personal, que estará basado en el número del documento nacional de identidad cuando inscriba ciudadanos españoles. Este número será el mismo durante toda la vida administrativa de los interesados, por lo que no podrá ser modificado una vez asignado, salvo para corregir errores materiales.
+En ningún caso podrán figurar inscritas dos personas con el mismo número, ni podrá reutilizarse uno que hubiera sido asignado anteriormente a otra persona, aunque ésta ya no estuviera de alta en el Registro.
+2. Quienes al inscribirse por primera vez en el Registro Central de Personal hubieran aportado un documento identificativo distinto del documento nacional de identidad, por carecer de él, conservarán durante toda su vida administrativa el número de identificación personal que se les hubiera asignado en su primera inscripción. Antes de la formalización de nuevos contratos o nombramientos deberán indicar ese número de identificación personal, con el fin de evitar que se les pudiera asignar otro distinto.
+3. Cuando un órgano gestor detecte la asignación de varios números de identificación distintos a una misma persona, comunicará esta circunstancia de forma inmediata al Registro Central de Personal. Éste procederá de oficio a anular los números inválidos y efectuará las correcciones oportunas.
+4. La asignación o alteración fraudulentas del número de identificación personal o el incumplimiento de la obligación indicada en el apartado 2 de este artículo podrán dar lugar a la exigencia de responsabilidad, de acuerdo con lo previsto en la normativa que resulte de aplicación.
+
+Artículo 10. Asientos registrales.
+1. Los actos relativos al personal comprendido en el ámbito del presente Reglamento darán lugar a dos tipos de asientos registrales: inscripciones y anotaciones.
+a) Son inscripciones aquellos asientos en los que se registra el establecimiento de cualquier relación laboral o funcionarial de una persona con la Administración.
+b) Son anotaciones aquellos asientos por los que se registran los actos administrativos, resoluciones y otros datos relevantes para las personas inscritas. Las anotaciones registrales podrán ser ordinarias, provisionales y marginales.
+2. La inscripción o anotación de actos o resoluciones en el Registro Central de Personal no presupone ni condiciona su eficacia constitutiva, ni podrá convalidar sus posibles contenidos ilícitos o irregulares.
+3. Deberá justificarse la previa comunicación al Registro Central de Personal de los actos o resoluciones que comporten efectos económicos en nómina, de acuerdo con las instrucciones para la confección de nóminas dictadas conjuntamente por los Ministros de Economía y Hacienda y de Administraciones Públicas.
+
+## Ficha `sub_div_006` — Real Decreto 2073/1999, de 30 de diciembre, por el que se modifica el Reglamento del Registro Central de Personal y las
+<!-- hash:c741d887cb13 · fuente: BOE legislación consolidada BOE-A-2000-1007 · ingesta: 2026-12-12T18:47:24.281268 -->
+
+Artículo 11. Procedimiento para la práctica de los asientos.
+1. Las resoluciones, actos o informaciones que deban ser objeto de asiento en el Registro Central de Personal podrán llegar a su conocimiento de alguna de las formas siguientes:
+a) A través de la comunicación efectuada por el órgano competente.
+b) En ausencia de comunicación por el órgano competente para ello, cuando se cumplan las condiciones indicadas en el artículo 13, apartado 6, para las anotaciones ordinarias, o en el artículo 14, apartado 1, para las anotaciones provisionales.
+c) A través del propio interesado en ejercicio de los derechos de rectificación y cancelación, en los términos establecidos por la normativa que los regula.
+2. Los órganos competentes en materia de personal comunicarán al Registro Central de Personal los actos, resoluciones o cualquier otra información que deba ser registrada dentro del plazo máximo de tres días desde la fecha en que fueran dictados o desde que tuvieran conocimiento de los mismos. Una vez comunicados, se practicarán en el Registro los asientos en un plazo máximo de tres días desde la recepción de la comunicación, devolviendo ésta estampillada con el sello del Registro a la unidad gestora.
+3. La omisión por el órgano competente de la obligación de comunicar al Registro Central de Personal aquellos actos o resoluciones que deban ser registrados podrá dar lugar a la exigencia de responsabilidad en los términos previstos en el régimen disciplinario que sea de aplicación.
+4. La comunicación se efectuará utilizando los documentos registrales normalizados, que deberán ser debidamente cumplimentados, de modo que el acto o resolución y sus efectos queden perfectamente determinados. En el asiento se hará constar la fecha de su realización.
+5. Antes de proceder a realizar un asiento, el Registro Central de Personal comprobará que la información a registrar es completa y veraz, que no contradice la información previamente registrada, y que es coherente con ella. Además, deberá superar los controles de calidad incorporados al sistema basados en reglas de gestión derivadas de la normativa vigente.
+6. Si al registrar un acto o resolución el Registro Central de Personal detectase la posible existencia de vicios o errores que pudieran determinar su nulidad o anulabilidad, lo notificará a la Dirección General de la Función Pública o, en su caso, a la Dirección General de Enseñanza Superior e Investigación Científica, para que trasladen este hecho al órgano que hubiera dictado el acto.
+7. El Registro Central de Personal devolverá sin registrar, para su corrección, aquellos documentos que no se ajusten a los modelos normalizados o cuyo contenido no pudiera determinarse con certeza por estar incompletos, deteriorados o ser ilegibles. Asimismo, podrá anotar aclaraciones, observaciones o cautelas respecto de aquellos asientos en los que concurriera alguna de las circunstancias indicadas en los tres apartados anteriores.
+8. A efectos de asientos registrales, los datos del destino asignado a una persona serán los correspondientes a la provincia y localidad y, en su caso, al Ministerio, organismo, unidad orgánica, clase de centro docente, universidad, departamento y área. Los datos de un puesto de trabajo o plaza serán los correspondientes al destino, junto con el identificativo del puesto de trabajo o plaza.
+9. El Secretario de Estado para la Administración Pública podrá establecer procedimientos especiales de inscripción y anotación para los contratos de duración determinada, interinidad o sustitución inferiores a seis meses y para el personal militar y miembros de las Fuerzas y Cuerpos de Seguridad del Estado incluidos en el ámbito registral definidos en el artículo 5 del presente Reglamento.
+Redactado el apartado 6 conforme a la corrección de erratas publicada en BOE núm. 29, de 3 de febrero de 2000. Ref. BOE-A-2000-2187
+
+Artículo 12. Inscripciones registrales.
+1. Serán objeto de inscripción las resoluciones de nombramiento de funcionarios de carrera, en prácticas, interinos, las de personal eventual, las integraciones en otros Cuerpos o Escalas y la formalización de contratos laborales.
+2. El procedimiento de inscripción de los funcionarios de carrera de la Administración General del Estado será el siguiente:
+a) Antes de proceder a la formalización del nombramiento, los órganos competentes en materia de personal comunicarán al Registro Central de Personal los datos necesarios para la inscripción. Para ello utilizarán el correspondiente documento registral normalizado, en el que se recogerán los datos personales, administrativos y de destino del interesado.
+b) A continuación, el Registro Central de Personal asignará a la persona un número de identificación personal si se inscribiera por primera vez y determinará el número de registro de personal que corresponda a la inscripción, dando traslado inmediato de ambos al órgano correspondiente.
+c) Una vez formalizado el nombramiento y comunicado al Registro Central de Personal, éste procederá a efectuar la inscripción.
+3. La asignación del número de registro de personal y del número de identificación personal del resto del personal contemplado en el apartado 1 de este artículo, podrá hacerse una vez se haya comunicado al Registro la formalización del nombramiento o contrato origen de la relación de servicios.
+4. Una vez efectuadas las inscripciones correspondientes, el Registro Central de Personal confeccionará los títulos administrativos de los funcionarios de carrera y las hojas de servicio del personal laboral, funcionarios interinos y personal eventual de la Administración General del Estado sometido al régimen de la Ley 30/1984, sin perjuicio de las competencias establecidas para su expedición y con las salvedades que pudieran derivarse de las normas específicas que recoge el apartado 2 del artículo 1 de la Ley 30/1984. Una copia de los mismos se incorporará al expediente personal del interesado.
+
+## Ficha `sub_div_007` — Real Decreto 2073/1999, de 30 de diciembre, por el que se modifica el Reglamento del Registro Central de Personal y las
+<!-- hash:3df97d2d1391 · fuente: BOE legislación consolidada BOE-A-2000-1007 · ingesta: 2026-12-12T18:47:24.281268 -->
+
+Artículo 13. Anotaciones registrales ordinarias.
+1. Serán objeto de anotación en el Registro Central de Personal los actos administrativos, resoluciones y datos de las personas inscritas que a continuación se relacionan:
+a) Para el personal funcionario de carrera, en prácticas o interino y el personal eventual, los que les sean de aplicación de entre los siguientes:
 1. Tomas de posesión en plazas, destinos y puestos de trabajo.
 2. Ceses en plazas, destinos y puestos de trabajo.
 3. Supresión o modificación en las características de los puestos de trabajo ocupados.
@@ -340,10 +245,11 @@ Para el personal funcionario de carrera, en prácticas o interino y el personal 
 14. Premios, sanciones, condecoraciones y menciones.
 15. Licencias y permisos que tuvieran repercusión en nómina o en el cómputo del tiempo de servicio activo.
 16. Reducciones de jornada.
-17. Reconocimientos del derecho al incremento en el complemento de destino
+17. Reconocimientos del derecho al incremento en el complemento de destino conforme a lo establecido por el artículo 33 de la Ley 31/1990, de 27 de diciembre.
 18. Reconocimientos de la condición de catedrático de personal docente.
 19. Reconocimientos del componente por formación permanente de personal docente.
-20. Sentencias firmes relacionadas con su condición de funcionario. Para el personal laboral:
+20. Sentencias firmes relacionadas con su condición de funcionario.
+b) Para el personal laboral:
 1. Incorporaciones a plazas o puestos de trabajo.
 2. Bajas temporales.
 3. Cambios de destino.
@@ -360,22 +266,68 @@ Para el personal funcionario de carrera, en prácticas o interino y el personal 
 14. Prolongaciones de permanencia en servicio activo.
 15. Sentencias firmes relacionadas con su condición de personal laboral.
 16. Finalización o resolución del contrato.
-b) Provisionales. Son anotaciones que se practican por diversos motivos y que se mantienen durante 90 días naturales. En ese período deberá recibirse la información oficial, la comunicación pertinente, o la verificación que proceda para poder ser convertidas en anotaciones ordinarias. De modo contrario serán canceladas una vez expire el plazo.
-c) Marginales. Son anotaciones aclaratorias que van vinculadas a otro asiento (anotación o inscripción) y aportan o detallan información o circunstancias particulares.
+2. Asimismo, se anotarán en el Registro Central de Personal cualesquiera otros actos, resoluciones y datos cuya anotación esté legal o reglamentariamente establecida o así se determine por la Secretaría de Estado para la Administración Pública.
+3. El Secretario de Estado para la Administración Pública determinará los títulos, diplomas, cursos y aquellas modificaciones en las características de los puestos de trabajo que deban ser objeto de anotación.
+4. Las resoluciones y actos administrativos a registrar como anotaciones ordinarias podrán haber empezado a surtir efectos desde el momento en que se dictaron, de forma diferida en el tiempo, estar sujetos al cumplimiento de una condición o tener efectos retroactivos.
+5. El Registro Central de Personal anotará las sentencias firmes que le sean comunicadas por los órganos competentes en materia de personal, por los órganos jurisdiccionales o por los propios interesados cuando lo hagan en ejercicio de los derechos de rectificación y cancelación. Los actos administrativos o resoluciones emitidos en ejecución de una sentencia sólo podrán inscribirse o anotarse cuando hayan sido debidamente formalizados y comunicados por los órganos competentes en materia de personal, de acuerdo con el procedimiento general establecido para las inscripciones y anotaciones registrales.
+6. El Registro Central de Personal practicará la anotación de aquellos actos o sucesos de los que tenga la certeza de que se han producido porque se deriven directamente de actos ya anotados o inscritos, o porque estuvieran sujetos a una condición o fecha de vencimiento ya cumplida, sin necesidad de que le sean formalmente comunicados.
 
-## Ficha `sub_div_11` — 4. EL REGISTRO CENTRAL DE PERSONAL (CONTINUACION)
-<!-- hash:fca4925baad2 · fuente: - · ingesta: - -->
+Artículo 14. Anotaciones provisionales.
+1. Se podrán anotar en el Registro Central de Personal con carácter provisional aquellas resoluciones o actos administrativos a que se refiere el artículo 13, apartado 1, que aún no le hubieran sido formalmente comunicados, y que fueran necesarios para mantener la coherencia entre los datos ya obrantes en el Registro y nuevos actos o resoluciones que le hubieran sido comunicados para su anotación. También podrán anotarse provisionalmente aquellos actos o resoluciones en los que la documentación formalmente comunicada presente defectos no comtemplados en el artículo 11, apartado 7, siempre y cuando su contenido pueda determinarse con certeza y sea coherente con los datos ya obrantes en el Registro.
+2. Estas anotaciones no surtirán los efectos del artículo 13, apartado 4, de la Ley 30/1984.
+3. Una vez que el Registro Central de Personal reciba comunicación formal de los actos anotados provisionalmente o compruebe que éstos se han producido, sustituirá las anotaciones provisionales por anotaciones ordinarias, corrigiendo aquellos datos que pudieran diferir de los recogidos provisionalmente.
+4. Las anotaciones provisionales sólo podrán mantenerse durante el plazo de noventa días naturales. Transcurrido dicho plazo sin que se hubiera recibido la comunicación formal, el Registro Central de Personal requerirá su remisión al órgano correspondiente, prorrogando el plazo en otros noventa días naturales. Transcurrido el plazo de prórroga sin que la comunicación formal se hubiera producido, la anotación provisional será cancelada.
 
-* Práctica de los asientos
-1. Recepción de la información
-Al Registro Central de Personal, llega la información que es objeto de asiento a través de alguno de los siguientes modos:
-- Comunicación del órgano competente
-- Petición del propio interesado
-También existen dos modos adicionales por los que el Registro Central de Personal practica asientos, aunque no le sea suministrada información por alguno de los cauces anteriores, que son:
-- Cuando se tenga certeza de que se han producido hechos derivados de otros ya inscritos, el Registro practicará anotaciones ordinarias.
-- Constarán como provisionales aquellos hechos que sean necesarios para mantener la coherencia de los datos del Registro y que no hubieran sido comunicados todavía. en este caso, figurarán como anotaciones provisionales.
-2. Control de calidad de la información
-Una vez recibida la información, el Registro deberá comprobar la veracidad de esta y asegurarse de que es completa y no tiene contradicciones con datos previamente inscritos. En caso de que la información no pase este control, será devuelta sin registrar para su corrección.
-3. Asiento en el Registro de Personal
-Tras su verificación, los datos que se reciben en el Registro de Personal pasan a constar en los Asientos del mismo, ya sea en forma de inscripciones o anotaciones.
-Es preciso también indicar que el Registro asigna a cada persona un número basado en el documento nacional de identidad (DNI). De este modo, el número del Registro de Personal está formado por el número del DNI completado con 0 a la izquierda hasta un total de ocho dígitos, tras los cuales se añaden dos más: uno de control y otro para evitar cualquier tipo de duplicación. Tras ellos se insertarán los números correspondientes al código del cuerpo, escala, convenio y categoría a la que pertenezca la persona. Este número será único para cada persona y no podrá ser modificado salvo para corregir cualquier error.
+Artículo 15. Anotaciones marginales.
+1. El Registro Central de Personal podrá efectuar anotaciones marginales con las que se amplíen, aclaren, detallen o documenten otros asientos, con el fin de mejorar la calidad e integridad de la información.
+2. Asimismo, se podrán realizar anotaciones marginales referentes a inscripciones o anotaciones afectadas por otras posteriores correspondientes a actos o resoluciones que tuvieran efectos retroactivos, con el fin de señalar esta circunstancia.
+
+## Ficha `sub_div_008` — Real Decreto 2073/1999, de 30 de diciembre, por el que se modifica el Reglamento del Registro Central de Personal y las
+<!-- hash:84616e7a87ce · fuente: BOE legislación consolidada BOE-A-2000-1007 · ingesta: 2026-12-12T18:47:24.281268 -->
+
+Artículo 16. Cancelación, sustitución y modificación de asientos.
+1. Serán canceladas las inscripciones y anotaciones registrales en los casos previstos en el presente Reglamento o cuando los actos que acrediten hayan sido anulados por la Administración o por sentencia firme. La cancelación se registrará mediante una anotación marginal referida al asiento cancelado.
+2. La sustitución de inscripciones o anotaciones se llevará a cabo cancelando los asientos a sustituir y anotando a continuación los nuevos asientos que los sustituyen.
+3. La cancelación o sustitución de inscripciones o anotaciones sólo podrá ser instada por el órgano que dictó el acto cuyo asiento se pretende cancelar o sustituir, o por el propio Registro Central de Personal en los casos previstos por este Reglamento.
+4. Los interesados podrán ejercer los derechos de cancelación y rectificación de los asientos registrales en los términos establecidos por la normativa que regula su ejercicio.
+5. Únicamente podrán modificarse las inscripciones o anotaciones que figuran en el Registro Central de Personal con el fin de subsanar errores materiales, de hecho o aritméticos. En este caso se añadirán anotaciones marginales describiendo las correcciones realizadas.
+
+Artículo 17. Anotaciones relativas a la ocupación de puestos o plazas.
+1. Los órganos de la Administración General del Estado y los organismos públicos competentes para la creación, modificación o supresión de puestos de trabajo, comunicarán al Registro Central de Personal cuantas modificaciones realicen en las relaciones de puestos, al objeto de garantizar la coherencia entre las anotaciones registrales y la ocupación efectiva de los puestos por parte de las personas inscritas.
+2. Las modificaciones en las características de puestos de trabajo ocupados darán lugar a las correspondientes anotaciones en los expedientes personales de sus ocupantes, de acuerdo con lo establecido en el artículo 13 de este Reglamento. Estas anotaciones serán practicadas por el Registro, una vez le sean comunicadas las modificaciones realizadas en los puestos por el órgano competente para acordar dichas modificaciones.
+3. Si una modificación en las relaciones de puestos de trabajo afectase a anotaciones anteriores en las que figuren datos de ocupación de puestos, se actuará de acuerdo con lo que dispone el presente Reglamento para la modificación de anotaciones por otras posteriores con efectos retroactivos.
+4. Cuando se comuniquen actos administrativos o resoluciones al Registro para su asiento, y éstos hagan referencia a puestos de trabajo que hubieran sido creados, modificados o suprimidos sin comunicarlo al Registro Central de Personal, éste actuará de acuerdo con lo que establece el artículo 11, apartados 5, 6 y 7 del presente Reglamento.
+5. En el caso de supresión de puestos de trabajo, incluidos los derivados de reestructuraciones administrativas, se dará cuenta al Registro Central de Personal de los efectos producidos en materia de situaciones administrativas y provisión de puestos de trabajo, para su anotación, dentro del plazo de tres días indicado en el artículo 11, apartado 2 de este Reglamento. El Registro Central de Personal mantendrá a efectos registrales los puestos de trabajo ocupados que se supriman, en tanto no se le comuniquen los correspondientes ceses de sus ocupantes.
+6. Las anotaciones de tomas de posesión en puestos para los que aún no se hubieran comunicado los ceses de sus ocupantes anteriores se acompañarán de asientos marginales en los que se haga constar esta circunstancia, y que serán cancelados una vez se anoten los correspondientes ceses.
+7. Cuando se modifique la denominación de Departamentos ministeriales, organismos, centros directivos o unidades administrativas, o se produzca una reestructuración que no afecte a sus relaciones de puestos de trabajo, el Registro Central de Personal realizará las correspondientes adaptaciones con el fin de garantizar la coherencia entre las anotaciones registrales y las ocupaciones efectivas de puestos por las personas inscritas.
+8. Cuando se apruebe una reestructuración administrativa que afecte a sus relaciones de puestos de trabajo, los correspondientes Departamentos ministeriales, Organismos autónomos y Entidades gestoras de la Seguridad Social, así como las entidades públicas empresariales y entes públicos que cuenten con funcionarios en servicio activo, comunicarán, lo antes posible, al órgano competente para la aprobación de sus relaciones de puestos, la nueva adscripción de los puestos que hubieran sido afectados por la reestructuración, sin perjuicio de que posteriormente puedan proponerle otras modificaciones. Esa información deberá aportarse, en todo caso, dentro del plazo de dos meses desde la entrada en vigor de la nueva estructura, de modo que el Registro Central de Personal pueda garantizar la coherencia entre las anotaciones registrales y las ocupaciones efectivas de puestos por parte de las personas inscritas.
+9. Transcurrido el plazo previsto en el apartado anterior sin que se hubiera producido la adscripción de puestos de trabajo a que refiere dicho apartado, y si esta circunstancia estuviera dificultando o impidiendo la coherencia de los asientos registrales, el Registro Central de Personal podrá requerir el cumplimiento de esta obligación al respectivo órgano competente en materia de personal, poniéndolo en conocimiento del órgano competente para la aprobación de sus relaciones de puestos por si procediera su actuación.
+10. En el Registro Central de Personal se anotarán las tomas de posesión de los titulares de órganos directivos creados por Real Decreto, aun cuando todavía no se hubiera formalizado la aprobación de los puestos de trabajo correspondientes. Estas anotaciones deberán ser regularizadas una vez se efectúe la correspondiente formalización.
+
+Artículo 18. Expedientes personales, certificaciones y derecho de acceso.
+1. A los efectos del presente Reglamento, se entiende por expediente personal u hoja de servicios al conjunto de asientos obrantes en el Registro Central de Personal relativos a una persona.
+2. El Registro Central de Personal deberá garantizar que los asientos que conforman un expediente personal se correspondan con la información que le haya sido comunicada para su asiento, de acuerdo con lo establecido en este Reglamento. En los expedientes personales no podrán figurar ninguno de los datos a que hace referencia el artículo 7, apartados 2 y 3, de la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de datos de carácter personal.
+3. El Jefe del Registro Central de Personal expedirá a los interesados que los requieran, certificación de sus expedientes personales.
+4. Los interesados podrán ejercer el derecho de acceso a sus datos de carácter personal, solicitándolo en la oficina central o en las oficinas delegadas del Registro Central de Personal, en los términos establecidos por la normativa reguladora de esta materia.
+5. Los órganos de la Administración General del Estado y sus organismos públicos con competencia en materia de personal podrán consultar el Registro Central de Personal, solicitar aquellos datos que necesiten, acceder a los expedientes personales y obtener certificaciones de las inscripciones y anotaciones registradas, cuando lo hagan en el ejercicio de sus competencias y en los términos previstos por las leyes.
+
+## Ficha `sub_div_009` — Real Decreto 2073/1999, de 30 de diciembre, por el que se modifica el Reglamento del Registro Central de Personal y las
+<!-- hash:e7d0fe4a8ce3 · fuente: BOE legislación consolidada BOE-A-2000-1007 · ingesta: 2026-12-12T18:47:24.281268 -->
+
+Artículo 19. Coordinación con otros sistemas de información en materia de recursos humanos de la Administración General del Estado.
+Los sistemas de información de recursos humanos de la Administración General del Estado facilitarán el acceso al Registro Central de Personal, con objeto de realizar las consultas y transferencias de información necesarias para el mejor cumplimiento de sus fines.
+
+Artículo 20. Ámbito y naturaleza de la información.
+1. En cumplimiento de lo previsto en la disposición final cuarta de la Ley 13/1996, de 30 de diciembre, de Medidas fiscales, administrativas y del orden social, el Registro Central de Personal dispondrá de la información necesaria a que se refiere dicha disposición, para el mejor conocimiento de los recursos humanos del sector público estatal y de su evolución.
+2. A tal efecto, se entiende por información necesaria aquella que, sin contener datos de personas identificadas o identificables, recoja periódicamente el número de efectivos del sector público estatal, su distribución, su coste, la procedencia de las altas, la causa de las bajas y aquellos otros indicadores que puedan precisarse para el cumplimiento de los fines indicados en el apartado anterior.
+
+Artículo 21. Obtención de la información.
+1. El Registro Central de Personal obtendrá la información indicada en el artículo anterior del siguiente modo:
+a) La correspondiente a los recursos humanos comprendidos en su ámbito de inscripción, a partir de los datos contenidos en el propio Registro, complementados, si fuera preciso, por aquella información adicional que pudiera solicitarse a los órganos gestores correspondientes.
+b) La información acerca de los recursos humanos no comprendidos dentro del ámbito de inscripción del Registro, mediante remisiones trimestrales por parte de los órganos responsables de los recursos humanos de los Ministerios, organismos y entidades del sector público estatal.
+2. El Registro Central de Personal establecerá los formatos y contenidos detallados a los que deberán ajustarse las remisiones trimestrales de información, así como los soportes y medios de transmisión que deberán utilizarse.
+3. Los órganos responsables de los recursos humanos de los Ministerios, organismos y entidades del sector público estatal serán responsables de la exactitud de la información aportada.
+4. El Ministerio de Administraciones Públicas podrá establecer con otras Administraciones convenios para intercambiar información sobre recursos humanos, con el fin de poder disponer de la información indicada en el artículo anterior para la totalidad del sector público.
+
+Artículo 22. Destinatarios de la información.
+El Registro Central de Personal pondrá esta información a disposición de los órganos responsables del análisis y seguimiento de la evolución de los recursos humanos y su coste, para el cumplimiento de los fines que tengan encomendados, y especialmente de la Comisión Interministerial de Recursos Humanos del Sector Público Estatal, creada en la disposición final cuarta de la Ley 13/1996, de 30 de diciembre, de Medidas fiscales, administrativas y del orden social.

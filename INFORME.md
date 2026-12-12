@@ -1,6 +1,6 @@
 # Informe de coherencia del temario
 
-_Generado: 2026-12-11T23:47 UTC_ · 138 temas · 4071 fichas · **20 hallazgos**
+_Generado: 2026-12-12T19:14 UTC_ · 138 temas · 4377 fichas · **74 hallazgos**
 
 ## Temas sin fichas (0)
 
@@ -10,36 +10,90 @@ _Sin hallazgos._
 
 _Todas las fichas tienen título._
 
-## Fichas muy cortas (< 150 caracteres) (9)
+## Fichas muy cortas (< 150 caracteres) (6)
 
 - `GACE/bloque_01/tema_08` ficha `sub_div_023` — 127 caracteres
 - `GACE/bloque_03/tema_02` ficha `sub_div_014` — 86 caracteres
 - `GACE/bloque_03/tema_10` ficha `sub_div_014` — 141 caracteres
-- `GACE/bloque_04/tema_11` ficha `sub_div_035` — 98 caracteres
+- `GACE/bloque_04/tema_10` ficha `sub_div_035` — 98 caracteres
 - `GACE/bloque_06/tema_08` ficha `sub_div_050` — 49 caracteres
-- `AUXILIAR/bloque_01/tema_08` ficha `sub_div_019` — 98 caracteres
-- `AUXILIAR/bloque_01/tema_08` ficha `sub_div_076` — 98 caracteres
-- `AUXILIAR/bloque_02/tema_02` ficha `sub_div_008` — 107 caracteres
 - `METRO/bloque_01/tema_02` ficha `sub_div_006` — 44 caracteres
 
-## Texto duplicado en varias fichas de la misma oposición (3)
+## Texto duplicado en varias fichas de la misma oposición (64)
 
-- `GACE/bloque_01/tema_09` ficha `sub_div_003` = `GACE/bloque_04/tema_07` ficha `sub_div_008`
-- `GACE/bloque_01/tema_09` ficha `sub_div_004` = `GACE/bloque_04/tema_07` ficha `sub_div_009`
-- `GACE/bloque_01/tema_09` ficha `sub_div_005` = `GACE/bloque_04/tema_07` ficha `sub_div_007`
+- `AGE/bloque_01/tema_05` ficha `sub_div_012` = `AGE/bloque_03/tema_01` ficha `sub_div_009`
+- `AGE/bloque_01/tema_05` ficha `sub_div_013` = `AGE/bloque_03/tema_01` ficha `sub_div_010`
+- `AGE/bloque_02/tema_01` ficha `sub_div_012` = `AGE/bloque_03/tema_07` ficha `sub_div_059`
+- `AUXILIAR/bloque_01/tema_16` ficha `sub_div_059` = `AUXILIAR/bloque_02/tema_01` ficha `sub_div_010`
+- `AGE/bloque_02/tema_01` ficha `sub_div_013` = `AGE/bloque_03/tema_07` ficha `sub_div_060`
+- `AUXILIAR/bloque_01/tema_16` ficha `sub_div_060` = `AUXILIAR/bloque_02/tema_01` ficha `sub_div_011`
+- `AGE/bloque_03/tema_04` ficha `sub_div_049` = `AGE/bloque_05/tema_06` ficha `sub_div_001`
+- `AGE/bloque_03/tema_04` ficha `sub_div_050` = `AGE/bloque_05/tema_06` ficha `sub_div_002`
+- `AGE/bloque_03/tema_04` ficha `sub_div_051` = `AGE/bloque_05/tema_06` ficha `sub_div_003`
+- `AGE/bloque_03/tema_04` ficha `sub_div_052` = `AGE/bloque_05/tema_06` ficha `sub_div_004`
+- `AGE/bloque_03/tema_04` ficha `sub_div_053` = `AGE/bloque_05/tema_06` ficha `sub_div_005`
+- `AGE/bloque_03/tema_04` ficha `sub_div_054` = `AGE/bloque_05/tema_06` ficha `sub_div_006`
+- `AGE/bloque_03/tema_04` ficha `sub_div_055` = `AGE/bloque_05/tema_06` ficha `sub_div_007`
+- `AGE/bloque_03/tema_05` ficha `sub_div_005` = `AGE/bloque_05/tema_06` ficha `sub_div_009`
+- `AGE/bloque_03/tema_05` ficha `sub_div_006` = `AGE/bloque_05/tema_06` ficha `sub_div_010`
+- `AGE/bloque_03/tema_05` ficha `sub_div_007` = `AGE/bloque_05/tema_06` ficha `sub_div_011`
+- `AGE/bloque_03/tema_05` ficha `sub_div_008` = `AGE/bloque_05/tema_06` ficha `sub_div_012`
+- `AGE/bloque_03/tema_05` ficha `sub_div_009` = `AGE/bloque_05/tema_06` ficha `sub_div_013`
+- `AGE/bloque_03/tema_05` ficha `sub_div_010` = `AGE/bloque_05/tema_06` ficha `sub_div_014`
+- `AGE/bloque_03/tema_05` ficha `sub_div_011` = `AGE/bloque_05/tema_06` ficha `sub_div_015`
+- `AGE/bloque_03/tema_05` ficha `sub_div_012` = `AGE/bloque_05/tema_06` ficha `sub_div_016`
+- `AGE/bloque_03/tema_05` ficha `sub_div_013` = `AGE/bloque_05/tema_06` ficha `sub_div_017`
+- `AGE/bloque_03/tema_05` ficha `sub_div_014` = `AGE/bloque_05/tema_06` ficha `sub_div_018`
+- `AGE/bloque_03/tema_05` ficha `sub_div_015` = `AGE/bloque_05/tema_06` ficha `sub_div_019`
+- `AGE/bloque_03/tema_05` ficha `sub_div_016` = `AGE/bloque_05/tema_06` ficha `sub_div_020`
+- `AGE/bloque_03/tema_05` ficha `sub_div_017` = `AGE/bloque_05/tema_06` ficha `sub_div_021`
+- `AGE/bloque_03/tema_05` ficha `sub_div_018` = `AGE/bloque_05/tema_06` ficha `sub_div_022`
+- `AGE/bloque_03/tema_05` ficha `sub_div_019` = `AGE/bloque_05/tema_06` ficha `sub_div_023`
+- `AGE/bloque_03/tema_05` ficha `sub_div_020` = `AGE/bloque_05/tema_06` ficha `sub_div_024`
+- `AGE/bloque_03/tema_05` ficha `sub_div_021` = `AGE/bloque_05/tema_06` ficha `sub_div_025`
+- `AGE/bloque_03/tema_05` ficha `sub_div_022` = `AGE/bloque_05/tema_06` ficha `sub_div_026`
+- `AGE/bloque_03/tema_05` ficha `sub_div_023` = `AGE/bloque_05/tema_06` ficha `sub_div_027`
+- `AGE/bloque_03/tema_05` ficha `sub_div_024` = `AGE/bloque_05/tema_06` ficha `sub_div_028`
+- `AGE/bloque_03/tema_05` ficha `sub_div_025` = `AGE/bloque_05/tema_06` ficha `sub_div_029`
+- `AGE/bloque_03/tema_05` ficha `sub_div_026` = `AGE/bloque_05/tema_06` ficha `sub_div_030`
+- `AGE/bloque_03/tema_05` ficha `sub_div_027` = `AGE/bloque_05/tema_06` ficha `sub_div_031`
+- `AGE/bloque_03/tema_05` ficha `sub_div_028` = `AGE/bloque_05/tema_06` ficha `sub_div_032`
+- `AGE/bloque_03/tema_05` ficha `sub_div_029` = `AGE/bloque_05/tema_06` ficha `sub_div_033`
+- `AGE/bloque_03/tema_05` ficha `sub_div_030` = `AGE/bloque_05/tema_06` ficha `sub_div_034`
+- `AGE/bloque_03/tema_05` ficha `sub_div_031` = `AGE/bloque_05/tema_06` ficha `sub_div_035`
+- `AGE/bloque_03/tema_05` ficha `sub_div_032` = `AGE/bloque_05/tema_06` ficha `sub_div_036`
+- `AGE/bloque_03/tema_05` ficha `sub_div_033` = `AGE/bloque_05/tema_06` ficha `sub_div_037`
+- `AGE/bloque_03/tema_05` ficha `sub_div_034` = `AGE/bloque_05/tema_06` ficha `sub_div_038`
+- `AGE/bloque_03/tema_05` ficha `sub_div_035` = `AGE/bloque_05/tema_06` ficha `sub_div_039`
+- `AGE/bloque_04/tema_02` ficha `sub_div_004` = `AGE/bloque_04/tema_05` ficha `sub_div_005`
+- `AGE/bloque_04/tema_02` ficha `sub_div_005` = `AGE/bloque_04/tema_05` ficha `sub_div_006`
+- `AGE/bloque_04/tema_02` ficha `sub_div_006` = `AGE/bloque_04/tema_05` ficha `sub_div_007`
+- `AGE/bloque_04/tema_02` ficha `sub_div_007` = `AGE/bloque_04/tema_05` ficha `sub_div_008`
+- `AGE/bloque_04/tema_02` ficha `sub_div_008` = `AGE/bloque_04/tema_05` ficha `sub_div_009`
+- `AGE/bloque_04/tema_02` ficha `sub_div_009` = `AGE/bloque_04/tema_05` ficha `sub_div_010`
+- `AGE/bloque_04/tema_02` ficha `sub_div_010` = `AGE/bloque_04/tema_05` ficha `sub_div_011`
+- `AGE/bloque_04/tema_02` ficha `sub_div_011` = `AGE/bloque_04/tema_05` ficha `sub_div_012`
+- `AGE/bloque_04/tema_02` ficha `sub_div_012` = `AGE/bloque_04/tema_05` ficha `sub_div_013`
+- `AGE/bloque_04/tema_02` ficha `sub_div_013` = `AGE/bloque_04/tema_05` ficha `sub_div_014`
+- `AGE/bloque_04/tema_02` ficha `sub_div_014` = `AGE/bloque_04/tema_05` ficha `sub_div_015`
+- `AGE/bloque_04/tema_02` ficha `sub_div_015` = `AGE/bloque_04/tema_05` ficha `sub_div_016`
+- `AGE/bloque_04/tema_02` ficha `sub_div_016` = `AGE/bloque_04/tema_05` ficha `sub_div_017`
+- `AGE/bloque_05/tema_03` ficha `sub_div_002` = `AGE/bloque_05/tema_05` ficha `sub_div_002`
+- `AGE/bloque_05/tema_03` ficha `sub_div_003` = `AGE/bloque_05/tema_05` ficha `sub_div_003`
+- `AGE/bloque_05/tema_03` ficha `sub_div_004` = `AGE/bloque_05/tema_05` ficha `sub_div_004`
+- `AGE/bloque_05/tema_03` ficha `sub_div_005` = `AGE/bloque_05/tema_05` ficha `sub_div_005`
+- `GACE/bloque_01/tema_09` ficha `sub_div_003` = `GACE/bloque_04/tema_06` ficha `sub_div_008`
+- `GACE/bloque_01/tema_09` ficha `sub_div_004` = `GACE/bloque_04/tema_06` ficha `sub_div_009`
+- `GACE/bloque_01/tema_09` ficha `sub_div_005` = `GACE/bloque_04/tema_06` ficha `sub_div_007`
 
-## Ley vigilada ↔ contenido real del tema (8)
+## Ley vigilada ↔ contenido real del tema (4)
 
-- Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público  (BOE-A-2015-11719) → `AGE/bloque_04/tema_02`: los títulos son epígrafes, no nombres de norma; comprobar el texto. Títulos: ['1. SELECCIÓN DE PERSONAL', '1. SELECCIÓN DE PERSONAL(CONTINUACION)', '2. ÓRGANOS DE SELECCIÓN', '2. ÓRGANOS DE SELECCIÓN (CONTINUACION)', '3. DESARROLLO DEL PROCESO SELECTIVO', '4. LOS PROCESOS SELECTIVOS EN LA ADMINISTRACIÓN PÚBLICA Y SU CONEXIÓN CON LA OFERTA DE EMPLEO PÚBLICO']
-- Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público  (BOE-A-2015-11719) → `AGE/bloque_04/tema_03`: los títulos son epígrafes, no nombres de norma; comprobar el texto. Títulos: ['1. EL PERSONAL FUNCIONARIO AL SERVICIO DE LAS ADMINISTRACIONES PÚBLICAS: FUNCIONARIOS DE CARRERA Y FUNCIONARIOS INTERINOS', '2. LA SELECCIÓN DE LOS FUNCIONARIOS', '2. LA SELECCIÓN DE LOS FUNCIONARIOS. (CONTINUACION)']
-- Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público  (BOE-A-2015-11719) → `AGE/bloque_04/tema_04`: los títulos son epígrafes, no nombres de norma; comprobar el texto. Títulos: ['1. ADQUISICIÓN Y PÉRDIDA DE LA CONDICIÓN DE FUNCIONARIO', '1. ADQUISICIÓN Y PÉRDIDA DE LA CONDICIÓN DE FUNCIONARIO (CONTINUACION)', '2. SITUACIONES ADMINISTRATIVAS', '2. SITUACIONES ADMINISTRATIVAS. (CONTINUACION)']
-- Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público  (BOE-A-2015-11719) → `AGE/bloque_04/tema_05`: los títulos son epígrafes, no nombres de norma; comprobar el texto. Títulos: ['1. PROVISIÓN DE\tPUESTOS DE TRABAJO EN LA FUNCIÓN PÚBLICA', '1. PROVISIÓN DE\tPUESTOS DE TRABAJO EN LA FUNCIÓN PÚBLICA (CONTINUACION)', '2. DERECHOS Y DEBERES DE LOS FUNCIONARIOS', '2. DERECHOS Y DEBERES DE LOS FUNCIONARIOS. (CONTINUACION)', '3. LA CARRERA ADMINISTRATIVA', '3. LA CARRERA ADMINISTRATIVA. (CONTINUACION)']
-- Ley 50/1997, del Gobierno (BOE-A-1997-25336) → `AGE/bloque_01/tema_05`: los títulos son epígrafes, no nombres de norma; comprobar el texto. Títulos: ['1. LA ADMINISTRACIÓN GENERAL DEL ESTADO', 'EL PRESIDENTE DEL GOBIERNO', 'EL CONSEJO DE MINISTROS', 'DESIGNACIÓN, CAUSAS DE CESE Y RESPONSABILIDAD DEL GOBIERNO', 'FUNCIONES DEL GOBIERNO', 'RELACIONES ENTRE EL GOBIERNO Y LAS CORTES GENERALES']
-- Ley Orgánica 6/1985, del Poder Judicial (BOE-A-1985-12666) → `AGE/bloque_01/tema_04`: los títulos son epígrafes, no nombres de norma; comprobar el texto. Títulos: ['División automática 1', 'División automática 2', 'División automática 3']
-- Ley 7/1985, Reguladora de las Bases del Régimen Local (LRBRL) (BOE-A-1985-5392) → `AGE/bloque_01/tema_10`: los títulos son epígrafes, no nombres de norma; comprobar el texto. Títulos: ['1. MARCO JURÍDICO', '3. MUNICIPIO', '3. El Alcalde puede delegar el ejercicio de sus atribuciones,', '3.2. Competencias El Municipio', 'El artículo 123 LBRL regula las funciones del Pleno', '3.4.4. Junta de Gobierno local']
-- Ley 37/2007, sobre reutilización de la información del sector público (BOE-A-2007-19814) → `AGE/bloque_01/tema_06`: los títulos son epígrafes, no nombres de norma; comprobar el texto. Títulos: ['GOBIERNO ABIERTO. CONCEPTO Y PRINCIPIOS INFORMADORES', 'IV Plan de Gobierno Abierto 2020-2024', 'LA AGENDA 2030 Y LOS OBJETIVOS DE DESARROLLO SOSTENIBLE', 'Agenda Digital España 2026', 'Ejes estratégicos', 'Ejes transversales']
+- Reglamento del Congreso de los Diputados (BOE-A-1982-5196) → `AGE/bloque_01/tema_03`: **ninguna ficha parece ser de esta ley**. Normas del tema: ['Constitución Española.', 'Resolución de 24 de febrero de 1982 por la que se ordena la publicación en el «Boletín Oficial del Estado» del nuevo Reg', 'Texto refundido del Reglamento del Senado aprobado por la Mesa del Senado, oída la Junta de Portavoces, en su reunión de']
+- Reglamento del Senado (BOE-A-1994-10830) → `AGE/bloque_01/tema_03`: **ninguna ficha parece ser de esta ley**. Normas del tema: ['Constitución Española.', 'Resolución de 24 de febrero de 1982 por la que se ordena la publicación en el «Boletín Oficial del Estado» del nuevo Reg', 'Texto refundido del Reglamento del Senado aprobado por la Mesa del Senado, oída la Junta de Portavoces, en su reunión de']
+- IV Convenio Único (BOE-A-2019-7414) → `AGE/bloque_04/tema_08`: **ninguna ficha parece ser de esta ley**. Normas del tema: ['Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic', 'Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo', 'Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co']
+- Ley 29/1998, reguladora de la Jurisdicción Contencioso-Administrativa (BOE-A-1998-16718) → `AUXILIAR/bloque_01/tema_04`: **ninguna ficha parece ser de esta ley**. Normas del tema: ['Constitución Española.', 'Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.']
 
 ## Solo informativo
 
-- 64 textos se repiten entre distintas oposiciones (normal: comparten leyes y ofimática).
-- 130 fichas mencionan artículos «derogados»: el texto consolidado del BOE conserva el marcador (Derogado) de los artículos derogados, así que es normal y no se cuenta como hallazgo.
+- 528 textos se repiten entre distintas oposiciones (normal: comparten leyes y ofimática).
+- 103 fichas mencionan artículos «derogados»: el texto consolidado del BOE conserva el marcador (Derogado) de los artículos derogados, así que es normal y no se cuenta como hallazgo.

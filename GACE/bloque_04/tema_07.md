@@ -1,2789 +1,3514 @@
-# Procedimientos y formas de la actividad administrativa. Actividad de intervención, arbitral, de servicio público y de fomento. Formas de gestión de los servicios públicos. Ayudas y subvenciones públicas.
+# La expropiación forzosa: concepto, naturaleza y elementos. Procedimientos y garantías jurisdiccionales.
 
 - Oposición: **GACE** · bloque: `bloque_04` (Derecho administrativo general) · tema: `tema_07`
-- Publicado: sí · fichas: 23
-
-## Ficha `sub_div_001` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:929ac86370d1 · fuente: - · ingesta: - -->
-
-Con el objeto de evitar la proliferación de centros encargados de la prestación de
-
-servicios administrativos en cada ente o unidad, y facilitar que los mismos se provean por
-
-órganos especializados en el ámbito del Ministerio o de forma centralizada para toda la
-
-Administración, se prevé la posibilidad de que la organización y gestión de los servicios
-
-comunes de los Ministerios y entidades dependientes pueda ser coordinada por el Ministerio
-
-de Hacienda y Administraciones Públicas u otro organismo público; o bien por la
-
-Subsecretaría de cada departamento.
-
-IV
-
-Sobre la base de la regulación de la Administración Periférica contenida en la
-
-Ley 6/1997, la Ley regula los órganos de la Administración General del Estado de carácter
-
-territorial, los Delegados y Subdelegados del Gobierno. Como principales novedades
-
-respecto a la regulación hasta ahora vigente, destacan las siguientes cuestiones.
-
-En cuanto a los Delegados del Gobierno, se refuerza su papel político e institucional, se
-
-les define como órganos directivos, y se dispone que su nombramiento atenderá a criterios
-
-de competencia profesional y experiencia, siendo de aplicación al desempeño de sus
-
-funciones lo establecido en el Título II de la Ley 19/2013, de 9 de diciembre, de
-
-transparencia, acceso a la información pública y buen gobierno.
-
-Se mejora la regulación de su suplencia, vacante o enfermedad, correspondiendo al
-
-Subdelegado del Gobierno que el Delegado designe. En caso de no haber realizado
-
-formalmente la designación, y cuando se trate de una Comunidad uniprovincial que carezca
-
-de Subdelegado, la suplencia recaerá sobre el Secretario General.
-
-Las competencias de los Delegados del Gobierno, que hasta ahora eran recogidas en
-
-diversos preceptos, pasan a estar reguladas en un único artículo, sistematizándolas en cinco
-
-categorías: competencias de dirección y coordinación; de información de la acción del
-
-Gobierno y a los ciudadanos; de coordinación y colaboración con otras Administraciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2054 –
-
-Públicas; competencias relativas al control de legalidad; y competencias relacionadas con el
-
-desarrollo de las políticas públicas.
-
-Se recoge expresamente en la Ley la competencia atribuida a los Delegados del
-
-Gobierno en la Ley 33/2003, de 3 de noviembre, de Patrimonio de las Administraciones
-
-Públicas, referente a la coordinación de los usos de los edificios de la Administración
-
-General del Estado en su ámbito de actuación, de acuerdo con las directrices establecidas
-
-por el Ministerio de Hacienda y Administraciones Públicas y la Dirección General de
-
-Patrimonio del Estado.
-
-Respecto de los Subdelegados del Gobierno, se concretan los requisitos de titulación
-
-para ser nombrado Subdelegado del Gobierno, de tal manera que ahora se indica el
-
-subgrupo funcionarial al que debe pertenecer. En cuanto a las competencias de los
-
-Subdelegados del Gobierno, y como novedad más relevante, se le atribuye la de coordinar la
-
-utilización de los medios materiales y, en particular, de los edificios administrativos en el
-
-ámbito de su provincia.
-
-Se recoge legalmente la existencia de un órgano que se ha revelado como fundamental
-
-en la gestión de las Delegaciones y Subdelegaciones, la Secretaría General, encargada de
-
-la llevanza de los servicios comunes y de la que dependerán las áreas funcionales. También
-
-se establece a nivel legal que la asistencia jurídica y el control financiero de las
-
-Delegaciones y Subdelegaciones del Gobierno serán ejercidos por la Abogacía del Estado y
-
-por la Intervención General de la Administración del Estado, respectivamente, cuestión
-
-anteriormente regulada por normativa reglamentaria.
-
-La Ley también prevé expresamente la existencia de la Comisión Interministerial de
-
-Coordinación de la Administración Periférica del Estado, cuyas atribuciones, composición y
-
-funcionamiento serán objeto de regulación reglamentaria.
-
-Por lo que se refiere a la Administración General del Estado en el exterior, se efectúa
-
-una remisión a la Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del
-
-Estado, y a su normativa de desarrollo, declarándose la aplicación supletoria de la presente
-
-Ley.
-
-V
-
-En el ámbito de la denominada Administración institucional, la Ley culmina y hace
-
-efectivas las conclusiones alcanzadas en este ámbito por la CORA y que son reflejo de la
-
-necesidad de dar cumplimiento a lo previsto en el mencionado artículo 31.2 de la
-
-Constitución, que ordena que el gasto público realice una asignación equitativa de los
-
-recursos públicos, y que su programación y ejecución respondan a los criterios de eficiencia
-
-y economía. De forma congruente con este mandato, el artículo 135 de la Constitución
-
-establece que todas las Administraciones Públicas adecuarán sus actuaciones al principio de
-
-estabilidad presupuestaria.
-
-La permanente necesidad de adaptación de la Administración Institucional se aprecia
-
-con el mero análisis de la regulación jurídica de los entes que la componen. Un panorama en
-
-el que se han aprobado de forma sucesiva diferentes leyes que desde distintas perspectivas
-
-han diseñado el marco normativo de los entes auxiliares de que el Estado dispone.
-
-En primer lugar, la regulación jurídica fundamental de los diferentes tipos de entes y
-
-organismos públicos dependientes del Estado está prevista en la Ley 6/1997, de 14 de abril,
-
-que diferencia tres tipos de entidades: Organismos Autónomos, Entidades Públicas
-
-Empresariales y Agencias Estatales, categoría que se añadió con posterioridad. Cada uno
-
-de estos organismos públicos cuenta con una normativa reguladora específica, que
-
-normalmente consta de una referencia en la ley de creación y de un desarrollo reglamentario
-
-posterior dictado al aprobar los correspondientes estatutos.
-
-No obstante, el marco aparentemente general es cuestionado por la previsión
-
-establecida en la disposición adicional décima de la Ley, 6/1997, de 14 de abril, que excluye
-
-de su aplicación a determinados entes que cuentan con previsiones legales propias, por lo
-
-que la Ley se les aplica de forma sólo supletoria. Esta excepción pone de relieve el principal
-
-obstáculo en la clarificación normativa de estos entes, que no es otro que el desplazamiento
-
-del derecho común en beneficio de un derecho especial normalmente vinculado a una
-
-percepción propia de un sector de actividad, social o corporativo, que a través de la
-
-legislación específica logra dotarse de un marco jurídico más sensible a sus necesidades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2055 –
-
-Con posterioridad a la Ley 6/1997, de 14 de abril, la descentralización funcional del
-
-Estado recuperó rápidamente su tendencia a la diversidad. En primer lugar, por la
-
-aprobación de la Ley 50/2002, de 26 de diciembre, de Fundaciones. En ella se diseña el
-
-régimen aplicable a las fundaciones constituidas mayoritariamente por entidades del sector
-
-## Ficha `sub_div_002` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:b5337252106a · fuente: - · ingesta: - -->
-
-público estatal, aplicando la técnica fundacional al ámbito de la gestión pública.
-
-Desde otra perspectiva, basada en el análisis de la actividad que realizan los diferentes
-
-entes, el ordenamiento vigente ha regulado en la Ley 47/2003, de 26 de noviembre, General
-
-Presupuestaria, la totalidad del denominado «sector público estatal», que está formado por
-
-tres sectores: Primero, el Sector Público administrativo, que está constituido por la
-
-Administración General del Estado; los organismos autónomos dependientes de la
-
-Administración General del Estado; las entidades gestoras, servicios comunes y las mutuas
-
-colaboradoras con la Seguridad Social en su función pública de colaboración en la gestión
-
-de la Seguridad Social; los órganos con dotación diferenciada en los Presupuestos
-
-Generales del Estado que, careciendo de personalidad jurídica, no están integrados en la
-
-Administración General del Estado pero forman parte del sector público estatal; las entidades
-
-estatales de derecho público y los consorcios, cuando sus actos estén sujetos directa o
-
-indirectamente al poder de decisión de un órgano del Estado, su actividad principal no
-
-consista en la producción en régimen de mercado de bienes y servicios y no se financien
-
-mayoritariamente con ingresos comerciales. Segundo, el Sector Público empresarial, que
-
-está constituido por las entidades públicas empresariales, dependientes de la Administración
-
-General del Estado, o de cualesquiera otros organismos públicos vinculados o dependientes
-
-de ella; las sociedades mercantiles estatales, definidas en la Ley 33/2003, de 3 de
-
-noviembre, de Patrimonio de las Administraciones Públicas; y las Entidades estatales de
-
-derecho público distintas de las comprendidas en el Sector Público administrativo y los
-
-consorcios no incluidos en él. Tercero, el Sector Público fundacional, constituido por las
-
-fundaciones del sector público estatal, definidas en la Ley 50/2002, de 26 de diciembre.
-
-El siguiente hito normativo fue la Ley 33/2003, de 3 de noviembre, que regula el
-
-denominado «patrimonio empresarial de la Administración General del Estado», formado por
-
-las entidades públicas empresariales, a las que se refiere el Capítulo III del Título III de la
-
-Ley 6/1997, de 14 de abril, las entidades de Derecho público cuyos ingresos provengan, al
-
-menos en un 50 por 100, de operaciones realizadas en el mercado; y las sociedades
-
-mercantiles estatales.
-
-La preocupación por la idoneidad de los entes públicos y la voluntad de abordar su
-
-reforma condujo a la aprobación de la Ley 28/2006, de 18 de julio, de Agencias Estatales
-
-para la Mejora de los Servicios Públicos, mediante la que se creó este nuevo tipo de ente. El
-
-objetivo prioritario de esta Ley fue establecer mecanismos de responsabilidad en la dirección
-
-y gestión de los nuevos organismos públicos, vinculando el sistema retributivo al logro de
-
-sus objetivos y reconociendo un mayor margen de discrecionalidad en la gestión
-
-presupuestaria.
-
-La Ley autorizó la creación de 12 Agencias, si bien hasta el momento sólo se han
-
-constituido 7 de ellas, y la Agencia Española de Medicamentos y Productos Sanitarios,
-
-autorizada en otra Ley.
-
-El objetivo de la reforma fue instaurar la Agencia como nuevo modelo de ente público,
-
-pero nació ya con una eficacia limitada. La disposición adicional quinta de la Ley autorizaba
-
-al Gobierno para transformar en Agencia los Organismos Públicos cuyos objetivos y
-
-actividades se ajustasen a su naturaleza, lo que implicaba el reconocimiento de la existencia
-
-de entidades que, por no cumplir este requisito, no precisarían transformación, y que
-
-permanecerían en su condición de Organismos Autónomos, Entidades Públicas
-
-Empresariales o entes con estatuto especial. Y, sin embargo, la disposición adicional séptima
-
-ordenaba atribuir el estatuto a todos los organismos públicos de futura creación «con
-
-carácter general».
-
-Por todo ello, no puede decirse que los objetivos de la Ley se hayan alcanzado, incluso
-
-después de más de seis años de vigencia, porque su desarrollo posterior ha sido muy
-
-limitado, y porque las medidas de control de gasto público han neutralizado la pretensión de
-
-dotar a las agencias de mayor autonomía financiera.
-
-Otras normas se han referido con mayor o menor amplitud, al ámbito y categoría del
-
-sector público. Es el caso de la Ley 30/2007, de 30 de octubre, de Contratos del Sector NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2056 –
-
-Público, que diferencia entre el «Sector Público» y las «Administraciones Públicas»,
-
-introduciendo el concepto de «poderes adjudicadores». Distinción igualmente recogida en el
-
-posterior Real Decreto Legislativo 3/2011, de 14 de noviembre, por el que se aprueba el
-
-texto refundido de la Ley de Contratos del Sector Público.
-
-La Ley 2/2011, de 4 de marzo, de Economía Sostenible, llevó a cabo una regulación
-
-propia y especial para los seis organismos reguladores existentes en esos momentos, con
-
-especial atención a garantizar su independencia respecto de los agentes del mercado.
-
-Posteriormente la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los
-
-Mercados y la Competencia integró en esta supervisión hasta siete preexistentes. Incluso
-
-nos encontramos con que la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad
-
-Presupuestaria y Sostenibilidad Financiera, para evitar dudas interpretativas, se remite a la
-
-definición del «sector público» «en el ámbito comunitario».
-
-El proyecto de reforma administrativa puesto en marcha aborda la situación de los entes
-
-instrumentales en dos direcciones: medidas concretas de racionalización del sector público
-
-estatal, fundacional y empresarial, que se han materializado en sucesivos Acuerdos de
-
-Consejo de Ministros, y en otras disposiciones; y la reforma del ordenamiento aplicable a los
-
-mismos, que se materializa en la presente Ley, y de la que ya se habían dado pasos en la
-
-reciente Ley 15/2014, de 16 de septiembre, de racionalización del Sector Público y otras
-
-medidas de reforma administrativa, que modificó el régimen jurídico de los consorcios.
-
-Teniendo en cuenta todos estos antecedentes, la Ley establece, en primer lugar, dos
-
-normas básicas para todas las Administraciones Públicas. Por un lado, la obligatoriedad de
-
-inscribir la creación, transformación o extinción de cualquier entidad integrante del sector
-
-público institucional en el nuevo Inventario de Entidades del Sector Público Estatal,
-
-Autonómico y Local. Esta inscripción será requisito necesario para obtener el número de
-
-identificación fiscal definitivo de la Agencia Estatal de Administración Tributaria. Este
-
-Registro permitirá contar con información completa, fiable y pública del número y los tipos de
-
-organismos públicos y entidades existentes en cada momento. Y por otro lado, se obliga a
-
-todas las Administraciones a disponer de un sistema de supervisión continua de sus
-
-## Ficha `sub_div_003` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:6b3c9fc582f4 · fuente: - · ingesta: - -->
-
-transformaciones y fusiones de organismos públicos de la misma naturaleza jurídica, bien
-
-mediante su extinción e integración en un nuevo organismo público, o bien mediante su
-
-absorción por otro ya existente. La fusión se llevará a cabo por una norma reglamentaria,
-
-aunque suponga modificación de la ley de creación. Se establece un mayor control para la
-
-transformación de organismo autónomo en sociedad mercantil estatal o en fundación del
-
-sector público, con el fin de evitar el fenómeno de la huida de los controles del derecho
-
-administrativo, para lo que se exige la elaboración de una memoria que lo justifique y un
-
-informe preceptivo de la Intervención General de la Administración del Estado. En cambio,
-
-se facilita la transformación de sociedades mercantiles estatales en organismos autónomos,
-
-que están sometidos a controles más intensos.
-
-Se regula, también en el ámbito estatal, la disolución, liquidación y extinción de
-
-organismos públicos. En este sentido, se detallan las causas de disolución, entre las que
-
-destaca la situación de desequilibrio financiero durante dos ejercicios presupuestarios
-
-consecutivos, circunstancia que no opera de modo automático, al poder corregirse mediante
-
-un plan elaborado al efecto.
-
-El proceso de disolución es ágil, al bastar un acuerdo del Consejo de Ministros. Deberá
-
-designarse un órgano administrativo o entidad del sector público institucional como
-
-liquidador, cuya responsabilidad será directamente asumida por la Administración que le
-
-designe, sin perjuicio de la posibilidad de repetir contra aquél cuando hubiera causa legal
-
-para ello.
-
-Publicado el acuerdo de disolución, la liquidación se inicia automáticamente, y tendrá
-
-lugar por cesión e integración global de todo el activo y pasivo del organismo en la
-
-Administración General del Estado, que sucederá a la entidad extinguida en todos sus
-
-derechos y obligaciones. Formalizada la liquidación se producirá la extinción automática.
-
-En cuanto a la tipología propia del sector institucional del Estado, la Ley contempla las
-
-siguientes categorías de entidades: organismos públicos, que comprende los organismos
-
-autónomos y las entidades públicas empresariales; las autoridades administrativas
-
-independientes; las sociedades mercantiles estatales; las fundaciones del sector público
-
-estatal; los consorcios; y los fondos sin personalidad jurídica. En los capítulos
-
-correspondientes a cada tipo se define su régimen jurídico, económico-financiero,
-
-presupuestario, de contratación, y de personal. Los organismos autónomos desarrollan
-
-actividades derivadas de la propia Administración Pública, en calidad de organizaciones
-
-instrumentales diferenciadas y dependientes de ésta, mientras que las entidades públicas
-
-empresariales, se cualifican por simultanear el ejercicio de potestades administrativas y de
-
-actividades prestacionales, de gestión de servicios o de producción de bienes de interés
-
-público, susceptibles de contraprestación. Las autoridades administrativas independientes,
-
-tienen atribuidas funciones de regulación o supervisión de carácter externo sobre un
-
-determinado sector o actividad económica, para cuyo desempeño deben estar dotadas de
-
-independencia funcional o una especial autonomía respecto de la Administración General del
-
-Estado, lo que deberá determinarse en una norma con rango de Ley. En atención a esta
-
-peculiar idiosincrasia, se rigen en primer término por su normativa especial, y
-
-supletoriamente, en cuanto sea compatible con su naturaleza y funciones, por la presente
-
-Ley.
-
-Se mantiene el concepto de sociedades mercantiles estatales actualmente vigente en la
-
-Ley 33/2003, de 3 de noviembre, respecto de las cuales se incluye como novedad que la
-
-responsabilidad aplicable a los miembros de sus consejos de administración designados por
-
-la Administración General del Estado será asumida directamente por la Administración
-
-designante. Todo ello, sin perjuicio de que pueda exigirse de oficio la responsabilidad del
-
-administrador por los daños y perjuicios causados cuando hubiera concurrido dolo, o culpa o
-
-negligencia graves.
-
-La Ley establece con carácter básico el régimen jurídico de los consorcios, al tratarse de
-
-un régimen que, por definición, afectará a todas las Administraciones Públicas, siguiendo la
-
-línea de las modificaciones efectuadas por la Ley 15/2014, de 16 de septiembre, de
-
-racionalización del Sector Público y otras medidas de reforma administrativa. La creación de
-
-un consorcio en el que participe la Administración General del Estado ha de estar prevista en
-
-una ley e ir precedida de la autorización del Consejo de Ministros. El consorcio se constituye NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2059 –
-
-mediante el correspondiente convenio, al que habrán de acompañarse los estatutos, un plan
-
-de actuación de igual contenido que el de los organismos públicos y el informe preceptivo
-
-favorable del departamento competente en la Hacienda Pública o la intervención general que
-
-corresponda. Las entidades consorciadas podrán acordar, con la mayoría que se establezca
-
-en los estatutos, o a falta de previsión estatutaria, por unanimidad, la cesión global de
-
-activos y pasivos a otra entidad jurídicamente adecuada con la finalidad de mantener la
-
-continuidad de la actividad y alcanzar los objetivos del consorcio que se liquida. Su
-
-disolución es automática mediante acuerdo del máximo órgano de gobierno del consorcio,
-
-que nombrará a un órgano o entidad como liquidador. La responsabilidad del empleado
-
-público que sea nombrado liquidador será asumida por la entidad o la Administración que lo
-
-designó, sin perjuicio de las acciones que esta pueda ejercer para, en su caso, repetir la
-
-responsabilidad que corresponda. Finalmente, cabe destacar que se avanza en el rigor
-
-presupuestario de los consorcios que estarán sujetos al régimen de presupuestación,
-
-contabilidad y control de la Administración Pública a la que estén adscritos y por tanto se
-
-integrarán o, en su caso, acompañarán a los presupuestos de la Administración de
-
-adscripción en los términos previstos en su normativa.
-
-Se establece el régimen jurídico de las fundaciones del sector público estatal,
-
-manteniendo las líneas fundamentales de la Ley 50/2002, de 26 de diciembre, de
-
-Fundaciones. La creación de las fundaciones, o la adquisición de forma sobrevenida de esta
-
-forma jurídica, se efectuará por ley. Se deberá prever la posibilidad de que en el patrimonio
-
-de las fundaciones del sector público estatal pueda existir aportación del sector privado de
-
-forma no mayoritaria. Como novedad, se establece con carácter básico el régimen de
-
-adscripción pública de las fundaciones y del protectorado.
-
-Se regulan por último en este Título los fondos carentes de personalidad jurídica del
-
-sector público estatal, figura cuya frecuente utilización demandaba el establecimiento de un
-
-régimen jurídico, y que deberán crearse por ley.
-
-VI
-
-El Título III establece un régimen completo de las relaciones entre las distintas
-
-Administraciones Públicas, que deberán sujetarse a nuevos principios rectores cuya última
-
-ratio se halla en los artículos 2, 14 y 138 de la Constitución, como la adecuación al sistema
-
-## Ficha `sub_div_004` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:27bb730d5cad · fuente: - · ingesta: - -->
-
-Artículo 48.  Requisitos de validez y eficacia de los convenios.
-1. Las Administraciones Públicas, sus organismos públicos y entidades de derecho 
-público vinculados o dependientes y las Universidades públicas, en el ámbito de sus 
-respectivas competencias, podrán suscribir convenios con sujetos de derecho público y 
-privado, sin que ello pueda suponer cesión de la titularidad de la competencia.
-2. En el ámbito de la Administración General del Estado y sus organismos públicos y 
-entidades de derecho público vinculados o dependientes, podrán celebrar convenios los 
-titulares de los Departamentos Ministeriales y los Presidentes o Directores de las dichas 
-entidades y organismos públicos.
-3. La suscripción de convenios deberá mejorar la eficiencia de la gestión pública, facilitar 
-la utilización conjunta de medios y servicios públicos, contribuir a la realización de 
-actividades de utilidad pública y cumplir con la legislación de estabilidad presupuestaria y 
-sostenibilidad financiera.
-4. La gestión, justificación y resto de actuaciones relacionadas con los gastos derivados 
-de los convenios que incluyan compromisos financieros para la Administración Pública o 
-cualquiera de sus organismos públicos o entidades de derecho público vinculados o 
-dependientes que lo suscriban, así como con los fondos comprometidos en virtud de dichos 
-convenios, se ajustarán a lo dispuesto en la legislación presupuestaria.
-5. Los convenios que incluyan compromisos financieros deberán ser financieramente 
-sostenibles, debiendo quienes los suscriban tener capacidad para financiar los asumidos 
-durante la vigencia del convenio.
-6. Las aportaciones financieras que se comprometan a realizar los firmantes no podrán 
-ser superiores a los gastos derivados de la ejecución del convenio.
-7. Cuando el convenio instrumente una subvención deberá cumplir con lo previsto en la 
-Ley 38/2003, de 17 de noviembre, General de Subvenciones y en la normativa autonómica 
-de desarrollo que, en su caso, resulte aplicable.
-Asimismo, cuando el convenio tenga por objeto la delegación de competencias en una 
-Entidad Local, deberá cumplir con lo dispuesto en Ley 7/1985, de 2 de abril, Reguladora de 
-las Bases del Régimen Local.
-8. Los convenios se perfeccionan por la prestación del consentimiento de las partes.
-Los convenios suscritos por la Administración General del Estado o alguno de sus 
-organismos públicos o entidades de derecho público vinculados o dependientes resultarán 
-eficaces una vez inscritos, en el plazo de 5 días hábiles desde su formalización, en el 
-Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público 
-estatal, al que se refiere la disposición adicional séptima. Asimismo, serán publicados en el 
-plazo de 10 días hábiles desde su formalización en el «Boletín Oficial del Estado», sin 
-perjuicio de su publicación facultativa en el boletín oficial de la comunidad autónoma o de la 
-provincia que corresponda a la otra administración firmante.
-9. Las normas del presente Capítulo no serán de aplicación a las encomiendas de 
-gestión y los acuerdos de terminación convencional de los procedimientos administrativos.
-
-Artículo 49.  Contenido de los convenios.
-Los convenios a los que se refiere el apartado 1 del artículo anterior deberán incluir, al 
-menos, las siguientes materias:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2082 –
-a) Sujetos que suscriben el convenio y la capacidad jurídica con que actúa cada una de 
-las partes.
-b) La competencia en la que se fundamenta la actuación de la Administración Pública, de 
-los organismos públicos y las entidades de derecho público vinculados o dependientes de 
-ella o de las Universidades públicas.
-c) Objeto del convenio y actuaciones a realizar por cada sujeto para su cumplimiento, 
-indicando, en su caso, la titularidad de los resultados obtenidos.
-d) Obligaciones y compromisos económicos asumidos por cada una de las partes, si los 
-hubiera, indicando su distribución temporal por anualidades y su imputación concreta al 
-presupuesto correspondiente de acuerdo con lo previsto en la legislación presupuestaria.
-e) Consecuencias aplicables en caso de incumplimiento de las obligaciones y 
-compromisos asumidos por cada una de las partes y, en su caso, los criterios para 
-determinar la posible indemnización por el incumplimiento.
-f) Mecanismos de seguimiento, vigilancia y control de la ejecución del convenio y de los 
-compromisos adquiridos por los firmantes. Este mecanismo resolverá los problemas de 
-interpretación y cumplimiento que puedan plantearse respecto de los convenios.
-g) El régimen de modificación del convenio. A falta de regulación expresa la modificación 
-del contenido del convenio requerirá acuerdo unánime de los firmantes.
-h) Plazo de vigencia del convenio teniendo en cuenta las siguientes reglas:
-1.º Los convenios deberán tener una duración determinada, que no podrá ser superior a 
-cuatro años, salvo que normativamente se prevea un plazo superior.
-2.º En cualquier momento antes de la finalización del plazo previsto en el apartado 
-anterior, los firmantes del convenio podrán acordar unánimemente su prórroga por un 
-periodo de hasta cuatro años adicionales o su extinción.
-En el caso de convenios suscritos por la Administración General del Estado o alguno de 
-sus organismos públicos y entidades de derecho público vinculados o dependientes, esta 
-prórroga deberá ser comunicada al Registro Electrónico estatal de Órganos e Instrumentos 
-de Cooperación al que se refiere la disposición adicional séptima.
-
-## Ficha `sub_div_005` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:7ecd6c620945 · fuente: - · ingesta: - -->
-
-Artículo 73.  Competencias de los Delegados del Gobierno en las Comunidades
-
-Autónomas.
-
-1. Los Delegados del Gobierno en las Comunidades Autónomas son los titulares de las
-
-correspondientes Delegaciones del Gobierno y tienen, en los términos establecidos en este
-
-Capítulo, las siguientes competencias:
-
-a) Dirección y coordinación de la Administración General del Estado y sus Organismos
-
-públicos:
-
-1.º Impulsar, coordinar y supervisar con carácter general su actividad en el territorio de la
-
-Comunidad Autónoma, y, cuando se trate de servicios integrados, dirigirla, directamente o a
-
-través de los subdelegados del gobierno, de acuerdo con los objetivos y, en su caso,
-
-instrucciones de los órganos superiores de los respectivos ministerios.
-
-2.º Nombrar a los Subdelegados del Gobierno en las provincias de su ámbito de
-
-actuación y, en su caso, a los Directores Insulares, y como superior jerárquico, dirigir y
-
-coordinar su actividad.
-
-3.º Informar, con carácter preceptivo, las propuestas de nombramiento de los titulares de
-
-órganos territoriales de la Administración General del Estado y los Organismos públicos
-
-estatales de ámbito autonómico y provincial en la Delegación del Gobierno.
-
-b) Información de la acción del Gobierno e información a los ciudadanos:
-
-1.º Coordinar la información sobre los programas y actividades del Gobierno y la
-
-Administración General del Estado y sus Organismos públicos en la Comunidad Autónoma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2094 –
-
-2.º Promover la colaboración con las restantes Administraciones Públicas en materia de
-
-información al ciudadano.
-
-3.º Recibir información de los distintos Ministerios de los planes y programas que hayan
-
-de ejecutar sus respectivos servicios territoriales y Organismos públicos en su ámbito
-
-territorial.
-
-4.º Elevar al Gobierno, con carácter anual, a través del titular del Ministerio de Hacienda
-
-y Administraciones Públicas, un informe sobre el funcionamiento de los servicios públicos
-
-estatales en el ámbito autonómico.
-
-c) Coordinación y colaboración con otras Administraciones Públicas:
-
-1.º Comunicar y recibir cuanta información precisen el Gobierno y el órgano de Gobierno
-
-de la Comunidad Autónoma. Realizará también estas funciones con las Entidades Locales
-
-en su ámbito territorial, a través de sus respectivos Presidentes.
-
-2.º Mantener las necesarias relaciones de coordinación y cooperación de la
-
-Administración General del Estado y sus Organismos públicos con la de la Comunidad
-
-Autónoma y con las correspondientes Entidades Locales. A tal fin, promoverá la celebración
-
-de convenios con la Comunidad Autónoma y con las Entidades Locales, en particular, en
-
-relación a los programas de financiación estatal, participando en el seguimiento de la
-
-ejecución y cumplimiento de los mismos.
-
-3.º Participar en las Comisiones mixtas de transferencias y en las Comisiones bilaterales
-
-de cooperación, así como en otros órganos de cooperación de naturaleza similar cuando se
-
-determine.
-
-d) Control de legalidad:
-
-1.º Resolver los recursos en vía administrativa interpuestos contra las resoluciones y
-
-actos dictados por los órganos de la Delegación, previo informe, en todo caso, del Ministerio
-
-competente por razón de la materia.
-
-Las impugnaciones de resoluciones y actos del Delegado del Gobierno susceptibles de
-
-recurso administrativo y que no pongan fin a la vía administrativa, serán resueltas por los
-
-órganos correspondientes del Ministerio competente por razón de la materia.
-
-Las reclamaciones por responsabilidad patrimonial de las Administraciones Públicas se
-
-tramitarán por el Ministerio competente por razón de la materia y se resolverán por el titular
-
-de dicho Departamento.
-
-2.º Suspender la ejecución de los actos impugnados dictados por los órganos de la
-
-Delegación del Gobierno, cuando le corresponda resolver el recurso, de acuerdo con el
-
-artículo 117.2 de la Ley del Procedimiento Administrativo Común de las Administraciones
-
-Públicas, y proponer la suspensión en los restantes casos, así como respecto de los actos
-
-impugnados dictados por los servicios no integrados en la Delegación del Gobierno.
-
-3.º Velar por el cumplimiento de las competencias atribuidas constitucionalmente al
-
-Estado y por la correcta aplicación de su normativa, promoviendo o interponiendo, según
-
-corresponda, conflictos de jurisdicción, conflictos de atribuciones, recursos y demás acciones
-
-legalmente procedentes.
-
-e) Políticas públicas:
-
-1.º Formular a los Ministerios competentes, en cada caso, las propuestas que estime
-
-convenientes sobre los objetivos contenidos en los planes y programas que hayan de
-
-ejecutar los servicios territoriales y los de los Organismos públicos, e informar, regular y
-
-periódicamente, a los Ministerios competentes sobre la gestión de sus servicios territoriales.
-
-2.º Proponer ante el Ministro de Hacienda y Administraciones Públicas las medidas
-
-precisas para evitar la duplicidad de estructuras administrativas, tanto en la propia
-
-Administración General del Estado como con otras Administraciones Públicas, conforme a
-
-los principios de eficacia y eficiencia.
-
-3.º Proponer al Ministerio de Hacienda y Administraciones Públicas medidas para incluir
-
-en los planes de recursos humanos de la Administración General del Estado.
-
-4.º Informar las medidas de optimización de recursos humanos y materiales en su ámbito
-
-territorial, especialmente las que afecten a más de un Departamento. En particular,
-
-corresponde a los Delegados del Gobierno, en los términos establecidos en la Ley 33/2003,
-
-de 3 de noviembre, del Patrimonio de las Administraciones Públicas, la coordinación de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2095 –
-
-utilización de los edificios de uso administrativo por la organización territorial de la
-
-Administración General del Estado y de los organismos públicos de ella dependientes en su
-
-ámbito territorial, de acuerdo con las directrices establecidas por el Ministerio de Hacienda y
-
-Administraciones Públicas y la Dirección General del Patrimonio del Estado.
-
-2. Asimismo, los Delegados del Gobierno ejercerán la potestad sancionadora,
-
-expropiatoria y cualesquiera otras que les confieran las normas o que les sean
-
-desconcentradas o delegadas.
-
-3. Corresponde a los Delegados del Gobierno proteger el libre ejercicio de los derechos y
-
-libertades y garantizar la seguridad ciudadana, a través de los Subdelegados del Gobierno y
-
-de las Fuerzas y Cuerpos de seguridad del Estado, cuya jefatura corresponderá al Delegado
-
-del Gobierno, quien ejercerá las competencias del Estado en esta materia bajo la
-
-dependencia funcional del Ministerio del Interior.
-
-4. En relación con los servicios territoriales, los Delegados del Gobierno, para el ejercicio
-
-de las competencias recogidas en este artículo, podrán recabar de los titulares de dichos
-
-servicios toda la información relativa a su actividad, estructuras organizativas, recursos
-
-humanos, inventarios de bienes muebles e inmuebles o a cualquier otra materia o asunto
-
-que consideren oportuno al objeto de garantizar una gestión coordinada y eficaz de los
-
-## Ficha `sub_div_006` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:f6a323b29621 · fuente: - · ingesta: - -->
-
-Artículo 85.  Control de eficacia y supervisión continua.
-1. Las entidades integrantes del sector público institucional estatal estarán sometidas al 
-control de eficacia y supervisión continua, sin perjuicio de lo establecido en el artículo 110.
-Para ello, todas las entidades integrantes del sector público institucional estatal contarán, 
-en el momento de su creación, con un plan de actuación, que contendrá las líneas 
-estratégicas en torno a las cuales se desenvolverá la actividad de la entidad, que se 
-revisarán cada tres años, y que se completará con planes anuales que desarrollarán el de 
-creación para el ejercicio siguiente.
-2. El control de eficacia será ejercido por el Departamento al que estén adscritos, a 
-través de las inspecciones de servicios, y tendrá por objeto evaluar el cumplimiento de los 
-objetivos propios de la actividad específica de la entidad y la adecuada utilización de los 
-recursos, de acuerdo con lo establecido en su plan de actuación y sus actualizaciones 
-anuales, sin perjuicio del control que de acuerdo con la Ley 47/2003, de 26 de noviembre, se 
-ejerza por la Intervención General de la Administración del Estado.
-3. Todas las entidades integrantes del sector público institucional estatal están sujetas 
-desde su creación hasta su extinción a la supervisión continua del Ministerio de Hacienda y 
-Administraciones Públicas, a través de la Intervención General de la Administración del 
-Estado, que vigilará la concurrencia de los requisitos previstos en esta Ley. En particular 
-verificará, al menos, lo siguiente:
-a) La subsistencia de las circunstancias que justificaron su creación.
-b) Su sostenibilidad financiera.
-c) La concurrencia de la causa de disolución prevista en esta ley referida al 
-incumplimiento de los fines que justificaron su creación o que su subsistencia no resulte el 
-medio más idóneo para lograrlos.
-Las actuaciones de planificación, ejecución y evaluación correspondientes a la 
-supervisión continua se determinarán reglamentariamente.
-4. Las actuaciones de control de eficacia y supervisión continua tomarán en 
-consideración:
-a) La información económico financiera disponible.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2100 –
-b) El suministro de información por parte de los organismos públicos y entidades 
-sometidas al Sistema de control de eficacia y supervisión continúa.
-c) Las propuestas de las inspecciones de los servicios de los departamentos 
-ministeriales.
-Los resultados de la evaluación efectuada tanto por el Ministerio de adscripción como 
-por el Ministerio de Hacienda y Administraciones Públicas se plasmarán en un informe sujeto 
-a procedimiento contradictorio que, según las conclusiones que se hayan obtenido, podrá 
-contener recomendaciones de mejora o una propuesta de transformación o supresión del 
-organismo público o entidad.
-
-Artículo 86.  Medio propio y servicio técnico.
-1. Las entidades integrantes del sector público institucional podrán ser consideradas 
-medios propios y servicios técnicos de los poderes adjudicadores y del resto de entes y 
-sociedades que no tengan la consideración de poder adjudicador cuando cumplan las 
-condiciones y requisitos establecidos en la Ley 9/2017, de 8 de noviembre, de Contratos del 
-Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del 
-Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014.
-2. Tendrán la consideración de medio propio y servicio técnico cuando se acredite que, 
-además de disponer de medios suficientes e idóneos para realizar prestaciones en el sector 
-de actividad que se corresponda con su objeto social, de acuerdo con su norma o acuerdo 
-de creación, se dé alguna de las circunstancias siguientes:
-a) Sea una opción más eficiente que la contratación pública y resulta sostenible y eficaz, 
-aplicando criterios de rentabilidad económica.
-b) Resulte necesario por razones de seguridad pública o de urgencia en la necesidad de 
-disponer de los bienes o servicios suministrados por el medio propio o servicio técnico.
-Formará parte del control de eficacia de los medios propios y servicios técnicos la 
-comprobación de la concurrencia de los mencionados requisitos.
-En la denominación de las entidades integrantes del sector público institucional que 
-tengan la condición de medio propio deberá figurar necesariamente la indicación ‘‘Medio 
-Propio’’ o su abreviatura “M.P.”.
-3. En el supuesto de creación de un nuevo medio propio y servicio técnico deberá 
-acompañarse la propuesta de declaración de una memoria justificativa que acredite lo 
-dispuesto en el apartado anterior y que, en este supuesto de nueva creación, deberá ser 
-informada por la Intervención General de la Administración del Estado.
-
-## Ficha `sub_div_007` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:d61bf23e70d0 · fuente: - · ingesta: - -->
-
-Artículo 94.  Fusión de organismos públicos estatales.
-1. Los organismos públicos estatales de la misma naturaleza jurídica podrán fusionarse 
-bien mediante su extinción e integración en un nuevo organismo público, bien mediante su 
-extinción por ser absorbido por otro organismo público ya existente.
-2. La fusión se llevará a cabo mediante norma reglamentaria, aunque suponga 
-modificación de la Ley de creación. Cuando la norma reglamentaria cree un nuevo 
-organismo público resultante de la fusión deberá cumplir con lo previsto en el artículo 91.2 
-sobre requisitos de creación de organismos públicos.
-3. A la norma reglamentaria de fusión se acompañará un plan de redimensionamiento 
-para la adecuación de las estructuras organizativas, inmobiliarias, de personal y de recursos 
-resultantes de la nueva situación y en el que debe quedar acreditado el ahorro que generará 
-la fusión.
-Si alguno de los organismos públicos estuviese en situación de desequilibrio financiero 
-se podrá prever, como parte del plan de redimensionamiento, que las obligaciones, bienes y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2104 –
-derechos patrimoniales que se consideren liquidables y derivados de la actividad que 
-ocasionó el desequilibrio, se integren en un fondo, sin personalidad jurídica y con 
-contabilidad separada, adscrito al nuevo organismo público o al absorbente, según 
-corresponda.
-La actividad o actividades que ocasionaron el desequilibrio dejarán de prestarse tras la 
-fusión, salvo que se prevea su realización futura de forma sostenible tras la fusión.
-El plan de redimensionamiento, previo informe preceptivo de la Intervención General de 
-la Administración del Estado deberá ser aprobado por cada uno de los organismos públicos 
-fusionados si se integran en uno nuevo o por el organismo público absorbente, según 
-corresponda al tipo de fusión.
-4. La aprobación de la norma de fusión conllevará:
-a) La integración de las organizaciones de los organismos públicos fusionados, 
-incluyendo los medios personales, materiales y económicos, en los términos previstos en el 
-plan de redimensionamiento.
-b) El personal de los organismos públicos extinguidos se podrá integrar bien en la 
-Administración General del Estado o bien en el nuevo organismo público que resulte de la 
-fusión o en el organismo público absorbente, según proceda, de acuerdo con lo previsto en 
-la norma reglamentaria de fusión y de conformidad con los procedimientos de movilidad 
-establecidos en la legislación de función pública o en la legislación laboral que resulte 
-aplicable.
-Los distintos tipos de personal de los organismos públicos fusionados tendrán los 
-derechos y obligaciones que les correspondan de acuerdo con la normativa que les sea de 
-aplicación.
-La integración de quienes hasta ese momento vinieran ejerciendo funciones reservadas 
-a funcionarios públicos sin serlo podrá realizarse con la condición de «a extinguir», 
-debiéndose valorar previamente las características de los puestos afectados y las 
-necesidades del organismos donde se integren.
-Esta integración de personal no supondrá, en ningún caso, la atribución de la condición 
-de funcionario público al personal laboral que prestase servicios en los organismos públicos 
-fusionados.
-De la ejecución de las medidas de fusión no podrá derivarse incremento alguno de la 
-masa salarial en los organismos públicos afectados.
-c) La cesión e integración global, en unidad de acto, de todo el activo y el pasivo de los 
-organismos públicos extinguidos en el nuevo organismo público resultante de la fusión o en 
-el organismo público absorbente, según proceda, que le sucederá universalmente en todos 
-sus derechos y obligaciones.
-La fusión no alterará las condiciones financieras de las obligaciones asumidas ni podrá 
-ser entendida como causa de resolución de las relaciones jurídicas.
-d) Si se hubiera previsto en el plan de redimensionamiento, las obligaciones, bienes y 
-derechos patrimoniales que se consideren liquidables se integrarán en un fondo, sin 
-personalidad jurídica y con contabilidad separada, adscrito al nuevo organismo público 
-resultante de la fusión o al organismo público absorbente, según proceda, que designará un 
-liquidador al que le corresponderá la liquidación de este fondo. Esta liquidación se efectuará 
-de conformidad con lo previsto en el artículo 97.
-La liquidación deberá llevarse a cabo durante los dos años siguientes a la aprobación de 
-la norma reglamentaria de fusión, salvo que el Consejo de Ministros acuerde su prórroga, sin 
-perjuicio de los posibles derechos que puedan corresponder a los acreedores. La aprobación 
-de las normas a las que tendrá que ajustarse la contabilidad del fondo corresponderá al 
-Ministro de Hacienda y Administraciones Públicas a propuesta de la Intervención General de 
-la Administración del Estado.
-
-Artículo 95.  Gestión compartida de servicios comunes.
-1. La norma de creación de los organismos públicos del sector público estatal incluirá la 
-gestión compartida de algunos o todos los servicios comunes, salvo que la decisión de no 
-compartirlos se justifique, en la memoria que acompañe a la norma de creación, en términos 
-de eficiencia, conforme al artículo 7 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2105 –
-Presupuestaria y Sostenibilidad Financiera, en razones de seguridad nacional o cuando la 
-organización y gestión compartida afecte a servicios que deban prestarse de forma 
-autónoma en atención a la independencia del organismo.
-La organización y gestión de algunos o todos los servicios comunes se coordinará por el 
-Ministerio de adscripción, por el Ministerio de Hacienda y Administraciones Públicas o por un 
-organismo público vinculado o dependiente del mismo.
-2. Se consideran servicios comunes de los organismos públicos, al menos, los 
-siguientes:
-a) Gestión de bienes inmuebles.
-b) Sistemas de información y comunicación.
-c) Asistencia jurídica.
-d) Contabilidad y gestión financiera.
-e) Publicaciones.
-f) Contratación pública.
-
-## Ficha `sub_div_008` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:df89dfc5ddfa · fuente: - · ingesta: - -->
-
-Artículo 87.  Transformaciones de las entidades integrantes del sector público institucional 
-estatal.
-1. Cualquier organismo autónomo, entidad pública empresarial, agencias estatales, 
-sociedad mercantil estatal o fundación del sector público institucional estatal podrá 
-transformarse y adoptar la naturaleza jurídica de cualquiera de las entidades citadas.
-2. La transformación tendrá lugar, conservando su personalidad jurídica, por cesión e 
-integración global, en unidad de acto, de todo el activo y el pasivo de la entidad transformada 
-con sucesión universal de derechos y obligaciones.
-La transformación no alterará las condiciones financieras de las obligaciones asumidas 
-ni podrá ser entendida como causa de resolución de las relaciones jurídicas.
-3. La transformación se llevará a cabo mediante Real Decreto, aunque suponga 
-modificación de la Ley de creación, salvo en el caso de la transformación en agencias 
-estatales que deberá efectuarse por ley.
-4. Cuando un organismo autónomo, entidad pública empresarial o Agencias Estatales se 
-transforme en una entidad pública empresarial, Agencias Estatales, sociedad mercantil 
-estatal o en una fundación del sector público, el Real Decreto o la Ley mediante el que se 
-lleve a cabo la transformación deberá ir acompañado de la siguiente documentación:
-a) Una memoria que incluya:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2101 –
-1.º Una justificación de la transformación por no poder asumir sus funciones 
-manteniendo su naturaleza jurídica originaria.
-2.º Un análisis de eficiencia que incluirá una previsión del ahorro que generará la 
-transformación y la acreditación de inexistencia de duplicidades con las funciones que ya 
-desarrolle otro órgano, organismo público o entidad preexistente.
-3.º Un análisis de la situación en la que quedará el personal, indicando si, en su caso, 
-parte del mismo se integrará, bien en la Administración General del Estado o bien en la 
-entidad pública empresarial, sociedad mercantil estatal o fundación que resulte de la 
-transformación.
-b) Un informe preceptivo de la Intervención General de la Administración del Estado en 
-el que se valorará el cumplimiento de lo previsto en este artículo.
-5. La aprobación del Real Decreto de transformación conllevará:
-a) La adaptación de la organización de los medios personales, materiales y económicos 
-que resulte necesaria por el cambio de naturaleza jurídica.
-b) La posibilidad de integrar el personal en la entidad transformada o en la 
-Administración General del Estado. En su caso, esta integración se llevará a cabo de 
-acuerdo con los procedimientos de movilidad establecidos en la legislación de función 
-pública o en la legislación laboral que resulte aplicable.
-Los distintos tipos de personal de la entidad transformada tendrán los mismos derechos 
-y obligaciones que les correspondan de acuerdo con la normativa que les sea de aplicación.
-La adaptación, en su caso, de personal que conlleve la transformación no supondrá, por 
-sí misma, la atribución de la condición de funcionario público al personal laboral que 
-prestase servicios en la entidad transformada.
-La integración de quienes hasta ese momento vinieran ejerciendo funciones reservadas 
-a funcionarios públicos sin serlo podrá realizarse con la condición de “a extinguir”, 
-debiéndose valorar previamente las características de los puestos afectados y las 
-necesidades de la entidad donde se integren.
-De la ejecución de las medidas de transformación no podrá derivarse incremento alguno 
-de la masa salarial preexistente en la entidad transformada.
-CAPÍTULO III
-De los organismos públicos estatales
-Sección 1.ª Disposiciones generales
-
-Artículo 88.  Definición y actividades propias.
-Son organismos públicos dependientes o vinculados a la Administración General del 
-Estado, bien directamente o bien a través de otro organismo público, los creados para la 
-realización de actividades administrativas, sean de fomento, prestación o de gestión de 
-servicios públicos o de producción de bienes de interés público susceptibles de 
-contraprestación; actividades de contenido económico reservadas a las Administraciones 
-Públicas; así como la supervisión o regulación de sectores económicos, y cuyas 
-características justifiquen su organización en régimen de descentralización funcional o de 
-independencia.
-
-Artículo 89.  Personalidad jurídica y potestades.
-1. Los organismos públicos tiene personalidad jurídica pública diferenciada, patrimonio y 
-tesorería propios, así como autonomía de gestión, en los términos previstos en esta Ley.
-2. Dentro de su esfera de competencia, les corresponden las potestades administrativas 
-precisas para el cumplimiento de sus fines, en los términos que prevean sus estatutos, salvo 
-la potestad expropiatoria.
-Los estatutos podrán atribuir a los organismos públicos la potestad de ordenar aspectos 
-secundarios del funcionamiento para cumplir con los fines y el servicio encomendado, en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2102 –
-marco y con el alcance establecido por las disposiciones que fijen el régimen jurídico básico 
-de dicho servicio.
-Los actos y resoluciones dictados por los organismos públicos en el ejercicio de 
-potestades administrativas son susceptibles de los recursos administrativos previstos en la 
-Ley del Procedimiento Administrativo Común de las Administraciones Públicas.
-
-Artículo 90.  Estructura organizativa en el sector público estatal.
-1. Los organismos públicos se estructuran en los órganos de gobierno, y ejecutivos que 
-se determinen en su respectivo Estatuto.
-Los máximos órganos de gobierno son el Presidente y el Consejo Rector. El estatuto 
-puede, no obstante, prever otros órganos de gobierno con atribuciones distintas.
-La dirección del organismo público debe establecer un modelo de control orientado a 
-conseguir una seguridad razonable en el cumplimiento de sus objetivos.
-2. Corresponde al Ministro de Hacienda y Administraciones Públicas la clasificación de 
-las entidades, conforme a su naturaleza y a los criterios previstos en Real Decreto 451/2012, 
-de 5 de marzo, por el que se regula el régimen retributivo de los máximos responsables y 
-directivos en el sector público empresarial y otras entidades. A estos efectos, las entidades 
-serán clasificadas en tres grupos. Esta clasificación determinará el nivel en que la entidad se 
-sitúa a efectos de:
-a) Número máximo de miembros de los órganos de gobierno.
-b) Estructura organizativa, con fijación del número mínimo y máximo de directivos, así 
-como la cuantía máxima de la retribución total, con determinación del porcentaje máximo del 
-complemento de puesto y variable.
-
-## Ficha `sub_div_009` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:5a82bea984d7 · fuente: - · ingesta: - -->
-
-Artículo 91.  Creación de organismos públicos estatales.
-1. La creación de los organismos públicos se efectuará por Ley.
-2. La Ley de creación establecerá:
-a) El tipo de organismo público que crea, con indicación de sus fines generales, así 
-como el Departamento de dependencia o vinculación.
-b) En su caso, los recursos económicos, así como las peculiaridades de su régimen de 
-personal, de contratación, patrimonial, fiscal y cualesquiera otras que, por su naturaleza, 
-exijan norma con rango de Ley.
-3. El anteproyecto de ley de creación del organismo público que se eleve al Consejo de 
-Ministros deberá ser acompañado de una propuesta de estatutos y de un plan inicial de 
-actuación, junto con el informe preceptivo favorable del Ministerio de Hacienda y 
-Administraciones Públicas que valorará el cumplimiento de lo previsto en este artículo.
-
-Artículo 92.  Contenido y efectos del plan de actuación.
-1. El plan inicial de actuación contendrá, al menos:
-a) Las razones que justifican la creación de un nuevo organismo público, por no poder 
-asumir esas funciones otro ya existente, así como la constatación de que la creación no 
-supone duplicidad con la actividad que desarrolle cualquier otro órgano o entidad 
-preexistente.
-b) La forma jurídica propuesta y un análisis que justifique que la elegida resulta más 
-eficiente frente a otras alternativas de organización que se hayan descartado.
-c) La fundamentación de la estructura organizativa elegida, determinando los órganos 
-directivos y la previsión sobre los recursos humanos necesarios para su funcionamiento.
-d) El anteproyecto del presupuesto correspondiente al primer ejercicio junto con un 
-estudio económico-financiero que acredite la suficiencia de la dotación económica prevista 
-inicialmente para el comienzo de su actividad y la sostenibilidad futura del organismo, 
-atendiendo a las fuentes futuras de financiación de los gastos y las inversiones, así como a 
-la incidencia que tendrá sobre los presupuestos generales del Estado.
-e) Los objetivos del organismo, justificando su suficiencia o idoneidad, los indicadores 
-para medirlos, y la programación plurianual de carácter estratégico para alcanzarlos, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2103 –
-especificando los medios económicos y personales que dedicará, concretando en este último 
-caso la forma de provisión de los puestos de trabajo, su procedencia, coste, retribuciones e 
-indemnizaciones, así como el ámbito temporal en que se prevé desarrollar la actividad del 
-organismo. Asimismo, se incluirán las consecuencias asociadas al grado de cumplimiento de 
-los objetivos establecidos y, en particular, su vinculación con la evaluación de la gestión del 
-personal directivo en el caso de incumplimiento. A tal efecto, el reparto del complemento de 
-productividad o concepto equivalente se realizará teniendo en cuenta el grado de 
-cumplimiento de los objetivos establecidos en el plan de creación y en los anuales.
-2. Los organismos públicos deberán acomodar su actuación a lo previsto en su plan 
-inicial de actuación. Éste se actualizará anualmente mediante la elaboración del 
-correspondiente plan que permita desarrollar para el ejercicio siguiente las previsiones del 
-plan de creación. El plan anual de actuación deberá ser aprobado en el último trimestre del 
-año natural por el departamento del que dependa o al que esté vinculado el organismo y 
-deberá guardar coherencia con el Programa de actuación plurianual previsto en la normativa 
-presupuestaria. El Plan de actuación incorporará, cada tres años, una revisión de la 
-programación estratégica del organismo.
-La falta de aprobación del plan anual de actuación dentro del plazo fijado por causa 
-imputable al organismo, y hasta tanto se subsane la omisión, llevará aparejada la 
-paralización de las transferencias que deban realizarse a favor del organismo con cargo a 
-los Presupuestos Generales del Estado, salvo que el Consejo de Ministros adopte otra 
-decisión.
-3. El plan de actuación y los anuales, así como sus modificaciones, se hará público en la 
-página web del organismo público al que corresponda.
-
-Artículo 93.  Contenido de los estatutos.
-1. Los estatutos regularán, al menos, los siguientes extremos:
-a) Las funciones y competencias del organismo, con indicación de las potestades 
-administrativas que pueda ostentar.
-b) La determinación de su estructura organizativa, con expresión de la composición, 
-funciones, competencias y rango administrativo que corresponda a cada órgano. Asimismo 
-se especificarán aquellos de sus actos y resoluciones que agoten la vía administrativa.
-c) El patrimonio que se les asigne y los recursos económicos que hayan de financiarlos.
-d) El régimen relativo a recursos humanos, patrimonio, presupuesto y contratación.
-e) La facultad de participación en sociedades mercantiles cuando ello sea imprescindible 
-para la consecución de los fines asignados.
-2. Los estatutos de los organismos públicos se aprobarán por Real Decreto del Consejo 
-de Ministros a propuesta conjunta del Ministerio de Hacienda y Administraciones Públicas y 
-del Ministerio al que el organismo esté vinculado o sea dependiente.
-3. Los estatutos deberán ser aprobados y publicados con carácter previo a la entrada en 
-funcionamiento efectivo del organismo público.
-
-## Ficha `sub_div_010` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:23ec37cfaebd · fuente: - · ingesta: - -->
-
-Artículo 96.  Disolución de organismos públicos estatales.
-1. Los Organismos públicos estatales deberán disolverse:
-a) Por el transcurso del tiempo de existencia señalado en la ley de creación.
-b) Porque la totalidad de sus fines y objetivos sean asumidos por los servicios de la 
-Administración General del Estado.
-c) Porque sus fines hayan sido totalmente cumplidos, de forma que no se justifique la 
-pervivencia del organismo público, y así se haya puesto de manifiesto en el control de 
-eficacia.
-d) Cuando del seguimiento del plan de actuación resulte el incumplimiento de los fines 
-que justificaron la creación del organismo o que su subsistencia no es el medio más idóneo 
-para lograrlos y así se concluya en el control de eficacia o de supervisión continua.
-e) Por cualquier otra causa establecida en los estatutos.
-f) Cuando así lo acuerde el Consejo de Ministros siguiendo el procedimiento determinado 
-al efecto en el acto jurídico que acuerde la disolución.
-2. Cuando un organismo público incurra en alguna de las causas de disolución previstas 
-en las letras a), b), c), d) o e) del apartado anterior, el titular del máximo órgano de dirección 
-del organismo lo comunicará al titular del departamento de adscripción en el plazo de dos 
-meses desde que concurra la causa de disolución. Transcurrido dicho plazo sin que se haya 
-producido la comunicación y concurriendo la causa de disolución, el organismo público 
-quedará automáticamente disuelto y no podrá realizar ningún acto jurídico, salvo los 
-estrictamente necesarios para garantizar la eficacia de su liquidación y extinción.
-En el plazo de dos meses desde la recepción de la comunicación a la que se refiere el 
-párrafo anterior, el Consejo de Ministros adoptará el correspondiente acuerdo de disolución, 
-en el que designará al órgano administrativo o entidad del sector público institucional estatal 
-que asumirá las funciones de liquidador, y se comunicará al Inventario de Entidades del 
-Sector Público Estatal, Autonómico y Local para su publicación. Transcurrido dicho plazo sin 
-que el acuerdo de disolución haya sido publicado, el organismo público quedará 
-automáticamente disuelto y no podrá realizar ningún acto jurídico, salvo los estrictamente 
-necesarios para garantizar la eficacia de su liquidación y extinción.
-
-Artículo 97.  Liquidación y extinción de organismos públicos estatales.
-1. Publicado el acuerdo de disolución al que se refiere el artículo anterior, o transcurridos 
-los plazos en él establecidos sin que éste haya sido publicado, se entenderá 
-automáticamente iniciada la liquidación.
-2. La liquidación tendrá lugar por la cesión e integración global, en unidad de acto, de 
-todo el activo y el pasivo del organismo público en la Administración General del Estado que 
-le sucederá universalmente en todos sus derechos y obligaciones. El órgano o entidad 
-designada como liquidador determinará, en cada caso, el órgano o entidad concreta, de la 
-Administración General del Estado, donde se integrarán los elementos que forman parte del 
-activo y del pasivo del organismo público liquidado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2106 –
-La responsabilidad que le corresponda al empleado público como miembro de la entidad 
-u órgano liquidador será directamente asumida por la entidad o la Administración General 
-del Estado que lo designó. La Administración General del Estado podrá exigir de oficio al 
-empleado público que designó a esos efectos la responsabilidad en que hubiera incurrido 
-por los daños y perjuicios causados en sus bienes o derechos cuando hubiera concurrido 
-dolo, culpa o negligencia graves, conforme a lo previsto en las Leyes administrativas en 
-materia de responsabilidad patrimonial.
-3. La Administración General del Estado quedará subrogada automáticamente en todas 
-las relaciones jurídicas que tuviera el organismo público con sus acreedores, tanto de 
-carácter principal como accesorias, a la fecha de adopción del acuerdo de disolución o, en 
-su defecto, a la fecha en que concurriera la causa de disolución, incluyendo los activos y 
-pasivos sobrevenidos. Esta subrogación no alterará las condiciones financieras de las 
-obligaciones asumidas ni podrá ser entendida como causa de resolución de las relaciones 
-jurídicas.
-4. Formalizada la liquidación del organismo público se producirá su extinción automática.
-Sección 2.ª Organismos autónomos estatales
-
-Artículo 98.  Definición.
-1. Los organismos autónomos son entidades de derecho público, con personalidad 
-jurídica propia, tesorería y patrimonio propios y autonomía en su gestión, que desarrollan 
-actividades propias de la Administración Pública, tanto actividades de fomento, 
-prestacionales, de gestión de servicios públicos o de producción de bienes de interés 
-público, susceptibles de contraprestación, en calidad de organizaciones instrumentales 
-diferenciadas y dependientes de ésta.
-2. Los organismos autónomos dependen de la Administración General del Estado a la 
-que corresponde su dirección estratégica, la evaluación de los resultados de su actividad y el 
-control de eficacia.
-3. Con independencia de cuál sea su denominación, cuando un organismo público tenga 
-la naturaleza jurídica de organismo autónomo deberá figurar en su denominación la 
-indicación «organismo autónomo» o su abreviatura «O.A.».
-
-Artículo 99.  Régimen jurídico.
-Los organismos autónomos se regirán por lo dispuesto en esta Ley, en su ley de 
-creación, sus estatutos, la Ley de Procedimiento Administrativo Común de las 
-Administraciones Públicas, el Real Decreto Legislativo 3/2011, de 14 de noviembre, la 
-Ley 33/2003, de 3 de noviembre, y el resto de las normas de derecho administrativo general 
-y especial que le sea de aplicación. En defecto de norma administrativa, se aplicará el 
-derecho común.
-
-## Ficha `sub_div_011` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:be0060adbbfc · fuente: - · ingesta: - -->
-
-Artículo 100.  Régimen jurídico del personal y de contratación.
-1. El personal al servicio de los organismos autónomos será funcionario o laboral, y se 
-regirá por lo previsto en la Ley 7/2007, de 12 de abril, y demás normativa reguladora de los 
-funcionarios públicos y por la normativa laboral.
-El nombramiento de los titulares de los órganos de los organismos autónomos se regirá 
-por las normas aplicables a la Administración General del Estado.
-El titular del máximo órgano de dirección del organismo tendrá atribuidas, en materia de 
-gestión de recursos humanos, las facultades que le asigne la legislación específica.
-El organismo autónomo estará obligado a aplicar las instrucciones sobre recursos 
-humanos dictadas por el Ministerio de Hacienda y Administraciones Públicas y a comunicarle 
-a este departamento cuantos acuerdos o resoluciones adopte en aplicación del régimen 
-específico de personal establecido en su Ley de creación o en sus estatutos.
-2. La contratación de los organismos autónomos se ajustará a lo dispuesto en la 
-legislación sobre contratación del sector público. El titular del máximo órgano de dirección 
-del organismo autónomo será el órgano de contratación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2107 –
-
-Artículo 101.  Régimen económico-financiero y patrimonial.
-1. Los organismos autónomos tendrán, para el cumplimiento de sus fines, un patrimonio 
-propio, distinto del de la Administración Pública, integrado por el conjunto de bienes y 
-derechos de los que sean titulares.
-La gestión y administración de sus bienes y derechos propios, así como de aquellos del 
-Patrimonio de la Administración que se les adscriban para el cumplimiento de sus fines, será 
-ejercida de acuerdo a lo establecido para los organismos autónomos en la Ley 33/2003, de 3 
-de noviembre.
-2. Los recursos económicos de los organismos autónomos podrán provenir de las 
-siguientes fuentes:
-a) Los bienes y valores que constituyen su patrimonio.
-b) Los productos y rentas de dicho patrimonio.
-c) Las consignaciones específicas que tuvieren asignadas en los presupuestos 
-generales del Estado.
-d) Las transferencias corrientes o de capital que procedan de la Administración o 
-entidades públicas.
-e) Las donaciones, legados, patrocinios y otras aportaciones de entidades privadas y de 
-particulares.
-f) Cualquier otro recurso que estén autorizados a percibir, según las disposiciones por las 
-que se rijan o que pudieran serles atribuidos.
-
-Artículo 102.  Régimen presupuestario, de contabilidad y control económico-financiero.
-Los organismo autónomos aplicarán el régimen presupuestario, económico-financiero, 
-de contabilidad, y de control establecido por la Ley 47/2003, de 26 de noviembre.
-Sección 3.ª Las entidades públicas empresariales de ámbito estatal
-
-Artículo 103.  Definición.
-1. Las entidades públicas empresariales son entidades de Derecho público, con 
-personalidad jurídica propia, patrimonio propio y autonomía en su gestión, que se financian 
-con ingresos de mercado, a excepción de aquellas que tengan la condición o reúnan los 
-requisitos para ser declaradas medio propio personificado de conformidad con la Ley de 
-Contratos del Sector Público, y que junto con el ejercicio de potestades administrativas 
-desarrollan actividades prestacionales, de gestión de servicios o de producción de bienes de 
-interés público, susceptibles de contraprestación.
-2. Las entidades públicas empresariales dependen de la Administración General del 
-Estado o de un Organismo autónomo vinculado o dependiente de ésta, al que le 
-corresponde la dirección estratégica, la evaluación de los resultados de su actividad y el 
-control de eficacia.
-3. Con independencia de cuál sea su denominación, cuando un organismo público tenga 
-naturaleza jurídica de entidad pública empresarial deberá figurar en su denominación la 
-indicación de «entidad pública empresarial» o su abreviatura «E.P.E».
-
-Artículo 104.  Régimen jurídico.
-Las entidades públicas empresariales se rigen por el Derecho privado, excepto en la 
-formación de la voluntad de sus órganos, en el ejercicio de las potestades administrativas 
-que tengan atribuidas y en los aspectos específicamente regulados para las mismas en esta 
-Ley, en su Ley de creación, sus estatutos, la Ley de Procedimiento Administrativo Común, el 
-Real Decreto Legislativo 3/2011, de 14 de noviembre, la Ley 33/2003, de 3 de noviembre, y 
-el resto de normas de derecho administrativo general y especial que le sean de aplicación.
-
-Artículo 105.  Ejercicio de potestades administrativas.
-1. Las potestades administrativas atribuidas a las entidades públicas empresariales sólo 
-pueden ser ejercidas por aquellos órganos de éstas a los que los estatutos se les asigne 
-expresamente esta facultad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2108 –
-2. No obstante, a los efectos de esta Ley, los órganos de las entidades públicas 
-empresariales no son asimilables en cuanto a su rango administrativo al de los órganos de la 
-Administración General del Estado, salvo las excepciones que, a determinados efectos se 
-fijen, en cada caso, en sus estatutos.
-
-## Ficha `sub_div_012` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:8cb6e2b01d3c · fuente: - · ingesta: - -->
-
-Artículo 108 ter.  Régimen jurídico.
-
-1. Las agencias estatales se rigen por esta ley y, en su marco, por el estatuto propio de
-
-cada una de ellas; y el resto de las normas de derecho administrativo general y especial que
-
-le sea de aplicación.
-
-2. La actuación de las agencias estatales se produce, con arreglo al plan de acción
-
-anual, bajo la vigencia y con arreglo al pertinente contrato plurianual de gestión que ha de
-
-establecer, como mínimo y para el periodo de su vigencia, los siguientes extremos:
-
-a) Los objetivos a perseguir, los resultados a obtener y, en general, la gestión a
-
-desarrollar.
-
-b) Los planes necesarios para alcanzar los objetivos, con especificación de los marcos
-
-temporales correspondientes y de los proyectos asociados a cada una de las estrategias y
-
-sus plazos temporales, así como los indicadores para evaluar los resultados obtenidos.
-
-c) Las previsiones máximas de plantilla de personal y el marco de actuación en materia
-
-de gestión de recursos humanos.
-
-d) Los recursos personales, materiales y presupuestarios a aportar para la consecución
-
-de los objetivos, si bien serán automáticamente revisados de conformidad con el contenido
-
-de la Ley de Presupuestos Generales del Estado del ejercicio correspondiente.
-
-e) Los efectos asociados al grado de cumplimiento de los objetivos establecidos por lo
-
-que hace a exigencia de responsabilidad por la gestión de los órganos ejecutivos y el
-
-personal directivo, así como el montante de masa salarial destinada al complemento de
-
-productividad o concepto equivalente del personal laboral.
-
-f) El procedimiento a seguir para la cobertura de los déficits anuales que, en su caso, se
-
-pudieran producir por insuficiencia de los ingresos reales respecto de los estimados y las
-
-consecuencias de responsabilidad en la gestión que, en su caso, deban seguirse de tales
-
-déficits. Dicho procedimiento deberá ajustarse, en todo caso, a lo que establezca el
-
-contenido de la Ley de Presupuestos Generales del Estado del ejercicio correspondiente.
-
-g) El procedimiento para la introducción de las modificaciones o adaptaciones anuales
-
-que, en su caso, procedan.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2110 –
-
-3. En el contrato de gestión se determinarán los mecanismos que permitan la exigencia
-
-de responsabilidades a que se refiere la letra e) del apartado anterior por incumplimiento de
-
-objetivos.
-
-4. El Consejo Rector de cada agencia estatal aprueba la propuesta de contrato inicial de
-
-gestión, en el plazo de tres meses desde su constitución.
-
-Los posteriores contratos de gestión se presentarán en el último trimestre de la vigencia
-
-del anterior.
-
-La aprobación del contrato de gestión tiene lugar por Orden conjunta de los Ministerios
-
-de adscripción, de Política Territorial y Función Pública y de Hacienda, en un plazo máximo
-
-de tres meses a contar desde su presentación. En el caso de no ser aprobado en este plazo
-
-mantendrá su vigencia el contrato de gestión anterior.
-
-5. En el seno del Consejo Rector se constituirá una Comisión de Control, con la
-
-composición que se determine en los estatutos.
-
-Corresponde a la Comisión de Control informar al Consejo Rector sobre la ejecución del
-
-contrato de gestión y, en general, sobre todos aquellos aspectos relativos a la gestión
-
-económico-financiera que deba conocer el propio Consejo y que se determinen en los
-
-Estatutos.
-
-Artículo 108 quater.  Régimen jurídico de personal.
-
-1. El personal al servicio de las Agencias Estatales está constituido por:
-
-a) El personal que esté ocupando puestos de trabajo en servicios que se integren en la
-
-Agencia Estatal en el momento de su constitución.
-
-b) El personal que se incorpore a la Agencia Estatal desde cualquier administración
-
-pública por los correspondientes procedimientos de provisión de puestos de trabajo previstos
-
-en esta ley.
-
-c) El personal seleccionado por la Agencia Estatal, mediante pruebas selectivas
-
-convocadas al efecto en los términos establecidos en esta Ley.
-
-d) El personal directivo.
-
-2. El personal a que se refieren las letras a) y b) del apartado anterior mantiene la
-
-condición de personal funcionario, estatutario o laboral de origen, de acuerdo con la
-
-legislación aplicable.
-
-3. El personal funcionario y estatutario se rige por la normativa reguladora de la función
-
-pública correspondiente, con las especialidades previstas en esta Ley y las que, conforme a
-
-ella, se establezcan en el estatuto de cada agencia estatal.
-
-El personal laboral se rige por el Texto refundido de la Ley del Estatuto de los
-
-Trabajadores, aprobado por Real Decreto Legislativo 2/2015, de 23 de octubre, y el resto de
-
-la normativa laboral.
-
-4. La selección del personal al que se refiere la letra c) se realiza mediante convocatoria
-
-pública y de acuerdo con los principios de igualdad, mérito y capacidad, así como de acceso
-
-al empleo público de las personas con discapacidad. A tal efecto, y en el período previsto en
-
-el contrato de gestión, las agencias estatales determinan sus necesidades de personal a
-
-cubrir mediante pruebas selectivas. La determinación de las necesidades de personal a
-
-cubrir se realizará con sujeción a la tasa de reposición que, en su caso, se establezca en la
-
-Ley de Presupuestos Generales del Estado para el ejercicio correspondiente. La previsión de
-
-necesidades de personal se incorpora a la oferta anual de empleo de la correspondiente
-
-agencia estatal, que se integra en la oferta de empleo público estatal, de conformidad con lo
-
-que establezca la Ley anual de Presupuestos Generales del Estado.
-
-Las agencias estatales seleccionan a través de sus propios órganos de selección, a su
-
-personal laboral de acuerdo con los requisitos y principios establecidos en el párrafo anterior.
-
-Las convocatorias de selección de personal funcionario se efectuarán por el Ministerio al
-
-que se encuentren adscritos los cuerpos o escalas correspondientes, y, excepcionalmente
-
-por la propia agencia estatal mediante convenio suscrito al efecto.
-
-Los órganos de representación del personal de la agencia estatal serán tenidos en
-
-cuenta en los procesos de selección que se lleven a cabo.
-
-5. Las agencias estatales elaboran, convocan y, a propuesta de órganos especializados
-
-en selección de personal, resuelven las correspondientes convocatorias de provisión de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2111 –
-
-puestos de trabajo de personal funcionario, de conformidad con los principios generales y
-
-procedimientos de provisión establecidos en la normativa de función pública.
-
-6. La movilidad de los funcionarios destinados en las agencias estatales podrá estar
-
-sometida a la condición de autorización previa en las condiciones y con los plazos que se
-
-determinen en sus estatutos y de acuerdo con la normativa de función pública.
-
-7. Las agencias estatales disponen de su relación de puestos de trabajo, elaborada y
-
-aprobada por la propia agencia estatal dentro del marco de actuación que, en materia de
-
-## Ficha `sub_div_013` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:1c3c82821497 · fuente: - · ingesta: - -->
-
-recursos humanos, se establezca en el contrato de gestión.
-
-8. El personal que preste sus servicios en las agencias estatales verá reconocido su
-
-derecho a la promoción dentro de una carrera profesional evaluable, en el marco del
-
-Estatuto del Empleado Público. Dicha carrera tendrá elementos que permitan criterios de
-
-homogeneidad dentro de agencias estatales del mismo ámbito, facilitando similares
-
-retribuciones para niveles profesionales semejantes y posibilitando las medidas de movilidad
-
-entre el personal de aquellas, sin perjuicio de lo previsto en el apartado 6.
-
-9. Los conceptos retributivos del personal funcionario y estatutario de las agencias
-
-estatales, son los establecidos en la normativa de función pública de la Administración
-
-General del Estado y sus cuantías se determinarán de conformidad con lo establecido en las
-
-Leyes de Presupuestos Generales del Estado.
-
-Las condiciones retributivas del personal laboral son las determinadas en el convenio
-
-colectivo de aplicación y en el respectivo contrato de trabajo y sus cuantías se fijarán de
-
-acuerdo con lo indicado en el apartado 1 anterior.
-
-La masa salarial de las agencias estatales se autorizará en las condiciones que
-
-establezca la normativa aplicable. La cuantía de la masa salarial destinada al complemento
-
-de productividad, o concepto equivalente del personal laboral, está en todo caso vinculada al
-
-grado de cumplimiento de los objetivos fijados en el contrato de gestión.
-
-10. El personal directivo de las agencias estatales es el que ocupa los puestos de trabajo
-
-determinados como tales en el estatuto de las mismas en atención a la especial
-
-responsabilidad, competencia técnica y relevancia de las tareas a ellos asignadas.
-
-El personal directivo de las agencias estatales es nombrado y cesado por su Consejo
-
-Rector a propuesta de sus órganos ejecutivos, atendiendo a criterios de competencia
-
-profesional y experiencia entre titulados superiores preferentemente funcionarios, y mediante
-
-procedimiento que garantice el mérito, la capacidad y la publicidad.
-
-El proceso de provisión podrá ser realizado por los órganos de selección especializados
-
-a los que se refiere el apartado 5 de este artículo, que formularán propuesta motivada al
-
-director de la agencia estatal, incluyendo tres candidatos para cada puesto a cubrir.
-
-Cuando el personal directivo de las agencias estatales tenga la condición de funcionario
-
-permanecerá en la situación de servicio activo en su respectivo cuerpo o escala o en la que
-
-corresponda con arreglo a la legislación laboral si se trata de personal de este carácter.
-
-El estatuto de las agencias estatales puede prever puestos directivos de máxima
-
-responsabilidad a cubrir, en régimen laboral, mediante contratos de alta dirección.
-
-Al personal directivo de las agencias estatales, en todo caso, le será de aplicación el
-
-Real Decreto 451/2012, de 5 de marzo, por el que se regula el régimen retributivo de los
-
-máximos responsables y directivos en el sector público empresarial y otras entidades. El
-
-personal directivo está sujeto, en el desarrollo de sus cometidos, a evaluación con arreglo a
-
-los criterios de eficacia, eficiencia y cumplimiento de la legalidad, responsabilidad por su
-
-gestión y control de resultados en relación con los objetivos que le hayan sido fijados.
-
-El personal directivo percibe una parte de su retribución como incentivo de rendimiento,
-
-mediante el complemento correspondiente que valore la productividad, de acuerdo con los
-
-criterios y porcentajes que se establezcan por el Consejo Rector, a propuesta de los órganos
-
-directivos de la Agencia Estatal.
-
-11. El órgano ejecutivo de la agencia estatal es el director. Es nombrado y separado por
-
-el Consejo Rector a propuesta del Presidente entre personas que reúnan las cualificaciones
-
-necesarias para el cargo, según se determine en el Estatuto.
-
-Artículo 108 quinquies.  Régimen económico financiero y contratación.
-
-1. Las Agencias Estatales se financian con los siguientes recursos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2112 –
-
-a) Las transferencias consignadas en los Presupuestos Generales del Estado.
-
-b) Los ingresos propios que perciba como contraprestación por las actividades que
-
-pueda realizar, en virtud de contratos, convenios o disposición legal, para otras entidades
-
-públicas, privadas o personas físicas.
-
-c) La enajenación de los bienes y valores que constituyan su patrimonio.
-
-d) El rendimiento procedente de sus bienes y valores.
-
-e) Las aportaciones voluntarias, donaciones, herencias y legados y otras aportaciones a
-
-título gratuito de entidades privadas y de particulares.
-
-f) Los ingresos recibidos de personas físicas o jurídicas como consecuencia del
-
-patrocinio de actividades o instalaciones.
-
-g) Los demás ingresos de derecho público o privado que estén autorizadas a percibir.
-
-h) Cualquier otro recurso que pudiera serles atribuido.
-
-2. En aquellos supuestos expresamente previstos en los estatutos, y solo en la medida
-
-que tengan capacidad para generar recursos propios suficientes, las Agencias Estatales
-
-podrán financiarse con cargo a los créditos previstos en el capítulo VIII de los Presupuestos
-
-Generales del Estado adjudicados de acuerdo con procedimientos de pública concurrencia y
-
-destinados a financiar proyectos de investigación y desarrollo. La Ley de Presupuestos
-
-Generales del Estado de cada ejercicio establecerá los límites de esta financiación.
-
-3. Los recursos que se deriven de los apartados b), e), f) y g) del número 1 anterior, y no
-
-se contemplen inicialmente en el presupuesto de las Agencias Estatales se podrán destinar
-
-a financiar mayores gastos por acuerdo de su Director.
-
-4. El recurso al endeudamiento está prohibido a las agencias estatales, salvo que por
-
-Ley se disponga lo contrario. No obstante, y con objeto de atender desfases temporales de
-
-tesorería, las agencias estatales pueden recurrir a la contratación de pólizas de crédito o
-
-préstamo, siempre que el saldo vivo no supere el 5 % de su presupuesto.
-
-5. La contratación de las agencias estatales se rige por la normativa aplicable al sector
-
-público. Las sociedades mercantiles y fundaciones creadas o participadas mayoritariamente
-
-por las agencias estatales, deberán ajustar su actividad contractual, en todo caso, a los
-
-principios de publicidad y concurrencia.
-
-Artículo 108 sexies.  Régimen presupuestario, de contabilidad y control económico
-
-financiero.
-
-1. El Consejo Rector elaborará y aprobará el anteproyecto de presupuesto de la agencia
-
-estatal, conforme a lo dispuesto en el contrato de gestión. El anteproyecto de presupuesto
-
-de la agencia estatal será remitido al Ministerio de adscripción para su examen, que dará
-
-posterior traslado del mismo al Ministerio de Hacienda. Una vez analizado por este último
-
-departamento ministerial, el anteproyecto se incorpora al de Presupuestos Generales del
-
-Estado para su aprobación por el Consejo de Ministros y remisión a las Cortes Generales,
-
-consolidándose con el de las restantes entidades que integran el sector público estatal.
-
-## Ficha `sub_div_014` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:b91b51f39d9a · fuente: - · ingesta: - -->
-
-2. La persona titular del Ministerio de Hacienda establece la estructura del presupuesto
-
-de las agencias estatales, así como la documentación que se debe acompañar al mismo.
-
-El presupuesto de gastos de las agencias estatales, tiene carácter limitativo por su
-
-importe global y carácter estimativo para la distribución de los créditos en categorías
-
-económicas, con excepción de los correspondientes a gastos de personal que en todo caso
-
-tienen carácter limitativo y vinculante por su cuantía total, y de las subvenciones nominativas
-
-y las atenciones protocolarias y representativas que tendrán carácter limitativo y vinculante
-
-cualquiera que sea el nivel de la clasificación económica al que se establezcan.
-
-3. La autorización de las variaciones presupuestarias corresponde:
-
-a) A la persona titular del Ministerio de Hacienda, las variaciones de la cuantía global del
-
-presupuesto y las que afecten a gastos de personal, a iniciativa del director y propuesta del
-
-Consejo Rector, salvo las previstas en la letra siguiente.
-
-Así mismo, corresponde a la persona titular del Ministerio de Hacienda acordar o
-
-denegar las modificaciones presupuestarias, en los supuestos de competencia de los
-
-directores de las agencias estatales, cuando exista informe negativo de la Intervención
-
-Delegada y el titular de la competencia lo remita en discrepancia al Ministro Hacienda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2113 –
-
-b) A la persona titular de la Dirección de la propia agencia estatal, todas las restantes
-
-variaciones, incluso en la cuantía global cuando sean financiadas con recursos derivados de
-
-los apartados b), e), f), y g) del artículo 108 quinquies por encima de los inicialmente
-
-presupuestados, no afecten a gastos de personal y existan garantías suficientes de su
-
-efectividad, dando cuenta inmediata a la Comisión de Control.
-
-4. Los remanentes de tesorería que resulten de la liquidación del ejercicio presupuestario
-
-no afectados a la financiación del presupuesto del ejercicio siguiente, podrán aplicarse al
-
-presupuesto de ingresos y destinarse a financiar incremento de gastos por acuerdo de la
-
-persona titular de la Dirección, dando cuenta a la Comisión de Control. Los déficits derivados
-
-del incumplimiento de la estimación de ingresos anuales se compensarán en la forma que se
-
-prevea en el contrato de gestión.
-
-5. Las agencias estatales podrán adquirir compromisos de gasto que hayan de
-
-extenderse a ejercicios posteriores a aquel en que se autoricen, siempre que no se superen
-
-alguno de los siguientes límites:
-
-a) El número de ejercicios a que pueden aplicarse los gastos no será superior a cuatro.
-
-b) El gasto que se impute a cada uno de los ejercicios posteriores no podrá exceder de
-
-la cantidad que resulte de aplicar al importe total de cada programa, excluido el capítulo de
-
-gastos de personal y los restantes créditos que tengan carácter vinculante, los siguientes
-
-porcentajes: El 70 por 100 en el ejercicio inmediato siguiente, el 60 por ciento en el segundo
-
-ejercicio y el 50 por ciento en los ejercicios tercero y cuarto.
-
-En el caso de gastos de personal o de otros que tengan carácter vinculante, podrán
-
-adquirirse compromisos de gasto con cargo a ejercicios futuros dentro de los límites
-
-señalados anteriormente, tomando como referencia de cálculo su dotación inicial.
-
-El Gobierno podrá acordar la modificación de los límites anteriores en los casos
-
-especialmente justificados. A estos efectos, la persona titular del Ministerio de Hacienda, a
-
-iniciativa de la agencia estatal correspondiente, elevará al Consejo de Ministros la oportuna
-
-propuesta, previo informe de la Dirección General de Presupuestos.
-
-6. La ejecución del presupuesto de las agencias estatales corresponde a sus órganos
-
-ejecutivos, que elaboran y remiten a la Comisión de Control, mensualmente, un estado de
-
-ejecución presupuestaria.
-
-7. Las agencias estatales deberán aplicar los principios contables que les corresponda
-
-de acuerdo con lo establecido en el artículo 121 de la Ley General Presupuestaria, con la
-
-finalidad de asegurar el adecuado reflejo de las operaciones, los costes y los resultados de
-
-su actividad, así como de facilitar datos e información con trascendencia económica.
-
-Corresponde a la Intervención General de la Administración del Estado establecer los
-
-criterios que precise la aplicación de la normativa contable a las agencias estatales, en los
-
-términos establecidos por la legislación presupuestaria para las entidades del sector público
-
-estatal.
-
-8. Las agencias estatales dispondrán de:
-
-a) Un sistema de información económica que:
-
-i) Muestre, a través de estados e informes, la imagen fiel del patrimonio, de la situación
-
-financiera, de los resultados y de la ejecución del presupuesto.
-
-ii) Proporcione información de costes sobre su actividad que sea suficiente para una
-
-correcta y eficiente adopción de decisiones.
-
-b) Un sistema de contabilidad de gestión que permita efectuar el seguimiento del
-
-cumplimiento de los compromisos asumidos en el contrato de gestión.
-
-La Intervención General de la Administración del Estado establece los requerimientos
-
-funcionales y, en su caso, los procedimientos informáticos, que deberán observar las
-
-agencias estatales para cumplir lo dispuesto en este artículo, de acuerdo con lo dispuesto en
-
-el artículo 125 de la Ley General Presupuestaria.
-
-9. Las cuentas anuales de las agencias estatales se formulan por la persona titular de la
-
-Dirección en el plazo de tres meses desde el cierre del ejercicio económico. Una vez
-
-auditadas dichas cuentas por la Intervención General de la Administración del Estado son NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2114 –
-
-sometidas al Consejo Rector, para su aprobación antes del 30 de junio del año siguiente al
-
-que se refieran.
-
-Una vez aprobadas por el Consejo Rector, las cuentas se remitirán a través de la
-
-Intervención General de la Administración del Estado al Tribunal de Cuentas para su
-
-fiscalización. Dicha remisión a la Intervención General se realizará dentro de los siete meses
-
-siguientes a la terminación del ejercicio económico.
-
-10. El control externo de la gestión económico-financiera de las agencias estatales
-
-corresponde al Tribunal de Cuentas de acuerdo con su normativa específica.
-
-El control interno de la gestión económico-financiera de las agencias estatales
-
-corresponde a la Intervención General de la Administración del Estado, y se realizará bajo
-
-las modalidades de control financiero permanente y de auditoría pública, en las condiciones
-
-y en los términos establecidos en la Ley General Presupuestaria. El control financiero
-
-permanente se realizará por las Intervenciones Delegadas en las Agencias Estatales, bajo la
-
-dependencia funcional de la Intervención General de la Administración del Estado.
-
-Sin perjuicio del control establecido en el párrafo anterior, las agencias estatales estarán
-
-sometidas a un control de eficacia y de supervisión continua que será ejercido, a través del
-
-## Ficha `sub_div_015` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:0df1d2973a67 · fuente: - · ingesta: - -->
-
-Artículo 109.  Definición.
-1. Son autoridades administrativas independientes de ámbito estatal las entidades de 
-derecho público que, vinculadas a la Administración General del Estado y con personalidad 
-jurídica propia, tienen atribuidas funciones de regulación o supervisión de carácter externo 
-sobre sectores económicos o actividades determinadas, por requerir su desempeño de 
-independencia funcional o una especial autonomía respecto de la Administración General del 
-Estado, lo que deberá determinarse en una norma con rango de Ley.
-2. Las autoridades administrativas independientes actuarán, en el desarrollo de su 
-actividad y para el cumplimiento de sus fines, con independencia de cualquier interés 
-empresarial o comercial.
-3. Con independencia de cuál sea su denominación, cuando una entidad tenga la 
-naturaleza jurídica de autoridad administrativa independiente deberá figurar en su 
-denominación la indicación «autoridad administrativa independiente» o su abreviatura 
-«A.A.I.».
-
-Artículo 110.  Régimen jurídico.
-1. Las autoridades administrativas independientes se regirán por su Ley de creación, sus 
-estatutos y la legislación especial de los sectores económicos sometidos a su supervisión y, 
-supletoriamente y en cuanto sea compatible con su naturaleza y autonomía, por lo dispuesto 
-en esta Ley, en particular lo dispuesto para organismos autónomos, la Ley del Procedimiento 
-Administrativo Común de las Administraciones Públicas, la Ley 47/2003, de 26 de 
-noviembre, el Real Decreto Legislativo 3/2011, de 14 de noviembre, la Ley 33/2003, de 3 de 
-noviembre, así como el resto de las normas de derecho administrativo general y especial 
-que le sea de aplicación. En defecto de norma administrativa, se aplicará el derecho común.
-2. Las autoridades administrativas independientes estarán sujetas al principio de 
-sostenibilidad financiera de acuerdo con lo previsto en la Ley Orgánica 2/2012, de 27 de 
-abril.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2115 –
-CAPÍTULO V
-De las sociedades mercantiles estatales
-
-Artículo 111.  Definición.
-1. Se entiende por sociedad mercantil estatal aquella sociedad mercantil sobre la que se 
-ejerce control estatal:
-a) Bien porque la participación directa, en su capital social de la Administración General 
-del Estado o alguna de las entidades que, conforme a lo dispuesto en el artículo 84, integran 
-el sector público institucional estatal, incluidas las sociedades mercantiles estatales, sea 
-superior al 50 por 100. Para la determinación de este porcentaje, se sumarán las 
-participaciones correspondientes a la Administración General del Estado y a todas las 
-entidades integradas en el sector público institucional estatal, en el caso de que en el capital 
-social participen varias de ellas.
-b) Bien porque la sociedad mercantil se encuentre en el supuesto previsto en el 
-artículo 4 de la Ley 24/1988, de 28 de julio, del Mercado de Valores respecto de la 
-Administración General del Estado o de sus organismos públicos vinculados o dependientes.
-2. En la denominación de las sociedades mercantiles que tengan la condición de 
-estatales deberá figurar necesariamente la indicación «sociedad mercantil estatal» o su 
-abreviatura «S.M.E.».
-
-Artículo 112.  Principios rectores.
-La Administración General del Estado y las entidades integrantes del sector público 
-institucional, en cuanto titulares del capital social de las sociedades mercantiles estatales, 
-perseguirán la eficiencia, transparencia y buen gobierno en la gestión de dichas sociedades 
-mercantiles, para lo cual promoverán las buenas prácticas y códigos de conducta adecuados 
-a la naturaleza de cada entidad. Todo ello sin perjuicio de la supervisión general que ejercerá 
-el accionista sobre el funcionamiento de la sociedad mercantil estatal, conforme prevé la 
-Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas.
-
-Artículo 113.  Régimen jurídico.
-Las sociedades mercantiles estatales se regirán por lo previsto en esta Ley, por lo 
-previsto en la Ley 33/2003, de 3 de noviembre, y por el ordenamiento jurídico privado, salvo 
-en las materias en que le sea de aplicación la normativa presupuestaria, contable, de 
-personal, de control económico-financiero y de contratación. En ningún caso podrán 
-disponer de facultades que impliquen el ejercicio de autoridad pública, sin perjuicio de que 
-excepcionalmente la ley pueda atribuirle el ejercicio de potestades administrativas.
-
-## Ficha `sub_div_016` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:4679075b51a0 · fuente: - · ingesta: - -->
-
-Artículo 125.  Causas y procedimiento para el ejercicio del derecho de separación de un 
-consorcio.
-1. Los miembros de un consorcio, al que le resulte de aplicación lo previsto en esta Ley o 
-en la Ley 7/1985, de 2 de abril, podrán separarse del mismo en cualquier momento siempre 
-que no se haya señalado término para la duración del consorcio.
-Cuando el consorcio tenga una duración determinada, cualquiera de sus miembros 
-podrá separase antes de la finalización del plazo si alguno de los miembros del consorcio 
-hubiera incumplido alguna de sus obligaciones estatutarias y, en particular, aquellas que 
-impidan cumplir con el fin para el que fue creado el consorcio, como es la obligación de 
-realizar aportaciones al fondo patrimonial.
-Cuando un municipio deje de prestar un servicio, de acuerdo con lo previsto en la 
-Ley 7/1985, de 2 de abril, y ese servicio sea uno de los prestados por el Consorcio al que 
-pertenece, el municipio podrá separarse del mismo.
-2. El derecho de separación habrá de ejercitarse mediante escrito notificado al máximo 
-órgano de gobierno del consorcio. En el escrito deberá hacerse constar, en su caso, el 
-incumplimiento que motiva la separación si el consorcio tuviera duración determinada, la 
-formulación de requerimiento previo de su cumplimiento y el transcurso del plazo otorgado 
-para cumplir tras el requerimiento.
-
-Artículo 126.  Efectos del ejercicio del derecho de separación de un consorcio.
-1. El ejercicio del derecho de separación produce la disolución del consorcio salvo que el 
-resto de sus miembros, de conformidad con lo previsto en sus estatutos, acuerden su 
-continuidad y sigan permaneciendo en el consorcio, al menos, dos Administraciones, o 
-entidades u organismos públicos vinculados o dependientes de más de una Administración.
-2. Cuando el ejercicio del derecho de separación no conlleve la disolución del consorcio 
-se aplicarán las siguientes reglas:
-a) Se calculará la cuota de separación que corresponda a quien ejercite su derecho de 
-separación, de acuerdo con la participación que le hubiera correspondido en el saldo 
-resultante del patrimonio neto, de haber tenido lugar la liquidación, teniendo en cuenta el 
-criterio de reparto dispuesto en los estatutos.
-A falta de previsión estatutaria, se considerará cuota de separación la que le hubiera 
-correspondido en la liquidación. En defecto de determinación de la cuota de liquidación se 
-tendrán en cuenta, tanto el porcentaje de las aportaciones al fondo patrimonial del consorcio 
-que haya efectuado quien ejerce el derecho de separación, como la financiación concedida 
-cada año. Si el miembro del consorcio que se separa no hubiere realizado aportaciones por 
-no estar obligado a ello, el criterio de reparto será la participación en los ingresos que, en su 
-caso, hubiera recibido durante el tiempo que ha pertenecido al consorcio.
-Se acordará por el consorcio la forma y condiciones en que tendrá lugar el pago de la 
-cuota de separación, en el supuesto en que esta resulte positiva, así como la forma y 
-condiciones del pago de la deuda que corresponda a quien ejerce el derecho de separación 
-si la cuota es negativa.
-La efectiva separación del consorcio se producirá una vez determinada la cuota de 
-separación, en el supuesto en que ésta resulte positiva, o una vez se haya pagado la deuda, 
-si la cuota es negativa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2121 –
-b) Si el consorcio estuviera adscrito, de acuerdo con lo previsto en la Ley, a la 
-Administración que ha ejercido el derecho de separación, tendrá que acordarse por el 
-consorcio a quien se adscribe, de las restantes Administraciones o entidades u organismos 
-públicos vinculados o dependientes de una Administración que permanecen en el consorcio, 
-en aplicación de los criterios establecidos en la Ley.
-
-Artículo 127.  Disolución del consorcio.
-1. La disolución del consorcio produce su liquidación y extinción. En todo caso será 
-causa de disolución que los fines para los que fue creado el consorcio hayan sido cumplidos.
-2. El máximo órgano de gobierno del consorcio al adoptar el acuerdo de disolución 
-nombrará un liquidador que será un órgano o entidad, vinculada o dependiente, de la 
-Administración Pública a la que el consorcio esté adscrito.
-La responsabilidad que le corresponda al empleado público como miembro de la entidad 
-u órgano liquidador será directamente asumida por la entidad o la Administración Pública 
-que lo designó, quien podrá exigir de oficio al empleado público la responsabilidad que, en 
-su caso, corresponda cuando haya concurrido dolo, culpa o negligencia graves conforme a 
-lo previsto en las leyes administrativas en materia de responsabilidad patrimonial.
-3. El liquidador calculará la cuota de liquidación que corresponda a cada miembro del 
-consorcio de conformidad con lo previsto en los estatutos. Si no estuviera previsto en los 
-estatutos, se calculará la mencionada cuota de acuerdo con la participación que le 
-corresponda en el saldo resultante del patrimonio neto tras la liquidación, teniendo en cuenta 
-que el criterio de reparto será el dispuesto en los estatutos.
-A falta de previsión estatutaria, se tendrán en cuenta tanto el porcentaje de las 
-aportaciones que haya efectuado cada miembro del consorcio al fondo patrimonial del 
-mismo como la financiación concedida cada año. Si alguno de los miembros del consorcio 
-no hubiere realizado aportaciones por no estar obligado a ello, el criterio de reparto será la 
-participación en los ingresos que, en su caso, hubiera recibido durante el tiempo que ha 
-pertenecido en el consorcio.
-4. Se acordará por el consorcio la forma y condiciones en que tendrá lugar el pago de la 
-cuota de liquidación en el supuesto en que ésta resulte positiva.
-5. Las entidades consorciadas podrán acordar, con la mayoría que se establezca en los 
-estatutos, o a falta de previsión estatutaria por unanimidad, la cesión global de activos y 
-pasivos a otra entidad del sector público jurídicamente adecuada con la finalidad de 
-mantener la continuidad de la actividad y alcanzar los objetivos del consorcio que se 
-extingue. La cesión global de activos y pasivos implicará la extinción sin liquidación del 
-consorcio cedente.
-CAPÍTULO VII
-De las fundaciones del sector público estatal
-
-## Ficha `sub_div_017` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:aefa807922fd · fuente: - · ingesta: - -->
-
-Artículo 114.  Creación y extinción.
-1. La creación de una sociedad mercantil estatal o la adquisición de este carácter de 
-forma sobrevenida será autorizada mediante acuerdo del Consejo de Ministros que deberá 
-ser acompañado de una propuesta de estatutos y de un plan de actuación que contendrá, al 
-menos:
-a) Las razones que justifican la creación de la sociedad por no poder asumir esas 
-funciones otra entidad ya existente, así como la inexistencia de duplicidades. A estos 
-efectos, deberá dejarse constancia del análisis realizado sobre la existencia de órganos o 
-entidades que desarrollan actividades análogas sobre el mismo territorio y población y las 
-razones por las que la creación de la nueva sociedad no entraña duplicidad con entidades 
-existentes.
-b) Un análisis que justifique que la forma jurídica propuesta resulta más eficiente frente a 
-la creación de un organismo público u otras alternativas de organización que se hayan 
-descartado.
-c) Los objetivos anuales y los indicadores para medirlos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2116 –
-Al acuerdo de creación de la sociedad mercantil estatal se acompañará un informe 
-preceptivo favorable del Ministerio de Hacienda y Administraciones Públicas o la 
-Intervención General de la Administración del Estado, según se determine 
-reglamentariamente, que valorará el cumplimiento de lo previsto en este artículo.
-El Programa de Actuación Plurianual que conforme a la Ley 47/2003, de 26 de 
-noviembre, deben elaborar las sociedades cada año incluirá un plan de actuación anual que 
-servirá de base para el control de eficacia de la sociedad. La falta de aprobación del plan de 
-actuación dentro del plazo anual fijado, por causa imputable a la sociedad y hasta tanto se 
-subsane la omisión, llevará aparejada la paralización de las aportaciones que deban 
-realizarse a favor de la sociedad con cargo a los presupuestos generales del Estado.
-2. La liquidación de una sociedad mercantil estatal recaerá en un órgano de la 
-Administración General del Estado o en una entidad integrante del sector público 
-institucional estatal.
-La responsabilidad que le corresponda al empleado público como miembro de la entidad 
-u órgano liquidador será directamente asumida por la entidad o la Administración General 
-del Estado que lo designó, quien podrá exigir de oficio al empleado público la 
-responsabilidad que, en su caso, corresponda cuando concurra dolo, culpa o negligencia 
-grave conforme a lo previsto en las leyes administrativas en materia de responsabilidad 
-patrimonial.
-
-Artículo 115.  Régimen de responsabilidad aplicable a los miembros de los consejos de 
-administración de las sociedades mercantiles estatales designados por la Administración 
-General del Estado.
-1. La responsabilidad que le corresponda al empleado público como miembro del 
-consejo de administración será directamente asumida por la Administración General del 
-Estado que lo designó.
-2. La Administración General del Estado podrá exigir de oficio al empleado público que 
-designó como miembro del consejo de administración la responsabilidad en que hubiera 
-incurrido por los daños y perjuicios causados en sus bienes o derechos cuando hubiera 
-concurrido dolo, o culpa o negligencia graves, conforme a lo previsto en las leyes 
-administrativas en materia de responsabilidad patrimonial.
-
-Artículo 116.  Tutela.
-1. Al autorizar la constitución de una sociedad mercantil estatal con forma de sociedad 
-anónima, de acuerdo con lo previsto en el artículo 166.2 de la Ley 33/2003, de 3 de 
-noviembre, el Consejo de Ministros podrá atribuir a un Ministerio, cuyas competencias 
-guarden una relación específica con el objeto social de la sociedad, la tutela funcional de la 
-misma.
-2. En ausencia de esta atribución expresa corresponderá íntegramente al Ministerio de 
-Hacienda y Administraciones Públicas el ejercicio de las facultades que esta Ley y la 
-Ley 33/2003, de 3 de noviembre, otorgan para la supervisión de la actividad de la sociedad.
-3. El Ministerio de tutela ejercerá el control de eficacia e instruirá a la sociedad respecto 
-a las líneas de actuación estratégica y establecerá las prioridades en la ejecución de las 
-mismas, y propondrá su incorporación a los Presupuestos de Explotación y Capital y 
-Programas de Actuación Plurianual, previa conformidad, en cuanto a sus aspectos 
-financieros, de la Dirección General del Patrimonio del Estado si se trata de sociedades cuyo 
-capital corresponda íntegramente a la Administración General del Estado, o del organismo 
-público que sea titular de su capital.
-4. En casos excepcionales, debidamente justificados, el titular del departamento al que 
-corresponda su tutela podrá dar instrucciones a las sociedades, para que realicen 
-determinadas actividades, cuando resulte de interés público su ejecución.
-5. Cuando las instrucciones que imparta el Ministerio de tutela impliquen una variación 
-de los Presupuestos de Explotación y Capital de acuerdo con lo dispuesto en la Ley 47/2003, 
-de 26 de noviembre, el órgano de administración no podrá iniciar la cumplimentación de la 
-instrucción sin contar con la autorización del órgano competente para efectuar la 
-modificación correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2117 –
-6. En este caso, los administradores de las sociedades a las que se hayan impartido 
-estas instrucciones actuarán diligentemente para su ejecución, y quedarán exonerados de la 
-responsabilidad prevista en el artículo 236 del Real Decreto Legislativo 1/2010, de 2 de julio, 
-por el que se aprueba el texto refundido de la Ley de Sociedades de Capital, si del 
-cumplimiento de dichas instrucciones se derivaren consecuencias lesivas.
-
-## Ficha `sub_div_018` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:da74128096f3 · fuente: - · ingesta: - -->
-
-Artículo 133.  Creación de fundaciones del sector público estatal.
-1. La creación de las fundaciones del sector público estatal o la adquisición de este 
-carácter de forma sobrevenida se realizará por ley que establecerá los fines de la fundación 
-y, en su caso, los recursos económicos con los que se le dota.
-2. El anteproyecto de ley de creación de una fundación del sector público estatal que se 
-eleve al Consejo de Ministros deberá ser acompañado de una propuesta de estatutos y del 
-plan de actuación, de conformidad con lo previsto en el artículo 92, junto con el informe 
-preceptivo favorable del Ministerio de Hacienda y Administraciones Públicas o la 
-Intervención General de la Administración del Estado, según se determine 
-reglamentariamente.
-3. Los estatutos de las fundaciones del sector público estatal se aprobarán por Real 
-Decreto de Consejo de Ministros, a propuesta conjunta del titular del Ministerio de Hacienda 
-y Administraciones Públicas y del Ministerio que ejerza el protectorado, que estará 
-determinado en sus Estatutos. No obstante, por Acuerdo del Consejo de Ministros podrá 
-modificarse el Ministerio al que se adscriba inicialmente la fundación.
-
-Artículo 134.  Protectorado.
-El Protectorado de las fundaciones del sector público será ejercido por el órgano de la 
-Administración de adscripción que tenga atribuida tal competencia, que velará por el 
-cumplimiento de las obligaciones establecidas en la normativa sobre fundaciones, sin 
-perjuicio del control de eficacia y la supervisión continua al que están sometidas de acuerdo 
-con lo previsto en esta Ley.
-
-Artículo 135.  Estructura organizativa.
-En las fundaciones del sector público estatal la mayoría de miembros del patronato serán 
-designados por los sujetos del sector público estatal.
-La responsabilidad que le corresponda al empleado público como miembro del patronato 
-será directamente asumida por la entidad o la Administración General del Estado que lo 
-designó. La Administración General del Estado podrá exigir de oficio al empleado público 
-que designó a esos efectos la responsabilidad en que hubiera incurrido por los daños y 
-perjuicios causados en sus bienes o derechos cuando hubiera concurrido dolo, o culpa o 
-negligencia graves, conforme a lo previsto en las leyes administrativas en materia de 
-responsabilidad patrimonial.
-
-Artículo 136.  Fusión, disolución, liquidación y extinción.
-A las fundaciones del sector público estatal le resultará de aplicación el régimen de 
-fusión, disolución, liquidación y extinción previsto en los artículos 94, 96 y 97.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2124 –
-CAPÍTULO VIII
-De los fondos carentes de personalidad jurídica del sector público estatal
-
-Artículo 137.  Creación y extinción.
-1. La creación de fondos carentes de personalidad jurídica en el sector público estatal se 
-efectuará por Ley. La norma de creación determinará expresamente su adscripción a la 
-Administración General del Estado.
-2. Con independencia de su creación por Ley se extinguirán por norma de rango 
-reglamentario.
-3. En la denominación de los fondos carentes de personalidad jurídica deberá figurar 
-necesariamente la indicación «fondo carente de personalidad jurídica» o su abreviatura 
-«F.C.P.J».
-
-Artículo 138.  Régimen jurídico.
-Los fondos carentes de personalidad jurídica se regirán por lo dispuesto en esta Ley, en 
-su norma de creación, y el resto de las normas de derecho administrativo general y especial 
-que le sea de aplicación.
-
-Artículo 139.  Régimen presupuestario, de contabilidad y de control económico-financiero.
-Los fondos carentes de personalidad jurídica estarán sujetos al régimen de 
-presupuestación, contabilidad y control previsto en la Ley 47/2003, de 26 de noviembre.
-TÍTULO III
-Relaciones interadministrativas
-CAPÍTULO I
-Principios generales de las relaciones interadministrativas
-
-Artículo 140.  Principios de las relaciones interadministrativas.
-1. Las diferentes Administraciones Públicas actúan y se relacionan con otras 
-Administraciones y entidades u organismos vinculados o dependientes de éstas de acuerdo 
-con los siguientes principios:
-a) Lealtad institucional.
-b) Adecuación al orden de distribución de competencias establecido en la Constitución y 
-en los Estatutos de Autonomía y en la normativa del régimen local.
-c) Colaboración, entendido como el deber de actuar con el resto de Administraciones 
-Públicas para el logro de fines comunes.
-d) Cooperación, cuando dos o más Administraciones Públicas, de manera voluntaria y en 
-ejercicio de sus competencias, asumen compromisos específicos en aras de una acción 
-común.
-e) Coordinación, en virtud del cual una Administración Pública y, singularmente, la 
-Administración General del Estado, tiene la obligación de garantizar la coherencia de las 
-actuaciones de las diferentes Administraciones Públicas afectadas por una misma materia 
-para la consecución de un resultado común, cuando así lo prevé la Constitución y el resto 
-del ordenamiento jurídico.
-f) Eficiencia en la gestión de los recursos públicos, compartiendo el uso de recursos 
-comunes, salvo que no resulte posible o se justifique en términos de su mejor 
-aprovechamiento.
-g) Responsabilidad de cada Administración Pública en el cumplimiento de sus 
-obligaciones y compromisos.
-h) Garantía e igualdad en el ejercicio de los derechos de todos los ciudadanos en sus 
-relaciones con las diferentes Administraciones.
-i) Solidaridad interterritorial de acuerdo con la Constitución.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2125 –
-2. En lo no previsto en el presente Título, las relaciones entre la Administración General 
-del Estado o las Administraciones de las Comunidades Autónomas con las Entidades que 
-integran la Administración Local se regirán por la legislación básica en materia de régimen 
+- Publicado: sí · fichas: 38
+
+## Ficha `sub_div_001` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:40cfa6345c24 · fuente: - · ingesta: - -->
+
+§ 42
+Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+Jefatura del Estado
+«BOE» núm. 351, de 17 de diciembre de 1954
+Última modificación: 31 de octubre de 2015
+Referencia: BOE-A-1954-15431
+I. Justificación de la reforma y nuevo ámbito legal de la expropiación
+La expropiación forzosa contempla el supuesto en que, decidida la colisión entre el 
+interés público y el privado, en consideración a la lógica prevalencia del primero, resulta 
+obligado arbitrar el procedimiento legal adecuado para promover jurídicamente la 
+transmisión imperativa del derecho expropiado y para hacer, consecuentemente, efectiva en 
+favor del particular la justa indemnización correspondiente. Implicando la expropiación un 
+resultado jurídico siempre idéntico, las modificaciones de sus bases legislativas proceden 
+fundamentalmente ya de la concepción más o menos amplia del campo a que el interés 
+público se extiende, ya de los progresos técnicos que permiten perfeccionar el procedimiento 
+calculado, y esto, de un lado, a fin de que encuentren satisfacción las exigencias de la 
+eficacia administrativa, y de otro, para hacer efectivas las garantías del particular, así en el 
+orden de la defensa contra una expropiación irregular, como el del reconocimiento y pago de 
+la justa indemnización que por principio se reconoce.
+La simple indicación de que la expropiación forzosa se rige en nuestro país por una Ley 
+promulgada en diez de enero de mil ochocientos setenta y nueve justifica sobradamente la 
+preocupación en torno a un posible y grave desajuste entre el orden real de fines y medios 
+que enmarca hoy —casi setenta y cinco años más tarde— la acción de la Administración y el 
+sistema de preceptos que integran la normativa vigente. Verdad es que la subsistencia 
+prolongada de una Ley de orden básico no es de suyo argumento contra su calidad técnica y 
+ni siquiera contra su validez político-legal, pero aquélla y ésta están dominadas por el 
+supuesto de que permanezcan relativamente incólumes la configuración de los intereses en 
+juego y los principios fundamentales que a la Ley sirven de premisas obligadas.
+En cuanto a la expropiación forzosa se refiere, el más somero análisis de los factores de 
+varia índole que hay que considerar tras el bosquejo técnico de la institución pone de 
+manifiesto la general desarticulación de las circunstancias políticas, administrativas y de todo 
+orden que sirvieron de plataforma a la Ley hasta ahora vigente. En orden a la flexibilidad, 
+agilidad y eficacia que dicha Ley permite a la Administración, siquiera no sea éste el aspecto 
+más importante que la actual situación suscita, es suficiente recordar cómo mediante la Ley 
+de siete de octubre de mil novecientos treinta y nueve hubo de improvisarse, un tanto bajo el 
+apremio de circunstancias de excepción, un procedimiento de urgencia, a fin de conseguir 
+evitar que la utilización de mecanismos legales fuera de fase pusiera trabas o entorpeciera la 
+acción administrativa impulsada al ritmo exigido por la urgencia de la reconstrucción 
+nacional. Pero la Ley de mil novecientos treinta y nueve, que de cualquier modo ha sido un 
+acierto innegable de política legislativa que aún puede dar buenos frutos, eludió 
+NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
+ADMINISTRACIÓN CIVIL DEL ESTADO
+– 1906 –
+conscientemente los problemas capitales que la expropiación plantea, no sólo cuando se 
+pretende la actualización del interés político, sin otras demoras que las inevitables, sino, 
+sobre todo, cuando una concepción más justa desde el punto de vista social de la estructura 
+económica, altera sensiblemente la base técnica de la expropiación y los procedimientos 
+valorativos de la indemnización. El hecho de que el legislador, consciente de las obligadas 
+limitaciones de la Ley de mil novecientos treinta y nueve, no haya promovido hasta ahora la 
+reforma es sólo indicio de la magnitud de los problemas que implica; mas, al propio tiempo, 
+el reiterado uso que de la autorización de urgencia se ha hecho en los últimos años viene a 
+poner de manifiesto la deficiencia con que la norma aún en vigor sirve a las exigencias del 
+momento.
+Desde mil ochocientos setenta y nueve no es exagerado afirmar que las bases políticas, 
+sociales, económicas y de otra índole, condicionantes de la acción de Gobierno, han 
+experimentado desplazamientos tan significativos, que todas las instituciones del Derecho 
+Administrativo clásico, aun sin resultad deformadas en su esquema técnico, han tenido que 
+ser readaptadas convenientemente, a fin de poder operar con ellas como medios idóneos al 
+servicio de una acción administrativa de signo e intensidad muy diferentes a los que se 
+consideraron óptimos en la época en que surgió. Con respecto a la expropiación, esto viene 
+a ser tanto más apremiante precisamente por cuanto por definición en el grado que significa 
+un considerable sacrificio del interés privado, resulta el punto donde inmediatamente 
+repercuten las crecientes exigencias del interés público.
+Sobre el radio de acción que a la expropiación fijaba el orden político liberal, ha venido a 
+actuar, en primer término, el principio que expresa la conciencia social del nuevo Estado y 
+que hoy se proyecta sobre toda su obra legislativa. El artículo diez de la Constitución de mil 
+ochocientos setenta y seis, del que el artículo primero de la hasta ahora vigente Ley de 
+Expropiación trae su principio de autorización, se expresa en los términos de que «…nadie 
+podrá ser privado de su propiedad, sino por autoridad competente y por causa justificada de 
+utilidad pública, previa siempre la correspondiente indemnización». El artículo treinta y dos 
+del Fuero de los Españoles, de diecisiete de julio de mil novecientos cuarenta y cinco, en su 
+párrafo segundo, amplía significativamente el principio, sin perjuicio de conseguir una más 
+rígida formulación de los límites de legalidad. «Nadie podrá —dice— ser expropiado, sino 
+por causa de utilidad pública o de interés social, previa la correspondiente indemnización, y 
+de conformidad con lo dispuesto en las leyes». Al consagrar la expropiación por interés 
+social, la Ley fundamental viene a incorporar jurídicamente una concepción que, habiendo 
+superado el agrio individualismo del sistema jurídico de la propiedad privada de la economía 
+liberal, viene a entender implícita, tras toda relación de dominio, una función social de la 
+propiedad. Consecuentemente, la expropiación tiene ahora que ser configurada desde esta 
+nueva perspectiva, a fin de brindar a la Administración medios aptos para hacer efectivo el 
+principio obtenido en el estatuto fundamental de derechos y deberes de los españoles.
+Esta concepción más amplia de la expropiación ha sido proyectada sobre la legislación 
+hoy en vigor, al menos en aspectos parciales. Toda la legislación del nuevo Estado en 
+materia de colonización, materia tan sensible a las urgencias del interés social, está 
+inspirada en este giro tan significativo. Se ha estimado que la Ley no estaría a la altura de 
+los principios que hoy conforman nuestra legislación, de plantear sus problemas desde el 
+ángulo visual angosto que da perspectiva a la de mil ochocientos setenta y nu
+
+## Ficha `sub_div_002` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:9dabd8a0d82f · fuente: - · ingesta: - -->
+
+toma de posesión. Estos cuatro períodos 
+corresponden a los cuatro momentos lógicos que cabe descubrir en la operación jurídico-
+administrativa, que lleva consigo: a) su autorización; b) su aplicación a un bien o derecho en 
+concreto; c) la fijación de la indemnización, y d) la consumación de la relación que se 
+establece entre la Administración y el expropiado por el pago y la toma de posesión. Pero 
+desde el punto de vista de los intereses protegidos al concebir el procedimiento, cabe hacer 
+la distinción de que mientras la declaración formal de legalidad de la medida desarrolla el 
+principio general que exige la actuación regular de los órganos de la Administración, los 
+demás requisitos de actuación protegen al particular ya individualizado contra una lesión 
+jurídica excesiva derivada de la expropiación. Así, pues, cabe aligerar la formalización del 
+requisito de actualización protegen al particular ya individualizado contra una lesión jurídica 
+excesiva derivada de la expropiación. Así, pues, cabe aligerar la formalización del requisito 
+de legalidad, en el grado que sea posible entender implícita la autorización en un acto previo 
+de un órgano jurídicamente competente, pero en cambio deben dejarse intactas las 
+garantías de protección de derecho del particular, sin perjuicio de un ágil técnica procesal. 
+Estos criterios han servido de orientadores en la redacción de la Ley, como comprueba el 
+examen en concreto del procedimiento adoptado.
+A) Declaración de utilidad pública o de interés social.
+Ya la Ley de mil ochocientos setenta y nueve había aliviado la producción de este 
+requisito, para el que el artículo diez exigía forma de ley, al exceptuar de la formalidad, en el 
+artículo once, a las obras que se llevase a cabo con arreglo a las prescripciones del Capítulo 
+II de la Ley de Obras Públicas las comprendidas en los planes generales provinciales y 
+municipales mencionados en dicha Ley, todas aquellas cuya ejecución hubiere sido 
+autorizada por una ley, las designadas en las leyes especiales que se mencionan, todas las 
+de policía urbana, y en particular las de ensanche y reforma interior de las poblaciones. El 
+criterio de la Ley es que deben agotarse las posibilidades de entender implícita la 
+autorización para expropiar, en el cumplimiento de los requisitos que condicionan la 
+aprobación del proyecto de obra o servicio como decisión administrativa, en la medida en 
+que tales requisitos tengan idéntica relevancia jurídica y administrativa, que la propia 
+declaración de utilidad. A este criterio responden los preceptos que integran el Capítulo I del 
+Título II. Estas normas son expresión del lógico principio de que en el grado en que los 
+requisitos establecidos en cada caso para la autorización de obras y servicios, aseguran su 
+oportunidad y conveniencia, ya en sí, ya desde el punto de vista del gasto público, implican 
+que su ejecución es de utilidad pública, desde el momento en que no hay posibilidad de 
+establecer sobre bases jurídicas una distinción dentro del concepto de utilidad pública, de tal 
+sentido que en algún caso moviera a no llevar a cabo la obra o el servicio para no herir el 
+interés patrimonial del particular.
+En cuanto a la expropiación de bienes muebles, se mantiene en todo su rigor el principio 
+de la declaración «ex lege» de la utilidad pública, salvando también el supuesto de que, 
+tratándose de determinadas categorías de bienes, hubiera declarado con anterioridad una 
+ley la posibilidad en abstracto de su expropiación por razones de utilidad pública, supuesto 
+en el que para la expropiación en concreto, el requisito se entiende producido por el acuerdo 
+del Consejo de Ministros. Asimismo, el principio y la salvedad se hacen extensivos a los 
+supuestos de expropiación por interés social a que la ley se abre paso.
+B) Necesidad de ocupación de bienes o de adquisición de derechos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1909 –
+En este punto, la experiencia de la Ley de mil ochocientos setenta y nueve tenía que 
+valorarse desde los resultados de la Ley de siete de octubre de mil novecientos treinta y 
+nueve. En síntesis, esta Ley integra, en la declaración de urgencia, expedida por Decreto 
+aprobado en Consejo de Ministros, la necesidad de ocupación, y dejando indemne el 
+procedimiento general para los períodos tercero y cuarto de la expropiación, habilita uno 
+sumario integrado por la notificación a los propietarios y titulares de los derechos afectados, 
+acta previa a la ocupación, depósito sobre bases tasadas y ocupación de inmuebles, 
+trámites que se llevan a cabo en plazos muy rigurosos y que en total no exceden de 
+dieciocho o veintidós días, según los casos. Justificada esta Ley en las circunstancias de 
+excepción en que surgió, no puede ser generalizada sin grave detrimento de garantías de 
+máximo interés. El legislador la consideró desde su promulgación como instrumento 
+normativo de utilización excepcional por razones de urgencia, ya que para todos los demás 
+supuestos se mantuvo el pleno vigor de la Ley de mil ochocientos setenta y nueve.
+Se ha estudiado tanto la conveniencia de generalizar los criterios de esta Ley como la de 
+derogarla, excluyendo la dualidad de procedimientos: uno, de carácter ordinario, y otro 
+aplicable previa declaración de urgencia. Las dos posibilidades han sido rechazadas por las 
+razones que seguidamente se exponen.
+La apreciación acerca de si es o no necesaria la ocupación de un bien en concreto es 
+una garantía fundamental para el particular. La declaración de utilidad pública explícita o 
+implícita garantiza la concurrencia del interés general, que viene a justificar la expropiación, 
+pero no entra ni de lejos en apreciación alguna acerca de la necesidad de que para llevarlo a 
+cabo se ocupe un bien determinado con preferencia a otro. Ciertamente, la Administración 
+puede tomar como referencia el proyecto y los replanteos afectados, pero no siempre 
+constarán con la precisión obligada los derechos e intereses afectados. En todo caso, es 
+preciso dar una intervención al interesado, cuando menos para conseguir una indemnización 
+suficiente desde el punto de vista jurídico del bien o derecho afectado.
+Pero aun cuando la Ley se ha inspirado en lo posible en la de mil novecientos treinta y 
+nueve, incorporando sus criterios y construyendo los esquemas procesales a la vista de esa 
+notable experiencia legislativa, se ha estimado que el proceder por ello a la derogación pura 
+y simple de dicha Ley, suprimiendo el procedimiento de urgencia, hubiera sido forzar la 
+solución al amparo de razones de pura técnica legal, adoptando una base legislativa rígida, 
+capaz de servir de freno o de contención a la acción administrativa que puede ser solicitada 
+por las necesidades con imperativos de la máxima urgencia. Se ha optado, pues, por 
+incorporar prácticamente la Ley de mil novecientos treinta y nueve a la presente, y a ello 
+responde el artículo cincuenta y dos. Ha de tenerse en cuenta que, merced a la actualización 
+de la legislación en esta materia, la utilización del procedimiento de urgencia podrá 
+atemperarse a su cará
+
+## Ficha `sub_div_003` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:4142fc8296c5 · fuente: - · ingesta: - -->
+
+eve. 
+Consecuentemente, se ha desarrollado, con la precisión posible, aquella fundamental 
+distinción entre la expropiación de utilidad pública y la expropiación de interés social del 
+artículo treinta y dos del Fuero de los Españoles, y se ha generalizado, con las garantías 
+formales obligadas, la posibilidad –insólita en el concepto clásico de la expropiación– de 
+referir sus beneficios a particulares por razones de interés social.
+Mas, junto a este ensanchamiento del campo de fines, el ámbito de la expropiación 
+debía ser considerado de nuevo, en forma que pudiera acoger las ampliaciones tan notables 
+que ha experimentado al amparo de la legislación especial, en orden al objeto expropiable y 
+a la índole de los intereses afectados por el sacrificio, y llamados, por ende, a ser tenidos en 
+cuenta en la indemnización. Baste aludir a la expropiación de participaciones en el capital 
+social, expropiación de explotaciones afectadas por la acción del Estado sobre la economía, 
+por exigencias de la gestión de los servicios públicos, al preferirse establecerlos bajo el 
+patrón de la nacionalización, municipalización o provincialización. Por otra parte, junto a la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1907 –
+expropiación típica han surgido figuras como el consorcio o el arrendamiento forzoso, en las 
+que se aprecia la nota común de la satisfacción del interés público por una acción imperativa 
+sobre el aprovechamiento del bien objeto de la misma, que no llega a ser tan radical y 
+enérgica que alcance a la transmisión obligada de la propiedad, pero que implica una 
+limitación individualizada del dominio a la que hay que buscar su adecuada y justa 
+compensación. También los casos en que la acción administrativa exige la expropiación de 
+grandes zonas requerían el arbitrar un procedimiento para hacer aquélla efectiva dentro de 
+una tramitación unitaria. En consecuencia, la Ley refleja una concepción de la expropiación, 
+según la cual debe ser el estatuto legal básico de todas las formas de acción administrativa 
+que impliquen una lesión individualizada de los contenidos económicos del derecho del 
+particular por razones de interés general, y como tal se estructura, sin perjuicio del obligado 
+respeto a las peculiares características de cada figura en particular.
+Llevando este principio a sus lógicas consecuencias, se ha intentado, finalmente, llamar 
+la atención sobre la oportunidad que esta Ley ofrece, y que no debiera malograrse, de poner 
+remedio a una de las más graves deficiencias de nuestro régimen jurídico-administrativo, 
+cual es la ausencia de una pauta legal idónea, que permita hacer efectiva la responsabilidad 
+por daños causados por la Administración. Bajo el imperio de criterios jurídicoadministrativos 
+que habían caducado ya cuando fueron adoptados por nuestro ordenamiento, los límites 
+técnicos dentro de los cuales se desenvuelve entre nosotros la responsabilidad por daños de 
+la Administración, resultan hoy tan angostos, por no decir prácticamente prohibitivos, que los 
+resultados de la actividad administrativa, que lleva consigo una inevitable secuela accidental 
+de daños residuales y una constante creación de riesgos, revierten al azar sobre un 
+patrimonio particular en verdaderas injusticias, amparadas por injustificado privilegio de 
+exoneración. Se ha estimado que es ésta una ocasión ideal para abrir, al menos, una brecha 
+en la rígida base legal que, perjudicando el interés general, no puede proteger intereses de 
+la administración insolidarios con aquél, como sin más ha venido a demostrar la legislación 
+de régimen local vigente al incorporar, en esta importante materia, los criterios más 
+progresivos sugeridos por la legislación comparada y la doctrina científica. Se ha entendido 
+así, no sin hacerse cargo de que la Ley de Expropiación Forzosa no puede ser, desde luego, 
+la base normativa en que se integren todos los preceptos jurídicos rectores a este respecto, 
+pero sí, al menos, una norma que puede muy bien recoger una serie de supuestos realmente 
+importantes, en los que, al margen de un estrecho dogmatismo académico, cabe apreciar 
+siempre el mismo fenómeno de lesión de un interés patrimonial privado, que, aun cuando 
+resulte obligada por exigencias del interés o del orden público, no es justo que sea soportada 
+a sus solas expensas por el titular del bien jurídico dañado.
+Únicamente edificando sobre esta amplia base, y dominándola desde una preocupación 
+de eficacia, puede la Administración española contar con un instrumento capaz para que su 
+acción no resulte frenada por la rigidez de concepciones dogmáticas de las relaciones 
+jurídico-privadas, y al propio tiempo para que no quede sin justa compensación la lesión 
+acarreada, siquiera sea por motivos fundados, al particular. Es claro, pues, que desde tal 
+punto de vista ha de considerarse el contenido del artículo primero, pues es meramente una 
+norma delimitadora del campo objetivo de aplicación a que la Ley se extiende, y no una 
+expresión conceptual de la figura jurídica de la expropiación.
+II. Procedimiento
+Junto a la preocupación por alcanzar los horizontes actuales de la expropiación ha sido 
+concebida la Ley bajo el signo de la eficacia. Se ha tenido en cuenta, ante todo, que el 
+imperativo del interés público que gobierna toda la institución no se agota en la transmisión 
+imperativa del derecho o bien expropiado, sino que da por supuesto que esto ha de 
+conseguirse en plazo que no perjudique la oportunidad de la medida. Las dificultades en este 
+orden proceden de que, por otra parte, la Ley de Expropiación ha de concebirse en forma 
+que proporcione al particular interesado un adecuado sistema de garantías, lo que exige 
+medios procesales proporcionados. Una solución simplista, que sacrifique este último 
+aspecto, viene a ignorar el hecho de que aquí no lucha el interés público, que impulsa a 
+consumar la expropiación, y el interés privado, que tiende a demorarla. Planteada de esta 
+forma la oposición de intereses, no se ofrecería duda acerca del criterio llamado a 
+prevalecer. Mas, en realidad, el legislador ha de arbitrar aquí entre las exigencias del ritmo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1908 –
+de la ejecución de la obra o servicio y las de no menor interés público, ni inferior rango, de 
+conseguir la justa indemnización que por principio se reconoce al particular afectado.
+La Ley procura eliminar todos los obstáculos procesales que pudieran alzarse, siquiera 
+sea lateralmente, contra el hecho de la expropiación; modera los utilizables contra la 
+necesidad de ocupación y, finalmente, tiende a asegurarse contra un empleo malicioso de 
+los medios reconocidos, evitando su utilización con ánimo meramente perturbador. Un 
+análisis, siquiera sea somero, de nuestra actual situación legislativa en relación con los 
+supuestos de esta Ley, resulta sumamente esclarecedor en este punto.
+La Ley de 1879 adopta la estructura de cuatro períodos: declaración de utilidad pública, 
+necesidad de ocupación, justiprecio, pago y
+
+## Ficha `sub_div_004` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:caa58aa0632c · fuente: - · ingesta: - -->
+
+cter estrictamente excepcional, lo que no ocurre en la actualidad, ya 
+que, por las razones que han quedado expuestas de desajuste de la legislación a los 
+problemas del día, se ha visto forzada la Administración a la utilización frecuente de dicha 
+Ley. De hecho, en los casos en que del proyecto resultan perfectamente determinados los 
+intereses afectados, se generaliza cuando menos el fin de la Ley de mil novecientos treinta y 
+nueve, y en los demás, el procedimiento, dentro del respeto obligado a elementales 
+garantías, es de tal agilidad que bien puede decirse que responde al mismo espíritu de 
+eficacia que inspiraba la aludida Ley.
+En efecto, a fin de regular procesalmente la intervención de los interesados en este 
+punto, se arbitra un trámite de información pública, procurando la máxima difusión.
+Se ha fijado el plazo de veinte días como máximo para que la Administración resuelva 
+las reclamaciones promovidas en la información.
+La decisión del recurso contra esta resolución, que deberá interponerse dentro del plazo 
+de diez días, a contar desde la notificación o publicación, decisión que zanja definitivamente 
+la cuestión debatida, lleva consigo la declaración explícita de la necesidad de ocupación y 
+levanta la suspensión provocada por las reclamaciones. En el peor de los casos, esta 
+suspensión no podrá ser superior a un mes.
+Salta a la vista la economía procesal conseguida sin más que indicar que la Ley hasta 
+ahora vigente fija los siguientes plazos: tres días para el trámite de comunicación por el 
+Gobernador a los Alcaldes de la relación nominal de interesados en la expropiación (artículo 
+dieciséis), quince o treinta días para la información (artículo diecisiete), quince días para la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1910 –
+resolución por el Gobernador (artículo dieciocho), ocho días para la interposición del recurso 
+de alzada, y treinta días para su resolución (artículo diecinueve), por lo que el procedimiento 
+puede prolongarse hasta ochenta y seis días.
+C) Justiprecio.
+La fijación de la indemnización constituye, como es obvio, el problema capital de una Ley 
+de expropiación. El criterio tradicional de someter las diferencias de apreciación 
+pericialmente establecida a una decisión motivada y preparada por una tercera estimación 
+pericial ha de reconocerse que no ha sido nunca propugnado como procedimiento ideal, sino 
+más bien como un último recurso, al que empíricamente se acude en defecto de reglas 
+tasadas que permitan una determinación automática del valor del objeto de la expropiación. 
+Los criterios automáticos añaden a su intrínseca objetividad la ventaja de eliminar gran 
+número de reclamaciones, ya que sustraen la base sobre la cual cabe plantearlas, que no es 
+otra que la pluralidad abierta indefinidamente de los medios de estimación.
+No se han escatimado esfuerzos a fin de conseguir sustituir el procedimiento de la 
+controversia pericial por otro que permitiera una determinación más objetiva del justo precio. 
+Mas ya desde un principio pudo advertirse que existen supuestos de expropiación en los que 
+bien sea por carecerse de toda clase de estimación general preconstituida, bien porque los 
+criterios generales vendrían a ofrecer resultados muy arbitrarios en más o menos respecto al 
+principio de justa indemnización de que se parte, es imposible prescindir de una tasación 
+pericial. La determinación del justo precio sobre bases fiscales ha de partir de la premisa de 
+que la riqueza imponible fiscalmente establecida, suponga una valoración no sólo objetiva y 
+bien ponderada del bien de que se trate, sino además, rigurosamente al día desde el punto 
+de vista del poder adquisitivo de la moneda. Y se comprende que esto no es siempre posible 
+por la forzosa complejidad de las operaciones evaluatorias, que no se pueden llevar a cabo 
+en plazos tan moderados que se sustraigan a oscilaciones de no escasa significación 
+económica.
+De otro lado, salvo que se entienda que la estimación fiscal constituye lo que desde 
+luego no es, es decir, una declaración administrativa de valoración, eficaz no sólo en la 
+relación fiscal, sino en toda relación con la Administración en que el valor de un bien pueda 
+jugar algún papel, esa estimación debe servir como uno de los elementos que concurran a la 
+determinación del justo precio, pero no ser el criterio de suyo, y exclusivamente, 
+determinante. Esto implicaría volver la espalda a realidades económicas elementales, en las 
+que precisamente el bien expropiado encuentra la referencia de valor más adecuado. Todo 
+ello hace que sea preciso ponderar las valoraciones fiscales con las de mercado y para 
+casos excepcionales dejar abierta la posibilidad de apreciación de circunstancias 
+específicas, que de no tenerse en cuenta provocaría una tasación por completo irrazonable. 
+Estos son los principios que en este punto inspiran la Ley.
+Desde el momento en que, por las razones aludidas, hubo de renunciarse a la 
+determinación automática del justo precio, para dar paso, en mayor o menor medida, a una 
+apreciación de circunstancias específicas del caso, pasaba al primer plano la cuestión del 
+órgano de tasación. Es evidente que el sistema del «tercer perito» que inspira la legislación 
+hasta ahora vigente, reduce en los más de los caso a un papel puramente pasivo la función 
+del órgano que formaliza la resolución, aparte de llevar consigo un juego de plazos de 
+excesivo peso para la agilidad de la acción administrativa. Como es natural, en el 
+procedimiento actual los peritajes de las partes están inspirados en el propio interés de 
+éstas, al que se sobrepone la mediación arbitral del tercer perito; teóricamente cabría pensar 
+que el tercer peritaje decidiera de derecho la cuestión, cuanto que ya, las más de las veces, 
+lo hace de hecho. Pero esta solución es insatisfactoria, tanto desde el punto de vista de los 
+principios —por cuanto supone la dejación en manos privadas de una cuestión en la que 
+están vivamente comprometidos intereses públicos e intereses privados, e implica, por lo 
+tanto, una ruptura con las bases mismas de la justicia administrativa— como en 
+consideración a los supuestos mismos del fallo. En efecto, en cuanto éste debe resultar de la 
+apreciación de bases tasadas de diferente índole y, excepcionalmente, de circunstancias 
+muy singulares que justifiquen en un caso dado el separarse de aquéllas, no es posible dejar 
+todos estos elementos a juicio de una persona calificada por la sola condición de su pericia 
+en tasaciones de cierta índole. Por otra parte, sólo una permanencia en esa función, una NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1911 –
+reiteración en los criterios, un conocimiento de la economía local puede abrir el paso a lo que 
+constituye, sin duda, el ideal en esta materia: objetivar las tasaciones en forma que sean el 
+resultado de la aplicación de criterios generalizados.
+Así se justifica una de las innovaciones más importantes de la Ley: la constitución de los 
+Jurados Provinciales de Expropiación, que vienen a se
+
+## Ficha `sub_div_005` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:302f70d22bfd · fuente: - · ingesta: - -->
+
+r órganos en los que se componen las 
+dos funciones, pericial y judicial, escindidas en el sistema actual, pero que reúnen, además, 
+las ventajas que proporciona la permanencia y especialización en la función, la colegiación 
+(que permite llevar a su seno los intereses contrapuestos) y la preparación, al mismo tiempo 
+en los aspectos material y jurídico, de la cuestión a decidir. Ciertamente, estas ventajas 
+están supeditadas en todo al acierto que presida en la composición de estos órganos y 
+condicionadas, por otra parte, a la carga burocrática que lleven consigo. Se han estudiado 
+minuciosamente los dos aspectos, para evitar que se malograr la solución, y se cree haberlo 
+conseguido en las normas propuestas. El artículo treinta y dos fija la composición del Jurado, 
+atribuyendo su presidencia a un Magistrado, con lo que garantiza la objetividad de visión y el 
+rigor judicial del procedimiento y asegura la representación de los intereses financieros y 
+fiscales de la Administración y patrimoniales de la propiedad privada, así como de los de 
+índole técnica, incluyendo finalmente a un Notario, en atención a su conocimiento de las 
+transacciones y a la independencia de su función pública.
+En cuanto al coste de estos organismos, la Ley ha apurado todas las posibilidades para 
+reducirlos al mínimo, y prácticamente se ha conseguido.
+Sobre estas bases, el Jurado de expropiaciones puede llegar a corregir las mayores 
+deficiencias del actual sistema de tasación, del mismo modo que lo han hecho en el 
+extranjero organismos similares; pero, sobre todo, encierra las mayores posibilidades de 
+conseguir —por la preparación de índices y la fijación más precisa de las bases de 
+valoración— llegar algún día a una determinación automática del justo precio.
+Con todo, la crítica del procedimiento depende en grado considerable del acierto que 
+presida su configuración procesal. También en este punto, la comparación de esta Ley con la 
+hasta ahora vigente obliga a admitir que se ha conseguido una notable economía. En la Ley 
+de mil ochocientos setenta y nueve se señalan como plazos: el de ocho días para la 
+designación de peritos (artículo veinte); el de quince, para aceptar o rehusar la oferta de la 
+Administración (artículo veintiséis); quince, para la presentación de la hoja de tasación 
+pericial del propietario (artículo veintisiete); ocho, para la eventual conciliación (artículo 
+veintiocho); ocho, para la designación del tercer perito por el Juez (artículo treinta y uno); 
+treinta, para que éste lleve a cabo la tasación (artículo treinta y tres); treinta, para la 
+resolución por el Gobernador (artículo treinta y cuatro); treinta, para la interposición del 
+recurso, y otros tantos para la resolución que corresponda (artículo treinta y cinco). En total, 
+ciento setenta y cuatro días, sin contar el plazo de un mes para la notificación de la orden 
+resolutoria, y el de dos meses para la interposición del recurso contencioso. El procedimiento 
+que la Ley adopta comprende, en cambio, los siguientes plazos: veinte días, para que la 
+Administración acepte o rehuse y, en su caso, para que, a su vez, formule su hoja de aprecio 
+(artículo treinta), después del plazo de veinte días que para la presentación de la hoja de 
+aprecio tiene el propietario (artículo veintinueve); diez días, para que el propietario acepte o 
+rehuse la formulada por la Administración, en su caso (artículo treinta), y finalmente, en caso 
+de controversia, ocho días para la resolución ejecutoria por el Órgano al efecto establecido 
+(artículo treinta y cuatro). En total, cincuenta y ocho días como duración máxima de los 
+trámites.
+A esta significativa aligeración del procedimiento hay que añadir que, según se ha dicho, 
+cabe esperar en numerosos casos el que se consiga la conformidad de las partes desde el 
+momento en que los aspectos controvertidos vienen, de antemano, atemperados por la 
+necesaria motivación sobre las bases legales de las hojas de aprecio (artículo treinta y siete)
+Con respecto a los bienes inmuebles, se ha distinguido a estos efectos entre fincas 
+urbanas y rústicas. En las primeras se consigue una determinación automática del justiprecio 
+del solar al adoptarse como estimación la que tuvieren asignada a efectos del arbitrio 
+municipal sobre incremento del valor, corregida en un diez por ciento a favor del propietario. 
+En cuanto a los edificios, se ponderan como factores el valor en venta debidamente 
+justificado con arreglo a la situación, destino y estado de la edificación, y la capitalización al 
+interés legal del líquido imponible señalado a efectos de la contribución territorial urbana. En NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1912 –
+cuanto a las fincas rústicas, respecto a las cuales, como es notorio, las valoraciones fiscales 
+no están en general al día, a fin de no prescindir de todo factor automático, se toman en 
+consideración los líquidos imponibles, según catastro o amillaramiento, incrementados en un 
+cinco por ciento en el primer caso, y en un diez por ciento, en el segundo. Estos incrementos 
+deben considerarse teniendo en cuenta que, a efectos de depósito, la Ley de mil novecientos 
+treinta y nueve señalaba los de cinco y veinte por ciento. Del mismo modo que en el caso de 
+las fincas urbanas, la indemnización es el promedio entre este valor fiscal y el valor en venta 
+debidamente acreditado.
+Con respecto a bienes muebles, no era posible utilizar criterios idénticos por la 
+prácticamente ilimitada heterogeneidad del objeto a expropiar. Sin embargo, en el tipo de 
+riqueza mobiliaria que con más frecuencia puede quedar afectado por la expropiación, es 
+decir, la expropiación de empresas cuyo capital aparece incorporado al título de 
+participación, también se ha conseguido una determinación automática al deducir la 
+indemnización de un promedio de elementos rigurosamente precisos, como son la 
+cotización, la capitalización de los beneficios distribuidos en los tres ejercicios 
+inmediatamente anteriores a la expropiación y el valor teórico, según balance, obtenido por 
+la diferencia existente entre el activo real y el pasivo exigible.
+D) Pago y toma de posesión.
+Por lo que al último período del procedimiento se refiere, son de mucho menos alcance 
+las innovaciones de la Ley. Los artículos treinta y siete, treinta y nueve, cuarenta y cuarenta 
+y uno de la hasta ahora vigente han sido respetados, al menos en su contenido esencial, 
+limitándose las rectificaciones a detalles de redacción exigidos por la concordancia con los 
+demás preceptos de la Ley. Singular dificultad ha suscitado, sin embargo, el derecho de 
+reversión que aquélla reconoce en el artículo cuarenta y tres. Se ha visto recogido en este 
+precepto un principio de validez inconcusa, según el cual, frustrándose por una y otra razón 
+la obra o servicio que dio causa a la expropiación, deben remitir en todo lo posible al menos 
+los efectos económicos de ésta. La dificultad radica evidentemente en la determinación 
+concreta del momento a partir del cual puede estimarse que de hecho concurre el supuesto 
+de la reversión. El criterio de la legis
+
+## Ficha `sub_div_006` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:247535f71b0e · fuente: - · ingesta: - -->
+
+lación hasta ahora vigente supedita el ejercicio del 
+derecho a la notificación por la Administración de la no ejecución de la obra, lo que tiene el 
+inconveniente de dejar indefenso al expropiado, al que no se notifica tal determinación. Pero 
+es sumamente difícil dar con una regla adecuada sin poner en peligro todo el instituto de la 
+expropiación. La ley se ha limitado a intentar superar el rígido formalismo que la norma 
+vigente supone, facilitando el ejercicio del derecho cuando la Administración lleve a cabo 
+actos que por su índole impliquen de necesidad el abandono del proyecto primitivo o la 
+imposibilidad de llevarlo a cabo, lo que, por otra parte, habrá de acreditarse en vía 
+administrativa, sin que en tanto no se declare el derecho se produzca alteración alguna en la 
+situación jurídica creada.
+III. Procedimientos especiales
+La amplia concepción que por razones al principio expuestas conviene adoptar en la 
+fijación del ámbito normativo de la Ley, lleva empero consigo no desconocer las 
+peculiaridades que la expropiación puede exigir en ciertos supuestos, sea por la índole del 
+objeto, por la del fin, e incluso en atención a la Administración que lleva a cabo la 
+expropiación.
+El criterio de la legislación hasta ahora vigente es, por supuesto otro. Al concebirse la ley 
+general de expropiación prácticamente, como limitada a las obras públicas del Estado, la 
+Provincia y el Municipio, el legislador se ha visto obligado a regular los supuestos especiales 
+de la expropiación por normas especiales, si bien con frecuencia, allí donde la excepción ha 
+parecido innecesaria, ha adoptado el procedimiento de remitirse a la legislación general. 
+Esta Ley, al ser concebida desde un principio con la pretensión de abarcar en lo posible todo 
+el campo a que pueda alcanzar la expropiación, consta de preceptos que han sido 
+redactados teniendo en cuenta los supuestos peculiares, e incluso, a veces, generalizando 
+las fórmulas que han ido surgiendo en estos procedimientos por estimarlas más valiosas, 
+desde el punto de vista técnico, que las hasta ahora admitidas con carácter general.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1913 –
+En cuanto no ha sido posible la reducción a preceptos únicos, ha parecido en todo caso 
+preferible arbitrar, dentro de la ley, procedimientos especiales en los que en general se ha 
+dejado intacta la legislación vigente, salvo en materias que ningún inconveniente hay en 
+generalizar. Y como se comprende la dificultad de recoger las singularidades de toda la 
+variada gama de expropiaciones que sea útil conservar, cual ocurre con las que llevan a 
+cabo el Patrimonio Forestal del Estado y otras administraciones institucionales, en la 
+cláusula derogatoria se prevé el procedimiento a través del cual ha de hacerse expresa 
+indicación de las disposiciones anteriores sobre la materia que han de continuar en vigor.
+El Capítulo primero del Título III responde a una necesidad que se viene haciendo 
+patente, de día en día, por el volumen de las obras que la Administración acomete: la 
+expropiación de grandes zonas. Multiplicar en estos casos los procedimientos, tomando por 
+base la unidad del bien expropiado, no sólo constituye una carga procesal considerable, sino 
+que además expone a diferencias de justiprecio tanto más sensibles cuanto que la unidad de 
+zona determina por sí sola, al menos hasta cierto punto, una unidad de valor. Por ello, la 
+valoración en abstracto sobre polígonos de terreno o grupos de bienes proporciona la base 
+objetiva de valoración que elimina aquellas diferencias o al menos las somete a los límites 
+de precios máximos y mínimos, sin que debilite las garantías del expropiado, ya que cabe 
+reclamar contra dichos límites en el trámite de información pública, así como después 
+recurrir contra la valoración del bien expropiado dentro de ellos.
+Llevando a sus obligadas consecuencias la categoría de expropiación por interés social, 
+la Ley consagra el Capítulo II de este Título III a un tipo específico dentro de aquélla, esto es, 
+a aquel en que la expropiación viene motivada jurídicamente por el incumplimiento, por parte 
+del propietario, de aquella finalidad que con generalidad ha asignado la ley a determinados 
+bienes. La peculiaridad en tales casos resulta de que la expropiación no es aquí movida por 
+el impulso administrativo, sino que es una consecuencia jurídica latente desde el momento 
+en que el particular no cumple con el fin social, no obstante conminarle con la expropiación 
+la ley que regula su propiedad. El interés de la Administración se centra en conseguir que, 
+efectivamente, el fin se cumpla sin extraer la propiedad del marco jurídico de la economía 
+privada, de modo que, en principio, la Administración vería frustrados sus propósitos si para 
+conseguir aquella aplicación hubiera de expropiar a su favor.
+La ley ha intentado, y cree haberlo conseguido, conciliar las exigencias idénticamente 
+imperativas del respeto a la propiedad privada, evitando la posibilidad de expropiaciones en 
+fraude legal, y del no menor respeto a la función social de esa propiedad, al procurar ordenar 
+un procedimiento que permita hacer posible la expropiación en favor de un particular con 
+garantía en el cumplimiento de la finalidad impuesta por la Ley.
+Los límites estrictos que configuran esta expropiación vienen decididos por la exigencia 
+de que la función social de la propiedad de que se trate, haya sido en concreto determinada 
+por una ley o a lo sumo, que haya sido una ley la que hubiera establecido el interés social 
+concreto de una categoría de bienes, facultando a la Administración para considerar los 
+casos concretos de aplicación de la propia Ley. No se trata, pues, según claramente se 
+precisa en la Ley, de dejar toda propiedad supeditada a la eventualidad de una expropiación 
+por un interés social indefinido o enunciado de modo abstracto, sino simplemente de aquel 
+caso en que la ley fija al propietario una directiva concreta y le conmina con la expropiación, 
+para el supuesto de que lo incumpla. Con ello puede asegurarse que la ley no da en ese 
+punto ni un paso más allá en el orden de las determinaciones político-sociales, sino que se 
+mantiene estrictamente en la línea que ha alcanzado ya la legislación vigente. La 
+contribución de la ley puede decirse que es, a este respecto, de orden puramente técnico, 
+viniendo a generalizar un procedimiento para todos estos casos, a fin de evitar el 
+inconveniente de que el legislador tenga que improvisarlo cada vez que con razones político-
+sociales extienda la aplicación del principio de la función social de la propiedad.
+La estructuración de este procedimiento no ha sido ni mucho menos tarea fácil. Una 
+pauta legal inteligente debe partir, en este punto, de la consideración de que sólo la 
+concurrencia, en alguna medida, del interés social legalmente establecido con el interés del 
+particular fundado en la racional expectativa de un beneficio, puede estimular la adquisición 
+del bien de que se trata en el caso de que el titular, por dejación o por cualquier otro motivo, 
+desoiga el mandato de la ley. No
+
+## Ficha `sub_div_007` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:12f4ad20629d · fuente: - · ingesta: - -->
+
+rmalmente, sólo la Administración impone a su costa la 
+utilización de un patrimonio, incluso con sacrificio económico, para cumplir una función de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1914 –
+interés social. Esto sentado, se ha estimado que el procedimiento de subastas progresivas 
+con tipos de licitación decreciente es el único, aun cuando en sí mismo no sea ideal, para 
+conseguir actualizar la finalidad social siempre que, siquiera sea en grado mínimo, pueda ser 
+compatible con ella un interés o beneficio del adquirente.
+Especial interés ha dedicado la ley a las expropiaciones que implican traslado de 
+poblaciones motivado por obras públicas de cierta envergadura. La materia ha sido hasta la 
+fecha objeto de medidas adoptadas ante cada caso, y la reiteración de éstos por la política 
+de transformación de nuestra economía acometida por el Estado, denuncia la necesidad de 
+normas generales. La Ley no podía eludir, puesto que entran en el ámbito de la 
+expropiación, los problemas técnicos que singularmente en orden al sistema de garantías 
+suscitan estos traslados en masa, y aun cuando haya de contarse aquí con un desarrollo 
+reglamentario muy cuidadoso, las líneas básicas de la regulación es obligado que figuren en 
+la ley.
+En otro orden de cosas, era del mayor interés considerar la posibilidad de llevar, si no a 
+una unidad de normas, sí al menos a un principio legislativo común, aquella legislación que 
+en los últimos años ha venido surgiendo como eficaz instrumento de la acción social del 
+Estado en el orden agrario. Pero hubiera sido poco conveniente intentar modificaciones de 
+gran alcance en el procedimiento expropiatorio que utiliza para el cumplimiento de sus fines 
+el Instituto Nacional de Colonización, máxime cuando recientemente, con ocasión de la Ley 
+de Transformación y Distribución de la Propiedad de las grandes zonas regables, se han 
+llevado a cabo las reformas precisas en la materia para conseguir una tramitación eficaz.
+El capítulo dedicado a la expropiación por entidades locales no altera fundamentalmente 
+la legislación hasta ahora vigente sino en cuanto ésta pudiera remitirse a la legislación 
+general de expropiación, respetándose las especialidades de la reciente ley de régimen 
 local.
-CAPÍTULO II
-Deber de colaboración
+Los otros dos procedimientos especiales previstos, el de la expropiación que tenga por 
+objeto bienes de valor artístico, histórico y arqueológico, y el referente a expropiaciones por 
+la administración militar, no suponen modificaciones de alcance significativo sobre la 
+legislación hasta ahora vigente en la materia. Su inclusión en tal concepto de procedimientos 
+especiales responde exclusivamente al ya razonado criterio de moderar en lo posible la 
+dispersión de las normas legales y reglamentarias que regulan la expropiación.
+IV. Indemnizaciones por ocupación temporal y otros daños
+Asimismo, fuera de ligerísimas alteraciones de redacción para conseguir una 
+concordancia en el contexto legal o para adaptar los preceptos a la denominación y 
+competencia actual de autoridades y organismos, la materia de ocupaciones temporales 
+aparece en la Ley reproduciendo prácticamente las normas de la legislación hasta ahora 
+vigente. No obstante, en atención al mismo principio de actuación del interés social, se ha 
+configurado también como supuesto de ocupación en el caso de que la Administración, no 
+habiendo atendido el propietario a la finalidad social del bien de su propiedad, tal como 
+estuviera legalmente establecida, estimara conveniente, en vez de proceder a la 
+expropiación, ocupar aquélla a fin de realizar los trabajos precisos para hacer efectiva la 
+aplicación o destino consignados por la ley. Tampoco en este punto se hace otra cosa que 
+intentar una construcción general de numerosos preceptos aislados que han establecido 
+esta solución para casos concretos. La indemnización se determina aquí automáticamente, 
+mediante el abono de una renta apreciada en el valor del líquido imponible. La severidad que 
+en este caso rige la compensación obedece a que de una u otra manera se parte de una 
+infracción de la ley por el particular que deja incumplida la directiva social. Asimismo, se ha 
+previsto que la Administración se reintegre adecuadamente de su actividad caso de 
+conseguirse mejoras, como será lo más frecuente. También se ha incluido en este capítulo la 
+intervención estatal de empresas mercantiles, en los supuestos excepcionales que 
+contempla, de acuerdo con la legislación vigente.
+En el Capítulo segundo del Título IV es donde se ha intentado formular bases legales de 
+la teoría, razonada al principio, de la indemnización por daños. A lo dicho en aquel lugar 
+conviene añadir ahora que los criterios adoptados se inspiran en normas aisladas de nuestra 
+legislación, a la que le falta una formulación explícita del principio de responsabilidad, bien 
+que por lo demás no sean numerosas tales normas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1915 –
+Prescindiendo del artículo ciento veinte, en que se regula la indemnización por daños 
+producidos a consecuencia de las medidas que las autoridades civiles consideren 
+imprescindibles por graves razones de orden o seguridad públicos, epidemias, inundaciones, 
+etc., con lo que no se hace sino dar una forma sistemática a preceptos aislados del 
+Reglamento de epizootias y de la Ley de Aguas, intentando una generalización más 
+comprensiva, debe hacerse una advertencia importante: la previsión contenida en el artículo 
+ciento veintiuno de indemnizar las lesiones provocadas por el funcionamiento normal o 
+anormal de los servicios públicos o la adopción de medidas que, como discrecionales, no 
+sean impugnables en vía contenciosa, no se formula con alcance y términos ilimitados, sino 
+que estrictamente se contraen a las lesiones sobre los bienes y derechos objeto de la Ley de 
+Expropiación; en otra forma, no se hace sino extender el principio de la justa indemnización, 
+desde la privación jurídica de la propiedad por razón de utilidad pública a la privación o 
+menoscabo de la misma acaecida de hecho, como inevitable efecto de la acción 
+administrativa. Ir más allá hubiera sido desbordar los límites técnicos que el objeto impone a 
+una ley de expropiación.
+V. Garantías jurisdiccionales
+En la medida en que la Ley ha apreciado la necesidad de configurar la expropiación, 
+considerando todo el campo a que hay se extiende la acción de la Administración, se ha 
+hecho cargo de la necesidad de compensar jurídicamente tan amplio desarrollo con un 
+sistema eficaz de garantías, que fueran la proyección técnica del solemne principio 
+consagrado por el artículo treinta y dos del Fuero de los Españoles.
+La expropiación irregular, cuyo concepto se construye en el artículo ciento veinticinco 
+dentro de los límites de las garantías del artículo citado del Fuero, ha sido tratada, conforme 
+al criterio tradicional de nuestra legislación, como un caso en el que la normal excepción que 
+defiende a la Administración, frente a los interdictos, es a su vez objeto de excepción. Y 
+dentro d
 
-## Ficha `sub_div_019` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:9784481107ee · fuente: - · ingesta: - -->
+## Ficha `sub_div_008` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:38547110d55b · fuente: - · ingesta: - -->
 
-Artículo 128.  Definición y actividades propias.
-1. Son fundaciones del sector público estatal aquellas que reúnan alguno de los 
-requisitos siguientes:
-a) Que se constituyan de forma inicial, con una aportación mayoritaria, directa o 
-indirecta, de la Administración General del Estado o cualquiera de los sujetos integrantes del 
-sector público institucional estatal, o bien reciban dicha aportación con posterioridad a su 
-constitución.
-b) Que el patrimonio de la fundación esté integrado en más de un 50 por ciento por 
-bienes o derechos aportados o cedidos por la Administración General del Estado o 
-cualquiera de los sujetos integrantes del sector público institucional estatal con carácter 
-permanente.
-c) La mayoría de derechos de voto en su patronato corresponda a representantes de la 
-Administración General del Estado o del sector público institucional estatal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2122 –
-2. Son actividades propias de las fundaciones del sector público estatal las realizadas, 
-sin ánimo de lucro, para el cumplimiento de fines de interés general, con independencia de 
-que el servicio se preste de forma gratuita o mediante contraprestación.
-Únicamente podrán realizar actividades relacionadas con el ámbito competencial de las 
-entidades del sector público fundadoras, debiendo coadyuvar a la consecución de los fines 
-de las mismas, sin que ello suponga la asunción de sus competencias propias, salvo 
-previsión legal expresa. Las fundaciones no podrán ejercer potestades públicas.
-En la denominación de las fundaciones del sector público estatal deberá figurar 
-necesariamente la indicación «fundación del sector público» o su abreviatura «F.S.P.».
-3. Para la financiación de las actividades y el mantenimiento de la fundación, debe 
-haberse previsto la posibilidad de que en el patrimonio de las fundaciones del sector público 
-pueda existir aportación del sector privado de forma no mayoritaria.
+de reversión, sin embargo, en los casos siguientes:
+a) Cuando simultáneamente a la desafectación del fin que justificó la expropiación se 
+acuerde justificadamente una nueva afectación a otro fin que haya sido declarado de utilidad 
+pública o interés social. En este supuesto la Administración dará publicidad a la sustitución, 
+pudiendo el primitivo dueño o sus causahabientes alegar cuanto estimen oportuno en 
+defensa de su derecho a la reversión, si consideran que no concurren los requisitos exigidos 
+por la ley, así como solicitar la actualización del justiprecio si no se hubiera ejecutado la obra 
+o establecido el servicio inicialmente previstos.
+b) Cuando la afectación al fin que justificó la expropiación o a otro declarado de utilidad 
+pública o interés social se prolongue durante diez años desde la terminación de la obra o el 
+establecimiento del servicio.
+3. Cuando de acuerdo con lo establecido en los apartados anteriores de este artículo 
+proceda la reversión, el plazo para que el dueño primitivo o sus causahabientes puedan 
+solicitarla será el de tres meses, a contar desde la fecha en que la Administración hubiera NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1926 –
+notificado el exceso de expropiación, la desafectación del bien o derecho expropiados o su 
+propósito de no ejecutar la obra o de no implantar el servicio.
+En defecto de esta notificación, el derecho de reversión podrá ejercitarse por el 
+expropiado y sus causahabientes en los casos y con las condiciones siguientes:
+a) Cuando se hubiera producido un exceso de expropiación o la desafectación del bien o 
+derecho expropiados y no hubieran transcurrido veinte años desde la toma de posesión de 
+aquéllos.
+b) Cuando hubieran transcurrido cinco años desde la toma de posesión del bien o 
+derecho expropiados sin iniciarse la ejecución de la obra o la implantación del servicio.
+c) Cuando la ejecución de la obra o las actuaciones para el establecimiento del servicio 
+estuvieran suspendidas más de dos años por causas imputables a la Administración o al 
+beneficiario de la expropiación sin que se produjera por parte de éstos ningún acto expreso 
+para su reanudación.
+4. La competencia para resolver sobre la reversión corresponderá a la Administración en 
+cuya titularidad se halle el bien o derecho en el momento en que se solicite aquélla o a la 
+que se encuentre vinculado el beneficiario de la expropiación, en su caso, titular de los 
+mismos.
+5. En las inscripciones en el Registro de la Propiedad del dominio y demás derechos 
+reales sobre bienes inmuebles adquiridos por expropiación forzosa se hará constar el 
+derecho preferente de los reversionistas frente a terceros posibles adquirentes para 
+recuperar el bien o derecho expropiados de acuerdo con lo dispuesto en este artículo y en el 
+siguiente, sin cuya constancia registral el derecho de reversión no será oponible a los 
+terceros adquirentes que hayan inscrito los títulos de sus respectivos derechos conforme a lo 
+previsto en la Ley Hipotecaria.
+Artículo cincuenta y cinco.  
+1. Es presupuesto del ejercicio del derecho de reversión la restitución de la 
+indemnización expropiatoria percibida por el expropiado, actualizada conforme a la evolución 
+del índice de precios al consumo en el período comprendido entre la fecha de iniciación del 
+expediente de justiprecio y la de ejercicio del derecho de reversión. La determinación de este 
+importe se efectuará por la Administración en el mismo acuerdo que reconozca el derecho 
+de reversión.
+2. Por excepción, si el bien o derecho expropiado hubiera experimentado cambios en su 
+calificación jurídica que condicionaran su valor o hubieran incorporado mejoras 
+aprovechables por el titular de aquel derecho o sufrido menoscabo de valor, se procederá a 
+una nueva valoración del mismo, referida a la fecha de ejercicio del derecho, fijada con 
+arreglo a las normas contenidas en el capítulo III del Título II de esta Ley.
+3. La toma de posesión del bien o derecho revertido no podrá tener lugar sin el previo 
+pago o consignación del importe resultante conforme a los apartados anteriores. Dicho pago 
+o consignación deberá tener lugar en el plazo máximo de tres meses desde su 
+determinación en vía administrativa, bajo pena de caducidad del derecho de reversión y sin 
+perjuicio de la interposición de recurso contencioso-administrativo. En este último caso, las 
+diferencias que pudieran resultar de la sentencia que se dicte deberán, asimismo, 
+satisfacerse o reembolsarse, según proceda, incrementadas con los intereses devengados al 
+tipo de interés legal desde la fecha del primer pago en el plazo de tres meses desde la 
+notificación de la sentencia bajo pena de caducidad del derecho de reversión en el primer 
+supuesto.
+CAPÍTULO V
+Responsabilidad por demora
+Artículo cincuenta y seis.  
+Cuando hayan transcurrido seis meses desde la iniciación legal del expediente 
+expropiatorio sin haberse determinado por resolución definitiva el justo precio de las cosas o 
+derechos, la Administración expropiante culpable de la demora estará obligada a abonar al NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1927 –
+expropiado una indemnización que consistirá en el interés legal del justo precio hasta el 
+momento en que se haya determinado, que se liquidará con efectos retroactivos, una vez 
+que el justiprecio haya sido efectuado.
+Artículo cincuenta y siete.  
+La cantidad que se fije definitivamente como justo precio devengará el interés legal 
+correspondiente a favor del expropiado, hasta que se proceda a su pago y desde el 
+momento en que hayan transcurrido los seis meses a que se refiere el artículo cuarenta y 
+ocho.
+Artículo cincuenta y ocho.  
+Si transcurrieran cuatro años sin que el pago de la cantidad fijada como justo precio se 
+haga efectivo o se consigne, habrá de procederse a evaluar de nuevo las cosas o derechos 
+objeto de expropiación, con arreglo a los preceptos contenidos en el Capítulo III del presente 
+Título.
+Una vez efectuado el pago o realizada la consignación, aunque haya trascurrido el plazo 
+de cuatro años, no procederá el derecho a la retasación.
+TÍTULO III
+Procedimientos especiales
+CAPÍTULO I
+De la expropiación por zonas o grupos de bienes
+Artículo cincuenta y nueve.  
+Cuando la Administración tenga que expropiar grandes zonas territoriales o series de 
+bienes susceptibles de una consideración de conjunto, el Consejo de Ministros podrá 
+acordar, mediante Decreto, la aplicación del procedimiento expropiatorio especial regulado 
+en este capítulo.
+Artículo sesenta.  
+Por el acuerdo del Consejo de Ministros a que se refiere el artículo anterior, se entenderá 
+cumplido el trámite de declaración de la necesidad de la ocupación de los bienes que hayan 
+de ser expropiados según el proyecto y replanteo aprobados, y los reformados posteriores.
+Artículo sesenta y uno.  
+A efectos del justiprecio, la Administración formulará un proyecto de clasificación de las 
+zonas o clases de bienes a expropiar en polígonos o grupos determinados, según la 
+diferente naturaleza económica de los mismos
 
-Artículo 129.  Régimen de adscripción de las fundaciones.
-1. Los estatutos de cada fundación determinarán la Administración Pública a la que 
-estará adscrita de conformidad con lo previsto en este artículo.
-2. De acuerdo con los siguientes criterios, ordenados por prioridad en su aplicación, 
-referidos a la situación en el primer día del ejercicio presupuestario, la fundación del sector 
-público quedará adscrita, en cada ejercicio presupuestario y por todo este periodo, a la 
-Administración Pública que:
-a) Disponga de mayoría de patronos.
-b) Tenga facultades para nombrar o destituir a la mayoría de los miembros de los 
-órganos ejecutivos.
-c) Tenga facultades para nombrar o destituir a la mayoría de los miembros del personal 
-directivo.
-d) Tenga facultades para nombrar o destituir a la mayoría de los miembros del patronato.
-e) Financie en más de un cincuenta por ciento, en su defecto, en mayor medida la 
-actividad desarrollada por la fundación, teniendo en cuenta tanto la aportación del fondo 
-patrimonial como la financiación concedida cada año.
-f) Ostente el mayor porcentaje de participación en el fondo patrimonial.
-g) Si la aplicación de los anteriores no resultara determinante, se adscribirá a la 
-Administración General del Estado, y, en el caso de que ésta no participe, se adscribirá a la 
-administración que decida su patronato.
-3. En el supuesto de que participen en la fundación entidades privadas sin ánimo de 
-lucro, la fundación del sector público estará adscrita a la Administración que resulte de 
-acuerdo con los criterios establecidos en el apartado anterior.
-4. El cambio de adscripción a una Administración Pública, cualquiera que fuere su causa, 
-conllevará la modificación de los estatutos que deberá realizarse en un plazo no superior a 
-tres meses, contados desde el inicio del ejercicio presupuestario siguiente a aquél en se 
-produjo el cambio de adscripción.
-5. Las fundaciones estarán sujetas al régimen presupuestario, económico financiero y de 
-control de la Administración Pública a la que estén adscritas.
+## Ficha `sub_div_009` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:8eb7b841dfb2 · fuente: - · ingesta: - -->
 
-Artículo 130.  Régimen jurídico.
-Las fundaciones del sector público estatal se rigen por lo previsto en esta Ley, por la 
-Ley 50/2002, de 26 de diciembre, de Fundaciones, la legislación autonómica que resulte 
-aplicable en materia de fundaciones, y por el ordenamiento jurídico privado, salvo en las 
-materias en que le sea de aplicación la normativa presupuestaria, contable, de control 
-económico-financiero y de contratación del sector público.
+El expediente será único en los casos en que el objeto de la expropiación 
+pertenezca en comunidad a varias personas, o cuando varios bienes constituyan una unidad 
+económica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1920 –
+Artículo veintisiete.  
+Se entenderá que existe unidad económica, a los efectos del artículo anterior:
+1. Si se trata de fincas rústicas o urbanas, cuando se hallen inscritas o fueren 
+susceptibles de inscripción bajo un mismo número, de acuerdo con los dispuesto en la Ley 
+Hipotecaria.
+2. En el supuesto de cosas muebles, cuando exista una universidad de hecho o de 
+derecho.
+Artículo veintiocho.  
+Si el objeto de la expropiación forzosa estuviere constituido por valores mobiliarios, se 
+formarán tantas piezas separadas como clases de títulos hubiesen de expropiarse, 
+atendiendo a las características que puedan influir en su valoración.
+Artículo veintinueve.  
+1. En cada uno de los expediente así formados la Administración requerirá a los 
+propietarios para que en el plazo de veinte días, a contar desde el siguiente al de la 
+notificación, presenten hoja de aprecio, en la que se concrete el valor en que estimen el 
+objeto que se expropia, pudiendo aducir cuantas alegaciones estimen pertinentes.
+2. La valoración habrá de ser forzosamente motivada y podrá estar avalada por la firma 
+de un perito, cuyos honorarios habrán de acomodarse a las tarifas que apruebe la 
+Administración, siendo siempre estos gastos de cuenta de los propietarios.
+Artículo treinta.  
+1. La Administración expropiante habrá de aceptar o rechazar la valoración de los 
+propietarios en igual plazo de veinte días. En el primer caso se entenderá determinado 
+definitivamente el justo precio, y la Administración procederá al pago del mismo, como 
+requisito previo a la ocupación o disposición.
+2. En el segundo supuesto, la Administración extenderá hoja de aprecio fundada del 
+valor del objeto de la expropiación, que se notificará al propietario, el cual, dentro de los diez 
+días siguientes, podrá aceptarla lisa y llanamente o bien rechazarla, y en este segundo caso 
+tendrá derecho a hacer las alegaciones que estime pertinentes, empleando los métodos 
+valorativos que juzgue más adecuados para justificar su propia valoración a los efectos del 
+artículo cuarenta y tres, y asimismo a aportar las pruebas que considere oportunas en 
+justificación de dichas alegaciones.
+Artículo treinta y uno.  
+Si el propietario rechazara el precio fundado ofrecido por la Administración, se pasará el 
+expediente de justiprecio al Jurado provincial de expropiación.
+Artículo treinta y dos.  
+1. El Jurado provincial de expropiación, que se constituirá en cada capital de provincia, 
+estará formado por un Presidente, que lo será el Magistrado que designe el Presidente de la 
+audiencia correspondiente, y los siguientes cuatro vocales:
+a) Un Abogado del Estado de la respectiva Delegación Hacienda.
+b) Dos funcionarios técnicos designados por la Delegación de Hacienda de la provincia, 
+que serán nombrados según la naturaleza de los bienes a expropiar.
+c) Por un representante de la Cámara Agraria Provincial, cuando la expropiación se 
+refiera a propiedad rústica y en los demás casos, por un representante de la Cámara de la 
+Propiedad Urbana; Cámara de Comercio, Industria y Navegación, Colegio profesional u 
+Organización empresarial, según la índole de los bienes o derechos objeto de la 
+expropiación.
+d) Un Notario de libre designación por el Decano del Colegio Notarial correspondiente.
+e) El Interventor territorial de la provincia o persona que legalmente le sustituya.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1921 –
+2. Se constituirán Jurados de expropiación en las ciudades de Ceuta y Melilla, de 
+composición análoga a la expresada en los párrafos anteriores, y presididos por el Juez de 
+Primera Instancia de cada una de dichas plazas.
+Artículo treinta y tres.  
+1. Para que los Jurados de expropiación puedan válidamente constituirse y adoptar 
+acuerdos será precisa, en primera convocatoria, la asistencia de todos sus miembros, y en 
+segunda, la del Presidente y dos Vocales, uno de los cuales será el mencionado en el 
+apartado a) o en el b) del artículo anterior, y el otro el del apartado c) o el d) de dicho 
+artículo.
+2. Los Jurados decidirán por mayoría de votos sobre los asuntos objeto de su 
+competencia.
+3. En el Reglamento que se dicte en ejecución de esta ley se regulará todo lo relativo al 
+régimen de incompatibilidades, excusas, asistencias, dietas, que habrán de ser a cargo del 
+expropiante, sanciones y sustituciones de los miembros de los Jurados de expropiación.
+4. Las funciones administrativas y subalternas de los Jurados que se crean por esta Ley 
+estarán a cargo del personal adscrito a los Gobiernos civiles, en los que se organizarán los 
+servicios necesarios, actuando de Secretario de aquél un funcionario del Cuerpo Técnico-
+administrativo designado por el Gobernador.
+Artículo treinta y cuatro.  
+El Jurado de Expropiación, a la vista de las hojas de aprecio formuladas por los 
+propietarios y por la Administración, decidirá ejecutoriamente sobre el justo precio que 
+corresponda a los bienes o derechos objeto de la expropiación.
+Artículo treinta y cinco.  
+1. La resolución del Jurado de expropiación habrá de ser necesariamente motivada, 
+razonándose los criterios de valoración seguidos por el mismo en relación con lo dispuesto 
+en esta Ley.
+2. Esta resolución, que se notificará a la Administración y al propietario, ultimará la vía 
+gubernativa y contra la misma procederá tan sólo el recurso contencioso-administrativo.
+3. La fecha del acuerdo constituirá el término inicial para la caducidad de la valoración 
+establecida en el artículo 58 de esta Ley.
+Artículo treinta y seis.  
+1. Las tasaciones se efectuarán con arreglo al valor que tengan los bienes o derechos 
+expropiables al tiempo de iniciarse el expediente de justiprecio, sin tenerse en cuenta las 
+plusvalías que sean consecuencia directa del plano o proyecto de obras que dan lugar a la 
+expropiación y las previsibles para el futuro.
+2. Las mejoras realizadas con posterioridad a la incoación del expediente de 
+expropiación no serán objeto de indemnización, a no ser que se demuestre que eran 
+indispensables para la conservación de los bienes. Las anteriores son indemnizables, salvo 
+cuando se hubieran realizado de mala fe.
+Artículo treinta y siete.  
+Las tasaciones del propietario, la Administración expropiante y el Jurado Provincial de 
+Expropiación habrán de ajustarse en todo caso, salvo lo previsto en el artículo cuarenta y 
+tres de esta Ley, a las normas de valoración que se establecen en los artículos siguientes.
+Artículo treinta y ocho.  
+(Derogado)
+Artículo treinta y nueve.  
+(Derogado)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1922 –
+Artículo cuarenta.  
+Las obligaciones, acciones, cuotas y demás modalidades de participación en el capital o 
+en los beneficios de empresas mercantiles se estimarán en la med
 
-Artículo 131.  Régimen de contratación.
-La contratación de las fundaciones del sector público estatal se ajustará a lo dispuesto 
-en la legislación sobre contratación del sector público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2123 –
+## Ficha `sub_div_010` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:b7708848433e · fuente: - · ingesta: - -->
 
-Artículo 132.  Régimen presupuestario, de contabilidad, de control económico-financiero y 
-de personal.
-1. Las fundaciones del sector público estatal elaborarán anualmente un presupuesto de 
-explotación y capital, que se integrarán con el Presupuesto General del Estado y formularán 
-y presentarán sus cuentas de acuerdo con los principios y normas de contabilidad recogidos 
-en la adaptación del Plan General de Contabilidad a las entidades sin fines lucrativos y 
-disposiciones que lo desarrollan, así como la normativa vigente sobre fundaciones.
-2. Las fundaciones del sector público estatal aplicarán el régimen presupuestario, 
-económico financiero, de contabilidad, y de control establecido por la Ley 47/2003, de 26 de 
-noviembre, y sin perjuicio de las competencias atribuidas al Tribunal de Cuentas, estarán 
-sometidas al control de la Intervención General de la Administración del Estado.
-3. El personal de las fundaciones del sector público estatal, incluido el que tenga 
-condición de directivo, se regirá por el Derecho laboral, así como por las normas que le sean 
-de aplicación en función de su adscripción al sector público estatal, incluyendo entre las 
-mismas la normativa presupuestaria así como lo que se establezca en las Leyes de 
-Presupuestos Generales del Estado.
-
-## Ficha `sub_div_020` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:607a0ee339ec · fuente: - · ingesta: - -->
-
-Artículo 157.  Reutilización de sistemas y aplicaciones de propiedad de la Administración.
-1. Las Administraciones pondrán a disposición de cualquiera de ellas que lo solicite las 
-aplicaciones, desarrolladas por sus servicios o que hayan sido objeto de contratación y de 
-cuyos derechos de propiedad intelectual sean titulares, salvo que la información a la que 
-estén asociadas sea objeto de especial protección por una norma. Las Administraciones 
-cedentes y cesionarias podrán acordar la repercusión del coste de adquisición o fabricación 
-de las aplicaciones cedidas.
-2. Las aplicaciones a las que se refiere el apartado anterior podrán ser declaradas como 
-de fuentes abiertas, cuando de ello se derive una mayor transparencia en el funcionamiento 
-de la Administración Pública o se fomente con ello la incorporación de los ciudadanos a la 
-Sociedad de la información.
-3. Las Administraciones Públicas, con carácter previo a la adquisición, desarrollo o al 
-mantenimiento a lo largo de todo el ciclo de vida de una aplicación, tanto si se realiza con 
-medios propios o por la contratación de los servicios correspondientes, deberán consultar en 
-el directorio general de aplicaciones, dependiente de la Administración General del Estado, 
-si existen soluciones disponibles para su reutilización, que puedan satisfacer total o 
-parcialmente las necesidades, mejoras o actualizaciones que se pretenden cubrir, y siempre 
-que los requisitos tecnológicos de interoperabilidad y seguridad así lo permitan.
-En este directorio constarán tanto las aplicaciones disponibles de la Administración 
-General del Estado como las disponibles en los directorios integrados de aplicaciones del 
-resto de Administraciones.
-En el caso de existir una solución disponible para su reutilización total o parcial, las 
-Administraciones Públicas estarán obligadas a su uso, salvo que la decisión de no reutilizarla 
-se justifique en términos de eficiencia conforme al artículo 7 de la Ley Orgánica 2/2012, 
-de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-
-## Ficha `sub_div_021` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:28c6ecc77c63 · fuente: - · ingesta: - -->
-
-Artículo 153.  Comisiones Bilaterales de Cooperación.
-1. Las Comisiones Bilaterales de Cooperación son órganos de cooperación de 
-composición bilateral que reúnen, por un número igual de representantes, a miembros del 
-Gobierno, en representación de la Administración General del Estado, y miembros del 
-Consejo de Gobierno de la Comunidad Autónoma o representantes de la Ciudad de Ceuta o 
-de la Ciudad de Melilla.
-2. Las Comisiones Bilaterales de Cooperación ejercen funciones de consulta y adopción 
-de acuerdos que tengan por objeto la mejora de la coordinación entre las respectivas 
-Administraciones en asuntos que afecten de forma singular a la Comunidad Autónoma, a la 
-Ciudad de Ceuta o a la Ciudad de Melilla.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2130 –
-3. Para el desarrollo de su actividad, las Comisiones Bilaterales de Cooperación podrán 
-crear Grupos de trabajo y podrán convocarse y adoptar acuerdos por videoconferencia o por 
-medios electrónicos.
-4. Las decisiones adoptadas por las Comisiones Bilaterales de Cooperación revestirán la 
-forma de Acuerdos y serán de obligado cumplimiento, cuando así se prevea expresamente, 
-para las dos Administraciones que lo suscriban y en ese caso serán exigibles conforme a lo 
-establecido en la Ley 29/1998, de 13 de julio. El acuerdo será certificado en acta.
-5. Lo previsto en este artículo será de aplicación sin perjuicio de las peculiaridades que, 
-de acuerdo con las finalidades básicas previstas, se establezcan en los Estatutos de 
-Autonomía en materia de organización y funciones de las comisiones bilaterales.
-
-Artículo 154.  Comisiones Territoriales de Coordinación.
-1. Cuando la proximidad territorial o la concurrencia de funciones administrativas así lo 
-requiera, podrán crearse Comisiones Territoriales de Coordinación, de composición 
-multilateral, entre Administraciones cuyos territorios sean coincidentes o limítrofes, para 
-mejorar la coordinación de la prestación de servicios, prevenir duplicidades y mejorar la 
-eficiencia y calidad de los servicios. En función de las Administraciones afectadas por razón 
-de la materia, estas Comisiones podrán estar formadas por:
-a) Representantes de la Administración General del Estado y representantes de las 
-Entidades Locales.
-b) Representantes de las Comunidades Autónomas y representantes de las Entidades 
-locales.
-c) Representantes de la Administración General del Estado, representantes de las 
-Comunidades Autónomas y representantes de las Entidades Locales.
-2. Las decisiones adoptadas por las Comisiones Territoriales de Cooperación revestirán 
-la forma de Acuerdos, que serán certificados en acta y serán de obligado cumplimiento para 
-las Administraciones que lo suscriban y exigibles conforme a lo establecido en la 
-Ley 29/1998, de 13 de julio.
-3. El régimen de las convocatorias y la secretaría será el mismo que el establecido para 
-las Conferencias Sectoriales en los artículos 149 y 150, salvo la regla prevista sobre quién 
-debe ejercer las funciones de secretario, que se designará según su reglamento interno de 
-funcionamiento.
+ia aritmética que resulte 
+de aplicar los siguientes criterios valorativos:
+1) La cotización media en el año anterior a la fecha de apertura del expediente.
+2) La capitalización al tipo de interés legal del beneficio promedio de la Empresa en los 
+tres ejercicios sociales anteriores.
+3) El valor teórico de los títulos objeto de expropiación. Se entenderá por valor teórico la 
+diferencia entre activo real y pasivo exigible en el último balance aprobado.
+Artículo cuarenta y uno.  
+1. La determinación del justo precio de las concesiones administrativas cuya legislación 
+especial no contenga normas de valoración en casos de expropiación o de rescate, se 
+ajustará a las reglas siguientes:
+Primera. Cuando se trate de concesiones perpetuas de bienes de dominio público que 
+tengan establecido un canon concesional, se evaluará la concesión a tenor del artículo 
+treinta y nueve, descontándose de la cantidad que resulte el importe capitalizado al interés 
+legal del canon concesional.
+Segunda. Cuando se trate de concesiones de servicios público o de concesiones 
+mineras otorgadas en fecha anterior a tres años, el precio se establecerá por el importe 
+capitalizado al interés legal de los rendimientos líquidos de la concesión en los tres últimos 
+años, teniendo en cuenta, en su caso, el plazo de reversión. Sin embargo, en ningún caso el 
+precio podrá ser inferior al valor material de las instalaciones de que disponga la concesión y 
+que estén afectas a la misma, teniendo en cuenta, en el caso de concesiones temporales, el 
+valor de amortización de estas instalaciones, considerando el plazo que resta para la 
+reversión.
+Tercera. En las concesiones a que se refiere el número anterior, que llevasen menos de 
+tres años establecidas o que no estuviesen en funcionamiento por estar todavía dentro del 
+plazo de instalación, la determinación del precio se ajustará a las normas del artículo 
+cuarenta y tres.
+2. Las normas del párrafo anterior serán de aplicación para la expropiación de 
+concesiones de minas de minerales especiales de interés militar y de minerales radiactivos, 
+salvo en lo relativo, en cuanto a estos últimos, a las indemnizaciones y premios por 
+descubrimiento establecidos en la legislación especial.
+Artículo cuarenta y dos.  
+La determinación del justo precio de los derechos reales sobre bienes inmuebles se 
+practicará con arreglo a las normas de valoración señaladas por la vigente legislación del 
+impuesto sobre derechos reales.
+Artículo cuarenta y tres.  
+1. No obstante lo dispuesto en los artículos anteriores, tanto el propietario como la 
+Administración podrán llevar a cabo la tasación aplicando los criterios estimativos que 
+juzguen más adecuados, si la evaluación practicada por las normas que en aquellos 
+artículos se fijan no resultare, a su juicio, conforme con el valor real de los bienes y derechos 
+objeto de la expropiación, por ser éste superior o inferior a aquélla. El Jurado provincial de 
+expropiación también podrá hacer aplicación de este artículo cuando considere que el precio 
+obtenido con sujeción a las reglas de los anteriores resulte notoriamente inferior o superior al 
+valor real de los bienes, haciendo uso de los criterios estimativos que juzgue más 
+adecuados.
+2. El régimen estimativo a que se refiere el párrafo anterior:
+a) No será en ningún caso de aplicación a las expropiaciones de bienes inmuebles, para 
+la fijación de cuyo justiprecio se estará exclusivamente al sistema de valoración previsto en 
+la ley que regule la valoración del suelo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1923 –
+b) Solo será de aplicación a las expropiaciones de bienes muebles cuando éstos no 
+tengan criterio particular de valoración señalado por leyes especiales.
+3. En los supuestos previstos en el párrafo primero de este artículo comenzarán, desde 
+luego, por evaluar los bienes o derechos expropiados con arreglo a las normas de valoración 
+que se señalan en esta Ley, pero al mismo tiempo podrá proponer el propietario o la 
+Administración, y decidir en definitiva el Jurado, las rectificaciones que, a su juicio, deban ser 
+introducidas, en alza o en baja, en el justiprecio, fundamentado, con el mayor rigor y detalle, 
+las modificaciones propuestas.
+Artículo cuarenta y cuatro.  
+En los casos de expropiación de fincas arrendadas, la Administración o entidad 
+expropiante hará efectiva al arrendatario, previa fijación por el Jurado de Expropiación, la 
+indemnización que corresponda, aplicándose para determinar su cuantía las normas de la 
+legislación de Arrendamientos.
+Artículo cuarenta y cinco.  
+Cuando en el momento de la ocupación existan cosechas pendientes o se hubieran 
+efectuado labores de barbechera, se indemnizará de las mismas a quien corresponda.
+Artículo cuarenta y seis.  
+En el supuesto del artículo veintitrés, cuando la Administración rechace la expropiación 
+total, se incluirá en el justiprecio la indemnización por los perjuicios que se produzcan a 
+consecuencia de la expropiación parcial de la finca.
+Artículo cuarenta siete.  
+En todos los casos de expropiación se abonará al expropiado, además del justo precio 
+fijado en la forma establecida en los artículos anteriores, un cinco por ciento como premio de 
+afección.
 CAPÍTULO IV
-Relaciones electrónicas entre las Administraciones
-
-Artículo 155.  Transmisiones de datos entre Administraciones Públicas.
-1. De conformidad con lo dispuesto en el Reglamento (UE) 2016/679 del Parlamento 
-Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas 
-físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos 
-datos y por el que se deroga la Directiva 95/46/CE y en la Ley Orgánica 3/2018, de 5 de 
-diciembre, de Protección de Datos Personales y garantía de los derechos digitales y su 
-normativa de desarrollo, cada Administración deberá facilitar el acceso de las restantes 
-Administraciones Públicas a los datos relativos a los interesados que obren en su poder, 
-especificando las condiciones, protocolos y criterios funcionales o técnicos necesarios para 
-acceder a dichos datos con las máximas garantías de seguridad, integridad y disponibilidad.
-2. En ningún caso podrá procederse a un tratamiento ulterior de los datos para fines 
-incompatibles con el fin para el cual se recogieron inicialmente los datos personales. De 
-acuerdo con lo previsto en el artículo 5.1.b) del Reglamento (UE) 2016/679, no se 
-considerará incompatible con los fines iniciales el tratamiento ulterior de los datos personales 
-con fines de archivo en interés público, fines de investigación científica e histórica o fines 
-estadísticos.
-3. Fuera del caso previsto en el apartado anterior y siempre que las leyes especiales 
-aplicables a los respectivos tratamientos no prohíban expresamente el tratamiento ulterior de 
-los datos para una finalidad distinta, cuando la Administración Pública cesionaria de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2131 –
-datos pretenda el tratamiento ulterior de los mismos para una finalidad que estime 
-compatible con el fin inicial, deberá comunicarlo previamente a la Administración Pública 
-cedente a los efectos de que esta pueda comprobar dicha compatibilidad. La Administración 
-Pública cedente podrá, en el plazo de diez días oponerse motivadamente. Cuando la 
-Administración cedente sea la Administración General del Estado podrá en este supuesto, 
-excepcionalmente y de forma motivada, suspender la transmisión de datos por razones de 
-seguridad nacional de forma cautelar por el tiempo estrictamente indispensable para su 
-preservación. En tanto que la Administración Pública cedente no comunique su decisión a la 
-cesionaria esta no podrá emplear los datos para la nueva finalidad pretendida.
-Se exceptúan de lo dispuesto en el párrafo anterior los supuestos en que el tratamiento 
-para otro fin distinto de aquel para el que se recogieron los datos personales esté previsto en 
-una norma con rango de ley de conformidad con lo previsto en el artículo 23.1 del 
-Reglamento (UE) 2016/679.
-
-Artículo 156.  Esquema Nacional de Interoperabilidad y Esquema Nacional de Seguridad.
-1. El Esquema Nacional de Interoperabilidad comprende el conjunto de criterios y 
-recomendaciones en materia de seguridad, conservación y normalización de la información, 
-de los formatos y de las aplicaciones que deberán ser tenidos en cuenta por las 
-Administraciones Públicas para la toma de decisiones tecnológicas que garanticen la 
-interoperabilidad.
-2. El Esquema Nacional de Seguridad tiene por objeto establecer la política de seguridad 
-en la utilización de medios electrónicos en el ámbito de la presente Ley, y está constituido 
-por los principios básicos y requisitos mínimos que garanticen adecuadamente la seguridad 
-de la información tratada.
-
-## Ficha `sub_div_022` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:98e6d34d552a · fuente: - · ingesta: - -->
-
-Artículo 158.  Transferencia de tecnología entre Administraciones.
-
-1. Las Administraciones Públicas mantendrán directorios actualizados de aplicaciones
-
-para su libre reutilización, de conformidad con lo dispuesto en el Esquema Nacional de
-
-Interoperabilidad. Estos directorios deberán ser plenamente interoperables con el directorio NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2132 –
-
-general de la Administración General del Estado, de modo que se garantice su
-
-compatibilidad informática e interconexión.
-
-2. La Administración General del Estado, mantendrá un directorio general de
-
-aplicaciones para su reutilización, prestará apoyo para la libre reutilización de aplicaciones e
-
-impulsará el desarrollo de aplicaciones, formatos y estándares comunes en el marco de los
-
-esquemas nacionales de interoperabilidad y seguridad.
-
-Disposición adicional primera.  Administración de los Territorios Históricos del País Vasco.
-
-En la Comunidad Autónoma del País Vasco, a efectos de lo dispuesto en el artículo
-
-segundo, se entenderá por Administraciones Públicas las Diputaciones Forales y las
-
-Administraciones institucionales de ellas dependientes o vinculadas.
-
-Disposición adicional segunda.  Delegados del Gobierno en las Ciudades de Ceuta y
-
-Melilla.
-
-1. En las Ciudades de Ceuta y Melilla existirá un Delegado del Gobierno que
-
-representará al Gobierno de la Nación en su territorio.
-
-2. Las disposiciones contenidas en la presente Ley que hagan referencia a los
-
-Delegados del Gobierno en las Comunidades Autónomas se deberán entender también
-
-referidas a los Delegados del Gobierno en las Ciudades de Ceuta y Melilla.
-
-3. En las Ciudades de Ceuta y Melilla existirá una Comisión de asistencia al Delegado
-
-del Gobierno, presidida por él mismo e integrada por el Secretario General y los
-
-responsables de los servicios territoriales. A sus sesiones deberán asistir los titulares de los
-
-órganos y servicios territoriales, tanto integrados como no integrados que el Delegado del
-
-Gobierno considere oportuno.
-
-Disposición adicional tercera.  Relaciones con las ciudades de Ceuta y Melilla.
-
-Lo dispuesto en esta Ley sobre las relaciones entre la Administración General del Estado
-
-y las Administraciones de las Comunidades Autónomas será de aplicación a las relaciones
-
-con las Ciudades de Ceuta y Melilla en la medida en que afecte al ejercicio de las
-
-competencias estatutariamente asumidas.
-
-Disposición adicional cuarta.  Adaptación de entidades y organismos públicos existentes
-
-en el ámbito estatal.
-
-Las entidades con régimen jurídico específico a la entrada en vigor de esta ley se
-
-seguirán rigiendo por su legislación específica, manteniendo su naturaleza jurídica, y
-
-únicamente de forma supletoria, y en tanto resulte compatible con su legislación específica
-
-por lo previsto en esta ley.
-
-Los demás organismos y entidades, a los que se refiere el artículo 84.1 de esta ley,
-
-existentes en el momento de la entrada en vigor de la misma, deberán adaptarse a su
-
-contenido antes del 1 de octubre de 2024, rigiéndose hasta que se realice la adaptación por
-
-su normativa específica.
-
-La adaptación se realizará preservando las actuales especialidades de los organismos y
-
-entidades en materia de personal, patrimonio, régimen presupuestario, contabilidad, control
-
-económico-financiero y de operaciones como agente de financiación, incluyendo, respecto a
-
-estas últimas, el sometimiento, en su caso, al ordenamiento jurídico privado. Las
-
-especialidades se preservarán siempre que no hubieran generado deficiencias importantes
-
-en el control de ingresos y gastos causantes de una situación de desequilibrio financiero en
-
-el momento de su adaptación.
-
-Las entidades que no tuvieran la consideración de poder adjudicador, preservarán esta
-
-especialidad en tanto no se oponga a la normativa comunitaria.
-
-Disposición adicional quinta.  Gestión compartida de servicios comunes de los organismos
-
-públicos estatales existentes.
-
-1. Los organismos públicos integrantes del sector público estatal a la entrada en vigor de
-
-esta ley compartirán la organización y gestión de sus servicios comunes salvo que la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2133 –
-
-decisión de no compartirlos se justifique, en una memoria elaborada al efecto y que se
-
-dirigirá al Ministerio de Hacienda y Administraciones Públicas, en términos de eficiencia,
-
-conforme al artículo 7 de la Ley Orgánica 2/2012, de 27 de abril, en razones de seguridad
-
-nacional, o cuando la organización y gestión compartida afecte a servicios que deban
-
-prestarse de forma autónoma en atención a la independencia del organismo público.
-
-2. La organización y gestión compartida de los servicios comunes a los que se refiere el
-
-artículo 95 podrá realizarse de las formas siguientes:
-
-a) Mediante su coordinación por el departamento con competencias en materia de
-
-Hacienda pública o por un organismo autónomo vinculado o dependiente del mismo.
-
-b) Mediante su coordinación por el departamento al que esté vinculado o del que
-
-dependa el organismo público.
-
-c) Mediante su coordinación por el organismo público al que esté vinculado o del que
-
-dependa a su vez el organismo público.
-
-Disposición adicional sexta.  Transformación de los medios propios estatales existentes.
-
-Todas las entidades y organismos públicos que en el momento de la entrada en vigor de
-
-esta Ley tengan la condición de medio propio en el ámbito estatal deberán adaptarse a lo
-
-previsto en esta Ley en el plazo de seis meses a contar desde su entrada en vigor.
-
-Disposición adicional séptima.  Registro Electrónico estatal de Órganos e Instrumentos de
-
-Cooperación.
-
-1. La Administración General del Estado mantendrá actualizado un registro electrónico
-
-de los órganos de cooperación en los que participa ella o alguno de sus organismos públicos
-
-o entidades vinculados o dependientes y de convenios celebrados con el resto de
-
-Administraciones Públicas. Este registro será dependiente de la Secretaría de Estado de
-
-Administraciones Públicas.
-
-2. La creación, modificación o extinción de los órganos de cooperación, así como la
-
-suscripción, extinción, prórroga o modificación de cualquier convenio celebrado por la
-
-Administración General del Estado o alguno de sus organismos públicos o entidades
-
-vinculados o dependientes deberá ser comunicada por el órgano de ésta que lo haya
-
-suscrito, en el plazo de cinco días desde que ocurra el hecho inscribible, al Registro
-
-Electrónico estatal de Órganos e Instrumentos de Cooperación.
-
-3. Los Departamentos Ministeriales que ejerzan la Secretaría de los órganos de
-
-cooperación deberán comunicar al registro antes del 30 de enero de cada año los órganos
-
-de cooperación que hayan extinguido.
-
-4. El Ministro de Hacienda y Administraciones Públicas elevará anualmente al Consejo
-
-de Ministros un informe sobre la actividad de los órganos de cooperación existentes, así
-
-como sobre los convenios vigentes a partir de los datos y análisis proporcionados por el
-
-Registro Electrónico estatal de Órganos e Instrumentos de Cooperación.
-
-## Ficha `sub_div_023` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:1170f488b19c · fuente: - · ingesta: - -->
-
-Los servicios territoriales que, a la entrada en vigor de esta Ley, estuviesen integrados en
-
-las Delegaciones del Gobierno continuarán en esta situación, siendo aplicable a los mismos
-
-lo previsto en la presente Ley.
-
-Disposición adicional decimoséptima.  Régimen jurídico de la Agencia Estatal de
-
-Administración Tributaria.
-
-La Agencia Estatal de Administración Tributaria se regirá por su legislación específica y
-
-únicamente de forma supletoria y en tanto resulte compatible con su legislación específica
-
-por lo previsto en esta Ley.
-
-El acceso, la cesión o la comunicación de información de naturaleza tributaria se regirán
-
-en todo caso por su legislación específica.
-
-Disposición adicional decimoctava.  Régimen jurídico del Centro Nacional de Inteligencia.
-
-La actuación administrativa de los órganos competentes del Centro Nacional de
-
-Inteligencia se regirá por lo previsto en su normativa específica y en lo no previsto en ella, en
-
-cuanto sea compatible con su naturaleza y funciones propias, por lo dispuesto en la presente
-
+Del pago y toma de posesión
+Artículo cuarenta y ocho.  
+1. Una vez determinado el justo precio, se procederá al pago de la cantidad que resultare 
+en el plazo máximo de seis meses.
+2. El pago se verificará mediante talón nominativo al expropiado o por transferencia 
+bancaria, en el caso en que el expropiado haya manifestado su deseo de recibir el precio 
+precisamente por este medio.
+Artículo cuarenta y nueve.  
+El pago del precio estará exento de toda clase de gastos, de impuestos y gravámenes o 
+arbitrios del Estado, Provincia o Municipio, incluso el de pagos del Estado.
+Artículo cincuenta.  
+1. Cuando el propietario rehusare recibir el precio o cuando existiere cualquier litigio o 
+cuestión entre el interesado y la Administración, se consignará el justiprecio por la cantidad 
+que sea objeto de discordia en la Caja General de Depósitos, a disposición de la autoridad o 
+Tribunal competente.
+2. El expropiado tendrá derecho a que se le entregue, aunque exista litigio o recurso 
+pendiente, la indemnización hasta el límite en que exista conformidad entre aquél y la 
+Administración, quedando en todo caso subordinada dicha entrega provisional al resultado 
+del litigio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1924 –
+Artículo cincuenta y uno.  
+Hecho efectivo el justo precio, o consignado en la forma prevista en el artículo anterior, 
+podrá ocuparse la finca por vía administrativa o hacer ejercicio del derecho expropiado, 
+siempre que no se hubiera hecho ya en virtud del procedimiento excepcional regulado en el 
+artículo siguiente.
+A los efectos de lo dispuesto en el artículo 91.2 de la Ley Orgánica 6/1985, de 1 de julio, 
+del Poder Judicial, y 8.5 de la Ley 29/1998, de 13 de julio, de la Jurisdicción Contencioso-
+Administrativa, únicamente tendrán la consideración de lugares cuyo
+
+## Ficha `sub_div_011` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:7fd1524e5b8c · fuente: - · ingesta: - -->
+
+el supuesto de expropiación no regular se ha incluido como caso concreto el de vicio 
+en el procedimiento expropiatorio declarado por sentencia firme, siendo aquél de tal entidad 
+que impidiere a la Administración la legal ocupación del bien.
+La especial mención de las acciones posesorias no implica imposibilidad de utilizar otros 
+medios procesales reconocidos por las Leyes, sino que, como se ha dicho, aquella mención 
+resulta obligada a fin de neutralizar la regla general prohibitiva de los interdictos contra la 
+Administración. Por ello, y por aducir un ejemplo concreto, se ha omitido toda referencia al 
+procedimiento del artículo cuarenta y uno de la Ley Hipotecaria, ya que habiéndose 
+reconocido por distintas vías que puede utilizarse contra la Administración, era innecesario 
+aludir al mismo de modo expreso.
+Cuidadosamente se ha estudiado la conveniencia de mantener o no el límite mínimo de 
+lesión económica de la indemnización, establecido por el artículo treinta y cinco de la Ley 
+hasta ahora vigente, al reconocer recursos contenciosos en cuanto al fondo, sólo para el 
+caso de que la lesión alcance cuando menos la sexta parte del verdadero justiprecio. En el 
+orden de los principios se ha estimado evidente que, en general, si bien no es deseable 
+supeditar la protección procesal a la entidad económica del daño, es, desde un punto de 
+vista de la economía procesal, negativo un sistema que obligue a poner en marcha todo el 
+aparato procesal, incluso faltando toda base de interés o siendo éste insignificante. Se trata, 
+empero, de una cuestión de apreciación en la que no pueden adoptarse criterios dogmáticos.
+En materia de ejecución de sentencias de la jurisdicción contenciosa, no era lógicamente 
+posible intentar dar un paso sobre las normas clásicas que rigen esta jurisdicción. A ellas, 
+pues, se remite la Ley sin más que precisar que de la sentencia firme se remitirán copias al 
+Departamento interesado y a los de la Presidencia del Gobierno y de Hacienda a los efectos 
+de su ejecución.
+En su virtud, y de conformidad con la propuesta elaborada por las Cortes Española.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1916 –
+DISPONGO:
+TÍTULO I
+Principios generales
+CAPÍTULO ÚNICO
+Artículo primero.  
+1. Es objeto de la presente Ley la expropiación forzosa por causa de utilidad pública o 
+interés social a que se refiere el artículo treinta y dos del Fuero de los Españoles, en la que 
+se entenderá comprendida cualquier forma de privación singular de la propiedad privada o 
+de derechos o intereses patrimoniales legítimos, cualesquiera que fueren las personas o 
+Entidades a que pertenezcan, acordada imperativamente, ya implique venta, permuta, 
+censo, arrendamiento, ocupación temporal o mera cesación de su ejercicio.
+2. Quedan fuera del ámbito de esta Ley las ventas forzosas reguladas por la legislación 
+especial sobre abastecimientos, comercio exterior y divisas.
+Artículo segundo.  
+1. La expropiación forzosa sólo podrá ser acordada por el Estado, la Provincia o el 
+Municipio.
+2. Además podrán ser beneficiarios de la expropiación forzosa por causa de utilidad 
+pública las entidades y concesionarios a los que se reconozca legalmente esta condición.
+3. Por causa de interés social podrá ser beneficiario, aparte de las indicadas, cualquier 
+persona natural o jurídica en la que concurran los requisitos señalados por la Ley especial 
+necesaria a estos efectos.
+Artículo tercero.  
+1. Las actuaciones del expediente expropiatorio se entenderán, en primer lugar, con el 
+propietario de la cosa o titular del derecho objeto de la expropiación.
+2. Salvo prueba en contrario, la Administración expropiante considerará propietario o 
+titular a quien con este carácter conste en registros públicos que produzcan presunción de 
+titularidad, que sólo puede ser destruida judicialmente, o, en su defecto, a quien aparezca 
+con tal carácter en registro fiscales, o, finalmente, al que lo sea pública y notoriamente.
+Artículo cuarto.  
+1. Siempre que lo soliciten, acreditando su condición debidamente, se entenderán 
+también las diligencias con los titulares de derechos reales e intereses económicos directos 
+sobre la cosa expropiable, así como con los arrendatarios cuando se trate de inmuebles 
+rústicos o urbanos. En este último caso se iniciará para cada uno de los arrendatarios el 
+respectivo expediente incidental para fijar la indemnización que pueda corresponderle.
+2. Si de los registros que menciona el artículo tercero resultare la existencia de los 
+titulares a que se refiere el párrafo anterior, será preceptiva su citación en el expediente de 
+expropiación.
+Artículo quinto.  
+1. Se entenderán las diligencias con el Ministerio Fiscal cuando, efectuada la publicación 
+a que se refiere el artículo dieciocho, no comparecieren en el expediente los propietarios o 
+titulares, o estuvieren incapacitados y sin tutor o persona que les represente, o fuere la 
+propiedad litigiosa.
+2. También serán parte en el expediente quienes presenten títulos contradictorios sobre 
+el objeto que se trata de expropiar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1917 –
+Artículo sexto.  
+Los que no puedan enajenar sin permiso o resolución judicial los bienes que administren 
+o disfruten se considerarán, sin embargo, autorizados para verificarlo en los supuestos de la 
+presente Ley. Las cantidades a que ascienda el justo precio se depositarán a disposición de 
+la autoridad judicial para que les dé el destino previsto en las Leyes vigentes.
+Artículo séptimo.  
+Las transmisiones de dominio o de cualesquiera otros derechos o intereses no impedirán 
+la continuación de los expedientes de expropiación forzosa. Se considerará subrogado el 
+nuevo titular en las obligaciones y derechos del anterior.
+Artículo octavo.  
+La cosa expropiada se adquirirá libre de cargas. Sin embargo, podrá conservarse algún 
+derecho real sobre el objeto expropiado, si resultase compatible con el nuevos destino que 
+haya de darse al mismo y existiera acuerdo entre el expropiante y el titular del derecho.
+TÍTULO II
+Procedimiento general
+CAPÍTULO I
+De los requisitos previos a la expropiación forzosa
+Artículo noveno.  
+Para proceder a la expropiación forzosa será indispensable la previa declaración de 
+utilidad pública o interés social del fin a que haya de afectarse el objeto expropiado.
+Artículo diez.  
+La utilidad pública se entiende implícita, en relación con la expropiación de inmuebles, en 
+todos los planes de obras y servicios del Estado, Provincia y Municipio. En los demás casos 
+en que por Ley se haya declarado genéricamente la utilidad pública, su reconocimiento en 
+cada caso concreto deberá hacerse por acuerdo del Consejo de Ministros, salvo que para 
+categorías determinadas de obras, servicios o concesiones las Leyes que las regulan 
+hubieren dispuesto otra cosa.
+Artículo once.  
+En todos los casos no previstos en el artículo anterior y relativos a bienes inmuebles, 
+siempre que no se trate de los que con arreglo a esta Ley se regulan por disposición 
+especial, la declaración de utilidad
+
+## Ficha `sub_div_012` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:7ccce71c66a0 · fuente: - · ingesta: - -->
+
+pública deberá hacerse mediante Ley aprobada en 
+Cortes.
+Artículo doce.  
+Respecto a los bienes muebles, la utilidad pública habrá de ser declarada expresa y 
+singularmente mediante Ley en cada caso, a no ser que ésta u otra Ley hayan autorizado la 
+expropiación para una categoría especial de bienes, en cuyo supuesto bastará el acuerdo 
+del Consejo de Ministros.
+Artículo trece.  
+El interés social determinante de transmisiones forzosas de cosas o derechos, a los fines 
+específicos de los artículos treinta y treinta y uno del Fuero de los Españoles, se sujetará, en 
+cuanto a su declaración, al mismo procedimiento previsto en el artículo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1918 –
+Artículo catorce.  
+La concesión del título de Empresa de interés nacional llevará aneja, sin más, la 
+declaración de utilidad pública a efectos expropiatorios respecto a las obras y servicios que 
+requiera el cumplimiento de sus fines.
+CAPÍTULO II
+De la necesidad de ocupación de bienes o de adquisición de derechos
+Artículo quince.  
+Declarada la utilidad pública o el interés social, la Administración resolverá sobre la 
+necesidad concreta de ocupar los bienes o adquirir los derechos que sean estrictamente 
+indispensables para el fin de la expropiación. Mediante acuerdo del Consejo de Ministros 
+podrán incluirse también entre los bienes de necesaria ocupación los que sean 
+indispensables para previsibles ampliaciones de la obra o finalidad de que se trate.
+Artículo dieciséis.  
+Cuando se trate de expropiar bienes de la Iglesia, se observará el régimen establecido al 
+efecto en el Concordato vigente, ajustándose en lo demás a lo preceptuado en esta ley.
+Artículo diecisiete.  
+1. A los efectos del artículo quince, el beneficiario de la expropiación estará obligado a 
+formular una relación concreta e individualizada, en la que se describan, en todos los 
+aspectos, material y jurídico, los bienes o derechos que considere de necesaria 
+expropiación.
+2. Cuando el proyecto de obras y servicios comprenda la descripción material detallada a 
+que se refiere el párrafo anterior, la necesidad de ocupación se entenderá implícita en la 
+aprobación del proyecto, pero el beneficiario estará igualmente obligado a formular la 
+mencionada relación a los solos efectos de la determinación de los interesados.
+Artículo dieciocho.  
+1. Recibida la relación señalada en el artículo anterior, el Gobernador civil abrirá 
+información pública durante un plazo de quince días.
+2. Cuando se trate de expropiaciones realizadas por el Estado, dicha relación habrá de 
+publicarse en el «Boletín Oficial del Estado» y en el de la provincia respectiva y en uno de 
+los diarios de mayor circulación de la provincia, si lo hubiere, comunicándose además a los 
+Ayuntamientos en cuyo término radique la cosa a expropiar para que la fijen en el tablón de 
+anuncios.
+Artículo diecinueve.  
+1. Cualquier persona podrá aportar por escrito los datos oportunos para rectificar 
+posibles errores de la relación publicada u oponerse, por razones de fondo o forma, a la 
+necesidad de la ocupación. En este caso, indicará los motivos por los que deba considerarse 
+preferente la ocupación de otros bienes o la adquisición de otros derechos distintos y no 
+comprendidos en la relación, como más conveniente al fin que se persigue.
+2. En el caso previsto en el párrafo segundo del artículo diecisiete, cualquier persona 
+podrá formular alegaciones, a los solos efectos de subsanar posibles errores en la relación.
+Artículo veinte.  
+A la vista de las alegaciones formuladas por quienes comparezcan en la información 
+pública, el Gobernador civil, previas las comprobaciones que estime oportunas, resolverá, en 
+el plazo máximo de veinte días, sobre la necesidad de la ocupación, describiendo en la 
+resolución detalladamente los bienes y derechos a que afecta la expropiación, y designando 
+nominalmente a los interesados con los que hayan de entenderse los sucesivos trámites. NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1919 –
+Sólo tendrán la condición de interesados a estos efectos las personas definidas en los 
+artículos tercero y cuarto.
+Artículo veintiuno.  
+1. El acuerdo de necesidad de ocupación inicia el expediente expropiatorio.
+2. Dicho acuerdo se publicará en igual forma que la prevista en el artículo dieciocho para 
+el acto por el que se ordene la apertura de la información pública.
+3. Además habrá de notificarse individualmente a cuantas personas aparezcan como 
+interesadas en el procedimiento expropiatorio, si bien en la exclusiva parte que pueda 
+afectarlas.
+Artículo veintidós.  
+1. Contra el acuerdo de necesidad de ocupación se dará recurso de alzada ante el 
+Ministerio correspondiente, que podrán interponer los interesados en el procedimiento 
+expropiatorio, así como las personas que hubieran comparecido en la información pública.
+2. El plazo para la interposición del recurso será de diez días, a contar desde la 
+notificación personal o desde la publicación en los «Boletines Oficiales», según los casos.
+3. El recurso habrá de resolverse en el plazo de veinte días. La interposición del recurso 
+de alzada surtirá efectos suspensivos hasta tanto se dicte la resolución expresa. Contra la 
+orden ministerial resolutoria del recurso no cabrá reclamar en la vía contencioso-
+administrativa.
+Artículo veintitrés.  
+Cuando la expropiación implique sólo la necesidad de ocupación de una parte de finca 
+rústica o urbana, de tal modo que a consecuencia de aquélla resulte antieconómica para el 
+propietario la conservación de la parte de finca no expropiada, podrá éste solicitar de la 
+Administración que dicha expropiación comprenda la totalidad de la finca, debiendo decidirse 
+sobre ello en el plazo de diez días. Dicha resolución es susceptible del recurso de alzada 
+previsto en el artículo anterior, y no se dará el recurso contencioso-administrativo, estándose 
+a lo dispuesto en el artículo cuarenta y seis.
+CAPÍTULO III
+De la determinación del justo precio
+Artículo veinticuatro.  
+La Administración y el particular a quien se refiera la expropiación podrán convenir la 
+adquisición de los bienes o derechos que son objeto de aquélla libremente y por mutuo 
+acuerdo, en cuyo caso, una vez convenidos los términos de la adquisición amistosa, se dará 
+por concluido el expediente iniciado. En caso de que en el plazo de quince días no se llegara 
+a tal acuerdo se seguirá el procedimiento que se establece en los artículos siguientes, sin 
+perjuicio de que en cualquier estado posterior de su tramitación puedan ambas parte llegar a 
+dicho mutuo acuerdo.
+Artículo veinticinco.  
+Una vez firme el acuerdo por el que se declara la necesidad de ocupación de bienes o 
+adquisición de derechos expropiables, se procederá a determinar su justo precio.
+Artículo veintiséis.  
+1. La fijación del justo precio se tramitará como pieza separada, encabezada por la 
+exacta descripción del bien concreto que haya de expropiarse.
+2. A tal fin se abrirá un expediente individual a cada uno de los propietarios de bienes 
+expropiables.
+
+## Ficha `sub_div_013` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:f58d6491b7e3 · fuente: - · ingesta: - -->
+
+acceso depende del 
+consentimiento del titular, en relación con la ocupación de los bienes inmuebles expropiados, 
+además del domicilio de las personas físicas y jurídicas en los términos del artículo 18.2 de 
+la Constitución Española, los locales cerrados sin acceso al público.
+Respecto de los demás inmuebles o partes de los mismos en los que no concurran las 
+condiciones expresadas en el párrafo anterior, la Administración expropiante podrá entrar y 
+tomar posesión directamente de ellos, una vez cumplidas las formalidades establecidas en 
+esta Ley, recabando del Delegado del Gobierno, si fuera preciso, el auxilio de las Fuerzas y 
+Cuerpos de Seguridad del Estado para proceder a su ocupación.
+Artículo cincuenta y dos.  
+Excepcionalmente y mediante acuerdo del Consejo de Ministros, podrá declararse 
+urgente la ocupación de los bienes afectados por la expropiación a que dé lugar la 
+realización de una obra o finalidad determinada. En el expediente que se eleve al Consejo 
+de Ministros deberá figurar, necesariamente, la oportuna retención de crédito, con cargo al 
+ejercicio en que se prevea la conclusión del expediente expropiatorio y la realización efectiva 
+del pago, por el importe a que ascendería el justiprecio calculado en virtud de las reglas 
+previstas para su determinación en esta Ley. Esta declaración podrá hacerse en cualquier 
+momento e implicará las siguientes consecuencias:
+1. Se entenderá cumplido el trámite de declaración de necesidad de la ocupación de los 
+bienes que hayan de ser expropiados, según el proyecto y replanteo aprobados y los 
+reformados posteriormente, y dará derecho a su ocupación inmediata.
+2. Se notificará a los interesados afectados, según los artículos tercero y cuarto de esta 
+Ley, el día y hora en que ha de levantarse el acta previa a la ocupación. Esta notificación se 
+llevará a efecto con una antelación mínima de ocho días y mediante cédula. Caso de que no 
+conste o no se conozca el domicilio del interesado o interesados, se entregará la cédula al 
+inquilino, colono y ocupante del bien de que se trate, sin perjuicio de dar cumplimiento a lo 
+dispuesto en el artículo quinto de esta Ley. Con la misma anticipación se publicarán edictos 
+en los tablones oficiales y, en resumen, en el Boletín Oficial del Estado y en el de la 
+Provincia, en un periódico de la localidad y en dos diarios de la capital de la provincia, si los 
+hubiere.
+3. En el día y hora anunciados se constituirán en la finca que se trate de ocupar, el 
+representante de la Administración, acompañado de un perito y del Alcalde o Concejal en 
+que delegue, y reunidos con los propietarios y demás interesados que concurran, levantarán 
+un acta, en la que describirán el bien o derecho expropiable y se harán constar todas las 
+manifestaciones y datos que aporten unos y otros y que sean útiles para determinar los 
+derechos afectados, sus titulares, el valor de aquéllos y los perjuicios determinantes de la 
+rápida ocupación. Tratándose de terrenos cultivados se hará constar el estado y extensión 
+de la cosechas, los nombres de los cultivadores y el precio del arrendamiento o pactos de 
+aparcería en su caso. Si son fincas urbanas se reseñará el nombre de los arrendatarios, el 
+precio de alquiler y, en su caso, la industria que ejerzan. Los interesados pueden hacerse 
+acompañar de sus peritos y un Notario.
+4. A la vista del acta previa a la ocupación y de los documentos que obren o se aporten 
+el expediente, y dentro del plazo que se fije al efecto, la Administración formulará las hojas 
+de depósito previo a la ocupación. El depósito equivaldrá a la capitalización, al interés legal 
+del líquido imponible, declarado con dos años de antelación, aumentado en un veinte por 
+ciento en el caso de propiedades amillaradas. En la riqueza catastrada el importe del 
+depósito habrá de ser equivalente a la cantidad obtenida capitalizando al interés legal o 
+líquido imponible o la renta líquida, según se trate de fincas urbanas o rústicas, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1925 –
+respectivamente. En los casos de que la finca en cuestión no se expropie más que 
+parcialmente, se prorrateará el valor señalado por esta misma Regla. Si el bien no tuviera 
+asignada riqueza imponible, servirá de módulo la fijada a los bienes análogos del mismo 
+término municipal. La cantidad así fijada, que devengará a favor del titular expropiado el 
+interés legal, será consignada en la Caja de Depósitos. Al efectuar el pago del justiprecio se 
+hará la liquidación definitiva de intereses.
+5. La Administración fijará igualmente las cifras de indemnización por el importe de los 
+perjuicios derivados de la rapidez de la ocupación, tales como mudanzas, cosechas 
+pendiente y otras igualmente justificadas, contra cuya determinación no cabrá recurso 
+alguno, si bien, caso de disconformidad del expropiado, el Jurado Provincial reconsiderará la 
+cuestión en el momento de la determinación del justiprecio.
+6. Efectuado el depósito y abonada o consignada, en su caso, la previa indemnización 
+por perjuicios, la Administración procederá a la inmediata ocupación del bien de que se trate, 
+teniendo en cuenta lo dispuesto en los párrafos segundo y tercero del artículo 51 de esta 
+Ley, lo que deberá hacer en el plazo máximo de quince días, sin que sea admisible al 
+poseedor entablar interdictos de retener y recobrar.
+7. Efectuada la ocupación de las fincas se tramitará el expediente de expropiación en 
+sus fases de justiprecio y pago según la regulación general establecida en los artículos 
+anteriores, debiendo darse preferencia a estos expediente para su rápida resolución.
+8. En todo caso, sobre el justiprecio acordado definitivamente para los bienes objeto de 
+este artículo, se girará la indemnización establecida en el artículo cincuenta y seis de esta 
+Ley, con la especialidad de que será fecha inicial para el cómputo correspondiente la 
+siguiente a aquélla en que se hubiera producido la ocupación de que se trata.
+Artículo cincuenta y tres.  
+El acta de ocupación que se extenderá a continuación del pago, acompañada de los 
+justificantes del mismo, será título bastante para que en el Registro de la Propiedad y en los 
+demás Registros públicos se inscriba o tome razón de la transmisión de dominio y se 
+verifique, en su caso, la cancelación de las cargas, gravámenes y derechos reales de toda 
+clase a que estuviere afectada la cosa expropiada
+El acta de ocupación, acompañada del justificante de la consignación del precio o del 
+correspondiente resguardo de depósito, surtirá iguales efectos.
+Los expresados documentos serán también títulos de inmatriculación en el Registro de la 
+Propiedad.
+Artículo cincuenta y cuatro.  
+1. En el caso de no ejecutarse la obra o no establecerse el servicio que motivó la 
+expropiación, así como si hubiera alguna parte sobrante de los bienes expropiados, o 
+desapareciese la afectación, el primitivo dueño o sus causahabientes podrán recobrar la 
+totalidad o la parte sobrante de lo expropiado, mediante el abono a quien fuera su titular de 
+la indemnización que se determina en el artículo siguiente.
+2. No habrá derecho
+
+## Ficha `sub_div_014` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:8a8443c5a812 · fuente: - · ingesta: - -->
+
+, asignando precios máximos y mínimos de 
+valoración para cada uno de estos polígonos o grupos así distinguidos, con módulos de 
+aplicación en su caso.
+Artículo sesenta y dos.  
+Sobre este proyecto de precios máximos y mínimos por polígonos o grupos debidamente 
+razonados, se abrirá información pública por el plazo de un mes, a cuyo efecto la 
+Administración publicará edictos en el «Boletín Oficial» de la provincia, donde radican los 
+bienes, y, el extracto, en el «Boletín Oficial del Estado» y en dos diarios de la capital de la 
+misma provincia, si los hubiere, notificando igualmente este proyecto a los Ayuntamientos y 
+Entidades corporativas y sindicales con jurisdicción sobre las zonas e intereses afectados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1928 –
+Artículo sesenta y tres.  
+Las entidades notificadas según el artículo anterior y cualquiera otra que justificara un 
+interés directo, podrán presentar reclamaciones en la información pública únicamente por lo 
+que hace a la clasificación en polígonos o grupos. Sobre los precios máximos y mínimos 
+únicamente estarán legitimados para reclamar los que sean titulares directos de los bienes o 
+intereses expropiables según el Título primero de esta Ley.
+Artículo sesenta y cuatro.  
+Si no se presentan reclamaciones en el período de información pública, la Administración 
+elevará el proyecto de precios máximo y mínimos a acuerdo definitivo, que será firme a 
+todos los efectos.
+Artículo sesenta y cinco.  
+Las reclamaciones sobre la clasificación de los bienes a expropiar en polígonos o grupos 
+serán considerados por la Administración, antes de tomar acuerdo definitivo sobre este 
+extremo, que deberá recaer antes del mes siguiente al cierre de la información y que será 
+firme a todos los efectos.
+Artículo sesenta y seis.  
+Las reclamaciones sobre los precios máximos y mínimos darán lugar a la formulación de 
+una hoja de aprecio definitivo por parte de la Administración, sobre los precios 
+controvertidos, la cual, notificada al reclamante, podrá rechazarse por él lisa y llanamente 
+dentro de los diez días siguientes.
+Artículo sesenta y siete.  
+Si el reclamante rechazara la hoja de aprecio de la Administración, se pasará el 
+expediente al Jurado Provincial de Expropiación, que fijará definitivamente los precios 
+máximos y mínimos controvertidos. Contra este acuerdo podrá reclamarse en vía 
+contenciosa en los términos comunes del artículo ciento veintiséis.
+Artículo sesenta y ocho.  
+Los precios máximos y mínimos del proyecto referentes a polígonos o grupos sobre los 
+que no se hubiese suscitado discordias serán acordados como firmes por la Administración.
+Artículo sesenta y nueve.  
+Fijados definitivamente los precios máximos y mínimos con sus correspondientes 
+módulos de aplicación, serán preceptivos para la valoración de las fincas o bienes 
+comprendidos en los polígonos o grupos respectivos. Únicamente serán admisibles 
+diferencias entre las partes en cuanto a su aplicación, que se llevará a cabo por el mismo 
+procedimiento establecido por los artículos veintiséis y siguientes de esta Ley.
+Artículo setenta.  
+Los precios máximos y mínimos conservarán su vigencia durante los cinco años 
+siguientes a la fecha de su acuerdo. En casos de extraordinaria alteración del valor de la 
+moneda, el Consejo de Ministros, con audiencia del Consejo de Estado, podrá acordar la 
+revisión global o pormenorizada de los precios máximos y mínimos antes del vencimiento de 
+la fecha de caducidad establecida en el párrafo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1929 –
+CAPÍTULO II
+De la expropiación por incumplimiento de la función social de la propiedad
+Artículo setenta y uno.  
+Existirá causa de interés social para la expropiación forzosa, además de en los casos en 
+que haya lugar con arreglo a las Leyes, cuando con esta estimación expresa se haya 
+declarado específicamente por una Ley la oportunidad de que un bien o una clase de bienes 
+se utilicen en el sentido positivo de una determinada función social y el propietario incumpla 
+esta directiva.
+Artículo setenta y dos.  
+Son requisitos necesarios para la aplicación del supuesto anterior:
+Primero. La declaración positiva de que un determinado bien o categoría de bienes 
+deben sufrir determinadas transformaciones o ser utilizados de manera específica.
+Segundo. Que dicha declaración sea formulada por Ley o por Decreto acordado en 
+Consejo de Ministros.
+Tercero. Que la Ley contenga inequívocamente la intimación de expropiación forzosa 
+frente al incumplimiento.
+Cuarto. Que para la realización de la específica función señalada se haya fijado un plazo 
+y a su vencimiento aquella función resultare total o sustancialmente incumplida por el 
+propietario.
+Artículo setenta y tres.  
+La expropiación forzosa a que se refiere este capítulo impone al beneficiario la carga de 
+cumplir la función desatendida, causa de la expropiación, en un plazo de no podrá exceder 
+del que se señaló al expropiado. Únicamente cuando el beneficiario sea la Administración, y 
+proceda incluir el cumplimiento de dicha función en un plan de conjunto más extenso, podrá 
+excederse el límite del referido plazo.
+Artículo setenta y cuatro.  
+Cuando el beneficiario de la expropiación incumpla a su vez la función señalada la 
+Administración tendrá la opción a que se refiere el apartado d) del artículo siguiente, y el 
+Gobierno podrá sancionar al beneficiario con multa hasta el límite de quinientas mil pesetas.
+Artículo setenta y cinco.  
+El procedimiento para la expropiación, objeto de este capítulo, será el general, con las 
+siguientes particularidades:
+a) La declaración de necesidad de ocupación se sustituirá por la declaración de que en 
+el caso que se contempla, concurran los requisitos del artículo setenta y dos, debiendo 
+observar, por lo demás, las mismas garantías de información pública, notificación, audiencia 
+de interesados y recursos que se regulan en el título segundo de esta Ley.
+b) Cuando por virtud de la Ley puedan los particulares ser beneficiarios de la 
+expropiación, la Administración podrá expropiar la cosa directamente, por su justo precio, 
+para adjudicarla posteriormente a tales particulares o bien sacarla a subasta pública, en cuyo 
+caso la determinación del justo precio jugará a los solos efectos de fijación del tipo de 
+licitación.
+A esta subasta se admitirá a cuantos, amparados en la determinación de la Ley, presten 
+las garantías que la Administración fije para la realización de la función desatendida sobre la 
+cosa de que se trate, arbitrándose al efecto un trámite previo al acto de subasta. Si de esta 
+subasta resultara un precio de venta superior al fijado en el expediente de expropiación, la 
+diferencia quedará a beneficio del propietario expropiado.
+c) Si la subasta fuese declarada desierta, se anunciará una segunda licitación rebajando 
+el tipo de la primera en un veinticinco por ciento, y procediendo a la apertura de un nuevo 
+período de admisión de licitadores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACI
+
+## Ficha `sub_div_015` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:da91911cdd32 · fuente: - · ingesta: - -->
+
+ÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1930 –
+d) De quedar desierta la segunda subasta, la Administración podrá optar por adquirir la 
+cosa en el tipo que en la misma hubiera servido de base de licitación, asumiendo la carga 
+correspondiente, o dejarla en estado público de venta. El derecho a la adquisición de la cosa 
+se determinará por la prioridad de solicitud de los correspondientes Registros oficiales.
+e) El expediente de expropiación caducará a los seis meses de declarada desierta la 
+segunda subasta, en el caso de que la Administración no hubiera optado por adquirir la cosa.
+CAPÍTULO III
+De la expropiación de bienes de valor artístico, histórico y arqueológico
+Artículo setenta y seis.  
+La expropiación de bienes, muebles o inmuebles, de valor artístico, histórico o 
+arqueológico, se llevará a cabo con arreglo a lo dispuesto en la presente Ley, con las 
+particularidades que se establecen en los artículos siguientes.
+Artículo setenta y siete.  
+Acordada la expropiación, el Gobernador civil de la provincia podrá adoptar cuantas 
+medidas sean necesarias para que no se alteren las condiciones características de la cosa o 
+bien afectado.
+Artículo setenta y ocho.  
+El justo precio de los bienes se determinará mediante tasación pericial por una Comisión 
+compuesta por tres académicos, designados, uno por la Mesa del Instituto de España, otro 
+por el Ministerio de Educación y Cultura y el tercero por el propietario del bien afectado. La 
+designación podrá recaer en académicos de las Academias de Distrito, presidiendo el 
+primero de los indicados y decidiendo los empates con voto de calidad.
+Artículo setenta y nueve.  
+La Comisión prevista en el artículo anterior se reunirá en el plazo de un mes, a contar 
+desde la fecha de la Orden ministerial por la que se acuerde la expropiación. En el mes 
+siguiente deberá formular, con informe motivado, el justo precio que haya de abonarse, que 
+tendrá carácter ejecutorio para la Administración y para el expropiado. El justo precio en 
+ningún caso será inferior al que resulte de aplicar las disposiciones del Título II de la 
+presente Ley.
+Artículo ochenta.  
+La determinación del justo precio a los efectos del precio que la legislación concede a los 
+descubridores de objetos de interés para el Patrimonio histórico, artístico y arqueológico de 
+la Nación, se llevará a efecto conforme a lo dispuesto en los anteriores artículos, 
+manteniéndose los porcentajes de participación que se reconocen en la legislación del 
+Ramo.
+Artículo ochenta y uno.  
+1. En los casos de expropiación, venta pública, subasta o liquidación de los bienes a que 
+se refiere el presente capítulo, el Estado podrá ejercer, para sí o para otra persona pública, 
+el derecho de tanteo, obligándose al pago del precio en un período no superior a dos 
+ejercicios económicos, salvo que el particular interesado acepte otras formas de pago.
+2. Igualmente el Estado podrá ejercer, para sí o para otra persona pública, el derecho de 
+retracto en un plazo de seis meses, a partir de la fecha en que tenga conocimiento 
+fehaciente de la transmisión, en las condiciones de pago señaladas en el párrafo anterior.
+Artículo ochenta y dos.  
+Se aplicará el procedimiento general establecido en esta Ley a las expropiaciones de 
+edificios y terrenos que impidan la contemplación de monumentos histórico-artísticos, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1931 –
+constituyan causa de riesgo o de cualquier perjuicio para el mismo, y cuantos puedan 
+destruir o aminorar la belleza o seguridad de los conjuntos de interés histórico-artístico.
+Artículo ochenta y tres.  
+La determinación de la indemnización que preceda abonar por la ocupación temporal de 
+inmuebles por causa de excavaciones arqueológicas se verificará con arreglo a lo dispuesto 
+en el capítulo séptimo de este título.
+Artículo ochenta y cuatro.  
+Las cuestiones derivadas de la aplicación de lo dispuesto en este capítulo se reservan a 
+la jurisdicción contencioso-administrativa, con arreglo al título quinto de esta Ley.
+CAPÍTULO IV
+De la expropiación por Entidades locales o por razón de urbanismo
+Artículo ochenta y cinco.  
+Las expropiaciones que se lleven a cabo por razón de urbanismo y las que en cualquier 
+caso realicen las entidades locales, se ajustarán a lo expresamente dispuesto en la Ley de 
+Régimen Local y demás aplicables, y en lo no previsto en ellas, al contenido de la presente, 
+con las modificaciones siguientes.
+Primera. Para la determinación del justo precio se seguirán las reglas y el procedimiento 
+establecidos en el capítulo tercero del título segundo de esta Ley.
+Segunda. En el Jurado Provincial de Expropiación el funcionario técnico a que se refiere 
+el apartado b) del artículo treinta y dos será designado por la Corporación local interesada.
+Tercera. Las facultades atribuidas en esta Ley a la Administración o autoridades 
+gubernativas que en ella se mencionan, corresponderán íntegramente, en los asuntos de las 
+Corporaciones Locales, a ésta o a los organismos especiales que en los mismos intervienen, 
+y sin limitación de la autonomía que se les concede en las disposiciones vigentes.
+CAPÍTULO V
+De la expropiación que dé lugar a traslado de poblaciones
+Artículo ochenta y seis.  
+Cuando fuere preciso expropiar las tierras que sirvan de base principal de sustento a 
+todas o a la mayor parte de las familias de un Municipio o de una Entidad local menor, el 
+Consejo de Ministros acordará, de oficio o a instancia de las Corporaciones públicas 
+interesadas, el traslado de la población.
+Los preceptos del presente capítulo serán de aplicación en los casos de expropiación de 
+instalaciones industriales, siempre que concurran las circunstancias que en este artículo se 
+requieren.
+Artículo ochenta y siete.  
+La expropiación se llevará a cabo con arreglo a lo dispuesto en la presente Ley, y se 
+entenderá no sólo a las tierras de necesaria ocupación, sino a la totalidad de los bienes 
+inmuebles que estén sitos en el territorio de la Entidad afectada, salvo que los interesados 
+soliciten que la expropiación se limite a aquéllas.
+Artículo ochenta y ocho.  
+Los vecinos de la Entidad local tendrán derecho a una indemnización por los perjuicios 
+que les ocasione el traslado y a ser instalados en una porción de terreno de características 
+similares al territorio de la Entidad afectada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1932 –
+Artículo ochenta y nueve.  
+A los efectos del artículo anterior, se estimarán como perjuicios indemnizables los 
+definidos en los conceptos siguientes:
+A) Cambio forzoso de residencia.
+a) Gastos de viaje por traslado familiar.
+b) Transportes de ajuar y elementos de trabajo.
+c) Jornales perdidos durante el tiempo a invertir en los referidos transportes.
+B) Reducción del patrimonio familiar, referida a las bajas en la producción agropecuaria 
+por mermas de la superficie personalmente aprovechada en los aspectos de propiedad, 
+arrendamiento y derecho de disfrute de terrenos comunales por razón de vecindad.
+C) Quebrantos por interr
+
+## Ficha `sub_div_016` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:852da2fb6ae2 · fuente: - · ingesta: - -->
+
+upción de actividades profesionales, comerciales y manuales 
+ejercidas personalmente por el interesado en el lugar de su residencia.
+Artículo noventa.  
+Los tipos de indemnización abonables por cada uno de los conceptos a que se refiere el 
+artículo anterior se fijarán, a propuesta del órgano que reglamentariamente se determine por 
+el Consejo de Ministros, previo dictamen de la Comisión Permanente del Consejo de Estado.
+Artículo noventa y uno.  
+Fijados los tipos de indemnización, se anunciará por el Gobernador civil o autoridad 
+competente en cada caso, y en la forma prevista en el artículo dieciocho, que los 
+interesados, en un plazo de quince días, podrán solicitar la indemnización a que crean tener 
+derecho, precisando las circunstancias de hecho en que se fundan.
+Artículo noventa y dos.  
+Presentadas las solicitudes previstas en el artículo anterior, se fijará la indemnización 
+abonable a cada interesado. Contra el acuerdo que al efecto se adopte se podrá reclamar en 
+el plazo de quince días, contados desde el siguiente a la notificación del acuerdo, ante el 
+Jurado Provincial de expropiación, cuando se hayan aplicado indebidamente los tipos 
+aprobados por el Consejo de Ministros.
+Artículo noventa y tres.  
+El pago de la indemnización se llevará a cabo con arreglo a las normas generales 
+establecidas en esta Ley.
+Artículo noventa y cuatro.  
+Los vecinos podrán solicitar su instalación en el nuevo territorio de la Entidad, al 
+presentar la solicitud de indemnización a que se refiere el artículo noventa y uno. A tal 
+efecto, al publicarse el anuncio previsto en el mismo artículo se expresará la necesidad de 
+que dentro del plazo en él fijado, se presenten las solicitudes de los interesados acerca de 
+tal extremo.
+Artículo noventa y cinco.  
+Transcurrido el plazo a que se alude en el artículo anterior, se formará una relación de 
+vecinos con descripción detallada de las viviendas que ocupaban y de las fincas que 
+personal y directamente explotaban, la cual se expondrá al público por un plazo de quince 
+días, a fin a que puedan rectificarse errores materiales. Hechas las rectificaciones a que en 
+su caso hubiere lugar, se elevará la relación al Consejo de Ministros, para que, a través del 
+Instituto Nacional de Colonización, se proceda a la adquisición de fincas adecuadas para el 
+establecimiento de los vecinos que así lo hayan solicitado y para la erección de la nueva 
+Entidad local que venga a sustituir a la desaparecida como consecuencia de las obras 
+determinantes del traslado de la población.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1933 –
+Artículo noventa y seis.  
+1. Por el Instituto Nacional de Colonización se procederá a instalar a los vecinos en el 
+nuevo territorio de la Entidad, proporcionándose a cada uno de ellos, en arrendamiento o en 
+propiedad, una vivienda o local de negocio de características similares a la que ocupaban en 
+la zona expropiada. Se les adjudicará también una finca o fincas de características análogas 
+a las que como propietarios o a título distinto vinieren cultivando directa y personalmente, 
+pudiendo adquirir su propiedad con arreglo a lo dispuesto en la legislación especial de 
+colonización.
+2. Respecto a la nueva Entidad local, la adjudicación de los bienes que hayan de 
+constituir su patrimonio se verificará conforme a lo establecido en la legislación especial de 
+colonización, destinándose a tal objeto las cantidades que debe percibir en concepto de 
+indemnización por las expropiaciones la Corporación local desaparecida como consecuencia 
+de las obras determinantes del traslado de población.
+CAPÍTULO VI
+De las expropiaciones por causa de colonización o de obras públicas
+Sección 1.ª De las expropiaciones por causa de colonización
+Artículo noventa y siete.  
+Las expropiaciones por causa de colonización y de fincas mejorables se regularán por su 
+legislación especial, incluso en lo relativo a los órganos, medios de valoración y recursos. En 
+lo no previsto en dicha legislación especial regirá como supletoria la presente ley.
+Sección 2.ª De las expropiaciones por causa de obras públicas
+Artículo noventa y ocho.  
+Las facultades de incoación y tramitación de expedientes relacionados con los servicios 
+de Obras Públicas corresponderán a los Ingenieros Jefes de los Servicios respectivos, 
+asumiendo éstos en esa materia las facultades que en esta ley se atribuyen con carácter 
+general a los Gobernadores civiles.
+CAPÍTULO VII
+De la expropiación en materia de propiedad industrial
+Artículo noventa y nueve.  
+(Derogado)
+CAPÍTULO VIII
+De la expropiación por razones de defensa nacional y seguridad del Estado
+Sección 1.ª De las expropiaciones por necesidades militares
+Artículo ciento.  
+Cuando el Gobierno acuerde la adquisición de inmuebles situados en la zona militar de 
+costas y fronteras, o por otras necesidades urgentes de la defensa y seguridad nacional, las 
+expropiaciones que a tales fines fuere preciso realizar se ajustarán a lo dispuesto en los 
+artículos cincuenta y dos y cincuenta y tres de esta Ley, y el expediente respectivo será 
+tramitado por la Administración militar que corresponda en razón al ejército a cuyos servicios 
+queden afectos los bienes ocupados y con sujeción al reglamento que se dicte en aplicación 
+de esta Ley.
+En estas expropiaciones, el funcionario técnico comprendido en el apartado b) del 
+artículo treinta y dos será sustituido en el Jurado Provincial de Expropiación por un técnico NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1934 –
+militar del Departamento respectivo, que formará parte de aquél como Vocal siempre que al 
+ser remitido el expediente, en cumplimiento del artículo treinta y uno, se comunique al mismo 
+tiempo por el Gobierno Militar de la provincia el nombramiento correspondiente.
+Sección 2.ª De las requisas militares
+Artículo ciento uno.  
+En tiempo de guerra y en caso de movilización total o parcial que no sea para 
+maniobras, las autoridades militares podrán utilizar, previa requisa, toda clase de bienes 
+muebles, inmuebles, derechos, empresas, industrias, alojamientos, prestaciones personales 
+y, en general, todo cuanto sirva directa o indirectamente a los fines militares.
+Artículo ciento dos.  
+1. Fuera de los casos previstos en el artículo anterior, únicamente podrán ser objeto de 
+requisa: los alojamientos para personal, ganado y material; las raciones de pan, y pienso, así 
+como el combustible y el alumbrado, el alojamiento y cuanto sea necesario para la asistencia 
+a enfermos o heridos; los medios terrestres, marítimos o aéreos para locomoción o 
+transporte de personal, ganado o material de los ejércitos o sus servicios. La duración 
+máxima de estas dos últimas prestaciones no excederá de veinticuatro horas cada vez.
+2. En períodos de grandes maniobras de concentración de fuerzas se podrán también 
+requisar por la autoridad militar correspondiente propiedades rústicas y urbanas como 
+medios auxiliares para las maniobras, con las limitaciones y formas señaladas en los 
+reglamentos especiales. Las requisas a que se refiere este
+
+## Ficha `sub_div_017` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:5ef16e8a4398 · fuente: - · ingesta: - -->
+
+uere posible 
+evaluar de antemano la indemnización, se intentará por la Administración, antes de la 
+ocupación, un convenio con el propietario acerca del importe de la misma. A tales efectos, se 
+hará por el representante de la Administración, o por el autorizado para la ocupación, la 
+oferta de la cantidad que se considere ajustada al caso concediéndose al interesado el plazo 
+de diez días para que conteste lisa y llanamente si acepta o rehusa la expresada oferta.
+2. De aceptarse la oferta expresamente, o de no contestar en dicho plazo, se hará el 
+pago o consignación de la cantidad ofrecida y la finca podrá ser ocupada, desde luego, sin 
+que pueda haber lugar a reclamación de índole alguna.
+Artículo ciento trece.  
+Siempre que se rechace expresamente la oferta a que se alude en el artículo anterior, las 
+partes elevarán al Jurado Provincial de Expropiación sus tasaciones, fundadas, el cual 
+resolverá con carácter ejecutorio en el plazo de diez días, siguiéndose los trámites 
+establecidos en los artículos treinta y cuatro y siguientes de esta Ley.
+Artículo ciento catorce.  
+En los casos en que no fuere posible señalar de antemano la importancia y duración de 
+la ocupación, se intentará un convenio con el propietario para fijar una cantidad alzada 
+suficiente para responder del importe de aquélla. En caso de desacuerdo, así como para 
+determinar en su día el importe definitivo, se procederá en la forma indicada en el artículo 
+anterior. Antes de que se proceda a la ocupación, sin haberse pagado el importe definitivo de 
+la indemnización, se hará constar el estado de la finca, con relación a cualquier circunstancia 
+que pudiera ofrecer dudas para la valoración definitiva de los daños causados.
+Artículo ciento quince.  
+Las tasaciones, en los casos de ocupación temporal, se referirán siempre a la 
+apreciación de los rendimientos que el propietario hubiere dejado de percibir por las rentas 
+vencidas durante la ocupación, agregando, además, los perjuicios causados en la finca, o los 
+gastos que suponga restituirla a su primitivo estado. Nunca deberá alcanzar la tasación de 
+una ocupación el valor de la finca, y la Administración, en los casos en que le parezca 
+excesiva, podrá pedir la valoración de la expropiación pura y simple por los procedimientos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1937 –
+que esta Ley determina, y optar por ella siempre que su importe no exceda de una mitad de 
+la de los daños y perjuicios causados.
+Artículo ciento dieciséis.  
+1. En los casos comprendidos en el número tercero del artículo ciento ocho, el valor de 
+los materiales recogidos en una finca o arrancados de canteras existentes en la misma, sólo 
+se abonará cuando aquéllos estuvieren recogidos y apilados por el propietario, antes de la 
+notificación de su necesidad para la Administración, o cuando las canteras se encontrasen 
+abiertas y en explotación con anterioridad a la misma fecha, acreditándose en uno y otro 
+caso la necesidad de los materiales y los productos para su uso.
+Fuera de este supuesto, para que proceda el abono del valor de los materiales que se 
+extraigan de una finca deberá acreditar el propietario:
+Primero. Que dichos materiales tienen un valor conocido en el mercado.
+Segundo. Que ha satisfecho la contribución correspondiente a la industria que por razón 
+de dicha explotación ejerza en el trimestre anterior a aquel en que fue declarada la 
+necesidad de la ocupación.
+2. No bastará, por tanto, para declarar procedente el abono de los materiales el que en 
+algún tiempo se haya podido utilizar alguno con permiso del propietario o mediante una 
+retribución cualquiera.
+3. Tampoco se tendrán en cuenta las reclamaciones por indemnización de beneficios que 
+se presuman como efecto de arriendos para establecer determinadas industrias, si no 
+estuvieran establecidos en las condiciones expresadas.
+Artículo ciento diecisiete.  
+Cuando la conservación o reparación de una obra de utilidad pública exijan, en todo o en 
+parte, la explotación permanente de una cantera, procederá la expropiación por los trámites 
+de la presente Ley.
+Artículo ciento dieciocho.  
+1. Si la ocupación a que se refiere el caso cuarto del artículo ciento ocho implicase para 
+el propietario la pérdida temporal de los beneficios que la propiedad ocupada sea susceptible 
+de producir, la Administración deberá abonarle una renta que se determinará 
+automáticamente en el valor del líquido imponible registrado.
+2. Si las obras realizadas por la Administración determinasen en el futuro un aumento de 
+los rendimientos económicos de la propiedad ocupada, la Administración ocupante tendrá 
+derecho al reembolso de la capitalización de dicho aumento, que estará garantizado 
+mediante una hipoteca legal sobre la finca.
+Este gravamen será redimible en cualquier momento por el propietario.
+Artículo ciento diecinueve.  
+1. Cuando, de acuerdo con la legislación vigente, el Estado decidiese, por razones de 
+interés público, la intervención de una empresa mercantil que por cualquier causa hubiese 
+cesado en el trabajo o que por sanción gubernativa hubiese sido temporalmente clausurada, 
+deberá indemnizarse a sus titulares el valor efectivo de los daños y deterioros extraordinarios 
+sufridos por la maquinaria e instalaciones, siempre que tales daños se produzcan 
+precisamente a causa de la intervención.
+2. Desaparecida la causa de la intervención, los titulares de la Empresa podrán solicitar 
+que cese la ocupación de la misma, pero si no encontrasen conveniente la continuación del 
+negocio, lo manifestarán así a la Administración, que podrá decretar, si ello fuese oportuno, 
+su expropiación, de acuerdo con los preceptos de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1938 –
+CAPÍTULO II
+De la indemnización por otros daños
+Artículo ciento veinte.  
+Cuando por consecuencias de graves razones de orden o seguridad públicos, 
+epidemias, inundaciones u otras calamidades, hubiesen de adoptarse por las Autoridades 
+civiles medidas que implicasen destrucción, detrimento efectivo o requisas de bienes o 
+derechos de particulares sin las formalidades que para los diversos tipos de expropiación 
+exige esta Ley, el particular dañado tendrá derecho a indemnización de acuerdo con las 
+normas que se señalan en los preceptos relativos a los daños de la ocupación temporal de 
+inmuebles y al justiprecio de los muebles, debiendo iniciarse el expediente a instancia del 
+perjudicado y de acuerdo con tales normas.
+Artículo ciento veintiuno.  
+1. Dará también lugar a indemnización con arreglo al mismo procedimiento toda lesión 
+que los particulares sufran en los bienes y derechos a que esta Ley se refiere, siempre que 
+aquélla sea consecuencia del funcionamiento normal o anormal de los servicios públicos, o 
+la adopción de medidas de carácter discrecional no fiscalizables en vía contenciosa, sin 
+perjuicio de las responsabilidades que la Administración pueda exigir de sus funcionarios con 
+tal motivo.
+2. En los servicios públicos concedidos correrá la indemnización a cargo del 
+conces
+
+## Ficha `sub_div_018` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:37c259cf6ede · fuente: - · ingesta: - -->
+
+párrafo sólo se podrán exigir en 
+el territorio y en el período de tiempo que previamente se señale.
+3. También se podrá acordar por Decreto la requisa, en vía de ensayo, de todos los 
+medios útiles de locomoción y transporte, tanto de índole animal como mecánica.
+Artículo ciento tres.  
+En ningún caso se podrá exigir la requisa de recursos superiores a los que posean los 
+Municipios, debiéndoseles respetar siempre los víveres necesarios para alimentación civil 
+durante un tiempo prudencial.
+Artículo ciento cuatro.  
+El derecho de requisa corresponde a la autoridad militar reglamentariamente 
+determinada, la cual podrá delegar su ejercicio dentro de los límites autorizados.
+Artículo ciento cinco.  
+1. Toda prestación por requisa da derecho a una indemnización por el importe del 
+servicio prestado, del valor objetivo de lo requisado, o de los daños y desperfectos que por 
+su causa se produzcan.
+2. Las cantidades que hayan de abonarse por este concepto y cuyo pago no se haya 
+verificado en un plazo de tres meses, a partir de la fecha en que se efectuó la requisa, 
+devengarán el interés legal.
+3. No será indemnizable la prestación de alojamiento, tanto en casas particulares como 
+en edificios públicos, de las fuerzas de los Ejércitos de Tierra, Mar y Aire y demás personas 
+afectas a los mismos.
+Artículo ciento seis.  
+1. El importe de las indemnizaciones se fijará por la Comisión Central de Valoraciones de 
+requisas y por las provinciales.
+2. La Comisión Central de Valoraciones de requisas militares, que se nombrará por 
+Decreto, estará compuesta por representantes de los Ministerios militares y de los civiles y 
+demás organismos más directamente relacionados con las requisas, formando parte de ella 
+un General y un Jefe de los Cuerpos de Intendencia e Intervención y un Auditor. Será misión 
+de esta Comisión el establecer tarifas uniformes para las prestaciones que lo requieran, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1935 –
+redactar las bases de valoración para que sirvan de norma a las Comisiones provinciales, 
+examinar y aprovechar sic las tarifas que éstas les señalen, así como fijar a las mismas los 
+precios que son objeto de consultas.
+3. Las Comisiones provinciales estarán compuestas por cinco diputados provinciales 
+designados por el Presidente de la respectiva Diputación Provincial, y un Jefe de Intendencia 
+y otro de Intervención de cualquiera de los Ejércitos, y será presidida por quien designe la 
+autoridad militar. Estas Comisiones señalarán los precios a las prestaciones para las que no 
+exista tarifa general, elevándolas a la aprobación de la Central, señalando también con 
+posterioridad las indemnizaciones de requisas que no figuren en tarifa alguna.
+4. Podrán constituirse, en su caso, en territorios ocupados, Comisiones especiales de 
+valoración, limitando su actuación en las reclamaciones que se hayan presentado, a hacer 
+las valoraciones con las comprobaciones pertinentes, a los fines de que, terminado el 
+período de guerra, se resuelva sobre el derecho a percibo de indemnización.
+Artículo ciento siete.  
+Un Reglamento especial dictado por la Presidencia del Gobierno, previo informe del 
+Consejo de Estado, desarrollará para su aplicación las normas contenidas en este capítulo.
+TÍTULO IV
+Indemnizaciones por ocupación temporal y otros daños
+CAPÍTULO I
+Ocupaciones temporales
+Artículo ciento ocho.  
+La Administración, así como las personas o entidades que se hubieran subrogado en su 
+derechos, podrán ocupar temporalmente los terrenos propiedad del particular, en los casos 
+siguientes:
+1. Con objeto de llevar a cabo estudios o practicar operaciones facultativas de corta 
+duración, para recoger datos para la formación del proyecto o para el replanteo de una obra.
+2. Para establecer estaciones y caminos provisionales, talleres, almacenes, depósitos de 
+materiales y cualesquiera otros más que requieran las obras previamente declaradas de 
+utilidad pública, así por lo que se refiere a su construcción como a su reparación o 
+conservación ordinarias.
+3. Para la extracción de materiales de toda clase necesarios para la ejecución de dichas 
+obras, que se hallen diseminados por la propiedad, o hayan de ser objeto de una explotación 
+formalmente organizada.
+4. Cuando por causa de interés social, y dándose los requisitos señalados en el artículo 
+setenta y dos, la Administración estime conveniente, no haciéndolo por sí el propietario, la 
+realización por su cuenta de los trabajos necesarios para que la propiedad cumpla con las 
+exigencias sociales de que se trate.
+Artículo ciento nueve.  
+Las viviendas quedan exceptuadas de la ocupación temporal e imposición de 
+servidumbres. En los casos en que su franqueamiento pueda ser de necesidad para los fines 
+aludidos en el artículo anterior, deberá obtenerse el permiso expreso de su morador.
+Artículo ciento diez.  
+1. En el caso primero del artículo ciento ocho, el funcionario público encargado de llevar 
+a cabo los estudios, o el particular debidamente autorizado al efecto, deberán ir provistos de 
+los documentos que acrediten la misión confiada, expedidos por la autoridad delegada del 
+Gobierno en el lugar, a fin de que se les preste toda clase de auxilio, y muy especialmente el 
+de procurar el permiso de los respectivos propietarios para que la Comisión de estudios pase NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1936 –
+por sus fincas. Los perjuicios que con las operaciones pudieran causarse en ellas serán 
+abonados en el acto, previa tasación por peritos designados por el propietario y el facultativo 
+encargado de las operaciones, y, caso de no llegar a un avenencia, por el Alcalde o persona 
+en quien éste hubiera delegado sus facultades.
+2. Si el propietario opusiese resistencia a conceder el permiso, o si después de tasados 
+los perjuicios en la forma prevista en el párrafo anterior, insistiese en su negativa, se dará 
+cuenta al Gobernador civil de la provincia o a la autoridad competente por razón del caso, 
+para que adopte las medidas pertinentes. Sin embargo, el mismo Gobernador podrá retirar, a 
+instancia de parte, la autorización otorgada, exigiendo la responsabilidad que procediese por 
+cualquier abuso cometido.
+Artículo ciento once.  
+1. A los efectos del número segundo del artículo ciento ocho, la declaración de utilidad 
+pública o de interés social lleva consigo el derecho a las ocupaciones temporales que el fin 
+concreto de la expropiación exija.
+2. La necesidad de tales ocupaciones será objeto de un procedimiento ajustado a lo 
+previsto en el capítulo II del título II, pero la resolución de la Administración, a que se alude 
+en el artículo veintiuno, será ejecutiva, sin perjuicio de los procedimientos ulteriores para 
+determinar el justo precio. Cuando se trate de una finca con cuyo dueño se hayan practicado 
+anteriores diligencias, se suprimirá la publicidad de las notificaciones, que serán personales, 
+o, en su caso, por medio del Alcalde.
+Artículo ciento doce.  
+1. Para las ocupaciones a que se refiere el artículo anterior, y siempre que f
+
+## Ficha `sub_div_019` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:abb04b80b90a · fuente: - · ingesta: - -->
+
+ionario, salvo en el caso en que el daño tenga su origen en alguna cláusula impuesta 
+por la Administración al concesionario y que sea de ineludible cumplimiento para éste.
+Artículo ciento veintidós.  
+1. En todo caso, el daño habrá de ser efectivo, evaluado económicamente e 
+individualizado con relación a una persona o grupo de personas.
+2. El derecho de reclamar prescribe al año del hecho que lo motivó. Presentada 
+reclamación, se entenderá desestimada por el transcurso de cuatro meses sin que la 
+Administración resuelva. A partir de este momento, o de la notificación de la resolución 
+expresa, en su caso, empezará a correr el plazo para el procedente recurso contencioso-
+administrativo.
+Artículo ciento veintitrés.  
+Cuando se trate de servicios concedidos, la reclamación se dirigirá a la Administración 
+que otorgó la concesión, en la forma prevista en el párrafo segundo del artículo ciento 
+veintidós, la cual resolverá tanto sobre la procedencia de la indemnización como sobre quién 
+debe pagarla, de acuerdo con el párrafo segundo del artículo ciento veintiuno. Esta 
+resolución dejará abierta la vía contencioso-administrativa, que podrá utilizar el particular o el 
+concesionario, en su caso.
+TÍTULO V
+Garantías jurisdiccionales
+Artículo ciento veinticuatro.  
+Con arreglo a lo previsto en el artículo treinta y dos, párrafo segundo, del Fuero de los 
+Españoles, nadie podrá ser expropiado, sino por causas de utilidad pública o interés social, 
+previa la correspondiente indemnización y de conformidad con lo dispuesto en las Leyes.
+Artículo ciento veinticinco.  
+Siempre que sin haberse cumplido los requisitos sustanciales de declaración de utilidad 
+pública o interés social, necesidad de ocupación y previo pago o depósito, según proceda, 
+en los términos establecidos en esta Ley, la Administración ocupare o intentase ocupar la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1939 –
+cosa objeto de la expropiación, el interesado podrá utilizar, aparte de los demás medios 
+legales procedentes, los interdictos de retener y recobrar, para que los Jueces le amparen y, 
+en su caso, le reintegren en su posesión amenazada o perdida.
+Artículo ciento veintiséis.  
+1. Contra la resolución administrativa que ponga fin al expediente de expropiación o a 
+cualquiera de las piezas separadas, se podrá interponer recurso contencioso-administrativo, 
+con excepción del caso previsto en el número tercero del artículo veintidós.
+2. Asimismo ambas partes podrán interponer recurso contencioso-administrativo contra 
+los acuerdos que sobre el justo precio se adopten. En este caso el recurso deberá fundarse 
+en lesión cuando la cantidad fijada como justo precio sea inferior o superior en más de una 
+sexta parte al que en tal concepto se haya alegado por el recurrente o en trámite oportuno.
+3. En todo caso, el recurso podrá fundarse en vicio sustancial de forma o en la violación 
+u omisión de los preceptos establecidos en la presente Ley.
+4. Se considerarán de turno preferente los recursos comprendidos en este artículo.
+Artículo ciento veintisiete.  
+Firme la sentencia dictada en vía contencioso-administrativa, se remitirán copias de la 
+misma al Ministerio interesado, a la Presidencia del Gobierno y al de Hacienda, a los efectos 
+oportunos.
+Si la sentencia se refiere a Entidades locales, se ejecutará con arreglo a su legislación 
+especial.
+Artículo ciento veintiocho.  
+En todos aquellos casos en que, con arreglo a esta Ley, la Administración esté obligada 
+a indemnizar daños y perjuicios, la jurisdicción competente será la contencioso-
+administrativa.
+Disposición adicional.  
+En caso de nulidad del expediente expropiatorio, independientemente de la causa última 
+que haya motivado dicha nulidad, el derecho del expropiado a ser indemnizado estará 
+justificado siempre que éste acredite haber sufrido por dicha causa un daño efectivo e 
+indemnizable en la forma y condiciones del artículo 139 de la Ley 30/1992, de 26 de 
+noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento 
+Administrativo Común.
+
+## Ficha `sub_div_020` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:b6ae99083c96 · fuente: - · ingesta: - -->
+
+Artículo 25.  
+Una vez reconocida formalmente la necesidad de ocupación, la adquisición por mutuo 
+acuerdo con cargo a fondos públicos se ajustará a los trámites siguientes:
+a) Propuesta de la Jefatura del servicio encargado de la expropiación, en la que se 
+concrete el acuerdo a que se ha llegado con el propietario, con remisión de los antecedentes 
+y características que permitan apreciar el valor del bien objeto de la expropiación.
+b) Informe de los servicios técnicos correspondientes en relación con el valor del bien 
+objeto de la expropiación.
+c) Fiscalización del gasto por la Intervención.
+d) Acuerdo del Ministro o, en su caso, del órgano competente de la Corporación Local o 
+Entidad respectiva.
+
+Artículo 26.  
+El acuerdo de adquisición se entenderá como partida alzada por todos conceptos, y el 
+pago del precio, libre de toda clase de gastos e impuestos, a tenor de lo dispuesto en el 
+artículo 49 de la Ley, sin que proceda el pago del premio de afección a que se refiere el 
+artículo 47.
+
+Artículo 27.  
+1. Transcurridos quince días sin resolver acerca de la adquisición por mutuo acuerdo, se 
+iniciará el expediente ordinario a que se refieren los artículos siguientes. A tal fin, los 
+beneficiarios de la expropiación propondrán al Gobernador civil de la provincia o autoridad 
+competente, en su caso, la iniciación del expediente de justiprecio, remitiéndole las 
+actuaciones a que se refiere el párrafo primero del artículo 29.
+2. Sin embargo, la fijación del precio por mutuo acuerdo puede verificarse en cualquier 
+momento del expediente hasta que el Jurado de Expropiación decida acerca del justo precio 
+y, producido el mutuo acuerdo, quedarán sin efecto las actuaciones que se hubieran 
+verificado, relativas a la determinación del mismo.
+Sección 2.ª Del expediente ordinario para la determinación del justo precio
+
+Artículo 28.  
+El expediente de justiprecio a que se refiere el capítulo III de la Ley se entenderá 
+iniciado, a todos los efectos legales, el día siguiente a aquél en que haya adquirido firmeza el 
+acuerdo declaratorio de la necesidad de la ocupación, con independencia de la fecha en que 
+la Administración expropiante extienda la correspondiente diligencia de apertura. En 
+consecuencia, a continuación de la misma, se fijará por la Administración la fecha legal de 
+iniciación del expediente, a la que deberán referirse todas las tasaciones de los bienes o 
+derechos expropiados, con arreglo a lo ordenado por el párrafo primero del artículo 36 de la 
 Ley.
 
-Disposición adicional decimonovena.  Régimen jurídico del Banco de España.
-
-El Banco de España en su condición de banco central nacional se regirá, en primer
-
-término, por lo dispuesto en el Tratado de Funcionamiento de la Unión Europea, los
-
-Estatutos del Sistema Europeo de Bancos Centrales y del Banco Central Europeo, el
-
-Reglamento (UE) n.º 1024/2013 del Consejo, de 15 de octubre de 2013 y la Ley 13/1994,
-
-de 1 de junio, de Autonomía del Banco de España.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2136 –
-
-En lo no previsto en las referidas normas y en cuanto sea compatible con su naturaleza y
-
-funciones será de aplicación lo previsto en la presente Ley.
-
-Disposición adicional vigésima.  Régimen jurídico del Fondo de Reestructuración
-
-Ordenada Bancaria.
-
-El Fondo de Reestructuración Ordenada Bancaria tendrá la consideración de autoridad
-
-administrativa independiente de conformidad con lo previsto en esta Ley.
-
-Disposición adicional vigesimoprimera.  Órganos Colegiados de Gobierno.
-
-Las disposiciones previstas en esta Ley relativas a los órganos colegiados no serán de
-
-aplicación a los órganos Colegiados del Gobierno de la Nación, los órganos colegiados de
-
-Gobierno de las Comunidades Autónomas y los órganos colegiados de gobierno de las
-
-Entidades Locales.
-
-Disposición adicional vigesimosegunda.  Actuación administrativa de los órganos
-
-constitucionales del Estado y de los órganos legislativos y de control autonómicos.
-
-La actuación administrativa de los órganos competentes del Congreso de los Diputados,
-
-del Senado, del Consejo General del Poder Judicial, del Tribunal Constitucional, del Tribunal
-
-de Cuentas, del Defensor del Pueblo, de las Asambleas Legislativas de las Comunidades
-
-Autónomas y de las instituciones autonómicas análogas al Tribunal de Cuentas y al Defensor
-
-del Pueblo, se regirá por lo previsto en su normativa específica, en el marco de los principios
-
-que inspiran la actuación administrativa de acuerdo con esta Ley.
-
-Disposición adicional vigesimotercera.  Régimen jurídico aplicable a la entidad pública
-
-empresarial Sociedad de Salvamento y Seguridad Marítima.
-
-La Sociedad de Salvamento y Seguridad Marítima (SASEMAR) preservará su naturaleza
-
-de entidad pública empresarial y, con las especialidades contenidas en su legislación
-
-específica, se regirá por las disposiciones aplicables a dichas entidades en la Ley 40/2015,
-
-de 1 de octubre, de Régimen Jurídico del Sector Público, a excepción de lo dispuesto en los
-
-artículos 103.1 y 107.3 de la Ley, exclusivamente en lo que se refiere a la financiación
-
-mayoritaria con ingresos de mercado.
-
-Disposición adicional vigesimocuarta.  Régimen jurídico aplicable a la entidad pública
-
-empresarial Centro para el Desarrollo Tecnológico e Industrial.
-
-El Centro para el Desarrollo Tecnológico e Industrial (CDTI) preservará su naturaleza de
-
-entidad pública empresarial y, con las especialidades contenidas en su legislación
-
-específica, se regirá por las disposiciones aplicables a dichas entidades en la Ley 40/2015,
-
-de 1 de octubre, de Régimen Jurídico del Sector Público, a excepción de lo dispuesto en los
-
-artículos 103.1 y 107.3 de la Ley, exclusivamente en lo que se refiere a la financiación
-
-mayoritaria con ingresos de mercado.
-
-Disposición adicional vigesimoquinta.  Régimen jurídico aplicable a los administradores
-
-generales de infraestructuras ferroviarias.
-
-Los administradores generales de infraestructuras ferroviarias preservarán su naturaleza
-
-de entidades públicas empresariales y, con las especialidades contenidas en su legislación
-
-propia, se regirán por la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector del
-
-Sector Público a excepción de lo dispuesto en los artículos 103.1 y 107.3 de dicha Ley,
-
-exclusivamente en lo que se refiere a la financiación mayoritaria con ingresos de mercado.
-
-Disposición adicional vigesimosexta.  Régimen jurídico aplicable a SEPES, Entidad
-
-Pública Empresarial del Suelo.
-
-SEPES, Entidad Pública Empresarial de Suelo, preservará su naturaleza de entidad
-
-pública empresarial y, con las especialidades contenidas en su legislación específica, se
-
-regirá por las disposiciones aplicables a dichas entidades en la Ley 40/2015, de 1 de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2137 –
-
-octubre, de Régimen Jurídico del Sector Público, a excepción de lo dispuesto en los artículos
-
-103.1 y 107.3 de la Ley, exclusivamente en lo que se refiere a la financiación mayoritaria con
-
-ingresos de mercado.
-
-Disposición adicional vigesimoséptima.  Régimen jurídico aplicable a la Entidad Pública
-
-Empresarial Red.es.
-
-La Entidad Pública Empresarial Red.es preservará su naturaleza de entidad pública
-
-empresarial y, con las especialidades contenidas en su legislación específica, se regirá por
-
-las disposiciones aplicables a dichas entidades en la Ley 40/2015, de 1 de octubre, de
-
-Régimen Jurídico del Sector Público, a excepción de lo dispuesto en los artículos 103.1 y
-
-107.3 de la Ley, exclusivamente en lo que se refiere a la financiación mayoritaria con
-
-ingresos de mercado.
-
-Disposición adicional vigesimoctava.  Régimen jurídico aplicable a la entidad pública
-
-empresarial Instituto para la Diversificación y Ahorro de la Energía.
-
-El Instituto para la Diversificación y Ahorro de la Energía (IDAE) preservará su naturaleza
-
-de entidad pública empresarial y, con las especialidades contenidas en su legislación
+Artículo 29.  
+1. La pieza separada a que se refiere el artículo 26 de la Ley se iniciará con un extracto 
+de las actuaciones practicadas para la fijación por mutuo acuerdo del precio de adquisición, 
+así como del resultado del mismo.
+2. A continuación figurará la descripción exacta del bien concreto que haya de 
+expropiarse, a tenor de lo dispuesto en el artículo 26 de la Ley. Esta descripción deberá ser 
+idéntica a la contenida en el acuerdo de necesidad de ocupación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1949 –
+
+Artículo 30.  
+A los efectos del artículo 29 de la Ley, y al requerir la Administración a los propietarios 
+para que presenten su hoja de apremio deberá darles traslado igualmente de la fecha legal 
+de iniciación del expediente de justiprecio, pudiendo aquéllos, al presentarle, discutir la 
+procedencia de adoptar la expresada fecha, razonando, en su caso, la fijación de otra.
+
+Artículo 31.  
+Los peritos de que trata el número segundo del artículo 29 de la Ley habrán de tener 
+título profesional expedido por el Estado, de acuerdo con la especialidad de la materia sobre 
+que hayan de dictaminar. Todos ellos deberán haber ejercido su profesión por espacio de un 
+año con anterioridad a la fecha en que sean requeridos por el particular para la confección 
+de la hoja de aprecio. Si el nombramiento no reuniera estas condiciones, la Administración la 
+admitirá como si estuviere firmada exclusivamente por el propietario.
+Sección 3.ª Del Jurado de expropiación
+
+Artículo 32.  
+1. Cuando los bienes objeto de la expropiación fueren distintos de los enumerados en el 
+apartado b) del artículo 32 de la Ley será Vocal del Jurado de Expropiación el Ingeniero 
+industrial designado por la respectiva Delegación de Industria, si se tratare de instalaciones 
+industriales, y, en los demás casos, aquel funcionario técnico más idóneo, a juicio de la 
+entidad expropiante.
+2. A los efectos de lo dispuesto en el artículo 33 de la Ley, apartado tercero, los 
+miembros de los Jurados de Expropiación serán compatibles con la defensa o el 
+asesoramiento de los particulares en los expedientes de expropiación. Los funcionarios a 
+que se refieren los apartados a), b) y d) del artículo 32 de la Ley no podrán prestar servicio 
+en las Cámaras Oficiales Sindicales Agrarias o en la C.N.S.
+3. Aparte de estas incompatibilidades de carácter general, los miembros del Jurado de 
+Expropiación deberán abstenerse de intervenir en las valoraciones cuando el expediente 
+sometido al mismo afecte a parientes dentro de cuarto grado de consanguinidad o segundo 
+de afinidad con aquéllos, o cuando tengan algún derecho o interés sobre los bienes objeto 
+de expropiación.
+4. En el supuesto previsto en el párrafo anterior, se procederá a su sustitución, bien de 
+oficio o a instancia de parte, con arreglo a lo dispuesto en el artículo siguiente.
+
+## Ficha `sub_div_021` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:ac5ec90203b3 · fuente: - · ingesta: - -->
+
+§ 43
+Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento 
+de la Ley de Expropiación Forzosa
+Ministerio de Justicia
+«BOE» núm. 160, de 20 de junio de 1957
+Última modificación: 6 de noviembre de 1999
+Referencia: BOE-A-1957-7998
+La Ley de Expropiación Forzosa, aprobada el dieciséis de diciembre de mil novecientos 
+cincuenta y cuatro, determinó, en su disposición final segunda, la publicación del 
+Reglamento general para el desarrollo de las normas sustantivas y de su adecuada 
+aplicación.
+En su virtud, a propuesta del Ministro de Justicia, de conformidad con el dictamen 
+emitido por el Consejo de Estado y previa deliberación del Consejo de Ministros,
+DISPONGO:
+Artículo único.  
+Se aprueba el Reglamento de la Ley de Expropiación Forzosa, de fecha dieciséis de 
+diciembre de mil novecientos cincuenta y cuatro, que a continuación se inserta.
+REGLAMENTO DE LA LEY DE EXPROPIACIÓN FORZOSA
+TÍTULO I
+Principios generales
+CAPÍTULO ÚNICO
+
+Artículo 1.  
+1. Toda la intervención administrativa que implique privación singular de la propiedad, 
+derechos o intereses patrimoniales legítimos, a que se refiere el artículo primero de la Ley, 
+es una expropiación forzosa a todos los efectos, y específicamente, a los de exigencia de 
+habilitación legal, de sometimiento a procedimiento formal y de garantía jurisdiccional frente 
+a la misma.
+2. La enumeración de los supuestos de privación singular de la propiedad, derechos o 
+intereses patrimoniales legítimos que hace el artículo primero de la Ley, tiene carácter 
+enunciativo y no excluye la posibilidad de otros distintos, a los fines de la calificación del 
+párrafo anterior.
+NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
+ADMINISTRACIÓN CIVIL DEL ESTADO
+– 1942 –
+3. En las excepciones del párrafo segundo del artículo primero de la Ley, se comprenden 
+las relativas a ventas forzosas de cualquier artículo objeto de intervención económica.
+
+Artículo 2.  
+Las expropiaciones de facultades parciales del dominio o de derechos o intereses 
+legítimos que, no habiendo sido reguladas por los títulos III y IV de la Ley, estén autorizadas 
+por normas con rango de Ley, se regirán:
+1.° Por tales disposiciones especiales, en cuanto a la extensión, procedimiento y, en su 
+caso, normas de valoración.
+2.° Por la Ley general y por este Reglamento, preceptivamente, en cuanto a garantías 
+jurisdiccionales, intervención del Jurado de Expropiación, responsabilidad por demora y 
+reversión.
+3.° Subsidiariamente, cuando se apliquen las normas especiales referidas en el número 
+primero, por las disposiciones generales de la Ley y de este Reglamento.
+
+Artículo 3.  
+1. A los efectos del presente Reglamento, se entiende por expropiante el titular de la 
+potestad expropiatoria; por beneficiario, el sujeto que representa el interés público o social 
+para cuya realización está autorizado a instar de la Administración expropiante el ejercicio de 
+la potestad expropiatoria, y que adquiere el bien o derecho expropiados, y por expropiado, el 
+propietario o titular de derechos reales e intereses económicos directos sobre la cosa 
+expropiable, o titular del derecho objeto de la expropiación.
+2. El Estado, la Provincia y el Municipio, dentro de sus respectivas competencias, son los 
+únicos titulares de la potestad de expropiar.
+3. El Estado ejercita esta potestad por medio de sus órganos competentes en cada caso. 
+Corresponde al Gobernador civil la representación ordinaria del Estado en los expedientes 
+expropiatorios, salvo en los casos en que la Ley, este Reglamento o norma especial con 
+rango de Decreto hayan establecido la competencia de autoridad distinta.
+4. Cuando expropie la Provincia o el Municipio, corresponde, respectivamente, a la 
+Diputación Provincial o al Ayuntamiento en pleno, adoptar los acuerdos en materia de 
+expropiación que conforme a la Ley o a este Reglamento tengan carácter de recurribles vía 
+administrativa o contenciosa. En los demás casos, la representación de estas entidades 
+corresponde al Presidente de la Diputación y al Alcalde, sin perjuicio de la competencia del 
+Gobernador civil en el supuesto regulado por el artículo 18 de la Ley general. Estos 
+principios no serán de aplicación en cuanto las normas de régimen local o de urbanismo, a 
+que se refiere el artículo 85 de la Ley, establezcan criterios especiales de competencia.
+
+Artículo 4.  
+Cuando no concurran en el mismo sujeto las cualidades de expropiante y beneficiario, el 
+titular de la potestad expropiatoria corresponderá ejercerla en favor del beneficiario, a 
+instancia del mismo; decidir ejecutoriamente en cuanto a la procedencia y extensión de las 
+obligaciones del beneficiario respecto al expropiado y adoptar todas las demás resoluciones 
+que impliquen ejercicio de dicha potestad, sin perjuicio de la intervención, facultades y 
+obligaciones que al beneficiario atribuye el artículo siguiente.
+
+## Ficha `sub_div_022` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
+<!-- hash:c13cdc0567f8 · fuente: - · ingesta: - -->
+
+Disposición final primera.  
+La presente Ley entrará en vigor a los cuatro meses de su promulgación.
+Disposición final segunda.  
+Dentro de los seis meses de la entrada en vigor se dictará el Reglamento general para la 
+aplicación de la Ley.
+Disposición final tercera.  
+Quedan derogadas cuantas disposiciones se opongan a lo dispuesto en la misma, y 
+autorizado el Gobierno para que, a propuesta de una Comisión designada por el Ministro de 
+Justicia, determine mediante Decreto cuáles de las disposiciones vigentes sobre 
+expropiación forzosa habrán de continuar en vigor.
+Disposición transitoria.  
+Los expedientes de expropiación iniciados antes de la entrada en vigor de la presente 
+Ley se regirán por la legislación anterior. No obstante, si el particular y la Entidad afectados 
+por la expropiación lo solicitaren durante la tramitación del expediente, y una vez en vigor NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1940 –
+esta Ley, será aplicable la nueva legislación, siguiéndose en ese supuesto los trámites y 
+normas que en la misma se establecen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 42  Ley sobre expropiación forzosa
+– 1941 –
+
+## Ficha `sub_div_023` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:505d978948e9 · fuente: - · ingesta: - -->
+
+Artículo 13.  
+Si la expropiación afectare a bienes muebles, la utilidad pública o interés social deberá 
+declararse expresa y concretamente en cada caso, mediante Ley, salvo que en otra se haya 
+autorizado la expropiación para una categoría o clase especial de bienes, en cuyo supuesto 
+bastará Decreto acordado en Consejo de Ministros.
+
+Artículo 14.  
+La declaración de industria de interés nacional llevará aneja, sin otro requisito, la de 
+utilidad pública de las obras o servicios necesarios para el emplazamiento, instalación o 
+ampliación de la misma, en los términos y con las condiciones que establece la Ley de 24 de 
+octubre de 1939.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1945 –
+CAPÍTULO II
+La necesidad de ocupación de los bienes o de adquisición de derechos
+
+Artículo 15.  
+1. La declaración de utilidad pública o interés social, de un fin, obra o servicio, autoriza a 
+la Administración para resolver sobre la necesidad concreta de ocupar los bienes o adquirir 
+los derechos que resulten estrictamente indispensables para la realización de aquéllos, 
+ajustándose al procedimiento que se establece en el presente capítulo.
+2. Si la ocupación hubiere de extenderse a bienes que puedan resultar indispensables 
+para previsibles ampliaciones, se entenderá que los mismos quedan afectos al fin, obra o 
+servicio determinantes de la expropiación, sin que puedan ser calificados de partes 
+sobrantes a los efectos del artículo 54 de la Ley.
+
+Artículo 16.  
+1. La Administración expropiante o el beneficiario de la expropiación, en su caso, a 
+través de aquélla, deberá formular una relación concreta e individualizada de los bienes o 
+derechos cuya ocupación o disposición se consideren necesarias, así como, si procediere, 
+de los imprescindibles para las ampliaciones de la obra, servicio o finalidad determinante de 
+la expropiación. Se exceptúan de este trámite los proyectos aprobados reglamentariamente, 
+cuando los mismos comprendieran la descripción material de los bienes o derechos 
+necesarios.
+2. En la relación se expresará el estado material y jurídico de cada uno de los bienes o 
+derechos, los nombres de los propietarios o de sus representantes, con indicación de su 
+residencia y domicilio, y los de cuantos sean titulares de algún derecho o interés 
+indemnizable, afectados a la expropiación.
+3. Cuando la ejecución de la obra o servicio requiera la comprobación previa de los 
+bienes que hayan de resultar afectados por la ocupación, la relación se formulará una vez 
+realizadas las operaciones que permitan la individualización concreta de las cosas o 
+derechos necesarios, así como la de sus titulares, según lo dispuesto en el párrafo anterior.
+4. En este último caso, las autoridades gubernativas, como las entidades y particulares 
+afectados, deberán prestar su colaboración y permitir las operaciones de replanteo y 
+comprobación que los técnicos de la Administración consideren convenientes realizar.
+
+Artículo 17.  
+1. La Administración expropiante, a través del Gobernador civil o de la autoridad 
+competente en cada caso, hará pública la relación de los bienes y derechos, para que dentro 
+de un plazo de quince días, contados a partir de la última de las publicaciones a que se 
+refiere el párrafo siguiente, puedan los interesados formular alegaciones sobre la 
+procedencia de la ocupación o disposición de los bienes y su estado material o legal.
+2. A los expresados efectos, cuando las expropiaciones sean realizadas por el Estado, la 
+relación de los bienes y derechos de necesaria ocupación o disposición deberá publicarse en 
+el «Boletín Oficial del Estado», en el de la provincia o provincias respectivas y en uno de los 
+diarios de mayor circulación en éstas, si los hubiere. Igualmente, se remitirá copia de la 
+relación a los Ayuntamientos en cuyo término radiquen las cosas objeto de la expropiación, 
+para que la fijen en el tablón de anuncios.
+
+Artículo 18.  
+1. Los titulares de derechos afectados por la expropiación podrán, durante el transcurso 
+del plazo fijado en el artículo anterior, aportar cuantos datos permitan la rectificación de los 
+posibles errores que se estimen cometidos en la relación que se hubiere hecho pública.
+2. En los casos de oposición a la ocupación o a la disposición de los bienes o derechos, 
+por motivos de forma o de fondo, deberán señalarse los fundamentos de la misma y los 
+razonamientos que puedan aconsejar la estimación como preferentes y convenientes al fin 
+de la expropiación de otros bienes y derechos no figurados en la relación publicada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1946 –
+3. A los solos efectos de la subsanación de errores en la descripción material y legal de 
+los bienes, cualquier persona natural o jurídica, podrá comparecer ante la Alcaldía, Gobierno 
+civil u organismo competente para alegar y ofrecer cuantos antecedentes o referencias 
+sirvan de fundamento para las rectificaciones que procedan.
+
+Artículo 19.  
+1. Al finalizar el plazo de alegaciones, se abrirá otro de veinte días en el que se 
+cumplirán los siguientes trámites:
+a) Examen y calificación de los fundamentos de la oposición a la necesidad de la 
+ocupación de los bienes o derechos afectados por la relación hecha pública.
+b) Rectificación y complemento de los datos que, sobre la titularidad de los bienes o 
+derechos, y sus características materiales o legales, procediere como resultado de las 
+alegaciones de los particulares comparecientes.
+c) Incorporación al expediente, cuando hubiere lugar, de certificaciones u otros 
+documentos de comprobación que, al efecto, se extienden por los Registros de la Propiedad, 
+Fiscales u otras dependencias públicas.
+2. Cumplidos los trámites a que se refiere el párrafo anterior, y dentro del plazo fijado en 
+el mismo, se resolverá, previo informe de la Abogacía del Estado, sobre la necesidad de la 
+ocupación, debiendo relacionarse detalladamente en el acuerdo los bienes y derechos 
+afectados, así como los titulares de los mismos con los que hayan de entenderse los 
+sucesivos trámites del expediente.
+3. La condición de interesados, sólo se reconocerá a las personas definidas en los 
+artículos 3 y 4 de la Ley y 6 y 7 de este Reglamento.
+
+## Ficha `sub_div_024` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:facc544706f4 · fuente: - · ingesta: - -->
+
+Artículo 20.  
+1. El acuerdo de necesidad de ocupación, que será publicado y notificado a los 
+expropiados, inicia el expediente expropiatorio.
+2. La publicación de dicho acuerdo tendrá lugar en igual forma que la establecida en el 
+artículo 17 para el trámite de información pública.
+3. La notificación individual será preceptiva respecto de los expropiados, en la parte 
+exclusiva que pueda afectarles, y podrá realizarse en las formas siguientes:
+a) Por entrega al interesado o a su representante, en su domicilio, por agente público, 
+del traslado de la resolución administrativa; si no fuere hallado, se hará la notificación al 
+familiar, empleado o sirviente, mayor de edad, que se encontrare en el domicilio del 
+destinatario de la notificación, o a un vecino, a presencia y firma en uno y otro caso, de otros 
+dos vecinos.
+b) Por el Servicio de Correos en la modalidad denominada de certificado con acuse de 
+recibo.
+4. En los casos de indeterminación o desconocimiento de los titulares o de sus 
+domicilios, la notificación habrá de realizarse simultáneamente por edictos en el «Boletín 
+Oficial» de la provincia y en el tablón de anuncios del Ayuntamiento, en cuyo término 
+radiquen los bienes.
+5. La notificación individual, en cualquiera de las formas enumeradas, deberá contener el 
+texto íntegro de la resolución a que se refiere y especificar los recursos que, en su caso, 
+procedan contra la misma, autoridad u Organismo ante que hayan de formularse y plazo 
+concedido para su interposición.
+6. La omisión o error en la notificación de cualquiera de los requisitos expresados 
+producirá su nulidad, salvo que el particular interesado hubiera utilizado en tiempo y forma 
+los recursos procedentes.
+7. Los particulares afectados por la resolución administrativa que acuerde la necesidad 
+de la ocupación de bienes o derechos, podrán deducir los recursos que estimen 
+procedentes, aunque no fuera de los expresados en la notificación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1947 –
+
+Artículo 21.  
+1. El acuerdo de necesidad de ocupación podrá impugnarse mediante recurso alzada 
+ante el titular del Departamento al que pertenezca la competencia de la obra, fin o servicio 
+determinante de la expropiación.
+2. El recurso podrán deducirlo los interesados en el respectivo procedimiento 
+expropiatorio y cuantos hubieren comparecido en el trámite anterior de información pública.
+3. El plazo para la interposición del recurso será de diez días, contando a partir de la 
+fecha de notificación del acuerdo.
+4. El recurso habrá de resolverse en el plazo de veinte días.
+5. La interposición del recurso de alzada producirá efectos suspensivos en tanto no se 
+notifique su resolución, que habrá de ser expresa en todo caso.
+6. El procedimiento continuará su tramitación en cuanto se refiera a los bienes o 
+derechos cuyos titulares no hubieren deducido el recurso de alzada contra el acuerdo de la 
+necesidad de ocupación.
+
+Artículo 22.  
+1. En los casos en que la finalidad de la expropiación sólo requiera la necesidad de 
+ocupación de parte de una finca rústica o urbana de tal modo que, a consecuencia de la 
+misma, resulte antieconómico para el propietario la conservación de la parte de la finca no 
+afectada, podrá el titular interesado solicitar de la Administración que la expropiación 
+comprenda su totalidad.
+2. En la solicitud deberán exponerse las causas concretas determinantes de los 
+perjuicios económicos, tanto por la alteración de las condiciones fundamentales de la finca, 
+como de sus posibilidades de aprovechamiento rentable.
+3. El Gobernador civil o la autoridad competente, en su caso, resolverá la solicitud en el 
+plazo de diez días.
+4. La resolución podrá impugnarse mediante recurso de alzada, que se regirá por lo 
+dispuesto en el artículo anterior.
+5. Contra la resolución ministerial no se dará el recurso contencioso-administrativo, pero 
+se estará a lo dispuesto en el artículo 46 de la Ley en cuanto se refiera a la valoración de los 
+perjuicios derivados de la expropiación parcial.
+
+Artículo 23.  
+1. En las ocupaciones y expropiaciones de bienes de la Iglesia católica se estará a lo 
+dispuesto en el artículo XXII del vigente Concordato. A tal fin, además de aplicarse el 
+procedimiento regulado en este Reglamento, el Jurado de Expropiación antes de resolver 
+definitivamente sobre el justiprecio, dará audiencia por plazo de ocho días a la autoridad 
+eclesiástica, manifestando la cuantía de la indemnización que se propone fijar.
+2. Cuando la Iglesia fuere beneficiaria de la expropiación con arreglo a lo previsto en el 
+artículo 2 de la Ley, se aplicará el procedimiento regulado en este título y tendrá en el mismo 
+las facultades previstas en el artículo quinto.
+
+Artículo 24.  
+1. Las normas del presente capítulo sobre publicación de edictos en los «Boletines 
+Oficiales» y tablón de anuncios de los Ayuntamientos; anuncios en periódicos; notificaciones; 
+plazos y su cómputo, que será siempre de días hábiles y a contar desde el día siguiente al 
+de notificación o publicación y las que se refieren a interposición, trámite y resolución de 
+recursos, serán observadas y aplicadas en distintas actuaciones a que se refiere este 
+Reglamento, salvo que expresamente se disponga lo contrario.
+2. Los periódicos diarios en que se inserten los edictos o anuncios a que se refiere la Ley 
+y este Reglamento, percibirán solamente el 50 por 100 del importe de las tarifas oficiales 
+aprobadas por la Dirección General de Prensa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1948 –
+CAPÍTULO III
+De la determinación del justo precio
+Sección 1.ª De la determinación por mutuo acuerdo
+
+## Ficha `sub_div_025` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:01505d7d63b3 · fuente: - · ingesta: - -->
+
+Artículo 5.  
+1. Corresponderá a las personas o entidades que ostenten la condición de beneficiarios 
+de la expropiación forzosa solicitar de la respectiva Administración expropiante la iniciación 
+del expediente expropiatorio en su favor, para lo que deberán justificar plenamente la 
+procedencia legal de la expropiación y su cualidad de beneficiarios, pudiendo la 
+Administración expropiante pedirles cuantas justificaciones estime pertinentes y efectuar por 
+sus propios medios las comprobaciones necesarias.
+2. En el curso del expediente tendrán atribuidas los beneficiarios las siguientes 
+facultades y obligaciones:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1943 –
+1.° Como parte en el expediente expropiatorio, impulsar el procedimiento e informar a su 
+arbitrio sobre las incidencias y pronunciamientos del mismo.
+2.° Formular la relación a que se refiere el artículo 17 de la Ley.
+3.° Convenir libremente con el expropiado la adquisición amistosa a que se refiere el 
+artículo 24 de la Ley.
+4.° Actuar en la pieza separada de justiprecio, a los efectos de presentar la hoja de 
+aprecio a que se refiere el artículo 30 de la Ley, y de aceptar o rechazar la valoración 
+propuesta por los propietarios.
+5.° Pagar o consignar, en su caso, la cantidad fijada como justo precio.
+6.° Abonar las indemnizaciones de demora que legalmente procedan por retrasos que le 
+sean imputables.
+7.° Las obligaciones y derechos derivados de la reversión; y
+8.° Los demás derechos y obligaciones establecidos en la Ley y en este Reglamento.
+
+Artículo 6.  
+1. La determinación de la persona o entidad a la que conviene el carácter de expropiado 
+en los expedientes expropiatorios se ajustará a lo dispuesto en los artículos 3 a 7 de la Ley.
+2. Los titulares de derechos o intereses sobre el bien expropiado, salvo los arrendatarios 
+rústicos o urbanos, no percibirán indemnización independiente, sin perjuicio de que puedan 
+hacerlos valer sobre el justo precio derivado de la expropiación principal.
+
+Artículo 7.  
+Para que, conforme al artículo 7 de la Ley, se opere formalmente en el expediente 
+expropiatorio la subrogación del adquirente de un bien o derecho en curso de expropiación, 
+deberá ponerse en conocimiento de la Administración el hecho de la transmisión y el nombre 
+y domicilio del nuevo titular. A estos efectos únicamente serán tomadas en consideración las 
+transmisiones judiciales, las inter vivos que consten en documento público y las mortis causa 
+respecto de los herederos o legatarios.
+
+Artículo 8.  
+1. Conforme al artículo octavo de la Ley, la expropiación extingue todas las cargas y 
+derechos anteriores sobre el bien expropiado, que se convierten, por ministerio de la ley, en 
+derechos sobre el justo precio, con la salvedad consignada en el artículo 6 de este 
+Reglamento.
+2. Cuando no exista acuerdo en la distribución del justo precio entre los distintos titulares 
+de derecho o intereses, la Administración procederá a consignar la cantidad total en la Caja 
+General de Depósitos hasta que se resuelvan las discrepancias entre los mismos.
+
+Artículo 9.  
+1. No obstante lo dispuesto en el artículo anterior, podrá conservarse algún derecho 
+sobre el bien expropiado, siempre que resultase compatible con el fin a que tal bien haya de 
+quedar afectado como consecuencia de la expropiación.
+2. Corresponde a la Administración la decisión sobre la subsistencia del derecho, 
+debiendo oír previamente al titular expropiado principal y al del derecho cuya continuación se 
+propone. Su valoración es de la competencia del Jurado con arreglo a las normas generales.
+3. Las reglas de este artículo no serán de aplicación en los casos en que directamente 
+se promueva una expropiación parcial de facultades limitadas del dominio o de derechos, en 
+cuyo caso se estará a lo dispuesto en el artículo 2 de este Reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1944 –
+TÍTULO II
+Procedimiento general
+CAPÍTULO I
+De los requisitos previos a la expropiación forzosa
+
+Artículo 10.  
+La declaración de utilidad pública e interés social a que se refiere el artículo noveno de la 
+Ley llevará consigo la autorización para expropiar los bienes o derechos necesarios para la 
+realización de las obras o el establecimiento de los servicios.
+
+Artículo 11.  
+1. Si los bienes objeto de la expropiación fueren inmuebles, la declaración de utilidad 
+pública deberá hacerse mediante Ley aprobada en Cortes.
+2. No será necesaria la promulgación de una Ley formal, en los siguientes casos:
+a) Cuando se trate de obras y servicios comprendidos en los planes del Estado, 
+Provincia o Municipio aprobados con los requisitos legales, en los que se entenderá implícita 
+aquella declaración. La realización concreta de los planes del Estado deberá ser acordada 
+por Orden ministerial, y los de la Provincia o Municipio, por los Organismos competentes.
+b) Cuando por Ley se haya declarado genéricamente la utilidad pública para categorías o 
+clases determinadas de obras, servicios o concesiones, bastará el reconocimiento de la 
+utilidad pública en cada caso concreto, mediante Decreto acordado en Consejo de Ministros, 
+salvo que las Leyes que las regulen hubieran dispuesto otra cosa.
+c) Cuando en las disposiciones especiales que regulen las expropiaciones a que se 
+refieren los artículos 85 y 97 de la Ley se establezca forma distinta en cuanto a la 
+declaración de utilidad pública.
+
+Artículo 12.  
+1. El interés social como causa legitimadora de la expropiación deberá ser declarado 
+expresa y singularmente mediante Ley en cada caso.
+2. No obstante, cuando en virtud de Ley se hubiere declarado genéricamente el interés 
+social de categorías o clases determinadas de obras, servicios o concesiones, a los fines 
+específicos del artículo 31 del Fuero de los Españoles, aquella declaración llevará implícita la 
+facultad expropiatoria y bastará el Decreto acordado en Consejo de Ministros para su 
+aplicación en cada caso concreto.
+3. Asimismo, se entenderá que existe causa de interés social a los efectos expropiatorios 
+y, por tanto, no será necesario el requisito de su previa declaración formal en los supuestos 
+previstos en los artículos 71 y 72 de la Ley.
+
+## Ficha `sub_div_026` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:6ac2e6dee0d4 · fuente: - · ingesta: - -->
+
+Artículo 33.  
+1. Las causas de abstención señaladas en el párrafo 3 del artículo anterior, lo serán de 
+recusación, pudiendo ser alegadas por el expropiado o el beneficiario. El escrito de 
+recusación habrá de presentarse por quien sea parte en el expediente de expropiación, 
+debidamente razonado y con expresión de la causa en que se ampare.
+2. Si el miembro a que se refiera encuentra justificada la misma, y el Jurado lo aprobara, 
+se tendrá por recusado sin más trámites. La adopción de tal acuerdo se tomará por el Jurado 
+constituido por los demás miembros y el suplente del presunto recusado.
+3. Cuando el afectado no estimara justificada la causa, se tramitará en pieza separada el 
+incidente, al que se podrán aportar cuantos datos y pruebas conduzcan a su justa 
+resolución. Paralelamente se proseguirá el expediente de justiprecio, que no podrá 
+resolverse antes que el incidente de recusación, suspendiéndose a tal fin cuando llegue el 
+momento de su resolución por el Jurado.
+4. El Jurado, constituido con el suplente o suplentes de los presuntos recusados, 
+tramitará el expediente de justiprecio y fallará el incidente de recusación, pudiendo ordenar 
+la práctica de cuantas pruebas estime convenientes a tal fin. El incidente deberá resolverse 
+en el plazo de veinte días.
+5. Cuando se dé lugar a la recusación, se tendrá por definitivamente separado del 
+expediente principal al miembro a que afecte, no pudiéndose interponer recurso alguno.
+6. Cuando se declare no haber lugar a la misma, continuará conociendo del expediente 
+principal. Tal acuerdo será impugnable conjuntamente con el que fije el justiprecio en vía NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1950 –
+contencioso-administrativa, y será resuelto por esta jurisdicción con carácter previo, 
+debiendo anularse el acuerdo de justiprecio cuando se dé la causa de recusación y no se 
+obtenga el quórum exigido para la constitución del Jurado y la adopción del mismo sin el 
+voto del miembro afectado, retrotrayendo las actuaciones a dicho momento procesal.
+
+Artículo 34.  
+1. En los casos previstos en el artículo 32 y en los de imposibilidad física o material de 
+asistencia de cualquiera de los miembros del Jurado de Expropiación, el Presidente 
+procederá a su sustitución. A estos efectos, los Vocales mencionados en el artículo 32 de la 
+Ley, deberán tener designado, por el mismo procedimiento que para su nombramiento se 
+determina en el citado precepto, un Vocal sustituto. En consecuencia, la falta de asistencia 
+será suplida mediante la sustitución, quedando prohibida la representación de un Vocal 
+ausente por otro presente.
+2. El Presidente de la Audiencia, al designar el Magistrado Presidente del Jurado, 
+procederá al nombramiento de un suplente, cargo que deberá recaer igualmente en un 
+Magistrado de la Audiencia respectiva.
+
+Artículo 35.  
+Los Vocales comprendidos en el apartado c) del artículo 32 de la Ley se considerarán 
+funcionarios públicos en cuanto afecte al desempeño de su función en el Jurado de 
+Expropiación.
+
+Artículo 36.  
+1. La ausencia injustificada a las sesiones del Jurado de Expropiación se reputará falta 
+leve para los funcionarios del mismo cuando no sea reiterada; grave, en caso de reiteración, 
+corregida con apercibimiento, y muy grave, si la ausencia implicase abandono del servicio. 
+En todo caso, el funcionario que estuviere imposibilitado física, legal o materialmente para la 
+asistencia a cualquier sesión deberá hacerlo saber así al Presidente del Jurado o al de la 
+Audiencia, en su caso, con la suficiente antelación a fin de que se proceda a la citación del 
+sustituto.
+2. La revelación de datos que los miembros del Jurado de Expropiación conozcan por 
+razón de su cargo se considerará falta leve cuando se trate de indiscreción manifiesta, pero 
+irrelevante y no repetida, que no produzca daño al servicio o las personas; grave, cuando 
+exista reincidencia o produzca evidente perjuicio a los particulares o a la Administración o 
+entrañe riesgo notorio para el prestigio de función o el interés público, y muy grave, cuando 
+fuese evidente el daño al servicio público o al prestigio de la función, sin perjuicio de la 
+responsabilidad penal que proceda.
+3. En lo no previsto en los párrafos anteriores se aplicarán los preceptos de la Ley y del 
+Reglamento de Funcionarios Públicos relativos al régimen disciplinario.
+
+Artículo 37.  
+1. Corresponderá al Presidente del Jurado imponer la sanción de apercibimiento, de lo 
+que, en su caso, dará cuenta al Ministerio del que dependa el Vocal.
+2. En los demás casos, el Presidente pondrá los hechos en conocimiento de dicho 
+Ministerio, a efectos de la instrucción del expediente disciplinario, sin perjuicio de acordar por 
+sí mismo la suspensión preventiva del funcionario de que se trate, si lo estima conveniente, 
+en cuanto a su participación en el Jurado.
+3. Cuando la falta hubiere sido cometida por el Presidente, las facultades a que se 
+refieren los párrafos anteriores corresponderán al de la Audiencia respectiva.
+
+## Ficha `sub_div_027` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:55647a5b720c · fuente: - · ingesta: - -->
+
+Artículo 38.  
+1. El Presidente y los Vocales de los Jurados de Expropiación tendrán derecho al percibo 
+de las asistencias por las sesiones del Jurado en que participen, así como, en su caso, a las 
+dietas y gastos de viaje en las comisiones que desempeñen en cumplimento de los fines del 
+Jurado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1951 –
+2. La cuantía de las asistencias será para el Presidente y todos los Vocales, 
+respectivamente, la máxima autorizada en el vigente Reglamento de Dietas.
+3. En cuanto a las dietas y gastos de viaje, se devengarán por el Presidente y los 
+Vocales designados en los apartados a) y b) del artículo 32 de la Ley con arreglo a su 
+respectiva categoría administrativa. Los Notarios Vocales de Jurado gozarán, a estos 
+efectos, de las siguientes asimilaciones: Los de Madrid y Barcelona y los de primera se 
+considerarán incluidos en el segundo grupo del Anexo del vigente Reglamento de Dietas; los 
+de segunda y tercera, en el tercer grupo.
+4. Los Vocales a que se refiere el apartado c) del artículo 32 de la Ley quedarán 
+asimilados, a los mismos efectos, a los funcionarios del segundo o tercer grupo del vigente 
+Reglamento de Dietas, según que la ciudad sede del Jurado tenga una población igual o 
+superior a trescientos mil habitantes o sea inferior a la misma.
+5. El pago de los emolumentos o indemnizaciones a que se refieren los párrafos 1 y 2 de 
+este artículo será anticipado por los Gobiernos Civiles, a cuyo efecto se consignarán en los 
+presupuestos correspondientes los créditos necesarios, sin perjuicio de que los costos de la 
+intervención del Jurado de Expropiación en cada expediente de justiprecio sean satisfechos 
+en definitiva por las entidades expropiantes o por los beneficiarios de la expropiación, en su 
+caso.
+6. A tales efectos, las asistencias correspondientes a cada sesión del Jurado se 
+prorratearán, en su caso, entre los expedientes de justiprecio que se hayan resuelto en la 
+misma; y los gastos de viaje y las dietas se imputarán como costo del expediente de 
+justiprecio con cuyo motivo se hayan devengado.
+7. El costo definitivo de la intervención del Jurado por cada expediente de justiprecio a 
+efectos de reembolso de los Gobiernos Civiles, será determinado por el Secretario del 
+Jurado, con el visto bueno del Presidente.
+8. Los demás gastos del Jurado, tanto personales como materiales, correrán a cargo de 
+los presupuestos generales del Estado en los créditos consignados para los Gobiernos 
+Civiles.
+Sección 4.ª De la valoración
+
+Artículo 39.  
+A los efectos del artículo 34 de la Ley, el plazo para la decisión ejecutoria sobre el justo 
+precio se entenderá de ocho días hábiles y comenzará a contarse desde el siguiente al en 
+que el expediente de justo precio haya sido registrado de entrada en el Jurado Provincial de 
+Expropiación.
+
+Artículo 40.  
+La fecha límite para determinar la procedencia de abonar las mejoras efectuadas en los 
+bienes objeto de expropiación, con arreglo a los módulos señalados en el párrafo segundo 
+del artículo 36 de la Ley, será la de iniciación del expediente expropiatorio, de conformidad 
+con lo dispuesto en el artículo 28 de este Reglamento.
+
+Artículo 41.  
+1. Siempre que los bienes o derechos objeto de expropiación forzosa sean algunos de 
+los determinados específicamente en los artículos 39 a 43 de la Ley, las tasaciones del 
+propietario, de la Administración expropiante y del Jurado Provincial de Expropiación habrán 
+de practicarse según los criterios estimativos señalados en los mismos, con arreglo a su 
+respectiva naturaleza.
+2. En las hojas de aprecio se clasificarán los bienes o derechos de naturaleza distinta por 
+el mismo orden en que aparecen relacionados en los artículos citados de la Ley.
+
+Artículo 42.  
+1. Cuando se trate de expropiación de fincas rústicas, el valor de venta de las mismas 
+será el que tengan otras fincas análogas por su clase y situación en el mismo término 
+municipal o en la comarca.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1952 –
+2. Se entenderá por comarca la zona de características geográficas y económicas 
+similares en que se encuentren situados los bienes.
+
+Artículo 43.  
+En la aplicación del artículo 40 de la Ley se tendrán en cuenta las siguientes reglas:
+a) Las cotizaciones de títulos serán las que se hayan registrado en la Bolsa en que se 
+encuentre domiciliada estatutaria o legalmente la respectiva Empresa mercantil, salvo 
+cuando los títulos estén admitidos a cotización en más de una Bolsa y exista una diferencia 
+igual o superior al diez por 100 en los valores medios resultantes durante el año anterior en 
+una u otra, en que se justificarán por la cotización media del último año en todas las Bolsas 
+en que se hayan cotizado.
+b) El beneficio promedio de las Empresas utilizado como criterio valorativo en el 
+apartado 2) será el resultante según el balance en los tres ejercicios sociales anteriores, 
+debidamente capitalizado al interés legal.
+
+Artículo 44.  
+La indemnización prevista a favor de arrendatarios de fincas por el artículo 44 de la Ley 
+procederá exclusivamente cuando la expropiación lleve consigo la privación definitiva del uso 
+y disfrute de la finca por el titular arrendaticio, pero no cuando la privación de derechos 
+inherentes a la expropiación sea compatible con la continuidad del contrato arrendaticio 
+entre sus primitivas partes, en cuyo caso la indemnización a los arrendatarios será la 
+determinada para las ocupaciones temporales, sin perjuicio de la posible aplicación en 
+cualquier hipótesis de lo determinado en los párrafos primero y tercero del artículo 43 de la 
+Ley.
+
+Artículo 45.  
+Las indemnizaciones previstas en el artículo 45 de la Ley corresponderán a los que por 
+cualquier título hubieren de percibir los frutos o cosechas pendientes o realizado los trabajos 
+de barbechera u otras labores análogas en la proporción que les corresponda en su caso.
+
+Artículo 46.  
+El justiprecio a que se refiere el artículo 46 de la Ley en ningún caso podrá ser igual o 
+superior al que la Administración habría debido satisfacer de haber expropiado la totalidad 
+de la finca de que se trate.
+
+## Ficha `sub_div_028` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:7828c8f21d29 · fuente: - · ingesta: - -->
+
+Artículo 47.  
+El cinco por ciento del premio de afección se incluirá siempre como última partida de las 
+hojas de aprecio de los propietarios y de la Administración o de la valoración practicada por 
+el Jurado, y se calculará exclusivamente sobre el importe final del justiprecio de los bienes o 
+derechos expropiables, sin que proceda, por tanto, su abono sobre las indemnizaciones 
+complementarias señaladas en otros artículos de la Ley a favor de titulares de derechos 
+posiblemente distintos del propietario, con la sola excepción de las indemnizaciones debidas 
+a los arrendatarios en caso de privación definitiva para los mismos del uso y disfrute de los 
+bienes o derechos arrendados, en cuya hipótesis sus indemnizaciones se incrementarán en 
+el premio de afección.
+Los propietarios carecerán, en cambio, de derecho al premio de afección cuando por la 
+naturaleza de la expropiación conservan el uso y disfrute de los bienes o derechos 
+expropiados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1953 –
+CAPÍTULO IV
+Del pago y toma de posesión
+Sección 1.ª Del pago
+
+Artículo 48.  
+1. Determinado el justo precio por cualquiera de los procedimientos previstos en el 
+capítulo III del título II de la Ley, se remitirá el expediente al Ministerio que corresponda o a la 
+Diputación Provincial o Ayuntamiento que hayan acordado la expropiación. En el primero de 
+los caso, el Ministro adoptará las medidas oportunas a fin de que por la Ordenación de 
+Pagos se expida el libramiento para el pago del precio de cada expropiación. Tratándose de 
+expropiaciones simultáneamente realizadas para una misma obra o plan y correspondientes 
+a objetos situados en un mismo término municipal, el libramiento podrá comprender a todos 
+ellos.
+2. Cuando la expropiación beneficia a organismos autónomos oficiales, el libramiento 
+para el pago del precio que deban realizar se ajustará a lo previsto en su legislación 
+específica. Tanto en este caso como cuando la expropiación se haya realizado en beneficio 
+de particulares o empresas privadas, la Administración expropiante, una vez firme el precio 
+de la expropiación, se dirigirá a los beneficiarios, notificándoles el lugar y fecha en que 
+habrán de realizar el pago, estándose a lo que dispone el párrafo siguiente en cuanto a la 
+notificación a los perceptores del mismo.
+
+Artículo 49.  
+1. Recibido en la provincia el libramiento para el pago de la expropiación y hecho 
+efectivo por el pagador, se señalará por el Gobernador o Delegado de la Administración que 
+tenga expresamente atribuidas las facultades expropiatorias el día en que se haya de 
+proceder al pago, el cual se anunciará en el «Boletín Oficial» de la provincia con la debida 
+antelación, dándole también el oportuno aviso al alcalde del término correspondiente, al que 
+se remitirá la lista de los interesados. El Alcalde se dirigirá a cada uno de éstos, dándoles 
+conocimiento del día, hora y local en que se haya de verificar el pago.
+2. En el día, hora y lugar señalados se reunirá el Alcalde, el representante del 
+expropiante o delegado autorizado por el mismo al efecto, el Pagador, el Secretario del 
+Ayuntamiento y los interesados que hubieran acudido al llamamiento, y se procederá al pago 
+de las cantidades asignadas, siguiendo el orden de la lista remitida por el Gobernador civil o 
+Delegado de la Administración competente.
+3. Con independencia de lo que se dice en los párrafos anteriores, los expropiados 
+podrán dirigirse al Gobernador civil o autoridad competente, exponiendo que desean percibir 
+el precio de la expropiación en la capital de la provincia. Las circunstancias podrán aconsejar 
+que, en determinados casos, se pueda acceder a que el pago se realice en otro lugar que 
+designe el interesado.
+4. El pago se hará en dinero y precisamente a quienes figuren como dueños de la cosa o 
+titulares del derecho expropiado, de acuerdo con lo previsto en el artículo tercero de la Ley, 
+no admitiéndose representación sino por medio de poder debidamente autorizado, ya sea 
+general, ya especial, para este caso. Los interesados deberán identificar su persona con la 
+documentación oportuna, y en su defecto, por el conocimiento directo que testifiquen el 
+Alcalde o el Secretario del Ayuntamiento.
+
+Artículo 50.  
+1. No se admitirá a ninguno de los interesados protesta ni observación alguna al firmar el 
+«Recibí» de la cantidad que les corresponde, cuyo recibo habrá de constar en la hora 
+respectiva. En caso de que alguno de ellos tuviese algo que objetar, se suspenderá el pago 
+de la expropiación de su parte, advirtiéndosele del derecho a elevar la reclamación que 
+proceda.
+2. Las incidencias del pago se reflejarán en el acta que oportunamente habrá de 
+levantarse.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1954 –
+
+## Ficha `sub_div_029` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:ff0ad9f79d29 · fuente: - · ingesta: - -->
+
+Artículo 51.  
+1. Se consignará la cantidad a que asciende el justo precio en los casos siguientes:
+a) Cuando no concurra al acto del pago el propietario o el titular interesado, por sí o por 
+persona que acredite fehacientemente su representación, o cuando rehusaren recibir el 
+precio.
+b) Si fueren varios los interesados y no se pusieren de acuerdo sobre la cantidad que a 
+cada uno corresponde, o existiere cualquier cuestión o litigio entre ellos, o entre ellos y la 
+Administración.
+c) Cuando comparezca el Ministerio fiscal, de acuerdo con lo dispuesto en el artículo 
+quinto de la Ley.
+d) Cuando comparezcan personas que no puedan enajenar sin permiso o resolución de 
+la autoridad judicial, a que se refiere el artículo sexto de la Ley.
+e) Cuando, tratándose de bienes inmuebles, los titulares de cargas o derechos reales 
+inscritos en el Registro de la Propiedad no comparecieren al acto del pago.
+f) En los demás casos previstos por las leyes.
+2. Será objeto de consignación la cantidad a que ascienda el justo precio a la parte del 
+mismo objeto de discordia, según los casos, más la cantidad que proceda por el interés legal 
+liquidado, conforme a los artículos cincuenta y seis y cincuenta y siete de la Ley.
+3. La consignación se efectuará en la Caja General de Depósitos en metálico y en 
+concepto de depósito necesario sin interés a disposición del expropiado.
+4. Cuando exista litigio pendiente con la Administración el interesado tendrá derecho a 
+que se le entregue la indemnización hasta el límite en que exista conformidad, quedando en 
+todo caso subordinada dicha entrega provisional al resultado del litigio.
+Sección 2.ª De la toma de posesión
+
+Artículo 52.  
+1. La expropiación forzosa produce la extinción de los arrendamientos y de cualesquiera 
+otros derechos relativos a la posesión y ocupación de los bienes expropiados.
+2. La ocupación administrativa de la cosa expropiada sólo podrá realizarse cuando los 
+titulares de los derechos hayan percibido la indemnización que pudiera corresponderles en 
+aplicación del capítulo III del título II de la Ley, o consignada en la Caja General de Depósitos 
+en los supuestos previstos en el artículo 51.
+
+Artículo 53.  
+Cumplido, cuando proceda, el requisito anterior, el Gobernador civil o la autoridad a 
+quien corresponda, notificará a los ocupantes de la finca expropiada el plazo en que deben 
+desalojarla, de acuerdo con las circunstancias, y respetando en cualquier caso los plazos 
+mínimos señalados en la Ley de Arrendamientos Urbanos y demás disposiciones legales.
+
+Artículo 54.  
+Los desahucios y lanzamientos que exija la ocupación de las fincas expropiadas tendrán 
+carácter administrativo.
+
+Artículo 55.  
+1. Se extenderá acta de ocupación de la cosa o derecho expropiados a continuación de 
+la de pago o consignación.
+2. Si se tratase de bienes o derechos reales inscribibles en el Registro de la Propiedad, 
+el acta de ocupación deberá contener las prevenciones siguientes:
+a) Nombres, apellidos y estado civil del beneficiario, si es persona natural, y si es 
+persona jurídica, la denominación con que fuese conocida, domicilio y nombre y 
+circunstancias de las personas que en su representación intervinieren en el acta de 
+ocupación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1955 –
+b) Las mismas circunstancias de la persona o personas que, según el acta de pago, 
+reciben el justo precio, y si tuvo lugar la consignación, la razón por la que se llevó a cabo 
+ésta, según el artículo 51 de este Reglamento.
+c) La naturaleza, situación y linderos de los bienes inmueble objeto de la expropiación o 
+a los cuales afecte el derecho que debe inscribirse o cuya inscripción cancele, y su medida 
+superficial.
+d) La naturaleza y extensión del derecho a que la expropiación se refiera.
+e) La obra o servicio que motivó la expropiación.
+
+Artículo 56.  
+1. El acuerdo en que se declare la urgente ocupación de bienes afectados por una 
+expropiación, deberá estar debidamente motivado, con la exposición de las circunstancias 
+que, en su caso, justifican el excepcional procedimiento previsto en el artículo 52 de la Ley y 
+conteniendo referencia expresa a los bienes a que la ocupación afecta o al proyecto de 
+obras en que se determina, así como al resultado de la información pública en la que por 
+imposición legal, o en su defecto, por plazo de quince días, se haya oído a los afectados por 
+la expropiación de que se trate.
+2. En estos casos no será procedente recurso alguno, pero los interesados, una vez 
+publicada la relación y hasta el momento del levantamiento del acta previa, podrán formular 
+por escrito ante el Organismo expropiante alegaciones a los solos efectos de subsanar 
+posibles errores que se hayan padecido al relacionar los bienes afectados por la urgente 
+ocupación.
+
+Artículo 57.  
+1. Si al levantamiento del acta previa a la ocupación a que se refiere el número 3 del 
+artículo 52 de la Ley, al que deberá asistir, en todo caso, el beneficiario de la expropiación o 
+quien lo represente, no acudiese el Alcalde o su delegado, se suspenderá la diligencia, 
+acordándose seguidamente por quien corresponda nueva citación, también con antelación a 
+ocho días naturales y dándose cuenta al Gobernador civil de la provincia para que ordene a 
+la autoridad municipal la asistencia al nuevo acto con prevención de las responsabilidades 
+en que, caso de desobediencia, pueda incurrir.
+2. En el supuesto de que el beneficiario no tenga reparos que oponer, la pasará a su 
+Perito para que en el plazo que se fije formule a tasación que sirva de base a las hojas de 
+depósito previo a la ocupación, de acuerdo con lo que se dispone en la regla cuarta del 
+artículo 52 de la Ley. En los casos no previstos en dicha regla, la tasación se ajustará a los 
+criterios contenidos en el capítulo III del título II de la Ley.
+
+## Ficha `sub_div_030` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:0599051105a5 · fuente: - · ingesta: - -->
+
+Artículo 58.  
+1. La cantidad determinada deberá consignarse inmediatamente en la Caja de 
+Depósitos, a no ser que el expropiado, cuando no hubiese cuestión sobre su titularidad, 
+prefiera percibirla renunciando a los intereses legales de la misma que se establecen en la 
+regla cuarta del artículo 52 de la Ley. Si por cualquier causa la cantidad percibida resultase 
+mayor que la que se fija definitivamente como justo precio, el expropiado habrá de reintegrar 
+el exceso, que podrá exigírsele por vía de apremio a través del Gobernador civil o autoridad 
+competente.
+2. En el plazo señalado al Perito para formular las hojas de aprecio deberá consignarse 
+en hoja aparte la cuantía de la indemnización a que se refiere el número quinto del artículo 
+52 de la Ley. Una copia de ambas se comunicará a cada interesado, quien —sin carácter de 
+recurso— podrá objetar sobre la existencia de errores materiales en la determinación del 
+depósito o inadecuada apreciación de las indemnizaciones procedentes. Si la Administración 
+no rectifica, la cuestión quedará diferida al momento en que el Jurado Provisional conozca 
+del expediente.
+
+Artículo 59.  
+Caso de que alguien opusiere resistencia a la ocupación acordada, el beneficiario se 
+dirigirá al Gobernador civil de la provincia, quien, después de cerciorarse de que han sido NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1956 –
+cumplidos los trámites de la Ley, le prestará el auxilio de la fuerza pública para efectuar el 
+lanzamiento y ocupación, sin perjuicio de las responsabilidades penales exigibles.
+Sección 3.ª De la inscripción en los Registros públicos
+
+Artículo 60.  
+1. Cuando los bienes objeto de la expropiación sean inscribibles en algún Registro 
+público, el expropiante o el beneficiario solicitarán la inscripción en el mismo de la 
+transmisión, constitución o extinción de los derechos que hayan tenido lugar para la 
+expropiación forzosa.
+2. A tal efecto, será título bastante el acta de pago o resguardo de depósito a que se 
+refiere el artículo 50 de la Ley, en su caso, y el acta de ocupación.
+3. En los supuestos excepcionales de urgencia, a que se refiere el artículo 52 de la Ley 
+de Expropiación Forzosa, se suspenderá la inscripción hasta que, fijado definitivamente el 
+justo precio, se haya verificado el pago o su consignación, sin perjuicio de que pueda 
+practicarse en el Registro de la Propiedad anotación preventiva mediante la presentación del 
+acta previa de ocupación y el resguardo de depósito provisional, cuya anotación se 
+convertirá en inscripción cuando se acredite el pago o la consignación del justo precio.
+
+Artículo 61.  
+1. Cuando se trate de la expropiación de patentes o modelos de utilidad a que se refiere 
+el párrafo primero del artículo 99 de la Ley se hará constar expresamente en el Registro de 
+la Propiedad Industrial si la misma se ha llevado a cabo para uso exclusivo del Estado o para 
+lograr la difusión del invento. En este último supuesto se cancelará la inscripción, cesando 
+los efectos de la misma.
+2. En estos casos bastará presentar en el Registro el «Boletín Oficial del Estado» en que 
+se publique la Ley prevista en el artículo citado en el párrafo anterior y el acta de pago o 
+consignación de la cantidad en aquélla fijada.
+3. La expropiación de las restantes modalidades de la propiedad industrial se inscribirá 
+con arreglo a lo dispuesto en el artículo anterior.
+
+Artículo 62.  
+1. Si la expropiación tuviese por objeto bienes inmuebles o derechos reales sobre los 
+mismos, la inscripción a que se refiere el artículo 60 tendrá lugar en el Registro de la 
+Propiedad.
+2. Cuando la finca expropiada no estuviere inscrita se practicará la correspondiente 
+inmatriculación, excepto si ha adquirido la condición de dominio público como consecuencia 
+de la expropiación.
+3. En los demás casos se inscribirá la transmisión, constitución o extinción de los 
+derechos objeto de la expropiación.
+4. Si la expropiación tuviere por objeto el dominio del inmueble se inscribirá la 
+correspondiente transmisión y se verificará en su caso la cancelación de cargas, 
+gravámenes y derechos reales a que estuviere afecta la cosa expropiada, excepto de 
+aquéllos que por ser compatibles con el mismo destino que haya de darse al inmueble sean 
+conservados, a tenor de lo dispuesto en el artículo tercero de la Ley.
+5. Si la expropiación tuviere por objeto un derecho real limitativo del dominio:
+a) En el caso de que el titular registral del dominio fuera el beneficiario de la 
+expropiación, se procederá a la cancelación del derecho expropiado.
+b) En los demás casos se inscribirá el derecho expropiado a nombre del beneficiario.
+Sección 4.ª Reversión de bienes y derechos expropiados
+
+Artículo 63.  
+Procederá la reversión de los bienes o derechos expropiados en los siguientes casos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1957 –
+a) Cuando no se ejecute la obra o no se establezca el servicio que motivó la 
+expropiación.
+b) Cuando realizada la obra o establecido el servicio quede alguna parte sobrante de los 
+bienes expropiados.
+c) Cuando desaparezca la afectación de los bienes o derechos a las obras o servicios 
+que motivaron la expropiación.
+
+## Ficha `sub_div_031` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:3d60c7ce5db5 · fuente: - · ingesta: - -->
+
+Artículo 64.  
+1. Se entenderá no ejecutada la obra o establecido el servicio cuando no habiéndolo sido 
+de hecho manifestare la Administración su propósito de no llevarla a cabo o de no 
+implantarlo, bien sea por notificación directa a los expropiados, bien por declaraciones o 
+actos administrativos que impliquen la inejecución de la obra que motivó la expropiación o el 
+no llevar a cabo el establecimiento del servicio.
+2. En todo caso, transcurridos cinco años desde la fecha en que los bienes o derechos 
+expropiados quedaron a disposición de la Administración sin que se hubiere iniciado la 
+ejecución de la obra o establecido el servicio o dos años desde la fecha prevista a este 
+efecto, los titulares de aquellos bienes o derechos o sus causahabientes, podrán advertir a la 
+Administración expropiante de su propósito de ejercitar la reversión, pudiendo efectivamente 
+ejercitarla si transcurren otros dos años desde la fecha de aviso sin que se hubiere iniciado 
+la ejecución de la obra o establecido el servicio.
+Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
+resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
+por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
+según establece su disposición derogatoria 2.
+
+Artículo 65.  
+En los casos b) y c) del artículo 63, la notificación por parte de la Administración de la 
+existencia de terrenos o bienes sobrantes o de la desafectación, facultará a los titulares de 
+los bienes o derechos expropiados o a sus causahabientes para solicitar la reversión. 
+Asimismo, procederá ésta, en defecto de aquella notificación, cuando quedaren de hecho 
+bienes o terrenos sobrantes y hubieran transcurrido cinco años desde la terminación de la 
+obra o establecimiento de servicio.
+Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
+resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
+por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
+según establece su disposición derogatoria 2.
+
+Artículo 66.  
+1. Se prohíbe la realización de obras o el establecimiento de servicios distintos en 
+relación con los terrenos o bienes expropiados a aquellos que motivaron la expropiación.
+2. En los casos en que como consecuencia de una alteración indebida no fuere 
+legalmente posible la reversión, se estará a lo previsto en el artículo 121 de la Ley, apartado 
+1, sin perjuicio de que se deduzcan las responsabilidades previstas en el mismo precepto.
+Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
+resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1958 –
+por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
+según establece su disposición derogatoria 2.
+
+Artículo 67.  
+1. Los expropiados o sus causahabientes podrán solicitar del Gobernador civil la 
+declaración de procedencia de la reversión, siempre que estimen que concurre cualquiera de 
+las situaciones previstas en los artículos anteriores.
+2. El plazo de un mes a que se refiere el artículo 55 de la Ley empezará a contarse:
+a) Desde el día siguiente al de la notificación del acto que diere lugar a la reversión, 
+según el artículo 63.
+b) Desde que el expropiado compareciera en el expediente y se diera por notificado de 
+las declaraciones, disposiciones o actos administrativos que implicaren la inejecución de la 
+obra o no establecimiento del servicio que motivaron la expropiación.
+c) Una vez transcurran los plazos previstos en el artículo 64, párrafo 2.
+3. El Gobernador civil resolverá, previo informe de la Administración interesada, y previas 
+las comprobaciones que estime oportunas, contra cuya resolución cabrá recurso de alzada 
+ante el Ministro competente por razón de la materia, contra cuyo acuerdo será admisible el 
+recurso contencioso-administrativo.
+4. Si la Administración no notificare la decisión de la petición o del recurso de alzada a 
+que se refieren los párrafos anteriores, en el plazo de tres meses, podrán entenderse 
+denegados en la forma y con los requisitos previstos en el artículo 38 de la Ley de la 
+jurisdicción contencioso-administrativa.
+Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
+resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
+por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
+según establece su disposición derogatoria 2.
+
+Artículo 68.  
+Declarada la reversión a favor de determinada persona se procederá de oficio a la 
+valoración de los bienes o derechos objeto de la misma, con arreglo a las normas contenidas 
+en el capítulo III, título II, de la Ley y a las disposiciones concordantes de este Reglamento. 
+En el caso previsto en el párrafo 2) del artículo 54 de la Ley, tan sólo intervendrá el Jurado 
+de Expropiación si no hubiera acuerdo entre el beneficiario de la expropiación y los que 
+hubieren promovido la reversión acerca de las mejoras realizadas o de los daños 
+producidos.
+Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
+resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
+por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
+según establece su disposición derogatoria 2.
+
+## Ficha `sub_div_032` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:e948a31563fe · fuente: - · ingesta: - -->
+
+Artículo 69.  
+1. Cuando se dé alguna de las causas legitimadoras de la reversión, procederá ésta, aún 
+cuando los bienes o derechos hayan pasado a poder de terceros adquirentes por la 
+presunción del artículo 34 de la Ley Hipotecaria, sin perjuicio del derecho de repetición de 
+los mismos contra quien proceda por los daños y perjuicios ocasionados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1959 –
+2. En todo caso, los terceros adquirentes tendrán derecho a ser oídos en el expediente 
+de reversión, para aportar los datos y alegaciones que consideren oportunos en contra de la 
+misma.
+Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
+resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
+por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
+según establece su disposición derogatoria 2.
+
+Artículo 70.  
+1. Tan sólo será preciso el otorgamiento de escritura pública para formalizar la reversión 
+si lo solicitasen los interesados. En caso contrario, será suficiente y servirá como título 
+inscribible si ha de surtir efectos en los Registros públicos la resolución administrativa que la 
+declare según lo dispuesto en los artículos anteriores, y el acta de pago que se levantará por 
+el Gobernador civil respectivo al hacerse el mismo.
+2. Cuando surgieran discrepancias sobre mejoras, daños o incremento del valor y haya 
+de intervenir el Jurado de Expropiación se consignará el valor percibido por los interesados, 
+salvo que el expropiante prefiera recibirlo sin perjuicio de lo que se resuelva, levantándose 
+acta en la forma dispuesta en el párrafo anterior, siendo título inscribible dicha acta en unión 
+de la resolución prevista en el citado párrafo.
+Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
+resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
+por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
+según establece su disposición derogatoria 2.
+CAPÍTULO V
+Responsabilidad por demora
+
+Artículo 71.  
+1. A los efectos del artículo 56 de la Ley, la situación de mora se entenderá iniciada 
+después de transcurrir seis meses contados desde la fecha en que sea firme el acuerdo de 
+necesidad de ocupación.
+2. No existirá mora si el beneficiario o el expropiado han recurrido contra el acuerdo del 
+Jurado provincial fijando el justo precio y éste hubiere sido dictado antes del transcurso de 
+seis meses a que se refiere el apartado anterior.
+
+Artículo 72.  
+1. La responsabilidad por demora se imputará al causante de la misma. Si lo fuere el 
+beneficiario de la expropiación, decidirá el Jurado sobre su procedencia y cuantía la fijar el 
+justiprecio.
+2. Cuando el retraso sea imputable a la Administración expropiante o al propio Jurado de 
+expropiación, la responsabilidad exigible quedará comprendida en el párrafo primero del 
+artículo 121 de la Ley y se hará efectiva con arreglo al procedimiento previsto en este 
+Reglamento para tal supuesto.
+3. En ningún caso habrá lugar al pago de intereses de demora si ésta fuere imputable al 
+expropiado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1960 –
+
+Artículo 73.  
+1. A los efectos del artículo 57 de la Ley, se entenderá definitivamente fijado el justo 
+precio cuando lo haya sido en vía administrativa.
+2. Si la fijación del justo precio hubiera sido impugnada los intereses se devengarán 
+sobre la cantidad determinada en la sentencia firme, liquidándose con efectos retroactivos 
+desde la fecha legal de iniciación de la mora, con arreglo a lo dispuesto en el artículo 71, 
+hasta la determinación definitiva del justiprecio en vía administrativa.
+
+Artículo 74.  
+1. En relación con lo dispuesto en el artículo 58 de la Ley se entenderá por justo precio el 
+fijado administrativamente.
+2. La nueva evaluación prevista en dicho artículo de la Ley se hará a instancia del 
+expropiado, por quien se formulará nueva hoja de aprecio en la forma prevista en su artículo 
+29, sin necesidad de requerimiento de la Administración. Presentada esta instancia se 
+seguirán los trámites previstos en el capítulo III del título II.
+TÍTULO III
+Procedimientos especiales
+CAPÍTULO PRIMERO
+De la expropiación por zonas o grupos de bienes
+
+Artículo 75.  
+Cuando la ejecución de una obra exija la expropiación de grandes zonas territoriales o 
+series de bienes susceptibles de una consideración de conjunto, el Ministerio del que 
+dependa la obra redactará y aprobará el correspondiente proyecto, que someterá al Consejo 
+de Ministros, para que, mediante Decreto, pueda acordar la aplicación del procedimiento 
+expropiatorio especial regulado en el capítulo primero del título III de la Ley.
+
+Artículo 76.  
+El acuerdo del Consejo de Ministros, a que se refiere el artículo anterior, llevará implícita 
+la declaración de la necesidad de la ocupación de los bienes afectados por dicho proyecto y 
+sus reformas posteriores.
+
+Artículo 77.  
+1. En la formulación del proyecto de clasificación de los terrenos o grupos de bienes a 
+que se refiere el artículo 61 de la Ley, se tendrán en cuenta, además de su naturaleza 
+económica, la situación, calidad o clase de los terrenos o de los bienes, su producción, 
+cultivos, rendimiento, valor en venta, riqueza imponible, cuota de contribución que les 
+corresponda y demás características que les sean homogéneas.
+2. La clasificación de los bienes comprenderá forzosamente un cuadro razonado de los 
+precios máximos y mínimos de valoración por cada polígono o grupo de bienes, con sus 
+correspondientes módulos de aplicación, cuyos precios se fijarán por peritos designados por 
+el beneficiario, tomando por base lo dispuesto en el artículo anterior y lo que disponen los 
+artículos 37 y siguientes de la Ley y concordantes de este Reglamento.
+
+## Ficha `sub_div_033` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:cb46f6b9e1d2 · fuente: - · ingesta: - -->
+
+Artículo 141.  
+De conformidad con lo dispuesto en el artículo 128 de la Ley, corresponderá a la 
+Jurisdicción Contencioso-administrativa, el conocimiento de los recursos sobre 
+indemnización de daños y perjuicios.
+DISPOSICIONES FINALES
+Primera.  
+Quedan derogados el Reglamento de 13 de junio de 1879 y cuantas disposiciones se 
+opongan a lo dispuesto en este Reglamento.
+Segunda.  
+El orden de prelación de fuentes establecido en el artículo segundo de este Reglamento 
+para los supuestos a que se refiere, se aplicarán igualmente a las expropiaciones reguladas 
+por las disposiciones relacionadas en el artículo 2 del Decreto de 23 de diciembre de 1955, 
+que se entenderán en vigor a los solos efectos previstos en el apartado primero del 
+expresado artículo de este Reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1971 –
+
+## Ficha `sub_div_034` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:3a1cd4f898e5 · fuente: - · ingesta: - -->
+
+Artículo 78.  
+1. Los edictos que han de publicarse en el «Boletín Oficial» de la provincia, según el 
+artículo 62 de la Ley, se referirán a la apertura del trámite de información pública, y en los 
+mismos se expresará el lugar, días y horas en que podrá ser examinado el proyecto por los 
+interesados.
+2. En el «Boletín Oficial del Estado» se publicará un extracto de los edictos a que se 
+refiere el artículo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1961 –
+3. La notificación del proyecto a los Ayuntamientos y entidades corporativas y sindicales, 
+a que se refiere el artículo 62 de la Ley, se les hará remitiendo una copia del mismo a los 
+organismos referidos, para que éstos le den la publicidad necesaria para que llegue a 
+conocimiento de los vecinos o miembros de la Entidad o corporación y puedan examinar la 
+copia del proyecto.
+4. Los periódicos diarios en que se inserten edictos para la información pública del 
+proyecto de precios máximos y mínimos percibirán sus tarifas en la forma prevista en el 
+artículo 24.
+
+Artículo 79.  
+Las reclamaciones que se presenten contra el proyecto de clasificación de los bienes a 
+expropiar en polígonos o grupos durante el plazo de información pública serán resueltas por 
+la Administración dentro del mes siguiente, sin que contra este acuerdo proceda recurso 
+alguno, salvo lo dispuesto en el artículo 81.
+
+Artículo 80.  
+Si no se presentase reclamación contra el proyecto de precios máximos y mínimos 
+durante la información pública, la Administración lo elevará a definitivo mediante acuerdo, 
+que no será susceptible de recurso alguno.
+
+Artículo 81.  
+1. Si se hubiesen presentado reclamaciones contra los precios máximos y mínimos, la 
+Administración formulará una hoja de aprecio definitiva y motivada, en la que 
+necesariamente habrá de constar la clasificación del bien y precios máximos aplicables al 
+mismo, que será notificada al reclamante, el cual contestará lisa y llanamente, en el plazo de 
+diez días, si la acepta o la rechaza. El silencio del interesado se estimará como aceptación 
+de la oferta de la Administración.
+2. Si el reclamante rechazase la hoja de aprecio de la Administración, se enviará el 
+expediente dentro del plazo de diez días, a partir del en que se produzca la discordia, al 
+Jurado Provincial de Expropiación, que fijará definitivamente en vía administrativa la 
+clasificación y los precios controvertidos. Contra este acuerdo se dará el recurso contencioso 
+en los términos comunes del artículo 126 de la Ley.
+
+Artículo 82.  
+Las clasificaciones de precios máximos y mínimos del proyecto correspondiente, 
+referentes a polígonos o grupos, que no hubiesen sido objeto de controversia se reputarán 
+firmes y definitivos a todos los efectos.
+
+Artículo 83.  
+1. Una vez firmes y definitivos los precios, con sus correspondientes módulos de 
+aplicación, en su caso, serán preceptivos para la valoración de las fincas o bienes 
+comprendidos en cada grupo o polígono respectivo.
+2. Sin embargo, si se produjeren discrepancias entre la Administración y los interesados, 
+en cuanto a la aplicación de aquellos precios, se tramitarán y resolverán por el procedimiento 
+establecido en los artículos 26 y siguientes de la Ley y los concordantes de este 
+Reglamento.
+
+Artículo 84.  
+Transcurridos cinco años desde que se fijaron los cuadros de precios máximos y 
+mínimos, los interesados en la expropiación podrán solicitar de la Administración expropiante 
+la revisión y actualización de dichos precios, que se llevará a efecto por el mismo 
+procedimiento y con las garantías señaladas en los artículos anteriores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1962 –
+
+Artículo 85.  
+La Administración resolverá dichas peticiones en el plazo de un mes, y contra el acuerdo 
+expreso o tácito desestimándolas, podrán utilizar los interesados o sus causahabientes la vía 
+contenciosa, en los términos previstos en el artículo 126 de la Ley.
+
+Artículo 86.  
+Serán aplicables a los expedientes tramitados por este procedimiento especial las 
+disposiciones generales de la Ley y de este Reglamento sobre garantías jurisdiccionales, 
+responsabilidad por demora, reversión, beneficiarios de la expropiación y pago y toma de 
+posesión de los bienes expropiados.
+CAPÍTULO II
+De la expropiación por incumplimiento de la función social de la propiedad
+
+Artículo 87.  
+El incumplimiento de la función social de la propiedad, conforme a lo dispuesto por el 
+artículo 71 de la Ley, es una de las causas de interés social que legitiman la expropiación 
+forzosa.
+
+Artículo 88.  
+1. Son requisitos necesarios para la aplicación de esta causa de expropiación los 
+determinados por el artículo 72 de la Ley.
+2. La declaración a que se refiere el párrafo 1 de dicho artículo debe ser hecha mediante 
+Ley, bien específicamente, bien por clases o categorías de bienes, supuesto este último en 
+el cual será preciso un Decreto acordado en Consejo de Ministros para formular la 
+declaración particular que proceda en cada caso concreto.
+
+Artículo 89.  
+La subasta a que se refiere el artículo 75 de la Ley, apartados b) y c), será anunciada 
+mediante edictos, que se publicarán en el «Boletín Oficial del Estado» y en un periódico, al 
+menos, de gran circulación en la provincia donde los bienes están situados con la tarifa a 
+que se refiere el artículo 24. Los gastos de estas inserciones se descontarán del precio de 
+licitación, antes de ser entregado al expropiado.
+
+Artículo 90.  
+Cuando un bien se encuentre en el estado público de venta a que se refiere el artículo 
+75, apartado d), de la Ley, constará en el Registro especial, si existiere, y se publicará en 
+edictos, que se repetirán mensualmente desde la caducidad final del expediente, conforme a 
+lo dispuesto en el apartado e) del mismo artículo. Estos edictos se ajustarán a lo dispuesto 
+en el artículo anterior.
+
+## Ficha `sub_div_035` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:c9cc8026c0da · fuente: - · ingesta: - -->
+
+Artículo 91.  
+Cuando las leyes especiales de calificación de una determinada función social de la 
+propiedad con intimación de expropiación forzosa, establezcan normas especiales de 
+procedimiento para la misma, las normas de la Ley general de Expropiación Forzosa y las de 
+este Reglamento serán de aplicación subsidiaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1963 –
+CAPÍTULO III
+De la expropiación de bienes de valor artístico, histórico y arqueológico
+Sección 1.ª De la expropiación en general
+
+Artículo 92.  
+1. La expropiación de bienes, muebles e inmuebles, de valor artístico, histórico y 
+arqueológico se regirá por el procedimiento especial de este capítulo y el correspondiente de 
+la Ley.
+2. En cuanto a los bienes inmuebles, la expropiación únicamente se ajustará al 
+procedimiento especial dispuesto por la Ley cuando dichos bienes hubieran obtenido la 
+correspondiente declaración oficial de su carácter artístico, histórico y arqueológico, con 
+antelación mínima de un año a la fecha de iniciarse el expediente expropiatorio.
+
+Artículo 93.  
+El Gobernador civil, una vez acordada la expropiación, podrá adoptar cuantas medidas 
+estime necesarias para que no se alteren las características de la cosa o bien afectado por 
+aquélla, manteniéndose la continuidad del destino funcional del inmueble sujeto a 
+expropiación, o del en que radiquen los objetos expropiables.
+
+Artículo 94.  
+1. La designación de los académicos que han de constituir la Comisión pericial, a que se 
+refiere el artículo 78 de la Ley, habrá de recaer, si fuera posible, en quienes estén 
+especializados en el estudio de bienes u objetos de la misma clase que los afectados por la 
+expropiación.
+2. Cuando los bienes u objetos que hayan de ocuparse o expropiarse pertenezcan a la 
+Iglesia católica serán designados, con preferencia, los académicos que formen parte de la 
+Comisión diocesana correspondiente, si estuviere constituida, que se establece en el artículo 
+XXI del vigente Concordato.
+
+Artículo 95.  
+1. En la misma fecha de la Orden ministerial por la que se acuerde la expropiación, el 
+Ministerio de Educación y Nacional designará al académico que ha de representarle, cuyo 
+nombramiento se notificará al interesado y al Instituto de España.
+2. El propietario del bien u objeto afectado por la expropiación, en el plazo de diez días, a 
+contar desde el día siguiente al de recepción de la notificación a que se refiere el párrafo 
+anterior, deberá poner en conocimiento del Instituto de España el nombre y residencia del 
+académico que ha designado, acompañando escrito de este último por el que manifieste la 
+aceptación del cargo.
+3. El académico que designe la Mesa del Instituto de España, que será Presidente de la 
+Comisión, tendrá voto de calidad en las decisiones y las facultades de convocatoria y 
+dirección de las actuaciones que haya de practicar la Comisión, la cual habrá de constituirse 
+formalmente en el plazo de un mes.
+
+Artículo 96.  
+1. La Comisión formulará su dictamen dentro del mes siguiente a la fecha de su 
+constitución.
+2. El justo precio se determinará por acuerdo motivado de la Comisión en el que se 
+expresarán cuantos elementos, cualquiera que sea su naturaleza, hubieran justificado la 
+peritación. En ningún caso el justo precio podrá ser inferior del que resultare si se aplicaren 
+las disposiciones del título segundo de la Ley.
+3. En los casos en que no exista acuerdo unánime la propuesta particular del académico 
+disidente será unida a la pieza del justo precio.
+4. El acuerdo de la Comisión podrá ser impugnado ante la jurisdicción contencioso-
+administrativa, conforme a lo dispuesto en el artículo 126 de la Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1964 –
+Sección 2.ª De los derechos de tanteo y retracto
+
+Artículo 97.  
+1. Sin perjuicio de la posibilidad de actuación de la potestad expropiatoria, con arreglo a 
+lo dispuesto en los artículos anteriores, el Estado podrá ejercer, para sí o para otra persona 
+pública, el derecho de tanteo y retracto a que se refiere el artículo 81 de la Ley, en los casos 
+de exportación, venta pública, subasta o liquidación de bienes de valor artístico, histórico y 
+arqueológico.
+2. El ejercicio de los derechos de tanteo y retracto se ajustará a las condiciones y plazo 
+que se señalan en el artículo 81 de la Ley.
+3. En garantía de la efectividad del pago del precio correspondiente al titular de la cosa o 
+bien objeto de uno u otro derecho, el Ministerio de Educación Nacional y la Intervención de la 
+Administración del Estado estarán obligados a expedir el libramiento oportuno con cargo a 
+los créditos consignados en los presupuestos para la adquisición de bienes en los que 
+concurren las citadas características. Si el beneficiario fuera otra persona pública, el 
+Ministerio de Educación Nacional adoptará las medidas convenientes para que el pago del 
+precio se efectúe en las condiciones y plazos legales.
+4. La misma obligación corresponderá a los citados órganos del Estado en los casos en 
+que por el particular interesado se acepten otras formas de pago del precio o plazos para su 
+efectividad.
+
+Artículo 98.  
+La demora superior a seis meses en el pago del precio total o de la anualidad 
+correspondiente dará lugar a un recargo equivalente al interés legal.
+
+Artículo 99.  
+En tanto se hace efectivo el precio de la cosa o bien sobre el que se hubiera ejercitado el 
+derecho de tanteo o de retracto, se respetará al propietario de aquél en la posesión del 
+mismo.
+
+Artículo 100.  
+1. Si transcurrieren los plazos previsto en el artículo 81 de la Ley sin que por el Estado 
+se ejercitasen los derechos de tanteo o retracto, el bien o la cosa afectados quedarán de 
+libre disposición de su titular, sin perjuicio de las facultades reconocidas al Ministerio de 
+Educación Nacional por la Ley del Tesoro Artístico y disposiciones complementarias, así 
+como de la posibilidad de aplicar las normas contenidas en la sección primera de este 
+capítulo.
+2. La reclamación de daños y perjuicios originados por el ejercicio de los derechos de 
+tanteo o de retracto o por la demora en el pago del precio del bien sujeto a los mismos se 
+ajustará, cuando proceda, a lo dispuesto en el capítulo general de indemnización por daños.
+CAPÍTULO IV
+De la expropiación por Entidades locales o por razón de urbanismo
+
+## Ficha `sub_div_036` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:e6a886bfe7a0 · fuente: - · ingesta: - -->
+
+Artículo 127.  
+Las ocupaciones temporales que traigan su causa de una declaración de utilidad pública 
+o interés social y que resulten necesarias, por razón de fin de una expropiación, se regirán 
+por las siguientes reglas.
+1.ª El beneficiario de la expropiación vendrá obligado a formular una relación concreta e 
+individualizada en la que se describan en todos los aspectos material y jurídico, los terrenos 
+cuya ocupación temporal se considere necesaria a los fines de la expropiación.
+2.ª Recibida la relación señalada en la regla anterior el Gobernador civil abrirá 
+información pública durante un plazo de diez días.
+3.ª Cuando se trate de expropiaciones realizadas por el Estado, dicha relación habrá de 
+publicarse en el «Boletín Oficial del Estado» y en el de la provincia respectiva, y en uno de 
+los diarios de mayor circulación de la provincia, si lo hubiere, comunicándose, además, a los 
+Ayuntamientos en cuyo término radique, el terreno a ocupar para que la fije en el tablón de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1969 –
+anuncios. A la inserción en el periódico de mayor circulación se aplicará la tarifa a que se 
+refiere el artículo 24.
+4.ª Cualquier persona podrá aportar por escrito los datos oportunos para rectificar 
+posibles errores de la relación publicada u oponerse, por razones de fondo o forma, a la 
+necesidad de la ocupación temporal. En este caso, indicará los motivos por los que debe 
+considerarse preferente la ocupación temporal de otros terrenos no comprendidos en la 
+relación como más convenientes al fin de la ocupación.
+5.ª A la vista de las alegaciones formuladas por quienes comparezcan en la información 
+pública, el Gobernador civil, previas las comprobaciones que estime oportunas, resolverá 
+con carácter ejecutivo acerca de las ocupaciones temporales precisas.
+
+Artículo 128.  
+La indemnización procedente por las ocupaciones temporales reguladas por el artículo 
+anterior se regirá por las normas contenidas en los artículos 112 y siguientes de la Ley. En el 
+caso de que el particular discrepe de la Administración acerca de la posibilidad de evaluar de 
+antemano la indemnización, deberá hacerlo constar así expresamente al rechazar la oferta 
+que se le haga, y en el trámite previsto en el artículo 113 de la Ley deberá alegar ante el 
+Jurado Provincial de Expropiación las razones por las que estime imposible la evaluación en 
+ese momento. Dicho Jurado dará traslado al beneficiario del escrito del particular y en el 
+plazo de diez días, evacuado o no el trámite de contestación por el mismo, resolverá acerca 
+de la cuestión suscitada como previa. Decidido este punto, se estará, según los casos, a lo 
+dispuesto en el artículo 113 o en el 114 de la Ley.
+
+Artículo 129.  
+En los casos en que el beneficiario, por considerar excesiva la tasación por ocupación 
+temporal, decidiere recurrir a la expropiación, concurriendo el requisito de que la fijación del 
+justo precio por los procedimientos previstos en la Ley no exceda de una mitad de los daños 
+y perjuicios causados, el particular afectado estará asistido de todos los derechos que la Ley 
+y este Reglamento reconocen al titular expropiado.
+
+Artículo 130.  
+1. En los casos de las ocupaciones temporales previstas en el artículo 116 de la Ley, el 
+beneficiario notificará al propietario la necesidad de la ocupación, haciendo constar las 
+razones por las cuales se considera necesario el uso de materiales y productos.
+2. En el plazo de cinco días, a partir de la notificación, podrá el propietario impugnar la 
+necesidad de la ocupación ante el Gobernador civil de la provincia, el cual resolverá con 
+carácter ejecutivo.
+3. En el mismo plazo deberá acreditar el propietario la concurrencia de los requisitos 
+señalados en el citado artículo de la Ley para que haya lugar a indemnización.
+4. Acreditados dichos requisitos se intentará por el beneficiario un convenio con el 
+propietario acerca del importe de la indemnización, ofreciéndole en tal concepto la cantidad 
+que se considere ajustada al caso y concediéndose al interesado el plazo de diez días para 
+que conteste lisa y llanamente si acepta o rechaza la oferta.
+5. En los casos en que el beneficiario estimara imposible evaluar de antemano la 
+indemnización, o cuando el particular discrepara del mismo acerca de este extremo, se 
+seguirán las reglas previstas en el artículo 126.
+
+Artículo 131.  
+Las discrepancias que pudieran surgir entre el particular y la Administración en relación 
+con las ocupaciones a que se refiere el artículo 118 de la Ley y con el aumento de los 
+rendimientos económicos obtenidos como consecuencia de las obras realizadas por el 
+beneficiario, serán resueltas por el Gobernador civil de la provincia, cuya resolución será 
+recurrible ante el Jurado Provincial de Expropiación, en el plazo de quince días, a contar 
+desde la notificación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1970 –
+
+Artículo 132.  
+La indemnización prevista en el artículo 119 de la Ley será evaluada mediante Peritos 
+designados por el beneficiario y el particular, elevándose en caso de discrepancias las 
+respectivas tasaciones al Jurado Provincial de Expropiación.
+CAPÍTULO II
+Indemnización por otros daños
+Artículos 133 a 138.  
+(Derogados)
+TÍTULO V
+Garantías jurisdiccionales
+
+Artículo 139.  
+Si la Administración pública intentare la expropiación con infracción de lo dispuesto en 
+las Leyes, el expropiado podrá utilizar, ante la Jurisdicción correspondiente, las acciones 
+previstas en el título V de la Ley de Expropiación Forzosa.
+
+Artículo 140.  
+1. El recurso contencioso-administrativo a que se refiere el artículo 126 de la Ley podrá 
+ser interpuesto por el beneficiario o por cualquiera que hubiera sido parte en el expediente y 
+se regirá por las disposiciones generales sobre la jurisdicción y procedimiento contencioso-
+administrativo.
+2. La demanda deberá fundarse en todo caso en alguno de los motivos siguientes:
+a) Lesión, cuando la cantidad fijada como justo precio sea inferior o superior en más de 
+una sexta parte al que en tal concepto se haya alegado por el demandante en el expediente 
+de justiprecio.
+b) Vicio sustancial de forma o violación u omisión de los preceptos establecidos en la 
+Ley.
+
+## Ficha `sub_div_037` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:77ec4bac3173 · fuente: - · ingesta: - -->
+
+Artículo 101.  
+1. Lo dispuesto en el artículo 85 de la Ley será de aplicación a las expropiaciones 
+llevadas a cabo por las Entidades locales referentes a obras o servicios incluidos en planes o 
+proyectos municipales o provinciales.
+2. Cuando sean beneficiarias se aplicarán las disposiciones generales de la Ley de 
+Expropiación Forzosa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1965 –
+
+Artículo 102.  
+Las expropiaciones que se realicen por razón de urbanismo se ajustarán a lo dispuesto 
+en la Ley de Régimen del Suelo y disposiciones vigentes o que puedan dictarse en lo 
+sucesivo sobre dicha materia.
+
+Artículo 103.  
+Cuando funcionen Comisiones y Organismos encargados no sólo de la aprobación de 
+planes de urbanismo, sino de su ejecución y realización, el funcionario técnico a que se 
+refiere el apartado b) del artículo 32 de la Ley de Expropiación Forzosa será designado por 
+los mismos.
+CAPÍTULO V
+De la expropiación que dé lugar a traslado de poblaciones
+
+Artículo 104.  
+Siempre que fuere preciso expropiar las tierras o instalaciones industriales que sirvan de 
+base principal de sustento a todas o a la mayor parte de las familias de un Municipio o de 
+una Entidad local menor, el expropiante lo pondrá en conocimiento del Consejo de Ministros, 
+y, a la vez, remitirá al Instituto Nacional de Colonización una relación nominal de todos los 
+vecinos que deban ser trasladados, con expresión de los que sean cultivadores personales 
+de tierras en propiedad o en arrendamiento, número de familiares y bienes afectados por la 
+expropiación.
+
+Artículo 105.  
+El expediente de expropiación se llevará a cabo con arreglo a lo dispuesto en la Ley, y se 
+extenderá no sólo a las tierras de necesaria ocupación, sino a la totalidad de los bienes 
+inmuebles sitos en el territorio de la Entidad afectada, excepto aquellos en que sus dueños 
+soliciten la exclusión al ser requeridos para la presentación de la hoja de aprecio.
+
+Artículo 106.  
+Además de la indemnización a que tienen derecho los vecinos de la Entidad por los 
+perjuicios que les ocasione el traslado, los mismos podrán pedir su instalación en el territorio 
+de la nueva Entidad local que se constituya, en las condiciones que determina el artículo 111 
+de este Reglamento.
+
+Artículo 107.  
+La determinación de los tipos aplicables en las indemnizaciones por los perjuicios que 
+detalla el artículo 89 de la Ley se hará por el Consejo de Ministros, a propuesta de una 
+Comisión formada por un representante del Gobernador civil de la provincia, un Ingeniero de 
+la Jefatura Agronómica, el Alcalde de la Entidad afectada, un representante de la 
+Organización sindical nombrado por el Delegado provincial y otro del beneficiario de la 
+expropiación.
+
+Artículo 108.  
+Establecidos por el Consejo de Ministros los tipos de indemnización, previo dictamen del 
+de Estado, el Gobernado civil de la provincia ordenará su publicación en la forma que 
+determina el párrafo segundo del artículo 18 de la Ley, para que en el plazo de quince días 
+los interesados puedan solicitar por escrito ante dicha autoridad la indemnización a que 
+crean tener derecho, expresando las circunstancias en que fundan su petición.
+
+Artículo 109.  
+Dentro de los treinta días siguientes a la terminación del plazo para la presentación de 
+instancias la Comisión a que se refiere el artículo 107 fijará la indemnización abonable a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1966 –
+cada interesado, los que podrán recurrir dentro de los quince días siguientes a la notificación 
+ante el Jurado Provincial de Expropiación cuando se hayan aplicado indebidamente los tipos 
+aprobados por el Consejo de Ministros. El pago de las indemnizaciones se efectuará en la 
+forma prevista en el capítulo IV del título II de la Ley y en las normas de este Reglamento.
+
+Artículo 110.  
+Los vecinos que deseen ser instalados en el territorio de la nueva Entidad local lo 
+expresarán así en la instancia solicitando la indemnización a que se refiere el artículo 91 de 
+la Ley, acompañando una inscripción detallada de las viviendas que ocupaban y de las 
+fincas que personal y directamente explotaban afectadas por la expropiación.
+
+Artículo 111.  
+Expuesta al público la relación de vecinos que deseen ser trasladados y hechas las 
+rectificaciones que procedan, después de transcurrir el plazo de quince días, se remitirá al 
+Instituto Nacional de Colonización para que éste, teniendo en cuenta los datos que figuran 
+en la relación, los que le haya facilitado el expropiante y cuantos puedan proporcionarse de 
+los informes que al efecto solicite, estudie el problema social y su posible solución mediante 
+el traslado de las familias afectadas que voluntariamente lo hayan solicitado, a las zonas de 
+regadío en las que el Instituto desarrolla su actividad o a las fincas que al efecto adquiera por 
+compra voluntaria o por expropiación forzosa, conforme a las normas que regulan la 
+actuación de este Organismo, en los casos de expropiación por razones de interés social.
+
+Artículo 112.  
+Las solicitudes de traslado con la propuesta del Instituto se elevarán a la aprobación del 
+Consejo de Ministros, el que podrá autorizar a dicho Organismo apara la adquisición de la 
+finca o fincas adecuadas para el establecimiento de los vecinos que haya solicitado el 
+traslado y creación de la nueva Entidad local.
+
+Artículo 113.  
+La instalación de las familias que acepten el traslado a las fincas o terrenos del Instituto 
+Nacional de Colonización se hará por el mismo discrecionalmente, teniendo en cuenta las 
+circunstancias que concurren en cada caso y procediendo a adjudicar a cada uno los lotes o 
+parcelas de terrenos de independencia económica que puedan servir de base a la 
+constitución de patrimonios familiares.
+
+## Ficha `sub_div_038` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
+<!-- hash:a9add3790a46 · fuente: - · ingesta: - -->
+
+Artículo 114.  
+Para la amortización del valor de los bienes que se adjudiquen a cada una de las familias 
+trasladadas el Instituto Nacional de Colonización designará en primer término una cantidad 
+comprendida entre el 80 por 100 y el importe total de lo que cada expropiado deba percibir 
+como precio o indemnización de todos los bienes que se le expropien, entendiéndose 
+subrogado el Instituto en los derechos de los expropiados que voluntariamente hubieren 
+verificado el traslado a que se refiere el artículo 106 a cuyo efecto éstos, al formular la 
+petición, habrán de conferir por escrito a dicho Organismo su representación, para que éste 
+actúe en nombre de los mismos en el expediente expropiatorio desde que se inicien las 
+actuaciones para determinar el justo precio hasta el momento del pago, que habrá de 
+hacerse directamente al Instituto
+
+Artículo 115.  
+Quedan exceptuadas de lo dispuesto en el artículo anterior las cantidades que se 
+abonen a los particulares como indemnización por cambio forzoso de residencia, gastos de 
+viaje por traslado familiar, transporte de ajuar y elementos de trabajo y jornales perdidos 
+durante el tiempo invertido en los referidos traslados, de las que podrán disponer libremente 
+los interesadas, reintegrándose a los mismos el sobrante, si lo hubiere, de la cantidad 
+retenida para amortización.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1967 –
+
+Artículo 116.  
+Las familias que deseen ser trasladadas a fincas del Instituto podrán colocarse con el 
+carácter de cultivadores provisionales en tanto se acuerde su instalación definitiva como 
+colonos, en cuyo momento, si no les convienen los lotes o parcelas que se les ofrezcan, 
+podrán optar por percibir el importe íntegro de la expropiación de sus bienes, sin más 
+obligación por parte del Instituto.
+
+Artículo 117.  
+En los casos en que sea necesaria la creación de nueva Entidad local, conforme a lo 
+previsto en el artículo 95 de la Ley de Expropiación Forzosa, el Instituto quedará subrogado 
+en los derechos de la Entidad desaparecida o afectada por la expropiación, interviniendo en 
+el expediente en su nombre y haciendo efectivas cuantas cantidades deban abonarse a ella 
+por el expropiante, las cuales pasarán a formar parte del patrimonio de la nueva Entidad.
+
+Artículo 118.  
+La nueva Entidad local se constituirá en la forma prevenida en el Decreto de 28 de 
+octubre de 1955 o por las disposiciones que en lo sucesivo puedan dictarse al respecto.
+CAPÍTULO VI
+De las expropiaciones por causa de colonización y de obras públicas
+Sección 1.ª De las expropiaciones por causa de colonización
+
+Artículo 119.  
+Las expropiaciones por causa de colonización y de fincas mejorables se regirán por su 
+legislación especial y por las disposiciones reglamentarias dictadas en ejecución de aquélla.
+Sección 2.ª De las expropiaciones por causa de obras públicas
+
+Artículo 120.  
+Los Ingenieros Jefes de los Servicios respectivos de Obras Públicas asumirán las 
+facultades a que se refiere el artículo 98 de la Ley.
+CAPÍTULO VII
+De la expropiación en materia de propiedad industrial
+
+Artículo 121.  
+(Derogado)
+
+Artículo 122.  
+(Derogado)
+
+Artículo 123.  
+1. Tratándose de las restantes modalidades de la propiedad industrial el Ministerio de 
+Industria, previo informe de sus Organismos técnicos, podrá incoar el oportuno expediente 
+de expropiación forzosa en la forma y con los requisitos que se previenen en la Ley y en este 
+Reglamento.
+2. El acuerdo recaído se comunicará al Registro de la Propiedad Industrial, donde se 
+efectuarán las inscripciones oportunas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+§ 43  Reglamento de la Ley de Expropiación Forzosa
+– 1968 –
+CAPÍTULO VIII
+De la expropiación por razones de defensa nacional y seguridad del Estado
+
+Artículo 124.  
+Las expropiaciones y requisas que lleven a cabo las autoridades militares de los 
+Ministerios del Ejército, Marina y Aire, se regularán por el Reglamento especial previsto en el 
+artículo 107 de la Ley.
+TÍTULO IV
+Indemnizaciones por ocupación temporal y otros daños
+CAPÍTULO I
+Indemnización por ocupación temporal
+
+Artículo 125.  
+La Administración, así como las personas o Entidades que se hubieren subrogado en 
+sus derechos, sólo podrán ocupar, con carácter temporal, los terrenos propiedad del 
+particular en los casos previstos en el artículo 108 de la Ley.
+
+Artículo 126.  
+1. Cuando haya de solicitarse, en virtud de lo previsto en el artículo 110, número 1 de la 
+Ley, el permiso del particular con objeto de llevar a cabo, en terreno de su propiedad, 
+estudios o practicar operaciones facultativas de corta duración, se hará constar al solicitarlo, 
+la razón y fin de la ocupación, la duración de la misma y se designará el Perito de la 
+Administración a efectos de la evaluación de los daños.
+2. En el plazo de cuarenta y ocho horas el propietario requerido deberá conceder o 
+denegar el permiso y, en caso afirmativo, designar en la misma contestación el Perito 
+encargado en su nombre de la evaluación de los daños.
+3. Transcurridas las cuarenta y ocho horas sin que el propietario hubiere concedido 
+expresamente el permiso, se dará cuenta al Gobernador civil de la provincia o a la autoridad 
+competente por razón del caso, que resolverá sobre la necesidad de la ocupación.
+4. En el supuesto de que otorgada la autorización se utilizaran los terrenos con fines 
+distintos o se prolongara su ocupación por más tiempo del señalado, el particular podrá 
+solicitar la intervención del Gobernador civil, el cual, previos los trámites que estime 
+oportunos, estará facultado para retirar la autorización otorgada.
+5. La responsabilidad a que se refiere el número 2 del artículo 110 de la Ley se exigirá de 
+acuerdo con el capítulo II del título IV de la misma y las disposiciones de este Reglamento 
+que lo desarrollan.
