@@ -36,6 +36,7 @@ def _recoger(d, salida):
             _recoger(v, salida)
 
 
+@lru_cache(maxsize=None)
 def indice(boe_id):
     """[(id_bloque, titulo)] en orden del documento, sin duplicados."""
     dato = base._get(f"{base.BASE_BOE}/legislacion-consolidada/id/{boe_id}/texto/indice").json()
@@ -49,6 +50,7 @@ def indice(boe_id):
     return salida
 
 
+@lru_cache(maxsize=None)
 def titulo_norma(boe_id):
     meta = base._get(f"{base.BASE_BOE}/legislacion-consolidada/id/{boe_id}/metadatos").json()
     for n in base._recoger_normas(meta, []):
@@ -117,6 +119,18 @@ def esta_derogado(texto):
     return len(texto) < 600 and bool(_DEROGADO.search(texto))
 
 
+_CACHE_BLOQUES = {}
+
+
+def _bloque(boe_id, i):
+    """Texto del bloque (con caché en memoria: la misma norma se reutiliza en varios temas)."""
+    clave = (boe_id, i)
+    if clave not in _CACHE_BLOQUES:
+        xml = base._get(f"{base.BASE_BOE}/legislacion-consolidada/id/{boe_id}/texto/bloque/{i}", accept="application/xml")
+        _CACHE_BLOQUES[clave] = base._versiones_desde_xml(xml.content)
+    return _CACHE_BLOQUES[clave]
+
+
 def descargar(boe_id, articulos=None, desde=None, hasta=None):
     """(titulo_norma, [(id, titulo_bloque, texto)], omitidos, derogados). Los bloques derogados
     NO se incluyen en el texto (un temario no debe estudiar artículos derogados)."""
@@ -125,8 +139,7 @@ def descargar(boe_id, articulos=None, desde=None, hasta=None):
     bloques, omitidos, derogados = [], [], []
     for i, t in elegidos:
         try:
-            xml = base._get(f"{base.BASE_BOE}/legislacion-consolidada/id/{boe_id}/texto/bloque/{i}", accept="application/xml")
-            versiones = base._versiones_desde_xml(xml.content)
+            versiones = _bloque(boe_id, i)
         except Exception as e:
             omitidos.append(f"{i} ({type(e).__name__})")
             continue
