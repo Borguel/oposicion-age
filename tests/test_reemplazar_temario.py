@@ -134,3 +134,20 @@ def test_seleccion_apartados_numerados_y_art_abreviado():
     filas = [("a", "1"), ("b", "2"), ("c", "Disposición adicional"), ("d", "Art 3"), ("e", "Art 4")]
     assert [i for i, _ in boe_texto.seleccionar(filas, "todos")] == ["a", "b", "d", "e"]
     assert [i for i, _ in boe_texto.seleccionar(filas, [(3, 3)])] == ["d"]
+
+
+def test_conservar_fichas_existentes_por_titulo_y_prefijo_distinto():
+    db = FakeFirestore()
+    base = db.collection("Temario GACE").document("bloque_06").collection("temas").document("tema_05")
+    base.set({"titulo": "viejo"})
+    subs = base.collection("subbloques")
+    subs.document("sub_div_001").set({"titulo": "Orden EHA/1037/2010 plan contable", "texto": "a"})
+    subs.document("sub_div_002").set({"titulo": "Real Decreto Legislativo 8/2015 LGSS", "texto": "b"})
+    spec = {"propias": [{"titulo": "Propia", "texto": "x"}], "fuentes": [], "conservar": ["Orden EHA/1037/2010"]}
+    fichas, _ = r.construir_fichas(spec, dividir=lambda t: [])
+    assert fichas[0]["id"] == "sub_n_001"  # no pisa los ids antiguos de las fichas conservadas
+    r.aplicar(db, "Temario GACE", "bloque_06", "tema_05", "nuevo", fichas, spec["conservar"])
+    ids = {d.id for d in subs.stream()}
+    assert ids == {"sub_div_001", "sub_n_001"}  # se conserva la de la Orden, se borra la de la LGSS
+    r.aplicar(db, "Temario GACE", "bloque_06", "tema_05", "nuevo", fichas, spec["conservar"])  # idempotente
+    assert {d.id for d in subs.stream()} == {"sub_div_001", "sub_n_001"}
