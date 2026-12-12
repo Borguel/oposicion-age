@@ -10,7 +10,7 @@ from functools import lru_cache
 import cargar_temario_gace_iii1 as base
 
 _DEROGADO = re.compile(r"\((Derogados?|Suprimid[oa]s?|Anulad[oa]s?|Sin contenido)\)|^Art[ií]culos?\s+\d+(\s+a\s+\d+)?\.\s*\((Derogados?)\)", re.I)
-_ARTICULO = re.compile(r"^Art[ií]culos?\s+(\d+)\b", re.IGNORECASE)
+_ARTICULO = re.compile(r"^Art(?:[ií]culos?)?\.?\s+(\d+)\b", re.IGNORECASE)
 _APARTADO_ORDINAL = re.compile(r"^(primero|segundo|tercero|cuarto|quinto|sexto|s[ée]ptimo|octavo|noveno|d[ée]cimo|und[ée]cimo|duod[ée]cimo|decimo\w*)\.?$", re.I)
 _PALABRA_ARTICULO = re.compile(r"^Art[ií]culos?\s+([a-záéíóúü ]+)", re.IGNORECASE)
 _UNIDADES = {"un": 1, "uno": 1, "primero": 1, "primer": 1, "dos": 2, "segundo": 2, "tres": 3, "tercero": 3, "tercer": 3,

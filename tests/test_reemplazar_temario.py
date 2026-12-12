@@ -103,3 +103,27 @@ def test_ordenes_con_apartados_ordinales_se_cargan_con_todos():
     filas = [("a", "Primero"), ("b", "Segundo"), ("c", "Duodécimo"), ("d", "ANEXO I"), ("e", "Artículo único")]
     assert [i for i, _ in r.boe_texto.seleccionar(filas, "todos")] == ["a", "b", "c", "e"]
     assert r.boe_texto.seleccionar(filas, [1]) == []  # con artículos concretos no entran
+
+
+def test_seleccionar_copias_por_prefijo_titulo_y_articulos():
+    origen = [
+        ("sub_ue_002", {"titulo": "TUE", "texto": "Artículo 15\nTexto"}),
+        ("sub_ue_001", {"titulo": "TUE", "texto": "Artículo 13\nTexto"}),
+        ("sub_div_001", {"titulo": "Otra", "texto": "Artículo 13\nTexto"}),
+    ]
+    sel = r.seleccionar_copias(origen, {"coleccion": "c", "bloque": "b", "tema": "t", "prefijo_id": "sub_ue_", "minimo": 2})
+    assert [i for i, _ in sel] == ["sub_ue_001", "sub_ue_002"]  # ordenadas por id
+    sel = r.seleccionar_copias(origen, {"coleccion": "c", "bloque": "b", "tema": "t", "articulos": [15], "titulo_contiene": "tue"})
+    assert [i for i, _ in sel] == ["sub_ue_002"]
+
+
+def test_seleccionar_copias_falla_si_hay_menos_de_las_esperadas():
+    import pytest
+    with pytest.raises(ValueError):
+        r.seleccionar_copias([("a", {"titulo": "x", "texto": ""})], {"coleccion": "c", "bloque": "b", "tema": "t", "prefijo_id": "z", "minimo": 1})
+
+
+def test_construir_fichas_con_copias():
+    spec = {"propias": [], "copias": [{"coleccion": "c", "bloque": "b", "tema": "t", "prefijo_id": "sub_ue_", "minimo": 1}], "fuentes": []}
+    fichas, _ = r.construir_fichas(spec, dividir=lambda t: [], leer_origen=lambda c, b, t: [("sub_ue_001", {"titulo": "TUE", "texto": "Artículo 13\nx"})])
+    assert len(fichas) == 1 and fichas[0]["id"] == "sub_div_001" and "sub_ue_001" in fichas[0]["fuente"]

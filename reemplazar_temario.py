@@ -22,13 +22,43 @@ import cargar_temario_gace_iii1 as base
 COL_BACKUP = "backup_reemplazo_temario"
 
 
-def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None):
-    """Devuelve (fichas, informe). Ficha: {id, titulo, texto, fuente}."""
+def seleccionar_copias(fichas_origen, c):
+    """Filtra las fichas (id, datos) de un tema origen según la especificación de copia `c`:
+    `prefijo_id` (ids que empiezan así), `titulo_contiene` (texto en el título) y `articulos`
+    (la ficha contiene alguno de esos «Artículo N»). `minimo`: nº mínimo esperado (guarda)."""
+    import re as _re
+    elegidas = []
+    for fid, datos in sorted(fichas_origen, key=lambda x: x[0]):
+        if c.get("prefijo_id") and not fid.startswith(c["prefijo_id"]):
+            continue
+        if c.get("titulo_contiene") and c["titulo_contiene"].lower() not in (datos.get("titulo") or "").lower():
+            continue
+        if c.get("articulos"):
+            pedidos = set(c["articulos"])
+            nums = {int(n) for n in _re.findall(r"(?m)^\s*Art[ií]culo\s+(\d+)\b", datos.get("texto") or "")}
+            if not nums & pedidos:
+                continue
+        elegidas.append((fid, datos))
+    if len(elegidas) < c.get("minimo", 1):
+        raise ValueError(f"Copia desde {c['coleccion']}/{c['bloque']}/{c['tema']}: {len(elegidas)} fichas (se esperaban al menos {c.get('minimo', 1)}).")
+    return elegidas
+
+
+def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None, leer_origen=None):
+    """Devuelve (fichas, informe). Ficha: {id, titulo, texto, fuente}.
+    `leer_origen(coleccion, bloque, tema) -> [(id, datos)]` para las copias de fichas oficiales ya cargadas."""
     if dividir is None:
         from cargar_temario_boe import dividir_en_subbloques as dividir
     fichas, informe = [], {"fuentes": []}
     for p in tema_spec.get("propias", []):
         fichas.append({"titulo": p["titulo"][:120], "texto": p["texto"], "fuente": "Contenido original de la plataforma"})
+    for c in tema_spec.get("copias", []):
+        if leer_origen is None:
+            raise ValueError("La especificación pide copias pero no hay forma de leer el origen.")
+        for fid, datos in seleccionar_copias(leer_origen(c["coleccion"], c["bloque"], c["tema"]), c):
+            fichas.append({"titulo": (datos.get("titulo") or "")[:120], "texto": datos["texto"],
+                           "fuente": f"Copia de {c['coleccion']}/{c['bloque']}/{c['tema']}/{fid}"})
+        informe.setdefault("copias", []).append({"origen": f"{c['coleccion']}/{c['bloque']}/{c['tema']}"})
     for f in tema_spec.get("fuentes", []):
         titulo, bloques, omitidos, derogados = descargar(f["boe_id"], f.get("articulos"), f.get("desde"), f.get("hasta"))
         if not titulo or f["guarda_titulo"].lower() not in titulo.lower():
@@ -101,7 +131,7 @@ def main():
         if args.solo and args.solo != ruta:
             continue
         bloque, tema = ruta.split("/")
-        fichas, inf = construir_fichas(spec)
+        fichas, inf = construir_fichas(spec, leer_origen=lambda c, b, t: [(d.id, d.to_dict() or {}) for d in _refs(db, c, b, t)[1].stream()])
         tema_ref, subs = _refs(db, modulo.COLECCION, bloque, tema)
         inf["fichas_actuales"] = len(list(subs.stream()))
         inf["titulo_nuevo"] = spec["titulo"][:100]
