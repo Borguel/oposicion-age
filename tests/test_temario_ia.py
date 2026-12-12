@@ -102,3 +102,12 @@ def test_articulo_novedades_del_temario():
     assert slug in (RAIZ / "generar_sitemap.py").read_text(encoding="utf-8")
     ia = (RAIZ / "frontend" / "blog" / "inteligencia-artificial-temario-auxiliar-administrativo-gace-2026" / "index.html").read_text(encoding="utf-8")
     assert slug in ia
+
+
+def test_auxiliar_tema_11_y_10_con_enunciado_oficial_en_la_guia_y_el_articulo():
+    guia = (RAIZ / "frontend/oposicion-auxiliar-administrativo-estado/index.html").read_text(encoding="utf-8")
+    assert "recurso contencioso-administrativo. Actividad administrativa impugnable" in guia
+    assert "Funcionamiento electrónico del sector público" not in guia
+    assert "Tribunal de Justicia de la Unión Europea." in guia
+    art = (RAIZ / "frontend/blog/novedades-temario-2026-auxiliar-administrativo-gace/index.html").read_text(encoding="utf-8")
+    assert "Auxiliar, bloque I, tema 11" in art and "no hemos encontrado temas nuevos ni eliminados" not in art

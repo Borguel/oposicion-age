@@ -245,6 +245,7 @@ LEYES_VIGILADAS = {
         "bloque_tema": [
             ("GACE", "bloque_04", "tema_13"),
             ("AUXILIAR", "bloque_01", "tema_04"),
+            ("AUXILIAR", "bloque_01", "tema_11"),
         ],
     },
     "BOE-A-2007-19814": {
