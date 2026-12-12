@@ -50,10 +50,12 @@ def test_la_pagina_aclara_que_el_pdf_es_un_indice_y_no_redistribuye_los_textos_l
     assert "boe.es/biblioteca_juridica" in html
 
 
-def test_los_bloques_sin_lista_de_temas_no_se_presentan_como_completos():
-    # En AGE los bloques I-III solo tienen resumen en la guía: la FAQ lo dice.
+def test_las_tres_paginas_listan_el_enunciado_oficial_de_todos_los_temas():
+    # Desde diciembre de 2026 las guías de las tres oposiciones traen el enunciado literal del BOE
+    # de cada tema (ya no hay bloques con solo un resumen).
     html = (FRONTEND / "temario-administrativo-estado" / "index.html").read_text(encoding="utf-8")
-    assert "se resumen las normas que cubren" in html
+    assert "se resumen las normas que cubren" not in html
+    assert "Asistentes de inteligencia artificial en el puesto de trabajo" in html
 
 
 def test_toda_pagina_del_sitemap_tiene_al_menos_un_enlace_interno_entrante():
