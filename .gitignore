@@ -250,4 +250,4 @@ graphify-out/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
 .impeccable/live/pending-manual-edits.json
 .impeccable/live/deferred-svelte-component-accepts.json
 .impeccable/live/*.png
-# impeccable-ignore-end
+# impeccable-ignore-endinforme_inventario_*.json
