@@ -74,6 +74,16 @@ def main():
         json.dump(informe, f, ensure_ascii=False, indent=2)
     for i in informe:
         print(f"{i['oposicion']}: {i['aceptadas']}/{i['pedidas']} aceptadas, tokens {i['tokens']}")
+    # También por el registro, para poder revisarlas sin descargar el artefacto.
+    for i in informe:
+        for n, q in enumerate(i["preguntas"], 1):
+            fuentes = "; ".join(f"{f.get('ficha')}" for f in q.get("fuentes") or [])
+            print(f"\n@@ {i['oposicion']} #{n} [{q.get('tipo_pregunta')}] fuentes: {fuentes}")
+            print(f"P: {q.get('pregunta')}")
+            for letra, texto in (q.get("opciones") or {}).items():
+                print(f"  {letra}) {texto}")
+            print(f"CORRECTA: {q.get('respuesta_correcta')}")
+            print(f"EXPL: {q.get('explicacion')}")
 
 
 if __name__ == "__main__":
