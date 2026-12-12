@@ -78,7 +78,7 @@ TEMAS = {
         "fuentes": [f(TREBEP, [(1, 13), (55, 92)]),
                     f(("BOE-A-1995-8729", "Real Decreto 364/1995", "364/1995")),
                     f(("BOE-A-1995-8730", "Real Decreto 365/1995", "365/1995")),
-                    f(("BOE-A-2000-1007", "Real Decreto 2073/1999", "Registro Central de Personal"))],
+                    f(("BOE-A-2000-1007", "Real Decreto 2073/1999", "Registro Central de Personal"), desde="^REGLAMENTO$")],
     },
     "bloque_01/tema_14": {
         "titulo": "Derechos y deberes de los funcionarios. La carrera administrativa. Promoción interna. El sistema de retribuciones e indemnizaciones. Régimen disciplinario. El régimen de la Seguridad Social de los funcionarios.",

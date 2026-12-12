@@ -97,3 +97,9 @@ def test_numero_articulo_en_cifras_y_en_palabras():
     assert n("Artículo veintiuno") == 21 and n("Artículo trescientos") == 300
     assert n("Artículo sesenta y uno sexies") == 61
     assert n("Disposición adicional primera") is None
+
+
+def test_ordenes_con_apartados_ordinales_se_cargan_con_todos():
+    filas = [("a", "Primero"), ("b", "Segundo"), ("c", "Duodécimo"), ("d", "ANEXO I"), ("e", "Artículo único")]
+    assert [i for i, _ in r.boe_texto.seleccionar(filas, "todos")] == ["a", "b", "c", "e"]
+    assert r.boe_texto.seleccionar(filas, [1]) == []  # con artículos concretos no entran
