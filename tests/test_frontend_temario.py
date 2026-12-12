@@ -86,7 +86,7 @@ def test_las_paginas_con_mas_trafico_llevan_el_aviso_de_convocatoria_que_caduca_
     ]
     for slug in paginas:
         html = (FRONTEND / slug / "index.html").read_text(encoding="utf-8")
-        assert 'data-visible-hasta="2026-12-28"' in html and "/assets/caducidad.js" in html, slug
+        assert 'data-visible-hasta="2026-12-29"' in html and "/assets/caducidad.js" in html, slug
         assert "/blog/convocatoria-" in html, slug
 
 

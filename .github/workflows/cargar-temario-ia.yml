@@ -1,0 +1,48 @@
+name: Añadir fichas de IA en el puesto de trabajo (Auxiliar y Administrativo) a Firestore
+
+# Convocatoria 2026 (BOE-A-2026-24839): el tema de Internet y navegadores web
+# incorpora «Asistentes de inteligencia artificial en el puesto de trabajo.
+# Uso responsable y riesgos». Este workflow actualiza el título de
+# Temario Auxiliar/bloque_02/tema_12 y Temario AGE/bloque_06/tema_08 y añade
+# 4 fichas originales (sub_ia_001..004). Es aditivo: no borra ni cambia las
+# fichas existentes, y repetirlo no duplica nada. GACE no se toca aquí.
+#
+# Ejecuta primero con accion=preview (solo lee Firestore y genera
+# preview_cargar_temario_ia.json) y revisa el resultado antes de accion=subir.
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "preview (solo informe) o subir (escribe de verdad en Firestore)"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - subir
+
+jobs:
+  cargar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Cargar fichas de IA
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+        run: python cargar_temario_ia.py --${{ github.event.inputs.accion }}
+
+      - name: Guardar informe como artefacto
+        uses: actions/upload-artifact@v7
+        with:
+          name: preview-cargar-temario-ia
+          path: preview_cargar_temario_ia.json

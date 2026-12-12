@@ -198,7 +198,7 @@ def html_pagina(slug, cfg, bloques, hoy):
       organizados por bloques. Descarga gratis el índice del temario en PDF, con enlaces al BOE, o entra
       al Código electrónico oficial para tener el texto legal completo y siempre actualizado.
     </p>
-    <div class="guia-aviso-fuente" data-visible-hasta="2026-12-28">
+    <div class="guia-aviso-fuente" data-visible-hasta="2026-12-29">
       <span data-icon="informacion" data-icon-size="16"></span>
       <span><strong>Convocatoria abierta:</strong> el BOE del 26 de noviembre de 2026 publicó {cfg['convocatoria'][0]} y el plazo de inscripción sigue abierto hasta finales de diciembre. <a href="{cfg['convocatoria'][1]}">Requisitos, examen y cómo inscribirte</a>.</span>
     </div>

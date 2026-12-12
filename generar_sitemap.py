@@ -48,6 +48,7 @@ PRIORIDADES = {
     "/blog/convocatoria-administrativo-estado-oep-2026/": ("0.8", "weekly"),
     "/blog/convocatoria-gace-oep-2026/": ("0.8", "weekly"),
     "/blog/convocatoria-auxiliar-administrativo-estado-oep-2026/": ("0.8", "weekly"),
+    "/blog/inteligencia-artificial-temario-auxiliar-administrativo-gace-2026/": ("0.7", "monthly"),
     "/blog/examen-auxiliar-administrativo-2025/": ("0.6", "monthly"),
     "/blog/cuanto-tarda-aprobar-oposicion-estado/": ("0.6", "monthly"),
     "/blog/calendario-oposiciones-estado/": ("0.6", "monthly"),
