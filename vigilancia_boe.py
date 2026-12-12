@@ -111,60 +111,81 @@ _MAX_CHARS_TEXTO_VIGENTE_GUARDADO = 8000
 # simplemente no encuentra la ley y esa entrada no genera nunca ninguna
 # propuesta (nunca lanza excepción ni rompe el resto).
 LEYES_VIGILADAS = {
+    "BOE-A-1985-16660": {
+        "nombre": "Ley Orgánica 11/1985",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("GACE", "bloque_05", "tema_08"),
+        ],
+    },
+    "BOE-A-2003-23186": {
+        "nombre": "Ley 58/2003",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("GACE", "bloque_06", "tema_07"),
+        ],
+    },
+    "BOE-A-1989-8508": {
+        "nombre": "Ley 8/1989",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("GACE", "bloque_06", "tema_07"),
+        ],
+    },
     "BOE-A-1982-5196": {
         "nombre": "Reglamento del Congreso de los Diputados",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AGE", "bloque_01", "tema_03"),
+            ("AGE", "bloque_01", "tema_03"), ("GACE", "bloque_01", "tema_05"),
         ],
     },
     "BOE-A-1994-10830": {
         "nombre": "Reglamento del Senado",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AGE", "bloque_01", "tema_03"),
+            ("AGE", "bloque_01", "tema_03"), ("GACE", "bloque_01", "tema_05"),
         ],
     },
     "BOE-A-1889-4763": {
         "nombre": "Código Civil",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AGE", "bloque_03", "tema_01"),
+            ("AGE", "bloque_03", "tema_01"), ("GACE", "bloque_04", "tema_01"), ("GACE", "bloque_04", "tema_02"),
         ],
     },
     "BOE-A-1985-7820": {
         "nombre": "Real Decreto 598/1985",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AGE", "bloque_04", "tema_06"),
+            ("AGE", "bloque_04", "tema_06"), ("GACE", "bloque_05", "tema_05"),
         ],
     },
     "BOE-A-1987-12636": {
         "nombre": "Real Decreto Legislativo 670/1987",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AGE", "bloque_04", "tema_07"),
+            ("AGE", "bloque_04", "tema_07"), ("GACE", "bloque_05", "tema_09"),
         ],
     },
     "BOE-A-2019-7414": {
         "nombre": "IV Convenio Único",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AGE", "bloque_04", "tema_08"),
+            ("AGE", "bloque_04", "tema_08"), ("GACE", "bloque_05", "tema_07"),
         ],
     },
     "BOE-A-1992-19493": {
         "nombre": "Orden de 30 de julio de 1992",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AGE", "bloque_05", "tema_04"),
+            ("AGE", "bloque_05", "tema_04"), ("GACE", "bloque_06", "tema_08"),
         ],
     },
     "BOE-A-1987-12158": {
         "nombre": "Real Decreto 640/1987",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AGE", "bloque_05", "tema_05"),
+            ("AGE", "bloque_05", "tema_05"), ("GACE", "bloque_06", "tema_06"),
         ],
     },
     "BOE-A-2015-11719": {
@@ -174,6 +195,7 @@ LEYES_VIGILADAS = {
             ("GACE", "bloque_05", "tema_05"), ("GACE", "bloque_05", "tema_08"), ("AUXILIAR", "bloque_01", "tema_13"), ("AUXILIAR", "bloque_01", "tema_14"),
             ("AGE", "bloque_04", "tema_01"), ("AGE", "bloque_04", "tema_02"), ("AGE", "bloque_04", "tema_03"), ("AGE", "bloque_04", "tema_04"),
             ("AGE", "bloque_04", "tema_05"), ("AGE", "bloque_04", "tema_06"), ("AGE", "bloque_04", "tema_08"), ("AGE", "bloque_05", "tema_04"),
+            ("GACE", "bloque_05", "tema_06"), ("GACE", "bloque_05", "tema_07"), ("GACE", "bloque_06", "tema_08"),
         ],
     },
     "BOE-A-2015-10566": {
@@ -191,7 +213,8 @@ LEYES_VIGILADAS = {
             ("GACE", "bloque_04", "tema_03"), ("GACE", "bloque_04", "tema_09"), ("GACE", "bloque_04", "tema_10"), ("GACE", "bloque_04", "tema_11"),
             ("AUXILIAR", "bloque_01", "tema_11"), ("AUXILIAR", "bloque_02", "tema_01"), ("AUXILIAR", "bloque_02", "tema_03"), ("AUXILIAR", "bloque_02", "tema_04"),
             ("AGE", "bloque_02", "tema_01"), ("AGE", "bloque_02", "tema_02"), ("AGE", "bloque_02", "tema_03"), ("AGE", "bloque_03", "tema_01"),
-            ("AGE", "bloque_03", "tema_02"), ("AGE", "bloque_03", "tema_03"), ("AGE", "bloque_03", "tema_06"),
+            ("AGE", "bloque_03", "tema_02"), ("AGE", "bloque_03", "tema_03"), ("AGE", "bloque_03", "tema_06"), ("GACE", "bloque_04", "tema_01"),
+            ("GACE", "bloque_04", "tema_02"),
         ],
     },
     "BOE-A-2017-12902": {
@@ -222,6 +245,7 @@ LEYES_VIGILADAS = {
         "nombre": "Ley 50/1997, del Gobierno",
         "bloque_tema": [
             ("GACE", "bloque_01", "tema_06"), ("AUXILIAR", "bloque_01", "tema_05"), ("AGE", "bloque_01", "tema_05"), ("AGE", "bloque_03", "tema_01"),
+            ("GACE", "bloque_04", "tema_02"),
         ],
     },
     "BOE-A-1985-12666": {
@@ -234,6 +258,7 @@ LEYES_VIGILADAS = {
         "nombre": "Ley 7/1985, Reguladora de las Bases del Régimen Local (LRBRL)",
         "bloque_tema": [
             ("GACE", "bloque_01", "tema_11"), ("AUXILIAR", "bloque_01", "tema_09"), ("AGE", "bloque_01", "tema_10"), ("AGE", "bloque_03", "tema_05"),
+            ("GACE", "bloque_04", "tema_06"),
         ],
     },
     "BOE-A-2000-544": {
@@ -287,13 +312,13 @@ LEYES_VIGILADAS = {
     "BOE-A-1985-151": {
         "nombre": "Ley 53/1984, de Incompatibilidades del personal al servicio de las Administraciones Públicas",
         "bloque_tema": [
-            ("AGE", "bloque_04", "tema_06"),
+            ("AGE", "bloque_04", "tema_06"), ("GACE", "bloque_05", "tema_05"),
         ],
     },
     "BOE-A-2000-12140": {
         "nombre": "Real Decreto Legislativo 4/2000, texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado (MUFACE)",
         "bloque_tema": [
-            ("GACE", "bloque_06", "tema_08"), ("AUXILIAR", "bloque_01", "tema_14"), ("AGE", "bloque_04", "tema_07"),
+            ("GACE", "bloque_06", "tema_08"), ("AUXILIAR", "bloque_01", "tema_14"), ("AGE", "bloque_04", "tema_07"), ("GACE", "bloque_05", "tema_09"),
         ],
     },
     "BOE-A-2012-5730": {
@@ -429,7 +454,7 @@ LEYES_VIGILADAS = {
         "nombre": "Real Decreto 462/2002, sobre indemnizaciones por razón del servicio",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_05", "tema_06"), ("AUXILIAR", "bloque_01", "tema_14"), ("AGE", "bloque_05", "tema_04"),
+            ("GACE", "bloque_05", "tema_06"), ("AUXILIAR", "bloque_01", "tema_14"), ("AGE", "bloque_05", "tema_04"), ("GACE", "bloque_06", "tema_08"),
         ],
     },
     "BOE-A-2003-20977": {
@@ -437,6 +462,7 @@ LEYES_VIGILADAS = {
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
             ("GACE", "bloque_06", "tema_04"), ("GACE", "bloque_06", "tema_05"), ("AGE", "bloque_03", "tema_05"), ("AGE", "bloque_05", "tema_06"),
+            ("GACE", "bloque_04", "tema_06"),
         ],
     },
     "BOE-A-2003-21614": {
@@ -662,6 +688,9 @@ LEYES_VIGILADAS = {
             ("AGE", "bloque_01", "tema_02"), ("AGE", "bloque_01", "tema_03"), ("AGE", "bloque_01", "tema_04"), ("AGE", "bloque_01", "tema_05"),
             ("AGE", "bloque_01", "tema_09"), ("AGE", "bloque_01", "tema_10"), ("AGE", "bloque_01", "tema_11"), ("AGE", "bloque_03", "tema_01"),
             ("AGE", "bloque_03", "tema_05"), ("AGE", "bloque_03", "tema_06"), ("AGE", "bloque_04", "tema_02"), ("AGE", "bloque_05", "tema_01"),
+            ("GACE", "bloque_01", "tema_01"), ("GACE", "bloque_01", "tema_04"), ("GACE", "bloque_01", "tema_05"), ("GACE", "bloque_04", "tema_01"),
+            ("GACE", "bloque_04", "tema_02"), ("GACE", "bloque_04", "tema_06"), ("GACE", "bloque_04", "tema_11"), ("GACE", "bloque_06", "tema_01"),
+            ("GACE", "bloque_06", "tema_02"),
         ],
     },
     "BOE-A-2022-21677": {

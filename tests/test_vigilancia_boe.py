@@ -323,7 +323,7 @@ def test_las_leyes_ampliadas_no_se_aplican_solas_y_solo_miran_cambios_nuevos():
     assert ("AUXILIAR", "bloque_01", "tema_15") in leyes["BOE-A-2003-21614"]["bloque_tema"]  # Ley 47/2003
     assert ("GACE", "bloque_03", "tema_03") in leyes["BOE-A-2007-21490"]["bloque_tema"]  # Ley 42/2007
     assert ("GACE", "bloque_05", "tema_09") in leyes["BOE-A-2003-7527"]["bloque_tema"]  # RD 375/2003
-    assert ("GACE", "bloque_05", "tema_09") not in leyes["BOE-A-2000-12140"]["bloque_tema"]
+    assert ("GACE", "bloque_05", "tema_09") in leyes["BOE-A-2000-12140"]["bloque_tema"]  # ahora GACE V.9 incluye el RDLeg 4/2000
 
 
 def test_el_titulo_del_boe_debe_coincidir_con_la_entrada():
