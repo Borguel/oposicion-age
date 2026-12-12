@@ -1,0 +1,15 @@
+name: Resolver identificadores de normas en el BOE (solo lectura)
+on:
+  workflow_dispatch:
+jobs:
+  resolver:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - run: python resolver_normas_boe.py
