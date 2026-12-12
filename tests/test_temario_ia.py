@@ -77,3 +77,10 @@ def test_fechas_del_reglamento_no_atribuyen_agosto_2027_al_alto_riesgo():
     html = (RAIZ / "frontend" / "blog" / "inteligencia-artificial-temario-auxiliar-administrativo-gace-2026" / "index.html").read_text(encoding="utf-8")
     assert "2026/1744" in html and "2-12-2027" in html and "2-8-2028" in html
     assert "28 o el 29" not in html
+
+
+def test_articulo_ia_tiene_dieciseis_preguntas_con_respuesta():
+    slug = "inteligencia-artificial-temario-auxiliar-administrativo-gace-2026"
+    html = (RAIZ / "frontend" / "blog" / slug / "index.html").read_text(encoding="utf-8")
+    assert html.count('class="examen-pregunta"') == 16
+    assert html.count("Respuesta correcta:") == 16
