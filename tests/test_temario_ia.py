@@ -84,3 +84,21 @@ def test_articulo_ia_tiene_dieciseis_preguntas_con_respuesta():
     html = (RAIZ / "frontend" / "blog" / slug / "index.html").read_text(encoding="utf-8")
     assert html.count('class="examen-pregunta"') == 16
     assert html.count("Respuesta correcta:") == 16
+
+
+def test_articulo_novedades_del_temario():
+    slug = "novedades-temario-2026-auxiliar-administrativo-gace"
+    html = (RAIZ / "frontend" / "blog" / slug / "index.html").read_text(encoding="utf-8")
+    for ld in ('"@type": "Article"', '"@type": "FAQPage"', '"@type": "BreadcrumbList"'):
+        assert ld in html
+    assert "<script>" not in html and "/assets/caducidad.js" in html
+    # Enlaces al BOE con la página exacta de cada programa de turno libre.
+    for pagina in ("#page=26", "#page=36", "#page=56"):
+        assert "BOE-A-2026-24839.pdf" + pagina in html
+    assert "Pág. 161001" in html and "Pág. 161011" in html and "Pág. 161031" in html
+    # Tabla de GACE con los 13 temas del bloque IV y el 12 nuevo.
+    assert html.count("<td><strong>12</strong></td>") == 1
+    assert slug in (RAIZ / "frontend" / "blog" / "index.html").read_text(encoding="utf-8")
+    assert slug in (RAIZ / "generar_sitemap.py").read_text(encoding="utf-8")
+    ia = (RAIZ / "frontend" / "blog" / "inteligencia-artificial-temario-auxiliar-administrativo-gace-2026" / "index.html").read_text(encoding="utf-8")
+    assert slug in ia
