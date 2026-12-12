@@ -30,7 +30,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0  # lastmod sale de la fecha del último commit de cada página
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Regenerar sitemap
