@@ -73,8 +73,23 @@ def texto_pregunta(d):
     return f"{d.get('pregunta', '')} {opciones}"
 
 
+# Normas de las fichas que se QUEDAN en III.1: si la pregunta habla de ellas, no se mueve.
+_SE_QUEDA_EN_III1 = re.compile(r"(movilidad sostenible|9/2025|27/2022|951/2005|208/1996|cartas? de servicios?|"
+                               r"2/2006|ley org[aá]nica de educaci[oó]n|4/2023)", re.IGNORECASE)
+
+
+def termino_admin_electronica(d):
+    """Primer término de Administración electrónica que aparece en la pregunta
+    (None si no hay o si trata de una norma que se queda en III.1)."""
+    texto = texto_pregunta(d)
+    if _SE_QUEDA_EN_III1.search(texto):
+        return None
+    m = _ADMIN_ELEC.search(texto)
+    return m.group(0) if m else None
+
+
 def es_pregunta_admin_electronica(d):
-    return bool(_ADMIN_ELEC.search(texto_pregunta(d)))
+    return termino_admin_electronica(d) is not None
 
 
 def _tema_num(tema_id):
@@ -366,7 +381,9 @@ def fase_preguntas(db, ops, coleccion, mapa):
         antes = d.get("tema_id")
         if _reetiquetar_documento(ops, f"{coleccion}/{doc.id}", d, mapa, resumen):
             if antes == "bloque_03-tema_01" and nuevo_tema_id(antes, d, mapa) == TEMA_ADMIN_ELEC:
-                resumen["iii1_a_iv12"].append((doc.id, (d.get("pregunta") or "")[:90]))
+                resumen["iii1_a_iv12"].append({
+                    "id": doc.id, "criterio": "ficha" if d.get("fichas_origen") else f"texto: {termino_admin_electronica(d)}",
+                    "pregunta": (d.get("pregunta") or "")[:150]})
     resumen["por_tema_nuevo"] = dict(sorted(resumen["por_tema_nuevo"].items()))
     return resumen
 
