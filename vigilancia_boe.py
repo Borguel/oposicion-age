@@ -129,9 +129,9 @@ LEYES_VIGILADAS = {
         "bloque_tema": [
             ("AGE", "bloque_01", "tema_08"), ("AGE", "bloque_03", "tema_06"),
             ("GACE", "bloque_01", "tema_08"), ("GACE", "bloque_01", "tema_09"),
-            ("GACE", "bloque_04", "tema_01"), ("GACE", "bloque_04", "tema_04"),
-            ("GACE", "bloque_04", "tema_05"), ("GACE", "bloque_04", "tema_07"),
-            ("GACE", "bloque_04", "tema_09"), ("GACE", "bloque_04", "tema_11"),
+            ("GACE", "bloque_04", "tema_01"), ("GACE", "bloque_04", "tema_03"),
+            ("GACE", "bloque_04", "tema_04"), ("GACE", "bloque_04", "tema_06"),
+            ("GACE", "bloque_04", "tema_08"), ("GACE", "bloque_04", "tema_10"),
             ("AUXILIAR", "bloque_01", "tema_05"), ("AUXILIAR", "bloque_01", "tema_08"),
             ("AUXILIAR", "bloque_01", "tema_09"), ("AUXILIAR", "bloque_01", "tema_11"),
             ("AUXILIAR", "bloque_01", "tema_13"), ("AUXILIAR", "bloque_01", "tema_15"),
@@ -141,8 +141,8 @@ LEYES_VIGILADAS = {
         "nombre": "Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas (LPACAP)",
         "bloque_tema": [
             ("AGE", "bloque_03", "tema_03"),
-            ("GACE", "bloque_04", "tema_04"), ("GACE", "bloque_04", "tema_10"),
-            ("GACE", "bloque_04", "tema_11"), ("GACE", "bloque_04", "tema_12"),
+            ("GACE", "bloque_04", "tema_03"), ("GACE", "bloque_04", "tema_09"),
+            ("GACE", "bloque_04", "tema_10"), ("GACE", "bloque_04", "tema_11"),
             ("AUXILIAR", "bloque_01", "tema_08"), ("AUXILIAR", "bloque_01", "tema_11"),
         ],
     },
@@ -150,7 +150,7 @@ LEYES_VIGILADAS = {
         "nombre": "Ley 9/2017, de Contratos del Sector Público (LCSP)",
         "bloque_tema": [
             ("AGE", "bloque_03", "tema_04"),
-            ("GACE", "bloque_04", "tema_05"), ("GACE", "bloque_04", "tema_06"),
+            ("GACE", "bloque_04", "tema_04"), ("GACE", "bloque_04", "tema_05"),
         ],
     },
     "BOE-A-2013-12887": {
@@ -231,13 +231,13 @@ LEYES_VIGILADAS = {
     "BOE-A-1954-15431": {
         "nombre": "Ley de Expropiación Forzosa, de 16 de diciembre de 1954",
         "bloque_tema": [
-            ("GACE", "bloque_04", "tema_08"),
+            ("GACE", "bloque_04", "tema_07"),
         ],
     },
     "BOE-A-2003-20254": {
         "nombre": "Ley 33/2003, del Patrimonio de las Administraciones Públicas",
         "bloque_tema": [
-            ("GACE", "bloque_04", "tema_09"),
+            ("GACE", "bloque_04", "tema_08"),
         ],
     },
     "BOE-A-1998-16718": {
@@ -478,7 +478,7 @@ LEYES_VIGILADAS = {
         "nombre": "Real Decreto 4/2010, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_03", "tema_01"),
+            ("GACE", "bloque_04", "tema_12"),
         ],
     },
     "BOE-A-2010-6710": {
@@ -506,7 +506,7 @@ LEYES_VIGILADAS = {
         "nombre": "Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto de Acceso General de la Administración General del Estado y se crea su sede…",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_03", "tema_01"),
+            ("GACE", "bloque_04", "tema_12"),
         ],
     },
     "BOE-A-2014-3248": {
@@ -562,7 +562,7 @@ LEYES_VIGILADAS = {
         "nombre": "Real Decreto 203/2021, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_03", "tema_01"),
+            ("GACE", "bloque_04", "tema_12"),
         ],
     },
     "BOE-A-2022-10757": {
