@@ -1,52 +1,97 @@
-"""Descarga de texto consolidado del BOE (API de datos abiertos) por artículos.
+"""Descarga de texto consolidado del BOE (API de datos abiertos) por artículos o por tramos.
 
-Reutiliza las funciones HTTP de cargar_temario_gace_iii1.py. Solo lectura."""
+IMPORTANTE: los ids de bloque de la API NO son fiables como número de artículo (en el RD 203/2021
+«a1-2» es el artículo 10; en la Ley 16/1985 los ids son palabras). Por eso la selección se hace
+siempre por el TÍTULO del bloque en el índice («Artículo 10», «Artículo 10 bis», «TÍTULO VII»...).
+Solo lectura."""
 import re
 
 import cargar_temario_gace_iii1 as base
 
-_ID_ARTICULO = re.compile(r"^a(\d+)(bis|ter|quater|quinquies|sexies|septies|octies)?$")
+_ARTICULO = re.compile(r"^Art[ií]culo\s+(\d+)\b", re.IGNORECASE)
 
 
-def numero_articulo(id_bloque):
-    """'a16' -> 16, 'a16bis' -> 16; None si el bloque no es un artículo."""
-    m = _ID_ARTICULO.match(id_bloque or "")
+def _recoger(d, salida):
+    if isinstance(d, dict):
+        if isinstance(d.get("id"), str):
+            salida.append((d["id"], " ".join(str(d.get("titulo") or "").split())))
+        for v in d.values():
+            _recoger(v, salida)
+    elif isinstance(d, list):
+        for v in d:
+            _recoger(v, salida)
+
+
+def indice(boe_id):
+    """[(id_bloque, titulo)] en orden del documento, sin duplicados."""
+    dato = base._get(f"{base.BASE_BOE}/legislacion-consolidada/id/{boe_id}/texto/indice").json()
+    crudo = []
+    _recoger(dato, crudo)
+    visto, salida = set(), []
+    for i, t in crudo:
+        if i not in visto:
+            visto.add(i)
+            salida.append((i, t))
+    return salida
+
+
+def titulo_norma(boe_id):
+    meta = base._get(f"{base.BASE_BOE}/legislacion-consolidada/id/{boe_id}/metadatos").json()
+    for n in base._recoger_normas(meta, []):
+        return n.get("titulo")
+    return None
+
+
+def numero_articulo(titulo_bloque):
+    """'Artículo 16 bis' -> 16; None si no es un artículo numerado con cifras."""
+    m = _ARTICULO.match(titulo_bloque or "")
     return int(m.group(1)) if m else None
 
 
-def _en_rangos(n, articulos):
-    if articulos == "todos":
-        return True
-    for a in articulos:
-        if isinstance(a, (tuple, list)):
-            if a[0] <= n <= a[1]:
-                return True
-        elif a == n:
-            return True
-    return False
-
-
-def articulos_pedidos(articulos):
-    """Conjunto de artículos concretos que debe traer la descarga (None si «todos»)."""
-    if articulos == "todos":
+def _pedidos(articulos):
+    if articulos == "todos" or articulos is None:
         return None
-    pedidos = set()
+    s = set()
     for a in articulos:
-        pedidos |= set(range(a[0], a[1] + 1)) if isinstance(a, (tuple, list)) else {a}
-    return pedidos
+        s |= set(range(a[0], a[1] + 1)) if isinstance(a, (tuple, list)) else {a}
+    return s
 
 
-def descargar(boe_id, articulos, encabezado=None):
-    """(titulo, [(id_bloque, texto)]) de los artículos pedidos de la norma.
-    `encabezado`: regex opcional; solo se quedan los bloques cuya primera línea la cumple."""
-    patron = re.compile(encabezado, re.IGNORECASE) if encabezado else None
-    bloques = []
+def seleccionar(filas, articulos=None, desde=None, hasta=None):
+    """Elige ids de bloque de un índice. `articulos`: «todos» o lista de números/rangos (por título).
+    `desde`/`hasta`: regex sobre los títulos del índice que delimitan un tramo (hasta, excluido)."""
+    if desde:
+        ini = next((k for k, (_, t) in enumerate(filas) if re.search(desde, t, re.I)), None)
+        if ini is None:
+            raise ValueError(f"No se encuentra el inicio del tramo {desde!r}.")
+        fin = len(filas)
+        if hasta:
+            fin = next((k for k in range(ini + 1, len(filas)) if re.search(hasta, filas[k][1], re.I)), len(filas))
+        filas = filas[ini:fin]
+    pedidos = _pedidos(articulos)
+    elegidos = []
+    for i, t in filas:
+        if not re.match(r"^Art[ií]culo\b", t, re.I):
+            continue
+        n = numero_articulo(t)
+        if pedidos is not None and (n is None or n not in pedidos):
+            continue
+        elegidos.append((i, t))
+    return elegidos
 
-    def acepta(id_bloque):
-        n = numero_articulo(id_bloque)
-        return n is not None and _en_rangos(n, articulos)
 
-    titulo, _texto, omitidos = base.texto_consolidado(boe_id, acepta_bloque=acepta, devolver_bloques=bloques)
-    if patron:
-        bloques = [(i, t) for i, t in bloques if patron.search(t.split("\n", 1)[0])]
+def descargar(boe_id, articulos=None, desde=None, hasta=None):
+    """(titulo_norma, [(id, titulo_bloque, texto)], omitidos)."""
+    titulo = titulo_norma(boe_id)
+    elegidos = seleccionar(indice(boe_id), articulos, desde, hasta)
+    bloques, omitidos = [], []
+    for i, t in elegidos:
+        try:
+            xml = base._get(f"{base.BASE_BOE}/legislacion-consolidada/id/{boe_id}/texto/bloque/{i}", accept="application/xml")
+            versiones = base._versiones_desde_xml(xml.content)
+        except Exception as e:
+            omitidos.append(f"{i} ({type(e).__name__})")
+            continue
+        if versiones and versiones[0]["texto"].strip():
+            bloques.append((i, t, versiones[0]["texto"].strip()))
     return titulo, bloques, omitidos

@@ -21,7 +21,7 @@ TEMAS = {
         "fuentes": [
             {"boe_id": "BOE-A-1996-4997", "norma": "Real Decreto 208/1996", "guarda_titulo": "208/1996", "articulos": "todos"},
             {"boe_id": "BOE-A-2001-21090", "norma": "Ley Orgánica 4/2001", "guarda_titulo": "4/2001", "articulos": "todos"},
-            {"boe_id": "BOE-A-2005-14836", "norma": "Real Decreto 951/2005 (quejas y sugerencias)", "guarda_titulo": "951/2005", "articulos": "todos", "encabezado": "queja|sugerencia"},
+            {"boe_id": "BOE-A-2005-14836", "norma": "Real Decreto 951/2005 (quejas y sugerencias)", "guarda_titulo": "951/2005", "desde": "^CAP[ÍI]TULO IV$", "hasta": "^CAP[ÍI]TULO V$"},
         ],
     },
     "bloque_02/tema_03": {
@@ -29,7 +29,7 @@ TEMAS = {
         "propias": [],
         "fuentes": [
             {"boe_id": LPAC[0], "norma": LPAC[1], "guarda_titulo": LPAC[2], "articulos": [16, 17]},
-            {"boe_id": "BOE-A-1985-12534", "norma": "Ley 16/1985", "guarda_titulo": "16/1985", "articulos": [(48, 67)]},
+            {"boe_id": "BOE-A-1985-12534", "norma": "Ley 16/1985", "guarda_titulo": "16/1985", "desde": "^TITULO VII$", "hasta": "^TITULO IX$"},
             {"boe_id": "BOE-A-2011-18541", "norma": "Real Decreto 1708/2011", "guarda_titulo": "1708/2011", "articulos": "todos"},
         ],
     },

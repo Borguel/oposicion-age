@@ -13,7 +13,6 @@ USO:  python reemplazar_temario.py ESPEC --preview | --subir
 import argparse
 import importlib
 import json
-import re
 import sys
 from datetime import datetime
 
@@ -21,10 +20,6 @@ import boe_texto
 import cargar_temario_gace_iii1 as base
 
 COL_BACKUP = "backup_reemplazo_temario"
-
-
-def _articulos_en(texto):
-    return {int(n) for n in re.findall(r"(?m)^\s*Art[ií]culo (\d+)\b", texto)}
 
 
 def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None):
@@ -35,23 +30,25 @@ def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None):
     for p in tema_spec.get("propias", []):
         fichas.append({"titulo": p["titulo"][:120], "texto": p["texto"], "fuente": "Contenido original de la plataforma"})
     for f in tema_spec.get("fuentes", []):
-        titulo, bloques, omitidos = descargar(f["boe_id"], f["articulos"], f.get("encabezado"))
+        titulo, bloques, omitidos = descargar(f["boe_id"], f.get("articulos"), f.get("desde"), f.get("hasta"))
         if not titulo or f["guarda_titulo"].lower() not in titulo.lower():
             raise ValueError(f"{f['boe_id']}: el BOE devuelve {titulo!r}, se esperaba algo con {f['guarda_titulo']!r}.")
-        pedidos = boe_texto.articulos_pedidos(f["articulos"])
-        if pedidos is not None and not f.get("encabezado"):
-            encontrados = {boe_texto.numero_articulo(i) for i, _ in bloques}
-            faltan = sorted(pedidos - encontrados)
-            if faltan:
-                raise ValueError(f"{f['norma']}: faltan los artículos {faltan} (omitidos: {omitidos}).")
+        if omitidos:
+            raise ValueError(f"{f['norma']}: no se pudieron descargar bloques: {omitidos}.")
         if not bloques:
             raise ValueError(f"{f['norma']}: no se ha descargado ningún artículo.")
-        texto = "\n\n".join(t for _, t in bloques)
+        pedidos = boe_texto._pedidos(f.get("articulos"))
+        if pedidos is not None:
+            encontrados = {boe_texto.numero_articulo(t) for _, t, _ in bloques}
+            faltan = sorted(pedidos - encontrados)
+            if faltan:
+                raise ValueError(f"{f['norma']}: faltan los artículos {faltan}.")
+        texto = "\n\n".join(t for _, _, t in bloques)
         for sb in dividir(texto):
             fichas.append({"titulo": titulo.strip()[:120], "texto": sb["texto"], "fuente": f"BOE legislación consolidada {f['boe_id']}"})
         informe["fuentes"].append({"norma": f["norma"], "boe_id": f["boe_id"], "articulos": len(bloques),
-                                   "encabezados": [t.split("\n", 1)[0][:90] for _, t in bloques],
-                                   "caracteres": len(texto), "omitidos": omitidos})
+                                   "encabezados": [t[:60] for _, t, _ in bloques][:40],
+                                   "caracteres": len(texto)})
     for n, f in enumerate(fichas, 1):
         f["id"] = f"sub_div_{n:03d}"
     informe["fichas"] = [{"id": f["id"], "titulo": f["titulo"][:70], "caracteres": len(f["texto"]), "fuente": f["fuente"][:50]} for f in fichas]

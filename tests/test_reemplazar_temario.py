@@ -7,9 +7,9 @@ from tests.fakes import FakeFirestore
 LARGO = " ".join(["palabra"] * 40)
 
 
-def _descarga_falsa(boe_id, articulos, encabezado=None):
-    pedidos = r.boe_texto.articulos_pedidos(articulos) or {1, 2, 3}
-    bloques = [(f"a{n}", f"Artículo {n}. Título {n}.\n{LARGO}") for n in sorted(pedidos)]
+def _descarga_falsa(boe_id, articulos=None, desde=None, hasta=None):
+    pedidos = r.boe_texto._pedidos(articulos) or {1, 2, 3}
+    bloques = [(f"a{n}", f"Artículo {n}", f"Artículo {n}. Título {n}.\n{LARGO}") for n in sorted(pedidos)]
     return f"Norma de prueba {boe_id}", bloques, []
 
 
@@ -38,8 +38,8 @@ def test_construir_fichas_aborta_si_el_titulo_no_es_el_esperado():
 
 
 def test_construir_fichas_aborta_si_faltan_articulos():
-    def incompleta(boe_id, articulos, encabezado=None):
-        return "Norma de prueba", [("a1", "Artículo 1. X\n" + LARGO)], []
+    def incompleta(boe_id, articulos=None, desde=None, hasta=None):
+        return "Norma de prueba", [("a1", "Artículo 1", "Artículo 1. X\n" + LARGO)], []
     with pytest.raises(ValueError):
         r.construir_fichas(SPEC, descargar=incompleta, dividir=_dividir)
 
@@ -67,3 +67,15 @@ def test_la_especificacion_de_auxiliar_bloque2_esta_completa():
         assert spec["titulo"].endswith(".") and spec["fuentes"]
         for f in spec["fuentes"]:
             assert f["boe_id"].startswith("BOE-A-") and f["guarda_titulo"]
+
+
+def test_seleccion_por_titulo_y_por_tramo():
+    filas = [("a1", "Artículo 1. X"), ("t", "TÍTULO I"), ("a1-2", "Artículo 10"), ("a3", "Artículo 3 bis"),
+             ("c", "CAPÍTULO IV"), ("a14", "Artículo 14"), ("c2", "CAPÍTULO V"), ("a20", "Artículo 20"), ("da", "Disposición adicional")]
+    sel = r.boe_texto.seleccionar
+    assert [i for i, _ in sel(filas, "todos")] == ["a1", "a1-2", "a3", "a14", "a20"]
+    assert [i for i, _ in sel(filas, [10])] == ["a1-2"]  # el id no es el número: manda el título
+    assert [i for i, _ in sel(filas, [(3, 3)])] == ["a3"]
+    assert [i for i, _ in sel(filas, None, "^CAPÍTULO IV$", "^CAPÍTULO V$")] == ["a14"]
+    with pytest.raises(ValueError):
+        sel(filas, None, "^TÍTULO IX$")
