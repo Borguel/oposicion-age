@@ -59,6 +59,10 @@ def auditar(db):
 def resumen(informe):
     for op, d in informe.items():
         print(f"\n===== {op}")
+        print("COMPOSICIÓN POR TEMA (fichas, miles de caracteres, normas principales con nº de fichas):")
+        for t in d["temas"]:
+            normas = "; ".join(f"{n[:34]}×{c}" for n, c in t["normas"].items())
+            print(f"  {t['tema'].replace('bloque_', 'b').replace('tema_', 't')} {t['fichas']}f {t['caracteres'] // 1000}k | {t['titulo'][:42]} | {normas}")
         print("FINOS (<10.000 caracteres):")
         for t in d["temas"]:
             if t["fino"]:
