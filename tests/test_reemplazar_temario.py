@@ -127,3 +127,10 @@ def test_construir_fichas_con_copias():
     spec = {"propias": [], "copias": [{"coleccion": "c", "bloque": "b", "tema": "t", "prefijo_id": "sub_ue_", "minimo": 1}], "fuentes": []}
     fichas, _ = r.construir_fichas(spec, dividir=lambda t: [], leer_origen=lambda c, b, t: [("sub_ue_001", {"titulo": "TUE", "texto": "Artículo 13\nx"})])
     assert len(fichas) == 1 and fichas[0]["id"] == "sub_div_001" and "sub_ue_001" in fichas[0]["fuente"]
+
+
+def test_seleccion_apartados_numerados_y_art_abreviado():
+    import boe_texto
+    filas = [("a", "1"), ("b", "2"), ("c", "Disposición adicional"), ("d", "Art 3"), ("e", "Art 4")]
+    assert [i for i, _ in boe_texto.seleccionar(filas, "todos")] == ["a", "b", "d", "e"]
+    assert [i for i, _ in boe_texto.seleccionar(filas, [(3, 3)])] == ["d"]

@@ -103,7 +103,7 @@ def seleccionar(filas, articulos=None, desde=None, hasta=None):
     pedidos = _pedidos(articulos)
     elegidos = []
     for i, t in filas:
-        es_apartado_ordinal = pedidos is None and bool(_APARTADO_ORDINAL.match(t))  # órdenes: «Primero», «Segundo»...
+        es_apartado_ordinal = pedidos is None and bool(_APARTADO_ORDINAL.match(t) or re.fullmatch(r"\d{1,3}\.?", t.strip()))  # órdenes: «Primero», «Segundo»...
         if not es_apartado_ordinal and not re.match(r"^Art([ií]culos?)?\.?\s", t, re.I):
             continue
         if re.match(r"^Art[ií]culos\s", t, re.I) and re.search(r"\sa\s", t):
