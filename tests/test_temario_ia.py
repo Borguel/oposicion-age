@@ -37,12 +37,12 @@ def test_guias_con_enunciado_oficial(ruta):
 
 def test_normas_citadas_son_las_correctas():
     texto = " ".join(f["texto"] for f in FICHAS_AUX_AGE)
-    for esperado in ("2024/1689", "AESIA", "Real Decreto 729/2023", "Ley 22/2021", "art. 22 RGPD",
+    for esperado in ("2024/1689", "2026/1744", "2 de diciembre de 2027", "2 de agosto de 2028", "AESIA", "Real Decreto 729/2023", "Ley 22/2021", "art. 22 RGPD",
                      "art. 41 de la Ley 40/2015", "Ley 15/2022", "art. 23"):
         assert esperado in texto, esperado
     # Nada de normas que no podemos verificar: solo las anteriores con número de Ley/RD/Reglamento.
     citadas = set(re.findall(r"(?:Real Decreto|Ley Orgánica|Ley|Reglamento \(UE\)) (?:\(UE\) )?\d+(?:/\d+)?", texto))
-    permitidas = {"Reglamento (UE) 2024/1689", "Reglamento (UE) 2016/679", "Real Decreto 729/2023",
+    permitidas = {"Reglamento (UE) 2024/1689", "Reglamento (UE) 2026/1744", "Reglamento (UE) 2016/679", "Real Decreto 729/2023",
                   "Ley 22/2021", "Ley Orgánica 3/2018", "Ley 40/2015", "Ley 15/2022"}
     assert citadas <= permitidas, citadas - permitidas
 
@@ -69,3 +69,11 @@ def test_articulo_ia_cumple_lo_basico():
     assert "<script>" not in html  # CSP: sin scripts en línea
     assert slug in (RAIZ / "frontend" / "blog" / "index.html").read_text(encoding="utf-8")
     assert slug in (RAIZ / "generar_sitemap.py").read_text(encoding="utf-8")
+
+
+def test_fechas_del_reglamento_no_atribuyen_agosto_2027_al_alto_riesgo():
+    texto = " ".join(f["texto"] for f in FICHAS_AUX_AGE)
+    assert "han planteado aplazar" not in texto and "propuesta" not in texto.lower()
+    html = (RAIZ / "frontend" / "blog" / "inteligencia-artificial-temario-auxiliar-administrativo-gace-2026" / "index.html").read_text(encoding="utf-8")
+    assert "2026/1744" in html and "2-12-2027" in html and "2-8-2028" in html
+    assert "28 o el 29" not in html

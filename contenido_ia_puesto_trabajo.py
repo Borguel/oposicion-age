@@ -124,11 +124,18 @@ Recuerda: errores, sesgos, seguridad, propiedad intelectual, dependencia, opacid
 
 El Reglamento (UE) 2024/1689 de Inteligencia Artificial
 
-El Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, establece normas armonizadas sobre inteligencia artificial. Es un reglamento: obligatorio en todos sus elementos y directamente aplicable en los Estados miembros. Se publicó en el Diario Oficial de la Unión Europea el 12 de julio de 2024 y entró en vigor el 1 de agosto de 2024, con una aplicación escalonada: las prohibiciones y la obligación de alfabetización en IA se aplican desde el 2 de febrero de 2025, las normas sobre modelos de IA de uso general y el régimen de gobernanza y sanciones desde el 2 de agosto de 2025, y la mayor parte del resto de obligaciones desde el 2 de agosto de 2026 (las de ciertos sistemas de alto riesgo integrados en productos regulados, desde el 2 de agosto de 2027).
+El Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, establece normas armonizadas sobre inteligencia artificial. Es un reglamento: obligatorio en todos sus elementos y directamente aplicable en los Estados miembros. Se publicó en el Diario Oficial de la Unión Europea el 12 de julio de 2024 y entró en vigor el 1 de agosto de 2024, con una aplicación escalonada cuyo calendario modificó el Reglamento (UE) 2026/1744 (el llamado «Ómnibus digital» sobre IA), publicado en el DOUE el 24 de julio de 2026 y en vigor desde el 27 de julio de 2026 (modifica el art. 113). Calendario vigente:
+- 2 de febrero de 2025: prohibiciones (art. 5) y alfabetización en IA (art. 4).
+- 2 de agosto de 2025: modelos de IA de uso general (capítulo V), gobernanza y sanciones (salvo el art. 101).
+- 2 de agosto de 2026: aplicación general, incluida la transparencia del art. 50 y el art. 101.
+- 2 de diciembre de 2026: nuevas prohibiciones del art. 5.1 b bis) y b ter) (contenido íntimo no consentido y material de abuso sexual infantil) y marcado del art. 50.2 para los sistemas generativos comercializados antes del 2 de agosto de 2026 (art. 111.4).
+- 2 de agosto de 2027: fin del plazo de adaptación de los modelos de uso general comercializados antes del 2 de agosto de 2025 (art. 111.3) y espacios de pruebas nacionales (art. 57.1).
+- 2 de diciembre de 2027: sistemas de alto riesgo del anexo III (art. 6.2), aplazados desde el 2 de agosto de 2026.
+- 2 de agosto de 2028: sistemas de alto riesgo del anexo I, es decir, los integrados en productos regulados (art. 6.1), aplazados desde el 2 de agosto de 2027.
 
-Matiz: las instituciones europeas han planteado aplazar algunas de las obligaciones aplicables a los sistemas de alto riesgo. Ante una duda sobre fechas concretas, hay que consultar el texto consolidado y vigente en EUR-Lex.
+Matiz: el aplazamiento afecta a los sistemas de alto riesgo, no a las prohibiciones ni a la alfabetización en IA, que ya se aplican. Las fechas pueden cambiar de nuevo con futuras reformas: ante una duda, hay que consultar el texto consolidado y vigente en EUR-Lex.
 
-Recuerda: Reglamento (UE) 2024/1689. Entrada en vigor: 1-agosto-2024. Primeras obligaciones: febrero de 2025.
+Recuerda: Reglamento (UE) 2024/1689, modificado por el Reglamento (UE) 2026/1744. Entrada en vigor: 1-agosto-2024. Prohibiciones y alfabetización: febrero de 2025. Alto riesgo: anexo III en diciembre de 2027 y anexo I en agosto de 2028.
 
 Enfoque basado en el riesgo
 
