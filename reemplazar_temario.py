@@ -79,8 +79,9 @@ def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None, lee
         informe["fuentes"].append({"norma": f["norma"], "boe_id": f["boe_id"], "articulos": len(bloques),
                                    "encabezados": [t[:60] for _, t, _ in bloques][:40],
                                    "caracteres": len(texto), "derogados_omitidos": derogados})
+    prefijo = tema_spec.get("prefijo_id") or ("sub_n_" if tema_spec.get("conservar") else "sub_div_")
     for n, f in enumerate(fichas, 1):
-        f["id"] = f"sub_div_{n:03d}"
+        f["id"] = f"{prefijo}{n:03d}"
     informe["fichas"] = [{"id": f["id"], "titulo": f["titulo"][:70], "caracteres": len(f["texto"]), "fuente": f["fuente"][:50]} for f in fichas]
     return fichas, informe
 
@@ -90,7 +91,13 @@ def _refs(db, coleccion, bloque, tema):
     return tema_ref, tema_ref.collection("subbloques")
 
 
-def aplicar(db, coleccion, bloque, tema, titulo_oficial, fichas):
+def _conservada(datos, conservar):
+    """¿La ficha existente se conserva? (su título contiene alguna de las cadenas de `conservar`)."""
+    t = (datos.get("titulo") or "").lower()
+    return any(c.lower() in t for c in (conservar or []))
+
+
+def aplicar(db, coleccion, bloque, tema, titulo_oficial, fichas, conservar=None):
     tema_ref, subs = _refs(db, coleccion, bloque, tema)
     snap = tema_ref.get()
     if not snap.exists:
@@ -106,7 +113,7 @@ def aplicar(db, coleccion, bloque, tema, titulo_oficial, fichas):
     for f in fichas:
         subs.document(f["id"]).set({"titulo": f["titulo"], "texto": f["texto"], "fuente": f["fuente"], "fecha_ingesta": fecha})
     for d in existentes:
-        if d.id not in nuevos:
+        if d.id not in nuevos and not _conservada(d.to_dict() or {}, conservar):
             d.reference.delete()
     tema_ref.update({"titulo": titulo_oficial})
     return len(existentes)
@@ -133,7 +140,10 @@ def main():
         bloque, tema = ruta.split("/")
         fichas, inf = construir_fichas(spec, leer_origen=lambda c, b, t: [(d.id, d.to_dict() or {}) for d in _refs(db, c, b, t)[1].stream()])
         tema_ref, subs = _refs(db, modulo.COLECCION, bloque, tema)
-        inf["fichas_actuales"] = len(list(subs.stream()))
+        actuales = [(d.id, d.to_dict() or {}) for d in subs.stream()]
+        inf["fichas_actuales"] = len(actuales)
+        if spec.get("conservar"):
+            inf["fichas_conservadas"] = sum(1 for _, d in actuales if _conservada(d, spec["conservar"]))
         inf["titulo_nuevo"] = spec["titulo"][:100]
         informe[ruta] = inf
         construidos[ruta] = (spec, fichas)
@@ -143,7 +153,7 @@ def main():
     if args.subir:
         for ruta, (spec, fichas) in construidos.items():
             bloque, tema = ruta.split("/")
-            n = aplicar(db, modulo.COLECCION, bloque, tema, spec["titulo"], fichas)
+            n = aplicar(db, modulo.COLECCION, bloque, tema, spec["titulo"], fichas, spec.get("conservar"))
             print(f"✅ {modulo.COLECCION}/{ruta}: {n} fichas anteriores guardadas en {COL_BACKUP}; {len(fichas)} nuevas.")
 
 
