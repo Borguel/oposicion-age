@@ -14,4 +14,4 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python resolver_normas_boe.py
       - name: Estructura de normas
-        run: python indice_norma_boe.py BOE-A-1985-7820 BOE-A-1985-151
+        run: python indice_norma_boe.py BOE-A-1992-19493
