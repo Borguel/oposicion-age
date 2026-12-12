@@ -64,7 +64,7 @@ TEMAS = {
     },
     "bloque_06/tema_02": {
         "titulo": TITULOS["bloque_06/tema_02"], "propias": [],
-        "fuentes": [f(CE, [134]), f(LGP, [(32, 41)])],
+        "fuentes": [f(CE, [134]), f(LGP, [(26, 41)])],
         "conservar": ["Resolución de 20 de enero de 2014", "Orden HAP/1724/2015"],
     },
     "bloque_06/tema_03": {

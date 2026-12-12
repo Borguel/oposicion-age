@@ -49,6 +49,6 @@ TEMAS = {
     },
     "bloque_04/tema_11": {
         "titulo": TITULOS["bloque_04/tema_11"], "propias": [],
-        "fuentes": [f(CE, [105]), f(LPAC, [(13, 14), (53, 54), (106, 126)])],
+        "fuentes": [f(CE, [105]), f(LPAC, [(13, 14), (21, 24), (53, 54), (106, 126)])],
     },
 }
