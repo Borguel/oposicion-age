@@ -264,9 +264,9 @@ def test_leyes_laborales_estan_vigiladas_con_vigilar_desde():
     # estaba en LEYES_VIGILADAS, así que la web no habría avisado sola.
     # "vigilar_desde" evita que la primera ejecución recorra todos los
     # artículos de cada ley. Los temas son los que de verdad contienen cada
-    # norma según la copia del temario (no hay ET en AGE bloque_04/tema_08).
+    # norma según la copia del temario (el ET está en AGE bloque_04/tema_08 desde la reconstrucción del temario de Administrativo).
     nuevas = {
-        "BOE-A-2015-11430": {("GACE", "bloque_05", "tema_07"), ("GACE", "bloque_05", "tema_08")},
+        "BOE-A-2015-11430": {("AGE", "bloque_04", "tema_08"), ("GACE", "bloque_05", "tema_07"), ("GACE", "bloque_05", "tema_08")},
         "BOE-A-2023-5365": {("GACE", "bloque_03", "tema_05")},
     }
     for boe_id, temas in nuevas.items():

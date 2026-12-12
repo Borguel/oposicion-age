@@ -111,82 +111,129 @@ _MAX_CHARS_TEXTO_VIGENTE_GUARDADO = 8000
 # simplemente no encuentra la ley y esa entrada no genera nunca ninguna
 # propuesta (nunca lanza excepción ni rompe el resto).
 LEYES_VIGILADAS = {
+    "BOE-A-1982-5196": {
+        "nombre": "Reglamento del Congreso de los Diputados",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("AGE", "bloque_01", "tema_03"),
+        ],
+    },
+    "BOE-A-1994-10830": {
+        "nombre": "Reglamento del Senado",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("AGE", "bloque_01", "tema_03"),
+        ],
+    },
+    "BOE-A-1889-4763": {
+        "nombre": "Código Civil",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("AGE", "bloque_03", "tema_01"),
+        ],
+    },
+    "BOE-A-1985-7820": {
+        "nombre": "Real Decreto 598/1985",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("AGE", "bloque_04", "tema_06"),
+        ],
+    },
+    "BOE-A-1987-12636": {
+        "nombre": "Real Decreto Legislativo 670/1987",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("AGE", "bloque_04", "tema_07"),
+        ],
+    },
+    "BOE-A-2019-7414": {
+        "nombre": "IV Convenio Único",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("AGE", "bloque_04", "tema_08"),
+        ],
+    },
+    "BOE-A-1992-19493": {
+        "nombre": "Orden de 30 de julio de 1992",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("AGE", "bloque_05", "tema_04"),
+        ],
+    },
+    "BOE-A-1987-12158": {
+        "nombre": "Real Decreto 640/1987",
+        "vigilar_desde": "2026-12-01",
+        "bloque_tema": [
+            ("AGE", "bloque_05", "tema_05"),
+        ],
+    },
     "BOE-A-2015-11719": {
         "nombre": "Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público (TREBEP)",
         "bloque_tema": [
+            ("GACE", "bloque_05", "tema_01"), ("GACE", "bloque_05", "tema_02"), ("GACE", "bloque_05", "tema_03"), ("GACE", "bloque_05", "tema_04"),
+            ("GACE", "bloque_05", "tema_05"), ("GACE", "bloque_05", "tema_08"), ("AUXILIAR", "bloque_01", "tema_13"), ("AUXILIAR", "bloque_01", "tema_14"),
             ("AGE", "bloque_04", "tema_01"), ("AGE", "bloque_04", "tema_02"), ("AGE", "bloque_04", "tema_03"), ("AGE", "bloque_04", "tema_04"),
-            ("AGE", "bloque_04", "tema_05"), ("AGE", "bloque_04", "tema_06"), ("AGE", "bloque_04", "tema_08"), ("GACE", "bloque_05", "tema_01"),
-            ("GACE", "bloque_05", "tema_02"), ("GACE", "bloque_05", "tema_03"), ("GACE", "bloque_05", "tema_04"), ("GACE", "bloque_05", "tema_05"),
-            ("GACE", "bloque_05", "tema_08"), ("AUXILIAR", "bloque_01", "tema_13"), ("AUXILIAR", "bloque_01", "tema_14"),
+            ("AGE", "bloque_04", "tema_05"), ("AGE", "bloque_04", "tema_06"), ("AGE", "bloque_04", "tema_08"), ("AGE", "bloque_05", "tema_04"),
         ],
     },
     "BOE-A-2015-10566": {
         "nombre": "Ley 40/2015, de Régimen Jurídico del Sector Público (LRJSP)",
         "bloque_tema": [
-            ("AGE", "bloque_01", "tema_08"), ("AGE", "bloque_03", "tema_06"), ("GACE", "bloque_01", "tema_08"), ("GACE", "bloque_01", "tema_09"),
-            ("GACE", "bloque_04", "tema_01"), ("GACE", "bloque_04", "tema_03"), ("GACE", "bloque_04", "tema_04"), ("GACE", "bloque_04", "tema_06"),
-            ("GACE", "bloque_04", "tema_08"), ("GACE", "bloque_04", "tema_10"), ("AUXILIAR", "bloque_01", "tema_08"), ("AUXILIAR", "bloque_01", "tema_11"),
-            ("AUXILIAR", "bloque_02", "tema_04"),
+            ("GACE", "bloque_01", "tema_08"), ("GACE", "bloque_01", "tema_09"), ("GACE", "bloque_04", "tema_01"), ("GACE", "bloque_04", "tema_03"),
+            ("GACE", "bloque_04", "tema_04"), ("GACE", "bloque_04", "tema_06"), ("GACE", "bloque_04", "tema_08"), ("GACE", "bloque_04", "tema_10"),
+            ("AUXILIAR", "bloque_01", "tema_08"), ("AUXILIAR", "bloque_01", "tema_11"), ("AUXILIAR", "bloque_02", "tema_04"), ("AGE", "bloque_01", "tema_08"),
+            ("AGE", "bloque_02", "tema_03"), ("AGE", "bloque_03", "tema_03"), ("AGE", "bloque_03", "tema_06"),
         ],
     },
     "BOE-A-2015-10565": {
         "nombre": "Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas (LPACAP)",
         "bloque_tema": [
-            ("AGE", "bloque_03", "tema_03"), ("GACE", "bloque_04", "tema_03"), ("GACE", "bloque_04", "tema_09"), ("GACE", "bloque_04", "tema_10"),
-            ("GACE", "bloque_04", "tema_11"), ("AUXILIAR", "bloque_01", "tema_11"), ("AUXILIAR", "bloque_02", "tema_01"), ("AUXILIAR", "bloque_02", "tema_03"),
-            ("AUXILIAR", "bloque_02", "tema_04"),
+            ("GACE", "bloque_04", "tema_03"), ("GACE", "bloque_04", "tema_09"), ("GACE", "bloque_04", "tema_10"), ("GACE", "bloque_04", "tema_11"),
+            ("AUXILIAR", "bloque_01", "tema_11"), ("AUXILIAR", "bloque_02", "tema_01"), ("AUXILIAR", "bloque_02", "tema_03"), ("AUXILIAR", "bloque_02", "tema_04"),
+            ("AGE", "bloque_02", "tema_01"), ("AGE", "bloque_02", "tema_02"), ("AGE", "bloque_02", "tema_03"), ("AGE", "bloque_03", "tema_01"),
+            ("AGE", "bloque_03", "tema_02"), ("AGE", "bloque_03", "tema_03"), ("AGE", "bloque_03", "tema_06"),
         ],
     },
     "BOE-A-2017-12902": {
         "nombre": "Ley 9/2017, de Contratos del Sector Público (LCSP)",
         "bloque_tema": [
-            ("AGE", "bloque_03", "tema_04"),
-            ("GACE", "bloque_04", "tema_04"), ("GACE", "bloque_04", "tema_05"),
+            ("GACE", "bloque_04", "tema_04"), ("GACE", "bloque_04", "tema_05"), ("AGE", "bloque_03", "tema_04"), ("AGE", "bloque_05", "tema_06"),
         ],
     },
     "BOE-A-2013-12887": {
         "nombre": "Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno",
         "bloque_tema": [
-            ("AGE", "bloque_01", "tema_07"),
-            ("GACE", "bloque_03", "tema_07"),
-            ("AUXILIAR", "bloque_01", "tema_07"),
+            ("GACE", "bloque_03", "tema_07"), ("AUXILIAR", "bloque_01", "tema_07"), ("AGE", "bloque_01", "tema_07"),
         ],
     },
     "BOE-A-1981-10325": {
         "nombre": "Ley Orgánica 3/1981, del Defensor del Pueblo",
         "bloque_tema": [
-            ("GACE", "bloque_01", "tema_02"),
+            ("GACE", "bloque_01", "tema_02"), ("AGE", "bloque_01", "tema_01"),
         ],
     },
     "BOE-A-1979-23709": {
         "nombre": "Ley Orgánica 2/1979, del Tribunal Constitucional",
         "bloque_tema": [
-            ("GACE", "bloque_01", "tema_03"),
-            ("AUXILIAR", "bloque_01", "tema_02"),
+            ("GACE", "bloque_01", "tema_03"), ("AUXILIAR", "bloque_01", "tema_02"), ("AGE", "bloque_01", "tema_01"),
         ],
     },
     "BOE-A-1997-25336": {
         "nombre": "Ley 50/1997, del Gobierno",
         "bloque_tema": [
-            ("AGE", "bloque_01", "tema_05"),
-            ("GACE", "bloque_01", "tema_06"),
-            ("AUXILIAR", "bloque_01", "tema_05"),
+            ("GACE", "bloque_01", "tema_06"), ("AUXILIAR", "bloque_01", "tema_05"), ("AGE", "bloque_01", "tema_05"), ("AGE", "bloque_03", "tema_01"),
         ],
     },
     "BOE-A-1985-12666": {
         "nombre": "Ley Orgánica 6/1985, del Poder Judicial",
         "bloque_tema": [
-            ("AGE", "bloque_01", "tema_04"),
-            ("GACE", "bloque_01", "tema_07"),
-            ("AUXILIAR", "bloque_01", "tema_04"),
+            ("GACE", "bloque_01", "tema_07"), ("AUXILIAR", "bloque_01", "tema_04"), ("AGE", "bloque_01", "tema_04"),
         ],
     },
     "BOE-A-1985-5392": {
         "nombre": "Ley 7/1985, Reguladora de las Bases del Régimen Local (LRBRL)",
         "bloque_tema": [
-            ("AGE", "bloque_01", "tema_10"),
-            ("GACE", "bloque_01", "tema_11"),
-            ("AUXILIAR", "bloque_01", "tema_09"),
+            ("GACE", "bloque_01", "tema_11"), ("AUXILIAR", "bloque_01", "tema_09"), ("AGE", "bloque_01", "tema_10"), ("AGE", "bloque_03", "tema_05"),
         ],
     },
     "BOE-A-2000-544": {
@@ -198,25 +245,19 @@ LEYES_VIGILADAS = {
     "BOE-A-2018-16673": {
         "nombre": "Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD)",
         "bloque_tema": [
-            ("AGE", "bloque_02", "tema_04"),
-            ("GACE", "bloque_03", "tema_08"),
-            ("AUXILIAR", "bloque_01", "tema_12"),
+            ("GACE", "bloque_03", "tema_08"), ("AUXILIAR", "bloque_01", "tema_12"), ("AGE", "bloque_02", "tema_04"),
         ],
     },
     "BOE-A-2007-6115": {
         "nombre": "Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres",
         "bloque_tema": [
-            ("AGE", "bloque_03", "tema_07"),
-            ("GACE", "bloque_03", "tema_09"),
-            ("AUXILIAR", "bloque_01", "tema_16"),
+            ("GACE", "bloque_03", "tema_09"), ("AUXILIAR", "bloque_01", "tema_16"), ("AGE", "bloque_03", "tema_07"),
         ],
     },
     "BOE-A-2004-21760": {
         "nombre": "Ley Orgánica 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
         "bloque_tema": [
-            ("AGE", "bloque_03", "tema_07"),
-            ("GACE", "bloque_03", "tema_09"),
-            ("AUXILIAR", "bloque_01", "tema_16"),
+            ("GACE", "bloque_03", "tema_09"), ("AUXILIAR", "bloque_01", "tema_16"), ("AGE", "bloque_03", "tema_07"),
         ],
     },
     "BOE-A-1954-15431": {
@@ -234,15 +275,13 @@ LEYES_VIGILADAS = {
     "BOE-A-1998-16718": {
         "nombre": "Ley 29/1998, reguladora de la Jurisdicción Contencioso-Administrativa",
         "bloque_tema": [
-            ("GACE", "bloque_04", "tema_13"),
-            ("AUXILIAR", "bloque_01", "tema_04"),
-            ("AUXILIAR", "bloque_01", "tema_11"),
+            ("GACE", "bloque_04", "tema_13"), ("AUXILIAR", "bloque_01", "tema_04"), ("AUXILIAR", "bloque_01", "tema_11"), ("AGE", "bloque_03", "tema_03"),
         ],
     },
     "BOE-A-2007-19814": {
         "nombre": "Ley 37/2007, sobre reutilización de la información del sector público",
         "bloque_tema": [
-            ("AGE", "bloque_01", "tema_06"), ("AUXILIAR", "bloque_01", "tema_06"),
+            ("AUXILIAR", "bloque_01", "tema_06"), ("AGE", "bloque_01", "tema_06"),
         ],
     },
     "BOE-A-1985-151": {
@@ -254,20 +293,19 @@ LEYES_VIGILADAS = {
     "BOE-A-2000-12140": {
         "nombre": "Real Decreto Legislativo 4/2000, texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado (MUFACE)",
         "bloque_tema": [
-            ("AGE", "bloque_04", "tema_07"), ("GACE", "bloque_06", "tema_08"), ("AUXILIAR", "bloque_01", "tema_14"),
+            ("GACE", "bloque_06", "tema_08"), ("AUXILIAR", "bloque_01", "tema_14"), ("AGE", "bloque_04", "tema_07"),
         ],
     },
     "BOE-A-2012-5730": {
         "nombre": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
         "bloque_tema": [
-            ("AGE", "bloque_05", "tema_01"),
-            ("GACE", "bloque_06", "tema_01"),
+            ("GACE", "bloque_06", "tema_01"), ("AGE", "bloque_05", "tema_01"),
         ],
     },
     "BOE-A-1982-11584": {
         "nombre": "Ley Orgánica 2/1982, del Tribunal de Cuentas",
         "bloque_tema": [
-            ("GACE", "bloque_06", "tema_04"),
+            ("GACE", "bloque_06", "tema_04"), ("AGE", "bloque_05", "tema_03"),
         ],
     },
     # Añadidas el 01/12/2026 tras los RD-ley 39/2026 (Estatuto de los
@@ -302,7 +340,7 @@ LEYES_VIGILADAS = {
         "nombre": "Real Decreto Legislativo 2/2015, texto refundido de la Ley del Estatuto de los Trabajadores",
         "vigilar_desde": "2026-11-01",
         "bloque_tema": [
-            ("GACE", "bloque_05", "tema_07"), ("GACE", "bloque_05", "tema_08"),
+            ("GACE", "bloque_05", "tema_07"), ("GACE", "bloque_05", "tema_08"), ("AGE", "bloque_04", "tema_08"),
         ],
     },
     "BOE-A-2023-5365": {
@@ -341,28 +379,29 @@ LEYES_VIGILADAS = {
         "nombre": "Real Decreto 33/1986, por el que se aprueba el Reglamento de Régimen Disciplinario de los Funcionarios de la Administración del Estado",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_05", "tema_02"), ("AUXILIAR", "bloque_01", "tema_14"),
+            ("GACE", "bloque_05", "tema_02"), ("AUXILIAR", "bloque_01", "tema_14"), ("AGE", "bloque_04", "tema_06"),
         ],
     },
     "BOE-A-1989-14441": {
         "nombre": "Real Decreto 725/1989, sobre anticipos de Caja fija",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_06", "tema_06"),
+            ("GACE", "bloque_06", "tema_06"), ("AGE", "bloque_05", "tema_05"),
         ],
     },
     "BOE-A-1995-8729": {
         "nombre": "Real Decreto 364/1995, Reglamento General de Ingreso del Personal al servicio de la Administración General del Estado",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_05", "tema_03"), ("GACE", "bloque_05", "tema_04"), ("AUXILIAR", "bloque_01", "tema_13"),
+            ("GACE", "bloque_05", "tema_03"), ("GACE", "bloque_05", "tema_04"), ("AUXILIAR", "bloque_01", "tema_13"), ("AGE", "bloque_04", "tema_02"),
+            ("AGE", "bloque_04", "tema_05"),
         ],
     },
     "BOE-A-1995-8730": {
         "nombre": "Real Decreto 365/1995, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcionarios Civiles de la Administración General…",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_05", "tema_05"), ("AUXILIAR", "bloque_01", "tema_13"),
+            ("GACE", "bloque_05", "tema_05"), ("AUXILIAR", "bloque_01", "tema_13"), ("AGE", "bloque_04", "tema_04"),
         ],
     },
     "BOE-A-1996-1578": {
@@ -376,42 +415,44 @@ LEYES_VIGILADAS = {
         "nombre": "Real Decreto 208/1996, por el que se regulan los servicios de información administrativa y atención al ciudadano",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_03", "tema_01"), ("AUXILIAR", "bloque_02", "tema_02"),
+            ("GACE", "bloque_03", "tema_01"), ("AUXILIAR", "bloque_02", "tema_02"), ("AGE", "bloque_02", "tema_01"),
         ],
     },
     "BOE-A-2000-1007": {
         "nombre": "Real Decreto 2073/1999, por el que se modifica el Reglamento del Registro Central de Personal y las normas de coordinación con los de las restantes…",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_05", "tema_03"), ("AUXILIAR", "bloque_01", "tema_13"),
+            ("GACE", "bloque_05", "tema_03"), ("AUXILIAR", "bloque_01", "tema_13"), ("AGE", "bloque_04", "tema_01"),
         ],
     },
     "BOE-A-2002-10337": {
         "nombre": "Real Decreto 462/2002, sobre indemnizaciones por razón del servicio",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_05", "tema_06"), ("AUXILIAR", "bloque_01", "tema_14"),
+            ("GACE", "bloque_05", "tema_06"), ("AUXILIAR", "bloque_01", "tema_14"), ("AGE", "bloque_05", "tema_04"),
         ],
     },
     "BOE-A-2003-20977": {
         "nombre": "Ley 38/2003, General de Subvenciones",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_06", "tema_04"), ("GACE", "bloque_06", "tema_05"),
+            ("GACE", "bloque_06", "tema_04"), ("GACE", "bloque_06", "tema_05"), ("AGE", "bloque_03", "tema_05"), ("AGE", "bloque_05", "tema_06"),
         ],
     },
     "BOE-A-2003-21614": {
         "nombre": "Ley 47/2003, General Presupuestaria",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_01", "tema_15"), ("GACE", "bloque_06", "tema_01"), ("GACE", "bloque_06", "tema_02"), ("GACE", "bloque_06", "tema_03"), ("GACE", "bloque_06", "tema_04"), ("GACE", "bloque_06", "tema_05"), ("GACE", "bloque_06", "tema_06"), ("GACE", "bloque_06", "tema_07"),
+            ("AUXILIAR", "bloque_01", "tema_15"), ("GACE", "bloque_06", "tema_01"), ("GACE", "bloque_06", "tema_02"), ("GACE", "bloque_06", "tema_03"),
+            ("GACE", "bloque_06", "tema_04"), ("GACE", "bloque_06", "tema_05"), ("GACE", "bloque_06", "tema_06"), ("GACE", "bloque_06", "tema_07"),
+            ("AGE", "bloque_05", "tema_01"), ("AGE", "bloque_05", "tema_02"), ("AGE", "bloque_05", "tema_03"), ("AGE", "bloque_05", "tema_05"),
         ],
     },
     "BOE-A-2003-7527": {
         "nombre": "Real Decreto 375/2003, por el que se aprueba el Reglamento General del Mutualismo Administrativo",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_05", "tema_09"),
+            ("GACE", "bloque_05", "tema_09"), ("AGE", "bloque_04", "tema_07"),
         ],
     },
     "BOE-A-2004-21221": {
@@ -425,21 +466,21 @@ LEYES_VIGILADAS = {
         "nombre": "Real Decreto 951/2005, por el que se establece el marco general para la mejora de la calidad en la Administración General del Estado",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_03", "tema_01"), ("AUXILIAR", "bloque_02", "tema_02"),
+            ("GACE", "bloque_03", "tema_01"), ("AUXILIAR", "bloque_02", "tema_02"), ("AGE", "bloque_02", "tema_01"),
         ],
     },
     "BOE-A-2006-13371": {
         "nombre": "Real Decreto 887/2006, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, General de Subvenciones",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_06", "tema_05"),
+            ("GACE", "bloque_06", "tema_05"), ("AGE", "bloque_05", "tema_06"),
         ],
     },
     "BOE-A-2006-21990": {
         "nombre": "Ley 39/2006, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_01", "tema_16"),
+            ("AUXILIAR", "bloque_01", "tema_16"), ("AGE", "bloque_03", "tema_07"),
         ],
     },
     "BOE-A-2006-7899": {
@@ -481,7 +522,8 @@ LEYES_VIGILADAS = {
         "nombre": "Real Decreto Legislativo 1/2013, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su…",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_05", "tema_10"), ("AUXILIAR", "bloque_01", "tema_16"), ("AUXILIAR", "bloque_02", "tema_01"),
+            ("GACE", "bloque_05", "tema_10"), ("AUXILIAR", "bloque_01", "tema_16"), ("AUXILIAR", "bloque_02", "tema_01"), ("AGE", "bloque_02", "tema_01"),
+            ("AGE", "bloque_03", "tema_07"),
         ],
     },
     "BOE-A-2013-12888": {
@@ -495,21 +537,22 @@ LEYES_VIGILADAS = {
         "nombre": "Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto de Acceso General de la Administración General del Estado y se crea su sede…",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_04", "tema_12"), ("AUXILIAR", "bloque_02", "tema_04"),
+            ("GACE", "bloque_04", "tema_12"), ("AUXILIAR", "bloque_02", "tema_04"), ("AGE", "bloque_02", "tema_03"),
         ],
     },
     "BOE-A-2014-3248": {
         "nombre": "Ley 2/2014, de la Acción y del Servicio Exterior del Estado",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_01", "tema_08"), ("GACE", "bloque_01", "tema_08"),
+            ("AUXILIAR", "bloque_01", "tema_08"), ("GACE", "bloque_01", "tema_08"), ("AGE", "bloque_01", "tema_08"),
         ],
     },
     "BOE-A-2015-11724": {
         "nombre": "Real Decreto Legislativo 8/2015, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_03", "tema_04"), ("GACE", "bloque_06", "tema_02"), ("GACE", "bloque_06", "tema_05"), ("GACE", "bloque_06", "tema_07"), ("GACE", "bloque_06", "tema_08"),
+            ("GACE", "bloque_03", "tema_04"), ("GACE", "bloque_06", "tema_02"), ("GACE", "bloque_06", "tema_05"), ("GACE", "bloque_06", "tema_07"),
+            ("GACE", "bloque_06", "tema_08"), ("AGE", "bloque_04", "tema_09"),
         ],
     },
     "BOE-A-2015-9228": {
@@ -530,7 +573,7 @@ LEYES_VIGILADAS = {
         "nombre": "Orden DSA/819/2020, de 3 de septiembre, por la que se regula la composición y funcionamiento del Consejo de Desarrollo Sostenible",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_01", "tema_06"),
+            ("AUXILIAR", "bloque_01", "tema_06"), ("AGE", "bloque_01", "tema_06"),
         ],
     },
     "BOE-A-2021-21651": {
@@ -551,7 +594,7 @@ LEYES_VIGILADAS = {
         "nombre": "Real Decreto 203/2021, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("GACE", "bloque_04", "tema_12"), ("AUXILIAR", "bloque_02", "tema_04"),
+            ("GACE", "bloque_04", "tema_12"), ("AUXILIAR", "bloque_02", "tema_04"), ("AGE", "bloque_02", "tema_03"),
         ],
     },
     "BOE-A-2022-10757": {
@@ -565,7 +608,7 @@ LEYES_VIGILADAS = {
         "nombre": "Ley 15/2022, integral para la igualdad de trato y la no discriminación",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_01", "tema_16"), ("GACE", "bloque_03", "tema_09"),
+            ("AUXILIAR", "bloque_01", "tema_16"), ("GACE", "bloque_03", "tema_09"), ("AGE", "bloque_03", "tema_07"),
         ],
     },
     "BOE-A-2017-13065": {
@@ -579,45 +622,46 @@ LEYES_VIGILADAS = {
         "nombre": "Ley 16/1985, del Patrimonio Histórico Español",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_02", "tema_03"),
+            ("AUXILIAR", "bloque_02", "tema_03"), ("AGE", "bloque_02", "tema_02"),
         ],
     },
     "BOE-A-2011-18541": {
         "nombre": "Real Decreto 1708/2011, por el que se establece el Sistema Español de Archivos",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_02", "tema_03"),
+            ("AUXILIAR", "bloque_02", "tema_03"), ("AGE", "bloque_02", "tema_02"),
         ],
     },
     "BOE-A-2007-6239": {
         "nombre": "Real Decreto 366/2007, condiciones de accesibilidad y no discriminación de las personas con discapacidad en sus relaciones con la AGE",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_02", "tema_01"),
+            ("AUXILIAR", "bloque_02", "tema_01"), ("AGE", "bloque_02", "tema_01"),
         ],
     },
     "BOE-A-2001-21090": {
         "nombre": "Ley Orgánica 4/2001, reguladora del Derecho de Petición",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_02", "tema_02"),
+            ("AUXILIAR", "bloque_02", "tema_02"), ("AGE", "bloque_02", "tema_01"),
         ],
     },
     "BOE-A-2009-18731": {
         "nombre": "Ley 17/2009, sobre el libre acceso a las actividades de servicios y su ejercicio",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_02", "tema_04"),
+            ("AUXILIAR", "bloque_02", "tema_04"), ("AGE", "bloque_02", "tema_03"),
         ],
     },
     "BOE-A-1978-31229": {
         "nombre": "Constitución Española",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_01", "tema_01"), ("AUXILIAR", "bloque_01", "tema_02"),
-            ("AUXILIAR", "bloque_01", "tema_03"), ("AUXILIAR", "bloque_01", "tema_04"),
-            ("AUXILIAR", "bloque_01", "tema_05"), ("AUXILIAR", "bloque_01", "tema_09"),
-            ("AUXILIAR", "bloque_01", "tema_15"),
+            ("AUXILIAR", "bloque_01", "tema_01"), ("AUXILIAR", "bloque_01", "tema_02"), ("AUXILIAR", "bloque_01", "tema_03"), ("AUXILIAR", "bloque_01", "tema_04"),
+            ("AUXILIAR", "bloque_01", "tema_05"), ("AUXILIAR", "bloque_01", "tema_09"), ("AUXILIAR", "bloque_01", "tema_15"), ("AGE", "bloque_01", "tema_01"),
+            ("AGE", "bloque_01", "tema_02"), ("AGE", "bloque_01", "tema_03"), ("AGE", "bloque_01", "tema_04"), ("AGE", "bloque_01", "tema_05"),
+            ("AGE", "bloque_01", "tema_09"), ("AGE", "bloque_01", "tema_10"), ("AGE", "bloque_01", "tema_11"), ("AGE", "bloque_03", "tema_01"),
+            ("AGE", "bloque_03", "tema_05"), ("AGE", "bloque_03", "tema_06"), ("AGE", "bloque_04", "tema_02"), ("AGE", "bloque_05", "tema_01"),
         ],
     },
     "BOE-A-2022-21677": {
@@ -645,7 +689,7 @@ LEYES_VIGILADAS = {
         "nombre": "Ley 4/2023, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI",
         "vigilar_desde": "2026-12-01",
         "bloque_tema": [
-            ("AUXILIAR", "bloque_01", "tema_16"), ("GACE", "bloque_03", "tema_09"),
+            ("AUXILIAR", "bloque_01", "tema_16"), ("GACE", "bloque_03", "tema_09"), ("AGE", "bloque_03", "tema_07"),
         ],
     },
     "BOE-A-2024-15944": {
