@@ -5,6 +5,7 @@ IMPORTANTE: los ids de bloque de la API NO son fiables como número de artículo
 siempre por el TÍTULO del bloque en el índice («Artículo 10», «Artículo 10 bis», «TÍTULO VII»...).
 Solo lectura."""
 import re
+from functools import lru_cache
 
 import cargar_temario_gace_iii1 as base
 
