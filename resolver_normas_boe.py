@@ -7,9 +7,10 @@ import json
 import cargar_temario_gace_iii1 as base
 
 NORMAS = [
-    ("Ley 9/2017 (LCSP)", "9/2017", "Contratos del Sector Público"),
-    ("Ley Orgánica 2/2012", "2/2012", "Estabilidad Presupuestaria y Sostenibilidad"),
-    ("Tribunal de Cuentas", "2/1982", "Tribunal de Cuentas"),
+    ("Orden 30 julio 1992 (nóminas)", "30 de julio de 1992", "confección de nóminas"),
+    ("Orden 30 julio 1992 (retribuciones)", "30 de julio de 1992", "retribuciones"),
+    ("Orden 30 julio 1992 (instrucciones)", "30 de julio de 1992", "instrucciones"),
+    ("Orden 30 julio 1992 (Hacienda)", "30 de julio de 1992", "Hacienda"),
 ]
 
 
