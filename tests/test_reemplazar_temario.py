@@ -10,7 +10,7 @@ LARGO = " ".join(["palabra"] * 40)
 def _descarga_falsa(boe_id, articulos=None, desde=None, hasta=None):
     pedidos = r.boe_texto._pedidos(articulos) or {1, 2, 3}
     bloques = [(f"a{n}", f"Artículo {n}", f"Artículo {n}. Título {n}.\n{LARGO}") for n in sorted(pedidos)]
-    return f"Norma de prueba {boe_id}", bloques, []
+    return f"Norma de prueba {boe_id}", bloques, [], []
 
 
 def _dividir(texto):
@@ -39,7 +39,7 @@ def test_construir_fichas_aborta_si_el_titulo_no_es_el_esperado():
 
 def test_construir_fichas_aborta_si_faltan_articulos():
     def incompleta(boe_id, articulos=None, desde=None, hasta=None):
-        return "Norma de prueba", [("a1", "Artículo 1", "Artículo 1. X\n" + LARGO)], []
+        return "Norma de prueba", [("a1", "Artículo 1", "Artículo 1. X\n" + LARGO)], [], []
     with pytest.raises(ValueError):
         r.construir_fichas(SPEC, descargar=incompleta, dividir=_dividir)
 
@@ -79,3 +79,11 @@ def test_seleccion_por_titulo_y_por_tramo():
     assert [i for i, _ in sel(filas, None, "^CAPÍTULO IV$", "^CAPÍTULO V$")] == ["a14"]
     with pytest.raises(ValueError):
         sel(filas, None, "^TÍTULO IX$")
+
+
+def test_detecta_articulos_derogados():
+    d = r.boe_texto.esta_derogado
+    assert d("Artículo 15. Definición y objeto. (Derogado) Se deroga por la disposición derogatoria única.b) del Real Decreto 951/2005.")
+    assert d("Artículos 15 a 24. (Derogados) Se derogan por la disposición derogatoria única.")
+    assert not d("Artículo 16. Contestación. " + "texto " * 200 + "(Derogado)")
+    assert not d("Artículo 19. Efectos. Las quejas formuladas conforme a lo previsto no tendrán calificación de recurso.")

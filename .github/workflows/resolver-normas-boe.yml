@@ -15,5 +15,6 @@ jobs:
       - run: python resolver_normas_boe.py
       - name: Ver bloques
         run: |
-          python ver_bloques_boe.py BOE-A-1996-4997 "^Art[ií]culos? (1[4-9]|2[0-4])( |$)" 350
-          python ver_bloques_boe.py BOE-A-2005-14836 "^Art[ií]culo 1[4-9]$" 200
+          python ver_bloques_boe.py BOE-A-2001-21090 "^Art[ií]culo (1|2|3|4|11)$" 700
+          python ver_bloques_boe.py BOE-A-2005-14836 "^Art[ií]culo 1[4-9]$" 1100
+          python ver_bloques_boe.py BOE-A-1996-4997 "^Art[ií]culo [1-9]$" 600

@@ -8,6 +8,7 @@ import re
 
 import cargar_temario_gace_iii1 as base
 
+_DEROGADO = re.compile(r"\((Derogados?|Suprimid[oa]s?|Anulad[oa]s?|Sin contenido)\)|^Art[ií]culos?\s+\d+(\s+a\s+\d+)?\.\s*\((Derogados?)\)", re.I)
 _ARTICULO = re.compile(r"^Art[ií]culos?\s+(\d+)\b", re.IGNORECASE)
 
 
@@ -80,11 +81,17 @@ def seleccionar(filas, articulos=None, desde=None, hasta=None):
     return elegidos
 
 
+def esta_derogado(texto):
+    """Bloque que el BOE conserva solo como constancia de que está derogado/suprimido (texto corto)."""
+    return len(texto) < 600 and bool(_DEROGADO.search(texto))
+
+
 def descargar(boe_id, articulos=None, desde=None, hasta=None):
-    """(titulo_norma, [(id, titulo_bloque, texto)], omitidos)."""
+    """(titulo_norma, [(id, titulo_bloque, texto)], omitidos, derogados). Los bloques derogados
+    NO se incluyen en el texto (un temario no debe estudiar artículos derogados)."""
     titulo = titulo_norma(boe_id)
     elegidos = seleccionar(indice(boe_id), articulos, desde, hasta)
-    bloques, omitidos = [], []
+    bloques, omitidos, derogados = [], [], []
     for i, t in elegidos:
         try:
             xml = base._get(f"{base.BASE_BOE}/legislacion-consolidada/id/{boe_id}/texto/bloque/{i}", accept="application/xml")
@@ -93,5 +100,9 @@ def descargar(boe_id, articulos=None, desde=None, hasta=None):
             omitidos.append(f"{i} ({type(e).__name__})")
             continue
         if versiones and versiones[0]["texto"].strip():
-            bloques.append((i, t, versiones[0]["texto"].strip()))
-    return titulo, bloques, omitidos
+            texto = versiones[0]["texto"].strip()
+            if esta_derogado(texto):
+                derogados.append(t)
+                continue
+            bloques.append((i, t, texto))
+    return titulo, bloques, omitidos, derogados

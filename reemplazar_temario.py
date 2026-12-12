@@ -30,7 +30,7 @@ def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None):
     for p in tema_spec.get("propias", []):
         fichas.append({"titulo": p["titulo"][:120], "texto": p["texto"], "fuente": "Contenido original de la plataforma"})
     for f in tema_spec.get("fuentes", []):
-        titulo, bloques, omitidos = descargar(f["boe_id"], f.get("articulos"), f.get("desde"), f.get("hasta"))
+        titulo, bloques, omitidos, derogados = descargar(f["boe_id"], f.get("articulos"), f.get("desde"), f.get("hasta"))
         if not titulo or f["guarda_titulo"].lower() not in titulo.lower():
             raise ValueError(f"{f['boe_id']}: el BOE devuelve {titulo!r}, se esperaba algo con {f['guarda_titulo']!r}.")
         if omitidos:
@@ -40,7 +40,7 @@ def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None):
         pedidos = boe_texto._pedidos(f.get("articulos"))
         if pedidos is not None:
             encontrados = {boe_texto.numero_articulo(t) for _, t, _ in bloques}
-            faltan = sorted(pedidos - encontrados)
+            faltan = sorted(pedidos - encontrados - {boe_texto.numero_articulo(d) for d in derogados})
             if faltan:
                 raise ValueError(f"{f['norma']}: faltan los artículos {faltan}.")
         texto = "\n\n".join(t for _, _, t in bloques)
@@ -48,7 +48,7 @@ def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None):
             fichas.append({"titulo": titulo.strip()[:120], "texto": sb["texto"], "fuente": f"BOE legislación consolidada {f['boe_id']}"})
         informe["fuentes"].append({"norma": f["norma"], "boe_id": f["boe_id"], "articulos": len(bloques),
                                    "encabezados": [t[:60] for _, t, _ in bloques][:40],
-                                   "caracteres": len(texto)})
+                                   "caracteres": len(texto), "derogados_omitidos": derogados})
     for n, f in enumerate(fichas, 1):
         f["id"] = f"sub_div_{n:03d}"
     informe["fichas"] = [{"id": f["id"], "titulo": f["titulo"][:70], "caracteres": len(f["texto"]), "fuente": f["fuente"][:50]} for f in fichas]
