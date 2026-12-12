@@ -104,7 +104,7 @@ def seleccionar(filas, articulos=None, desde=None, hasta=None):
     elegidos = []
     for i, t in filas:
         es_apartado_ordinal = pedidos is None and bool(_APARTADO_ORDINAL.match(t))  # órdenes: «Primero», «Segundo»...
-        if not es_apartado_ordinal and not re.match(r"^Art[ií]culos?\b", t, re.I):
+        if not es_apartado_ordinal and not re.match(r"^Art([ií]culos?)?\.?\s", t, re.I):
             continue
         if re.match(r"^Art[ií]culos\s", t, re.I) and re.search(r"\sa\s", t):
             continue  # bloque-resumen «Artículos X a Y»: duplicaría (o sustituye) a los artículos sueltos
