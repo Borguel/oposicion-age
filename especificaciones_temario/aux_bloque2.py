@@ -29,7 +29,7 @@ TEMAS = {
         "propias": [],
         "fuentes": [
             {"boe_id": LPAC[0], "norma": LPAC[1], "guarda_titulo": LPAC[2], "articulos": [16, 17]},
-            {"boe_id": "BOE-A-1985-12534", "norma": "Ley 16/1985", "guarda_titulo": "16/1985", "desde": "^TITULO VII$", "hasta": "^TITULO IX$"},
+            {"boe_id": "BOE-A-1985-12534", "norma": "Ley 16/1985", "guarda_titulo": "16/1985", "desde": "^TITULO VII$", "hasta": "^TITULO VIII$"},
             {"boe_id": "BOE-A-2011-18541", "norma": "Real Decreto 1708/2011", "guarda_titulo": "1708/2011", "articulos": "todos"},
         ],
     },

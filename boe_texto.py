@@ -8,7 +8,7 @@ import re
 
 import cargar_temario_gace_iii1 as base
 
-_ARTICULO = re.compile(r"^Art[ií]culo\s+(\d+)\b", re.IGNORECASE)
+_ARTICULO = re.compile(r"^Art[ií]culos?\s+(\d+)\b", re.IGNORECASE)
 
 
 def _recoger(d, salida):
@@ -71,7 +71,7 @@ def seleccionar(filas, articulos=None, desde=None, hasta=None):
     pedidos = _pedidos(articulos)
     elegidos = []
     for i, t in filas:
-        if not re.match(r"^Art[ií]culo\b", t, re.I):
+        if not re.match(r"^Art[ií]culos?\b", t, re.I):
             continue
         n = numero_articulo(t)
         if pedidos is not None and (n is None or n not in pedidos):
