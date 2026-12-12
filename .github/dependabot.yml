@@ -10,6 +10,12 @@ updates:
       dependencias-python:
         patterns:
           - "*"
+    ignore:
+      # firebase-admin fija httpx a una versión exacta (7.8.0 exige
+      # httpx==0.28.1), así que subir httpx por separado rompe la
+      # resolución de pip y hace fallar todo el grupo (ver PR #139).
+      # Quitar esta regla cuando firebase-admin afloje esa restricción.
+      - dependency-name: "httpx"
 
   - package-ecosystem: "npm"
     directory: "/"
