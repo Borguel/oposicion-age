@@ -53,7 +53,8 @@ def _ref(db, coleccion, bloque, tema):
 
 
 def _articulos(texto):
-    return {int(n) for n in re.findall(r"Art[ií]culo (\d+)\.", texto)}
+    # Encabezados de artículo (al principio de línea, con o sin punto: el TUE los trae sin él).
+    return {int(n) for n in re.findall(r"(?m)^\s*Art[ií]culo (\d+)\b", texto)}
 
 
 def fichas_ue(db):

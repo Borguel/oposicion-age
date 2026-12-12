@@ -11,7 +11,7 @@ def _db():
     # TUE de GACE: arts. 13..19 repartidos como en producción
     for tema, sub, art in c.FUENTES_UE:
         db.sembrar(("Temario GACE", "bloque_02", "temas", tema, "subbloques", sub),
-                   {"titulo": "Tratado de la Unión Europea (TUE)", "texto": f"Artículo {art}.\n{LARGO}"})
+                   {"titulo": "Tratado de la Unión Europea (TUE)", "texto": f"Artículo {art}\n{LARGO}"})  # el TUE no lleva punto
     db.sembrar((c.COL, c.BLOQUE, "temas", "tema_10"), {"titulo": "Unión Europea y sus instituciones."})
     db.sembrar((c.COL, c.BLOQUE, "temas", "tema_11"), {"titulo": "Funcionamiento electrónico del sector público."})
     t4 = (c.COL, c.BLOQUE, "temas", "tema_04", "subbloques")
