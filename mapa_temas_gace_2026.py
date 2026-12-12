@@ -30,7 +30,7 @@ TEMA_NUEVO_IA = 12  # no tiene equivalente antiguo
 
 # Normas de las fichas de GACE III.1 que pasan al nuevo IV.12 (Administración
 # electrónica). El resto de fichas de III.1 se queda donde está.
-NORMAS_III1_A_IV12 = ("Real Decreto 4/2010", "Real Decreto 203/2021")
+NORMAS_III1_A_IV12 = ("Real Decreto 4/2010", "Real Decreto 203/2021", "Orden HAP/1949/2014")
 
 
 def _partir(tema_id):

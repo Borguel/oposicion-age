@@ -24,4 +24,5 @@ def test_traducir():
 
 def test_fichas_de_admin_electronica():
     assert es_ficha_de_admin_electronica("Real Decreto 203/2021, de 30 de marzo, por el que...")
+    assert es_ficha_de_admin_electronica("Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto de Acceso General")
     assert not es_ficha_de_admin_electronica("Ley 27/2022, de 20 de diciembre, ...")
