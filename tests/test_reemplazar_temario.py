@@ -87,3 +87,13 @@ def test_detecta_articulos_derogados():
     assert d("Artículos 15 a 24. (Derogados) Se derogan por la disposición derogatoria única.")
     assert not d("Artículo 16. Contestación. " + "texto " * 200 + "(Derogado)")
     assert not d("Artículo 19. Efectos. Las quejas formuladas conforme a lo previsto no tendrán calificación de recurso.")
+
+
+def test_numero_articulo_en_cifras_y_en_palabras():
+    n = r.boe_texto.numero_articulo
+    assert n("Artículo 16 bis") == 16 and n("Artículos 15 a 24") == 15
+    assert n("Artículo primero") == 1 and n("Artículo cuarenta y ocho") == 48
+    assert n("Artículo ciento veintidós") == 122 and n("Artículo doscientos dieciséis bis 4") == 216
+    assert n("Artículo veintiuno") == 21 and n("Artículo trescientos") == 300
+    assert n("Artículo sesenta y uno sexies") == 61
+    assert n("Disposición adicional primera") is None

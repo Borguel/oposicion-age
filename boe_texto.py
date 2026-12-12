@@ -10,6 +10,18 @@ import cargar_temario_gace_iii1 as base
 
 _DEROGADO = re.compile(r"\((Derogados?|Suprimid[oa]s?|Anulad[oa]s?|Sin contenido)\)|^Art[ií]culos?\s+\d+(\s+a\s+\d+)?\.\s*\((Derogados?)\)", re.I)
 _ARTICULO = re.compile(r"^Art[ií]culos?\s+(\d+)\b", re.IGNORECASE)
+_PALABRA_ARTICULO = re.compile(r"^Art[ií]culos?\s+([a-záéíóúü ]+)", re.IGNORECASE)
+_UNIDADES = {"un": 1, "uno": 1, "primero": 1, "primer": 1, "dos": 2, "segundo": 2, "tres": 3, "tercero": 3, "tercer": 3,
+             "cuatro": 4, "cuarto": 4, "cinco": 5, "quinto": 5, "seis": 6, "sexto": 6, "siete": 7, "séptimo": 7,
+             "ocho": 8, "octavo": 8, "nueve": 9, "noveno": 9, "diez": 10, "décimo": 10, "once": 11, "doce": 12,
+             "trece": 13, "catorce": 14, "quince": 15, "dieciséis": 16, "diecisiete": 17, "dieciocho": 18,
+             "diecinueve": 19, "veinte": 20, "veintiún": 21, "veintiuno": 21, "veintidós": 22, "veintitrés": 23,
+             "veinticuatro": 24, "veinticinco": 25, "veintiséis": 26, "veintisiete": 27, "veintiocho": 28,
+             "veintinueve": 29, "treinta": 30, "cuarenta": 40, "cincuenta": 50, "sesenta": 60, "setenta": 70,
+             "ochenta": 80, "noventa": 90, "cien": 100, "ciento": 100, "doscientos": 200, "trescientos": 300,
+             "cuatrocientos": 400, "quinientos": 500, "seiscientos": 600, "setecientos": 700, "ochocientos": 800,
+             "novecientos": 900}
+_SUFIJOS = {"bis", "ter", "quater", "quáter", "quinquies", "sexies", "septies", "octies", "nonies", "decies"}
 
 
 def _recoger(d, salida):
@@ -44,9 +56,24 @@ def titulo_norma(boe_id):
 
 
 def numero_articulo(titulo_bloque):
-    """'Artículo 16 bis' -> 16; None si no es un artículo numerado con cifras."""
+    """'Artículo 16 bis' -> 16; 'Artículo ciento veintidós' -> 122; None si no se puede interpretar."""
     m = _ARTICULO.match(titulo_bloque or "")
-    return int(m.group(1)) if m else None
+    if m:
+        return int(m.group(1))
+    m = _PALABRA_ARTICULO.match(titulo_bloque or "")
+    if not m:
+        return None
+    total, visto = 0, False
+    for palabra in m.group(1).lower().split():
+        if palabra in _SUFIJOS:
+            break
+        if palabra == "y":
+            continue
+        if palabra not in _UNIDADES:
+            break
+        total += _UNIDADES[palabra]
+        visto = True
+    return total if visto else None
 
 
 def _pedidos(articulos):
@@ -74,6 +101,8 @@ def seleccionar(filas, articulos=None, desde=None, hasta=None):
     for i, t in filas:
         if not re.match(r"^Art[ií]culos?\b", t, re.I):
             continue
+        if re.match(r"^Art[ií]culos\s", t, re.I) and re.search(r"\sa\s", t):
+            continue  # bloque-resumen «Artículos X a Y»: duplicaría (o sustituye) a los artículos sueltos
         n = numero_articulo(t)
         if pedidos is not None and (n is None or n not in pedidos):
             continue
