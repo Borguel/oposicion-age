@@ -1,0 +1,44 @@
+name: Completar Auxiliar temas 10 (UE) y 11 (procedimiento, recursos y contencioso)
+
+# Auxiliar bloque_01: tema 10 (TUE arts. 13-19, copiados de GACE II) y tema 11
+# (Ley 39/2015 arts. 106-117 y 124-126 del BOE + Ley 29/1998 copiada del tema 4) y títulos
+# oficiales 2026. Aditivo e idempotente. Ejecuta primero preview y revisa el informe antes de subir.
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "preview (solo informe) o subir (escribe en Firestore)"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - subir
+
+jobs:
+  cargar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Cargar fichas
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+        run: python completar_temario_auxiliar.py --${{ github.event.inputs.accion }}
+
+      - name: Guardar informe
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: preview-completar-temario-auxiliar
+          path: preview_completar_temario_auxiliar.json
+          if-no-files-found: ignore

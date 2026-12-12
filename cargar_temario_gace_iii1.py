@@ -142,8 +142,9 @@ def _versiones_desde_xml(contenido):
     return sorted(versiones, key=lambda x: x["fecha"], reverse=True)
 
 
-def texto_consolidado(boe_id):
-    """Texto vigente de los artículos (y anexo, si el BOE lo sirve) de la norma."""
+def texto_consolidado(boe_id, acepta_bloque=None):
+    """Texto vigente de los artículos (y anexo, si el BOE lo sirve) de la norma.
+    `acepta_bloque(id_bloque)` -> bool permite quedarse solo con algunos artículos."""
     meta = _get(f"{BASE_BOE}/legislacion-consolidada/id/{boe_id}/metadatos").json()
     titulo = None
     for n in _recoger_normas(meta, []):
@@ -179,7 +180,10 @@ def texto_consolidado(boe_id):
     recoger(indice)
     partes, omitidos = [], []
     for id_bloque in dict.fromkeys(ids):
-        if not re.match(r"^(a\d|an)", id_bloque):
+        if acepta_bloque is not None:
+            if not acepta_bloque(id_bloque):
+                continue
+        elif not re.match(r"^(a\d|an)", id_bloque):
             continue
         try:
             xml = _get(f"{BASE_BOE}/legislacion-consolidada/id/{boe_id}/texto/bloque/{id_bloque}", accept="application/xml")
