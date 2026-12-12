@@ -1,0 +1,60 @@
+name: Migrar GACE al programa oficial 2026 (temas, fichas y etiquetas)
+
+# Reorganiza el bloque IV de GACE y el tema III.1 según el Anexo VII de
+# BOE-A-2026-24839 y reetiqueta los tema_id afectados. Ver
+# migrar_temas_gace_2026.py y mapa_temas_gace_2026.py.
+#
+# accion=preview  -> solo lee; genera informe_migracion_gace_2026.json.
+# accion=subir    -> copia de seguridad + migración real.
+# accion=deshacer -> revierte con la copia de seguridad y las marcas.
+# subir y deshacer exigen confirmar que la recuperación a un momento anterior
+# (PITR) de Firestore está activada: escribir "si" en confirmo_backup.
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "preview, subir o deshacer"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - subir
+          - deshacer
+      confirmo_backup:
+        description: "Para subir o deshacer: escribe si (PITR de Firestore activado)"
+        required: false
+        default: "no"
+
+jobs:
+  migrar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comprobar confirmación de la copia de seguridad
+        if: github.event.inputs.accion != 'preview' && github.event.inputs.confirmo_backup != 'si'
+        run: |
+          echo "Para subir o deshacer hay que escribir si en confirmo_backup."
+          exit 1
+
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Migrar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+        run: python migrar_temas_gace_2026.py --${{ github.event.inputs.accion }}
+
+      - name: Guardar informe
+        if: github.event.inputs.accion != 'deshacer'
+        uses: actions/upload-artifact@v7
+        with:
+          name: informe-migracion-gace-2026
+          path: informe_migracion_gace_2026.json
