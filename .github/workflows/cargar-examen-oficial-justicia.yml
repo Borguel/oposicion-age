@@ -8,6 +8,8 @@ name: Cargar exámenes oficiales de Justicia a Firestore
 #   etiquetar -> (sin tocar Firestore) asigna tema a cada pregunta: por la
 #                norma+artículo que cita y, si no cita, con IA; imprime la tabla
 #                para revisarla a mano antes de guardarla en temas_<cuerpo>.json.
+#   vigencia  -> (solo lectura) compara con el texto vigente de las fichas las
+#                preguntas afectadas por la LO 1/2025 y da un veredicto para revisar.
 #   preview   -> recuentos de lo que se escribiría (sin escribir).
 #   subir     -> escribe (merge, idempotente) en examenes_oficiales_<OPOSICION>.
 on:
@@ -22,6 +24,7 @@ on:
           - preview
           - subir
           - etiquetar
+          - vigencia
 
 jobs:
   cargar:
@@ -53,3 +56,10 @@ jobs:
         env:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
         run: python cargar_examen_oficial_justicia.py --subir
+
+      - name: Revisar vigencia (solo lectura)
+        if: ${{ github.event.inputs.accion == 'vigencia' }}
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python revisar_vigencia_justicia.py
