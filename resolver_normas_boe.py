@@ -7,14 +7,7 @@ import json
 import cargar_temario_gace_iii1 as base
 
 NORMAS = [
-    ("Reglamento orgánico Cuerpos Generales (1)", "1608/2005", "Reglamento Orgánico"),
-    ("Reglamento orgánico Cuerpos Generales (2)", "1608/2005", "Cuerpos Generales"),
-    ("Ley de Prevención de Riesgos Laborales", "31/1995", "Prevención de Riesgos Laborales"),
-    ("Ley Orgánica de Libertad Sindical", "11/1985", "Libertad Sindical"),
-    ("Ley Orgánica General Penitenciaria", "1/1979", "Penitenciaria"),
-    ("Ley 20/2011 Registro Civil (id)", "20/2011", "del Registro Civil"),
-    ("Ley de Enjuiciamiento Criminal (id)", "14 de septiembre de 1882", "Enjuiciamiento Criminal"),
-    ("Ley 2/2021? Carta derechos ciudadanos Justicia", "2002", "Carta de Derechos de los Ciudadanos ante la Justicia"),
+    ("Ley 20/2011 Registro Civil", "20/2011", "Registro Civil"),
 ]
 
 
