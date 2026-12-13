@@ -606,6 +606,26 @@ def _ejecutar_verificacion(db, aplicar):
         print("\nNada que regenerar.")
         return
 
+    if os.getenv("EXPLICACIONES_CONSERVADORAS"):
+        # En vez de regenerar (que ya se intentó varias veces y no converge cuando el temario no contiene
+        # la norma citada), deja una explicación MÍNIMA y veraz -- solo lo que dice la plantilla oficial --
+        # y marca la pregunta para revisión humana. Mejor poco y cierto que mucho e impreciso.
+        n = 0
+        for oposicion, item, _estado, _problemas in invalidas:
+            letra = item["respuesta_correcta"]
+            texto = (
+                f"Según la plantilla definitiva del Tribunal, la respuesta correcta es la {letra}) "
+                f"{item['opciones'].get(letra, '')}\n"
+                "Esta pregunta aún no tiene explicación detallada de las demás opciones: contrástala con el "
+                "artículo correspondiente del temario de este tema."
+            )
+            db.collection(coleccion_examenes_oficiales(oposicion)).document(item["doc_id"]).update(
+                {"explicacion": texto, "explicacion_pendiente_revision": True}
+            )
+            n += 1
+        print(f"\nExplicación mínima (pendiente de revisión) escrita en {n} preguntas.")
+        return
+
     print("\n" + "=" * 70)
     print(f"Regenerando {len(invalidas)} explicaciones inválidas (con el problema detectado como "
           f"pista)...")

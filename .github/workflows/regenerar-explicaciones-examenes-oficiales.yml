@@ -36,6 +36,7 @@ on:
           - aplicar              # regenera de verdad las explicaciones pendientes
           - verificar            # solo lectura: revisa la calidad de las ya generadas
           - verificar_aplicar    # revisa Y regenera las que fallen la revisión
+          - verificar_conservadora  # revisa y deja explicación mínima + marca de revisión en las inválidas
           - cobertura            # solo lectura, sin IA: % de preguntas con texto legal recuperable
 
       oposiciones:
@@ -69,6 +70,7 @@ jobs:
             aplicar)           python regenerar_explicaciones_examenes_oficiales.py --aplicar ;;
             verificar)         python regenerar_explicaciones_examenes_oficiales.py --verificar ;;
             verificar_aplicar) python regenerar_explicaciones_examenes_oficiales.py --verificar --aplicar ;;
+            verificar_conservadora) EXPLICACIONES_CONSERVADORAS=1 python regenerar_explicaciones_examenes_oficiales.py --verificar --aplicar ;;
             cobertura)         python regenerar_explicaciones_examenes_oficiales.py --cobertura ;;
             *)                 python regenerar_explicaciones_examenes_oficiales.py ;;
           esac
