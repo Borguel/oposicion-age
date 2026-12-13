@@ -56,7 +56,7 @@ Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y a
 | 39 | Costas y gastos procesales | Ley 1/2000 (arts. 241-247, 394-398); Ley 10/2012; Real Decreto 467/2006; Ley 1/1996; Real Decreto 996/2003 |  |
 | 40 | El Registro Civil | Ley 20/2011 (arts. 1-29) | Reglamento del Registro Civil |
 | 41 | Los asientos registrales | Ley 20/2011 (arts. 30-79) | Reglamento del Registro Civil |
-| 42 | Publicidad del Registro Civil | Ley 20/2011 (arts. 80-110) | Reglamento del Registro Civil |
+| 42 | Publicidad del Registro Civil | Ley 20/2011 (arts. 80-100) | Reglamento del Registro Civil |
 | 43 | El sistema procesal penal | Ley de Enjuiciamiento Criminal (arts. 1-99); Ley 4/2015 |  |
 | 44 | Las partes en el proceso penal | Ley de Enjuiciamiento Criminal (arts. 100-128, 259-281); Ley 4/2015; Ley 1/1996; Real Decreto 996/2003 |  |
 | 45 | El sumario | Ley de Enjuiciamiento Criminal (arts. 282-485) |  |
@@ -69,7 +69,7 @@ Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y a
 | 52 | Violencia sobre la mujer | Ley Orgánica 6/1985 (arts. 87); Ley Orgánica 1/2004 (arts. 43-72); Ley Orgánica 8/2021 |  |
 | 53 | Responsabilidad penal del menor | Ley Orgánica 5/2000; Real Decreto 1774/2004 |  |
 | 54 | Juicio sobre delitos leves | Ley de Enjuiciamiento Criminal (arts. 962-977, 983-999) |  |
-| 55 | Recursos en el proceso penal | Ley de Enjuiciamiento Criminal (arts. 211-238, 846-954) |  |
+| 55 | Recursos en el proceso penal | Ley de Enjuiciamiento Criminal (arts. 211-238, 846-934, 947-954) |  |
 | 56 | Ejecución de sentencias penales | Ley de Enjuiciamiento Criminal (arts. 239-246, 983-999); Ley Orgánica 1/1979 (arts. 76-77) |  |
 | 57 | Contencioso-administrativo: organización y competencia | Ley 29/1998 (arts. 1-17) |  |
 | 58 | Contencioso-administrativo: partes y actos impugnables | Ley 29/1998 (arts. 18-42) |  |
@@ -111,7 +111,7 @@ Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y a
 | 21 | Delitos leves, juicios rápidos y ejecución penal | Ley de Enjuiciamiento Criminal (arts. 239-246, 615-621, 795-803, 962-977, 983-999) |  |
 | 22 | Contencioso-administrativo | Ley 29/1998 |  |
 | 23 | El proceso laboral | Ley 36/2011 |  |
-| 24 | Los recursos | Ley 1/2000 (arts. 448-516); Ley de Enjuiciamiento Criminal (arts. 211-238, 846-954) |  |
+| 24 | Los recursos | Ley 1/2000 (arts. 448-516); Ley de Enjuiciamiento Criminal (arts. 211-238, 846-934, 947-954) |  |
 | 25 | Los actos procesales | Ley 1/2000 (arts. 129-148, 225-231, 236-240); Reglamento 1/2005 (CGPJ) |  |
 | 26 | Las resoluciones judiciales | Ley 1/2000 (arts. 178-224, 225-235, 236-240); Ley de Enjuiciamiento Criminal (arts. 141-165); Ley Orgánica 6/1985 (arts. 237-261) |  |
 | 27 | Comunicación con otros tribunales y autoridades | Ley 1/2000 (arts. 169-177); Ley de Enjuiciamiento Criminal (arts. 183-196); Ley Orgánica 6/1985 (arts. 270-278); Ley 29/2015 |  |
