@@ -1,0 +1,348 @@
+{
+ "cuerpo": "Tramitación Procesal y Administrativa (C1)",
+ "convocatoria": "PJC/1549/2025",
+ "examen": "incidencias",
+ "ejercicio": "3",
+ "modelo": "",
+ "notas": "ejercicio de ofimática (Windows/Office); PLANTILLA PROVISIONAL (aún no hay definitiva)",
+ "enunciado_caso": "EJERCICIO 3 INCIDENCIAS TRAMITACION 1549 1",
+ "preguntas": [
+  {
+   "numero": 117,
+   "pregunta": "¿Cuál de estas opciones no es un Estilo de Fuente?:",
+   "opciones": {
+    "A": "Normal.",
+    "B": "Cursiva.",
+    "C": "Negrita.",
+    "D": "Tachado."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 118,
+   "pregunta": "No es una opción de las funcionalidades básicas de los navegadores web de internet, de Windows 10 (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Barra de direcciones.",
+    "B": "Historial.",
+    "C": "Barra de búsqueda.",
+    "D": "Barra de Título."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 119,
+   "pregunta": "¿A qué concepto del correo electrónico, pertenece esta definición: “Es un lugar donde puede almacenar las direcciones de correo de nuestros contactos asociándoles un nombre por el que sea más fácil recordarlos”?:",
+   "opciones": {
+    "A": "Bandeja de entrada.",
+    "B": "Correo no deseado.",
+    "C": "Elementos eliminados.",
+    "D": "Libreta de direcciones."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 120,
+   "pregunta": "Internet es una red que conecta:",
+   "opciones": {
+    "A": "Solo ordenadores de una misma empresa.",
+    "B": "Dispositivos de todo el mundo.",
+    "C": "Únicamente teléfonos móviles.",
+    "D": "Solo servidores gubernamentales."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 121,
+   "pregunta": "¿Qué servicio de Internet se utiliza para enviar y recibir mensajes electrónicos entre usuarios?:",
+   "opciones": {
+    "A": "USB.",
+    "B": "Bluetooth.",
+    "C": "Correo electrónico.",
+    "D": "GPS."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 122,
+   "pregunta": "En el procesador de texto Microsoft WORD 365, cuando abrimos un documento Word, aparece en la barra de título y en su parte central el nombre del documento activo. Cuando se trata del primer documento nuevo aparece como:",
+   "opciones": {
+    "A": "Documento activo-Word.",
+    "B": "Documento1-Word.",
+    "C": "Documento-Word.",
+    "D": "Documento-Word 365."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 123,
+   "pregunta": "Trabajando sobre un documento Microsoft Word 365, ¿qué pestaña permite acceder a funciones como crear un nuevo documento, abrir, guardar, cerrar o imprimir?:",
+   "opciones": {
+    "A": "Inicio.",
+    "B": "Vista.",
+    "C": "Insertar.",
+    "D": "Archivo."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 124,
+   "pregunta": "¿Para deshacer la última operación dentro de un documento Microsoft Word 365, ¿que método abreviado podemos utilizar?:",
+   "opciones": {
+    "A": "Ctrl A",
+    "B": "Ctrl Z",
+    "C": "Ctrl D",
+    "D": "Ctrl R EJERCICIO 3 INCIDENCIAS TRAMITACION 1549 2"
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 125,
+   "pregunta": "En la pestaña Vista dentro de un documento Microsoft Word 365, se encuentra una de las siguientes opciones:",
+   "opciones": {
+    "A": "Corrección ortográfica.",
+    "B": "SmartArt.",
+    "C": "Combinar correspondencia.",
+    "D": "Zoom."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 126,
+   "pregunta": "Para crear un cuadro de texto en Microsoft Word 365:",
+   "opciones": {
+    "A": "En la pestaña Insertar, haga clic en el botón Cuadro de texto que se muestra en el grupo Texto y luego en la opción Dibujar cuadro de texto.",
+    "B": "En la pestaña Insertar, haga clic en la opción Imagen.",
+    "C": "En la pestaña Insertar, haga clic en la opción Dibujo.",
+    "D": "En la pestaña Archivo, haga clic en la opción Crear nuevo cuadro de texto."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 127,
+   "pregunta": "¿En qué pestaña se puede dar formato de forma rápida a una tabla mediante un estilo en Microsoft Word 365?:",
+   "opciones": {
+    "A": "Disposición de tabla.",
+    "B": "Vista.",
+    "C": "Insertar.",
+    "D": "Diseño de tabla."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 128,
+   "pregunta": "Para abrir el explorador de archivos de Microsoft Windows 11, pulse:",
+   "opciones": {
+    "A": "Windows + E",
+    "B": "Windows + C",
+    "C": "Windows + D",
+    "D": "Windows + A"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 129,
+   "pregunta": "Con el atajo de teclado Windows + I de Microsoft Windows 11, ¿qué acción se realiza?:",
+   "opciones": {
+    "A": "Buscar.",
+    "B": "Bloquear Equipo.",
+    "C": "Mostrar Escritorio.",
+    "D": "Abrir Configuración."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 130,
+   "pregunta": "¿Cómo se puede ver el tamaño de una carpeta en Microsoft Windows 11?:",
+   "opciones": {
+    "A": "Haciendo clic sobre la carpeta, pulsando botón derecho y seleccionando Mostrar tamaño.",
+    "B": "Haciendo clic sobre la carpeta, pulsando botón derecho y seleccionando Propiedades y pinchar en la pestaña General.",
+    "C": "Haciendo clic sobre la carpeta, pulsando botón derecho y seleccionando Mostrar más opciones.",
+    "D": "Haciendo clic sobre la carpeta, pulsando botón derecho y seleccionando Abrir en terminal."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 131,
+   "pregunta": "¿Cuál es la combinación de teclas que permite insertar automáticamente la fecha dentro del documento de Microsoft Word 365?:",
+   "opciones": {
+    "A": "Alt + Mayus + F",
+    "B": "Alt + Mayús + D",
+    "C": "Alt + Mayús + S",
+    "D": "Atl + Mayús + L"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 132,
+   "pregunta": "¿Cuál es la combinación de teclas que permite insertar un salto de página en un documento de Microsoft Word 365?:",
+   "opciones": {
+    "A": "Control + F4",
+    "B": "Control + Tabulador",
+    "C": "Control + Intro",
+    "D": "Control + F2 EJERCICIO 3 INCIDENCIAS TRAMITACION 1549 3"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 133,
+   "pregunta": "En Microsoft Windows 10, al abrir el explorador de archivos, la barra de herramientas de acceso rápido está compuesta por las siguientes cuatro herramientas:",
+   "opciones": {
+    "A": "Archivo, Inicio, Vista y Explorador.",
+    "B": "Inicio, Vista, Compartir y Búsqueda.",
+    "C": "Archivo, Inicio, Compartir y Vista.",
+    "D": "Archivo, Inicio, Compartir y Música."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 134,
+   "pregunta": "En Microsoft Windows 10, en el panel de navegación del explorador de archivos, ¿cómo se llama la sección que hace una colección de las carpetas más visitadas?:",
+   "opciones": {
+    "A": "Acceso inmediato.",
+    "B": "Acceso rápido.",
+    "C": "Acceso Inminente.",
+    "D": "Acceso urgente."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 135,
+   "pregunta": "En Microsoft Word 365, ¿cómo se eliminan los números de página?:",
+   "opciones": {
+    "A": "En la pestaña Inicio, pulse el botón Número de página del grupo Encabezado y pie de página y a continuación seleccione la opción Quitar números de página.",
+    "B": "En la pestaña Disposición, pulse el botón Número de página del grupo Encabezado y pie de página y a continuación seleccione la opción Quitar números de página.",
+    "C": "En la pestaña Insertar, pulse el botón Número de página del grupo Encabezado y pie de página y a continuación seleccione la opción Quitar números de página.",
+    "D": "En la pestaña Vista, pulse el botón Número de página del grupo Encabezado y pie de página y a continuación seleccione la opción Quitar números de página."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 136,
+   "pregunta": "En Microsoft Word 365, ¿cómo se obtiene la vista previa a la impresión?:",
+   "opciones": {
+    "A": "Clic en la pestaña Referencias y luego en la opción imprimir.",
+    "B": "Clic en la pestaña Diseño y luego en la opción imprimir.",
+    "C": "Clic en la pestaña Insertar y luego en la opción imprimir.",
+    "D": "Clic en la pestaña Archivo y luego en la opción Imprimir."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 137,
+   "pregunta": "Seleccione el protocolo utilizado para visualizar páginas web, en Windows 10:",
+   "opciones": {
+    "A": "HTTP/HTTPS",
+    "B": "DNS",
+    "C": "DHCP",
+    "D": "DRF"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 138,
+   "pregunta": "El correo electrónico presenta numerosas ventajas respecto al correo postal, seleccione cuál no es una de ellas:",
+   "opciones": {
+    "A": "Es inmediato.",
+    "B": "El coste varía en función de la ubicación física del destinatario.",
+    "C": "Permite enviar otros tipos de archivos distintos al texto.",
+    "D": "Es dinámico, permite recibir correos, aunque no esté en el lugar habitual de uso."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 139,
+   "pregunta": "¿Qué opción permite compartir con otros usuarios el documento guardado en OneDrive (o SharePoint) en Microsoft Word 365?:",
+   "opciones": {
+    "A": "Compartir.",
+    "B": "Mostrar.",
+    "C": "Vista.",
+    "D": "Regla. EJERCICIO 3 INCIDENCIAS TRAMITACION 1549 4"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 140,
+   "pregunta": "Para crear un objeto WordArt en Microsoft Word 365:",
+   "opciones": {
+    "A": "En la pestaña Insertar, pulse el botón formas del grupo Texto.",
+    "B": "En la pestaña Insertar, pulse el botón WordArt del grupo Texto.",
+    "C": "En la pestaña Insertar, pulse el botón imágenes en línea.",
+    "D": "En la pestaña diseño, elija el tema correspondiente."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": []
+}

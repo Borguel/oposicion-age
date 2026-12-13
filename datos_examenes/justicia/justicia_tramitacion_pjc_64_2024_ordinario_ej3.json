@@ -1,0 +1,353 @@
+{
+ "cuerpo": "Tramitación Procesal y Administrativa (C1)",
+ "convocatoria": "PJC/64/2024",
+ "examen": "ordinario",
+ "ejercicio": "3",
+ "modelo": "A",
+ "notas": "ejercicio de ofimática (Windows/Office)",
+ "enunciado_caso": null,
+ "preguntas": [
+  {
+   "numero": 117,
+   "pregunta": "Al presionar la pestaña “Ayuda” aparecen cuatro comandos, ¿qué permite el comando “Ponerse en contacto con el soporte técnico”?:",
+   "opciones": {
+    "A": "Permite obtener ayuda de un agente del soporte técnico de Office.",
+    "B": "Da acceso al panel “Comentarios” que permite enviar a Microsoft información relativa al uso de la aplicación con el objetivo de mejorar su funcionamiento.",
+    "C": "Da acceso a vídeos de formación.",
+    "D": "Da acceso a los artículos de ayuda de la aplicación."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 118,
+   "pregunta": "Para ampliar el zoom sobre un objeto gráfico o sobre una tabla, debe activar la vista en:",
+   "opciones": {
+    "A": "Modo escritura.",
+    "B": "Modo lectura.",
+    "C": "Diseño de impresión.",
+    "D": "Vista previa."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 119,
+   "pregunta": "Para Crear un documento:",
+   "opciones": {
+    "A": "Puede utilizar el método abreviado de teclado “Ctrl+U”",
+    "B": "Puede utilizar el método abreviado de teclado ”Alt+U”",
+    "C": "Puede utilizar el método abreviado de teclado “Ctrl+V”",
+    "D": "Puede utilizar el método abreviado de teclado “Alt+V”"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 120,
+   "pregunta": "Para visualizar un documento abierto, pero oculto detrás de otro:",
+   "opciones": {
+    "A": "Acceda a la pestaña “Vista”, pulse “Cambiar ventanas“ y luego en el nombre del documento en cuestión.",
+    "B": "Acceda a la pestaña “Vista”, pulse “En paralelo” y luego en el nombre del documento en cuestión.",
+    "C": "Acceda a la pestaña “Vista”, pulse “Varias páginas” y luego en el nombre del documento en cuestión.",
+    "D": "No se permite visualizar un documento abierto que esté oculto detrás de otro"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 121,
+   "pregunta": "En el procesador de textos Word 2019, para seleccionar texto, en concreto, todo el documento:",
+   "opciones": {
+    "A": "Señale a la izquierda del texto y haga triple clic.",
+    "B": "Señale a la izquierda del texto y haga doble clic.",
+    "C": "Señale a la derecha del texto y haga triple clic.",
+    "D": "Señale a la derecha del texto y haga doble clic."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 122,
+   "pregunta": "En el procesador de textos Word 2019, para eliminar varias palabras a la vez:",
+   "opciones": {
+    "A": "Selecciónelas y pulse la tecla “Ctrl+Retroceso”",
+    "B": "Selecciónelas y pulse la tecla “Ctrl+Supr.”",
+    "C": "Selecciónelas y pulse la tecla “Supr.”",
+    "D": "Selecciónelas y pulse la tecla “Inicio”"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 123,
+   "pregunta": "En el procesador de textos Word 2019, como podemos insertar la fecha del sistema utilizando el teclado:",
+   "opciones": {
+    "A": "Sitúe el punto de inserción en el lugar del texto donde quiera que aparezca la fecha. Pulse “Alt+Mayús”.",
+    "B": "Sitúe el punto de inserción en el lugar del texto donde quiera que aparezca la fecha. Pulse “Alt+Mayús+F”.",
+    "C": "Sitúe el punto de inserción en el lugar del texto donde quiera que aparezca la fecha. Pulse “F3”.",
+    "D": "Sitúe el punto de inserción en el lugar del texto donde quiera que aparezca la fecha. Pulse “F4”."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 124,
+   "pregunta": "¿Cuál es la combinación de teclas que se utiliza para insertar un salto de página?:",
+   "opciones": {
+    "A": "“Ctrl+Mayús+Intro”",
+    "B": "“Ctrl+Intro”",
+    "C": "“Ctrl+S”",
+    "D": "“Ctrl+Mayús+S”"
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 125,
+   "pregunta": "¿Cuál es la combinación de teclas que se utiliza para cortar un texto?:",
+   "opciones": {
+    "A": "“Ctrl+C”",
+    "B": "“Ctrl+P”",
+    "C": "“Ctrl+V”",
+    "D": "“Ctrl+X”"
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 126,
+   "pregunta": "En la “Modificación de un interlineado” del grupo “Párrafo” en un documento Word 2019, se puede elegir el valor del interlineado que se desee aplicar. Si queremos, además, personalizar este valor, ¿dónde hay que pulsar?:",
+   "opciones": {
+    "A": "En “Marcadores de interlineado”.",
+    "B": "En “Opciones de interlineado”.",
+    "C": "En “Niveles de interlineado”.",
+    "D": "En “Clases de interlineado”."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 127,
+   "pregunta": "En un documento Word 2019, ¿cómo podemos establecer una portada? (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "En la pestaña “Inicio”, pulse el botón “Portada” del grupo “Páginas”.",
+    "B": "En la pestaña “Vista”, pulse el botón “Portada” del grupo “Páginas”.",
+    "C": "En la pestaña “Diseño”, pulse el botón “Portada” del grupo “Páginas”.",
+    "D": "En la pestaña “Insertar”, pulse el botón “Portada” del grupo “Páginas”."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 128,
+   "pregunta": "En un documento Word 2019, ¿cómo se puede “Modificar la alineación de los párrafos” hacia la derecha?:",
+   "opciones": {
+    "A": "Pulsando “Ctrl+D”.",
+    "B": "Pulsando “Ctrl+Q”.",
+    "C": "Pulsando “Ctrl+T”.",
+    "D": "Pulsando “Ctrl+J”."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 129,
+   "pregunta": "El “Encabezado” o “Pie de página” predefinido se inserta:",
+   "opciones": {
+    "A": "En todas las páginas del documento.",
+    "B": "En todas las páginas predefinidas con anterioridad.",
+    "C": "En todas las páginas insertándolo individualmente.",
+    "D": "En todas las páginas pulsando guardar como predefinido."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 130,
+   "pregunta": "Para cerrar un “Encabezamiento de página”, una vez ha escrito y dado formato a todo el contenido, pulse el botón “Cerrar encabezado y pie de página” situado en el grupo ”Cerrar” de la pestaña “Diseño”, o haga:",
+   "opciones": {
+    "A": "Doble clic en el documento, en una zona fuera del encabezado o el pie de página.",
+    "B": "Un solo clic en el documento, en una zona fuera del encabezado o el pie de página",
+    "C": "Guardar como.",
+    "D": "Guardar documento."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 131,
+   "pregunta": "Para utilizar la “Vista previa de impresión”, haga clic en la pestaña:",
+   "opciones": {
+    "A": "“Archivo” y luego en la opción “Imprimir”.",
+    "B": "“Archivo” y luego la opción “Guardar”.",
+    "C": "“Archivo” y luego la opción “Mostrar”.",
+    "D": "“Archivo” y luego la opción “Intro”."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 132,
+   "pregunta": "Para insertar una celda en una tabla creada en Word 2019 se debe actuar de la siguiente manera (Marcar la respuesta correcta):",
+   "opciones": {
+    "A": "Haga clic en la última celda de la tabla y pulse la tecla “Tab”.",
+    "B": "En la pestaña contextual “Presentación”, pulse el botón “Dibujar tabla”.",
+    "C": "En la pestaña contextual “Presentación”, pulse el botón del grupo “Filas y columnas”, active una opción y aceptar.",
+    "D": "En la pestaña contextual “Presentación”, pulse el botón “Eliminar” del grupo “Filas y columnas”."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 133,
+   "pregunta": "Para ajustar el ancho de todas las columnas de una tabla en la pestaña contextual “Presentación” se pulsa el botón “Autoajustar” del grupo “Tamaño de celda”. Para que el ajuste de las columnas se efectúe de forma que la tabla ocupe el ancho de la página, hay que pulsar la opción:",
+   "opciones": {
+    "A": "“Autoajustar al contenido”.",
+    "B": "“Ancho de columna fijo”.",
+    "C": "“Autoajustar la celda”.",
+    "D": "“Autoajustar a la ventana”."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 134,
+   "pregunta": "Indique los pasos a seguir para la creación de un cuadro de texto en cualquier parte de una página:",
+   "opciones": {
+    "A": "En la pestaña “Diseño”, hacer clic en el botón “Cuadro de texto” del grupo “Texto”.",
+    "B": "En la pestaña “Disposición”, hacer clic en el botón “Cuadro de texto” del grupo “Texto”.",
+    "C": "En la pestaña “Vista”, hacer clic en el botón “Cuadro de texto” del grupo “Texto”.",
+    "D": "En la pestaña “Insertar”, hacer clic en el botón “Cuadro de texto” del grupo “Texto”."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 135,
+   "pregunta": "¿En qué consiste la funcionalidad “Crear un objeto WordArt”?:",
+   "opciones": {
+    "A": "Se trata de aplicar efectos tipográficos concretos a un texto.",
+    "B": "Es la representación gráfica de información e ideas.",
+    "C": "Es la conversión de imágenes en diagrama.",
+    "D": "En insertar imágenes a partir de un sitio de Internet."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 136,
+   "pregunta": "Para girar un objeto (imagen), una vez seleccionado, en la pestaña “Formato”, haga clic en la herramienta “Girar”, del grupo:",
+   "opciones": {
+    "A": "“Organizar”.",
+    "B": "“Agrupar”.",
+    "C": "“Estilos de Forma”.",
+    "D": "“Contorno de Forma”."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 137,
+   "pregunta": "En el procesador de textos Word 2019, en un texto, los marcadores de tabulación:",
+   "opciones": {
+    "A": "Permiten la inserción de guiones de separación entre dos palabras.",
+    "B": "Permiten la inserción de espacios de no separación entre dos palabras.",
+    "C": "Los marcadores de tabulación permiten alinear correctamente y a distinto nivel varias líneas de texto.",
+    "D": "Los marcadores de tabulación permiten alinear correctamente y al mismo nivel varias líneas de texto."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 138,
+   "pregunta": "¿Qué pestaña debemos desplegar para utilizar la herramienta “Contar palabras”?:",
+   "opciones": {
+    "A": "La pestaña “Referencias”.",
+    "B": "La pestaña “Diseño”.",
+    "C": "La pestaña “Revisar”.",
+    "D": "La pestaña “Vista”."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 139,
+   "pregunta": "Para utilizar la “Vista previa de impresión”, haga clic en la pestaña:",
+   "opciones": {
+    "A": "“Archivo” y luego en la opción “Imprimir”.",
+    "B": "“Archivo” y luego en la opción “Guardar”.",
+    "C": "“Archivo” y luego en la opción “Mostrar”.",
+    "D": "“Archivo” y luego en la opción “Intro”."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 140,
+   "pregunta": "Para alinear objetos, ¿cómo se debe proceder? (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Seleccione los objetos que desea alinear o espaciar. En la pestaña contextual “Formato”, haga clic en el icono “Alinear” del grupo “Organizar”.",
+    "B": "En la pestaña contextual “Formato” (o en la pestaña “Disposición” si se trata de una imagen), pulse el botón “Posición” del grupo “Organizar”.",
+    "C": "En la pestaña contextual “Diseño”, pulsar “Imagen” y después “Alinear”.",
+    "D": "Seleccione el objeto a alinear, pinchar en la pestaña contextual “Diseño” y después “Alinear”."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 24,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}

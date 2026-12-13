@@ -1,0 +1,185 @@
+{
+ "cuerpo": "Tramitación Procesal y Administrativa (C1)",
+ "convocatoria": "PJC/1437/2024",
+ "examen": "ordinario",
+ "ejercicio": "2",
+ "modelo": "A",
+ "notas": "caso práctico",
+ "enunciado_caso": "Dª Lucía Álvarez Sotero contrajo matrimonio con D. Eduardo García Pelayo, en fecha 25 de marzo de 2015 en la ciudad de Madrid, no habiendo otorgado capitulaciones matrimoniales, comparte domicilio conyugal en Navalcarnero (Madrid). De dicho matrimonio nacen dos hijos, uno en el año 2018 y otro en el año 2021. D. Eduardo García Pelayo se desplaza por motivos laborales a Barcelona y Dª Lucía Álvarez Sotero traslada su residencia junto a sus dos hijos a Móstoles (Madrid). Dª Lucía pretende presentar demanda de divorcio contencioso frente a D. Eduardo. En la demanda se solicitan como medidas definitivas, la disolución del régimen económico de gananciales, la atribución de la guarda y custodia de los hijos menores, el ejercicio de la patria potestad conjunta por ambos progenitores, una pensión de alimentos a favor de los hijos habidos del matrimonio, de 7 y 4 años respectivamente, de 400 euros mensuales a favor de cada uno de ellos, revalorizable conforme al IPC, el abono de los gastos extraordinarios por mitad entre ambos progenitores, el pago de 50% del préstamo hipotecario que grava la vivienda familiar, y la atribución del uso de la vivienda familiar a los hijos y progenitor custodio, así como régimen de visitas de fines de semana alternos, y vacaciones por mitad entre ambos progenitores. En el otrosí primero del suplico de la demanda solicita medidas provisionales. Admitida a trámite la demanda formulada por la esposa, se emplaza al demando y éste formula reconvención, solicitando que la pensión de alimentos sea de 200 euros mensuales para cada uno de los hijos, y que el régimen de visitas sea de fines de semana alternos desde el viernes hasta el lunes. Tras los trámites legales oportunos, se dicta sentencia decretando la disolución del matrimonio por divorcio, la disolución del régimen económico matrimonial y estableciendo las medidas definitivas de conformidad con lo solicitado por la parte demandante. CUESTIONES",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "En el proceso de divorcio contencioso promovido por Dª Lucía Álvarez Sotero, ¿será parte el Ministerio Fiscal?:",
+   "opciones": {
+    "A": "No, al tratarse de divorcio contencioso.",
+    "B": "Sí, puesto que existen hijos menores del matrimonio.",
+    "C": "Sólo será parte cuando las partes decidan convertir el procedimiento en mutuo acuerdo.",
+    "D": "El Ministerio Fiscal es parte en todos los procesos de divorcio contencioso."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "Si Dª Lucía Álvarez Sotero, por razón de urgencia, pretendiese solicitar medidas provisionales previas a la demanda de divorcio, puede formular su solicitud ante:",
+   "opciones": {
+    "A": "Los Juzgados de Primera Instancia de Madrid, al ser el lugar de inscripción del matrimonio.",
+    "B": "Los Juzgados de Primera Instancia de Barcelona por ser el lugar del domicilio del demandado.",
+    "C": "Los Juzgados de Primera Instancia de Navalcarnero, por ser el lugar del domicilio conyugal.",
+    "D": "Los Juzgados de primera Instancia de Móstoles, al tener en dicha localidad su domicilio la demandante."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "Una vez acordadas por el órgano judicial las medidas provisionales previas a la demanda, los efectos y medidas acordadas subsistirán:",
+   "opciones": {
+    "A": "Si dentro de los sesenta días siguientes a su adopción Dª Lucía presenta la demanda de divorcio.",
+    "B": "Hasta la adopción de las medidas definitivas independientemente del momento en el que por Dª Lucía presente la demanda.",
+    "C": "Si dentro de los treinta días siguientes a su adopción Dª Lucía presenta la demanda de divorcio.",
+    "D": "Si dentro de los cuarenta días siguientes a su adopción Dª Lucía presenta la demanda de divorcio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "Presentada la demanda de divorcio contencioso, ¿podría Dª Lucía Álvarez Sotero desistir del procedimiento?:",
+   "opciones": {
+    "A": "No, por indisponibilidad del objeto del proceso.",
+    "B": "Sí, en cualquier momento.",
+    "C": "Siempre con la conformidad del Ministerio Fiscal.",
+    "D": "Siempre con la conformidad del demandado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "Solicitadas las medidas provisionales en la demanda, se resolverán:",
+   "opciones": {
+    "A": "Admitida la demanda, el Letrado de la Administración de Justicia convocará a los cónyuges y al Ministerio Fiscal a una comparecencia, y se resolverá por auto.",
+    "B": "Una vez celebrado el juicio por auto.",
+    "C": "Por decreto, tras la celebración de la comparecencia previa al juicio.",
+    "D": "Previamente a la admisión de la demanda el Juez convocará a los cónyuges y al Ministerio Fiscal a una comparecencia, y se resolverá por providencia."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "¿Podrá D. Eduardo García Pelayo allanarse totalmente a las pretensiones de la demanda formulada por Dª Lucía Álvarez Sotero?:",
+   "opciones": {
+    "A": "Sí, si existe conformidad del Ministerio Fiscal.",
+    "B": "Sí, puesto que las pretensiones formuladas por la actora tienen por objeto materias sobre las que las partes pueden disponer libremente.",
+    "C": "No, sin perjuicio de que, concurriendo los requisitos legales, las partes puedan solicitar que continue el procedimiento por los trámites del mutuo acuerdo.",
+    "D": "Sí, y el Tribunal dictará sentencia condenatoria de acuerdo con lo solicitado por la actora, salvo que se hiciera en fraude de ley o supusiera renuncia contra el interés general o perjuicio a tercero."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "De conformidad con lo dispuesto en el artículo 770 de la ley de Enjuiciamiento Civil, si el demandado D. Eduardo García Pelayo no concurriera por sí mismo al acto de la vista, sin causa justificada:",
+   "opciones": {
+    "A": "Será declarado en rebeldía, continuando la vista con las demás partes personadas.",
+    "B": "Se le tendrá por desistido en su escrito de contestación a la demanda.",
+    "C": "Se dictará sentencia sin más tramites acogiendo las pretensiones íntegras de la demandante.",
+    "D": "Se podrán considerar admitidos los hechos alegados por la parte que comparezca para fundamentar sus peticiones sobre medidas definitivas de carácter patrimonial."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "Habiéndose interpuesto recurso contra la sentencia dictada en primera instancia, respecto de la eficacia de las medidas acordadas en ella (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Se aplicarán las medidas provisionales hasta la firmeza de la sentencia, aunque hubiesen sido modificadas por ésta.",
+    "B": "Para su eficacia será necesario siempre solicitar la ejecución provisional de la sentencia.",
+    "C": "El recurso interpuesto no suspenderá la eficacia de las medidas definitivas que se hayan acordado en la sentencia.",
+    "D": "Interpuesto el recurso se instará el procedimiento de modificación de medidas para su eficacia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "Para el conocimiento de la demanda de divorcio contencioso que pretende presentar Dª Lucía Álvarez Sotero, es competente el juzgado que por turno y especialidad corresponda:",
+   "opciones": {
+    "A": "De Primera Instancia de Madrid.",
+    "B": "De Primera Instancia de Navalcarnero en todo caso.",
+    "C": "A elección de la demandante el Juzgado de Primera Instancia de Navalcarnero o el Juzgado de Primera Instancia de Barcelona.",
+    "D": "A elección de la demandante el Juzgado de Primera Instancia de Móstoles o el Juzgado de Primera Instancia de Madrid."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "D. Eduardo García Pelayo podrá proponer reconvención fundada en alguna de las causas que puedan dar lugar a la nulidad matrimonial:",
+   "opciones": {
+    "A": "Sí, en los cinco primeros días dentro de los que deba contestar a la demanda.",
+    "B": "Sí, en la contestación a la demanda.",
+    "C": "No, salvo que pretenda la separación.",
+    "D": "No puede presentar reconvención en ningún caso."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "El Juez, valorando las circunstancias que concurren, ¿podrá acordar que la vista se celebre a puerta cerrada?:",
+   "opciones": {
+    "A": "SÍ, sólo a instancia de parte, mediante auto.",
+    "B": "Sólo de oficio, mediante auto.",
+    "C": "De oficio o a instancia de parte, mediante providencia.",
+    "D": "Sólo a instancia de parte, mediante providencia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "En el presente caso, si alguno de los cónyuges pretendiese la formación de inventario de los bienes gananciales, ¿en qué momento podrán solicitarlo?:",
+   "opciones": {
+    "A": "Desde que se solicitaron medidas provisionales previas a la demanda de divorcio.",
+    "B": "Una vez firme la sentencia que declara disuelto el régimen económico matrimonial.",
+    "C": "Desde que sea admitida la demanda de divorcio.",
+    "D": "En ningún momento, toda vez que los cónyuges D. Lucía y D. Eduardo no contrajeron matrimonio bajo el régimen económico de gananciales."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 12,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}

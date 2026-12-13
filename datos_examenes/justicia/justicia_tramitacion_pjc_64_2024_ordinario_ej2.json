@@ -1,0 +1,185 @@
+{
+ "cuerpo": "Tramitación Procesal y Administrativa (C1)",
+ "convocatoria": "PJC/64/2024",
+ "examen": "ordinario",
+ "ejercicio": "2",
+ "modelo": "A",
+ "notas": "caso práctico",
+ "enunciado_caso": "TEXTO: D.ª Eva R.V. y D. Miguel M.L. contrajeron matrimonio el 18 de junio de 2007, tienen dos hijas comunes, nacidas en los años 2008 y 2009, y conviven en el domicilio familiar, sito en la localidad de Navalcarnero (Madrid). El día 2 de octubre de 2023 D. Miguel, que esperaba a su mujer a la salida de su trabajo, en Madrid, se dirigió a ella diciéndole “como te vuelva a ver tontear con ese tío, te mato”. Inmediatamente después Dª Eva formula denuncia policial. El día 3 de octubre la policía presenta, en horas de audiencia, en el Juzgado de VSM de Navalcarnero atestado de juicio rápido con detenido, que contiene solicitud de orden de protección integral. En el mismo día 3 de octubre, incoadas diligencias urgentes y practicadas las suficientes, se celebra comparecencia de preparación de juicio oral del procedimiento para el enjuiciamiento rápido de determinados delitos. También, el mismo día, por medio de auto, se dicta orden de protección integral en favor de la víctima, que incorpora medidas cautelares tanto penales como civiles. Diez días después se dicta sentencia condenatoria en el Juzgado de lo Penal competente imponiendo a D. Miguel, entre otras, las penas de prohibición de aproximarse a la víctima y comunicarse con ella por tiempo de 18 meses. Pasados dos meses, Dª Eva presenta demanda de divorcio contencioso contra su marido, solicitando la disolución del matrimonio y medidas definitivas. El día 9 de abril de 2024 se dicta sentencia de divorcio. CUESTIONES:",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "¿Qué Juzgado es competente territorialmente para conocer el asunto?:",
+   "opciones": {
+    "A": "El Juzgado de Violencia Sobre la Mujer de Navalcarnero con carácter exclusivo y excluyente, tanto para la adopción de la orden de protección como para el conocimiento del asunto principal.",
+    "B": "El Juzgado de Violencia Sobre la Mujer de Navalcarnero sin perjuicio de la adopción de la orden de protección, o de medidas urgentes pudiera adoptar el Juzgado de Violencia Sobre la Mujer de Madrid.",
+    "C": "El Juzgado de Violencia Sobre la Mujer de Madrid con carácter exclusivo y excluyente.",
+    "D": "Cualquier Juzgado de Violencia Sobre la Mujer de la provincia de Madrid, a elección de la víctima."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "¿Qué recurso puede interponer D. Miguel contra el auto de incoación de estas diligencias urgentes?:",
+   "opciones": {
+    "A": "Recurso de reforma.",
+    "B": "Recurso de apelación.",
+    "C": "Recurso de revisión.",
+    "D": "No cabe recurso alguno."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "Si además del Ministerio Fiscal, se hubiese constituido acusación particular en esta causa, ¿podría D. Miguel prestar conformidad en los términos que prevé el artículo 801 de la Ley de Enjuiciamiento Criminal?:",
+   "opciones": {
+    "A": "Sí, siempre que los hechos de objeto de acusación hayan sido calificados como delito castigado con pena de hasta cinco años de prisión, pena de multa cualquiera que sea su cuantía o pena de distinta naturaleza cuya duración no exceda de ocho años.",
+    "B": "Sí, siempre que, tratándose de pena privativa de libertad, la pena solicitada o la suma de ellas no supere, reducida en un tercio, los tres años de prisión.",
+    "C": "Sí, siempre que, tratándose de pena privativa de libertad, la pena solicitada o la suma de ellas no supere, reducida en un tercio, los cinco años de prisión.",
+    "D": "D. Miguel no podrá prestar su conformidad ante el Juzgado de Violencia sobre la Mujer."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "¿Qué vigencia tendrán las medidas de carácter civil contenidas en la orden de protección?:",
+   "opciones": {
+    "A": "Veinte días.",
+    "B": "Veinticinco días.",
+    "C": "Treinta días.",
+    "D": "Quince días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "Si dentro del plazo de vigencia de las medidas de carácter civil contenidas en la orden de protección, fuese incoado a instancia de Dª Eva o de su representante legal, un proceso de familia ante la jurisdicción civil, ¿cuánto tiempo permanecerán en vigor las medidas adoptadas?:",
+   "opciones": {
+    "A": "Las medidas adoptadas permanecerán en vigor durante los veinte días siguientes a la presentación a la demanda.",
+    "B": "Las medidas adoptadas permanecerán en vigor durante los veinticinco días siguientes a la presentación a la demanda.",
+    "C": "Las medidas adoptadas permanecerán en vigor durante los treinta días siguientes a la presentación a la demanda.",
+    "D": "Las medidas adoptadas permanecerán en vigor durante los quince días siguientes a la presentación a la demanda."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "Según el artículo 796.1.2º de la Ley de Enjuiciamiento Criminal, si D. Miguel no manifiesta expresamente en las dependencias policiales su voluntad de comparecer ante el juzgado asistido de abogado:",
+   "opciones": {
+    "A": "La policía judicial recabará del Colegio de Abogados la designación de un letrado de oficio.",
+    "B": "La policía judicial informará a D. Miguel de las consecuencias negativas de no comparecer ante el juzgado asistido de letrado.",
+    "C": "La policía judicial informará a la mayor brevedad posible de esta circunstancia al Juzgado de Violencia Sobre la Mujer competente.",
+    "D": "La policía judicial concederá un plazo improrrogable de 24 horas a D. Miguel para que designe un letrado a fin de comparecer en el juzgado asistido del mismo."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "En el caso de que el Juez de Violencia Sobre la Mujer hubiera considerado insuficientes las diligencias practicadas (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Acordará el sobreseimiento provisional.",
+    "B": "Ordenará que el procedimiento continue como diligencias previas del procedimiento abreviado.",
+    "C": "Ordenará que el procedimiento continue como delito leve inmediato.",
+    "D": "Elevará los autos inmediatamente al Juzgado de lo Penal competente a fin de que dicte la resolución que corresponda."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "De conformidad con el artículo 803 de la Ley de enjuiciamiento Criminal, ¿de qué plazo disponen las partes para presentar el escrito de formalización de recurso de apelación?:",
+   "opciones": {
+    "A": "Diez días.",
+    "B": "Tres días.",
+    "C": "Cinco días.",
+    "D": "No cabe recurso alguno."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "¿Qué juzgado es competente para conocer la demanda de divorcio?:",
+   "opciones": {
+    "A": "El Juzgado de Primera Instancia del lugar donde acaecieron los hechos constitutivos de Violencia sobre la Mujer.",
+    "B": "El Juzgado de Violencia Sobre la Mujer de Navalcarnero.",
+    "C": "El Juzgado de Primer Instancia del domicilio de D. Miguel.",
+    "D": "El Juzgado de Primera Instancia especializado en asuntos de Familia de Madrid."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "En el procedimiento de divorcio (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Los hijos de Dª. Eva y D. Miguel podrán ser oídos.",
+    "B": "Los hijos de Dª. Eva y D. Miguel deberán ser oídos en todo caso.",
+    "C": "Los hijos de Dª. Eva y D. Miguel podrán ser oídos si estos dan su consentimiento expresamente.",
+    "D": "Los hijos de Dª. Eva y D. Miguel deberán ser oídos exclusivamente si la diligencia se practica a petición del Ministerio Fiscal."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "En materia de justicia gratuita, ¿tiene Dª Eva alguna especialidad al tratarse de una víctima de violencia de género?:",
+   "opciones": {
+    "A": "Tiene derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, pero no a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa en la violencia padecida.",
+    "B": "Tiene derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, y a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que sólo tengan causa directa en la violencia padecida.",
+    "C": "Tiene derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, y a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida.",
+    "D": "No tiene derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, pero sí a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "La orden de protección será acordada por el juez:",
+   "opciones": {
+    "A": "Exclusivamente de oficio.",
+    "B": "Exclusivamente a instancia de la víctima o personas que tengan con ella alguna de las relaciones indicadas en el artículo 173.2 del Código Penal.",
+    "C": "Exclusivamente a instancia del Ministerio Fiscal.",
+    "D": "De oficio o a instancia de la víctima o personas que tengan con ella alguna de las relaciones indicadas en el artículo 173.2 del Código Penal."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 12,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}

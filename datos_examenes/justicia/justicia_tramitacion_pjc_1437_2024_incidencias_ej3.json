@@ -1,0 +1,348 @@
+{
+ "cuerpo": "Tramitación Procesal y Administrativa (C1)",
+ "convocatoria": "PJC/1437/2024",
+ "examen": "incidencias",
+ "ejercicio": "3",
+ "modelo": "",
+ "notas": "ejercicio de ofimática (Windows/Office)",
+ "enunciado_caso": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES Convocatoria: Orden PJC/1437/2024, de 3 de diciembre Pruebas Selectivas para ingreso en el Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, Acceso Libre Tercer ejercicio (Windows 10 Office 365) 20 de noviembre de 2025 INSTRUCCIONES: 1. Utilice exclusivamente bolígrafo negro o azul. Lea detenidamente antes de comenzar las instrucciones que figuran al dorso de la hoja de respuestas. 2. NO ABRA ESTE CUESTIONARIO HASTA QUE SE LE INDIQUE. 3. Todas las preguntas de este cuestionario tienen el mismo valor y una sola respuesta correcta. 4. Se calificará de 0 a 20 puntos. Sólo se calificarán las respuestas marcadas en la “Hoja de respuestas” y siempre que se tengan en cuenta estas instrucciones y las contenidas en la propia hoja de respuestas. 5. Las preguntas acertadas se valorarán con 1 punto y las preguntas no acertadas y las que contengan respuestas múltiples descontarán 0,25 puntos. Las preguntas no contestadas y aquellas en las que las marcas o correcciones efectuadas ofrezcan la conclusión de que \"no hay opción de respuesta válida\" no serán puntuadas. 6. Compruebe siempre que el número de respuesta que señale en la “Hoja de respuestas” es el que corresponde con el número de pregunta de este cuestionario (de la 117 a la 136). 7. Tenga en cuenta que las preguntas 137 a la 140 son de reserva y sólo serán puntuadas en caso de anulaciones y siguiendo el orden que expresamente se indica en el enunciado de cada pregunta. 8. Recuerde que el tiempo de realización de este ejercicio es de 40 minutos. 9. No olvide firmar en la hoja de respuestas en el lugar reservado al efecto. - Este cuestionario es propiedad del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes. No se permite la reproducción total o parcial de este cuestionario incluso citando la procedencia.",
+ "preguntas": [
+  {
+   "numero": 117,
+   "pregunta": "¿Cuál es la diferencia entre el hardware y el software de un sistema informático?:",
+   "opciones": {
+    "A": "El hardware la parte física y tangible y el software la parte intangible que indica al hardware qué hacer y cómo hacerlo.",
+    "B": "El software la parte física y tangible y hardware la parte intangible que indica al software que hacer y cómo hacerlo.",
+    "C": "Tanto el hardware como el software son parte física y tangible.",
+    "D": "Tanto el hardware como el software son parte intangible."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 118,
+   "pregunta": "Respecto a los sistemas de almacenamiento de datos en un sistema informático (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "Se clasifican principalmente en almacenamiento de memoria principal y almacenamiento secundario.",
+    "B": "Son sistemas necesarios en cualquier dispositivo informático para poder funcionar correctamente.",
+    "C": "Sólo existen sistemas de almacenamiento de memoria principal.",
+    "D": "El almacenamiento primario engloba dispositivos internos de memoria y el almacenamiento secundario son básicamente los dispositivos externos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 119,
+   "pregunta": "El sistema operativo Windows (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "Gestiona los recursos del hardware.",
+    "B": "Es compatible con una amplia gama de software y hardware, aunque no con la totalidad.",
+    "C": "Lanza regularmente actualizaciones.",
+    "D": "No permite ejecutar varias aplicaciones simultáneamente."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 120,
+   "pregunta": "¿Qué función tiene el botón “Restaurar”, en una ventana abierta en Windows 10?:",
+   "opciones": {
+    "A": "Convertir la ventana en un botón situado en la barra de tareas de Windows 10, escondiendo la ventana.",
+    "B": "Dar a la ventana un tamaño menor al de pantalla completa, para permitirnos ajustar el tamaño y la posición que consideremos oportuno.",
+    "C": "Cerrar la ventana.",
+    "D": "d) Ampliar el tamaño de la ventana a todo el área de trabajo, sin dejar de mostrar la barra de tareas."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 121,
+   "pregunta": "Los iconos del escritorio de Windows 10 se activan haciendo doble clic con el ratón o con el dedo en pantallas táctiles. Pueden ser de distintos tipos (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "Accesos directos.",
+    "B": "Equipos.",
+    "C": "Archivos.",
+    "D": "Programas."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 122,
+   "pregunta": "Dentro del menú “Inicio” de Windows 10, en su parte inferior izquierda, tenemos varias opciones que se mantienen fijas en el menú, ¿cuál de las siguientes no es una de esas opciones?",
+   "opciones": {
+    "A": "Opción ‘Compartir pantalla’.",
+    "B": "Opción ‘Explorador de archivos’.",
+    "C": "Opción ‘Configuración’.",
+    "D": "Opción ‘Inicio/apagado’."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 123,
+   "pregunta": "En el explorador de archivos de Windows 10, ¿a qué se le denomina “Panel de Navegación”?:",
+   "opciones": {
+    "A": "Al panel donde sólo aparecen las unidades y carpetas, no los archivos.",
+    "B": "Al panel donde sólo aparecen las descargas.",
+    "C": "Al panel donde aparecen las unidades, carpetas y también los archivos.",
+    "D": "Al panel donde sólo aparecen las imágenes."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 124,
+   "pregunta": "En el explorador de archivos de Windows 10, ¿a qué se le denomina “La barra de estado”?:",
+   "opciones": {
+    "A": "Al elemento del explorador de archivos que nos muestra información breve acerca de la carpeta seleccionada (como el número de elementos que contiene) y si tenemos o no elementos seleccionados con un clic, pero no su tamaño.",
+    "B": "Al elemento del explorador de archivos que nos muestra sólo si tenemos o no elementos seleccionados con un clic, sin información breve de la carpeta seleccionada y cuál es su tamaño.",
+    "C": "Al elemento del explorador de archivos que nos muestra sólo información breve acerca de la carpeta seleccionada (como el número de elementos que contiene), pero no si tenemos seleccionados elementos.",
+    "D": "Al elemento del explorador de archivos que nos muestra información breve acerca de la carpeta seleccionada (como el número de elementos que contiene) y si tenemos o no elementos seleccionados con un clic y cuál es su tamaño."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 125,
+   "pregunta": "En el explorador de archivos de Windows 10, ¿cómo se puede copiar un archivo en otra ubicación?:",
+   "opciones": {
+    "A": "Seleccionando el archivo y pulsar el botón “Pegar” de la cinta de opciones.",
+    "B": "Pulsando el botón derecho del ratón sobre el elemento que queremos copiar, no haciendo falta pulsar la opción “Copiar”.",
+    "C": "No se puede copiar el archivo, sólo moverlo.",
+    "D": "Tanto seleccionando el archivo y pulsar el botón “Copiar” de la ficha de “Inicio” de la cinta de opciones, como pulsar el botón derecho del ratón sobre el elemento que queremos copiar y pulsar la opción “Copiar”."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 126,
+   "pregunta": "En Word 365, en el menú “Inicio” podemos visualizar plantillas. Si queremos explorar la galería completa de plantillas debemos pulsar la opción:",
+   "opciones": {
+    "A": "Más plantillas.",
+    "B": "Abrir.",
+    "C": "Plantilla.",
+    "D": "Documento en blanco."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 127,
+   "pregunta": "En Word 365, si en lugar de escribir un texto sobre una zona en blanco queremos dar formato o reemplazar textos que ya están escritos, ¿qué acción hay que realizar?:",
+   "opciones": {
+    "A": "Hacer doble clic sobre una palabra.",
+    "B": "Hacer clic sobre una palabra.",
+    "C": "Hacer doble clic en el margen izquierdo previo a la palabra.",
+    "D": "Hacer clic en el margen izquierdo previo a la palabra."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 128,
+   "pregunta": "Para guardar e imprimir nuestros documentos en Word 365, accedemos desde de la barra de menús, pulsando en el botón:",
+   "opciones": {
+    "A": "Inicio.",
+    "B": "Insertar.",
+    "C": "Guardar.",
+    "D": "Archivo."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 129,
+   "pregunta": "En el correo electrónico Microsoft Outlook 365, ¿cuál de las siguientes no es una función de la barra de navegación lateral?:",
+   "opciones": {
+    "A": "Calendario.",
+    "B": "Correo.",
+    "C": "Vista.",
+    "D": "Personas."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 130,
+   "pregunta": "Cuando se intenta enviar un mensaje a través del correo electrónico Microsoft Outlook 365, y no se puede realizar dicha acción, ¿qué acción realiza Outlook 365?:",
+   "opciones": {
+    "A": "Lo borra directamente.",
+    "B": "Lo guarda en Archivo.",
+    "C": "Lo guarda en la Bandeja de Salida y lo intenta enviar más tarde.",
+    "D": "Lo guarda en Correo no deseado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 131,
+   "pregunta": "Para crear un mensaje automático en Outlook 365, ¿qué pasos hay que seguir?:",
+   "opciones": {
+    "A": "En el menú “Inicio”, pulsar la sección “Nuevos elementos” y hacer clic en “Respuestas automáticas”.",
+    "B": "En el menú “Archivo”, pulsar la sección “Información” y hacer clic en “Respuestas automáticas”.",
+    "C": "En el menú “Enviar y recibir”, pulsar la sección “Actualizar carpeta” y hacer clic en “Respuestas automáticas”.",
+    "D": "En el menú “Vista”, pulsar la sección “Agregar columnas” y hacer clic en “Respuestas automáticas”."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 132,
+   "pregunta": "El primer documento sobre la teoría de conmutación por paquetes y que sentó las bases para el desarrollo de Internet, fue publicado en 1961 por el científico:",
+   "opciones": {
+    "A": "Lawrence Roberts.",
+    "B": "Robert Kahn.",
+    "C": "Leonard Kleinrock.",
+    "D": "Guillermo Marconi."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 133,
+   "pregunta": "La primera conexión de computadoras, conocida como ARPANET, se produjo entre universidades de:",
+   "opciones": {
+    "A": "Estados Unidos.",
+    "B": "Alemania.",
+    "C": "Reino Unido.",
+    "D": "Reino Unido y Estados Unidos."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 134,
+   "pregunta": "¿Cuál de los siguientes es un servicio de Internet?:",
+   "opciones": {
+    "A": "Memoria RAM.",
+    "B": "Streaming de video.",
+    "C": "Placa base.",
+    "D": "BIOS."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 135,
+   "pregunta": "¿Qué significa la \"S\" en HTTPS?:",
+   "opciones": {
+    "A": "Servidor.",
+    "B": "Software.",
+    "C": "Seguro.",
+    "D": "Secuencia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 136,
+   "pregunta": "¿Qué navegador fue desarrollado por Google?:",
+   "opciones": {
+    "A": "Mozilla Firefox.",
+    "B": "Safari.",
+    "C": "Microsoft Edge.",
+    "D": "Google Chrome."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 137,
+   "pregunta": "En el explorador de archivos de Windows, la ficha “Inicio” de la cinta de opciones, está compuesta por las siguientes secciones (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Portapapeles, Organizar, Nuevo, Abrir y Seleccionar.",
+    "B": "Portapapeles, Diseñar, Nuevo, Abrir y Seleccionar.",
+    "C": "Portapapeles, Organizar, Nuevo, Cortar y Seleccionar.",
+    "D": "Portapapeles, Organizar, Nuevo, Abrir y Cortar."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 138,
+   "pregunta": "En Outlook 365, cuando se quiere compartir un correo que hemos recibido con otra persona que no estaba en el mensaje original, ¿qué función debemos utilizar?:",
+   "opciones": {
+    "A": "“Responder”.",
+    "B": "“Responder a todos”.",
+    "C": "“Mover”.",
+    "D": "“Reenviar”."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 139,
+   "pregunta": "Para crear un mensaje en Outlook 365, indique la respuesta correcta:",
+   "opciones": {
+    "A": "En el menú “Inicio”, pulse “Nuevo correo electrónico”.",
+    "B": "En el menú “Inicio”, pulse “Nuevos elementos”.",
+    "C": "En el menú “Carpeta”, pulse “Nueva carpeta”.",
+    "D": "En el menú “Enviar y recibir”, pulse “Enviar y recibir todas las carpetas”."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 140,
+   "pregunta": "¿Cuál es la función principal de un navegador web?:",
+   "opciones": {
+    "A": "Proteger contra virus.",
+    "B": "Ejecutar programas del sistema.",
+    "C": "Visualizar sitios web",
+    "D": "Enviar mensajes SMS."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": []
+}

@@ -152,3 +152,39 @@ def test_auxilio_se_carga_con_dos_casos_y_estados_de_revision():
     assert len(descartadas) == 4 and len(pendientes) == 1
     assert all(not d["activa"] for d in descartadas + pendientes)
     assert all(d.get("motivo_revision") for d in descartadas + pendientes)
+
+
+def test_tramitacion_la_plantilla_va_en_una_fila_aparte_y_la_rectificada_manda():
+    filas = [
+        {"convocatoria": "O1", "examen": "ordinario", "ejercicio": "1", "modelo": "A", "cuadernillo": "c1.pdf",
+         "plantilla_definitiva": "", "plantilla_provisional": "", "notas": ""},
+        {"convocatoria": "O1", "examen": "ordinario", "ejercicio": "3", "modelo": "A", "cuadernillo": "c3.pdf",
+         "plantilla_definitiva": "", "plantilla_provisional": "", "notas": ""},
+        {"convocatoria": "O1", "examen": "ordinario", "ejercicio": "T", "modelo": "A", "cuadernillo": "",
+         "plantilla_definitiva": "pl.pdf | pl-rectificada.pdf", "plantilla_provisional": "", "notas": ""},
+        {"convocatoria": "O1", "examen": "incidencias", "ejercicio": "1", "modelo": "-", "cuadernillo": "i1.pdf",
+         "plantilla_definitiva": "", "plantilla_provisional": "", "notas": ""},
+        {"convocatoria": "O1", "examen": "incidencias", "ejercicio": "T", "modelo": "-", "cuadernillo": "",
+         "plantilla_definitiva": "", "plantilla_provisional": "inc-prov.pdf", "notas": ""},
+    ]
+    unidas = ex.unir_plantillas(filas)
+    assert [f["plantilla_definitiva"] for f in unidas] == ["pl-rectificada.pdf", "pl-rectificada.pdf", "inc-prov.pdf"]
+    assert "PROVISIONAL" in unidas[2]["notas"] and "PROVISIONAL" not in unidas[0]["notas"]
+
+
+def test_pie_de_pagina_con_letras_separadas_y_rotulo_de_reserva_partido():
+    assert ex._limpiar("Acceso.  P á g i n a 8 | 14 EJERCICIO 1 TEST A TRAMITACION LIBRE") == "Acceso."
+    assert ex._limpiar("Una opción. PREGUNTAS DE") == "Una opción."
+    assert ex._limpiar("PREGUNTAS DE RESERVA") == "RESERVA"
+
+
+def test_la_inicial_de_un_nombre_propio_no_es_una_opcion():
+    c = ex.parsear_cuadernillo("1.- D. Eduardo podrá proponer reconvención:\na) Sí.\nb) No.\nc) Quizá.\nd) Nunca.\n"
+                               "2.- Otra pregunta:\na) Uno.\nb) Dos.\nc) Tres.\nd) Cuatro.\n")
+    assert c["preguntas"][0]["pregunta"].startswith("D. Eduardo")
+    assert len(c["preguntas"][0]["opciones"]) == 4
+
+
+def test_plantilla_con_nº_en_minuscula_y_celda_anulada():
+    r = ex.parsear_plantilla("nº 1\nC\nnº 2\nANULADA\nnº 3\nA\n")
+    assert r == {1: "C", 2: None, 3: "A"}

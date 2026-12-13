@@ -1,0 +1,185 @@
+{
+ "cuerpo": "Tramitación Procesal y Administrativa (C1)",
+ "convocatoria": "PJC/1549/2025",
+ "examen": "ordinario",
+ "ejercicio": "2",
+ "modelo": "A",
+ "notas": "caso práctico",
+ "enunciado_caso": "D. José Luis Pérez Pérez, mayor de edad, ha venido prestando servicios por cuenta y orden de la empresa CONSTRUCCIONES PEPE S.L., dedicada a la actividad de la CONSTRUCCION y con domicilio social en San Sebastián de los Reyes (Madrid), desde la fecha 2 de septiembre de 2016, con categoría oficial de 2ª, mediante un contrato indefinido, percibiendo un salario mensual con prorrata de pagas extraordinarias de 2.254,29 euros. En fecha 8 de septiembre de 2025 la empresa procede a comunicar a José Luis carta de despido objetivo por causas económicas, con efectos de fecha 1 de octubre de 2025, considerando el trabajador que tal decisión es constitutiva de un despido improcedente, al entender que no concurren las causas económicas alegadas por la empleadora. Como consecuencia de ello, presenta demanda de despido ante la Sección de lo Social del Tribunal de Instancia que por turno corresponda, asistido de la Letrada Dña. María González y designando, a efectos de notificaciones, el domicilio de la misma, sito en Madrid. Solicita en su demanda que se declare la improcedencia del despido y, como consecuencia de ello, se le abone la cantidad de 17.525,64 euros en concepto de indemnización, así como reclamación de las siguientes cantidades que le son adeudadas: Paga extra Navidad 2024: 1.995,54 euros Paga extra junio 2025: 1.995,54 euros Vacaciones 2025: 1750,80 euros Manifiesta que no ostenta la condición de representante de los trabajadores, siendo de aplicación a las partes el Convenio Colectivo del Sector de la Construcción de Madrid. Admitida a trámite la demanda se señala como fecha para los actos de conciliación y juicio el 13 de abril de 2026. No habiendo acuerdo en el acto de conciliación previa, se procede, tras los trámites legales oportunos a dictar sentencia, declarando improcedente el despido con las consecuencias solicitadas en la demanda. CUESTIONES",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "¿Qué órgano jurisdiccional es objetivamente competente para conocer de la demanda presentada por José Luis?:",
+   "opciones": {
+    "A": "La Sala de lo Social del Tribunal Superior de Justicia de Madrid.",
+    "B": "La Sección de lo Social del Tribunal de Instancia de Madrid.",
+    "C": "La Sala de lo Social de la Audiencia Nacional.",
+    "D": "La Sección Civil del Tribunal de Instancia de Madrid."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "Respecto de la acción de despido ejercitada por José Luis, ¿de qué plazo dispone para presentarla?:",
+   "opciones": {
+    "A": "Diez días hábiles.",
+    "B": "Quince días hábiles.",
+    "C": "Veinte días hábiles.",
+    "D": "Treinta días hábiles."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "La acción de despido y la reclamación de cantidad acumuladas en la demanda:",
+   "opciones": {
+    "A": "No pueden acumularse en ningún caso.",
+    "B": "Pueden acumularse si las cantidades reclamadas derivan del mismo vínculo laboral.",
+    "C": "Sólo pueden acumularse con autorización judicial previa.",
+    "D": "Sólo pueden acumularse cuando la empresa esté en concurso."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "Al haberse presentado demanda por despido, la conciliación administrativa previa:",
+   "opciones": {
+    "A": "Es obligatoria en estos supuestos de despidos individuales como el de José Luis.",
+    "B": "No es exigible legalmente por tratarse de una modalidad procesal exceptuada.",
+    "C": "Sólo es exigible si la empresa lo solicita.",
+    "D": "Debe celebrarse después de la demanda."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "En relación con la representación procesal de José Luis:",
+   "opciones": {
+    "A": "Es correcta, ya que es obligatoria la intervención de abogado.",
+    "B": "Es insuficiente al ser obligatoria la intervención de abogado y de procurador.",
+    "C": "Es correcta, ya que comparece asistido de Letrada, no obstante también puede comparecer por sí mismo o estar asistido por graduado social colegiado o representado conforme a la Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.",
+    "D": "Sólo puede actuar mediante graduado social colegiado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "¿Sobre quién recae la carga de acreditar los hechos consignados en la carta de despido?:",
+   "opciones": {
+    "A": "Exclusivamente sobre el trabajador.",
+    "B": "Sobre la empresa demandada.",
+    "C": "Sobre ambas partes por igual.",
+    "D": "Sobre la Inspección de Trabajo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "Si el Tribunal declara improcedente el despido y teniendo en cuenta que José Luis no es representante legal de los trabajadores, la opción entre la readmisión o indemnización corresponde:",
+   "opciones": {
+    "A": "Al trabajador.",
+    "B": "Al Juzgado.",
+    "C": "A la empresa.",
+    "D": "A la Inspección de Trabajo."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "La sentencia que resuelve el procedimiento por despido deberá dictarse:",
+   "opciones": {
+    "A": "Dentro de los tres días siguientes al juicio.",
+    "B": "Dentro de los cinco días siguientes al juicio.",
+    "C": "Dentro de los diez días siguientes al juicio.",
+    "D": "Dentro de los veinte días siguientes al juicio."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "Contra la sentencia que recaiga en el procedimiento de despido, José Luis podrá, con carácter general interponer:",
+   "opciones": {
+    "A": "Recurso de casación ordinario.",
+    "B": "Recurso de apelación.",
+    "C": "Recurso de suplicación, en los supuestos legalmente previstos.",
+    "D": "Ningún recurso."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "En el acto de conciliación judicial previo al juicio, si las partes hubieran alcanzado un acuerdo:",
+   "opciones": {
+    "A": "El procedimiento continúa necesariamente hasta sentencia.",
+    "B": "El acuerdo carece de eficacia ejecutiva.",
+    "C": "Se documentará el acuerdo y tendrá fuerza ejecutiva.",
+    "D": "Será necesaria su homologación por la Inspección de Trabajo."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "¿Cuál es la modalidad procesal aplicable a la pretensión principal ejercitada por José Luis?:",
+   "opciones": {
+    "A": "Proceso ordinario.",
+    "B": "Conflicto colectivo.",
+    "C": "Impugnación de convenios colectivos.",
+    "D": "Modalidad procesal de despido."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "Si la demanda presentada por José Luis adoleciera de algún defecto subsanable, el Letrado de la Administración de Justicia deberá:",
+   "opciones": {
+    "A": "Archivar directamente la demanda.",
+    "B": "Dictar sentencia desestimatoria.",
+    "C": "Requerir su subsanación dentro del plazo legal.",
+    "D": "Remitir el asunto al Tribunal Superior de Justicia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 12,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}

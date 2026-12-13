@@ -1,0 +1,353 @@
+{
+ "cuerpo": "Tramitación Procesal y Administrativa (C1)",
+ "convocatoria": "PJC/1437/2024",
+ "examen": "ordinario",
+ "ejercicio": "3",
+ "modelo": "A",
+ "notas": "ejercicio de ofimática (Windows/Office)",
+ "enunciado_caso": null,
+ "preguntas": [
+  {
+   "numero": 117,
+   "pregunta": "Señale la afirmación incorrecta respecto al hardware y el software en un sistema informático:",
+   "opciones": {
+    "A": "Software y Hardware guardan relación de dependencia, sin el primero el hardware no tiene utilidad, y sin éste, el software no tiene donde ejecutarse.",
+    "B": "El software le indica al Hardware qué hacer y cómo hacerlo, dirigiendo las tareas.",
+    "C": "El Hardware le indica al Software qué hacer y cómo hacerlo, dirigiendo las tareas.",
+    "D": "Tanto el Software como el Hardware se dividen en diferentes tipos o categorías."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 118,
+   "pregunta": "En el ámbito de la seguridad informática, el phishing es:",
+   "opciones": {
+    "A": "Sobrecargar un sistema con tráfico para hacerlo inaccesible.",
+    "B": "Un software malicioso como virus o troyanos.",
+    "C": "Intentos de obtener información confidencial haciéndose pasar por una entidad legítima.",
+    "D": "Fallos en el software."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 119,
+   "pregunta": "¿Qué son los firewalls dentro de la seguridad informática?:",
+   "opciones": {
+    "A": "Una amenaza a la seguridad informática.",
+    "B": "Un software de seguridad.",
+    "C": "Un sistema de almacenamiento.",
+    "D": "Un sistema operativo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 120,
+   "pregunta": "¿Cuál es la combinación de teclas que permite despejar el escritorio de ventanas, minimizándolas todas a la vez?:",
+   "opciones": {
+    "A": "Windows + V",
+    "B": "Windows + D",
+    "C": "Windows + C",
+    "D": "Windows + M"
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 121,
+   "pregunta": "¿Qué nombre recibe la primera pantalla que se muestra al arrancar el sistema operativo Windows 10, que debemos desplazar como paso previo a acceder a la siguiente, donde introduciremos la contraseña que nos lleva al escritorio?:",
+   "opciones": {
+    "A": "Pantalla preliminar.",
+    "B": "Pantalla de fecha y hora.",
+    "C": "Pantalla de bloqueo.",
+    "D": "Pantalla de escritorio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 122,
+   "pregunta": "¿Qué tipo de ventana desplegará Windows 10 si tratamos de copiar una carpeta o archivo en un lugar donde ya existe otro con el mismo nombre?:",
+   "opciones": {
+    "A": "Un menú contextual en el que se nos preguntará si queremos reemplazar el archivo en el destino, omitirlo o comparar la información de ambos archivos.",
+    "B": "Un cuadro de diálogo en el que se nos preguntará si queremos reemplazar el archivo en el destino, omitirlo o comparar la información de ambos archivos.",
+    "C": "Un menú de tareas en el que se nos preguntará si queremos reemplazar el archivo en el destino, omitirlo o comparar la información de ambos archivos.",
+    "D": "Un cuadro de archivo en el que se nos preguntará si queremos reemplazar el archivo en el destino, omitirlo o comparar la información de ambos archivos."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 123,
+   "pregunta": "En el explorador de archivos de Windows 10, ¿dónde se encuentran los botones que conforman la llamada “Barra de herramientas de acceso rápido”?:",
+   "opciones": {
+    "A": "En la esquina superior derecha de las ventanas del explorador.",
+    "B": "En la esquina superior izquierda de las ventanas del explorador.",
+    "C": "En la parte central de las ventanas del explorador.",
+    "D": "No existen dichos botones."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 124,
+   "pregunta": "En el explorador de archivos de Windows 10, la ficha “Vista” de la cinta de opciones, está compuesta por las siguientes secciones (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Paneles, Organizar, Vista actual y Mostrar u ocultar.",
+    "B": "Paneles, Diseño, Organizar y Mostrar u ocultar.",
+    "C": "Paneles, Diseño, Vista actual y Mostrar u ocultar.",
+    "D": "Organizar, Diseño, Vista actual y Mostrar u ocultar."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 125,
+   "pregunta": "¿Cómo podemos abrir el explorador de archivos de Windows? (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "Desde el botón Iniciar, en la sección de elementos fijos del menú.",
+    "B": "Desde la barra de tareas, donde se encuentra anclado.",
+    "C": "Pulsando las teclas rápidas Windows + E",
+    "D": "Pulsando las teclas rápidas F4 + E"
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 126,
+   "pregunta": "Para crear un documento en blanco de Word 365, hacer clic en el menú:",
+   "opciones": {
+    "A": "“Inicio” y después “Documento en blanco”.",
+    "B": "“Inicio” y después “Documento nuevo”.",
+    "C": "“Inicio” y después “Más documentos”.",
+    "D": "“Inicio” y después “Documentos recientes”."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 127,
+   "pregunta": "¿Con que atajo de teclado se puede subrayar un texto?:",
+   "opciones": {
+    "A": "Control + S",
+    "B": "Control + N",
+    "C": "Alt Gr + S",
+    "D": "Alt Gr + N"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 128,
+   "pregunta": "En Word 365, para recuperar un documento hay que seguir los siguientes pasos:",
+   "opciones": {
+    "A": "En el menú “Archivo”, en la sección “Información”, pulsar después “Inspeccionar documento”.",
+    "B": "En el menú “Archivo”, en la sección “Información”, pulsar después “Proteger documento”.",
+    "C": "En el menú “Archivo”, en la sección “Información”, pulsar después “Administrar documento”.",
+    "D": "En el menú “Revisar”, en la sección “Seguimiento”, pulsar después “Control de cambios”."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 129,
+   "pregunta": "Outlook 365 recibe correos electrónicos automáticamente desde el servidor de correo, pero si queremos forzar una recepción manual, ¿qué pasos hay que realizar?:",
+   "opciones": {
+    "A": "Pulsar el menú “Enviar y recibir” y después “Enviar todo”.",
+    "B": "Pulsar el menú “Enviar y recibir” y después “Actualizar carpeta”.",
+    "C": "Pulsar el menú “Enviar y recibir”, acto seguido “Descargar” y por último “Mostrar progreso”.",
+    "D": "Pulsar el menú “Enviar y recibir” y después “Descargar encabezados”."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 130,
+   "pregunta": "En el supuesto de que recibamos un correo dirigido a varios destinatarios a través de Outlook 365, si usamos la función “Responder”, ¿qué acción no se realiza de las siguientes?:",
+   "opciones": {
+    "A": "Rellena automáticamente el campo “Para” con la dirección del remitente.",
+    "B": "Contesta al remitente y a todos los destinatarios del mensaje original.",
+    "C": "Permite escribir la respuesta encima o debajo del mensaje original.",
+    "D": "Responde sólo al remitente original."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 131,
+   "pregunta": "Si queremos crear un grupo de correos en la “Libreta de direcciones” de Outlook 365, ¿cómo se debe actuar?:",
+   "opciones": {
+    "A": "En la función “Personas”, en el menú “Inicio”, pulsar “Nuevo contacto”.",
+    "B": "En la función “Personas”, en el menú “Inicio”, pulsar “Nuevos elementos”.",
+    "C": "En el menú “Carpeta”, pulsar “Compartir contactos”.",
+    "D": "En la función “Personas”, en el menú “Inicio”, pulsar “Nuevo grupo de contactos”."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 132,
+   "pregunta": "La primera red interconectada, mediante la cual se crea el primer enlace por vía telefónica conmutada, recibe el nombre de:",
+   "opciones": {
+    "A": "MOSAIC.",
+    "B": "GHOPER.",
+    "C": "ARPANET.",
+    "D": "WAIS."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 133,
+   "pregunta": "La Word Wide Web (WWW) permite (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "La consulta remota de archivos de hipertexto.",
+    "B": "El envío de correo electrónico.",
+    "C": "La consulta de la mensajería.",
+    "D": "La consulta de las conversaciones en línea."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 134,
+   "pregunta": "¿Qué es el protocolo HTTP?:",
+   "opciones": {
+    "A": "Un programa para enviar correos electrónicos.",
+    "B": "Un protocolo para enviar archivos por Bluetooth.",
+    "C": "Es el mecanismo principal que utilizan los navegadores web y los servidores para comunicarse entre sí a través de internet.",
+    "D": "Un antivirus de Google."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 135,
+   "pregunta": "¿Qué es una URL?:",
+   "opciones": {
+    "A": "Una herramienta de programación.",
+    "B": "Un tipo de conexión de red.",
+    "C": "La dirección única que se usa para acceder a una página web.",
+    "D": "Un antivirus gratuito."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 136,
+   "pregunta": "¿Qué protocolo se utiliza para enviar correos electrónicos?",
+   "opciones": {
+    "A": "IP",
+    "B": "HTTP",
+    "C": "SMTP",
+    "D": "FTP"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 137,
+   "pregunta": "En el ámbito de la seguridad informática, los ataques DDoS son:",
+   "opciones": {
+    "A": "Sobrecargar un sistema con tráfico para hacerlo inaccesible.",
+    "B": "Un software malicioso como virus o troyanos.",
+    "C": "Intentos de obtener información confidencial haciéndose pasar por una entidad legitima.",
+    "D": "Fallos en el software."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 138,
+   "pregunta": "¿Cómo se llama el asistente de voz de Windows 10?:",
+   "opciones": {
+    "A": "Alexa.",
+    "B": "Rita.",
+    "C": "Siri.",
+    "D": "Cortana."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 139,
+   "pregunta": "¿Con que atajo de teclado, se puede dar la forma de cursiva a un texto?:",
+   "opciones": {
+    "A": "Control + C",
+    "B": "Alt Gr + C",
+    "C": "Control + K",
+    "D": "Alt Gr + K"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 140,
+   "pregunta": "En España en 1988 se pone en marcha un programa para construir una red de telecomunicaciones entre las universidades y centros de investigación, denominado Red:",
+   "opciones": {
+    "A": "HTTP.",
+    "B": "VPN.",
+    "C": "ARPANET.",
+    "D": "IRIS."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 24,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}

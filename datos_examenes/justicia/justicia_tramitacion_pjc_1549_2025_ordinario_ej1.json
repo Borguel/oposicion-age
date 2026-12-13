@@ -1,0 +1,1473 @@
+{
+ "cuerpo": "Tramitación Procesal y Administrativa (C1)",
+ "convocatoria": "PJC/1549/2025",
+ "examen": "ordinario",
+ "ejercicio": "1",
+ "modelo": "A",
+ "notas": "",
+ "enunciado_caso": null,
+ "preguntas": [
+  {
+   "numero": 1,
+   "pregunta": "¿Cuál de las siguientes no es una atribución de la Corona contemplada en la Constitución Española de 1978?:",
+   "opciones": {
+    "A": "El Alto Patronazgo de las Reales Academias.",
+    "B": "Sancionar y promulgar las leyes.",
+    "C": "Dirigir la política interior y exterior.",
+    "D": "Convocar a referéndum en los casos previstos en la Constitución."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 2,
+   "pregunta": "La aprobación, modificación o derogación de las leyes orgánicas exigirá (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Mayoría absoluta del Senado, en una votación final sobre el conjunto del proyecto.",
+    "B": "Mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto.",
+    "C": "Mayoría simple del Congreso, en una votación final sobre el conjunto del proyecto.",
+    "D": "Mayoría simple del Senado, en una votación final sobre el conjunto del proyecto."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 3,
+   "pregunta": "El Tribunal Constitucional no es competente para conocer (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Del ejercicio de la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes.",
+    "B": "Del recurso de inconstitucionalidad contra leyes y disposiciones normativas con fuerza de ley.",
+    "C": "Del recurso de amparo por violación de los derechos y libertades referidos en el artículo 53. 2. de esta Constitución, en los casos y formas que la ley establezca.",
+    "D": "De los conflictos de competencia entre el Estado y las Comunidades Autónomas o de los de éstas entre sí."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 4,
+   "pregunta": "Según la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, en el caso de que se trate de algunos de los delitos o faltas cuya instrucción o conocimiento corresponda al Juez de Violencia sobre la Mujer, la competencia territorial vendrá determinada:",
+   "opciones": {
+    "A": "Por el lugar del domicilio de la víctima, sin perjuicio de la adopción de la orden de protección, o de medidas urgentes del artículo 13 de la presente Ley que pudiera adoptar el Juez del lugar de comisión de los hechos.",
+    "B": "Por el lugar de comisión del delito, sin perjuicio de la adopción de la orden de protección, o de medidas urgentes del artículo 13 de la presente Ley que pudiera adoptar el Juez del lugar del domicilio de la víctima.",
+    "C": "Exclusivamente por el lugar del domicilio de la víctima, en todo caso aun tratándose de la adopción de la orden de protección, o de medidas urgentes del artículo 13 de la presente Ley.",
+    "D": "Exclusivamente por el lugar de comisión del delito, en todo caso aun tratándose de la adopción de la orden de protección, o de medidas urgentes del artículo 13 de la presente Ley."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 5,
+   "pregunta": "Conforme a la Ley 15/2022, para la igualdad de trato y la no discriminación, las personas víctimas de discriminación tienen derecho a recibir asesoramiento jurídico gratuito:",
+   "opciones": {
+    "A": "Una vez acrediten el cumplimiento de los requisitos necesarios.",
+    "B": "En el momento inmediatamente previo a la interposición de la denuncia.",
+    "C": "En el momento inmediatamente posterior a la interposición de la denuncia.",
+    "D": "Una vez interpuesta la denuncia y acreditado el cumplimiento de los requisitos necesarios."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 6,
+   "pregunta": "En base a la Ley 50/1997, de 27 de noviembre, del Gobierno, no corresponde a las Comisiones Delegadas del Gobierno, como órganos Colegiados de Gobierno:",
+   "opciones": {
+    "A": "El nombramiento de su presidente.",
+    "B": "Examinar las cuestiones de carácter general que tengan relación con varios de los departamentos ministeriales que integren la comisión.",
+    "C": "Resolver los asuntos que, afectando a más de un ministerio, no requieren ser elevados al Consejo de Ministros.",
+    "D": "Estudiar aquellos asuntos que, afectando a varios ministerios, requieran la elaboración de una propuesta conjunta previa a su resolución por el Consejo de Ministros."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 7,
+   "pregunta": "En base a la Ley 50/1997, de 27 de noviembre, del Gobierno, artículo 1.3., los miembros del Gobierno se reúnen en:",
+   "opciones": {
+    "A": "Comisiones Delegadas del Gobierno.",
+    "B": "Comisiones Rogatorias del Gobierno.",
+    "C": "Comisiones Ejecutivas del Gobierno.",
+    "D": "Comisiones Reglamentarias del Gobierno."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 8,
+   "pregunta": "Según el artículo 141 de la Constitución Española de 1978, el gobierno y la administración autónoma de las provincias estarán encomendados a:",
+   "opciones": {
+    "A": "Los Ayuntamientos.",
+    "B": "Las Diputaciones.",
+    "C": "Las Comunidades Autónomas.",
+    "D": "El Consejo Municipal."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 9,
+   "pregunta": "La Constitución Española de 1978, en su artículo 138, garantiza la realización efectiva del principio de solidaridad consagrado en el artículo 2 de la Constitución, velando por el establecimiento de un equilibrio económico, adecuado y justo entre las diversas partes del territorio español, atendiendo en particular a las circunstancias:",
+   "opciones": {
+    "A": "Del hecho insular.",
+    "B": "De las Autonomías aforadas.",
+    "C": "De las Autonomías históricas.",
+    "D": "De las Autonomías económicamente más desfavorecidas."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 10,
+   "pregunta": "Según el artículo 6 del Tratado de Funcionamiento de la Unión Europea, ¿en qué ámbito tiene competencia de apoyo la Unión Europea?:",
+   "opciones": {
+    "A": "Industria.",
+    "B": "Cultura.",
+    "C": "Turismo.",
+    "D": "Energía."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 11,
+   "pregunta": "La Unión Europea no tiene competencias compartidas en materia de:",
+   "opciones": {
+    "A": "La política social.",
+    "B": "La política pesquera común.",
+    "C": "Medio ambiente.",
+    "D": "Redes transeuropeas."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 12,
+   "pregunta": "El Consejo General del Poder Judicial tiene las siguientes atribuciones (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "Ser oído por el Gobierno antes del nombramiento del Fiscal General del Estado.",
+    "B": "Ejercer la alta inspección de Tribunales.",
+    "C": "Regular la estructura y funcionamiento del Centro de Estudios Jurídicos, así como nombrar a su Director y a sus profesores.",
+    "D": "Proponer, previa justificación de la necesidad, las medidas de refuerzo que sean precisas en concretos órganos judiciales"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 13,
+   "pregunta": "Según el artículo 104 de la Ley Orgánica del Poder Judicial, el Poder Judicial se organiza y ejerce sus funciones con arreglo a los siguientes principios:",
+   "opciones": {
+    "A": "Independencia y territorialidad.",
+    "B": "Unidad e independencia.",
+    "C": "Unidad y legalidad.",
+    "D": "Independencia y proporcionalidad."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 14,
+   "pregunta": "El Consejo Fiscal podrá funcionar:",
+   "opciones": {
+    "A": "En Pleno y en Comisión Permanente y sus acuerdos se adoptarán por mayoría simple, siendo dirimente, en caso de empate, el voto de su Presidente.",
+    "B": "Sólo en Pleno y sus acuerdos se adoptarán por mayoría simple, siendo dirimente, en caso de empate, el voto de su Presidente.",
+    "C": "Sólo en Comisión Permanente y sus acuerdos se adoptarán por mayoría simple, siendo dirimente, en caso de empate, el voto de su Presidente.",
+    "D": "En Pleno y en Comisión Permanente y sus acuerdos se adoptarán por unanimidad."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 15,
+   "pregunta": "El Tribunal Supremo, conforme a lo dispuesto en la Ley Orgánica del Poder Judicial (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Se compondrá de su Presidente, de los Presidentes de Sala y los Magistrados que determine la ley para cada una de las Salas y, en su caso, Secciones en que las mismas puedan articularse.",
+    "B": "Se compondrá de su Presidente, Vicepresidente, de los Presidentes de Sala y los Magistrados que determine la ley para cada una de las Salas y, en su caso, Secciones en que las mismas puedan articularse.",
+    "C": "Se compondrá de su Presidente y los Presidentes de las Secciones Civil y Penal.",
+    "D": "Se compondrá de su Presidente, de los Presidentes de Sala y los Presidentes de las Secciones Civil y Penal."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 16,
+   "pregunta": "La sala de lo Social del Tribunal Supremo conocerá (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Exclusivamente de los recursos de casación y revisión.",
+    "B": "De los recursos de casación y revisión y otros extraordinarios que establezca la ley en materias propias de este orden jurisdiccional.",
+    "C": "De los recursos de casación y revisión y de los procesos que la ley establezca sobre controversias que afecten a intereses de los trabajadores y trabajadoras y empresarios y empresarias.",
+    "D": "De los recursos de casación y revisión y de las cuestiones de competencia que se susciten entre las Secciones de lo Social de los Tribunales de Instancia de la comunidad autónoma."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 17,
+   "pregunta": "El Gabinete Técnico del Tribunal Supremo estará integrado por (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Un Director y por miembros que pertenezcan exclusivamente a la Carrera judicial.",
+    "B": "Un Director y por miembros que pertenezcan exclusivamente a la Carrera judicial y Fiscal.",
+    "C": "Un Director y por miembros de la Carrera judicial y otros juristas con mas de 10 años de ejercicio profesional que ostentarán la denominación de Letrados del Gabinete Técnico.",
+    "D": "Un Director y por miembros de la Carrera judicial y otros juristas que ostentarán la denominación de Letrados del Gabinete Técnico."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 18,
+   "pregunta": "Las Audiencias Provinciales conocerán en el orden penal:",
+   "opciones": {
+    "A": "De los recursos que establezca la ley contra las resoluciones dictadas por las Secciones de Instrucción y de lo Penal de los Tribunales de Instancia de la provincia.",
+    "B": "De los procedimientos de habeas corpus.",
+    "C": "Del conocimiento y fallo de los juicios por delito leve.",
+    "D": "De la instrucción de las causas por delito cuyo enjuiciamiento corresponda a las Secciones de lo Penal de los Tribunales de Instancia."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 19,
+   "pregunta": "Según la Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia, la planta de los tribunales se establecerá por ley. Será revisada con base en la evolución de las cargas de trabajo, población y otros parámetros que se consideren relevantes, al menos, cada:",
+   "opciones": {
+    "A": "Tres años.",
+    "B": "Cuatro años.",
+    "C": "Cinco años.",
+    "D": "Diez años."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 20,
+   "pregunta": "Según la Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia, los Tribunales de Instancia estarán integrados por una Sección Única, de Civil y de Instrucción. En los supuestos determinados por la Ley 38/1988, de 28 de diciembre, de Demarcación y de Planta Judicial, el Tribunal de Instancia estará integrado por:",
+   "opciones": {
+    "A": "Una sección civil y otra de Instrucción.",
+    "B": "Sólo una sección civil.",
+    "C": "Una sección de instrucción.",
+    "D": "Una sección de Instrucción y otra de contencioso administrativo."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 21,
+   "pregunta": "Según la Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia, las Secciones del Tribunal de Instancia contarán con una Presidencia de Sección cuando, entre otras, concurra la siguiente circunstancia, que el número total de plazas judiciales del Tribunal de Instancia sea igual o superior:",
+   "opciones": {
+    "A": "A doce.",
+    "B": "A trece.",
+    "C": "A catorce.",
+    "D": "A quince."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 22,
+   "pregunta": "El Plan de Transparencia Judicial fue aprobado mediante acuerdo de:",
+   "opciones": {
+    "A": "El Consejo General del poder Judicial.",
+    "B": "La Secretaría de Estado de Justicia.",
+    "C": "El Consejo de Ministros.",
+    "D": "El Ministerio de la Presidencia, Justicia y relaciones con las Cortes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 23,
+   "pregunta": "De conformidad con el artículo 437.5 de la Ley Orgánica del Poder Judicial, quien ocupe la dirección del Servicio Común de Tramitación:",
+   "opciones": {
+    "A": "Asumirá las facultades de coordinación con la Presidencia del Tribunal, así como con la dirección del resto de servicios comunes para el eficaz funcionamiento de la Oficina judicial.",
+    "B": "Asumirá también las facultades de dirección de la Presidencia del Tribunal, así como la dirección del resto de servicios comunes para el eficaz funcionamiento de la Oficina judicial.",
+    "C": "Asumirá las facultades de coordinación con la Secretaría del Tribunal, así como con la dirección del resto de servicios comunes para el eficaz funcionamiento de la Oficina judicial.",
+    "D": "Asumirá las facultades de coordinación con las Salas de Gobierno de los Tribunales Superiores de Justicia, así como con la dirección del resto de servicios comunes para el eficaz funcionamiento de la Oficina judicial."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 24,
+   "pregunta": "De conformidad con el artículo 439.3 de la Ley Orgánica del Poder Judicial, las Unidades Administrativas:",
+   "opciones": {
+    "A": "Se podrán crear para la prestación de servicios de medios adecuados de solución de controversias.",
+    "B": "En ningún caso se podrán crear para la prestación de servicios de medios adecuados de solución de controversias.",
+    "C": "Se podrán crear para la prestación de servicios de medios adecuados de solución de controversias, cuando así se establezca en las relaciones de puestos de trabajo.",
+    "D": "Se podrán crear para la prestación de servicios de medios adecuados de solución de controversias, cuando así se establezca en su norma de creación."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 25,
+   "pregunta": "De conformidad con el artículo 230.3 de la Ley Orgánica del Poder Judicial, las actuaciones orales y vistas grabadas y documentadas en soporte digital:",
+   "opciones": {
+    "A": "No podrán transcribirse, salvo en los casos expresamente previstos en la ley.",
+    "B": "No podrán transcribirse, en ningún caso.",
+    "C": "Siempre podrán transcribirse.",
+    "D": "Siempre podrán transcribirse, a instancia del Ministerio Fiscal o de las partes personadas."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 26,
+   "pregunta": "Según el artículo 137 bis.4 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, el uso de medios de videoconferencia deberá solicitarse con la antelación suficiente y, en todo caso:",
+   "opciones": {
+    "A": "Cinco días antes del señalado para la actuación correspondiente.",
+    "B": "Diez días antes del señalado para la actuación correspondiente.",
+    "C": "En el plazo de los diez días siguientes a la recepción de la citación.",
+    "D": "En el plazo de los cinco días siguientes a la recepción de la citación."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 27,
+   "pregunta": "De acuerdo con el artículo 137.bis.1 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, ¿quién velará por el cumplimiento del principio de publicidad en la realización, por videoconferencia, de aquellas actuaciones procesales que sean públicas?:",
+   "opciones": {
+    "A": "Los y las profesionales, así como las partes, peritos y testigos que deban intervenir en cualquier actuación por videoconferencia.",
+    "B": "El Tribunal.",
+    "C": "La Oficina Judicial.",
+    "D": "Los Letrados y Letradas de la Administración de Justicia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 28,
+   "pregunta": "En las Comunidades Autónomas uniprovinciales, las funciones del Secretario Coordinador (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Serán asumidas por el Secretario de Gobierno, salvo en aquellas que, por razón del servicio, sea aconsejable su existencia.",
+    "B": "Serán asumidas por el Secretario de Gobierno siempre.",
+    "C": "Serán asumidas entre el Secretario de Gobierno y el Secretario Coordinador.",
+    "D": "Serán asumidas por el Letrado de la Administración de Justicia más antiguo de la Comunidad Autónoma correspondiente."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 29,
+   "pregunta": "Los Letrados de la Administración de Justicia deberán abstenerse en los casos establecidos para Jueces y Magistrados. La abstención se formulará por escrito motivado dirigido:",
+   "opciones": {
+    "A": "Al Secretario Coordinador Provincial, quien decidirá la cuestión.",
+    "B": "Al Ministerio de Justicia, quien decidirá la cuestión.",
+    "C": "Al Juez Decano correspondiente, quien decidirá la cuestión.",
+    "D": "Al Secretario de Gobierno, quien decidirá la cuestión."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 30,
+   "pregunta": "Según la Ley Orgánica del Poder Judicial, cuando en un Servicio Común Procesal prestaren servicios varios letrados de la Administración de Justicia:",
+   "opciones": {
+    "A": "El Juez Decano correspondiente determinará su dependencia jerárquica y funcional.",
+    "B": "El Secretario Coordinador Provincial determinará su dependencia jerárquica y funcional.",
+    "C": "La Relación de Puestos de Trabajo determinará su dependencia jerárquica y funcional.",
+    "D": "El Secretario de Gobierno determinará su dependencia jerárquica y funcional."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 31,
+   "pregunta": "Según la Ley Orgánica del Poder Judicial los Cuerpos de funcionarios al servicio de la Administración de Justicia, tienen la consideración de (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Cuerpos Locales.",
+    "B": "Cuerpos Autonómicos.",
+    "C": "Cuerpos Nacionales.",
+    "D": "Cuerpos Específicos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 32,
+   "pregunta": "¿Cuál de los siguientes Cuerpos no pertenece al de Especiales al servicio de la Administración de Justicia?:",
+   "opciones": {
+    "A": "Ayudantes de Laboratorio del Instituto Nacional de Toxicología y Ciencias Forenses.",
+    "B": "Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses.",
+    "C": "Técnicos Especialistas del Instituto de Medicina Legal.",
+    "D": "Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 33,
+   "pregunta": "¿Cómo se adquirirá la condición de funcionario/a de carrera, según el artículo 29 del Real Decreto 1451/2005, de 7 de diciembre por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Trabajo y Promoción Profesional del Personal Funcionario al Servicio de la Administración de Justicia?:",
+   "opciones": {
+    "A": "Con el nombramiento publicado en el Boletín Oficial del Estado.",
+    "B": "Con la toma de posesión del primer destino, previo juramento o promesa.",
+    "C": "Con la adjudicación de un puesto de trabajo.",
+    "D": "Con la petición de un puesto genérico ofertado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 34,
+   "pregunta": "Según el artículo 495 de la Ley Orgánica del Poder Judicial, ¿cuál es un derecho profesional de los funcionarios de carrera?:",
+   "opciones": {
+    "A": "La libre asociación profesional.",
+    "B": "La libre sindicación.",
+    "C": "A vacaciones, permisos y licencias.",
+    "D": "De reunión."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 35,
+   "pregunta": "¿Cuál es el sistema ordinario de provisión de puestos de trabajo, según el artículo 524 de la Ley Orgánica del Poder Judicial?:",
+   "opciones": {
+    "A": "El concurso-oposición.",
+    "B": "La oposición.",
+    "C": "La libre designación.",
+    "D": "El concurso."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 36,
+   "pregunta": "Según el artículo 527 de la Ley Orgánica del Poder Judicial, los puestos de trabajo cubiertos en comisión de servicio, tienen la característica (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "Pueden tener carácter voluntario o forzoso.",
+    "B": "Conservan su puesto de origen.",
+    "C": "Se cubren con carácter definitivo.",
+    "D": "El personal funcionario debe reunir los requisitos exigidos para su desempeño."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 37,
+   "pregunta": "Según el artículo 6 de la ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, tendrán la consideración de sindicatos más representativos a nivel estatal (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Los que obtengan al menos el 20 por 100 del total de delegados de personal y miembros de comités de empresa.",
+    "B": "Los que acrediten una especial audiencia, expresada en la obtención, en dicho ámbito del 10 por 100 o más del total de delegados de personal, miembros de comités de empresa y de los correspondientes órganos de las Administraciones Públicas.",
+    "C": "Los que cuenten con un mínimo de 500 representantes y un mínimo del 10 por 100 del total de delegados de personal.",
+    "D": "Los que hayan participado en la negociación de convenios colectivos estatales durante los últimos cuatro años."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 38,
+   "pregunta": "Conforme al artículo 33.1 del Texto Refundido del Estatuto Básico Empleado Público, la negociación colectiva de las condiciones de trabajo de los funcionarios públicos se sujeta, entre otros, a los principios de:",
+   "opciones": {
+    "A": "Legalidad, jerarquía normativa y discrecionalidad administrativa.",
+    "B": "Igualdad, mérito y capacidad exclusivamente.",
+    "C": "Eficacia, coordinación y jerarquía administrativa.",
+    "D": "Legalidad, cobertura presupuestaria, buena fe negocial, publicidad y transparencia."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 39,
+   "pregunta": "Según el art. 2 de la Ley orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia, ¿cuál de las siguientes respuestas caracteriza a un medio adecuado de solución de controversias de cualquier tipo de actividad negociadora extrajudicial?:",
+   "opciones": {
+    "A": "Que sea impuesto obligatoriamente por una autoridad judicial.",
+    "B": "Que las partes actúen de buena fe al acudir a la actividad negociadora con el objeto de encontrar una solución extrajudicial.",
+    "C": "Que siempre exista intervención de arbitro en la actividad negociadora.",
+    "D": "Que la actividad negociadora elegida por las partes se tramite exclusivamente conforme a la legislación estatal."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 40,
+   "pregunta": "Según el artículo 8 de la Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia, las actuaciones de negociación en el marco de un medio adecuado de solución de controversias se desarrollarán preferentemente por medios telemáticos (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Cuando lo decida la autoridad judicial por auto motivado.",
+    "B": "Cuando el conflicto se refiere a derechos fundamentales.",
+    "C": "Cuando el objeto de la controversia no exceda de seiscientos euros.",
+    "D": "Siempre que intervenga una tercera persona neutral."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 41,
+   "pregunta": "Según el artículo 254 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, en el procedimiento civil, en el ámbito del control de oficio de la clase de juicio por razón de la cuantía (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "El Tribunal no estará vinculado por el tipo de juicio solicitado en la demanda.",
+    "B": "No se podrán corregir de oficio los errores aritméticos del actor en la determinación de la cuantía",
+    "C": "Al juicio se le dará inicialmente la tramitación que haya indicado el actor en su demanda.",
+    "D": "Si el Letrado/a de la Administración de Justicia advirtiere que el juicio elegido por el actor no corresponde al valor señalado o a la materia a que ser refiere la demanda, acordará por diligencia de ordenación que se dé al asunto la tramitación que corresponda."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 42,
+   "pregunta": "Según el artículo 440 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, ¿cuál de las siguientes respuestas no forma parte del contenido de la citación para juicio en un procedimiento verbal?:",
+   "opciones": {
+    "A": "Se informará a las partes de la posibilidad de recurrir a una negociación para intentar solucionar el conflicto, incluido el recurso a una mediación.",
+    "B": "Se hará constar que la vista se suspenderá por inasistencia del demandado.",
+    "C": "Se advertirá a los litigantes que, si no asistieren y se hubiere admitido su interrogatorio, podrán considerarse admitidos los hechos del interrogatorio conforme a lo dispuesto en el artículo 304 de la Ley de Enjuiciamiento Civil.",
+    "D": "Se fijará el día y hora en que haya de celebrarse la vista."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 43,
+   "pregunta": "En el juicio ordinario civil, si el tribunal entendiere procedente el litisconsorcio, concederá al actor el plazo que estime oportuno para constituirlo, que no podrá ser inferior a:",
+   "opciones": {
+    "A": "Diez días.",
+    "B": "Ocho días.",
+    "C": "Tres días.",
+    "D": "Cinco días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 44,
+   "pregunta": "En la ejecución de una medida cautelar, según lo dispuesto en el artículo 738 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, los depositarios, Administradores judiciales o responsables de bienes o derechos sobre los que ha recaído una medida cautelar sólo podrán enajenarlos, previa autorización (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Por medio de providencia del tribunal y si concurren circunstancias tan excepcionales que resulte más gravosa para el patrimonio del demandado la conservación que la enajenación.",
+    "B": "Por medio de auto del tribunal aunque no concurran circunstancias tan excepcionales que resulten más gravosas para el patrimonio del demandado la conservación que la enajenación.",
+    "C": "Por medio de decreto del Letrado de la Administración de Justicia, concurran o no circunstancias tan excepcionales que resulten más gravosas para el patrimonio del demandado la conservación que la enajenación.",
+    "D": "Por medio de auto del tribunal y si concurren circunstancias tan excepcionales que resulte más gravosa para el patrimonio del demandado la conservación que la enajenación."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 45,
+   "pregunta": "En la ejecución no dineraria, cuando el título ejecutivo obligue a un hacer que no sea personalísimo y contenga una disposición expresa para el caso del incumplimiento del deudor:",
+   "opciones": {
+    "A": "Se estará a lo dispuesto en el título ejecutivo, sin que el ejecutante pueda optar entre la realización por tercero o el resarcimiento.",
+    "B": "El ejecutante podrá solicitar al tribunal que se le faculte para encargar el hacer a un tercero, a costa del ejecutado.",
+    "C": "El ejecutado podrá solicitar al tribunal la realización del hacer por una empresa especializada a su costa.",
+    "D": "El ejecutante podrá optar entre la realización por tercero o el resarcimiento."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 46,
+   "pregunta": "Según el artículo 724 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, cuando las medidas cautelares se soliciten estando pendiente un proceso arbitral o la formalización judicial del arbitraje, será tribunal competente:",
+   "opciones": {
+    "A": "El del lugar en que el laudo deba ser ejecutado, y, en su defecto, el del lugar donde las medidas deban producir su eficacia.",
+    "B": "El del lugar de elección del ejecutante.",
+    "C": "En todo caso el del lugar en que el laudo deba ser ejecutado.",
+    "D": "El del lugar de elección del ejecutado."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 47,
+   "pregunta": "Según el art. 714 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, si el deudor se conforma con la relación de daños y perjuicios y su importe la aprobará:",
+   "opciones": {
+    "A": "El Tribunal por medio de auto.",
+    "B": "El Letrado de la Administración de Justicia responsable de la ejecución mediante decreto.",
+    "C": "El Tribunal por medio de providencia",
+    "D": "El Letrado de la Administración de Justicia responsable de la ejecución mediante diligencia de ordenación"
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 48,
+   "pregunta": "Según el artículo 545 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, en el proceso de ejecución, cuando no se determine conforme a las reglas generales o en supuestos determinados si una resolución ha de dictarse por el Tribunal o por el Letrado de la Administración de Justicia, ni la forma de la misma, se dictará:",
+   "opciones": {
+    "A": "Providencia.",
+    "B": "Auto.",
+    "C": "Diligencia de ordenación, salvo cuando proceda resolver por decreto.",
+    "D": "En todo caso decreto."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 49,
+   "pregunta": "Según el artículo 661.2 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, el ejecutante podrá pedir que antes de anunciarse la subasta, el Tribunal declarare que el ocupante u ocupantes no tienen derecho a permanecer en el inmueble, una vez que éste haya sido enajenado en la ejecución. El Tribunal accederá a ello por medio de (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Auto no recurrible.",
+    "B": "Decreto recurrible en revisión.",
+    "C": "Providencia recurrible en apelación.",
+    "D": "Sentencia dictada en incidente de ocupación del inmueble."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 50,
+   "pregunta": "De conformidad con lo dispuesto en el artículo 771 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, el cónyuge que se proponga demandar la nulidad, separación o divorcio de su matrimonio podrá solicitar la medida provisional, previa a la demanda, de fijar la contribución de cada cónyuge a las cargas del matrimonio, ante:",
+   "opciones": {
+    "A": "El Tribunal del domicilio del demandado.",
+    "B": "El Tribunal del domicilio del demandante.",
+    "C": "El Tribunal del domicilio familiar.",
+    "D": "El Tribunal que este conociendo de la demanda de nulidad, separación o divorcio."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 51,
+   "pregunta": "En relación con la solicitud de medidas provisionales previas a la demanda de nulidad, separación o divorcio, conforme al artículo 771 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Para formular la solicitud inicial es preceptiva la intervención de abogado y procurador.",
+    "B": "Para la solicitud inicial no es necesaria la intervención de abogado ni procurador, pero sí lo será para las actuaciones posteriores.",
+    "C": "Tras la solicitud, en la comparecencia el cónyuge demandado puede comparecer sin abogado ni procurador.",
+    "D": "En ningún caso es necesaria la intervención de abogado y procurador en este procedimiento."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 52,
+   "pregunta": "Las medidas contenidas en la sentencia dictada en un proceso sobre la adopción de medidas judiciales de apoyo a personas con discapacidad serán revisadas de conformidad con lo previsto en la legislación civil, debiendo seguirse los trámites previstos a tal efecto en:",
+   "opciones": {
+    "A": "El proceso contencioso de la Ley de la Jurisdicción Contencioso-Administrativa sobre adopción de medidas judiciales de apoyo a personas con discapacidad.",
+    "B": "El juicio ordinario regulado en la Ley de Enjuiciamiento Civil.",
+    "C": "La Ley de Jurisdicción Voluntaria.",
+    "D": "El Código Civil."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 53,
+   "pregunta": "En relación con la prejudicialidad penal en los procedimientos referidos a medidas relativas a la restitución o retorno de menores en supuestos de sustracción internacional, conforme al artículo 778 quáter.6 de Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "La pendencia de un proceso penal por sustracción de menores determinará, con carácter general, la suspensión del procedimiento civil de restitución o retorno.",
+    "B": "La suspensión del proceso civil solo procederá cuando lo acuerde el órgano jurisdiccional penal por apreciar que su continuación puede perjudicar gravemente la causa penal.",
+    "C": "Se aplicará sin excepciones las reglas generales de prejudicialidad penal previstas en la Ley de Enjuiciamiento Civil.",
+    "D": "En ningún caso se ordenará la suspensión de las actuaciones civiles por la existencia de prejudicialidad penal que venga motivada por el ejercicio de acciones penales en materia de sustracción de menores."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 54,
+   "pregunta": "Según el artículo 816 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, para instar el despacho de ejecución tras la incomparecencia del deudor en el proceso monitorio (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Es necesario esperar el plazo de veinte días del artículo 548 de La ley de Enjuiciamiento Civil.",
+    "B": "Debe presentarse demanda ejecutiva en todo caso.",
+    "C": "Basta la mera solicitud del acreedor, sin necesidad de esperar veinte días.",
+    "D": "Debe celebrarse una vista previa."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 55,
+   "pregunta": "En los expedientes de Jurisdicción Voluntaria, si alguno de los interesados fuera a formular oposición, deberán hacerlo:",
+   "opciones": {
+    "A": "En los 10 días siguientes a su citación.",
+    "B": "En los 3 días siguientes a su citación.",
+    "C": "En los 5 días siguientes a su citación.",
+    "D": "En los 15 días siguientes a su citación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 56,
+   "pregunta": "En la tramitación de la consignación judicial, admitida la solicitud por el Letrado de la Administración de Justicia, éste notificará a los interesados la existencia de la consignación (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "A los efectos de que en el plazo de diez días retiren la cosa debida o realicen las alegaciones que consideren oportunas.",
+    "B": "A los efectos de que en el plazo de quince días retiren la cosa debida o realicen las alegaciones que consideren oportunas.",
+    "C": "A los efectos de que en el plazo de veinte días retiren la cosa debida o realicen las alegaciones que consideren oportunas.",
+    "D": "A los efectos de que en el plazo de cinco días retiren la cosa debida o realicen las alegaciones que consideren oportunas."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 57,
+   "pregunta": "Según la Ley 5/2015, de 2 de julio, de Jurisdicción Voluntaria, en cuanto a la ejecución de la conciliación (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "Lo convenido no tendrá el valor y eficacia de un convenio consignado en documento público y solemne.",
+    "B": "Será competente para la ejecución el mismo Juzgado que tramitó la conciliación cuando se trate de asuntos de la competencia del propio Juzgado.",
+    "C": "El testimonio del acta junto con el del decreto del Letrado de la Administración de Justicia o del auto del Juez de Paz haciendo constar la avenencia de las partes en el acto de conciliación, llevará aparejada ejecución.",
+    "D": "La ejecución se llevará a cabo conforme a lo establecido en la Ley de Enjuiciamiento Civil para la ejecución de sentencias y convenios judicialmente aprobados."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 58,
+   "pregunta": "Según el artículo 1.2 de la Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado, éste no será competente para el conocimiento y fallo de las causas por el siguiente delito:",
+   "opciones": {
+    "A": "De Amenazas.",
+    "B": "Tráfico de Influencias.",
+    "C": "Allanamiento de morada.",
+    "D": "Blanqueo de capitales"
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 59,
+   "pregunta": "Según el artículo 21 de la Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado, respecto a la recusación de los candidatos de jurado, el Ministerio Fiscal y las demás partes, a quienes se ha debido entregar previamente el cuestionario cumplimentado por los candidatos a jurados, podrán formular recusación (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Dentro de los quince días siguientes al de dicha entrega, por concurrir falta de requisitos o cualquiera de las causas de incapacidad, incompatibilidad o prohibición previstas en esta Ley.",
+    "B": "Dentro de los diez días siguientes al de dicha entrega, por concurrir falta de requisitos o cualquiera de las causas de incapacidad, incompatibilidad o prohibición previstas en esta Ley.",
+    "C": "Dentro de los cinco días siguientes al de dicha entrega, por concurrir falta de requisitos o cualquiera de las causas de incapacidad, incompatibilidad o prohibición previstas en esta Ley.",
+    "D": "Dentro de los veinte días siguientes al de dicha entrega, por concurrir falta de requisitos o cualquiera de las causas de incapacidad, incompatibilidad o prohibición previstas en esta Ley."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 60,
+   "pregunta": "Una vez dictado el sobreseimiento del proceso, según el artículo 635 de la Ley de Enjuiciamiento Criminal, las piezas de convicción cuyo dueño fuera conocido (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Continuarán retenidas, aunque un tercero no lo solicitare, hasta que se resuelva la acción civil que se propusiere entablar.",
+    "B": "Continuarán retenidas si un tercero lo solicitare, hasta que se resuelva la acción civil que se propusiere entablar.",
+    "C": "Continuarán retenidas si un tercero lo solicitare, sin plazo establecido.",
+    "D": "Nunca pueden ser retenidas."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 61,
+   "pregunta": "Según el artículo 709 de la Ley de Enjuiciamiento Criminal, respecto al examen de testigos (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "El Presidente podrá adoptar medidas para evitar que se formulen a la víctima preguntas innecesarias relativas a la vida privada, en particular a la intimidad sexual, que no tengan relevancia para el hecho delictivo enjuiciado, salvo que, excepcionalmente y teniendo en cuenta las circunstancias particulares del caso, el Presidente considere que sean pertinentes y necesarias.",
+    "B": "El Presidente no permitirá que el testigo conteste a preguntas o repreguntas capciosas.",
+    "C": "No constará en el acta la pregunta o repregunta a que el Presidente haya prohibido contestar.",
+    "D": "El Presidente no permitirá que el testigo conteste a preguntas o repreguntas sugestivas o impertinentes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 62,
+   "pregunta": "Dentro del Procedimiento Abreviado, según el artículo 768 de la Ley de Enjuiciamiento Criminal, (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "El abogado designado para la defensa tendrá también habilitación legal para la representación de su defendido, no siendo necesaria la intervención de procurador nunca.",
+    "B": "El abogado designado para la defensa tendrá también habilitación legal para la representación de su defendido, no siendo necesaria la intervención de procurador hasta el trámite de ejecución de sentencia.",
+    "C": "El abogado designado para la defensa no tendrá habilitación legal para la representación de su defendido, siendo necesaria la intervención de procurador hasta el trámite de apertura del juicio oral.",
+    "D": "El abogado designado para la defensa tendrá también habilitación legal para la representación de su defendido, no siendo necesaria la intervención de procurador hasta el trámite de apertura del juicio oral."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 63,
+   "pregunta": "¿Cuál de los siguientes delitos no se encuentra en el ámbito de aplicación del procedimiento para el enjuiciamiento rápido de determinados delitos?:",
+   "opciones": {
+    "A": "Delito de estafa.",
+    "B": "Delitos contra salud publica previstos en el artículo 368, inciso segundo, del Código Penal.",
+    "C": "Delito de allanamiento de morada del artículo 202 del Código Penal",
+    "D": "Delitos de robo."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 64,
+   "pregunta": "Según el artículo 801 de la Ley de Enjuiciamiento Criminal, señale la afirmación incorrecta en relación a los requisitos de la sentencia de conformidad:",
+   "opciones": {
+    "A": "Es necesario que los hechos objeto de acusación hayan sido calificados como delito castigado con pena de hasta tres años de prisión, con pena de multa cualquiera que sea su cuantía o con otra pena de distinta naturaleza cuya duración no exceda de 10 años.",
+    "B": "Es necesario que, tratándose de pena privativa de libertad, la pena solicitada o la suma de las penas solicitadas no supere, reducida en un tercio, los dos años de prisión.",
+    "C": "Es necesario que se haya constituido acusación particular.",
+    "D": "Es necesario que el Ministerio Fiscal hubiera solicitado la apertura del juicio oral y, así acordada por el juez de guardia, aquél hubiera presentado en el acto escrito de acusación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 65,
+   "pregunta": "La sentencia dictada en el juicio sobre delitos leves:",
+   "opciones": {
+    "A": "Es apelable en el plazo de los tres días siguientes al de su notificación.",
+    "B": "Es apelable en el plazo de los cinco días siguientes al de su notificación.",
+    "C": "Es susceptible de recurso de reposición en el plazo de los cinco días siguientes al de su notificación.",
+    "D": "No cabe recurso frente a ella."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 66,
+   "pregunta": "Según el artículo 984.1 de la Ley de Enjuiciamiento Criminal, señale la afirmación incorrecta con relación a la ejecución de las sentencias en el proceso penal:",
+   "opciones": {
+    "A": "Todo procesado absuelto por la sentencia será puesto en libertad inmediatamente, a menos que el ejercicio de un recurso que produzca efectos suspensivos o la existencia de otros motivos legales hagan necesario el aplazamiento de la excarcelación, lo cual se ordenará por auto motivado.",
+    "B": "Para la ejecución de la sentencia, en cuanto se refiere a la reparación del daño causado e indemnización de perjuicios, se aplicarán las disposiciones establecidas en la Ley de Enjuiciamiento Civil.",
+    "C": "La ejecución de la sentencia en los juicios sobre delitos leves corresponde al órgano superior jerárquico del que haya conocido del juicio.",
+    "D": "La ejecución de las sentencias en causas por delito corresponde al Tribunal que haya dictado la que sea firme."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 67,
+   "pregunta": "En el ámbito de la jurisdicción contencioso-administrativa, procedimiento ordinario, en litigios entre Administraciones públicas (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Es necesario interponer recurso en vía administrativa.",
+    "B": "No cabrá interponer recurso en vía administrativa.",
+    "C": "Es potestativa la interposición de recurso en vía administrativa.",
+    "D": "La ley indicará en cada caso si es o no requisito la interposición del recurso en vía administrativa."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 68,
+   "pregunta": "En el procedimiento contencioso administrativo se entiende personada la Administración Pública (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Al contestar a la demanda.",
+    "B": "Por el envío del expediente administrativo.",
+    "C": "Cuando el abogado del Estado acredite su representación.",
+    "D": "Por la reclamación del expediente administrativo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 69,
+   "pregunta": "Si las partes estimasen que el expediente administrativo no está completo (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Podrán solicitar, dentro del plazo para formular la demanda o la contestación, que se reclamen los antecedentes para completarlo y la solicitud suspenderá el curso del plazo correspondiente.",
+    "B": "Podrán solicitar, dentro del plazo para formular la demanda o la contestación, que se reclamen los antecedentes para completarlo y la solicitud no suspenderá el curso del plazo correspondiente.",
+    "C": "Continuará el procedimiento, sin que sea posible la adición de nuevos documentos.",
+    "D": "Continuará el procedimiento y podrán añadirse nuevos documentos en el acto de la vista."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 70,
+   "pregunta": "El desistimiento en el ámbito del procedimiento ordinario ante la jurisdicción contencioso-administrativa (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "No cabe desistimiento en el procedimiento contencioso administrativo.",
+    "B": "Puede efectuarse por el recurrente exclusivamente antes de que la Administración haya enviado el expediente.",
+    "C": "Puede efectuarse por el recurrente en cualquier momento anterior a la sentencia.",
+    "D": "Solo puede efectuarse por el recurrente en el acto de la vista."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 71,
+   "pregunta": "Conforme al artículo 82 de la Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social, en la resolución de admisión a trámite de la demanda interpuesta ante los órganos de la Jurisdicción Social el Letrado/a de la Administración de Justicia, señalará (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "El día y la hora en que hayan de tener lugar, sucesivamente, los actos de conciliación y de juicio, debiendo mediar un mínimo de veinte días entre la citación y la efectiva celebración de dichos actos.",
+    "B": "El día y la hora en que hayan de tener lugar, separada o sucesivamente, los actos de conciliación y de juicio, debiendo mediar un mínimo de veinte días entre la citación y la efectiva celebración de dichos actos.",
+    "C": "El día y la hora en que hayan de tener lugar, sucesivamente, los actos de conciliación y de juicio, debiendo mediar un mínimo de diez días entre la citación y la efectiva celebración de dichos actos.",
+    "D": "El día y la hora en que hayan de tener lugar, separada o sucesivamente, los actos de conciliación y de juicio, debiendo mediar un mínimo de diez días entre la citación y la efectiva celebración de dichos actos."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 72,
+   "pregunta": "En las demandas por despido, según el artículo 103 de la Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "El trabajador podrá reclamar contra el despido, dentro de los diez días hábiles siguientes a aquél en que se hubiera producido. Dicho plazo será de caducidad a todos los efectos.",
+    "B": "El trabajador podrá reclamar contra el despido, dentro de los veinte días hábiles siguientes a aquél en que se hubiera producido. Dicho plazo será de caducidad a todos los efectos.",
+    "C": "El trabajador podrá reclamar contra el despido, dentro de los diez días hábiles siguientes a aquél en que se hubiera producido. Dicho plazo será de prescripción a todos los efectos.",
+    "D": "El trabajador podrá reclamar contra el despido, dentro de los veinte días hábiles siguientes a aquél en que se hubiera producido. Dicho plazo será de prescripción a todos los efectos."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 73,
+   "pregunta": "En el ámbito de la jurisdicción social, la incomparecencia injustificada del actor a los actos de conciliación y juicio (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "No impedirá la celebración de ambos actos.",
+    "B": "El Letrado/a de la Administración de Justicia en el primer caso y el juez o tribunal en el segundo, le tendrán por desistido de su demanda.",
+    "C": "Se dictará auto acordando el archivo de las actuaciones.",
+    "D": "Producirá la suspensión de los mismos, procediendo a señalarse de nuevo dentro de los 3 meses siguientes."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 74,
+   "pregunta": "Según el artículo 449.1 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, en los procesos que lleven aparejado el lanzamiento, no se admitirán al demandado los recursos de apelación o casación si, al interponerlos:",
+   "opciones": {
+    "A": "No manifiesta, acreditándolo por escrito, tener satisfechas las rentas vencidas y las que con arreglo al contrato deba pagar adelantadas.",
+    "B": "No cabe recurso en los procesos que lleven aparejado el lanzamiento.",
+    "C": "No manifiesta, acreditándolo por escrito, tener satisfechas las rentas vencidas solamente.",
+    "D": "Sólo cabe recurso de casación en estos procesos que lleven aparejado el lanzamiento."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 75,
+   "pregunta": "Según la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, todo recurrente podrá desistir del recurso antes de que sobre él recaiga resolución, excepto (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "No se puede desistir del recurso una vez interpuesto.",
+    "B": "Del recurso de apelación una vez señalado día para su deliberación, votación y fallo.",
+    "C": "Del recurso de Interés en Ley una vez señalado día para su deliberación, votación y fallo.",
+    "D": "Del recurso de casación una vez señalado día para su deliberación, votación y fallo."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 76,
+   "pregunta": "Según el artículo 454 bis. 3 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, contra el auto dictado resolviendo el recurso de revisión (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "No cabe recurso.",
+    "B": "Sólo cabrá recurso de reposición cuando ponga fin al procedimiento o impida su continuación.",
+    "C": "Sólo cabrá recurso de apelación cuando ponga fin al procedimiento o impida su continuación.",
+    "D": "Sólo cabrá recurso de queja cuando ponga fin al procedimiento o impida su continuación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 77,
+   "pregunta": "Según el artículo 954.1 de la Ley de la Enjuiciamiento Criminal, se podrá solicitar la revisión de las sentencias firmes en los casos siguientes (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Cuando sobre el mismo hecho y encausado hayan recaído dos sentencias firmes.",
+    "B": "Cuando el Tribunal Europeo de Derechos Humanos haya declarado que dicha resolución fue dictada en violación de alguno de los derechos reconocidos en el Convenio Internacional de Nueva York de 1945.",
+    "C": "Cuando haya recaído sentencia penal firme condenando por el delito de malversación a alguno de los magistrados o jueces intervinientes en virtud de alguna resolución recaída en el proceso en el que recayera la sentencia cuya revisión se pretende, sin la que el fallo hubiera sido distinto.",
+    "D": "Cuando haya recaído sentencia penal firme condenando por el delito de cohecho a alguno de los magistrados o jueces intervinientes en virtud de alguna resolución recaída en el proceso en el que recayera la sentencia cuya revisión se pretende, sin la que el fallo hubiera sido distinto."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 78,
+   "pregunta": "Según el artículo 133 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, los plazos comenzarán a correr desde el día siguiente a aquel en que se hubiere efectuado el acto de comunicación del que la Ley haga depender el inicio del plazo, y se contará en ellos el día del vencimiento, que expirará a las:",
+   "opciones": {
+    "A": "Veinticuatro horas.",
+    "B": "Quince horas.",
+    "C": "Nueve horas.",
+    "D": "Dieciséis horas."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 79,
+   "pregunta": "Según el artículo 134 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, los plazos establecidos en esta Ley son:",
+   "opciones": {
+    "A": "Prorrogables.",
+    "B": "No prorrogables.",
+    "C": "Improrrogables.",
+    "D": "Anulables."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 80,
+   "pregunta": "Según el artículo 135 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, la presentación de escritos y documentos, cualquiera que fuera la forma, si estuviere sujeta a plazo, procesal o sustantivo, podrá efectuarse hasta las:",
+   "opciones": {
+    "A": "Veinticuatro horas del día siguiente. En las actuaciones ante los tribunales civiles, no se admitirá la presentación de escritos en el juzgado que preste el servicio de guardia.",
+    "B": "Quince horas del día siguiente. En las actuaciones ante los tribunales civiles, no se admitirá la presentación de escritos en el juzgado que preste el servicio de guardia.",
+    "C": "Quince horas del día siguiente. En las actuaciones ante los tribunales civiles, sí se admitirá la presentación de escritos en el juzgado que preste el servicio de guardia.",
+    "D": "Veinticuatro horas del día siguiente. En las actuaciones ante los tribunales civiles, sí se admitirá la presentación de escritos en el juzgado que preste el servicio de guardia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 81,
+   "pregunta": "Según el artículo 229 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, las actuaciones judiciales realizadas fuera del tiempo establecido sólo podrán anularse:",
+   "opciones": {
+    "A": "Si no lo impusiere la naturaleza del término o plazo.",
+    "B": "Si lo impusiere la naturaleza del término.",
+    "C": "Si lo impusiere la naturaleza del plazo.",
+    "D": "Si lo impusiere la naturaleza del término o plazo."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 82,
+   "pregunta": "Según el artículo 226 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, los tribunales cuya actuación se hubiere producido con intimidación o violencia, tan luego como se vean libres de ella, declararán nulo todo lo practicado y promoverán la formación de causa contra los culpables, poniendo los hechos en conocimiento del:",
+   "opciones": {
+    "A": "Juez competente.",
+    "B": "Ministerio Fiscal.",
+    "C": "Letrado de la Administración de Justicia.",
+    "D": "Magistrado competente."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 83,
+   "pregunta": "La parte de la Sentencia, según el artículo 209 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, en que deberán expresarse los nombres de las partes y, cuando sea necesario, la legitimación y representación en virtud de las cuales actúen, así como los nombres de los abogados, las abogadas, los procuradores y las procuradoras y el objeto del juicio, se denomina:",
+   "opciones": {
+    "A": "Fallo.",
+    "B": "Antecedentes de hecho.",
+    "C": "Fundamentos de derecho.",
+    "D": "Encabezamiento."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 84,
+   "pregunta": "Según el artículo 211 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, las resoluciones de Tribunales y Letrados de la Administración de Justicia serán dictadas dentro del plazo (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "De 3 días.",
+    "B": "De 10 días.",
+    "C": "Que la ley establezca.",
+    "D": "De 5 días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 85,
+   "pregunta": "En la Ley de la Jurisdicción Social, en aquellos procedimientos en los que no intervenga abogado ni graduado social, de conformidad con la ley, la resolución que se dicte tendrá que ser necesariamente:",
+   "opciones": {
+    "A": "Oral.",
+    "B": "Escrita.",
+    "C": "Oral o escrita, a elección del Letrado de la Administración de Justicia.",
+    "D": "Oral o escrita, a elección del Letrado, Juez o Magistrado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 86,
+   "pregunta": "Los actos procesales de comunicación usados, para las comunicaciones con autoridades no judiciales y funcionarios distintos de los mencionados en el artículo 149.5 de la Ley de Enjuiciamiento Civil son:",
+   "opciones": {
+    "A": "Exhortos.",
+    "B": "Mandamientos.",
+    "C": "Requerimientos.",
+    "D": "Oficios."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 87,
+   "pregunta": "Según el artículo 149 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, son actos de comunicación conocidos como mandamientos los usados para (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Dar noticia de una resolución o actuación.",
+    "B": "Ordenar el libramiento de certificaciones o testimonios y la práctica de cualquier actuación cuya ejecución corresponda a los Registradores de la Propiedad, Mercantiles, de Buques, de ventas a plazos de bienes muebles, notarios, o funcionarios al servicio de la Administración de Justicia.",
+    "C": "Personarse y para actuar dentro de un plazo.",
+    "D": "Determinar lugar, fecha y hora para comparecer y actuar."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 88,
+   "pregunta": "Según el artículo 184 de la Ley de Enjuiciamiento Criminal cuando una diligencia judicial hubiere de ser ejecutada por un Juez o Tribunal distinto del que la haya ordenado, éste encomendará su cumplimiento por medio de:",
+   "opciones": {
+    "A": "Suplicatorio, Exhorto o Mandamiento.",
+    "B": "Suplicatorio y Exhorto exclusivamente.",
+    "C": "Oficio.",
+    "D": "Diligencia de comunicación."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 89,
+   "pregunta": "De conformidad con el artículo 193 de la Ley de Enjuiciamiento Criminal, los exhortos a Tribunales extranjeros se dirigirán por la vía diplomática, en la forma establecida en los tratados, y a falta de estos, en la que determinen las disposiciones generales del Gobierno. En cualquier otro caso se estará al principio de:",
+   "opciones": {
+    "A": "Buena fe.",
+    "B": "Bilateralidad.",
+    "C": "Unilateralidad.",
+    "D": "Reciprocidad."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 90,
+   "pregunta": "Según el artículo 149 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, los actos procesales de comunicación serán:",
+   "opciones": {
+    "A": "Notificaciones, emplazamientos, citaciones, requerimientos, oficios, exhortos y mandamientos.",
+    "B": "Notificaciones, emplazamientos, citaciones, requerimientos, oficios y mandamientos.",
+    "C": "Notificaciones, emplazamientos, citaciones, requerimientos, oficios y exhortos.",
+    "D": "Notificaciones, emplazamientos, citaciones, requerimientos, exhortos y mandamientos."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 91,
+   "pregunta": "Según el artículo 155 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, cuando la parte no representada por procurador o procuradora venga obligada legal o contractualmente a relacionarse electrónicamente con la Administración de Justicia, el acto de comunicación se realizará:",
+   "opciones": {
+    "A": "Por medios electrónicos.",
+    "B": "Por correo certificado.",
+    "C": "Por exhorto.",
+    "D": "Por requerimiento."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 92,
+   "pregunta": ". Según el artículo 175 de la Ley de Enjuiciamiento Criminal, la cédula de citación contendrá:",
+   "opciones": {
+    "A": "La obligación, si la hubiere, de concurrir al primer llamamiento, bajo la multa de 200 a 5.000 euros o si fuese ya el segundo el que se hiciere, la de concurrir bajo apercibimiento de ser perseguido como reo del delito de obstrucción a la justicia tipificado en el artículo 463.1 del Código Penal.",
+    "B": "La obligación, si la hubiere, de concurrir al primer llamamiento, bajo la multa de 200 a 5.000 euros o si fuese ya el segundo el que se hiciere, la de concurrir bajo apercibimiento de ser perseguido como reo del delito de desobediencia a la autoridad judicial, tipificado en el artículo 463.1 del Código Penal.",
+    "C": "La obligación, si la hubiere, de concurrir al primer llamamiento, bajo la multa de 500 a 5.000 euros o si fuese ya el segundo el que se hiciere, la de concurrir bajo apercibimiento de ser perseguido como reo del delito de obstrucción a la justicia tipificado en el artículo 463.1 del Código Penal.",
+    "D": "La obligación, si la hubiere, de concurrir al primer llamamiento, bajo la multa de 200 a 5.000 euros o si fuese ya el segundo el que se hiciere, la de concurrir bajo apercibimiento de ser perseguido como reo del delito de obstrucción a la justicia tipificado en el artículo 463.1 del Código Civil."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 93,
+   "pregunta": "Según el artículo 172 de la Ley de Enjuiciamiento Criminal, cuando a la primera diligencia en busca no fuere hallado en su habitación el que haya de ser notificado, cualquiera que fuere la causa y el tiempo de su ausencia:",
+   "opciones": {
+    "A": "Se entregará la cédula al pariente, familiar o criado, mayor de dieciocho años, que se halle en dicha habitación. Si no hubiera nadie, se hará la entrega a uno de los vecinos más próximos.",
+    "B": "Se entregará la cédula al pariente, familiar o criado, mayor de doce años, que se halle en dicha habitación. Si no hubiera nadie, se hará la entrega a uno de sus vecinos.",
+    "C": "Se entregará la cédula al pariente, familiar o criado, mayor de catorce años, que se halle en dicha habitación. Si no hubiera nadie, se hará la entrega a uno de los vecinos más próximos.",
+    "D": "Se entregará la cédula al familiar o criado, mayor de catorce años, que se halle en dicha habitación. Si no hubiera nadie, se notificará mediante edicto."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 94,
+   "pregunta": "Constituye hecho o acto inscribible en el Registro, según el artículo 4 de la Ley 20/2011, de 21 de julio, del Registro Civil (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "El sexo y el cambio de sexo.",
+    "B": "Las declaraciones de ausencia y fallecimiento.",
+    "C": "La emancipación y el beneficio de la mayor edad.",
+    "D": "La tutela del menor y la defensa judicial del menor no emancipado."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 95,
+   "pregunta": "De conformidad con el artículo 22.1 de la Ley 20/2011, de 21 de julio, de Registro Civil, existirá una Oficina General del Registro Civil:",
+   "opciones": {
+    "A": "En todas las poblaciones donde no exista Oficina de Justicia en el Municipio.",
+    "B": "En todas las poblaciones sede de la Oficina de Justicia en el Municipio.",
+    "C": "En todas las poblaciones que sean capital de provincia, con competencia en toda ella.",
+    "D": "En todas las poblaciones que sean sede de la capital de un partido judicial."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 96,
+   "pregunta": "Según el artículo 29.2 de la Ley 20/2011, de 21 de julio, de Registro Civil, la verificación de las declaraciones en virtud de las cuales hayan de practicarse los asientos comprenderá:",
+   "opciones": {
+    "A": "La capacidad e identidad del declarante.",
+    "B": "La capacidad y legitimidad del declarante.",
+    "C": "La legitimidad del declarante.",
+    "D": "La identidad y legitimidad del declarante."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 97,
+   "pregunta": "Según el artículo 60.2 de la Ley 20/2011, de 21 de julio, de Registro Civil, cuando no se presenten escrituras de capitulaciones se inscribirá, como régimen económico matrimonial legal:",
+   "opciones": {
+    "A": "El de gananciales.",
+    "B": "El de separación de bienes.",
+    "C": "El que los cónyuges pacten de común acuerdo, en el plazo que al efecto se les otorgará por el Encargado, que no podrá exceder de dos meses.",
+    "D": "El que fuera supletorio de conformidad con la legislación aplicable."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 98,
+   "pregunta": "De conformidad con el artículo 57.3 de la Ley 20/2011, de 21 de julio, de Registro Civil, el cambio de nombre y apellidos podrá ser solicitado por el propio interesado, siempre que sea:",
+   "opciones": {
+    "A": "Mayor de dieciséis años.",
+    "B": "Mayor de edad.",
+    "C": "Mayor de catorce años.",
+    "D": "Mayor de quince años."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 99,
+   "pregunta": "Según el artículo 86.2 de la Ley 20/2011, de 21 de julio, de Registro Civil, interpuesto recurso contra las decisiones adoptadas por los Encargados de las Oficinas Central, Generales y Consulares del Registro Civil, la Dirección General de Seguridad Jurídica y Fe Pública resolverá en el plazo de:",
+   "opciones": {
+    "A": "Seis meses siguientes a la recepción del escrito de interposición. Transcurrido este plazo sin que la Dirección General de Seguridad Jurídica y Fe Pública haya dictado y notificado resolución expresa, se entenderá desestimada la pretensión, quedando expedita la vía jurisdiccional correspondiente.",
+    "B": "Dos meses siguientes a la recepción del escrito de interposición. Transcurrido este plazo sin que la Dirección General de Seguridad Jurídica y Fe Pública haya dictado y notificado resolución expresa, se entenderá estimada la pretensión.",
+    "C": "Seis meses siguientes a la recepción del escrito de interposición. Transcurrido este plazo sin que la Dirección General de Seguridad Jurídica y Fe Pública haya dictado y notificado resolución expresa, se entenderá estimada la pretensión.",
+    "D": "Dos meses siguientes a la recepción del escrito de interposición. Transcurrido este plazo sin que la Dirección General de Seguridad Jurídica y Fe Pública haya dictado y notificado resolución expresa, se entenderá desestimada la pretensión, quedando expedita la vía jurisdiccional correspondiente."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 100,
+   "pregunta": "La remisión de los documentos que se hallen en un Archivo Judicial de Gestión al correspondiente Archivo Judicial Territorial o al Archivo Judicial Central se formalizará periódicamente, e irá acompañada necesariamente:",
+   "opciones": {
+    "A": "De un índice detallado del número de folios que se remiten, con arreglo a un modelo uniforme y obligatorio aprobado por la Administración pública competente.",
+    "B": "De un índice electrónico de los procedimientos o actuaciones judiciales en los que se integran, con arreglo a un modelo uniforme y obligatorio aprobado por la Administración pública competente.",
+    "C": "De una relación de los procedimientos o actuaciones judiciales en los que se integran, con arreglo a un modelo uniforme y obligatorio aprobado por la Administración pública competente.",
+    "D": "De un índice electrónico del número de causas que se remiten, con arreglo a un modelo uniforme y obligatorio aprobado por la Administración pública competente."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 101,
+   "pregunta": "Según establece el artículo 16 del Real Decreto 937/2003, de 18 de julio, de modernización de los archivos judiciales, quienes pretendan recuperar documentos propios aportados a las actuaciones judiciales u obtener testimonio o certificación de éstas por tener interés legítimo, plantearán su solicitud por escrito, directamente o a través de representantes con poder suficiente, ante el secretario de la Junta de Expurgo, dentro del plazo de:",
+   "opciones": {
+    "A": "Un año.",
+    "B": "Tres meses.",
+    "C": "Seis meses.",
+    "D": "Dos meses."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 102,
+   "pregunta": "Conforme al artículo 431 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, ¿cuál de las siguientes respuestas no son objeto de juicio celebrado en un procedimiento ordinario?:",
+   "opciones": {
+    "A": "El reconocimiento judicial en su caso.",
+    "B": "Las declaraciones de las partes.",
+    "C": "Las conclusiones sobre las pruebas practicadas.",
+    "D": "Fijar los hechos sobre los que exista conformidad y disconformidad de los litigantes."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 103,
+   "pregunta": "El Congreso de los Diputados, llevará a cabo un seguimiento y evaluación permanente del desarrollo y cumplimiento de la Carta de Derechos de los Ciudadanos, a través de:",
+   "opciones": {
+    "A": "La Comisión del Consejo General del Poder Judicial.",
+    "B": "La Comisión de la Secretaría de Estado de Justicia con competencia en la Administración de Justicia.",
+    "C": "La Comisión de Justicia e Interior.",
+    "D": "La Comisión de los Secretarios de Gobierno."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 104,
+   "pregunta": "Lo acordado en la conciliación previa necesaria para la tramitación del proceso ante la jurisdicción social (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "Constituirá título para iniciar acciones ejecutivas previa ratificación ante el juez o tribunal.",
+    "B": "Constituirá título para iniciar acciones ejecutivas sin necesidad de ratificación ante el juez o tribunal.",
+    "C": "Constituirá título para iniciar acciones ejecutivas previa ratificación ante el Letrado/a de la Administración de Justicia.",
+    "D": "No constituye título suficiente para iniciar acciones ejecutivas."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 104,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}

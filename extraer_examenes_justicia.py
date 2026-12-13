@@ -47,6 +47,13 @@ ACUERDOS = {
     ("auxilio", "PJC/1437/2024", "ordinario", "2"): {"A": {131, 139}, "B": {111, 119}},
     ("auxilio", "PJC/1549/2025", "ordinario", "1"): {"A": {69, 64}, "B": {21, 16}},
     ("auxilio", "PJC/1549/2025", "ordinario", "2"): {"A": {111}, "B": {131}},
+    # Tramitación (acuerdos de la plantilla definitiva; el 3.er ejercicio es el test de ofimática)
+    ("tramitacion", "PJC/64/2024", "ordinario", "1"): {"A": {75}, "B": {20}},
+    ("tramitacion", "PJC/64/2024", "ordinario", "2"): {"A": {107}, "B": {105}},
+    ("tramitacion", "PJC/64/2024", "ordinario", "3"): {"A": {139}, "B": {139}},  # reserva repetida con la 131
+    ("tramitacion", "PJC/1437/2024", "ordinario", "3"): {"A": {120, 126}, "B": {131, 117}},  # 126 A/117 B: acuerdo rectificado 11-05-2026
+    ("tramitacion", "PJC/1549/2025", "ordinario", "1"): {"A": {10}, "B": {61}},
+    ("tramitacion", "PJC/1549/2025", "ordinario", "3"): {"A": {117, 129}, "B": {130, 122}},
 }
 
 # Correcciones de plantilla indicadas en el acuerdo (pregunta A / pregunta B).
@@ -69,10 +76,16 @@ _CASO = re.compile(r"^(?:CASO|SUPUESTO)\s+PR[AÁ]CTICO\s*(\d+)?", re.IGNORECASE)
 UMBRAL_ESPACIO_FALSO = 0.26
 
 
+def _proporcion_espacios(texto):
+    letras = sum(1 for c in texto if not c.isspace())
+    return texto.count(" ") / letras if letras else 0.0
+
+
 def texto_pdf(ruta, quitar_espacios_falsos=False):
     with fitz.open(ruta) as doc:
         if not quitar_espacios_falsos:
             return "\n".join(p.get_text() for p in doc)
+        normal = "\n".join(p.get_text() for p in doc)
         lineas = []
         for pagina in doc:
             for bloque in pagina.get_text("rawdict")["blocks"]:
@@ -85,13 +98,25 @@ def texto_pdf(ruta, quitar_espacios_falsos=False):
                                 continue
                             trozo.append(ch["c"])
                     lineas.append("".join(trozo))
-        return "\n".join(lineas)
+        sin_falsos = "\n".join(lineas)
+        # En algunos cuadernillos (Tramitación 2024-2025) TODOS los espacios son de anchura estrecha: quitarlos
+        # dejaría las palabras pegadas. El español normal tiene ~0,16 espacios por letra.
+        if _proporcion_espacios(sin_falsos) < 0.10 <= _proporcion_espacios(normal):
+            return normal
+        return sin_falsos
+
+
+# Pie de página de Tramitación 2024-2025 (letras separadas): «P á g i n a 8 | 14 EJERCICIO 1 TEST A TRAMITACION LIBRE»
+_PIE_PAGINA = re.compile(r"P\s*á\s*g\s*i\s*n\s*a\s*\d+\s*\|\s*\d+\s*EJERCICIO\s*\d[^\n]*?TRAMITACI[OÓ]N\s*LIBRE", re.IGNORECASE)
 
 
 def _limpiar(texto):
+    texto = _PIE_PAGINA.sub(" ", texto)
     texto = unicodedata.normalize("NFC", texto)
     texto = texto.replace(" ", " ").replace("​", "")
     texto = re.sub(r"[ \t]+", " ", texto)
+    texto = re.sub(r"^\s*PREGUNTAS\s+DE\s+RESERVA\s*$", "RESERVA", texto)
+    texto = re.sub(r"\s*PREGUNTAS\s+DE\s*$", "", texto)  # rótulo «PREGUNTAS DE / RESERVA» partido y pegado a la opción D
     return texto.strip()
 
 
@@ -237,6 +262,9 @@ def parsear_cuadernillo(texto):
 
 def _consumir(actual, linea):
     m = _OPCION.match(linea)
+    # «114.- D. Eduardo García…»: la inicial de un nombre propio al principio del enunciado no es una opción.
+    if m and re.match(r"^[A-H]\.\s", linea) and not actual["opciones_partes"] and not actual["enun_partes"]:
+        m = None
     # El cuadernillo oficial tiene erratas de rotulado (a) b) c) a) / e) f) g)
     # h) / a) d) c) d)): las opciones se toman POR POSICIÓN, sea cual sea la
     # letra impresa, mientras no haya cuatro.
@@ -262,7 +290,7 @@ def _siguiente_letra(actual):
     return "abcd"[len(actual["opciones_partes"])] if len(actual["opciones_partes"]) < 4 else "?"
 
 
-_NUM = re.compile(r"^N[ºo°]\s*(\d{1,3})$")
+_NUM = re.compile(r"^N[ºo°]\s*(\d{1,3})$", re.IGNORECASE)
 
 
 def parsear_plantilla(texto):
@@ -349,10 +377,37 @@ def cuerpo_de_fila(fila):
     return "".join(ch for ch in primera if not unicodedata.combining(ch))
 
 
+def unir_plantillas(filas):
+    """Índices de Tramitación: la plantilla va en una fila aparte (ejercicio «T») y cubre los tres ejercicios del
+    modelo (numeración continua 1-104, 105-116, 117-140…). Copia esa plantilla en las filas de cada ejercicio.
+    Si solo existe la provisional (todavía no hay definitiva) se usa y se avisa en `notas`."""
+    plantillas = {}
+    for f in filas:
+        if f["ejercicio"] == "T":
+            ruta = f["plantilla_definitiva"] or f.get("plantilla_provisional", "")
+            if " | " in ruta:
+                ruta = ruta.split(" | ")[-1].strip()  # la «rectificada» es la última y manda
+            if ruta:
+                plantillas[(f["convocatoria"], f["examen"], f["modelo"])] = (ruta, not f["plantilla_definitiva"])
+    nuevas = []
+    for f in filas:
+        if f["ejercicio"] in ("T", "AD"):
+            continue
+        if not f["plantilla_definitiva"] and f["cuadernillo"]:
+            hallada = plantillas.get((f["convocatoria"], f["examen"], f["modelo"]))
+            if hallada:
+                f = dict(f)
+                f["plantilla_definitiva"] = hallada[0]
+                if hallada[1]:
+                    f["notas"] = (f["notas"] + "; " if f["notas"] else "") + "PLANTILLA PROVISIONAL (aún no hay definitiva)"
+        nuevas.append(f)
+    return nuevas
+
+
 def procesar_fila(raiz, fila):
     """Devuelve el dict del examen (modelo A) o None si la fila no es test."""
-    if not fila["plantilla_definitiva"]:
-        return None  # tercer ejercicio (desarrollo) o plantilla aún no publicada
+    if not fila["plantilla_definitiva"] or not fila["cuadernillo"] or " | " in fila["cuadernillo"]:
+        return None  # tercer ejercicio (desarrollo), plantilla aún no publicada o cuadernillo no publicado
     cuaderno = parsear_cuadernillo(texto_pdf(os.path.join(raiz, fila["cuadernillo"]), True))
     texto_plantilla = texto_pdf(os.path.join(raiz, fila["plantilla_definitiva"]))
     resp = parsear_plantilla(texto_plantilla)
@@ -384,7 +439,9 @@ def procesar_fila(raiz, fila):
             "rotulos_raros": p["rotulos_raros"],
             **({"caso": p["caso"]} if p.get("caso") else {}),
         })
-    sobran = sorted(set(resp) - {p["numero"] for p in cuaderno["preguntas"]})
+    nums = {p["numero"] for p in cuaderno["preguntas"]}
+    # la plantilla de Tramitación cubre varios ejercicios: solo se avisa dentro del rango del cuadernillo
+    sobran = sorted(n for n in set(resp) - nums if nums and min(nums) <= n <= max(nums))
     if sobran:
         avisos.append(f"plantilla con números sin pregunta: {sobran}")
 
@@ -403,12 +460,15 @@ def procesar_fila(raiz, fila):
     }
 
 
-def extraer(raiz, salida=None, resumen=True):
+def extraer(raiz, salida=None, resumen=True, solo=None):
     ruta_indice = next(
         os.path.join(raiz, f) for f in sorted(os.listdir(raiz)) if f.startswith("indice") and f.endswith(".csv")
     )
     with open(ruta_indice, encoding="utf-8") as f:
         filas = list(csv.DictReader(f))
+    filas = unir_plantillas(filas)
+    if solo:
+        filas = [f for f in filas if re.search(solo, f["convocatoria"])]
 
     resultados = []
     modelos_b = {}
@@ -458,7 +518,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("raiz")
     ap.add_argument("--salida")
+    ap.add_argument("--solo", help="expresión regular sobre la convocatoria (p. ej. 'PJC')")
     args = ap.parse_args()
     if not os.path.isdir(args.raiz):
         sys.exit(f"No existe {args.raiz}")
-    extraer(args.raiz, args.salida)
+    extraer(args.raiz, args.salida, solo=args.solo)

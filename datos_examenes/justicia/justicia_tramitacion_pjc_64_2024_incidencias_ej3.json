@@ -1,0 +1,348 @@
+{
+ "cuerpo": "Tramitación Procesal y Administrativa (C1)",
+ "convocatoria": "PJC/64/2024",
+ "examen": "incidencias",
+ "ejercicio": "3",
+ "modelo": "",
+ "notas": "ejercicio de ofimática (Windows/Office)",
+ "enunciado_caso": "Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 1 | 5 MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES Convocatoria: Orden PJC/64/2024, de 25 de enero Pruebas Selectivas para ingreso en el Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, Acceso Libre Tercer ejercicio de incidencias (Microsoft Word 2019) 12 de diciembre de 2024 INSTRUCCIONES: 1. Utilice exclusivamente bolígrafo negro o azul. Lea detenidamente antes de comenzar las instrucciones que figuran al dorso de la hoja de respuestas. 2. NO ABRA ESTE CUESTIONARIO HASTA QUE SE LE INDIQUE. 3. Todas las preguntas de este cuestionario tienen el mismo valor y una sola respuesta correcta. 4. Se calificará de 0 a 20 puntos. Sólo se calificarán las respuestas marcadas en la “Hoja de respuestas” y siempre que se tengan en cuenta estas instrucciones y las contenidas en la propia hoja de respuestas. 5. Las preguntas acertadas se valorarán con 1 punto y las preguntas no acertadas y las que contengan respuestas múltiples descontarán 0,25 puntos. Las preguntas no contestadas y aquellas en las que las marcas o correcciones efectuadas ofrezcan la conclusión de que \"no hay opción de respuesta válida\" no serán puntuadas. 6. Compruebe siempre que el número de respuesta que señale en la “Hoja de respuestas” es el que corresponde con el número de pregunta de este cuestionario (de la 117 a la 136). 7. Tenga en cuenta que las preguntas 137, 138, 139, y 140 son de reserva y sólo serán puntuadas en caso de anulaciones y siguiendo el orden que expresamente se indica en el enunciado de cada pregunta. 8. Recuerde que el tiempo de realización de este ejercicio es de 40 minutos. 9. No olvide firmar en la hoja de respuestas en el lugar reservado al efecto. - Este cuestionario es propiedad del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes. No se permite la reproducción total o parcial de este cuestionario incluso citando la procedencia. Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 2 | 5",
+ "preguntas": [
+  {
+   "numero": 117,
+   "pregunta": "En la pestaña “Vista”, en el grupo “Movimiento de página”, para pasar de la vista “En paralelo” a la vista “Miniaturas” y viceversa:",
+   "opciones": {
+    "A": "Mueva la rueda del ratón mientras mantiene pulsada la tecla Esc.",
+    "B": "Mueva la rueda del ratón mientras mantiene pulsada la tecla Alt.",
+    "C": "Simplemente mueva la rueda del ratón.",
+    "D": "Mueva la rueda del ratón mientras mantiene pulsada la tecla Ctrl."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 118,
+   "pregunta": "Para guardar un documento nuevo hay que pulsar:",
+   "opciones": {
+    "A": "Ctrl+V",
+    "B": "Ctrl+G",
+    "C": "Ctrl+Q",
+    "D": "Ctrl+P"
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 119,
+   "pregunta": "Para cerrar un documento:",
+   "opciones": {
+    "A": "Puede utilizar el método abreviado Ctrl+F1",
+    "B": "Puede utilizar el método abreviado Ctrl+F2",
+    "C": "Puede utilizar el método abreviado Ctrl+F3",
+    "D": "Puede utilizar el método abreviado Ctrl+F4"
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 120,
+   "pregunta": "En el procesador de textos Word 2019, para crear un documento basado en una plantilla:",
+   "opciones": {
+    "A": "Únicamente puede utilizarse la plantilla PERSONAL creada por el propio usuario.",
+    "B": "Únicamente puede utilizarse la plantilla DESTACADA eur ofrece Word como predeterminada.",
+    "C": "Puede utilizar la opción PERSONAL Y DESTACADA en cualquier caso, aunque no se hubieran creado plantillas personalizadas.",
+    "D": "Puede utilizar la opción PERSONAL Y DESTACADA solo si se ha creado alguna plantilla personalizada."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 121,
+   "pregunta": "En el procesador de textos Word 2019, para abrir con el método abreviado de teclado uno de los últimos documentos utilizados recientemente:",
+   "opciones": {
+    "A": "Pulse Ctrl+F",
+    "B": "Pulse Ctrl+A",
+    "C": "Pulse Ctrl+Z",
+    "D": "Pulse Ctrl+C"
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 122,
+   "pregunta": "¿Qué pestaña debemos desplegar para utilizar la herramienta de revisión de la ortografía o gramática de un texto?:",
+   "opciones": {
+    "A": "La pestaña “Referencias”.",
+    "B": "La pestaña “Diseño de página”.",
+    "C": "La pestaña “Revisar”.",
+    "D": "La pestaña “Vista”."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 123,
+   "pregunta": "¿Cuál es la combinación de teclas que se utiliza para anular el formato aplicado a los caracteres?:",
+   "opciones": {
+    "A": "Ctrl+Intro",
+    "B": "Ctrl+S",
+    "C": "Ctrl+J",
+    "D": "Ctrl+Espacio Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 3 | 5"
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 124,
+   "pregunta": "La “Modificación de espacios entre párrafos” de un documento Word 2019, ¿en qué consiste? (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "En establecer el espacio en blanco de antes y/o después de un párrafo y así \"airear\" el texto sin insertar párrafos vacíos.",
+    "B": "En establecer el espacio en blanco de antes de un párrafo solamente y así \"airear\" el texto sin insertar párrafos vacíos.",
+    "C": "En establecer el espacio en blanco de después de un párrafo solamente y así \"airear\" el texto sin insertar párrafos vacíos.",
+    "D": "En modificar el tipo de párrafo que se quiera adaptar al texto."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 125,
+   "pregunta": "En la “Aplicación de color de fondo a un párrafo” en un documento Word 2019, para aplicar un color que no aparece en la lista, ¿qué opción se debería pulsar?:",
+   "opciones": {
+    "A": "La opción “Otros colores”.",
+    "B": "La opción “Distintos colores”.",
+    "C": "La opción “Más colores”.",
+    "D": "La opción “Mezcla colores”."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 126,
+   "pregunta": "En un documento Word 2019, ¿cómo podemos quitar una portada? (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "En la pestaña “Diseño”, pulse el botón “Portada” del grupo “Páginas” y haga clic en la opción “Quitar portada actual”.",
+    "B": "En la pestaña “Inicio”, pulse el botón “Portada” del grupo “Páginas” y haga clic en la opción “Quitar portada actual”.",
+    "C": "En la pestaña “Insertar”, pulse el botón “Portada” del grupo “Páginas” y haga clic en la opción “Quitar portada actual”.",
+    "D": "En la pestaña “Vista”, pulse el botón “Portada” del grupo “Páginas” y haga clic en la opción “Quitar portada actual”."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 127,
+   "pregunta": "Para saltar del encabezado al pie de página, pulse el botón “Ir al pie de página” del grupo:",
+   "opciones": {
+    "A": "Insertar.",
+    "B": "Diseño.",
+    "C": "Navegación.",
+    "D": "Posición."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 128,
+   "pregunta": "Para eliminar números de página, en la pestaña “Insertar”, pulse el botón “Número de página” del grupo “Encabezado y pie de página” y a continuación seleccione la opción:",
+   "opciones": {
+    "A": "Eliminar números de página.",
+    "B": "Quitar números de página.",
+    "C": "Modificar números de página.",
+    "D": "Cambiar números de página."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 129,
+   "pregunta": "Un método para ordenar una tabla consiste en seleccionar los elementos que desea ordenar de la tabla. Si debe ordenar toda la tabla, no hace falta seleccionarla, basta con hacer clic en ella. En la pestaña contextual “Presentación”, haga clic en el botón “Ordenar” del grupo:",
+   "opciones": {
+    "A": "Datos.",
+    "B": "Diseño.",
+    "C": "Propiedades.",
+    "D": "Presentación. Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 4 | 5"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 130,
+   "pregunta": "¿En qué pestaña contextual habrá que pulsar para realizar la operación “Combinar celdas” o “Dividir celdas”?:",
+   "opciones": {
+    "A": "Presentación.",
+    "B": "Diseño.",
+    "C": "Insertar.",
+    "D": "Vista."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 131,
+   "pregunta": "Para dar formato de una forma rápida a una tabla activa mediante un estilo, ¿qué pestaña contextual se usará?:",
+   "opciones": {
+    "A": "Disposición.",
+    "B": "Diseño.",
+    "C": "Vista.",
+    "D": "Alineación."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 132,
+   "pregunta": "Si se quiere cambiar el grosor de un borde de una tabla, dentro de la pestaña contextual “Diseño” del grupo “Bordes”, se seleccionará:",
+   "opciones": {
+    "A": "Estilo de pluma.",
+    "B": "Grosor de pluma.",
+    "C": "Color de pluma.",
+    "D": "Variación de pluma."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 133,
+   "pregunta": "Para insertar un Diagrama, ¿qué botón hay que pulsar en la pestaña “Insertar” del grupo “Ilustraciones”?:",
+   "opciones": {
+    "A": "WordArt.",
+    "B": "SmartArt.",
+    "C": "Viñeta.",
+    "D": "Imagen."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 134,
+   "pregunta": "Para sustituir una imagen por otra conservando el formato que se le ha aplicado, ¿qué se debe hacer? (Seleccione la respuesta correcta):",
+   "opciones": {
+    "A": "Seleccionar la imagen y, en la pestaña “Buscar formato”, pulsar el botón “Intercambiar imagen” que se encuentra en el grupo “Definir”.",
+    "B": "Seleccionar la imagen y, en la pestaña “Revisar formato”, pulsar el botón “Intercalar imagen” que se encuentra en el grupo “Ajustar”.",
+    "C": "Seleccionar la imagen y, en la pestaña contextual “Formato”, pulsar el botón “Cambiar imagen” que se encuentra en el grupo “Ajustar”.",
+    "D": "Seleccionar la imagen y, en la pestaña contextual “Diseño”, pulsar el botón “Modificar imagen” que se encuentra en el grupo “Cambiar”."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 135,
+   "pregunta": "¿Cómo proceder para cambiar el tamaño de una imagen insertada?:",
+   "opciones": {
+    "A": "Alrededor de la imagen aparecen controladores de selección (círculos blancos) y la pestaña contextual “Formato” está seleccionada en la cinta de opciones. Para modificar las dimensiones de una imagen arrastre uno de los controladores de ángulo.",
+    "B": "Pinchar la pestaña contextual “Diseño” y “Modificación imagen”.",
+    "C": "Pinchar la pestaña contextual “Insertar” y pinchar “Imágenes”, y después “Modificar tamaño”.",
+    "D": "Pinchar en la pestaña contextual “Insertar”; pinchar “Imágenes” y después “Modificar márgenes”. Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 5 | 5"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 136,
+   "pregunta": "Las guías de alineación permiten, en el momento de desplazar o cambiar las dimensiones de un objeto, facilitar su alineación en relación con los otros objetos, los márgenes o los textos. ¿Como proceder para Activar las guías de alineación?:",
+   "opciones": {
+    "A": "Para activar las guías de alineación, en la pestaña “Diseño”, haga clic en el botón “Alinear”, del grupo “Ajustar” y luego haga clic en la opción “Usar guías de alineación” para activarla.",
+    "B": "Para activar las guías de alineación, en la pestaña “Disposición”, haga clic en el botón “Alinear”, del grupo “Organizar” y luego haga clic en la opción “Usar guías de alineación” para activarla.",
+    "C": "Para activar las guías de alineación, en la pestaña “Modificar”, haga clic en el botón “Ilustración”, del grupo “Organizar” y luego haga clic en la opción “Usar guías de alineación” para activarla.",
+    "D": "Para activar las guías de alineación, en la pestaña “Tabla”, haga clic en el botón “Aplicar”, del grupo “Organizar” y luego haga clic en la opción “Modificar alineación” para activarla."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 137,
+   "pregunta": "¿Cuál es la combinación de teclas que se utiliza para aplicar el formato versalitas a los caracteres?:",
+   "opciones": {
+    "A": "Ctrl+Mayús+L",
+    "B": "Ctrl+Mayús+V",
+    "C": "Ctrl+=",
+    "D": "Ctrl+S"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 138,
+   "pregunta": "En un documento Word, ¿qué pasos se han de dar para “Aplicar un efecto iluminado a los caracteres”? (Señale la respuesta correcta):",
+   "opciones": {
+    "A": "En la pestaña “Diseño”, haga clic en la herramienta “Efectos de frase” y luego haga clic en la opción “Iluminado”.",
+    "B": "En la pestaña “Inicio”, haga clic en la herramienta “Efectos de frase” y luego haga clic en la opción “Iluminado”.",
+    "C": "En la pestaña “Inicio”, haga clic en la herramienta “Efectos de texto y tipografía” y luego haga clic en la opción “Iluminado”.",
+    "D": "En la pestaña “Diseño”, haga clic en la herramienta “Efectos de texto y tipografía” y luego haga clic en la opción “Iluminado”."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 139,
+   "pregunta": "En un documento Word 2019 ¿cómo se puede “Modificar la alineación de los párrafos” hacia la izquierda?:",
+   "opciones": {
+    "A": "Pulsando “Ctrl+Q”.",
+    "B": "Pulsando “Ctrl+T”.",
+    "C": "Pulsando “Ctrl+D”.",
+    "D": "Pulsando “Ctrl+J”."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 140,
+   "pregunta": "El procesador de textos Word 2019 pone a disposición del usuario un cierto número de tablas predefinidas que contienen datos. Para acceder a ellas, dentro de la pestaña “Insertar” se debe hacer clic en el botón “Tabla” y señalar la opción:",
+   "opciones": {
+    "A": "Tablas rápidas.",
+    "B": "Insertar tablas.",
+    "C": "Dibujar tablas.",
+    "D": "Configurar tablas."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": []
+}

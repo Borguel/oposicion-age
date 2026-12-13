@@ -1,0 +1,353 @@
+{
+ "cuerpo": "Tramitación Procesal y Administrativa (C1)",
+ "convocatoria": "PJC/1549/2025",
+ "examen": "ordinario",
+ "ejercicio": "3",
+ "modelo": "A",
+ "notas": "ejercicio de ofimática (Windows/Office)",
+ "enunciado_caso": null,
+ "preguntas": [
+  {
+   "numero": 117,
+   "pregunta": "¿Qué combinación de teclas usaría para aplicar el formato superíndice?:",
+   "opciones": {
+    "A": "Ctrl =",
+    "B": "Ctrl +",
+    "C": "CtrlMayús -",
+    "D": "CtrlMayús *"
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 118,
+   "pregunta": "En Microsoft Word 365 si deseamos modificar el espaciado entre caracteres, y seguimos la ruta, pestaña Inicio, Fuente; hacemos clic en Avanzado, abrimos la lista, espaciado, se nos ofrecen dos opciones: Expandido y Comprimido; la opción Expandido sirve para:",
+   "opciones": {
+    "A": "No se puede modificar el espaciado entre los caracteres.",
+    "B": "Aumentar o Disminuir el espacio entre los caracteres.",
+    "C": "Aumentar el espaciado entre los caracteres.",
+    "D": "Disminuir el espaciado entre los caracteres."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 119,
+   "pregunta": "Si queremos cambiar el tamaño, efecto, color o tipo de fuente, lo haremos desde la pestaña:",
+   "opciones": {
+    "A": "Archivo.",
+    "B": "Inicio.",
+    "C": "Diseño.",
+    "D": "Vista."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 120,
+   "pregunta": "Seleccione el protocolo utilizado para visualizar páginas web, en Windows 10:",
+   "opciones": {
+    "A": "HTTP/HTTPS",
+    "B": "DNS",
+    "C": "DHCP",
+    "D": "DRF"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 121,
+   "pregunta": "¿Cuál de éstas no es una opción con un correo electrónico recibido?:",
+   "opciones": {
+    "A": "Responder al mensaje recibido.",
+    "B": "Reenviar el mensaje recibido.",
+    "C": "Rechazar el mensaje recibido.",
+    "D": "Responder tanto al remitente como a todas las personas que recibieron el mensaje."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 122,
+   "pregunta": "¿Qué tecnología permite conectar objetos cotidianos, como coches o electrodomésticos, a Internet?:",
+   "opciones": {
+    "A": "Firewall.",
+    "B": "Internet de la cosas-loT.",
+    "C": "Big Data.",
+    "D": "Antivirus."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 123,
+   "pregunta": "¿Qué método abreviado permite repetir la última operación realizada en un documento Microsoft Word 365?:",
+   "opciones": {
+    "A": "F1",
+    "B": "F2",
+    "C": "F4",
+    "D": "F8"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 124,
+   "pregunta": "Trabajando sobre un documento Microsoft Word 365, ¿qué opción de la pestaña Ayuda permite hacer una sugerencia o un halago a Microsoft?:",
+   "opciones": {
+    "A": "Comentarios.",
+    "B": "Mostrar aprendizaje.",
+    "C": "Novedades.",
+    "D": "Soporte técnico."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 125,
+   "pregunta": "Para la impresión de un documento Microsoft Word 365, podemos acudir a la pestaña Vista para visualizar toda la página y su disposición incluidos los márgenes del documento, accionando la opción:",
+   "opciones": {
+    "A": "Organizar todo.",
+    "B": "Orientación.",
+    "C": "Zoom.",
+    "D": "Diseño de impresión."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 126,
+   "pregunta": "En Microsoft Word 365, un diagrama ofrece la representación gráfica de información e ideas:",
+   "opciones": {
+    "A": "Y propone varios tipos de diagrama y se encuentran en la pestaña Inicio.",
+    "B": "Y propone varios tipos de diagrama y se encuentran en la pestaña Diseño.",
+    "C": "Y propone varios tipos de diagrama y, para cada uno de ellos, están disponibles varias disposiciones.",
+    "D": "Y propone un solo tipo de diagrama."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 127,
+   "pregunta": "Para seleccionar varios objetos en Microsoft Word 365:",
+   "opciones": {
+    "A": "Mantenga la tecla Insert pulsada mientras hace clic sucesivamente en los objetos que desea seleccionar.",
+    "B": "Mantenga la tecla Alt Gr pulsada mientras hace clic sucesivamente en los objetos que desea seleccionar.",
+    "C": "Mantenga la tecla F2 o F5 pulsada mientras hace clic sucesivamente en los objetos que desea seleccionar.",
+    "D": "Mantenga la tecla Mayús o Ctrl pulsada mientras hace clic sucesivamente en los objetos que desea seleccionar."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 128,
+   "pregunta": "Señale la afirmación incorrecta con relación a las ventanas de Microsoft Windows 10:",
+   "opciones": {
+    "A": "El botón maximizar amplia el tamaño de la ventana a toda el área de trabajo.",
+    "B": "El sistema operativo Windows 10 basa su interfaz en el uso de ventanas.",
+    "C": "Cada aplicación se abre en una ventana y ello permite tener varias aplicaciones funcionando a la vez.",
+    "D": "El botón restaurar convierte la ventana en un botón situado en la barra de tareas, escondiendo la ventana."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 129,
+   "pregunta": "Para mostrar todo el documento (títulos, subtítulos y textos) en Microsoft Windows 10 pulsaremos:",
+   "opciones": {
+    "A": "AltMayús M",
+    "B": "AltMayús P",
+    "C": "AltMayús R",
+    "D": "AltMayús T"
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 130,
+   "pregunta": "Para crear una tabla en un documento en Microsoft Word 365 indique la respuesta correcta:",
+   "opciones": {
+    "A": "En la pestaña Insertar, en el grupo Tablas, pulse la opción Crear tabla.",
+    "B": "En la pestaña Insertar, en el grupo Tablas, pulse la opción Insertar tabla.",
+    "C": "En la pestaña Insertar, en el grupo Ilustraciones, pulse la opción Insertar forma.",
+    "D": "En la pestaña Insertar, en el grupo Ilustraciones, pulse la opción Capturar tabla."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 131,
+   "pregunta": "En una tabla de Microsoft Word 365, en el grupo Combinar, al pulsar la opción Dividir tabla, ¿qué función realiza?:",
+   "opciones": {
+    "A": "Divide la tabla en dos tablas.",
+    "B": "Divide la celda en varias celdas.",
+    "C": "Combina varias celdas en una sola.",
+    "D": "Inserta una fila arriba."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 132,
+   "pregunta": "¿Qué pestaña hay que clicar para abrir la revisión de ortografía y gramática de un documento de Microsoft Word 365?:",
+   "opciones": {
+    "A": "La pestaña Diseño, pulsando posteriormente sobre la opción Ortografía y gramática.",
+    "B": "La pestaña Vista, pulsando posteriormente sobre la opción Ortografía y gramática.",
+    "C": "La pestaña Revisar, pulsando posteriormente sobre la opción Ortografía y gramática.",
+    "D": "La pestaña Correspondencia, pulsando posteriormente sobre la opción Ortografía y gramática."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 133,
+   "pregunta": "Son funciones de la Vista de tareas, ubicada en la barra de tareas de Microsoft Windows 10 (Señale la respuesta incorrecta):",
+   "opciones": {
+    "A": "Administrar varios escritorios.",
+    "B": "Transferir archivos entre equipos conectados a la misma red.",
+    "C": "Crear varios escritorios.",
+    "D": "Administrar las ventanas abiertas."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 134,
+   "pregunta": "En Microsoft Windows 10, en el panel de navegación del explorador de archivos, ¿cómo se llama la sección que hace una colección de las carpetas más visitadas?:",
+   "opciones": {
+    "A": "Acceso inmediato.",
+    "B": "Acceso rápido.",
+    "C": "Acceso Inminente.",
+    "D": "Acceso urgente."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 135,
+   "pregunta": "En Microsoft Word 365, ¿cómo se imprime un documento?:",
+   "opciones": {
+    "A": "Haga clic en la pestaña Archivo y luego en la opción Imprimir o utilice el método abreviado Ctrl L",
+    "B": "Haga clic en la pestaña Archivo y luego en la opción Imprimir o utilice el método abreviado Ctrl P",
+    "C": "Haga clic en la pestaña Archivo y luego en la opción Imprimir o utilice el método abreviado Ctrl M",
+    "D": "Haga clic en la pestaña Archivo y luego en la opción Imprimir o utilice el método abreviado Ctrl J"
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 136,
+   "pregunta": "En Microsoft Word 365, ¿dónde se acude para modificar los márgenes de un documento?:",
+   "opciones": {
+    "A": "Haciendo clic en la pestaña Disposición, pulsando el botón Márgenes del grupo Configurar página.",
+    "B": "Haciendo clic en la pestaña Referencias, pulsando el botón Márgenes del grupo Configurar página.",
+    "C": "Haciendo clic en la pestaña Revisar, pulsando el botón Márgenes del grupo Configurar página.",
+    "D": "Haciendo clic en la pestaña Ayuda, pulsando el botón Márgenes del grupo Configurar página."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 137,
+   "pregunta": "¿Cuál de las siguientes opciones es la primera red social de contactos moderna, que permitía crear perfiles, listas de amigos y visualizar las conexiones entre usuarios?",
+   "opciones": {
+    "A": "MSN Messenger.",
+    "B": "Tuenti.",
+    "C": "SixDegrees.com",
+    "D": "Facebook."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 138,
+   "pregunta": "Qué método abreviado permite que la cinta de opciones se muestre permanentemente en Microsoft Word 365?:",
+   "opciones": {
+    "A": "Control F1",
+    "B": "Control F2",
+    "C": "Control F3",
+    "D": "Control F4"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 139,
+   "pregunta": "Para acceder al icono Wi-Fi, ¿qué pasos hay que seguir en Microsoft Windows 11?:",
+   "opciones": {
+    "A": "Windows/Explorador de archivos/Red e internet/Wi-fi",
+    "B": "Windows/Configuración/Personalización/Wi-fi",
+    "C": "Windows/Configuración/Red e internet/Wi-fi",
+    "D": "Windows/Sistema/Red e internet/Wi-fi"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 140,
+   "pregunta": "¿Cuál es la combinación de teclas que permite seleccionar todo el texto de un documento de Microsoft Word 365?:",
+   "opciones": {
+    "A": "Control + X",
+    "B": "Control + V",
+    "C": "Control + E",
+    "D": "Control + Z"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 24,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}

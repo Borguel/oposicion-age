@@ -9,7 +9,8 @@ Qué se carga
   * Segundo ejercicio (caso práctico): UN doc `tipo: "caso_practico"` por caso,
     con enunciado y sus preguntas; no entra en el Test Oficial porque las
     preguntas dependen del enunciado.
-  * El tercer ejercicio (desarrollo) no es test: no se carga.
+  * Tercer ejercicio: en Tramitación es un test de ofimática (se carga como preguntas); el de Gestión es de
+    desarrollo y no se carga.
 
 Ficheros de apoyo opcionales (misma carpeta):
   * temas_<cuerpo>.json        {clave: {"tema": "bloque_XX-tema_XX", ...}}
@@ -76,6 +77,8 @@ def nombre_examen(ex):
     base = f"{NOMBRE_CUERPO[_cuerpo_de(ex)]} {ex['convocatoria']} · "
     if ex["examen"] == "adicional":
         return base + "prueba adicional"
+    if ex["ejercicio"] == "3":  # Tramitación: test de ofimática (Windows y Microsoft Office)
+        return base + f"3er ejercicio · ofimática ({TIPO_EXAMEN[ex['examen']]})"
     return base + f"1er ejercicio ({TIPO_EXAMEN[ex['examen']]})"
 
 
@@ -151,6 +154,11 @@ def construir_documentos(dir_datos=DIR_DATOS):
                         activa = False
                         doc["estado_revision"] = "pendiente"
                         doc["motivo_revision"] = ((decision or {}).get("nota") or "Vigencia sin revisar (LO 1/2025)")[:300]
+                if activa and "PROVISIONAL" in (ex.get("notas") or "").upper():
+                    # Solo existe la plantilla provisional: las respuestas pueden cambiar al publicarse la definitiva.
+                    activa = False
+                    doc["estado_revision"] = "pendiente"
+                    doc["motivo_revision"] = "Plantilla provisional: el Tribunal aún no ha publicado la definitiva"
                 doc["activa"] = activa
                 docs.append((coleccion, f"{_id_base(ex)}_{p['numero']:03d}", doc))
     return docs
