@@ -1,0 +1,180 @@
+{
+ "cuerpo": "Gestión Procesal y Administrativa (A2)",
+ "convocatoria": "PJC/1437/2024",
+ "examen": "incidencias",
+ "ejercicio": "2",
+ "modelo": "",
+ "notas": "caso práctico",
+ "enunciado_caso": "CASO PRÁCTICO Teresa, una reputada deportista de élite haitiana llegó a España y tras años de residencia en este país, así como tras varios contratos de trabajo, adquiere la nacionalidad española. Con el paso del tiempo, decide invertir en una casa adosada en Toledo, la cual es su vivienda habitual y otra segunda vivienda con terreno de labor en Madrid, para lo que contrata y firma una hipoteca inmobiliaria para la adquisición de los dos bienes, por importe de 800.000 euros. Desgraciadamente, a los dos años de adquirir los bienes, es despedida de su empleo y se rescinden sus contratos de publicidad, dejando de pagar las cuotas de hipoteca y procediendo la entidad bancaria a la ejecución hipotecaria correspondiente, previos los trámites legales oportunos.",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "Qué juzgado sería el competente para conocer del procedimiento de ejecución hipotecaria al amparo del artículo 684 de la LEC:",
+   "opciones": {
+    "A": "El juzgado de primera instancia de Toledo o Madrid, según la cláusula de sumisión expresa o tácita que contemple la escritura.",
+    "B": "El juzgado de primera instancia de Toledo o Madrid, a elección de Teresa, sin que sean aplicables en este caso, las normas de sumisión expresa o tácita.",
+    "C": "El juzgado de primera instancia de Toledo o Madrid, a elección de la entidad bancaria, sin que sean aplicables en este caso, las normas de sumisión expresa o tácita.",
+    "D": "El juzgado de primera instancia de Toledo o Madrid, a elección de la entidad bancaria, siendo aplicables en este caso, las normas de sumisión expresa o tácita."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "Señale por cuál de estas causas materiales, no procesales, no podría Teresa oponerse a la ejecución hipotecaria:",
+   "opciones": {
+    "A": "Extinción de la garantía o de la obligación garantizada.",
+    "B": "Error en la determinación de la cantidad exigible.",
+    "C": "La sujeción de los bienes a otra prenda, hipoteca mobiliaria o inmobiliaria o embargo inscritos con posterioridad al gravamen que motive el procedimiento.",
+    "D": "El carácter abusivo de una cláusula contractual que constituya el fundamento de la ejecución o que hubiese determinado la cantidad exigible."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "Formulada oposición por entender Teresa que existía una cláusula abusiva, el LAJ:",
+   "opciones": {
+    "A": "Suspenderá la ejecución y convocará a las partes a una comparecencia ante el tribunal que hubiera dictado la orden general de ejecución, debiendo mediar quince días desde la citación.",
+    "B": "No suspenderá la ejecución y convocará a las partes a una comparecencia ante el tribunal que hubiera dictado la orden general de ejecución, debiendo mediar quince días desde la citación.",
+    "C": "Suspenderá la ejecución y convocará a las partes a una comparecencia ante el tribunal que hubiera dictado la orden general de ejecución, debiendo mediar diez días desde la citación.",
+    "D": "No suspenderá la ejecución y convocará a las partes a una comparecencia ante el tribunal que hubiera dictado la orden general de ejecución, debiendo mediar diez días desde la citación."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "Tras un arduo proceso de ejecución hipotecaria, se fijó la entrega de la posesión de la vivienda sita en Toledo, para lo cual el LAJ:",
+   "opciones": {
+    "A": "Dará el plazo de un mes para desalojarlo. De existir motivo fundado, podrá prorrogarse dicho plazo un mes más.",
+    "B": "Dará el plazo de quince días para desalojarlo. De existir motivo fundado, podrá prorrogarse dicho plazo por quince días más.",
+    "C": "Procederá al lanzamiento sin más trámite.",
+    "D": "Dará el plazo de una audiencia. De existir motivo fundado, podrá prorrogarse dicho plazo por quince días más."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "El Tribunal que conoce de uno de los pleitos de Teresa se plantea apreciar de oficio la falta de competencia objetiva. A estos efectos, de acuerdo con el art. 48 LEC, el LAJ dará vista a las partes y al Ministerio Fiscal por plazo común de:",
+   "opciones": {
+    "A": "Diez días, resolviendo el Tribunal por medio de auto.",
+    "B": "Cinco días, resolviendo el Tribunal por medio de sentencia.",
+    "C": "Diez días, resolviendo el LAJ por medio de decreto.",
+    "D": "Cinco días, resolviendo el Tribunal por medio de auto."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "Teresa acudió en su día a la LJCA para iniciar un procedimiento abreviado para un tema de su interés. Éste era el procedimiento correcto al tratarse de:",
+   "opciones": {
+    "A": "Cuestiones de personal al servicio de las Administraciones Públicas, salvo que impliquen separación de empleados públicos.",
+    "B": "Asuntos de disciplina deportiva.",
+    "C": "Peticiones de asilo político.",
+    "D": "Inadmisiones de peticiones de asilo político."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "Arancha, la abogada laboralista de Teresa, se plantea recurrir en suplicación una sentencia dictada por un Juzgado de lo Social que es desfavorable para Teresa y comprueba que sólo procederá la suplicación en uno de los siguientes casos:",
+   "opciones": {
+    "A": "En los procesos de impugnación de alta médica cualquiera que sea la cuantía de las prestaciones de incapacidad temporal que viniere percibiendo el trabajador.",
+    "B": "Procesos relativos a la fecha de disfrute de las vacaciones.",
+    "C": "En los procesos que versen sobre reconocimiento o denegación del derecho a obtener prestaciones de Seguridad Social.",
+    "D": "Impugnación de sanción por falta muy grave no confirmada judicialmente"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "La Sala de lo Social estima que concurre una causa de inadmisión del recurso de suplicación planteado por Arancha, por lo que dicta en el plazo de:",
+   "opciones": {
+    "A": "tres días, auto, contra el que no cabrá recurso.",
+    "B": "cinco días, auto, contra el que no cabrá recurso.",
+    "C": "tres días, auto, contra el que cabrá recurso.",
+    "D": "cinco días, auto, contra el que sólo cabrá recurso en los casos tasados por la LJS."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "Teresa, cuya fama como deportista le precedía, tras abandonar su carrera y hacerse eco los medios de comunicación, comienza a recibir por parte de varios ex compañeros deportistas, declaraciones calumniosas, considerando vulneran su honor. Decide interponer una querella, para lo cual el juzgado le notifica el auto instando a que promueva el procedimiento oportuno y entendiendo abandonada la misma cuando Teresa dejare de instar el procedimiento dentro de los:",
+   "opciones": {
+    "A": "Diez días siguientes a la notificación del auto.",
+    "B": "Cinco días siguientes a la notificación del auto.",
+    "C": "Diez días siguientes a la emisión de las declaraciones calumniosas.",
+    "D": "Cinco días siguientes a la recepción o publicación de las declaraciones calumniosas."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "En el supuesto de la incapacitación de Teresa para continuar la acción penal en el caso de la querella, ¿podrían sus representantes legales sostenerla?",
+   "opciones": {
+    "A": "No, sólo podrían sus herederos y si comparecen dentro de los quince días siguientes a la citación realizada a tal efecto, dándoles conocimiento de la misma.",
+    "B": "Sí, si comparecen dentro de los quince días siguientes a la citación realizada a tal efecto, dándoles conocimiento de la misma.",
+    "C": "Sí, si comparecen dentro de los treinta días siguientes a la citación realizada a tal efecto, dándoles conocimiento de la misma.",
+    "D": "No, sólo podrían sus herederos y si comparecen dentro de los treinta días siguientes a la citación realizada a tal efecto, dándoles conocimiento de la misma."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "En el supuesto en que a Teresa se le hubiere denegado la solicitud de nacionalidad española por residencia, hubiera podido interponer:",
+   "opciones": {
+    "A": "Recurso de reposición en los mismos términos y plazos previstos en las normas generales del procedimiento administrativo común.",
+    "B": "Recurso de apelación en los mismos términos y plazos previstos en las normas generales del procedimiento administrativo común.",
+    "C": "Recurso de reposición en los mismos términos y plazos previstos en las normas generales de la LEC.",
+    "D": "Recurso de apelación en los mismos términos y plazos previstos en las normas generales del procedimiento administrativo común."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "Teresa sabe que el procedimiento abreviado en el ámbito contencioso-administrativo se inicia por demanda, junto con la documental a la que se refiere esta norma. Asimismo, conoce que, una vez presentada la demanda, el Secretario Judicial:",
+   "opciones": {
+    "A": "Admitirá la demanda.",
+    "B": "Apreciada la jurisdicción, admitirá o inadmitirá la demanda.",
+    "C": "Apreciada la jurisdicción y la competencia objetiva del Tribunal, admitirá la demanda.",
+    "D": "Examinará si se acompañan los documentos enumerados en la Ley."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": []
+}

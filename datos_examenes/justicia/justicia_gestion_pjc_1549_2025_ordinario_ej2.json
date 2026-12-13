@@ -1,0 +1,185 @@
+{
+ "cuerpo": "Gestión Procesal y Administrativa (A2)",
+ "convocatoria": "PJC/1549/2025",
+ "examen": "ordinario",
+ "ejercicio": "2",
+ "modelo": "A",
+ "notas": "caso práctico",
+ "enunciado_caso": "CASO PRÁCTICO Doña Urraca de Lezón es la única propietaria de una empresa de mosaicos vidriados y cerámica de barro cocido para restauración de casas palaciegas, sita en Zaragoza. Entre sus clientes más preciados se encuentra D. José Luis Rodríguez, vecino de León, casado con Doña María Jesús del Moral, con el que suscribe una letra de cambio en virtud de la que, el Sr. Rodríguez debe pagar, a su vencimiento, la cantidad de 205.000 euros por el suministro e instalación del mosaico en la fachada de una casa colgada adquirida por herencia, sita en la localidad de Cuenca. La letra figura inscrita en Cuenca y pagadera en la entidad bancaria de BBVA donde posee cuenta abierta el Sr. Rodríguez. Vencida la misma y resultando impagada, la Sra. Lezón tras varios requerimientos extrajudiciales, recurre a un prestigioso bufete de abogados para iniciar el procedimiento cambiario y así poder cobrar los 205.000 euros de principal, más los 43.000 presupuestados para intereses y costas, decidiendo demandar al Sr. Rodríguez.",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "Examinada la letra de cambio aportada con la demanda, el tribunal aprecia defectos formales que impiden considerarla título cambiario válido. En tal caso:",
+   "opciones": {
+    "A": "Requerirá al actor para subsanar el defecto en el plazo de diez días.",
+    "B": "Dictará auto denegando la adopción de las medidas previstas para el juicio cambiario.",
+    "C": "Inadmitirá la demanda mediante decreto.",
+    "D": "Convocará a las partes a una comparecencia previa."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "Qué plazo tendría el Sr. José Luis Rodríguez para proceder al pago, tras ser requerido?",
+   "opciones": {
+    "A": "Cinco días.",
+    "B": "Tres días.",
+    "C": "Diez días.",
+    "D": "Veinte días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "¿Qué medida adoptará el tribunal junto con el requerimiento de pago si aprecia la corrección formal del título cambiario?",
+   "opciones": {
+    "A": "Despachar ejecución por la cantidad reclamada.",
+    "B": "Acordar el embargo preventivo de bienes del deudor por la cantidad que figure en el título, más otra para intereses de demora, gastos y costas.",
+    "C": "Señalar vista para la comparecencia de las partes.",
+    "D": "Citar al demandado para contestar a la demanda."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "Si el Sr. José Luis Rodríguez atiende el requerimiento y paga la cantidad reclamada, ¿qué resolución pondrá fin al procedimiento?",
+   "opciones": {
+    "A": "Sentencia.",
+    "B": "Auto.",
+    "C": "Decreto.",
+    "D": "Providencia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "¿Qué plazo tiene el Sr. José Luis Rodríguez para formular oposición en el juicio cambiario?",
+   "opciones": {
+    "A": "Cinco días.",
+    "B": "Diez días.",
+    "C": "Veinte días.",
+    "D": "Un mes."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "La oposición del Sr. José Luis Rodríguez en el juicio cambiario deberá formularse mediante:",
+   "opciones": {
+    "A": "Escrito sucinto.",
+    "B": "Comparecencia ante el tribunal.",
+    "C": "Demanda.",
+    "D": "Recurso de reposición."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "El embargo acordado al admitir la demanda cambiaria tiene carácter:",
+   "opciones": {
+    "A": "Ejecutivo.",
+    "B": "Preventivo.",
+    "C": "Definitivo.",
+    "D": "Ordinario."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "Presentada la oposición, el Letrado de la Administración de Justicia dará traslado de la misma al acreedor para que la impugne por escrito en el plazo de:",
+   "opciones": {
+    "A": "Diez días.",
+    "B": "Veinte días.",
+    "C": "Cinco días.",
+    "D": "Tres días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "El Juzgado dictará la sentencia resolviendo sobre la oposición en el plazo de:",
+   "opciones": {
+    "A": "Diez días.",
+    "B": "Veinte días.",
+    "C": "Cinco días.",
+    "D": "Diez o veinte días, según los casos."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "¿Qué juzgado sería competente para conocer de la demanda?",
+   "opciones": {
+    "A": "El juzgado que por turno corresponda del partido judicial de Cuenca.",
+    "B": "El juzgado que por turno corresponda del partido judicial de León.",
+    "C": "El juzgado que por turno corresponda del partido judicial de Zaragoza.",
+    "D": "El juzgado que conste en la cláusula de sumisión expresa."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "¿Cómo se iniciaría el juicio cambiario a tenor de la LEC?",
+   "opciones": {
+    "A": "Por papeleta de demanda, a la que se acompañará el título cambiario.",
+    "B": "Por demanda extensa, a la que se acompañará el título cambiario.",
+    "C": "Por escrito de interposición, bastando acompañar el requerimiento y el título cambiario.",
+    "D": "Por demanda sucinta, a la que se acompañará el título cambiario."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "El Tribunal no levantará el embargo cuando, señale la incorrecta:",
+   "opciones": {
+    "A": "Cuando el obligado cambiario hubiera reconocido su firma en documento público.",
+    "B": "Cuando el obligado cambiario hubiera reconocido su firma judicialmente.",
+    "C": "Cuando el deudor cambiario en el protesto o en el requerimiento notarial de pago no hubiere negado la legitimidad de su firma en el título.",
+    "D": "Cuando el deudor cambiario en el protesto o en el requerimiento notarial de pago no hubiere alegado falta absoluta de representación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 12,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}

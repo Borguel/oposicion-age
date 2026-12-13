@@ -1,0 +1,55 @@
+name: Cargar exámenes oficiales de Justicia a Firestore
+
+# Exámenes oficiales de los Cuerpos Generales de Justicia (Ministerio de
+# Justicia) ya extraídos a datos_examenes/justicia/*.json por
+# extraer_examenes_justicia.py. Las oposiciones de Justicia están OCULTAS: lo
+# que se carga aquí solo lo ve quien tenga el plan concedido desde el admin.
+#
+#   etiquetar -> (sin tocar Firestore) asigna tema a cada pregunta: por la
+#                norma+artículo que cita y, si no cita, con IA; imprime la tabla
+#                para revisarla a mano antes de guardarla en temas_<cuerpo>.json.
+#   preview   -> recuentos de lo que se escribiría (sin escribir).
+#   subir     -> escribe (merge, idempotente) en examenes_oficiales_<OPOSICION>.
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "Qué hacer"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - subir
+          - etiquetar
+
+jobs:
+  cargar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Etiquetar temas (solo lectura)
+        if: ${{ github.event.inputs.accion == 'etiquetar' }}
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python etiquetar_examenes_justicia.py --ia --tabla
+
+      - name: Vista previa
+        if: ${{ github.event.inputs.accion == 'preview' }}
+        run: python cargar_examen_oficial_justicia.py
+
+      - name: Subir a Firestore
+        if: ${{ github.event.inputs.accion == 'subir' }}
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+        run: python cargar_examen_oficial_justicia.py --subir

@@ -1,0 +1,180 @@
+{
+ "cuerpo": "Gestión Procesal y Administrativa (A2)",
+ "convocatoria": "PJC/1549/2025",
+ "examen": "incidencias",
+ "ejercicio": "2",
+ "modelo": "",
+ "notas": "caso práctico",
+ "enunciado_caso": "CASO PRÁCTICO Don Álvaro Martín Serrano es acusado de haber causado intencionadamente la muerte de uno de sus socios, Don Ricardo Vega Lozano, en una nave industrial propiedad de la empresa COLECSA S.A, situada en Alcalá de Henares. Concluida la fase de investigación, el Ministerio Fiscal y la acusación particular solicitan la apertura del juicio oral por un delito cuyo conocimiento corresponde al Tribunal del Jurado, mientras que la defensa interesa el sobreseimiento de la causa por considerar insuficientes los indicios existentes. Acordada la apertura del juicio oral, se celebra la audiencia preliminar prevista legalmente y posteriormente se dicta auto precisando los hechos justiciables. Durante la selección de los candidatos a jurado, varias partes formulan recusaciones y algunos candidatos alegan distintas circunstancias personales para excusarse del desempeño del cargo. Constituida finalmente la institución del jurado y comenzado el juicio, se plantean diversas incidencias relativas a la práctica de la prueba, la posible conformidad del acusado, la eventual disolución del jurado y la elaboración del objeto del veredicto. Con base exclusivamente en la Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado, responda a las siguientes preguntas.",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "Dos candidatos a jurados se excusan para actuar como jurado alegando una de las causas enunciadas en el art. 12 de la Ley Orgánica del Tribunal del Jurado, en concreto:",
+   "opciones": {
+    "A": "Ser personas con discapacidad.",
+    "B": "Haber desempeñado efectivamente funciones de jurado dentro de los cinco años precedentes al día de la nueva designación.",
+    "C": "Desempeñar trabajo de relevante interés público, cuya sustitución originaría graves perjuicios al mismo.",
+    "D": "Ser militares profesionales en activo cuando estén en una misión internacional."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "El Magistrado-Presidente, tras señalar día para la vista de la excusa, citando a las partes y a quienes hayan expresado la misma, una vez practicadas las diligencias propuestas, resolverá dentro de:",
+   "opciones": {
+    "A": "Los dos días siguientes.",
+    "B": "Los tres días siguientes.",
+    "C": "Los cinco días siguientes.",
+    "D": "Los diez días siguientes."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "El Ministerio Fiscal, a quien se le ha entregado previamente el cuestionario cumplimentado por los candidatos a jurados:",
+   "opciones": {
+    "A": "Deberá formular recusación, dentro de los cinco días siguientes al de dicha entrega, por concurrir una de las causas de incompatibilidad previstas en la Ley.",
+    "B": "Podrá formular recusación, dentro de los cinco días siguientes al de dicha entrega, por concurrir cualquiera de las causas de incapacidad previstas en la Ley.",
+    "C": "Podrá formular la abstención, dentro de los tres días siguientes al de dicha entrega, por concurrir una de las causas de prohibición previstas en la Ley.",
+    "D": "Podrá promover la recusación, dentro de los diez días siguientes al de dicha entrega, por concurrir alguna de las causas de incapacidad previstas en la Ley."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "El Magistrado-Presidente acuerda erróneamente la devolución del acta al Jurado al apreciar una de las siguientes circunstancias:",
+   "opciones": {
+    "A": "Que no se ha pronunciado sobre la totalidad de los hechos.",
+    "B": "Que no se ha pronunciado sobre la culpabilidad o inculpabilidad de todos los acusados y respecto de la totalidad de los hechos delictivos imputados.",
+    "C": "Que se ha incurrido en algún defecto relevante en el procedimiento de deliberación y votación.",
+    "D": "Que se ha incurrido en algún error grave en la redacción del acta."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "Emitido el veredicto por el Jurado, el Magistrado-Presidente aprecia que respecto de uno de los hechos objeto del objeto del veredicto no se ha alcanzado la mayoría legalmente exigida. Procederá:",
+   "opciones": {
+    "A": "A dictar sentencia absolutoria.",
+    "B": "A completar personalmente el acta.",
+    "C": "A devolver el acta al Jurado.",
+    "D": "A declarar nulo el juicio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "En el procedimiento ante el Tribunal del Jurado, una vez formulados los escritos de calificación provisional, el Magistrado- Presidente convocará a las partes a:",
+   "opciones": {
+    "A": "La comparecencia de conformidad.",
+    "B": "La audiencia preliminar.",
+    "C": "Juicio oral.",
+    "D": "La comparecencia del artículo 785 LECrim."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "Durante la audiencia preliminar, las partes solicitan nuevas diligencias complementarias de investigación. En ese caso:",
+   "opciones": {
+    "A": "Podrán proponerse sin limitación alguna.",
+    "B": "Sólo podrán proponerse diligencias de investigación complementarias para corregir defectos o completar la investigación practicada.",
+    "C": "Únicamente podrán proponerse por el Ministerio Fiscal.",
+    "D": "No cabe solicitar diligencia alguna en dicho trámite."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "El Magistrado-Presidente considera que de las actuaciones no resulta indicio racional de criminalidad contra el acusado. En tal caso:",
+   "opciones": {
+    "A": "Acordará el sobreseimiento.",
+    "B": "Dictará sentencia absolutoria.",
+    "C": "Devolverá las actuaciones al Ministerio Fiscal.",
+    "D": "Convocará nuevamente audiencia preliminar."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "Una vez abierto el juicio oral en el procedimiento ante el Tribunal del Jurado, corresponde al Magistrado-Presidente determinar mediante auto:",
+   "opciones": {
+    "A": "El objeto del veredicto.",
+    "B": "La culpabilidad del acusado.",
+    "C": "Los hechos justiciables.",
+    "D": "El quantum indemnizatorio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "Tras citar en debida forma a COLECSA S.A. como tercero responsable civil, la misma no comparece al juicio oral ni justifica la ausencia. En este caso y según el artículo 44 de la Ley del Jurado:",
+   "opciones": {
+    "A": "Se suspenderá el juicio, pero no su enjuiciamiento.",
+    "B": "No se suspenderá el juicio ni su enjuiciamiento.",
+    "C": "Se suspenderá tanto el juicio como su enjuiciamiento.",
+    "D": "No suspenderá el juicio pero sí su enjuiciamiento."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "Iniciado el juicio oral ante el Tribunal del Jurado, las partes alcanzan una conformidad sobre una pena que no excede de seis años de privación de libertad y concurren los restantes requisitos legales. El Magistrado-Presidente:",
+   "opciones": {
+    "A": "Deberá continuar necesariamente el juicio con intervención del jurado.",
+    "B": "Podrá dictar sentencia de conformidad.",
+    "C": "Deberá remitir la causa a un Juzgado de lo Penal.",
+    "D": "Deberá someter la conformidad a votación del jurado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "En el caso de que se hubiera disuelto el Jurado después de una tercera devolución y se convocara juicio oral con un nuevo Jurado y aun así, celebrado nuevo juicio, no se obtuviere veredicto, el Magistrado –Presidente:",
+   "opciones": {
+    "A": "Procederá a disolver el Jurado y dictará sentencia absolutoria.",
+    "B": "No podrá volver a disolver el Jurado y dictará sentencia absolutoria.",
+    "C": "Procederá a una nueva votación y dictará sentencia condenatoria si se alcanzaran siete votos.",
+    "D": "Procederá a sobreseer la causa."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": []
+}

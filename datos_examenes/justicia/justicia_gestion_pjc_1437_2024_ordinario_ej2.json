@@ -1,0 +1,185 @@
+{
+ "cuerpo": "Gestión Procesal y Administrativa (A2)",
+ "convocatoria": "PJC/1437/2024",
+ "examen": "ordinario",
+ "ejercicio": "2",
+ "modelo": "A",
+ "notas": "caso práctico",
+ "enunciado_caso": "CASO PRÁCTICO: Marta G.S y Luis N.T se encuentran casados en régimen de gananciales, son padres de tres hijos menores de edad. Actualmente por desavenencias en el matrimonio, y tras los múltiples problemas judiciales de Abel, el menor de sus hijos, han decidido divorciarse. Para ello y después de varios intentos de acuerdo, Luis decide interponer una demanda de divorcio contencioso. Los cónyuges llevan un año residiendo en distintas localidades; Marta permaneció con los niños en el domicilio que había tenido la pareja en Majadahonda (Madrid) mientras Luis regresó a Jerez de la Frontera (Cádiz).",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "Según el artículo 769 de la LEC, ¿qué tribunal sería competente para conocer del divorcio contencioso?:",
+   "opciones": {
+    "A": "El Juzgado de Primera Instancia del domicilio del demandante.",
+    "B": "El Juzgado de Primera Instancia del primer domicilio del matrimonio o de residencia del demandante, a elección del demandante.",
+    "C": "El Juzgado de Primera Instancia del último domicilio del matrimonio o el de residencia del demandado, a elección del demandante.",
+    "D": "El Juzgado de Primera Instancia del lugar en que se hallen, a criterio del tribunal, previa audiencia del Ministerio Fiscal."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "En el supuesto en que se hubiere interpuesto demanda de divorcio de mutuo acuerdo del artículo 777 de la LEC. ¿Cuál sería el tribunal competente?",
+   "opciones": {
+    "A": "El Juzgado de Primera Instancia del primer domicilio conyugal.",
+    "B": "El Juzgado de Primera Instancia del lugar en que se hallen, a criterio del tribunal, previa audiencia del Ministerio Fiscal.",
+    "C": "El Juzgado del último domicilio común o el del domicilio de cualquiera de los solicitantes.",
+    "D": "El Juzgado del domicilio del demandado, en defecto del juzgado del último domicilio conyugal, a elección del demandante."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "Frente a esta demanda contenciosa, Marta quiere reconvenir y solicitar sus propias medidas. Para ello, la reconvención, al amparo del artículo 770 de la LEC:",
+   "opciones": {
+    "A": "Queda excluida de los procedimientos matrimoniales.",
+    "B": "Se propondrá separadamente tras contestar a la demanda en el plazo de 5 días.",
+    "C": "Se propondrá con la contestación a la demanda y el actor dispondrá de 5 días para contestarla.",
+    "D": "Se propondrá con la contestación a la demanda y el actor dispondrá de 10 días para contestarla."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "Marta había solicitado asistencia jurídica gratuita para este procedimiento, solicitud que es denegada. Marta impugna la resolución denegatoria, en base al artículo 20 de la Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita. El órgano judicial que conoce de la impugnación mantiene la resolución impugnada e impone a Marta, como parte impugnante una sanción pecuniaria de:",
+   "opciones": {
+    "A": "200 euros al haberse promovido la impugnación con mala fe.",
+    "B": "150 euros al haberse promovido la impugnación en fraude de ley.",
+    "C": "100 euros al haberse promovido la impugnación con mala fe.",
+    "D": "50 euros al haberse promovido la impugnación con abuso de derecho."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "En el supuesto en que se hubiere concedido el beneficio de la asistencia jurídica gratuita y el órgano judicial que conoce de la pretensión ejercitada por Marta, acuerde revocar el derecho, en base al artículo 19 de la Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita, sería por:",
+   "opciones": {
+    "A": "Haber venido el beneficiario a mejor fortuna.",
+    "B": "Existir un falseamiento u ocultación de datos por parte del beneficiario.",
+    "C": "Existir una actuación dolosa por parte del beneficiario.",
+    "D": "Apreciar abuso de derecho por parte del beneficiario."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "Tras la interposición de la demanda, su admisión por el juzgado y traslado para contestar la misma, Luis se replantea su divorcio considerando que quizás se ha precipitado. A tenor del artículo 751 de la LEC, podría:",
+   "opciones": {
+    "A": "Renunciar.",
+    "B": "Allanarse.",
+    "C": "Desistir.",
+    "D": "En este tipo de procesos no surtirá efecto la renuncia, el allanamiento, la transacción ni el desistimiento."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "Abel, de 15 años, que había cometido varios delitos de robo, había sufrido bulling en el instituto donde unos compañeros a través de IA habían subido a redes unos vídeos ofensivos. La Administración educativa tramita el oportuno expediente administrativo que termina con una resolución. Luis encarga a un abogado que inicie un procedimiento para la protección de los derechos fundamentales de la persona, al entender que la referida resolución incurre en varias infracciones del ordenamiento jurídico y como consecuencia de las mismas se ha producido una vulneración del derecho al honor de Abel. Se inicia el procedimiento de protección de los derechos fundamentales y, previos los trámites previstos en la LJCA, el LAJ entrega el expediente administrativo a las partes por plazo de:",
+   "opciones": {
+    "A": "Cuarenta y ocho horas, en el que deberán hacer alegaciones.",
+    "B": "Cuarenta y ocho horas, en el que podrán hacer alegaciones.",
+    "C": "Dos días, en el que deberán hacer alegaciones.",
+    "D": "Uno a tres días, según las circunstancias, en el que podrán hacer alegaciones."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "La LJCA regula que, una vez evacuado el trámite de alegaciones en el procedimiento para la protección de los derechos fundamentales de la persona (o transcurrido el plazo para efectuarlas), el órgano jurisdiccional decidirá sobre el recibimiento a prueba; periodo probatorio que no será en ningún caso superior a:",
+   "opciones": {
+    "A": "Veinte días comunes para su proposición y práctica.",
+    "B": "Un mes común para su proposición y práctica.",
+    "C": "Treinta días comunes para su proposición y práctica.",
+    "D": "Diez días comunes para su proposición y práctica."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "Contra la sentencia que resuelve este procedimiento para la protección de los derechos fundamentales de la persona, de acuerdo con la LJCA,:",
+   "opciones": {
+    "A": "No procederá recurso alguno.",
+    "B": "Procederá siempre la apelación en ambos efectos.",
+    "C": "Procederá siempre la apelación en un sólo efecto.",
+    "D": "Procederá únicamente la casación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "Tras el proceso contencioso de divorcio, se dicta sentencia. Luis decide recurrir en apelación en tiempo y forma. Previo a la admisión del mismo, recibido el requerimiento al órgano que hubiera dictado la resolución objeto de recurso, el LAJ acuerda la remisión de los autos, emplazando a Marta para que comparezca ante el órgano que deba conocer del recurso en plazo de:",
+   "opciones": {
+    "A": "Cinco días.",
+    "B": "Diez días.",
+    "C": "Tres días.",
+    "D": "Veinte días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "Marta tiene conocimiento de una determinada circunstancia que le traslada su abogado para que recuse al Juez que está conociendo del proceso. Tras los trámites procesales oportunos, se desestima la recusación mediante auto, declarándose expresamente la existencia de mala fe en la recusación y se impone, en base al artículo 112 de la LEC, una multa de:",
+   "opciones": {
+    "A": "30 euros.",
+    "B": "60 euros.",
+    "C": "120 euros.",
+    "D": "3.000 euros."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "La sentencia con la que se concluye el proceso, condena en costas a Luis. Una vez es firme la sentencia, el abogado de Marta presenta su minuta y la del procurador y se solicita práctica de la tasación de costas por el LAJ, dándose traslado de la misma a:",
+   "opciones": {
+    "A": "La parte favorecida por la sentencia por un plazo de cinco días.",
+    "B": "Las partes por un plazo de común de diez días.",
+    "C": "Las partes por un plazo de común de cinco días.",
+    "D": "La parte condenada al abono de las costas por un plazo de cinco días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 12,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}

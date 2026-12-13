@@ -1,0 +1,185 @@
+{
+ "cuerpo": "Gestión Procesal y Administrativa (A2)",
+ "convocatoria": "PJC/64/2024",
+ "examen": "ordinario",
+ "ejercicio": "2",
+ "modelo": "A",
+ "notas": "caso práctico",
+ "enunciado_caso": "CASO PRÁCTICO: ANGUSTIAS Y MILAGROS G.P, flamantes gestoras procesales, han decidido celebrar la adjudicación de destinos en el apartamento de Benidorm heredado de sus padres, fallecidos hace un mes. Sus hermanos, ÁNGEL Y RAFAEL las esperan allí, siendo desde siempre ellos los encargados de gestionar el arrendamiento del apartamento y actualmente son los dos socios únicos de TOMAYSOLL. S.L, entidad con domicilio social en Madrid, Ctra. M-30 km23, si bien, con establecimientos abiertos al público en Gandía, Tarifa y Benidorm. Al llegar al apartamento y abrir el buzón, aparecen varios avisos del Servicio Común de Notificaciones y Embargos de Benidorm, por lo que se desplazan al órgano judicial donde se les informa que pende un juicio verbal por impago de rentas derivadas de un contrato de arrendamiento del apartamento, donde sus padres eran los demandantes, reclamando rentas por importe de 2500 euros; y un requerimiento de pago de otra ejecución, esta vez de título no judicial procedente del impago de un préstamo, frente a TOMAYSOLL. S.L, como único ejecutado, por importe de 55.000 euros.",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "Angustias y Milagros saben que, en estos casos de sucesión procesal, según el artículo 16.2 de la LEC, cuando conste al tribunal la defunción de un litigante y el sucesor no se personare en plazo de los cinco días siguientes:",
+   "opciones": {
+    "A": "El tribunal mediante providencia, permitirá a las demás partes pedir, con identificación de los sucesores y su domicilio o residencia, que se les notifique la existencia del proceso, emplazándoles para comparecer en diez días.",
+    "B": "El tribunal mediante auto permitirá a las demás partes pedir, con identificación de los sucesores y su domicilio o residencia, que se les notifique la existencia del proceso, emplazándoles para comparecer en diez días.",
+    "C": "El LAJ mediante diligencia de ordenación permitirá a las demás partes pedir, con identificación de los sucesores y su domicilio o residencia, que se les notifique la existencia del mismo, emplazándoles para comparecer en diez días.",
+    "D": "El LAJ mediante decreto permitirá a las demás partes pedir, con identificación de los sucesores y su domicilio o residencia, que se les notifique la existencia del mismo, emplazándoles para comparecer en cinco días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "Los cuatro hermanos, sucesores de los causantes, deciden no continuar con el procedimiento judicial en reclamación de rentas debidas, pues los arrendatarios ya han abandonado la vivienda y dada la escasa cuantía de lo reclamado. Por ello, deciden no personarse ya que no quieren comparecer. Ello supondrá que:",
+   "opciones": {
+    "A": "Se dictará por el LAJ decreto en el que, teniendo por desistido al demandante, se ordene el archivo de las actuaciones.",
+    "B": "Se dictará por el LAJ decreto teniendo por desistido al demandante, salvo que el demandado se oponga, caso en que el Juez resolverá lo que estime oportuno.",
+    "C": "Podrán promover nuevo juicio sobre el mismo objeto.",
+    "D": "Se entenderá que la parte demandante renuncia a la acción ejercitada."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "En lo que respecta a la ejecución de título no judicial y concretamente al requerimiento de pago efectuado en el apartamento de Benidorm:",
+   "opciones": {
+    "A": "No está correctamente practicado en ese domicilio, dado que, en el contrato de préstamo, que es el título ejecutivo, figura como domicilio el domicilio social de la empresa TOMAYSOLL. S.L, en Madrid.",
+    "B": "No pudo hacerse a través de la sede judicial electrónica por tratarse de un acto de requerimiento, pese a estar obligada la empresa TOMAYSOLL. S.L a intervenir con la Administración de Justicia a través de medios electrónicos.",
+    "C": "Está correctamente practicado porque a petición del ejecutante puede hacerse incluso donde el ejecutado puede ser hallado aun de forma accidental.",
+    "D": "No está correctamente practicado dado que, de no optarse por el domicilio social, debió hacerse en el lugar del establecimiento que la empresa TOMAYSOLL. S.L tiene abierto en Benidorm."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "Practicado el requerimiento de pago en legal forma, se procede al embargo de bienes del ejecutado en la medida suficiente para responder de la cantidad por la que se haya despachado ejecución y las costas de ésta. De entre los bienes embargados se encuentra el apartamento de Benidorm. No estando conforme con dicho embargo TOMAYSOLL S.L. podrá:",
+   "opciones": {
+    "A": "Oponerse al despacho de la ejecución en el plazo de veinte días desde la notificación de la resolución.",
+    "B": "Recurrir el auto en reposición ante el tribunal que hubiere dictado la orden general de ejecución.",
+    "C": "Recurrir el decreto mediante la interposición de recurso directo de revisión.",
+    "D": "Interponer una tercería de dominio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "Milagros está divorciada desde hace dos años de su exmarido Carlos y se encuentra actualmente inmersa en un proceso judicial para la formación de inventario de bienes de la sociedad de gananciales instado por ella. Una vez citados ambos a tal efecto, Carlos se opone a la propuesta de activo y pasivo de la sociedad de gananciales presentada por Milagros, dado que considera que el apartamento de Benidorm debe ser incluido como activo de la sociedad. En este caso:",
+   "opciones": {
+    "A": "El LAJ ante quien se está celebrando la comparecencia resolverá mediante decreto lo que estime oportuno, y éste será recurrible en revisión ante el juez.",
+    "B": "El juez ante quien se está celebrando la comparecencia resolverá en el mismo día o en el siguiente lo que proceda sobre la administración y disposición de los bienes incluidos en el inventario.",
+    "C": "El LAJ ante quien se está celebrando la comparecencia citará a los interesados a una vista.",
+    "D": "El juez ante quien se está celebrando la comparecencia resolverá en el mismo día o en el siguiente lo que proceda mediante auto sin que quepa ulterior recurso."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "Concluido el inventario y siendo firme la resolución que declaró disuelto el régimen económico matrimonial, Carlos fallece, contando la pareja con tres hijos en común mayores de edad, que resultan herederos. En tal caso:",
+   "opciones": {
+    "A": "Cualquiera de los hijos puede solicitar la liquidación del régimen económico matrimonial, pese a la oposición de Milagros.",
+    "B": "La solicitud de liquidación de régimen económico matrimonial podrá acumularse a la acción para la división de la herencia.",
+    "C": "No será pertinente la liquidación del régimen económico matrimonial, dilucidándose el asunto en el proceso de división de la herencia.",
+    "D": "En el proceso de liquidación del régimen económico matrimonial pasará a ser parte el Ministerio Fiscal una vez conste al tribunal el fallecimiento."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "Milagros, recibe la llamada desesperada de su íntima amiga Bárbara, y sabiendo que Milagros conoce bastante el tema penal, le comunica que le han notificado un auto de apertura de juicio oral, derivado de un procedimiento sobre un delito de falsedad documental frente a ella y su marido. Bárbara no está conforme y Milagros se plantea varias opciones. ¿Cuál sería la correcta?:",
+   "opciones": {
+    "A": "Contra este auto podrá ejercitarse recurso de reforma y apelación, que no suspenderán el curso del procedimiento.",
+    "B": "Contra este auto sólo podrá plantearse apelación de manera subsidiaria al de reforma, o bien por separado, suspendiendo el curso del procedimiento.",
+    "C": "Contra este auto sólo podrá plantearse reforma, que no suspenderá el curso del procedimiento.",
+    "D": "Contra este auto no cabe recurso, excepto en lo relativo a la situación personal."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "Bárbara, no satisfecha con la recomendación de Milagros, solicita asistencia jurídica gratuita y se le notifica denegación del derecho solicitado para poder interponer su recurso. Totalmente indignada de nuevo, decide impugnar la resolución definitiva de denegación. Para ello:",
+   "opciones": {
+    "A": "Será preceptiva la intervención de abogado y habrá de realizarse en plazo de diez días desde la notificación de la resolución, ante el juzgado competente para resolver.",
+    "B": "No será preceptiva la intervención de abogado y habrá de realizarse en plazo de cinco días desde la notificación de la resolución, ante el secretario de la Comisión de Asistencia Jurídica Gratuita.",
+    "C": "Será preceptiva la intervención de abogado y habrá de realizarse en plazo de diez días desde la notificación de la resolución, ante el secretario de la Comisión de Asistencia Jurídica Gratuita.",
+    "D": "No será preceptiva la intervención de abogado y habrá de realizarse en plazo de diez días desde la notificación de la resolución, ante el secretario de la Comisión de Asistencia Jurídica Gratuita."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "Los problemas de Bárbara crecen al conocer que a su gran amigo Sawar H. le han notificado una resolución que acuerda la inadmisión de la petición de asilo político que había realizado. Enfurecida habla con su amigo Andrés, que es un reconocido administrativista, para que le aconseje cómo debe actuar su amigo. Andrés le dice que conocerán, en primera instancia, de los recursos que se deduzcan frente a este tipo de resoluciones:",
+   "opciones": {
+    "A": "Los Juzgados de lo Contencioso-administrativo.",
+    "B": "Las Salas de lo Contencioso-administrativo de los Tribunales Superiores de Justicia.",
+    "C": "Los Juzgados Centrales de lo Contencioso-administrativo.",
+    "D": "La Sala de lo Contencioso-administrativo de la Audiencia Nacional."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "Andrés no llevaba un buen día. Acababa de enterarse que la Administración municipal, contra la que pleiteaba por una injusta sanción administrativa, seguía sin remitir el expediente administrativo completo, razón por la que el Juzgado de lo Contencioso-administrativo había acordado imponer:",
+   "opciones": {
+    "A": "Una segunda multa coercitiva por importe de 200 euros.",
+    "B": "Una cuarta multa coercitiva por importe de 1.500 euros, poniendo los hechos en conocimiento del Ministerio Fiscal.",
+    "C": "Una cuarta multa coercitiva por importe de 1.500 euros.",
+    "D": "Una tercera multa coercitiva por importe de 300 euros."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "Celebrada la comparecencia de impugnación de denegación del derecho, el juez dicta auto en cinco días donde mantiene la resolución. ¿Qué opción procesal queda a Bárbara, de nuevo disconforme con dicho auto?:",
+   "opciones": {
+    "A": "Recurrir en apelación.",
+    "B": "Ninguna, pues no cabrá recurso alguno.",
+    "C": "Recurrir en reforma.",
+    "D": "Recurrir en queja."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "La Administración municipal considera contrario a derecho el auto del Juzgado por el que se acuerda la imposición de esa multa coercitiva por la no remisión del expediente administrativo completo; contra el referido auto cabe:",
+   "opciones": {
+    "A": "Interponer recurso de reposición.",
+    "B": "Interponer recurso de apelación en un solo efecto.",
+    "C": "Interponer recurso de apelación en ambos efectos.",
+    "D": "Satisfacer la multa coercitiva, al no existir posibilidad alguna de recurrir ese auto."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 12,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}
