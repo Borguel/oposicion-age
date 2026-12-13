@@ -131,6 +131,8 @@ def generar():
         if not _es_publica(ruta_relativa, prefijos_disallow):
             continue
         contenido = archivo.read_text(encoding="utf-8")
+        if re.search(r'<meta[^>]+name="robots"[^>]+noindex', contenido):
+            continue  # páginas en borrador (p. ej. /borrador-*/): nunca van al sitemap
         canonical = _canonical(contenido)
         if not canonical:
             print(f"AVISO: {archivo} no tiene <link rel=\"canonical\">, se omite.")

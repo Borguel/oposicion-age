@@ -1,0 +1,64 @@
+/* Hub «Oposiciones»: segmentos desplegables (Administración del Estado, Justicia…) con una tarjeta
+   por oposición. Reutiliza los tokens de theme.css y el aspecto de los desplegables de las guías. */
+.hub-segmentos { display: flex; flex-direction: column; gap: 14px; margin: 20px 0 8px; }
+
+.hub-segmento {
+  background: var(--age-card);
+  border: 1px solid var(--age-border);
+  border-radius: var(--age-radius-md);
+  overflow: hidden;
+}
+.hub-segmento-resumen {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  cursor: pointer;
+  list-style: none;
+}
+.hub-segmento-resumen::-webkit-details-marker { display: none; }
+.hub-segmento-resumen:focus-visible { outline: 2px solid var(--age-primary); outline-offset: -2px; }
+.hub-segmento-icono { flex-shrink: 0; color: var(--age-primary-dark); display: inline-flex; }
+.hub-segmento-texto { flex: 1 1 auto; min-width: 0; }
+.hub-segmento-titulo, .hub-segmento-sub { display: block; }
+.hub-segmento-titulo { font-weight: 800; font-size: 17px; line-height: 1.25; }
+.hub-segmento-sub { margin-top: 2px; font-size: 13.5px; color: var(--age-ink-soft); }
+.hub-segmento-num { flex-shrink: 0; font-size: 13px; color: var(--age-ink-soft); white-space: nowrap; }
+.hub-segmento-flecha { flex-shrink: 0; font-size: 1.2rem; color: var(--age-ink-soft); transition: transform 0.2s var(--age-ease); }
+.hub-segmento[open] .hub-segmento-flecha { transform: rotate(180deg); }
+
+.hub-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  padding: 14px 16px 18px;
+  border-top: 1px solid var(--age-border);
+}
+.hub-oposicion {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  background: var(--age-bg);
+  border: 1px solid var(--age-border);
+  border-radius: var(--age-radius-sm);
+}
+.hub-oposicion-cabecera { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.hub-oposicion-nivel {
+  font-size: 12px; font-weight: 800; letter-spacing: 0.04em;
+  padding: 3px 10px; border-radius: var(--age-radius-pill);
+  background: var(--age-primary-soft); color: var(--age-primary-dark);
+}
+.hub-oposicion-estado { font-size: 12px; font-weight: 700; color: var(--age-ink-soft); }
+.hub-oposicion-titulo { font-weight: 800; font-size: 16px; line-height: 1.3; margin: 0; }
+.hub-oposicion-desc { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--age-ink-soft); }
+.hub-oposicion-datos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; }
+.hub-oposicion-datos li::before { content: "✓"; color: var(--age-primary-dark); font-weight: 800; margin-right: 8px; }
+.hub-oposicion-acciones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
+.hub-oposicion-acciones .age-btn { padding: 10px 16px; font-size: 14px; white-space: normal; text-align: center; flex: 1 1 140px; }
+
+@media (max-width: 520px) {
+  .hub-segmento-resumen { padding: 14px; gap: 10px; }
+  .hub-segmento-num { display: none; }
+  .hub-lista { padding: 12px; grid-template-columns: 1fr; }
+}
