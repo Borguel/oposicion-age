@@ -67,12 +67,13 @@ def main():
         sub = _subbloques_del_tema(db, opos, d.get("tema_id"))
         texto = _texto_legal_para_pregunta(sub, d["pregunta"], d["opciones"]) if sub else None
         bruto = call_deepseek_api(messages=[{"role": "user", "content": _prompt(d, texto)}], temperature=0.0,
-                                  max_tokens=300, response_format_json=True, model="deepseek-v4-pro",
+                                  max_tokens=2500, response_format_json=True, model="deepseek-v4-pro",
                                   contexto=f"vigencia {doc_id}")
         try:
-            r = json.loads(bruto)
+            limpio = re.sub(r"^```(?:json)?|```$", "", (bruto or "").strip(), flags=re.MULTILINE).strip()
+            r = json.loads(limpio)
         except (TypeError, ValueError):
-            r = {"veredicto": "dudosa", "motivo": "respuesta no interpretable"}
+            r = {"veredicto": "dudosa", "motivo": f"respuesta no interpretable: {(bruto or '')[:120]!r}"}
         return doc_id, d, bool(texto), r
 
     with ThreadPoolExecutor(max_workers=4) as pool:
