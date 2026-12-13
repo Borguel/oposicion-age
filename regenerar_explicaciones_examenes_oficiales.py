@@ -210,6 +210,60 @@ def _subbloques_del_tema(db, oposicion, tema_id):
     return obtener_subbloques_individuales(db, [tema_id], coleccion_temario(oposicion))
 
 
+_STOPWORDS = frozenset(
+    "para como pero sobre entre desde hasta cuando donde cual cuales segun será serán podrá podrán deberá deberán "
+    "señale señala indique respuesta correcta incorrecta siguientes siguiente este esta estos estas aquel aquella "
+    "ellos ellas dicho dicha dichos dichas todo toda todos todas cada otro otra otros otras mismo misma tiene tienen "
+    "tendrá habrá hayan haya sido será serán caso casos forma lugar efectos conforme respecto relación".split()
+)
+
+
+def _tokens(texto):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", (texto or "").lower())
+    t = "".join(ch for ch in t if not unicodedata.combining(ch))
+    return {w for w in re.findall(r"[a-z]{4,}", t) if w not in _STOPWORDS}
+
+
+def _texto_por_similitud(subbloques, consulta, max_caracteres=9000, max_fragmentos=6):
+    """Cuando la pregunta no cita ningún artículo, en vez de tomar el principio
+    del tema (que casi nunca contiene lo preguntado), ordena los ARTÍCULOS de
+    todas las fichas del tema por solapamiento léxico (ponderado por rareza)
+    con la pregunta y sus opciones, y devuelve los mejores. None si ninguno
+    comparte vocabulario útil."""
+    import math
+    fragmentos = []
+    for sub in subbloques:
+        for frag in _extraer_articulos(sub["texto"]):
+            fragmentos.append((sub["titulo"], frag["articulo"], frag["texto"], _tokens(frag["texto"])))
+    if not fragmentos:
+        return None
+    n = len(fragmentos)
+    frecuencia = {}
+    for _t, _a, _x, toks in fragmentos:
+        for w in toks:
+            frecuencia[w] = frecuencia.get(w, 0) + 1
+    consulta_toks = _tokens(consulta)
+    puntuados = []
+    for titulo, art, texto, toks in fragmentos:
+        comunes = consulta_toks & toks
+        if not comunes:
+            continue
+        score = sum(math.log(1 + n / frecuencia[w]) for w in comunes) / (len(toks) ** 0.3)
+        puntuados.append((score, titulo, art, texto))
+    if not puntuados:
+        return None
+    puntuados.sort(key=lambda x: -x[0])
+    partes, total = [], 0
+    for _score, titulo, art, texto in puntuados[:max_fragmentos]:
+        bloque = f"{titulo}, {art or 'texto'}:\n{texto[:2500]}"
+        if total + len(bloque) > max_caracteres and partes:
+            break
+        partes.append(bloque)
+        total += len(bloque)
+    return "\n\n".join(partes)
+
+
 def _texto_legal_para_pregunta(subbloques, pregunta, opciones, texto_adicional=""):
     """A partir de los subbloques YA cargados del tema (ver
     _subbloques_del_tema), localiza el texto legal real que respalda ESTA
@@ -234,7 +288,8 @@ def _texto_legal_para_pregunta(subbloques, pregunta, opciones, texto_adicional="
     )
     articulos = _articulos_citados(texto_deteccion)
     if not articulos:
-        return _concatenar_subbloques(subbloques)
+        consulta = "\n".join([pregunta or ""] + list((opciones or {}).values()))
+        return _texto_por_similitud(subbloques, consulta) or _concatenar_subbloques(subbloques)
 
     normas = _normas_citadas(texto_deteccion)
     candidatos = [s for s in subbloques if _subbloque_coincide_norma(s["titulo"], normas)]
@@ -552,9 +607,9 @@ def _ejecutar_verificacion(db, aplicar):
 
     def _regenerar(oposicion, item, problemas):
         subbloques = _subbloques_del_tema_cacheado(db, cache_subbloques, oposicion, item.get("tema_id"))
-        texto_legal = _texto_legal_para_pregunta(
-            subbloques, item["pregunta"], item["opciones"], item["explicacion"]
-        )
+        # Sin la explicación anterior como pista de artículo: si era mala, sus citas
+        # (a menudo equivocadas) desviarían la búsqueda del texto legal correcto.
+        texto_legal = _texto_legal_para_pregunta(subbloques, item["pregunta"], item["opciones"])
         nueva = _generar_explicacion_mejorada(
             item["pregunta"], item["opciones"], item["respuesta_correcta"],
             contexto=f"regenerar-tras-verificacion oposicion={oposicion} doc={item['doc_id']}",
