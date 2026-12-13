@@ -25,7 +25,7 @@ _NORMAS_ANTERIORES = [
 ]
 
 # Ids propuestos a mano, para comprobar su título real (no se fían hasta ver la línea «ID»).
-IDS_CANDIDATOS = []  # ya comprobados (lote 2, 13-12-2026)
+IDS_CANDIDATOS = [(f"Candidato Ley 52/1997 {n}", f"BOE-A-1997-{n}") for n in range(25337, 25342)]
 
 
 def main():
