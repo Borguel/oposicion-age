@@ -7,23 +7,14 @@ import json
 import cargar_temario_gace_iii1 as base
 
 NORMAS = [
-    ("Ley de Enjuiciamiento Civil", "1/2000", "Enjuiciamiento Civil"),
-    ("Ley de Enjuiciamiento Criminal", "1882", "Enjuiciamiento Criminal"),
-    ("Ley reguladora jurisdicción social", "36/2011", "jurisdicción social"),
-    ("Ley del Registro Civil", "20/2011", "Registro Civil"),
-    ("Ley Jurisdicción Voluntaria", "15/2015", "Jurisdicción Voluntaria"),
-    ("Texto refundido Ley Concursal", "1/2020", "Concursal"),
-    ("LO Tribunal del Jurado", "5/1995", "Tribunal del Jurado"),
-    ("LO responsabilidad penal menores", "5/2000", "responsabilidad penal de los menores"),
-    ("Estatuto Orgánico Ministerio Fiscal", "50/1981", "Ministerio Fiscal"),
-    ("LO medidas eficiencia Justicia", "1/2025", "eficiencia del Servicio Público de Justicia"),
-    ("Reglamento ingreso provisión Cuerpos Generales Justicia", "1451/2005", "ingreso, provisión de puestos de trabajo y promoción profesional"),
-    ("Reglamento orgánico Cuerpos Generales", "1608/2005", "Reglamento Orgánico del Cuerpo de Gestión"),
-    ("Ley 18/2011 TIC Justicia", "18/2011", "tecnologías de la información y la comunicación en la Administración de Justicia"),
-    ("Ley Orgánica 5/2024 derecho de defensa", "5/2024", "Derecho de Defensa"),
-    ("Ley Orgánica 10/1995 Código Penal", "10/1995", "Código Penal"),
-    ("Ley 1/1996 asistencia jurídica gratuita", "1/1996", "Asistencia Jurídica Gratuita"),
-    ("Ley 5/2015?", "7/2015", "Registro Civil"),
+    ("Reglamento orgánico Cuerpos Generales (1)", "1608/2005", "Reglamento Orgánico"),
+    ("Reglamento orgánico Cuerpos Generales (2)", "1608/2005", "Cuerpos Generales"),
+    ("Ley de Prevención de Riesgos Laborales", "31/1995", "Prevención de Riesgos Laborales"),
+    ("Ley Orgánica de Libertad Sindical", "11/1985", "Libertad Sindical"),
+    ("Ley Orgánica General Penitenciaria", "1/1979", "Penitenciaria"),
+    ("Ley 20/2011 Registro Civil (id)", "20/2011", "del Registro Civil"),
+    ("Ley de Enjuiciamiento Criminal (id)", "14 de septiembre de 1882", "Enjuiciamiento Criminal"),
+    ("Ley 2/2021? Carta derechos ciudadanos Justicia", "2002", "Carta de Derechos de los Ciudadanos ante la Justicia"),
 ]
 
 
