@@ -6,7 +6,9 @@ import json
 
 import cargar_temario_gace_iii1 as base
 
-NORMAS = [  # (vacío a propósito: esta tanda solo comprueba IDS_CANDIDATOS)
+NORMAS = [  # (nombre, número, palabras del título)
+    ("Ley 52/1997 asistencia jurídica al Estado", "52/1997", "Asistencia Jurídica al Estado"),
+    ("RD 1184/2006 Comisión Nacional de Estadística Judicial", "1184/2006", "Estadística Judicial"),
     ("Ley 20/2011 Registro Civil (control)", "20/2011", "del Registro Civil"),
 ]
 _NORMAS_ANTERIORES = [
@@ -23,23 +25,7 @@ _NORMAS_ANTERIORES = [
 ]
 
 # Ids propuestos a mano, para comprobar su título real (no se fían hasta ver la línea «ID»).
-IDS_CANDIDATOS = [
-    ("Plan de Transparencia Judicial", "BOE-A-2005-17951"),
-    ("Instrucción 2/2003 CGPJ código de conducta", "BOE-A-2003-4900"),
-    ("Instrucción 1/2018 CGPJ medios informáticos", "BOE-A-2018-16846"),
-    ("Resolución 15-09-2026 jornada Justicia", "BOE-A-2026-19524"),
-    ("Resolución 05-12-1996 jornada y horarios", "BOE-A-1996-28064"),
-    ("Resolución 14-04-2026 jornada AGE", "BOE-A-2026-8287"),
-    ("RDL 17/1977 relaciones de trabajo", "BOE-A-1977-6061"),
-    ("Reglamento Registro Civil 1958", "BOE-A-1958-18486"),
-    ("Instrucción DGSJFP 16-09-2021 DICIREG", "BOE-A-2021-15391"),
-    ("Instrucción DGSJFP 03-06-2021 matrimonio notarios", "BOE-A-2021-9326"),
-    ("Instrucción DGSJFP 09-07-2021 Ministerio Fiscal", "BOE-A-2021-12124"),
-    ("Instrucción DGSJFP 25-10-2022 opción nacionalidad", "BOE-A-2022-17470"),
-    ("Instrucción DGSJFP 31-07-2023 nacidos sin vida", "BOE-A-2023-18146"),
-    ("Instrucción DGSJFP 23-07-2025 traslado inscripciones", "BOE-A-2025-15712"),
-    ("Instrucción DGSJFP 09-01-2026 oficinas consulares", "BOE-A-2026-1640"),
-]
+IDS_CANDIDATOS = []  # ya comprobados (lote 2, 13-12-2026)
 
 
 def main():
