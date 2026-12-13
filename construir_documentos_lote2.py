@@ -239,6 +239,45 @@ def resolucion_jornada_age(ruta):
     return _cortar("Resolución de 14-04-2026 sobre jornada y horarios (AGE)", bloques)
 
 
+INSTRUCCIONES_DGSJFP = [  # (prefijo del PDF, título corto, BOE id, fecha/BOE para la fuente)
+    ("INSTRUCCION_DGSJFP_16_09_2021", "Instrucción DGSJFP 16-09-2021 (Registro Civil electrónico, DICIREG)", "BOE-A-2021-15391", "de 16 de septiembre de 2021"),
+    ("INSTRUCCION_DGSJFP_03_06_2021", "Instrucción DGSJFP 3-06-2021 (matrimonio ante notario)", "BOE-A-2021-9326", "de 3 de junio de 2021"),
+    ("INSTRUCCION_DGSJFP_09_07_2021", "Instrucción DGSJFP 9-07-2021 (intervención del Ministerio Fiscal)", "BOE-A-2021-12124", "de 9 de julio de 2021"),
+    ("INSTRUCCION_DGSJFP_25_10_2022", "Instrucción DGSJFP 25-10-2022 (opción a la nacionalidad, Ley de Memoria Democrática)", "BOE-A-2022-17470", "de 25 de octubre de 2022"),
+    ("INSTRUCCION_DGSJFP_31_07_2023", "Instrucción DGSJFP 31-07-2023 (nacidos sin vida)", "BOE-A-2023-18146", "de 31 de julio de 2023"),
+    ("INSTRUCCION_DGSJFP_23_07_2025", "Instrucción DGSJFP 23-07-2025 (traslado de inscripciones)", "BOE-A-2025-15712", "de 23 de julio de 2025"),
+    ("INSTRUCCION_DGSJFP_09_01_2026", "Instrucción DGSJFP 9-01-2026 (oficinas consulares)", "BOE-A-2026-1640", "de 9 de enero de 2026"),
+]
+
+
+def instruccion_dgsjfp(ruta, titulo, boe_id):
+    """Instrucción de la Dirección General de Seguridad Jurídica y Fe Pública (texto consolidado del BOE). No tiene
+    artículos: se divide por sus apartados romanos (I., II., …) y anexos."""
+    txt = texto_pdf(ruta)
+    lineas = []
+    for ln in txt.splitlines():
+        s = ln.strip()
+        if re.match(r"^(Página \d+|BOLETÍN OFICIAL DEL ESTADO|LEGISLACIÓN CONSOLIDADA|Referencia: " + boe_id + r"|"
+                    r"TEXTO CONSOLIDADO|Última modificación: .*)$", s):
+            continue
+        if re.match(r"^([IVX]{1,5}\. [A-ZÁÉÍÓÚ][^\n]{3,150}|ANEXO( [IVX]+)?)$", s):
+            lineas += ["", ln, ""]
+            continue
+        lineas.append(ln)
+    ps = _parrafos(lineas)
+    bloques, actual, enc = [], [], "Preámbulo"
+    for p in ps:
+        m = re.match(r"^(?:([IVX]{1,5})\. ([A-ZÁÉÍÓÚ][^\n]{3,150})|(ANEXO(?: [IVX]+)?))$", p)
+        if m and actual:
+            bloques.append((enc, "\n\n".join(actual)))
+            actual, enc = [], (f"{m.group(1)}. {m.group(2)}"[:70] if m.group(1) else m.group(3))
+        elif m:
+            enc = f"{m.group(1)}. {m.group(2)}"[:70] if m.group(1) else m.group(3)
+        actual.append(p)
+    bloques.append((enc, "\n\n".join(actual)))
+    return _cortar(titulo, bloques)
+
+
 def main(carpeta):
     def pdf(prefijo):
         return os.path.join(carpeta, next(f for f in os.listdir(carpeta) if f.startswith(prefijo)))
@@ -268,6 +307,16 @@ def main(carpeta):
                        "BOE-A-2026-8287), texto consolidado íntegro")
     with open(os.path.join(AQUI, "resolucion_jornada_age.json"), "w", encoding="utf-8") as fh:
         json.dump(jor, fh, ensure_ascii=False, indent=1)
+
+    dg = []
+    for prefijo, titulo, boe_id, fecha in INSTRUCCIONES_DGSJFP:
+        fichas = instruccion_dgsjfp(pdf(prefijo), titulo, boe_id)
+        for d in fichas:
+            d["fuente"] = (f"Instrucción {fecha} de la Dirección General de Seguridad Jurídica y Fe Pública ({boe_id}), "
+                           "texto consolidado íntegro del BOE")
+        dg += fichas
+    with open(os.path.join(AQUI, "instrucciones_dgsjfp.json"), "w", encoding="utf-8") as fh:
+        json.dump({p[2]: [d for d in dg if p[1] in d["titulo"]] for p in INSTRUCCIONES_DGSJFP}, fh, ensure_ascii=False, indent=1)
 
     reg = []
     for prefijo, titulo, fuente in [

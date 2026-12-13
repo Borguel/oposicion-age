@@ -69,13 +69,6 @@ RES_JORNADA_JUSTICIA = ("BOE-A-2026-19524", "Resolución de 15-09-2026 (jornada 
 RES_JORNADA_1996 = ("BOE-A-1996-28064", "Resolución de 5-12-1996 (jornada, horarios y guardias)", "Resolución de 5 de diciembre de 1996")
 RDL17_1977 = ("BOE-A-1977-6061", "Real Decreto-ley 17/1977", "relaciones de trabajo")
 RLRC = ("BOE-A-1958-18486", "Reglamento del Registro Civil (Decreto de 14-11-1958)", "Reglamento de la Ley del Registro Civil")
-INS_RC_2021 = ("BOE-A-2021-15391", "Instrucción DGSJFP 16-09-2021 (Registro Civil electrónico)", "Instrucción de 16 de septiembre de 2021")
-INS_MATRIMONIO_NOTARIOS = ("BOE-A-2021-9326", "Instrucción DGSJFP 3-06-2021 (matrimonio ante notario)", "Instrucción de 3 de junio de 2021")
-INS_MINISTERIO_FISCAL = ("BOE-A-2021-12124", "Instrucción DGSJFP 9-07-2021 (Ministerio Fiscal)", "Instrucción de 9 de julio de 2021")
-INS_OPCION_NACIONALIDAD = ("BOE-A-2022-17470", "Instrucción DGSJFP 25-10-2022 (opción a la nacionalidad)", "Instrucción de 25 de octubre de 2022")
-INS_SIN_VIDA = ("BOE-A-2023-18146", "Instrucción DGSJFP 31-07-2023 (nacidos sin vida)", "Instrucción de 31 de julio de 2023")
-INS_TRASLADO = ("BOE-A-2025-15712", "Instrucción DGSJFP 23-07-2025 (traslado de inscripciones)", "Instrucción de 23 de julio de 2025")
-INS_CONSULARES = ("BOE-A-2026-1640", "Instrucción DGSJFP 9-01-2026 (oficinas consulares)", "Instrucción de 9 de enero de 2026")
 
 # Fuentes de cada tópico: lista de f(...) y, si procede, copias de fichas oficiales ya cargadas.
 _UE_COPIAS = [
@@ -140,12 +133,14 @@ TOPICOS = {
     "EJEC_NO_DIN": {"fuentes": [f(LEC, [(699, 720)])]},
     "CAUTELARES": {"fuentes": [f(LEC, [(721, 747)])]},
     "COSTAS": {"fuentes": [f(LEC, [(241, 247), (394, 398)]), f(L10_2012), f(RD467), f(JGRATUITA), f(RD996)]},
-    "RC_GENERAL": {"fuentes": [f(LRC, [(1, 29)]), f(RLRC, [(1, 79)]), f(INS_RC_2021), f(INS_MINISTERIO_FISCAL), f(INS_CONSULARES)]},
-    "RC_ASIENTOS": {"fuentes": [f(LRC, [(30, 79)]), f(RLRC, [(80, 369)]), f(INS_MATRIMONIO_NOTARIOS), f(INS_OPCION_NACIONALIDAD),
-                                f(INS_SIN_VIDA), f(INS_TRASLADO)]},
+    "RC_GENERAL": {"fuentes": [f(LRC, [(1, 29)]), f(RLRC, [(1, 79)])],
+                   "propias": docs.INS_RC_2021 + docs.INS_MINISTERIO_FISCAL + docs.INS_CONSULARES},
+    "RC_ASIENTOS": {"fuentes": [f(LRC, [(30, 79)]), f(RLRC, [(80, 369)])],
+                    "propias": docs.INS_MATRIMONIO_NOTARIOS + docs.INS_OPCION_NACIONALIDAD + docs.INS_SIN_VIDA + docs.INS_TRASLADO},
     "RC_PUBLICIDAD": {"fuentes": [f(LRC, [(80, 100)]), f(RLRC, [(17, 40)])]},
-    "RC_TODO": {"fuentes": [f(LRC), f(RLRC), f(INS_RC_2021), f(INS_MATRIMONIO_NOTARIOS), f(INS_MINISTERIO_FISCAL),
-                             f(INS_OPCION_NACIONALIDAD), f(INS_SIN_VIDA), f(INS_TRASLADO), f(INS_CONSULARES)]},
+    "RC_TODO": {"fuentes": [f(LRC), f(RLRC)],
+                 "propias": docs.INS_RC_2021 + docs.INS_MATRIMONIO_NOTARIOS + docs.INS_MINISTERIO_FISCAL
+                 + docs.INS_OPCION_NACIONALIDAD + docs.INS_SIN_VIDA + docs.INS_TRASLADO + docs.INS_CONSULARES},
     "PENAL_SISTEMA": {"fuentes": [f(LECRIM, [(1, 99)]), f(L4_2015)]},
     "PENAL_PARTES": {"fuentes": [f(LECRIM, [(100, 128), (259, 281)]), f(L4_2015), f(JGRATUITA), f(RD996)]},
     "PENAL_SUMARIO": {"fuentes": [f(LECRIM, [(282, 485)])]},
