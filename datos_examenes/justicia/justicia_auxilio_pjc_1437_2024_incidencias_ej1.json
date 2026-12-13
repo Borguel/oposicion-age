@@ -5,7 +5,7 @@
  "ejercicio": "1",
  "modelo": "",
  "notas": "",
- "enunciado_caso": "TEST-AUXILIOJUDICIAL–INCIDENCIAS",
+ "enunciado_caso": null,
  "preguntas": [
   {
    "numero": 1,
@@ -112,7 +112,7 @@
     "A": "Diez días.",
     "B": "Quince días.",
     "C": "Veinte días.",
-    "D": "Un mes. TEST-AUXILIOJUDICIAL–INCIDENCIAS"
+    "D": "Un mes."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -210,7 +210,7 @@
     "A": "No, en ningún caso.",
     "B": "Sí, estándose únicamente a lo dispuesto a las disposiciones de la Ley de Enjuiciamiento Civil.",
     "C": "Sí, estándose únicamente a lo dispuesto a las disposiciones de la Ley Orgánica del Poder Judicial.",
-    "D": "Sí, estándose a lo dispuesto en los Tratados internacionales y a las disposiciones legales sobre cooperación jurídica internacional. TEST-AUXILIOJUDICIAL–INCIDENCIAS"
+    "D": "Sí, estándose a lo dispuesto en los Tratados internacionales y a las disposiciones legales sobre cooperación jurídica internacional."
    },
    "respuesta_correcta": "D",
    "anulada": false,
@@ -308,7 +308,7 @@
     "A": "Del domicilio del demandado.",
     "B": "Del lugar del último domicilio común de los progenitores.",
     "C": "En el caso de residir los progenitores en distintos partidos judiciales, a elección del demandante, el del domicilio del demandante.",
-    "D": "En el caso de residir los progenitores en distintos partidos judiciales, a elección del demandado, el de la residencia del menor. TEST-AUXILIOJUDICIAL–INCIDENCIAS"
+    "D": "En el caso de residir los progenitores en distintos partidos judiciales, a elección del demandado, el de la residencia del menor."
    },
    "respuesta_correcta": "B",
    "anulada": false,
@@ -420,7 +420,7 @@
     "A": "Los condenados por delito doloso, que no hayan obtenido la rehabilitación.",
     "B": "Los que tengan su residencia en el extranjero.",
     "C": "Los que tengan interés directo o indirecto en la causa.",
-    "D": "Los que sufran grave trastorno por razón de sus cargas familiares. TEST-AUXILIOJUDICIAL–INCIDENCIAS"
+    "D": "Los que sufran grave trastorno por razón de sus cargas familiares."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -518,7 +518,7 @@
     "A": "Se condenará por medio de providencia al solicitante en todas las costas del incidente y, en caso, de que el juzgado o tribunal entienda que se promovió con temeridad, podrá imponerle, además, una multa de 90 a 800 euros.",
     "B": "Se condenará por medio de providencia al solicitante en todas las costas del incidente y, en caso, de que el juzgado o tribunal entienda que se promovió con temeridad, le impondrá, además, una multa de 100 a 800 euros.",
     "C": "Se condenará por medio de auto al solicitante en todas las costas del incidente y, en caso, de que el juzgado o tribunal entienda que se promovió con temeridad, le impondrá, además, una multa de 100 a 800 euros.",
-    "D": "Se condenará por medio de auto al solicitante en todas las costas del incidente y, en caso de que el juzgado o tribunal entienda que se promovió con temeridad, le impondrá, además, una multa de 90 a 600 euros. TEST-AUXILIOJUDICIAL–INCIDENCIAS"
+    "D": "Se condenará por medio de auto al solicitante en todas las costas del incidente y, en caso de que el juzgado o tribunal entienda que se promovió con temeridad, le impondrá, además, una multa de 90 a 600 euros."
    },
    "respuesta_correcta": "D",
    "anulada": false,
@@ -613,7 +613,7 @@
    "numero": 44,
    "pregunta": "Conforme a lo dispuesto en el artículo 169.2. de la Ley de Enjuiciamiento Civil se solicitará el auxilio judicial para las actuaciones que hayan de efectuarse fuera de la circunscripción del tribunal que conozca del asunto:",
    "opciones": {
-    "A": "Cuando el Tribunal no considere posible o conveniente hacer uso de la facultad que le concede esta ley para desplazarse fuera de su circunscripción para practicarlas y no sea posible su práctica mediante videoconferencia, y excluidos expresamente los actos de reconocimiento judicial. TEST-AUXILIOJUDICIAL–INCIDENCIAS",
+    "A": "Cuando el Tribunal no considere posible o conveniente hacer uso de la facultad que le concede esta ley para desplazarse fuera de su circunscripción para practicarlas y no sea posible su práctica mediante videoconferencia, y excluidos expresamente los actos de reconocimiento judicial.",
     "B": "Cuando el Tribunal considere posible o conveniente hacer uso de la facultad que le concede esta ley para desplazarse fuera de su circunscripción para practicarlas y sea posible su práctica mediante videoconferencia, y excluidos expresamente los actos de reconocimiento judicial.",
     "C": "Cuando el Tribunal considere posible o conveniente hacer uso de la facultad que le concede esta ley para desplazarse fuera de su circunscripción para practicarlas y sea posible su práctica mediante videoconferencia, e incluidos los actos de reconocimiento judicial.",
     "D": "Cuando el Tribunal no considere posible o conveniente hacer uso de la facultad que le concede esta ley para desplazarse fuera de su circunscripción para practicarlas y no sea posible su práctica mediante videoconferencia, e incluidos los actos de reconocimiento judicial."
@@ -700,7 +700,7 @@
     "A": "Solo producirá efectos entre las partes; no obstante, tales efectos podrán extenderse a terceros en los casos previstos en los artículos 112 y 113.",
     "B": "Solo producirá efectos entre las partes; no obstante, tales efectos podrán extenderse a terceros en los casos previstos en los artículos 110 y 111.",
     "C": "Solo producirá efectos entre las partes; no obstante, tales efectos podrán extenderse a terceros en los casos previstos en los artículos 114 y 115.",
-    "D": "Solo producirá efectos entre las partes; no obstante, tales efectos podrán extenderse a terceros en los casos previstos en los artículos 108 y 109. TEST-AUXILIOJUDICIAL–INCIDENCIAS"
+    "D": "Solo producirá efectos entre las partes; no obstante, tales efectos podrán extenderse a terceros en los casos previstos en los artículos 108 y 109."
    },
    "respuesta_correcta": "B",
    "anulada": false,
@@ -798,7 +798,7 @@
     "A": "Dentro de los tres días siguientes a la presentación de la demanda.",
     "B": "Dentro de los tres días siguientes a la recepción de la demanda.",
     "C": "Dentro de los cinco días siguientes a la recepción de la demanda.",
-    "D": "Dentro de los cinco días siguientes a la presentación de la demanda. TEST-AUXILIOJUDICIAL–INCIDENCIAS"
+    "D": "Dentro de los cinco días siguientes a la presentación de la demanda."
    },
    "respuesta_correcta": "B",
    "anulada": false,
@@ -923,7 +923,7 @@
    "opciones": {
     "A": "El Juzgado de Primera Instancia de la capital de provincia del domicilio del recurrente.",
     "B": "El Juzgado de Primera Instancia del Partido Judicial del domicilio del recurrente.",
-    "C": "El Juzgado de lo Contencioso-administrativo del Partido Judicial del domicilio del recurrente. TEST-AUXILIOJUDICIAL–INCIDENCIAS",
+    "C": "El Juzgado de lo Contencioso-administrativo del Partido Judicial del domicilio del recurrente.",
     "D": "El Juzgado de lo Contencioso-administrativo de la capital de provincia del domicilio del recurrente."
    },
    "respuesta_correcta": "A",
@@ -1048,7 +1048,7 @@
    "pregunta": "Según el artículo 6 de la Ley 1/1996, de 10 de enero, el derecho a la asistencia jurídica gratuita no comprende:",
    "opciones": {
     "A": "Exención del pago de tasas judiciales.",
-    "B": "Inserción gratuita de edictos cuya publicación no sea preceptiva. TEST-AUXILIOJUDICIAL–INCIDENCIAS",
+    "B": "Inserción gratuita de edictos cuya publicación no sea preceptiva.",
     "C": "Exención del pago de depósitos necesarios para la interposición de recursos.",
     "D": "Obtención gratuita de copias, testimonios."
    },
@@ -1162,7 +1162,7 @@
     "A": "1.",
     "B": "2.",
     "C": "3.",
-    "D": "17. TEST-AUXILIOJUDICIAL–INCIDENCIAS"
+    "D": "17."
    },
    "respuesta_correcta": "B",
    "anulada": false,
@@ -1274,7 +1274,7 @@
     "A": "El nombre de la Comunidad que mejor corresponda a su identidad histórica.",
     "B": "La demarcación de su territorio.",
     "C": "La denominación, organización y sede de las instituciones autónomas propias.",
-    "D": "Las competencias no asumidas dentro del marco establecido en la Constitución. TEST-AUXILIOJUDICIAL–INCIDENCIAS"
+    "D": "Las competencias no asumidas dentro del marco establecido en la Constitución."
    },
    "respuesta_correcta": "D",
    "anulada": false,
@@ -1400,7 +1400,7 @@
     "A": "70 años.",
     "B": "65 años.",
     "C": "72 años.",
-    "D": "75 años. TEST-AUXILIOJUDICIAL–INCIDENCIAS PREGUNTAS DE"
+    "D": "75 años. PREGUNTAS DE"
    },
    "respuesta_correcta": "C",
    "anulada": false,

@@ -6,6 +6,12 @@
  "modelo": "A",
  "notas": "caso práctico",
  "enunciado_caso": "CASO PRÁCTICO: Marta G.S y Luis N.T se encuentran casados en régimen de gananciales, son padres de tres hijos menores de edad. Actualmente por desavenencias en el matrimonio, y tras los múltiples problemas judiciales de Abel, el menor de sus hijos, han decidido divorciarse. Para ello y después de varios intentos de acuerdo, Luis decide interponer una demanda de divorcio contencioso. Los cónyuges llevan un año residiendo en distintas localidades; Marta permaneció con los niños en el domicilio que había tenido la pareja en Majadahonda (Madrid) mientras Luis regresó a Jerez de la Frontera (Cádiz).",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO: Marta G.S y Luis N.T se encuentran casados en régimen de gananciales, son padres de tres hijos menores de edad. Actualmente por desavenencias en el matrimonio, y tras los múltiples problemas judiciales de Abel, el menor de sus hijos, han decidido divorciarse. Para ello y después de varios intentos de acuerdo, Luis decide interponer una demanda de divorcio contencioso. Los cónyuges llevan un año residiendo en distintas localidades; Marta permaneció con los niños en el domicilio que había tenido la pareja en Majadahonda (Madrid) mientras Luis regresó a Jerez de la Frontera (Cádiz)."
+  }
+ ],
  "preguntas": [
   {
    "numero": 105,
@@ -19,7 +25,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 106,
@@ -33,7 +40,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 107,
@@ -47,7 +55,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 108,
@@ -61,7 +70,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 109,
@@ -75,7 +85,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 110,
@@ -89,7 +100,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 111,
@@ -103,7 +115,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 112,
@@ -117,7 +130,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 113,
@@ -131,7 +145,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 114,
@@ -145,7 +160,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 115,
@@ -159,7 +175,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 116,
@@ -173,7 +190,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   }
  ],
  "avisos": [],

@@ -139,3 +139,16 @@ def test_decisiones_de_vigencia_reales_son_coherentes():
     assert not any(d.get("revisar_vigencia") for d in docs)  # todas las marcadas ya tienen decisión
     obsoletas = [d for d in docs if d.get("nota_vigencia") and not d["activa"] and not d["anulada"]]
     assert len(obsoletas) == 6
+
+
+def test_auxilio_se_carga_con_dos_casos_y_estados_de_revision():
+    docs = [x for x in carga.construir_documentos() if x[0] == "examenes_oficiales_AUXILIO_JUDICIAL"]
+    casos = [d for _c, _i, d in docs if d["tipo"] == "caso_practico"]
+    assert len(casos) == 12 and all(d["activa"] is False for d in casos)  # 2 casos x 6 exámenes de 2.º ejercicio
+    assert {d["caso"] for d in casos} == {1, 2}
+    preguntas = [d for _c, _i, d in docs if d["tipo"] == "pregunta"]
+    descartadas = [d for d in preguntas if d.get("estado_revision") == "descartada"]
+    pendientes = [d for d in preguntas if d.get("estado_revision") == "pendiente"]
+    assert len(descartadas) == 4 and len(pendientes) == 1
+    assert all(not d["activa"] for d in descartadas + pendientes)
+    assert all(d.get("motivo_revision") for d in descartadas + pendientes)

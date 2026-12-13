@@ -5,7 +5,7 @@
  "ejercicio": "1",
  "modelo": "",
  "notas": "",
- "enunciado_caso": "TEST–AUXILIOJUDICIAL-INCIDENCIAS",
+ "enunciado_caso": null,
  "preguntas": [
   {
    "numero": 1,
@@ -84,7 +84,7 @@
     "A": "15 días hábiles.",
     "B": "15 días naturales.",
     "C": "20 días hábiles.",
-    "D": "20 días naturales. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "20 días naturales."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -154,7 +154,7 @@
     "A": "Cinco días.",
     "B": "Diez días.",
     "C": "Quince días.",
-    "D": "Veinte días. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "Veinte días."
    },
    "respuesta_correcta": "B",
    "anulada": false,
@@ -238,7 +238,7 @@
     "A": "Jueces, magistrados y fiscales, mientras se hallen en activo.",
     "B": "Jueces y magistrados, en todo caso.",
     "C": "Los funcionarios de carrera al servicio de la Administración de Justicia.",
-    "D": "Los funcionarios de carrera de la Administración General del Estado. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "Los funcionarios de carrera de la Administración General del Estado."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -322,7 +322,7 @@
     "A": "Entregue al ejecutante un equivalente pecuniario por el quebrantamiento de la sentencia.",
     "B": "Se faculte para que la realice un tercero.",
     "C": "Deshaga lo mal hecho si fuera posible.",
-    "D": "Valore previamente el coste de su acción. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "Valore previamente el coste de su acción."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -392,7 +392,7 @@
     "A": "Al Consejo General del Poder Judicial.",
     "B": "Al Consejo del Secretariado.",
     "C": "Al secretario de Gobierno.",
-    "D": "Al Ministerio de Justicia. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "Al Ministerio de Justicia."
    },
    "respuesta_correcta": "D",
    "anulada": false,
@@ -476,7 +476,7 @@
     "A": "Veinte días desde la conclusión de la Audiencia previa.",
     "B": "Un mes desde la conclusión de la Audiencia previa.",
     "C": "Dos meses desde la conclusión de la Audiencia previa.",
-    "D": "No hay plazo para su celebración. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "No hay plazo para su celebración."
    },
    "respuesta_correcta": "B",
    "anulada": false,
@@ -560,7 +560,7 @@
     "A": "Diez días.",
     "B": "Veinte días.",
     "C": "Treinta días.",
-    "D": "Deberá contestar a la reconvención en la audiencia previa. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "Deberá contestar a la reconvención en la audiencia previa."
    },
    "respuesta_correcta": "B",
    "anulada": false,
@@ -630,7 +630,7 @@
     "A": "Por el Letrado de la Administración de Justicia mediante decreto, de oficio o a instancia de la parte que la sufrió, con audiencia de las demás.",
     "B": "Por el Juez o Magistrado, mediante providencia, de oficio o a instancia de la parte que la sufrió, con audiencia de las demás.",
     "C": "Por el Letrado de la Administración de Justicia mediante Diligencia de ordenación, de oficio o a instancia de la parte que la sufrió, con audiencia de las demás.",
-    "D": "Por el Juez o Magistrado, mediante auto, de oficio o a instancia de la parte que la sufrió, con audiencia de las demás. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "Por el Juez o Magistrado, mediante auto, de oficio o a instancia de la parte que la sufrió, con audiencia de las demás."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -700,7 +700,7 @@
     "A": "Ese día o el día siguiente hábil.",
     "B": "En el plazo de dos días.",
     "C": "En el plazo de tres días.",
-    "D": "En el plazo de cinco días. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "En el plazo de cinco días."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -784,7 +784,7 @@
     "A": "6.000 euros.",
     "B": "9.000 euros.",
     "C": "10.000 euros.",
-    "D": "15.000 euros. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "15.000 euros."
    },
    "respuesta_correcta": "D",
    "anulada": false,
@@ -854,7 +854,7 @@
     "A": "El que esté conociendo del asunto en primera instancia o, si el proceso no se hubiese iniciado, el que sea competente para conocer de la demanda principal.",
     "B": "El del domicilio del demandado.",
     "C": "El del domicilio del demandante.",
-    "D": "El del domicilio del demandante o del demandado, a elección del actor. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "El del domicilio del demandante o del demandado, a elección del actor."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -938,7 +938,7 @@
     "A": "Realizar tareas de registro de escritos y documentos.",
     "B": "El registro y la clasificación de la correspondencia.",
     "C": "El archivo de autos y expedientes judiciales.",
-    "D": "La práctica de los actos de comunicación. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "La práctica de los actos de comunicación."
    },
    "respuesta_correcta": "B",
    "anulada": false,
@@ -1022,7 +1022,7 @@
     "A": "Cuando por razón de la materia proceda recurso de casación.",
     "B": "Cuando por razón de la cuantía proceda recurso de casación.",
     "C": "Cuando por razón de la materia o cuantía proceda recurso de suplicación.",
-    "D": "Cuando se apruebe el allanamiento total efectuado. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "Cuando se apruebe el allanamiento total efectuado."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -1120,7 +1120,7 @@
     "A": "Entre 500 y 5.000 euros.",
     "B": "Entre 40.001 y 500.000 euros.",
     "C": "Entre 10.001 y 40.000 euros.",
-    "D": "Entre 5.001 euros y 20.000 euros. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "Entre 5.001 euros y 20.000 euros."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -1204,7 +1204,7 @@
     "A": "7 de diciembre de 2000.",
     "B": "7 de noviembre de 2000.",
     "C": "7 de diciembre de 2007",
-    "D": "7 de noviembre de 2007. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "7 de noviembre de 2007."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -1274,7 +1274,7 @@
     "A": "Cuando se trate del Ministerio Fiscal, el día en que se hubiere efectuado el acto de comunicación.",
     "B": "El día siguiente hábil en se hubiere efectuado el acto de comunicación del que la Ley haga depender el inicio del plazo.",
     "C": "El día siguiente hábil en que se hubiera dictado la resolución.",
-    "D": "A las quince horas del día siguiente hábil al vencimiento del plazo. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "A las quince horas del día siguiente hábil al vencimiento del plazo."
    },
    "respuesta_correcta": "B",
    "anulada": false,
@@ -1344,7 +1344,7 @@
     "A": "El plazo para presentar el escrito de formalización será de 10 días.",
     "B": "La sentencia de apelación habrá de dictarse dentro del plazo de los cinco días siguientes a la celebración de la vista, o bien dentro de los diez días siguientes a la recepción de las actuaciones si no se celebrase vista.",
     "C": "La tramitación y resolución de estos recursos tendrá carácter preferente.",
-    "D": "Una vez firme la sentencia de apelación, será ejecutable en un plazo de veinte días. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "Una vez firme la sentencia de apelación, será ejecutable en un plazo de veinte días."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -1400,7 +1400,7 @@
     "A": "Expedientes gubernativos.",
     "B": "Autos.",
     "C": "Providencias.",
-    "D": "Acuerdos. TEST–AUXILIOJUDICIAL-INCIDENCIAS"
+    "D": "Acuerdos."
    },
    "respuesta_correcta": "D",
    "anulada": false,

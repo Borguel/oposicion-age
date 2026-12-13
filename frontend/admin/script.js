@@ -859,6 +859,12 @@ async function renderPreguntas() {
       <input id="f-texto" class="age-input" placeholder="Buscar en el enunciado…" aria-label="Buscar en el enunciado">
       <input id="f-bloque" class="age-input" placeholder="Bloque (ej. bloque_01)" aria-label="Filtrar por bloque">
       <input id="f-anio" class="age-input" placeholder="Año (ej. 2025)" aria-label="Filtrar por año">
+      <select id="f-revision" class="age-input" aria-label="Filtrar por estado de revisión">
+        <option value="">Todas las preguntas</option>
+        <option value="pendiente">A revisar (sin publicar)</option>
+        <option value="explicacion">Explicación por revisar</option>
+        <option value="descartada">Descartadas</option>
+      </select>
       <button class="age-btn age-btn-outline admin-filtros-btn" id="f-aplicar">Filtrar</button>
       <button class="age-btn age-btn-outline admin-filtros-btn" id="p-csv">${icono("descargar", 15)} CSV</button>
       <button class="age-btn age-btn-outline admin-filtros-btn" id="p-importar">${icono("subir", 15)} Importar</button>
@@ -881,6 +887,9 @@ function preguntaFilaHtml(p) {
         <span>${escapeHtml(p.pregunta.slice(0, 100))}${p.pregunta.length > 100 ? "…" : ""}</span>
         ${sinExpl ? '<span class="admin-badge-alerta">sin explicación</span>' : ""}
         ${p.activa ? "" : '<span class="admin-badge-off">inactiva</span>'}
+        ${p.estado_revision === "pendiente" ? `<span class="admin-badge-alerta" title="${escapeHtml(p.motivo_revision || "")}">A revisar: ${escapeHtml((p.motivo_revision || "sin motivo").slice(0, 70))}</span>` : ""}
+        ${p.estado_revision === "descartada" ? '<span class="admin-badge-off" title="Descartada">descartada</span>' : ""}
+        ${p.explicacion_pendiente ? '<span class="admin-badge-alerta" title="La explicación es mínima: falta contrastarla con el temario">explicación por revisar</span>' : ""}
       </div>
       <div class="preg-fila-meta">
         <span class="admin-badge" title="Veces fallada por los usuarios">${p.veces_fallada} fallo${p.veces_fallada === 1 ? "" : "s"}</span>
@@ -904,6 +913,8 @@ async function cargarPreguntas() {
   const texto = (document.getElementById("f-texto")?.value.trim() || "").toLowerCase();
   if (bloqueFiltro) params.set("bloque", bloqueFiltro);
   if (anio) params.set("anio", anio);
+  const revision = document.getElementById("f-revision")?.value;
+  if (revision) params.set("revision", revision);
   cont.innerHTML = `<p class="admin-cargando">Cargando…</p>`;
   const [d, temario] = await Promise.all([
     apiGet(`/admin/api/preguntas?${params.toString()}`),

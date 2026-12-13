@@ -1204,6 +1204,9 @@ def preguntas_listar():
     bloque = request.args.get("bloque")
     tema = request.args.get("tema")
     anio = request.args.get("anio")
+    # Zona «A revisar» (preguntas que NO se publican hasta que una persona decide): "pendiente",
+    # "descartada" o "explicacion" (activas, pero con explicación mínima por revisar).
+    revision = request.args.get("revision")
     _fallos_tema, fallos_por_hash = _fallos_agregados(oposicion)
 
     coleccion = coleccion_examenes_oficiales(oposicion)
@@ -1219,6 +1222,11 @@ def preguntas_listar():
             continue
         if anio and str(d.get("examen", "")).find(str(anio)) == -1:
             continue
+        if revision == "explicacion":
+            if not d.get("explicacion_pendiente_revision"):
+                continue
+        elif revision and d.get("estado_revision") != revision:
+            continue
         hash_pregunta = _id_pregunta(oposicion, d.get("pregunta", ""))
         resultado.append({
             "id": doc.id,
@@ -1231,6 +1239,9 @@ def preguntas_listar():
             "numero": d.get("numero", 0),
             "psicotecnico": bool(d.get("psicotecnico", False)),
             "activa": d.get("activa", True) is not False,
+            "estado_revision": d.get("estado_revision", ""),
+            "motivo_revision": d.get("motivo_revision", ""),
+            "explicacion_pendiente": bool(d.get("explicacion_pendiente_revision")),
             "veces_fallada": fallos_por_hash.get(hash_pregunta, 0),
         })
     resultado.sort(key=lambda p: p["veces_fallada"], reverse=True)
@@ -1437,7 +1448,10 @@ def preguntas_desactivar(pid):
     ref = db.collection(coleccion).document(pid)
     if not ref.get().exists:
         return jsonify({"error": "Pregunta no encontrada"}), 404
-    ref.set({"activa": False}, merge=True)
+    cambios = {"activa": False}
+    if (ref.get().to_dict() or {}).get("estado_revision") == "pendiente":
+        cambios["estado_revision"] = "descartada"  # el admin la ha visto y la deja fuera
+    ref.set(cambios, merge=True)
     _limpiar_cache_temario()
     _registrar_auditoria("pregunta_desactivar", f"{oposicion}/{pid}")
     return jsonify({"mensaje": "Pregunta desactivada"})
@@ -1454,7 +1468,10 @@ def preguntas_reactivar(pid):
     ref = db.collection(coleccion).document(pid)
     if not ref.get().exists:
         return jsonify({"error": "Pregunta no encontrada"}), 404
-    ref.set({"activa": True}, merge=True)
+    cambios = {"activa": True}
+    if (ref.get().to_dict() or {}).get("estado_revision") in ("pendiente", "descartada"):
+        cambios["estado_revision"] = "aprobada"  # el admin la revisó y la publica
+    ref.set(cambios, merge=True)
     _limpiar_cache_temario()
     _registrar_auditoria("pregunta_reactivar", f"{oposicion}/{pid}")
     return jsonify({"mensaje": "Pregunta reactivada"})

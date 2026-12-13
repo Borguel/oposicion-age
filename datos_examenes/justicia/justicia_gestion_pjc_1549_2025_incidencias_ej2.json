@@ -6,6 +6,12 @@
  "modelo": "",
  "notas": "caso práctico",
  "enunciado_caso": "CASO PRÁCTICO Don Álvaro Martín Serrano es acusado de haber causado intencionadamente la muerte de uno de sus socios, Don Ricardo Vega Lozano, en una nave industrial propiedad de la empresa COLECSA S.A, situada en Alcalá de Henares. Concluida la fase de investigación, el Ministerio Fiscal y la acusación particular solicitan la apertura del juicio oral por un delito cuyo conocimiento corresponde al Tribunal del Jurado, mientras que la defensa interesa el sobreseimiento de la causa por considerar insuficientes los indicios existentes. Acordada la apertura del juicio oral, se celebra la audiencia preliminar prevista legalmente y posteriormente se dicta auto precisando los hechos justiciables. Durante la selección de los candidatos a jurado, varias partes formulan recusaciones y algunos candidatos alegan distintas circunstancias personales para excusarse del desempeño del cargo. Constituida finalmente la institución del jurado y comenzado el juicio, se plantean diversas incidencias relativas a la práctica de la prueba, la posible conformidad del acusado, la eventual disolución del jurado y la elaboración del objeto del veredicto. Con base exclusivamente en la Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado, responda a las siguientes preguntas.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO Don Álvaro Martín Serrano es acusado de haber causado intencionadamente la muerte de uno de sus socios, Don Ricardo Vega Lozano, en una nave industrial propiedad de la empresa COLECSA S.A, situada en Alcalá de Henares. Concluida la fase de investigación, el Ministerio Fiscal y la acusación particular solicitan la apertura del juicio oral por un delito cuyo conocimiento corresponde al Tribunal del Jurado, mientras que la defensa interesa el sobreseimiento de la causa por considerar insuficientes los indicios existentes. Acordada la apertura del juicio oral, se celebra la audiencia preliminar prevista legalmente y posteriormente se dicta auto precisando los hechos justiciables. Durante la selección de los candidatos a jurado, varias partes formulan recusaciones y algunos candidatos alegan distintas circunstancias personales para excusarse del desempeño del cargo. Constituida finalmente la institución del jurado y comenzado el juicio, se plantean diversas incidencias relativas a la práctica de la prueba, la posible conformidad del acusado, la eventual disolución del jurado y la elaboración del objeto del veredicto. Con base exclusivamente en la Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado, responda a las siguientes preguntas."
+  }
+ ],
  "preguntas": [
   {
    "numero": 105,
@@ -19,7 +25,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 106,
@@ -33,7 +40,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 107,
@@ -47,7 +55,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 108,
@@ -61,7 +70,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 109,
@@ -75,7 +85,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 110,
@@ -89,7 +100,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 111,
@@ -103,7 +115,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 112,
@@ -117,7 +130,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 113,
@@ -131,7 +145,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 114,
@@ -145,7 +160,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 115,
@@ -159,7 +175,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 116,
@@ -173,7 +190,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   }
  ],
  "avisos": []

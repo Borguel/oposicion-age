@@ -6,6 +6,12 @@
  "modelo": "",
  "notas": "caso práctico",
  "enunciado_caso": "CASO PRÁCTICO Teresa, una reputada deportista de élite haitiana llegó a España y tras años de residencia en este país, así como tras varios contratos de trabajo, adquiere la nacionalidad española. Con el paso del tiempo, decide invertir en una casa adosada en Toledo, la cual es su vivienda habitual y otra segunda vivienda con terreno de labor en Madrid, para lo que contrata y firma una hipoteca inmobiliaria para la adquisición de los dos bienes, por importe de 800.000 euros. Desgraciadamente, a los dos años de adquirir los bienes, es despedida de su empleo y se rescinden sus contratos de publicidad, dejando de pagar las cuotas de hipoteca y procediendo la entidad bancaria a la ejecución hipotecaria correspondiente, previos los trámites legales oportunos.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO Teresa, una reputada deportista de élite haitiana llegó a España y tras años de residencia en este país, así como tras varios contratos de trabajo, adquiere la nacionalidad española. Con el paso del tiempo, decide invertir en una casa adosada en Toledo, la cual es su vivienda habitual y otra segunda vivienda con terreno de labor en Madrid, para lo que contrata y firma una hipoteca inmobiliaria para la adquisición de los dos bienes, por importe de 800.000 euros. Desgraciadamente, a los dos años de adquirir los bienes, es despedida de su empleo y se rescinden sus contratos de publicidad, dejando de pagar las cuotas de hipoteca y procediendo la entidad bancaria a la ejecución hipotecaria correspondiente, previos los trámites legales oportunos."
+  }
+ ],
  "preguntas": [
   {
    "numero": 105,
@@ -19,7 +25,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 106,
@@ -33,7 +40,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 107,
@@ -47,7 +55,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 108,
@@ -61,7 +70,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 109,
@@ -75,7 +85,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 110,
@@ -89,7 +100,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 111,
@@ -103,7 +115,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 112,
@@ -117,7 +130,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 113,
@@ -131,7 +145,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 114,
@@ -145,7 +160,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 115,
@@ -159,7 +175,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 116,
@@ -173,7 +190,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   }
  ],
  "avisos": []

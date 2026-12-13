@@ -1459,6 +1459,34 @@ def test_reactivar_pregunta(client, db):
     assert db.leer(("examenes_oficiales_AGE", "p1"))["activa"] is True
 
 
+def test_zona_a_revisar_filtra_y_cambia_de_estado(client, db):
+    db.sembrar(("examenes_oficiales_GESTION_PROCESAL", "r1"), {
+        "tipo": "pregunta", "pregunta": "dudosa", "opciones": {}, "activa": False,
+        "estado_revision": "pendiente", "motivo_revision": "Vigencia sin revisar (LO 1/2025)"})
+    db.sembrar(("examenes_oficiales_GESTION_PROCESAL", "r2"), {"tipo": "pregunta", "pregunta": "normal", "opciones": {}})
+    db.sembrar(("examenes_oficiales_GESTION_PROCESAL", "r3"), {
+        "tipo": "pregunta", "pregunta": "expl", "opciones": {}, "explicacion_pendiente_revision": True})
+    with _como():
+        pend = client.get("/admin/api/preguntas?oposicion=GESTION_PROCESAL&revision=pendiente", headers=_AUTH).get_json()
+        expl = client.get("/admin/api/preguntas?oposicion=GESTION_PROCESAL&revision=explicacion", headers=_AUTH).get_json()
+        todas = client.get("/admin/api/preguntas?oposicion=GESTION_PROCESAL", headers=_AUTH).get_json()
+        assert [p["id"] for p in pend["preguntas"]] == ["r1"]
+        assert pend["preguntas"][0]["motivo_revision"].startswith("Vigencia")
+        assert [p["id"] for p in expl["preguntas"]] == ["r3"]
+        assert todas["total"] == 3
+        client.post("/admin/api/preguntas/r1/reactivar?oposicion=GESTION_PROCESAL", headers=_AUTH)
+    d = db.leer(("examenes_oficiales_GESTION_PROCESAL", "r1"))
+    assert d["activa"] is True and d["estado_revision"] == "aprobada"
+
+
+def test_descartar_una_pregunta_a_revisar_la_marca_descartada(client, db):
+    db.sembrar(("examenes_oficiales_GESTION_PROCESAL", "r1"), {
+        "tipo": "pregunta", "pregunta": "x", "activa": False, "estado_revision": "pendiente"})
+    with _como():
+        client.delete("/admin/api/preguntas/r1?oposicion=GESTION_PROCESAL", headers=_AUTH)
+    assert db.leer(("examenes_oficiales_GESTION_PROCESAL", "r1"))["estado_revision"] == "descartada"
+
+
 def test_export_usuarios_csv(client, db):
     db.sembrar(("usuarios", "u1"), {"email": "a@x.com", "suscripciones": {"AGE": {"plan": "premium"}}})
     with _como():

@@ -104,7 +104,7 @@ def construir_documentos(dir_datos=DIR_DATOS):
                 # Un doc por caso práctico (Auxilio tiene 2 casos de ~20 preguntas; Gestión y Tramitación, 1).
                 casos = ex.get("casos") or [{"num": None, "enunciado": ex["enunciado_caso"]}]
                 for caso in casos:
-                    docs.append((coleccion, f"{_id_base(ex)}_caso" + (f"{caso['num']}" if caso["num"] else ""), {
+                    docs.append((coleccion, f"{_id_base(ex)}_caso" + (f"{caso['num']}" if caso["num"] and len(casos) > 1 else ""), {
                         "tipo": "caso_practico",
                         "examen": nombre_examen(ex).replace("1er ejercicio", "2.º ejercicio (caso práctico)"),
                         "convocatoria": ex["convocatoria"],
@@ -113,7 +113,7 @@ def construir_documentos(dir_datos=DIR_DATOS):
                         "preguntas": [
                             {k: p.get(k) for k in ("numero", "pregunta", "opciones", "respuesta_correcta", "reserva")}
                             for p in ex["preguntas"]
-                            if not p["anulada"] and (caso["num"] is None or p.get("caso") == caso["num"])
+                            if not p["anulada"] and (caso["num"] is None or len(casos) == 1 or p.get("caso") == caso["num"])
                         ],
                         "activa": False,  # fuera de cualquier pool de tests
                     }))
@@ -139,11 +139,18 @@ def construir_documentos(dir_datos=DIR_DATOS):
                     doc["tema_id"] = temas[k]["tema"]
                 if activa and requiere_revision_vigencia(p):
                     decision = vigen.get(k)
+                    estado = (decision or {}).get("estado")
                     doc["revisar_vigencia"] = decision is None
-                    if decision is None or decision.get("estado") == "obsoleta":
-                        activa = False
                     if decision and decision.get("nota"):
                         doc["nota_vigencia"] = decision["nota"]
+                    if estado == "obsoleta":
+                        activa = False
+                        doc["estado_revision"] = "descartada"
+                        doc["motivo_revision"] = (decision.get("nota") or "Obsoleta por la LO 1/2025")[:300]
+                    elif estado != "vigente":  # dudosa o aún sin revisar: no se publica, va a «A revisar»
+                        activa = False
+                        doc["estado_revision"] = "pendiente"
+                        doc["motivo_revision"] = ((decision or {}).get("nota") or "Vigencia sin revisar (LO 1/2025)")[:300]
                 doc["activa"] = activa
                 docs.append((coleccion, f"{_id_base(ex)}_{p['numero']:03d}", doc))
     return docs

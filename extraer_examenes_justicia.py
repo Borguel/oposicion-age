@@ -97,6 +97,8 @@ def _limpiar(texto):
 
 # Pie de página pegado a la última línea de la página: «… auxilio judicial. AUXILIO JUDICIAL - MODELO A»
 _PIE = re.compile(r"\s*(?:AUXILIO\s*JUDICIAL|TRAMITACI[OÓ]N\s*PROCESAL|GESTI[OÓ]N\s*PROCESAL|GES[_ ]?LI)[^\n]{0,60}?MODELO\s*[AB]\s*$")
+# Pie de los exámenes de incidencias: «TEST-AUXILIOJUDICIAL–INCIDENCIAS» pegado al final de la última línea
+_PIE_TEST = re.compile(r"\s*TEST\s*[-–]\s*(?:AUXILIO\s*JUDICIAL|TRAMITACI[OÓ]N\s*PROCESAL|GESTI[OÓ]N\s*PROCESAL)\s*[-–]\s*[A-ZÁÉÍÓÚ]+\s*$")
 _RESERVA_FINAL = re.compile(r"(?<=[.\w;:)])\s*RESERVA\s*[:.]?\s*$")
 
 
@@ -105,7 +107,7 @@ def _lineas_cuadernillo(texto):
     for linea in texto.splitlines():
         if _PAGINA.match(linea):
             continue
-        linea = _PIE.sub("", _limpiar(linea))
+        linea = _PIE_TEST.sub("", _PIE.sub("", _limpiar(linea)))
         if _RESERVA_FINAL.search(linea) and not _RESERVA.match(linea):
             linea = _RESERVA_FINAL.sub("", linea)
             if linea:

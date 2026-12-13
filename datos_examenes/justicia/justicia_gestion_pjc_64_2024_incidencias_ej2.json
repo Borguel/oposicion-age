@@ -6,6 +6,12 @@
  "modelo": "",
  "notas": "caso práctico",
  "enunciado_caso": "CASO PRÁCTICO: Antonio y Luis son los socios únicos de Antonio y Luis S.A, empresa que tras la crisis de ventas producidas durante la COVID-19, no ha podido hacer frente a sus pagos, viéndose avocada a un procedimiento de insolvencia. Antonio propone acogerse al procedimiento especial para microempresas ya que, durante el año inmediatamente anterior, habían empleado una media de menos de 15 trabajadores.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO: Antonio y Luis son los socios únicos de Antonio y Luis S.A, empresa que tras la crisis de ventas producidas durante la COVID-19, no ha podido hacer frente a sus pagos, viéndose avocada a un procedimiento de insolvencia. Antonio propone acogerse al procedimiento especial para microempresas ya que, durante el año inmediatamente anterior, habían empleado una media de menos de 15 trabajadores."
+  }
+ ],
  "preguntas": [
   {
    "numero": 105,
@@ -19,7 +25,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 106,
@@ -33,7 +40,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 107,
@@ -47,7 +55,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 108,
@@ -61,7 +70,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 109,
@@ -75,7 +85,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 110,
@@ -89,7 +100,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 111,
@@ -103,7 +115,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 112,
@@ -117,7 +130,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 113,
@@ -131,7 +145,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 114,
@@ -145,7 +160,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 115,
@@ -159,7 +175,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 116,
@@ -173,7 +190,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   }
  ],
  "avisos": []

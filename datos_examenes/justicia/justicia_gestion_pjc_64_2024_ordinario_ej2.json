@@ -6,6 +6,12 @@
  "modelo": "A",
  "notas": "caso práctico",
  "enunciado_caso": "CASO PRÁCTICO: ANGUSTIAS Y MILAGROS G.P, flamantes gestoras procesales, han decidido celebrar la adjudicación de destinos en el apartamento de Benidorm heredado de sus padres, fallecidos hace un mes. Sus hermanos, ÁNGEL Y RAFAEL las esperan allí, siendo desde siempre ellos los encargados de gestionar el arrendamiento del apartamento y actualmente son los dos socios únicos de TOMAYSOLL. S.L, entidad con domicilio social en Madrid, Ctra. M-30 km23, si bien, con establecimientos abiertos al público en Gandía, Tarifa y Benidorm. Al llegar al apartamento y abrir el buzón, aparecen varios avisos del Servicio Común de Notificaciones y Embargos de Benidorm, por lo que se desplazan al órgano judicial donde se les informa que pende un juicio verbal por impago de rentas derivadas de un contrato de arrendamiento del apartamento, donde sus padres eran los demandantes, reclamando rentas por importe de 2500 euros; y un requerimiento de pago de otra ejecución, esta vez de título no judicial procedente del impago de un préstamo, frente a TOMAYSOLL. S.L, como único ejecutado, por importe de 55.000 euros.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO: ANGUSTIAS Y MILAGROS G.P, flamantes gestoras procesales, han decidido celebrar la adjudicación de destinos en el apartamento de Benidorm heredado de sus padres, fallecidos hace un mes. Sus hermanos, ÁNGEL Y RAFAEL las esperan allí, siendo desde siempre ellos los encargados de gestionar el arrendamiento del apartamento y actualmente son los dos socios únicos de TOMAYSOLL. S.L, entidad con domicilio social en Madrid, Ctra. M-30 km23, si bien, con establecimientos abiertos al público en Gandía, Tarifa y Benidorm. Al llegar al apartamento y abrir el buzón, aparecen varios avisos del Servicio Común de Notificaciones y Embargos de Benidorm, por lo que se desplazan al órgano judicial donde se les informa que pende un juicio verbal por impago de rentas derivadas de un contrato de arrendamiento del apartamento, donde sus padres eran los demandantes, reclamando rentas por importe de 2500 euros; y un requerimiento de pago de otra ejecución, esta vez de título no judicial procedente del impago de un préstamo, frente a TOMAYSOLL. S.L, como único ejecutado, por importe de 55.000 euros."
+  }
+ ],
  "preguntas": [
   {
    "numero": 105,
@@ -19,7 +25,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 106,
@@ -33,7 +40,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 107,
@@ -47,7 +55,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 108,
@@ -61,7 +70,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 109,
@@ -75,7 +85,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 110,
@@ -89,7 +100,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 111,
@@ -103,7 +115,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 112,
@@ -117,7 +130,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 113,
@@ -131,7 +145,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 114,
@@ -145,7 +160,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 115,
@@ -159,7 +175,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 116,
@@ -173,7 +190,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   }
  ],
  "avisos": [],
