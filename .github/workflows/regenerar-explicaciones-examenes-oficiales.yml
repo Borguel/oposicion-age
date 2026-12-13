@@ -38,6 +38,11 @@ on:
           - verificar_aplicar    # revisa Y regenera las que fallen la revisión
           - cobertura            # solo lectura, sin IA: % de preguntas con texto legal recuperable
 
+      oposiciones:
+        description: "Opcional: solo estas oposiciones, separadas por comas (p. ej. GESTION_PROCESAL). Vacío = todas"
+        required: false
+        default: ""
+
 jobs:
   regenerar:
     runs-on: ubuntu-latest
@@ -57,6 +62,7 @@ jobs:
         env:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          EXPLICACIONES_SOLO_OPOSICIONES: ${{ github.event.inputs.oposiciones }}
         run: |
           case "${{ github.event.inputs.modo }}" in
             aplicar)           python regenerar_explicaciones_examenes_oficiales.py --aplicar ;;

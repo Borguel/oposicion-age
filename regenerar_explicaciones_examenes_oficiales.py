@@ -79,6 +79,12 @@ from coste_ia import AcumuladorTokens, coste_estimado
 from deepseek_utils import call_deepseek_api
 from generador_preguntas_verificado import _extraer_articulos
 from oposiciones import OPOSICIONES, coleccion_examenes_oficiales, coleccion_temario
+
+# Opcional: limita TODO el script a algunas oposiciones (p. ej. al cargar una
+# nueva sin tocar las ya publicadas): EXPLICACIONES_SOLO_OPOSICIONES=GESTION_PROCESAL,...
+_SOLO = {x.strip() for x in os.getenv("EXPLICACIONES_SOLO_OPOSICIONES", "").split(",") if x.strip()}
+if _SOLO:
+    OPOSICIONES = {k: v for k, v in OPOSICIONES.items() if k in _SOLO}
 from utils import obtener_subbloques_individuales
 
 load_dotenv()
