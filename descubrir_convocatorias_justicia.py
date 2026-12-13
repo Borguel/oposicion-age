@@ -50,21 +50,21 @@ def imprimir_programa(boe_id, fecha):
     for l in lineas:
         if re.match(r"^(ANEXO|Anexo|PROGRAMA|Programa|BLOQUE|Bloque|PARTE|Parte|CUERPO DE|Cuerpo de)\b", l) and len(l) < 160:
             if actual:
-                print(" ".join(actual)[:700])
+                print(" ".join(actual)[:4000])
                 actual = None
             print(f"##### {l}")
             continue
         m = re.match(r"^Tema\s+(\d+)\.\s*(.*)", l)
         if m:
             if actual:
-                print(" ".join(actual)[:700])
+                print(" ".join(actual)[:4000])
             actual = [f"T{m.group(1)}.", m.group(2)]
         elif actual is not None:
             if re.match(r"^(Página|BOLET|Núm|cve:|Verificable|https://www.boe)", l) or not l:
                 continue
             actual.append(l)
     if actual:
-        print(" ".join(actual)[:700])
+        print(" ".join(actual)[:4000])
 
 
 def main():
