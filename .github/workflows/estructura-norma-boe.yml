@@ -1,0 +1,28 @@
+name: Estructura de normas del BOE (solo lectura)
+
+# Lista Libros/Títulos/Capítulos con su rango de artículos de las normas indicadas, para fijar
+# los rangos de artículos de las especificaciones de temario. No escribe nada.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Identificadores BOE separados por espacios (p. ej. BOE-A-2000-323)"
+        required: true
+        default: "BOE-A-2000-323"
+
+jobs:
+  estructura:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Estructura
+        env:
+          IDS: ${{ github.event.inputs.ids }}
+        run: python estructura_norma_boe.py $IDS
