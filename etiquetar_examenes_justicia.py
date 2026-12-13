@@ -174,9 +174,11 @@ def _main():
     for ruta in sorted(glob.glob(os.path.join(args.datos, f"justicia_{args.cuerpo}_*.json"))):
         with open(ruta, encoding="utf-8") as fh:
             ex = json.load(fh)
-        if ex.get("ejercicio") not in ("1", "AD"):
+        if ex.get("ejercicio") not in ("1", "AD", "3"):
             continue  # los casos prácticos (2.º ejercicio) no entran en el Test Oficial
-        det = etiquetar_examen([p for p in ex["preguntas"] if not p["anulada"]], filas)
+        ofimatica = ex.get("ejercicio") == "3"  # Tramitación: test de ofimática (Windows y Microsoft 365)
+        det = ({p["numero"]: {"tema": None, "motivo": "-"} for p in ex["preguntas"]} if ofimatica
+               else etiquetar_examen([p for p in ex["preguntas"] if not p["anulada"]], filas))
         for p in ex["preguntas"]:
             if p["anulada"]:
                 continue
@@ -186,16 +188,18 @@ def _main():
             if d["tema"]:
                 resultado[k] = {"tema": d["tema"], "origen": "cita", "detalle": d["motivo"]}
             else:
-                tareas.append((k, p))
+                tareas.append((k, p, ofimatica))
     if llamar:
+        titulos_ofimatica = [t for t in titulos if re.search(r"Windows|Word|Outlook|Internet|Excel|Access|ofim", t[2], re.I)]
+
         def _clasif(item):
-            k, p = item
-            tema, conf = clasificar_con_ia(p, titulos, llamar)
+            k, p, ofimatica = item
+            tema, conf = clasificar_con_ia(p, titulos_ofimatica if ofimatica else titulos, llamar)
             return k, tema, conf
         with ThreadPoolExecutor(max_workers=8) as pool:
             for k, tema, conf in pool.map(_clasif, tareas):
                 resultado[k] = {"tema": tema, "origen": "ia", "confianza": conf}
-    sin = [k for k, _ in tareas if k not in resultado]
+    sin = [k for k, _, _o in tareas if k not in resultado]
     print(f"preguntas con cita: {sum(1 for v in resultado.values() if v['origen'] == 'cita')}, "
           f"clasificadas con IA: {sum(1 for v in resultado.values() if v['origen'] == 'ia')}, sin tema: {len(sin)}")
     if args.tabla:
