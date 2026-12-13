@@ -116,6 +116,7 @@ def test_decision_de_vigencia_reactiva(tmp_path):
     import shutil
     dest = tmp_path / "j"
     shutil.copytree(carga.DIR_DATOS, dest)
+    os.remove(dest / "vigencia_gestion.json")  # sin decisiones, las preguntas marcadas quedan pendientes
     docs = carga.construir_documentos(str(dest))
     marcada = next((i, d) for _c, i, d in docs if d.get("revisar_vigencia"))
     numero = marcada[1]["numero"]
@@ -130,3 +131,10 @@ def test_decision_de_vigencia_reactiva(tmp_path):
     (dest / "vigencia_gestion.json").write_text(json.dumps({clave: {"estado": "vigente"}}), encoding="utf-8")
     nuevo = {i: d for _c, i, d in carga.construir_documentos(str(dest))}
     assert nuevo[marcada[0]]["activa"] is True and nuevo[marcada[0]]["revisar_vigencia"] is False
+
+
+def test_decisiones_de_vigencia_reales_son_coherentes():
+    docs = [d for _c, _i, d in carga.construir_documentos() if d["tipo"] == "pregunta"]
+    assert not any(d.get("revisar_vigencia") for d in docs)  # todas las marcadas ya tienen decisión
+    obsoletas = [d for d in docs if d.get("nota_vigencia") and not d["activa"] and not d["anulada"]]
+    assert len(obsoletas) == 6
