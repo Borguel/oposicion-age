@@ -1,6 +1,6 @@
 # Informe de coherencia del temario
 
-_Generado: 2026-12-12T22:31 UTC_ · 138 temas · 4185 fichas · **120 hallazgos**
+_Generado: 2026-12-13T22:00 UTC_ · 269 temas · 7291 fichas · **332 hallazgos**
 
 ## Temas sin fichas (0)
 
@@ -10,18 +10,42 @@ _Sin hallazgos._
 
 _Todas las fichas tienen título._
 
-## Fichas muy cortas (< 150 caracteres) (5)
+## Fichas muy cortas (< 150 caracteres) (19)
 
 - `GACE/bloque_01/tema_08` ficha `sub_div_023` — 127 caracteres
 - `GACE/bloque_03/tema_02` ficha `sub_div_014` — 86 caracteres
 - `GACE/bloque_03/tema_10` ficha `sub_div_014` — 141 caracteres
 - `GACE/bloque_06/tema_08` ficha `sub_div_050` — 49 caracteres
 - `METRO/bloque_01/tema_02` ficha `sub_div_006` — 44 caracteres
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_015` — 68 caracteres
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_054` — 79 caracteres
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_065` — 142 caracteres
+- `AUXILIO_JUDICIAL/bloque_02/tema_01` ficha `sub_div_013` — 79 caracteres
+- `AUXILIO_JUDICIAL/bloque_02/tema_10` ficha `sub_div_013` — 120 caracteres
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_015` — 68 caracteres
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_054` — 79 caracteres
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_065` — 142 caracteres
+- `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_013` — 79 caracteres
+- `TRAMITACION_PROCESAL/bloque_02/tema_15` ficha `sub_div_010` — 120 caracteres
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_015` — 68 caracteres
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_054` — 79 caracteres
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_065` — 142 caracteres
+- `GESTION_PROCESAL/bloque_03/tema_17` ficha `sub_div_010` — 120 caracteres
 
-## Texto duplicado en varias fichas de la misma oposición (96)
+## Texto duplicado en varias fichas de la misma oposición (294)
 
+- `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_003` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_001`
+- `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_004` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_002`
+- `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_005` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_003`
+- `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_006` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_004`
 - `AGE/bloque_01/tema_05` ficha `sub_div_012` = `AGE/bloque_03/tema_01` ficha `sub_div_009`
 - `AGE/bloque_01/tema_05` ficha `sub_div_013` = `AGE/bloque_03/tema_01` ficha `sub_div_010`
+- `AUXILIO_JUDICIAL/bloque_01/tema_01` ficha `sub_div_014` = `AUXILIO_JUDICIAL/bloque_01/tema_04` ficha `sub_div_003`
+- `TRAMITACION_PROCESAL/bloque_01/tema_01` ficha `sub_div_014` = `TRAMITACION_PROCESAL/bloque_01/tema_04` ficha `sub_div_003`
+- `GESTION_PROCESAL/bloque_01/tema_01` ficha `sub_div_014` = `GESTION_PROCESAL/bloque_01/tema_04` ficha `sub_div_003`
+- `AUXILIO_JUDICIAL/bloque_01/tema_01` ficha `sub_div_015` = `AUXILIO_JUDICIAL/bloque_01/tema_04` ficha `sub_div_004`
+- `TRAMITACION_PROCESAL/bloque_01/tema_01` ficha `sub_div_015` = `TRAMITACION_PROCESAL/bloque_01/tema_04` ficha `sub_div_004`
+- `GESTION_PROCESAL/bloque_01/tema_01` ficha `sub_div_015` = `GESTION_PROCESAL/bloque_01/tema_04` ficha `sub_div_004`
 - `AGE/bloque_02/tema_01` ficha `sub_div_012` = `AGE/bloque_03/tema_07` ficha `sub_div_059`
 - `AUXILIAR/bloque_01/tema_16` ficha `sub_div_059` = `AUXILIAR/bloque_02/tema_01` ficha `sub_div_010`
 - `AGE/bloque_02/tema_01` ficha `sub_div_013` = `AGE/bloque_03/tema_07` ficha `sub_div_060`
@@ -66,6 +90,9 @@ _Todas las fichas tienen título._
 - `AGE/bloque_03/tema_05` ficha `sub_div_033` = `AGE/bloque_05/tema_06` ficha `sub_div_037`
 - `AGE/bloque_03/tema_05` ficha `sub_div_034` = `AGE/bloque_05/tema_06` ficha `sub_div_038`
 - `AGE/bloque_03/tema_05` ficha `sub_div_035` = `AGE/bloque_05/tema_06` ficha `sub_div_039`
+- `GESTION_PROCESAL/bloque_01/tema_02` ficha `sub_div_024` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_008`
+- `GESTION_PROCESAL/bloque_01/tema_02` ficha `sub_div_025` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_009`
+- `GESTION_PROCESAL/bloque_01/tema_02` ficha `sub_div_026` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_010`
 - `AGE/bloque_04/tema_02` ficha `sub_div_004` = `AGE/bloque_04/tema_05` ficha `sub_div_005`
 - `GACE/bloque_05/tema_03` ficha `sub_n_004` = `GACE/bloque_05/tema_04` ficha `sub_div_004`
 - `AGE/bloque_04/tema_02` ficha `sub_div_005` = `AGE/bloque_04/tema_05` ficha `sub_div_006`
@@ -116,6 +143,191 @@ _Todas las fichas tienen título._
 - `GACE/bloque_05/tema_06` ficha `sub_div_009` = `GACE/bloque_06/tema_08` ficha `sub_n_009`
 - `GACE/bloque_05/tema_06` ficha `sub_div_010` = `GACE/bloque_06/tema_08` ficha `sub_n_010`
 - `GACE/bloque_05/tema_06` ficha `sub_div_011` = `GACE/bloque_06/tema_08` ficha `sub_n_011`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_006` = `AUXILIO_JUDICIAL/bloque_01/tema_11` ficha `sub_div_001`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_006` = `TRAMITACION_PROCESAL/bloque_01/tema_11` ficha `sub_div_001`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_006` = `GESTION_PROCESAL/bloque_02/tema_07` ficha `sub_div_001`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_007` = `AUXILIO_JUDICIAL/bloque_01/tema_11` ficha `sub_div_002`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_007` = `TRAMITACION_PROCESAL/bloque_01/tema_11` ficha `sub_div_002`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_007` = `GESTION_PROCESAL/bloque_02/tema_07` ficha `sub_div_002`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_008` = `AUXILIO_JUDICIAL/bloque_01/tema_11` ficha `sub_div_003`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_008` = `TRAMITACION_PROCESAL/bloque_01/tema_11` ficha `sub_div_003`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_008` = `GESTION_PROCESAL/bloque_02/tema_07` ficha `sub_div_003`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_009` = `AUXILIO_JUDICIAL/bloque_01/tema_11` ficha `sub_div_004`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_009` = `TRAMITACION_PROCESAL/bloque_01/tema_11` ficha `sub_div_004`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_009` = `GESTION_PROCESAL/bloque_02/tema_07` ficha `sub_div_004`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_010` = `AUXILIO_JUDICIAL/bloque_01/tema_11` ficha `sub_div_005`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_010` = `TRAMITACION_PROCESAL/bloque_01/tema_11` ficha `sub_div_005`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_010` = `GESTION_PROCESAL/bloque_02/tema_07` ficha `sub_div_005`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_077` = `AUXILIO_JUDICIAL/bloque_02/tema_09` ficha `sub_div_017`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_077` = `TRAMITACION_PROCESAL/bloque_02/tema_13` ficha `sub_div_017`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_077` = `GESTION_PROCESAL/bloque_02/tema_18` ficha `sub_div_017`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_078` = `AUXILIO_JUDICIAL/bloque_02/tema_09` ficha `sub_div_018`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_078` = `TRAMITACION_PROCESAL/bloque_02/tema_13` ficha `sub_div_018`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_078` = `GESTION_PROCESAL/bloque_02/tema_18` ficha `sub_div_018`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_079` = `AUXILIO_JUDICIAL/bloque_02/tema_09` ficha `sub_div_019`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_079` = `TRAMITACION_PROCESAL/bloque_02/tema_13` ficha `sub_div_019`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_079` = `GESTION_PROCESAL/bloque_02/tema_18` ficha `sub_div_019`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_080` = `AUXILIO_JUDICIAL/bloque_02/tema_09` ficha `sub_div_020`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_080` = `TRAMITACION_PROCESAL/bloque_02/tema_13` ficha `sub_div_020`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_080` = `GESTION_PROCESAL/bloque_02/tema_18` ficha `sub_div_020`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_081` = `AUXILIO_JUDICIAL/bloque_02/tema_09` ficha `sub_div_021`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_081` = `TRAMITACION_PROCESAL/bloque_02/tema_13` ficha `sub_div_021`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_081` = `GESTION_PROCESAL/bloque_02/tema_18` ficha `sub_div_021`
+- `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_082` = `AUXILIO_JUDICIAL/bloque_02/tema_09` ficha `sub_div_022`
+- `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_082` = `TRAMITACION_PROCESAL/bloque_02/tema_13` ficha `sub_div_022`
+- `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_082` = `GESTION_PROCESAL/bloque_02/tema_18` ficha `sub_div_022`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_001` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_001` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_001`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_001` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_001` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_001`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_001` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_001` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_001`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_002` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_002` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_002`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_002` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_002` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_002`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_002` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_002` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_002`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_003` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_003` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_003`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_003` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_003` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_003`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_003` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_003` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_003`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_004` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_004` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_004`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_004` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_004` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_004`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_004` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_004` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_004`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_005` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_005` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_005`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_005` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_005` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_005`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_005` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_005` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_005`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_006` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_006` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_006`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_006` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_006` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_006`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_006` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_006` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_006`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_007` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_007` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_007`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_007` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_007` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_007`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_007` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_007` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_007`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_008` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_008` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_008`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_008` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_008` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_008`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_008` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_008` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_008`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_009` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_009` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_009`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_009` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_009` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_009`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_009` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_009` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_009`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_010` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_010` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_010`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_010` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_010` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_010`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_010` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_010` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_010`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_011` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_011` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_011`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_011` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_011` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_011`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_011` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_011` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_011`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_012` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_012` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_012`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_012` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_012` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_012`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_012` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_012` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_012`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_013` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_013` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_013`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_013` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_013` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_013`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_013` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_013` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_013`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_014` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_014` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_014`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_014` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_014` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_014`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_014` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_014` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_014`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_015` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_015` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_015`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_015` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_015` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_015`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_015` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_015` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_015`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_016` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_016` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_016`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_016` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_016` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_016`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_016` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_016` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_016`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_017` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_017` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_017`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_017` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_017` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_017`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_017` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_017` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_017`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_018` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_018` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_018`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_018` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_018` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_018`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_018` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_018` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_018`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_019` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_019` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_019`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_019` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_019` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_019`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_019` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_019` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_019`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_020` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_020` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_020`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_020` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_020` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_020`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_020` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_020` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_020`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_021` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_021` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_021`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_021` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_021` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_021`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_021` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_021` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_021`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_022` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_022` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_022`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_022` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_022` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_022`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_022` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_022` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_022`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_023` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_023` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_023`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_023` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_023` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_023`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_023` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_023` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_023`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_024` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_024` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_024`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_024` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_024` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_024`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_024` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_024` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_024`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_025` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_025` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_025`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_025` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_025` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_025`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_025` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_025` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_025`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_026` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_026` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_026`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_026` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_026` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_026`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_026` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_026` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_026`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_027` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_027` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_027`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_027` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_027` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_027`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_027` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_027` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_027`
+- `AUXILIO_JUDICIAL/bloque_01/tema_12` ficha `sub_div_028` = `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_028` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_028`
+- `TRAMITACION_PROCESAL/bloque_01/tema_12` ficha `sub_div_028` = `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_028` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_028`
+- `GESTION_PROCESAL/bloque_02/tema_08` ficha `sub_div_028` = `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_028` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_028`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_029` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_029`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_029` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_029`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_029` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_029`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_030` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_030`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_030` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_030`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_030` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_030`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_031` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_031`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_031` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_031`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_031` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_031`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_032` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_032`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_032` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_032`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_032` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_032`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_033` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_033`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_033` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_033`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_033` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_033`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_034` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_034`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_034` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_034`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_034` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_034`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_035` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_035`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_035` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_035`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_035` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_035`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_036` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_036`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_036` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_036`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_036` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_036`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_037` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_037`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_037` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_037`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_037` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_037`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_038` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_038`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_038` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_038`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_038` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_038`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_039` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_039`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_039` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_039`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_039` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_039`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_040` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_040`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_040` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_040`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_040` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_040`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_041` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_041`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_041` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_041`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_041` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_041`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_042` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_042`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_042` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_042`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_042` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_042`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_043` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_043`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_043` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_043`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_043` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_043`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_044` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_044`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_044` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_044`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_044` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_044`
+- `AUXILIO_JUDICIAL/bloque_01/tema_13` ficha `sub_div_045` = `AUXILIO_JUDICIAL/bloque_01/tema_14` ficha `sub_div_045`
+- `TRAMITACION_PROCESAL/bloque_01/tema_13` ficha `sub_div_045` = `TRAMITACION_PROCESAL/bloque_01/tema_14` ficha `sub_div_045`
+- `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_045` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_045`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_035` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_001`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_036` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_002`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_037` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_003`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_038` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_004`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_039` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_005`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_040` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_006`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_041` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_007`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_042` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_008`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_043` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_009`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_044` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_010`
+- `TRAMITACION_PROCESAL/bloque_02/tema_05` ficha `sub_div_045` = `TRAMITACION_PROCESAL/bloque_02/tema_06` ficha `sub_div_011`
+- `AUXILIO_JUDICIAL/bloque_02/tema_06` ficha `sub_div_008` = `AUXILIO_JUDICIAL/bloque_02/tema_11` ficha `sub_div_018`
+- `TRAMITACION_PROCESAL/bloque_02/tema_10` ficha `sub_div_008` = `TRAMITACION_PROCESAL/bloque_02/tema_16` ficha `sub_div_018`
+- `GESTION_PROCESAL/bloque_02/tema_15` ficha `sub_div_008` = `GESTION_PROCESAL/bloque_02/tema_19` ficha `sub_div_018`
+- `AUXILIO_JUDICIAL/bloque_02/tema_06` ficha `sub_div_009` = `AUXILIO_JUDICIAL/bloque_02/tema_11` ficha `sub_div_019`
+- `TRAMITACION_PROCESAL/bloque_02/tema_10` ficha `sub_div_009` = `TRAMITACION_PROCESAL/bloque_02/tema_16` ficha `sub_div_019`
+- `GESTION_PROCESAL/bloque_02/tema_15` ficha `sub_div_009` = `GESTION_PROCESAL/bloque_02/tema_19` ficha `sub_div_019`
 
 ## Ley vigilada ↔ contenido real del tema (19)
 
@@ -141,5 +353,5 @@ _Todas las fichas tienen título._
 
 ## Solo informativo
 
-- 772 textos se repiten entre distintas oposiciones (normal: comparten leyes y ofimática).
-- 69 fichas mencionan artículos «derogados»: el texto consolidado del BOE conserva el marcador (Derogado) de los artículos derogados, así que es normal y no se cuenta como hallazgo.
+- 1470 textos se repiten entre distintas oposiciones (normal: comparten leyes y ofimática).
+- 92 fichas mencionan artículos «derogados»: el texto consolidado del BOE conserva el marcador (Derogado) de los artículos derogados, así que es normal y no se cuenta como hallazgo.
