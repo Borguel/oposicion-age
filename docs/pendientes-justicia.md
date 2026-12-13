@@ -11,13 +11,18 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
   no salen en Test Oficial):
   - **Gestión**: PJC/64/2024, PJC/1437/2024 y PJC/1549/2025 (ordinario, incidencias y adicional).
   - **Auxilio**: PJC/64/2024, PJC/1437/2024 y PJC/1549/2025 (ordinario, incidencias y adicional).
+  - **Tramitación**: PJC/64/2024, PJC/1437/2024 y PJC/1549/2025 (1.er ejercicio test, 3.er ejercicio de ofimática, e incidencias).
+    El 2.º ejercicio (caso práctico) queda guardado aparte. Las incidencias de 2025 están en «A revisar» hasta que el Tribunal
+    publique la plantilla definitiva (hoy solo hay provisional).
 - Cada pregunta con su tema, la respuesta de la plantilla DEFINITIVA, las anuladas fuera y explicación de las 4 opciones.
 - Borrador web (noindex, sin enlazar): guías de los tres cuerpos y cuatro artículos de blog.
 - Zona **«A revisar»** en el panel admin (Preguntas → desplegable de estado): preguntas sin publicar que necesitan decisión.
 
 ## Pendiente (en orden aproximado)
-1. **Subir los exámenes que faltan**: Tramitación (todas las convocatorias) y las convocatorias anteriores de Gestión y Auxilio
-   (2015-2023, estabilización JUS/1327/2022). Cada lote: extraer → etiquetar → vigencia → cargar → explicaciones.
+1. **Convocatorias anteriores** (JUS/1166/2017, JUS/903/2019, JUS/1254/2022, estabilización JUS/1327/2022) de los tres cuerpos:
+   formatos distintos (varias «pruebas» por ejercicio, algunas sin cuadernillo). Hay que adaptar el extractor. Tampoco se pudo
+   cargar la prueba adicional de Tramitación 2024 (solo hay plantilla, no el cuadernillo con las preguntas).
+   Cada lote: extraer → etiquetar → vigencia → cargar → explicaciones.
 2. **Revisar las preguntas de «A revisar»** (panel admin → Preguntas): obsoletas por la Ley Orgánica 1/2025 dudosas, preguntas
    sobre normas que el temario aún no incluye (p. ej. Plan de Transparencia Judicial, Instrucción 2/2003 del CGPJ) y
    preguntas con explicación mínima («explicación por revisar»).
