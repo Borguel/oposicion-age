@@ -184,6 +184,34 @@ def reglamento_ue(ruta, titulo_base):
     return _cortar(titulo_base, bloques)
 
 
+def plan_transparencia(ruta):
+    """Plan de Transparencia Judicial (Acuerdo del Consejo de Ministros de 21-10-2005, BOE-A-2005-17951): no tiene
+    artículos, así que no se puede cargar como norma consolidada; se divide por sus apartados romanos (I a V)."""
+    txt = texto_pdf(ruta)
+    lineas = []
+    for ln in txt.splitlines():
+        s = ln.strip()
+        if re.match(r"^(Página \d+|BOLETÍN OFICIAL DEL ESTADO|LEGISLACIÓN CONSOLIDADA|Referencia: BOE-A-2005-17951|"
+                    r"TEXTO CONSOLIDADO|Última modificación: .*)$", s):
+            continue
+        if re.match(r"^(I|II|III|IV|V)\. [A-ZÁÉÍÓÚ][^.]{5,120}$", s):
+            lineas += ["", ln, ""]
+            continue
+        lineas.append(ln)
+    ps = _parrafos(lineas)
+    bloques, actual, enc = [], [], "Resolución de publicación y preámbulo"
+    for p in ps:
+        m = re.match(r"^(I|II|III|IV|V)\. ([A-ZÁÉÍÓÚ][^.]{5,120})$", p)
+        if m and actual:
+            bloques.append((enc, "\n\n".join(actual)))
+            actual, enc = [], f"{m.group(1)}. {m.group(2)}"
+        elif m:
+            enc = f"{m.group(1)}. {m.group(2)}"
+        actual.append(p)
+    bloques.append((enc, "\n\n".join(actual)))
+    return _cortar("Plan de Transparencia Judicial", bloques)
+
+
 def main(carpeta):
     def pdf(prefijo):
         return os.path.join(carpeta, next(f for f in os.listdir(carpeta) if f.startswith(prefijo)))
@@ -199,6 +227,13 @@ def main(carpeta):
         d["fuente"] = next(f for k, f in fuentes_inst if d["titulo"].startswith(k))
     with open(os.path.join(AQUI, "instrucciones_cgpj_informatica.json"), "w", encoding="utf-8") as fh:
         json.dump(inst, fh, ensure_ascii=False, indent=1)
+
+    plan = plan_transparencia(pdf("PLAN_TRANSPARENCIA"))
+    for d in plan:
+        d["fuente"] = ("Resolución de 28-10-2005 de la Secretaría de Estado de Justicia (BOE núm. 261, 01-11-2005, BOE-A-2005-17951): "
+                       "Acuerdo del Consejo de Ministros de 21-10-2005 por el que se aprueba el Plan de Transparencia Judicial, texto íntegro")
+    with open(os.path.join(AQUI, "plan_transparencia_judicial.json"), "w", encoding="utf-8") as fh:
+        json.dump(plan, fh, ensure_ascii=False, indent=1)
 
     reg = []
     for prefijo, titulo, fuente in [

@@ -22,3 +22,4 @@ _REG_UE = json.load(open(os.path.join(_AQUI, "reglamentos_ue_justicia.json"), en
 REGLAMENTO_CE_1896_2006 = _REG_UE["REGLAMENTO_CE_1896"]    # proceso monitorio europeo
 REGLAMENTO_CE_805_2004 = _REG_UE["REGLAMENTO_CE_805"]      # título ejecutivo europeo
 REGLAMENTO_UE_1215_2012 = _REG_UE["REGLAMENTO_UE_1215"]    # Bruselas I bis
+PLAN_TRANSPARENCIA_JUDICIAL = json.load(open(os.path.join(_AQUI, "plan_transparencia_judicial.json"), encoding="utf-8"))

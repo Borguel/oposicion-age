@@ -65,8 +65,6 @@ L52_1997 = ("BOE-A-1997-25338", "Ley 52/1997", "Asistencia Jurídica al Estado")
 RD996 = ("BOE-A-2003-15799", "Real Decreto 996/2003", "asistencia jurídica gratuita")
 
 # Lote 2 de documentos oficiales (13-12-2026): normas que SÍ están en la API consolidada del BOE.
-PLAN_TRANSP = ("BOE-A-2005-17951", "Plan de Transparencia Judicial (Acuerdo del Consejo de Ministros 21-10-2005)",
-               "Plan de Transparencia Judicial")
 RES_JORNADA_JUSTICIA = ("BOE-A-2026-19524", "Resolución de 15-09-2026 (jornada en Justicia)", "Resolución de 15 de septiembre de 2026")
 RES_JORNADA_1996 = ("BOE-A-1996-28064", "Resolución de 5-12-1996 (jornada, horarios y guardias)", "Resolución de 5 de diciembre de 1996")
 RES_JORNADA_AGE = ("BOE-A-2026-8287", "Resolución de 14-04-2026 (jornada AGE)", "Resolución de 14 de abril de 2026")
@@ -105,7 +103,10 @@ TOPICOS = {
     # En Tramitación y Auxilio el tema 8 incluye también la Justicia de Paz (programa oficial).
     "TRIB_INST_PAZ": {"fuentes": [f(LOPJ, [(26, 37), (84, 103)])], "propias": docs.REGLAMENTO_JUECES_DE_PAZ},
     "JUSTICIA_PAZ": {"fuentes": [f(LOPJ, [(99, 103), (434, 439)])], "propias": docs.REGLAMENTO_JUECES_DE_PAZ},
-    "CARTA": {"fuentes": [f(LOPJ, [(229, 236)]), f(JGRATUITA), f(RD996), f(PLAN_TRANSP)], "propias": docs.CARTA_DERECHOS},
+    "CARTA": {"fuentes": [f(LOPJ, [(229, 236)]), f(JGRATUITA), f(RD996)], "propias": docs.CARTA_DERECHOS},
+    # Gestión T10 y Tramitación T9 incluyen además «El plan de Transparencia Judicial» (Auxilio no).
+    "CARTA_PLAN": {"fuentes": [f(LOPJ, [(229, 236)]), f(JGRATUITA), f(RD996)],
+                   "propias": docs.CARTA_DERECHOS + docs.PLAN_TRANSPARENCIA_JUDICIAL},
     "OFICINA": {"fuentes": [f(LOPJ, [(435, 453)]), f(LO1_2025, [(14, 24)]), f(L18_2011), f(RD1065), f(L6_2020),
                             f(LO3_2018, [(1, 34)])],
                 "propias": docs.INSTRUCCIONES_CGPJ_INFORMATICA},
@@ -189,7 +190,7 @@ TOPICOS = {
 }
 
 # Tópico de cada tema (numeración oficial) y bloques (agrupación de la plataforma) de cada cuerpo.
-GESTION = ["CE", "IGUALDAD", "GOBIERNO", "TERRITORIAL", "UE", "PJ", "TRIB_SUP", "TRIB_INST", "JUSTICIA_PAZ", "CARTA",
+GESTION = ["CE", "IGUALDAD", "GOBIERNO", "TERRITORIAL", "UE", "PJ", "TRIB_SUP", "TRIB_INST", "JUSTICIA_PAZ", "CARTA_PLAN",
            "OFICINA", "LAJ", "CUERPOS", "CUERPOS_I", "CUERPOS_II", "SINDICAL",
            "PARTES", "REPRESENTACION", "JURISDICCION", "ACTOS", "RESOLUCIONES", "COM_TRIBUNALES", "COM_PARTES", "ARCHIVO",
            "DECL_PRELIM", "ORDINARIO", "VERBAL", "DIVISION", "MONITORIO", "MATRIMONIALES", "JV", "RECURSOS", "CASACION",
@@ -204,7 +205,7 @@ BLOQUES_GESTION = [("Organización del Estado", 1, 5),
                    ("Organización y funcionamiento de la Administración de Justicia", 6, 24),
                    ("Derecho procesal", 25, 68)]
 
-TRAMITACION = ["CE", "IGUALDAD", "GOBIERNO", "TERRITORIAL", "UE", "PJ", "TRIB_SUP", "TRIB_INST_PAZ", "CARTA", "OFICINA", "LAJ",
+TRAMITACION = ["CE", "IGUALDAD", "GOBIERNO", "TERRITORIAL", "UE", "PJ", "TRIB_SUP", "TRIB_INST_PAZ", "CARTA_PLAN", "OFICINA", "LAJ",
                "CUERPOS", "CUERPOS_I", "CUERPOS_II", "SINDICAL",
                "MASC_DECLARATIVOS", "EJEC_BASICO", "ESPECIALES_CIVIL", "JV", "PENAL_PROCEDIMIENTOS", "PENAL_LEVES_EJEC",
                "CA_TODO", "LAB_BASICO", "RECURSOS_CIVIL",

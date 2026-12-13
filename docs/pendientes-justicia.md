@@ -21,7 +21,7 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
 2. **Revisar las preguntas de «A revisar»** (panel admin → Preguntas): obsoletas por la Ley Orgánica 1/2025 dudosas, preguntas
    sobre normas que el temario aún no incluye (p. ej. Plan de Transparencia Judicial, Instrucción 2/2003 del CGPJ) y
    preguntas con explicación mínima («explicación por revisar»).
-3. **Lote 2 de documentos (recibido 13-12-2026)**: Plan de Transparencia Judicial, jornada y horarios, RDL 17/1977, Reglamento del
+3. **Lote 2 de documentos (recibido 13-12-2026)**: Plan de Transparencia Judicial (cargado como texto propio, no tiene artículos), jornada y horarios, RDL 17/1977, Reglamento del
    Registro Civil 1958, 7 instrucciones de la DGSJFP, Instrucciones 2/2003 y 1/2018 del CGPJ y los reglamentos UE 1896/2006,
    805/2004 y 1215/2012 ya están en las especificaciones. Falta: `preview` y `subir` de los tres temarios, re-etiquetar y
    regenerar explicaciones (el texto de las fichas cambia). Ley 52/1997 (asistencia jurídica al Estado, Gestión T18) añadida
