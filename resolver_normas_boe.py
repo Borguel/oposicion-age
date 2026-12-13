@@ -7,11 +7,23 @@ import json
 import cargar_temario_gace_iii1 as base
 
 NORMAS = [
-    ("Ley 8/1989 tasas (1)", "8/1989", "Precios Públicos"),
-    ("Ley 8/1989 tasas (2)", "8/1989", "Tasas"),
-    ("Ley 8/1989 tasas (3)", "13 de abril de 1989", "Tasas y Precios"),
-    ("Ley 58/2003", "58/2003", "General Tributaria"),
-    ("Ley Orgánica 3/1980", "3/1980", "Consejo de Estado, de 22 de abril"),
+    ("Ley de Enjuiciamiento Civil", "1/2000", "Enjuiciamiento Civil"),
+    ("Ley de Enjuiciamiento Criminal", "1882", "Enjuiciamiento Criminal"),
+    ("Ley reguladora jurisdicción social", "36/2011", "jurisdicción social"),
+    ("Ley del Registro Civil", "20/2011", "Registro Civil"),
+    ("Ley Jurisdicción Voluntaria", "15/2015", "Jurisdicción Voluntaria"),
+    ("Texto refundido Ley Concursal", "1/2020", "Concursal"),
+    ("LO Tribunal del Jurado", "5/1995", "Tribunal del Jurado"),
+    ("LO responsabilidad penal menores", "5/2000", "responsabilidad penal de los menores"),
+    ("Estatuto Orgánico Ministerio Fiscal", "50/1981", "Ministerio Fiscal"),
+    ("LO medidas eficiencia Justicia", "1/2025", "eficiencia del Servicio Público de Justicia"),
+    ("Reglamento ingreso provisión Cuerpos Generales Justicia", "1451/2005", "ingreso, provisión de puestos de trabajo y promoción profesional"),
+    ("Reglamento orgánico Cuerpos Generales", "1608/2005", "Reglamento Orgánico del Cuerpo de Gestión"),
+    ("Ley 18/2011 TIC Justicia", "18/2011", "tecnologías de la información y la comunicación en la Administración de Justicia"),
+    ("Ley Orgánica 5/2024 derecho de defensa", "5/2024", "Derecho de Defensa"),
+    ("Ley Orgánica 10/1995 Código Penal", "10/1995", "Código Penal"),
+    ("Ley 1/1996 asistencia jurídica gratuita", "1/1996", "Asistencia Jurídica Gratuita"),
+    ("Ley 5/2015?", "7/2015", "Registro Civil"),
 ]
 
 
