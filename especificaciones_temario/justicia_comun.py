@@ -67,7 +67,6 @@ RD996 = ("BOE-A-2003-15799", "Real Decreto 996/2003", "asistencia jurídica grat
 # Lote 2 de documentos oficiales (13-12-2026): normas que SÍ están en la API consolidada del BOE.
 RES_JORNADA_JUSTICIA = ("BOE-A-2026-19524", "Resolución de 15-09-2026 (jornada en Justicia)", "Resolución de 15 de septiembre de 2026")
 RES_JORNADA_1996 = ("BOE-A-1996-28064", "Resolución de 5-12-1996 (jornada, horarios y guardias)", "Resolución de 5 de diciembre de 1996")
-RES_JORNADA_AGE = ("BOE-A-2026-8287", "Resolución de 14-04-2026 (jornada AGE)", "Resolución de 14 de abril de 2026")
 RDL17_1977 = ("BOE-A-1977-6061", "Real Decreto-ley 17/1977", "relaciones de trabajo")
 RLRC = ("BOE-A-1958-18486", "Reglamento del Registro Civil (Decreto de 14-11-1958)", "Reglamento de la Ley del Registro Civil")
 INS_RC_2021 = ("BOE-A-2021-15391", "Instrucción DGSJFP 16-09-2021 (Registro Civil electrónico)", "Instrucción de 16 de septiembre de 2021")
@@ -113,7 +112,7 @@ TOPICOS = {
     "LAJ": {"fuentes": [f(LOPJ, [(440, 469)]), f(RD1608)]},
     "CUERPOS": {"fuentes": [f(LOPJ, [(470, 540)])]},
     "CUERPOS_I": {"fuentes": [f(LOPJ, [(470, 540)]), f(RD1451), f(RES_JORNADA_JUSTICIA), f(RES_JORNADA_1996),
-                              f(RES_JORNADA_AGE), f(TREBEP, [(47, 50)])]},
+                              f(TREBEP, [(47, 50)])], "propias": docs.RESOLUCION_JORNADA_AGE},
     "CUERPOS_II": {"fuentes": [f(LOPJ, [(470, 540)]), f(RD1451), f(RD796), f(TREBEP, [(85, 92), (93, 98)])]},
     "SINDICAL": {"fuentes": [f(CE, [28, 37]), f(LOLS), f(L9_1987), f(TREBEP, [(31, 46)]), f(LPRL), f(RDL17_1977)]},
     "PARTES": {"fuentes": [f(LEC, [(5, 22)])]},

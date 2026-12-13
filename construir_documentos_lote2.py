@@ -212,6 +212,33 @@ def plan_transparencia(ruta):
     return _cortar("Plan de Transparencia Judicial", bloques)
 
 
+def resolucion_jornada_age(ruta):
+    """Resolución de 14-04-2026 (jornada y horarios en la AGE, BOE-A-2026-8287): se divide por sus apartados 1 a 16."""
+    txt = texto_pdf(ruta)
+    lineas = []
+    for ln in txt.splitlines():
+        s = ln.strip()
+        if re.match(r"^(Página \d+|BOLETÍN OFICIAL DEL ESTADO|LEGISLACIÓN CONSOLIDADA|Referencia: BOE-A-2026-8287|"
+                    r"TEXTO CONSOLIDADO|Última modificación: .*)$", s):
+            continue
+        if re.match(r"^\d{1,2}\. [A-ZÁÉÍÓÚ][^\n]{3,100}\.$", s):
+            lineas += ["", ln, ""]
+            continue
+        lineas.append(ln)
+    ps = _parrafos(lineas)
+    bloques, actual, enc = [], [], "Preámbulo"
+    for p in ps:
+        m = re.match(r"^(\d{1,2})\. ([A-ZÁÉÍÓÚ][^\n]{3,100})\.$", p)
+        if m and actual:
+            bloques.append((enc, "\n\n".join(actual)))
+            actual, enc = [], f"{m.group(1)}. {m.group(2)}"
+        elif m:
+            enc = f"{m.group(1)}. {m.group(2)}"
+        actual.append(p)
+    bloques.append((enc, "\n\n".join(actual)))
+    return _cortar("Resolución de 14-04-2026 sobre jornada y horarios (AGE)", bloques)
+
+
 def main(carpeta):
     def pdf(prefijo):
         return os.path.join(carpeta, next(f for f in os.listdir(carpeta) if f.startswith(prefijo)))
@@ -234,6 +261,13 @@ def main(carpeta):
                        "Acuerdo del Consejo de Ministros de 21-10-2005 por el que se aprueba el Plan de Transparencia Judicial, texto íntegro")
     with open(os.path.join(AQUI, "plan_transparencia_judicial.json"), "w", encoding="utf-8") as fh:
         json.dump(plan, fh, ensure_ascii=False, indent=1)
+
+    jor = resolucion_jornada_age(pdf("RESOLUCION_14_04_2026"))
+    for d in jor:
+        d["fuente"] = ("Resolución de 14-04-2026 de la Secretaría de Estado de Función Pública (BOE núm. 92, 15-04-2026, "
+                       "BOE-A-2026-8287), texto consolidado íntegro")
+    with open(os.path.join(AQUI, "resolucion_jornada_age.json"), "w", encoding="utf-8") as fh:
+        json.dump(jor, fh, ensure_ascii=False, indent=1)
 
     reg = []
     for prefijo, titulo, fuente in [

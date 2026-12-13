@@ -23,3 +23,4 @@ REGLAMENTO_CE_1896_2006 = _REG_UE["REGLAMENTO_CE_1896"]    # proceso monitorio e
 REGLAMENTO_CE_805_2004 = _REG_UE["REGLAMENTO_CE_805"]      # título ejecutivo europeo
 REGLAMENTO_UE_1215_2012 = _REG_UE["REGLAMENTO_UE_1215"]    # Bruselas I bis
 PLAN_TRANSPARENCIA_JUDICIAL = json.load(open(os.path.join(_AQUI, "plan_transparencia_judicial.json"), encoding="utf-8"))
+RESOLUCION_JORNADA_AGE = json.load(open(os.path.join(_AQUI, "resolucion_jornada_age.json"), encoding="utf-8"))
