@@ -113,7 +113,7 @@ TOPICOS = {
     "VIOLENCIA_MUJER": {"fuentes": [f(LOPJ, [87]), f(LO1_2004, [(43, 72)])]},
     "MENORES": {"fuentes": [f(MENORES)]},
     "PENAL_LEVES": {"fuentes": [f(LECRIM, [(962, 977)])]},
-    "PENAL_RECURSOS": {"fuentes": [f(LECRIM, [(846, 954)])]},
+    "PENAL_RECURSOS": {"fuentes": [f(LECRIM, [(846, 934), (947, 954)])]},
     "PENAL_EJECUCION": {"fuentes": [f(LECRIM, [(983, 999)]), f(LOGP, [(76, 77)])]},
     "CA_ORGANIZACION": {"fuentes": [f(LJCA, [(1, 14)])]},
     "CA_PARTES": {"fuentes": [f(LJCA, [(18, 30)])]},
