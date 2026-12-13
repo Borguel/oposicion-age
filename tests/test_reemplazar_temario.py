@@ -151,3 +151,29 @@ def test_conservar_fichas_existentes_por_titulo_y_prefijo_distinto():
     assert ids == {"sub_div_001", "sub_n_001"}  # se conserva la de la Orden, se borra la de la LGSS
     r.aplicar(db, "Temario GACE", "bloque_06", "tema_05", "nuevo", fichas, spec["conservar"])  # idempotente
     assert {d.id for d in subs.stream()} == {"sub_div_001", "sub_n_001"}
+
+
+def test_aplicar_crea_bloque_y_tema_solo_si_se_pide_el_alta():
+    db = FakeFirestore()
+    fichas = [{"id": "sub_div_001", "titulo": "t", "texto": "x", "fuente": "f"}]
+    with pytest.raises(ValueError):
+        r.aplicar(db, "Temario Nuevo", "bloque_01", "tema_01", "Tema uno", fichas)
+    r.aplicar(db, "Temario Nuevo", "bloque_01", "tema_01", "Tema uno", fichas, None, {"bloque_01": "Bloque uno"})
+    assert db.collection("Temario Nuevo").document("bloque_01").get().to_dict()["titulo"] == "Bloque uno"
+    tema = db.collection("Temario Nuevo").document("bloque_01").collection("temas").document("tema_01")
+    assert tema.get().to_dict()["titulo"] == "Tema uno"
+    assert [d.id for d in tema.collection("subbloques").stream()] == ["sub_div_001"]
+
+
+def test_copias_excluyen_por_titulo():
+    origen = [("sub_1", {"titulo": "Internet", "texto": "a"}), ("sub_2", {"titulo": "Asistentes de IA: qué son", "texto": "b"})]
+    sel = r.seleccionar_copias(origen, {"coleccion": "c", "bloque": "b", "tema": "t", "prefijo_id": "sub_", "titulo_excluye": "Asistentes de IA", "minimo": 1})
+    assert [i for i, _ in sel] == ["sub_1"]
+
+
+def test_los_tres_cuerpos_de_justicia_cuadran_con_el_programa_oficial():
+    from especificaciones_temario import justicia_auxilio, justicia_gestion, justicia_tramitacion
+    assert len(justicia_gestion.TEMAS) == 68 and len(justicia_tramitacion.TEMAS) == 37 and len(justicia_auxilio.TEMAS) == 26
+    for m in (justicia_gestion, justicia_tramitacion, justicia_auxilio):
+        for spec in m.TEMAS.values():
+            assert spec["titulo"] and (spec["fuentes"] or spec["copias"])

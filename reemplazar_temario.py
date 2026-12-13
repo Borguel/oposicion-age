@@ -33,6 +33,8 @@ def seleccionar_copias(fichas_origen, c):
             continue
         if c.get("titulo_contiene") and c["titulo_contiene"].lower() not in (datos.get("titulo") or "").lower():
             continue
+        if c.get("titulo_excluye") and c["titulo_excluye"].lower() in (datos.get("titulo") or "").lower():
+            continue
         if c.get("articulos"):
             pedidos = set(c["articulos"])
             nums = {int(n) for n in _re.findall(r"(?m)^\s*Art[ií]culo\s+(\d+)\b", datos.get("texto") or "")}
@@ -97,9 +99,15 @@ def _conservada(datos, conservar):
     return any(c.lower() in t for c in (conservar or []))
 
 
-def aplicar(db, coleccion, bloque, tema, titulo_oficial, fichas, conservar=None):
+def aplicar(db, coleccion, bloque, tema, titulo_oficial, fichas, conservar=None, crear_bloques=None):
+    """`crear_bloques` ({bloque_id: título}): si se pasa, el bloque y el tema se CREAN cuando no existen
+    (alta de una oposición nueva); sin él, un tema inexistente es un error y no se crea nada."""
     tema_ref, subs = _refs(db, coleccion, bloque, tema)
     snap = tema_ref.get()
+    if not snap.exists and crear_bloques is not None:
+        db.collection(coleccion).document(bloque).set({"titulo": crear_bloques[bloque]})
+        tema_ref.set({"titulo": titulo_oficial})
+        snap = tema_ref.get()
     if not snap.exists:
         raise ValueError(f"{coleccion}/{bloque}/{tema} no existe: no se crea nada.")
     fecha = datetime.utcnow().isoformat()
@@ -153,7 +161,8 @@ def main():
     if args.subir:
         for ruta, (spec, fichas) in construidos.items():
             bloque, tema = ruta.split("/")
-            n = aplicar(db, modulo.COLECCION, bloque, tema, spec["titulo"], fichas, spec.get("conservar"))
+            n = aplicar(db, modulo.COLECCION, bloque, tema, spec["titulo"], fichas, spec.get("conservar"),
+                         getattr(modulo, "BLOQUES", None))
             print(f"✅ {modulo.COLECCION}/{ruta}: {n} fichas anteriores guardadas en {COL_BACKUP}; {len(fichas)} nuevas.")
 
 
