@@ -149,7 +149,10 @@ _MODELO = "deepseek-v4-flash"
 # subbloques -- nunca corta un artículo a mitad -- para poder recuperar en
 # tiempo de lectura el texto exacto de UN artículo dentro de un subbloque
 # (que puede agrupar varios artículos consecutivos de la misma norma).
-_PATRON_ARTICULO = re.compile(r"Art[íi]culo\s+(\d+)\s*(?:bis|ter)?\.")
+# Sufijos latinos de los artículos intercalados (bis, ter, quáter... duodecies): sin ellos, el texto
+# de un «Artículo 367 quáter.» quedaba pegado al fragmento del artículo anterior.
+_PATRON_ARTICULO = re.compile(
+    r"Art[íi]culo\s+(\d+)\s*(?:bis|ter|qu[aá]ter|quinquies|sex[t]?ies|septies|octies|nonies|decies|undecies|duodecies)?\.")
 
 _DESCRIPCION_TIPO_PREGUNTA = {
     "memoria_literal": (
