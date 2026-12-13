@@ -196,3 +196,13 @@ def test_tramo_derogado_agrupado_en_un_bloque_resumen_cuenta_como_cubierto():
     assert [i for i, _ in elegidos] == ["a", "c"]
     cubiertos = set().union(*(boe_texto.numeros_articulo(t) for _, t in elegidos))
     assert [i for i, _ in boe_texto.rangos_pendientes(filas, [(46, 51)], cubiertos)] == ["b"]
+
+
+def test_bloque_resumen_con_guion_cubre_su_rango():
+    import boe_texto
+    assert boe_texto.numeros_articulo("Artículos 48 - 50") == {48, 49, 50}
+    filas = [("a", "Artículo 47"), ("b", "Artículos 48 - 50"), ("c", "Artículo 51")]
+    elegidos = boe_texto.seleccionar(filas, [(47, 51)])
+    assert [i for i, _ in elegidos] == ["a", "c"]
+    cubiertos = set().union(*(boe_texto.numeros_articulo(t) for _, t in elegidos))
+    assert [i for i, _ in boe_texto.rangos_pendientes(filas, [(47, 51)], cubiertos)] == ["b"]

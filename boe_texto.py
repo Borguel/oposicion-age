@@ -84,7 +84,7 @@ def numero_articulo(titulo_bloque):
 def numeros_articulo(titulo_bloque):
     """Números que cubre un bloque: «Artículo 5» -> {5}; «Artículos 49 y 50» -> {49, 50}; «Artículos 3, 4 y 5» -> {3, 4, 5}."""
     t = titulo_bloque or ""
-    m = re.match(r"^Art[ií]culos\s+(\d+)\s+a\s+(\d+)\b", t, re.I)
+    m = re.match(r"^Art[ií]culos\s+(\d+)\s*(?:a|-|–|—)\s*(\d+)\b", t, re.I)
     if m and int(m.group(1)) <= int(m.group(2)):
         return set(range(int(m.group(1)), int(m.group(2)) + 1))
     if re.match(r"^Art[ií]culos\s", t, re.I):
@@ -121,7 +121,7 @@ def seleccionar(filas, articulos=None, desde=None, hasta=None):
         es_apartado_ordinal = pedidos is None and bool(_APARTADO_ORDINAL.match(t) or re.fullmatch(r"\d{1,3}\.?", t.strip()))  # órdenes: «Primero», «Segundo»...
         if not es_apartado_ordinal and not re.match(r"^Art([ií]culos?)?\.?\s", t, re.I):
             continue
-        if re.match(r"^Art[ií]culos\s", t, re.I) and re.search(r"\sa\s", t):
+        if re.match(r"^Art[ií]culos\s", t, re.I) and re.search(r"\s(?:a|-|–|—)\s", t):
             continue  # bloque-resumen «Artículos X a Y»: duplicaría (o sustituye) a los artículos sueltos
         if pedidos is not None and not (numeros_articulo(t) & pedidos):
             continue
@@ -138,7 +138,7 @@ def rangos_pendientes(filas, articulos, cubiertos):
     faltan = pedidos - cubiertos
     salida = []
     for i, t in filas:
-        if re.match(r"^Art[ií]culos\s+\d+\s+a\s+\d+", t, re.I) and (numeros_articulo(t) & faltan):
+        if re.match(r"^Art[ií]culos\s+\d+\s*(?:a|-|–|—)\s*\d+", t, re.I) and (numeros_articulo(t) & faltan):
             salida.append((i, t))
     return salida
 
