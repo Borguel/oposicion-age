@@ -588,6 +588,12 @@ def _ejecutar_verificacion(db, aplicar):
             for p in problemas:
                 print(f"   - {p}")
 
+    if invalidas and os.getenv("EXPLICACIONES_LISTAR_INVALIDAS"):
+        print("\n" + "=" * 70)
+        print(f"Listado completo de inválidas ({len(invalidas)}): doc_id | primer problema")
+        for oposicion, item, _estado, problemas in sorted(invalidas, key=lambda r: r[1]["doc_id"]):
+            print(f"INVALIDA {item['doc_id']} | {(problemas[0] if problemas else '')[:260]}")
+
     if not aplicar:
         print("\n" + "=" * 70)
         print("(modo AUDITORÍA: no se ha escrito nada en Firestore. "
