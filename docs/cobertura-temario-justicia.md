@@ -27,7 +27,7 @@ Ninguno: los documentos de los lotes 1 y 2 están integrados en las especificaci
 | 15 | Cuerpos Generales (II) | Ley Orgánica 6/1985 (arts. 470-540); Real Decreto 1451/2005; Real Decreto 796/2005; RDLeg 5/2015 (EBEP) (arts. 85-92, 93-98) |  |
 | 16 | Libertad sindical | Constitución Española (arts. 28, 37); Ley Orgánica 11/1985; Ley 9/1987; RDLeg 5/2015 (EBEP) (arts. 31-46); Ley 31/1995; Real Decreto-ley 17/1977 |  |
 | 17 | Las partes en el proceso civil | Ley 1/2000 (arts. 5-22) |  |
-| 18 | Representación, legitimación y asistencia letrada | Ley 1/2000 (arts. 10-11, 23-35); Ley Orgánica 5/2024; Ley 1/1996; Real Decreto 996/2003 |  |
+| 18 | Representación, legitimación y asistencia letrada | Ley 1/2000 (arts. 10-11, 23-35); Ley Orgánica 5/2024; Ley 1/1996; Real Decreto 996/2003; Ley 52/1997 |  |
 | 19 | Jurisdicción y competencia | Ley 1/2000 (arts. 36-128) |  |
 | 20 | Los actos procesales | Ley 1/2000 (arts. 129-148, 225-231, 236-240); Reglamento 1/2005 (CGPJ) |  |
 | 21 | Las resoluciones judiciales | Ley 1/2000 (arts. 178-224, 225-235, 236-240); Ley de Enjuiciamiento Criminal (arts. 141-165); Ley Orgánica 6/1985 (arts. 237-261) |  |

@@ -24,8 +24,8 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
 3. **Lote 2 de documentos (recibido 13-12-2026)**: Plan de Transparencia Judicial, jornada y horarios, RDL 17/1977, Reglamento del
    Registro Civil 1958, 7 instrucciones de la DGSJFP, Instrucciones 2/2003 y 1/2018 del CGPJ y los reglamentos UE 1896/2006,
    805/2004 y 1215/2012 ya están en las especificaciones. Falta: `preview` y `subir` de los tres temarios, re-etiquetar y
-   regenerar explicaciones (el texto de las fichas cambia). Todavía por localizar en el BOE: Ley 52/1997 (asistencia jurídica
-   al Estado, Gestión T18) y RD 1184/2006 (Comisión Nacional de Estadística Judicial).
+   regenerar explicaciones (el texto de las fichas cambia). Ley 52/1997 (asistencia jurídica al Estado, Gestión T18) añadida
+   (BOE-A-1997-25338; preview del tema 18 pendiente). RD 1184/2006 (Estadística Judicial) no figura en el programa oficial: no se añade.
 4. **Rellenar `simulacro_oficial`** de cada cuerpo (nº de preguntas, tiempo y penalización) con las bases de la convocatoria.
    Dato verificado de la prueba adicional de Auxilio 2025: 50 preguntas + 3 de reserva, 45 minutos, error resta 0,25.
 5. **Temario**: revisar Justicia de Paz (fino), el texto del Reglamento 3/1995 (transcrito a mano de un escaneo: debe leerlo una

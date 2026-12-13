@@ -61,6 +61,7 @@ RD1774 = ("BOE-A-2004-15601", "Real Decreto 1774/2004", "5/2000")
 RD796 = ("BOE-A-2005-12703", "Real Decreto 796/2005", "régimen disciplinario")
 L6_2020 = ("BOE-A-2020-14046", "Ley 6/2020", "confianza")
 LO3_2018 = ("BOE-A-2018-16673", "Ley Orgánica 3/2018", "Protección de Datos")
+L52_1997 = ("BOE-A-1997-25338", "Ley 52/1997", "Asistencia Jurídica al Estado")
 RD996 = ("BOE-A-2003-15799", "Real Decreto 996/2003", "asistencia jurídica gratuita")
 
 # Lote 2 de documentos oficiales (13-12-2026): normas que SÍ están en la API consolidada del BOE.
@@ -115,7 +116,7 @@ TOPICOS = {
     "CUERPOS_II": {"fuentes": [f(LOPJ, [(470, 540)]), f(RD1451), f(RD796), f(TREBEP, [(85, 92), (93, 98)])]},
     "SINDICAL": {"fuentes": [f(CE, [28, 37]), f(LOLS), f(L9_1987), f(TREBEP, [(31, 46)]), f(LPRL), f(RDL17_1977)]},
     "PARTES": {"fuentes": [f(LEC, [(5, 22)])]},
-    "REPRESENTACION": {"fuentes": [f(LEC, [(10, 11), (23, 35)]), f(DEFENSA), f(JGRATUITA), f(RD996)]},
+    "REPRESENTACION": {"fuentes": [f(LEC, [(10, 11), (23, 35)]), f(DEFENSA), f(JGRATUITA), f(RD996), f(L52_1997)]},
     "JURISDICCION": {"fuentes": [f(LEC, [(36, 128)])]},
     "ACTOS": {"fuentes": [f(LEC, [(129, 148), (225, 231), (236, 240)]), f(REGLAMENTO_1_2005)]},
     "RESOLUCIONES": {"fuentes": [f(LEC, [(178, 224), (225, 235), (236, 240)]), f(LECRIM, [(141, 165)]),
