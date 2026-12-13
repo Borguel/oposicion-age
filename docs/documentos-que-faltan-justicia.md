@@ -1,5 +1,8 @@
 # Documentos que faltan para completar el temario de Justicia
 
+> **Actualización 13-12-2026:** los documentos de los apartados A, B y C ya se han recibido (lote 2) y están integrados en
+> `especificaciones_temario/justicia_comun.py`. Esta lista se conserva como histórico de lo que se pidió.
+
 Todo lo que está en el BOE consolidado (leyes, reales decretos…) lo cargo yo directamente desde la API del BOE. Lo de abajo es lo que
 **no puedo descargar yo** (no está en el BOE consolidado, es un documento de otro organismo o no he podido localizar su identificador).
 Se piden en PDF (o texto) **oficial y vigente a fecha de hoy**; si el documento ha tenido modificaciones, la versión consolidada.
