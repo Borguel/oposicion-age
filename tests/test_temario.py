@@ -231,3 +231,12 @@ def test_avisos_oficiales_ignora_los_de_otra_oposicion(client, db, usuario_auten
     assert resp.get_json()["avisos"] == []
 
 
+
+
+def test_las_oposiciones_de_justicia_estan_ocultas_para_quien_no_tiene_acceso(client, db):
+    resp = client.get("/oposiciones-disponibles")
+    ids = {o["id"] for o in resp.get_json()["oposiciones"]}
+    assert not ids & {"AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"}
+    from oposiciones import OPOSICIONES
+    for oid in ("AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"):
+        assert OPOSICIONES[oid]["oculta"] is True

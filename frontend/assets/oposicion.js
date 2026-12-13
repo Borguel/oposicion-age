@@ -19,7 +19,10 @@ export const OPOSICIONES = [
 // selector de quien ya tenga acceso concedido, ver
 // obtenerOposicionesVisiblesDelUsuario más abajo.
 const OPOSICIONES_OCULTAS = [
-  { id: "METRO", nombre: "Agente de Movilidad (Metro de Madrid)", siglas: "Metro" }
+  { id: "METRO", nombre: "Agente de Movilidad (Metro de Madrid)", siglas: "Metro" },
+  { id: "AUXILIO_JUDICIAL", nombre: "Auxilio Judicial (Justicia, C2)", siglas: "Auxilio Judicial" },
+  { id: "TRAMITACION_PROCESAL", nombre: "Tramitación Procesal (Justicia, C1)", siglas: "Tramitación" },
+  { id: "GESTION_PROCESAL", nombre: "Gestión Procesal (Justicia, A2)", siglas: "Gestión Procesal" }
 ];
 
 const CATALOGO_COMPLETO = [...OPOSICIONES, ...OPOSICIONES_OCULTAS];

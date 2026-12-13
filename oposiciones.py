@@ -55,6 +55,29 @@ OPOSICIONES = {
         # desde el panel admin (PATCH /admin/api/usuarios/<uid>/plan).
         "oculta": True,
     },
+    # --- Cuerpos Generales de la Administración de Justicia (turno libre) ---------------------
+    # Programa oficial: Orden PJC/1549/2025 (BOE 30-12-2025), Anexo VI. Dadas de alta OCULTAS
+    # (como METRO) mientras se prepara el contenido: solo las ve quien tenga acceso concedido
+    # desde el panel admin. Para publicarlas: quitar "oculta" y mover la entrada de
+    # OPOSICIONES_OCULTAS a OPOSICIONES en frontend/assets/oposicion.js.
+    "AUXILIO_JUDICIAL": {
+        "nombre": "Cuerpo de Auxilio Judicial de la Administración de Justicia (C2)",
+        "coleccion_temario": "Temario Auxilio Judicial",
+        "simulacro_oficial": None,
+        "oculta": True,
+    },
+    "TRAMITACION_PROCESAL": {
+        "nombre": "Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia (C1)",
+        "coleccion_temario": "Temario Tramitación Procesal",
+        "simulacro_oficial": None,
+        "oculta": True,
+    },
+    "GESTION_PROCESAL": {
+        "nombre": "Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia (A2)",
+        "coleccion_temario": "Temario Gestión Procesal",
+        "simulacro_oficial": None,
+        "oculta": True,
+    },
 }
 
 OPOSICION_POR_DEFECTO = "AGE"

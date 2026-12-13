@@ -1160,7 +1160,7 @@ async function renderAnalitica() {
   const peores = temas.filter((t) => t.respondidas >= 20)
     .sort((a, b) => (a.tasa_acierto ?? 101) - (b.tasa_acierto ?? 101)).slice(0, 10);
 
-  const ETIQUETA_OPOSICION = { AGE: "AGE", GACE: "GACE", AUXILIAR: "Auxiliar", METRO: "Metro" };
+  const ETIQUETA_OPOSICION = { AGE: "AGE", GACE: "GACE", AUXILIAR: "Auxiliar", METRO: "Metro", AUXILIO_JUDICIAL: "Auxilio Judicial", TRAMITACION_PROCESAL: "Tramitación", GESTION_PROCESAL: "Gestión Procesal" };
   const bancoHtml = !banco ? "" : `
     <div class="age-card admin-bloque">
       <h3>Banco de preguntas IA (Test Personalizado)</h3>
@@ -1448,6 +1448,9 @@ const CATALOGO_OPOSICIONES_PLANES = [
   { id: "GACE", nombre: "GACE — Gestión de la Administración Civil" },
   { id: "AUXILIAR", nombre: "Auxiliar Administrativo del Estado" },
   { id: "METRO", nombre: "Metro de Madrid (oculta)" },
+  { id: "AUXILIO_JUDICIAL", nombre: "Auxilio Judicial — Justicia C2 (oculta)" },
+  { id: "TRAMITACION_PROCESAL", nombre: "Tramitación Procesal — Justicia C1 (oculta)" },
+  { id: "GESTION_PROCESAL", nombre: "Gestión Procesal — Justicia A2 (oculta)" },
 ];
 
 const ESTADO_SUSCRIPCION_LABEL = {
@@ -1581,7 +1584,7 @@ function modalCrearUsuario() {
         <select class="age-input" id="nu-plan"><option value="">Gratis</option><option value="basico">Básico</option><option value="premium">Premium</option></select>
       </div>
       <div><label for="nu-oposicion">Para la oposición</label>
-        <select class="age-input" id="nu-oposicion"><option value="AGE">AGE</option><option value="GACE">GACE</option><option value="AUXILIAR">Auxiliar</option><option value="METRO">Metro</option></select>
+        <select class="age-input" id="nu-oposicion"><option value="AGE">AGE</option><option value="GACE">GACE</option><option value="AUXILIAR">Auxiliar</option><option value="METRO">Metro</option><option value="AUXILIO_JUDICIAL">Auxilio Judicial</option><option value="TRAMITACION_PROCESAL">Tramitación Procesal</option><option value="GESTION_PROCESAL">Gestión Procesal</option></select>
       </div>
     </div>
     <label class="admin-rol-check" style="margin-top:12px;"><input type="checkbox" id="nu-verificado"> <span>Marcar email como verificado</span></label>
