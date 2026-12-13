@@ -186,3 +186,13 @@ def test_bloques_plurales_cubren_varios_articulos():
     assert boe_texto.numeros_articulo("Artículo 16 bis") == {16}
     filas = [("a", "Artículos 49 y 50"), ("b", "Artículo 51")]
     assert [i for i, _ in boe_texto.seleccionar(filas, [(50, 50)])] == ["a"]
+
+
+def test_tramo_derogado_agrupado_en_un_bloque_resumen_cuenta_como_cubierto():
+    import boe_texto
+    assert boe_texto.numeros_articulo("Artículos 47 a 50") == {47, 48, 49, 50}
+    filas = [("a", "Artículo 46"), ("b", "Artículos 47 a 50"), ("c", "Artículo 51")]
+    elegidos = boe_texto.seleccionar(filas, [(46, 51)])
+    assert [i for i, _ in elegidos] == ["a", "c"]
+    cubiertos = set().union(*(boe_texto.numeros_articulo(t) for _, t in elegidos))
+    assert [i for i, _ in boe_texto.rangos_pendientes(filas, [(46, 51)], cubiertos)] == ["b"]

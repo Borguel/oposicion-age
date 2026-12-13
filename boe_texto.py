@@ -84,6 +84,9 @@ def numero_articulo(titulo_bloque):
 def numeros_articulo(titulo_bloque):
     """Números que cubre un bloque: «Artículo 5» -> {5}; «Artículos 49 y 50» -> {49, 50}; «Artículos 3, 4 y 5» -> {3, 4, 5}."""
     t = titulo_bloque or ""
+    m = re.match(r"^Art[ií]culos\s+(\d+)\s+a\s+(\d+)\b", t, re.I)
+    if m and int(m.group(1)) <= int(m.group(2)):
+        return set(range(int(m.group(1)), int(m.group(2)) + 1))
     if re.match(r"^Art[ií]culos\s", t, re.I):
         nums = {int(n) for n in re.findall(r"\d+", t)}
         if nums:
@@ -126,6 +129,20 @@ def seleccionar(filas, articulos=None, desde=None, hasta=None):
     return elegidos
 
 
+def rangos_pendientes(filas, articulos, cubiertos):
+    """Bloques-resumen «Artículos X a Y» que cubren números pedidos que ningún bloque suelto cubre
+    (p. ej. un tramo entero derogado que el BOE agrupa en un solo bloque)."""
+    pedidos = _pedidos(articulos)
+    if pedidos is None:
+        return []
+    faltan = pedidos - cubiertos
+    salida = []
+    for i, t in filas:
+        if re.match(r"^Art[ií]culos\s+\d+\s+a\s+\d+", t, re.I) and (numeros_articulo(t) & faltan):
+            salida.append((i, t))
+    return salida
+
+
 def esta_derogado(texto):
     """Bloque que el BOE conserva solo como constancia de que está derogado/suprimido (texto corto)."""
     return len(texto) < 600 and bool(_DEROGADO.search(texto))
@@ -156,7 +173,10 @@ def descargar(boe_id, articulos=None, desde=None, hasta=None):
     """(titulo_norma, [(id, titulo_bloque, texto)], omitidos, derogados). Los bloques derogados
     NO se incluyen en el texto (un temario no debe estudiar artículos derogados)."""
     titulo = titulo_norma(boe_id)
-    elegidos = seleccionar(indice(boe_id), articulos, desde, hasta)
+    filas = indice(boe_id)
+    elegidos = seleccionar(filas, articulos, desde, hasta)
+    cubiertos = set().union(set(), *(numeros_articulo(t) for _, t in elegidos))
+    elegidos = elegidos + rangos_pendientes(filas, articulos, cubiertos)
     bloques, omitidos, derogados = [], [], []
     for i, t in elegidos:
         try:
