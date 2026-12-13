@@ -1,0 +1,657 @@
+{
+ "cuerpo": "Auxilio Judicial (C2)",
+ "convocatoria": "PJC/1549/2025",
+ "examen": "ordinario",
+ "ejercicio": "2",
+ "modelo": "A",
+ "notas": "casos prácticos de diligencia judicial",
+ "enunciado_caso": "CASO PRÁCTICO 1 – AUXILIO JUDICIAL ORDEN PJC/1549/2025, DE 22 DE DICIEMBRE. Don Juan Sánchez Hernández, Procurador de los Tribunales, en nombre y representación de Doña Lucrecia Rojas Blanco y bajo la dirección letrada de Doña Ana Ibarrondo Alto, interpuso Demanda frente a la resolución de fecha 7 mayo de 2026, dictada por la Viceconsejería de Medio Ambiente, Agricultura y Ordenación del Territorio de la Comunidad de Madrid, por la que se desestima el recurso de alzada interpuesto contra la resolución de la Dirección General de Agricultura, Ganadería y Alimentación de la Comunidad de Madrid, declarándose responsable a la Sra. Rojas Blanco por el abandono de un animal de compañía y se le sanciona por la comisión de una infracción tipificada como muy grave en la Ley 4/2016, de 22 de julio, de Protección de los Animales de Compañía de la Comunidad de Madrid y se le impone una multa de 9.001 euros. Doña Lucrecia Rojas Blanco tiene su domicilio en la Calle Duquesa de Pastrana número 8 de Sigüenza (Guadalajara). La cuantía del procedimiento se fijó por el letrado de la Administración de Justicia en 9.001 euros.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO 1 – AUXILIO JUDICIAL ORDEN PJC/1549/2025, DE 22 DE DICIEMBRE. Don Juan Sánchez Hernández, Procurador de los Tribunales, en nombre y representación de Doña Lucrecia Rojas Blanco y bajo la dirección letrada de Doña Ana Ibarrondo Alto, interpuso Demanda frente a la resolución de fecha 7 mayo de 2026, dictada por la Viceconsejería de Medio Ambiente, Agricultura y Ordenación del Territorio de la Comunidad de Madrid, por la que se desestima el recurso de alzada interpuesto contra la resolución de la Dirección General de Agricultura, Ganadería y Alimentación de la Comunidad de Madrid, declarándose responsable a la Sra. Rojas Blanco por el abandono de un animal de compañía y se le sanciona por la comisión de una infracción tipificada como muy grave en la Ley 4/2016, de 22 de julio, de Protección de los Animales de Compañía de la Comunidad de Madrid y se le impone una multa de 9.001 euros. Doña Lucrecia Rojas Blanco tiene su domicilio en la Calle Duquesa de Pastrana número 8 de Sigüenza (Guadalajara). La cuantía del procedimiento se fijó por el letrado de la Administración de Justicia en 9.001 euros."
+  },
+  {
+   "num": 2,
+   "enunciado": "CASO PRÁCTICO 2 - AUXILIO JUDICIAL ORDEN PJC/1549/2025, DE 22 DE DICIEMBRE. Dª. Miriam Muñoz García, mayor de edad, con domicilio a efectos de notificaciones en la calle Mayor nº 5 de Segovia, actuando en su propio nombre y derecho, presenta demanda de despido nulo con vulneración de derechos fundamentales y, de forma subsidiaria, despido improcedente contra la empresa Verde Light, con domicilio social en Calle Balmes nº 32 de Barcelona, en la persona de su representante legal, desempeñando sus servicios en el centro situado en Avenida de la Albufera nº 45 de Madrid, y en la directora de recursos humanos Dª Josefina Pérez Martín con domicilio en el citado centro de trabajo. También es parte el Ministerio Fiscal. La trabajadora ostenta la cualidad de representante sindical de los trabajadores. La Sra. Muñoz ha venido prestando servicios en la citada mercantil desde el día 3/06/2024 con un contrato de trabajo indefinido, con la categoría de auxiliar administrativo percibiendo un salario bruto mensual de 1.400 euros con absoluta diligencia y profesionalidad. El día 7/01/2025 comunica a la Sra. Pérez, su incorporación de la baja por maternidad y como consecuencia de ello, durante los tres meses posteriores sufre varios episodios de hostigamiento y trato degradante lo que le provoca un estado de ansiedad y deterioro emocional, causando finalmente con fecha 7/04/2025 baja por incapacidad temporal. Con fecha 20/06/2025, cinco días después de incorporarse de la citada baja, la empresa le comunica el despido disciplinario basado en incumplimiento grave y culpable de la trabajadora por supuestas faltas graves, según la carta de despido que adjunta. Con posterioridad las partes acuden al preceptivo acto de conciliación ante el Servicio de Mediación, Arbitraje y Conciliación (SMAC) cuyo resultado es celebrado sin avenencia. La demandante solicita la nulidad del despido por vulneración de derechos fundamentales, siendo totalmente discriminatorio ya que el verdadero motivo del despido es su reciente maternidad, así como a una indemnización adicional de 10.000 euros por los daños morales y perjuicios sufridos y, de forma subsidiaria, despido improcedente con las consecuencias legales inherentes a dicha declaración. La Sección de lo Social del Tribunal de Instancia competente, dicta sentencia estimatoria contra la empresa Verde Light declarando el despido improcedente absolviendo a la Sra. Pérez Martín de todas las pretensiones ejercitadas."
+  }
+ ],
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "De conformidad con el artículo 14.1 de la Ley reguladora de la Jurisdicción Contencioso-administrativa será competente con carácter general el órgano jurisdiccional:",
+   "opciones": {
+    "A": "En cuya circunscripción tenga su sede el órgano que hubiere dictado la disposición o el acto originario impugnado.",
+    "B": "En cuya circunscripción tenga el demandante su domicilio.",
+    "C": "A elección del demandante, el juzgado o tribunal en cuya circunscripción tenga aquél su domicilio o se halle la sede del órgano autor del acto originario impugnado.",
+    "D": "A elección del demandado, el juzgado o tribunal en cuya circunscripción tenga aquél su domicilio o se halle la sede del órgano autor del acto originario impugnado."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 106,
+   "pregunta": "Doña Lucrecia Rojas Blanco:",
+   "opciones": {
+    "A": "Podrá conferir su representación a un procurador y deberá estar asistida, en todo caso, por abogado.",
+    "B": "Deberá estar representada por procurador y asistida por abogado.",
+    "C": "No es preceptiva la intervención de abogado.",
+    "D": "Es preceptiva la intervención de procurador."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 107,
+   "pregunta": "En el presente caso, la demanda deberá sustanciarse por los trámites del procedimiento:",
+   "opciones": {
+    "A": "Ordinario.",
+    "B": "Abreviado.",
+    "C": "Protección de Derechos Fundamentales.",
+    "D": "Monitorio."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 108,
+   "pregunta": "En el supuesto de que el Sr. Sánchez Hernández no acompañe con su demanda copia de la resolución de fecha 7 de mayo 2026, conforme a lo dispuesto en el artículo 45 de la Ley reguladora de la Jurisdicción Contencioso-administrativa:",
+   "opciones": {
+    "A": "Se requerirá a la Administración demandada para que remita la resolución junto con el expediente administrativo.",
+    "B": "Se requerirá a la Administración demandada para que aporte copia de la resolución impugnada.",
+    "C": "Se requerirá al actor para que en el plazo de diez días aporte la copia de la resolución impugnada.",
+    "D": "Se requerirá al actor para que en el plazo de quince días aporte la copia de la resolución impugnada."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 109,
+   "pregunta": "El plazo para la interposición del recurso contencioso–administrativo por la Sra. Lucrecia Rojas Blanco es de:",
+   "opciones": {
+    "A": "Dos meses contados desde el día siguiente al de la notificación de la resolución dictada por la Viceconsejería, según lo establecido en el artículo 45 de la Ley Reguladora de la Jurisdicción Contencioso-Administrativa.",
+    "B": "Dos meses contados desde el día siguiente al de la notificación de la resolución dictada por la Viceconsejería, según lo establecido en el artículo 46 de la Ley Reguladora de la Jurisdicción Contencioso-Administrativa.",
+    "C": "Dos meses contados desde la notificación de la resolución dictada por la Viceconsejería, según lo establecido en el artículo 45 de la Ley Reguladora de la Jurisdicción Contencioso-Administrativa.",
+    "D": "Dos meses contados desde la notificación de la resolución dictada por la Viceconsejería, según lo establecido en el artículo 46 de la Ley Reguladora de la Jurisdicción Contencioso-Administrativa."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 110,
+   "pregunta": "De conformidad con el artículo 57 de la Ley reguladora de la Jurisdicción Contencioso-administrativa si el demandado solicita la inadmisión del recurso y el juez o tribunal no han hecho uso de la facultad que le atribuye el artículo 61 de la citada Ley, se dará traslado al demandante para alegaciones:",
+   "opciones": {
+    "A": "En todo caso.",
+    "B": "En ningún caso.",
+    "C": "Si en los escritos de demanda y contestación se solicita el recibimiento a prueba.",
+    "D": "Si el actor pide por otrosí en su demanda que el recurso se falle sin necesidad de recibimiento a prueba ni tampoco de vista o conclusiones y la parte demandada no se opone."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 111,
+   "pregunta": "En el presente caso práctico, la resolución por la que se acuerde celebrar vista, en su caso, se adoptará mediante:",
+   "opciones": {
+    "A": "Auto y no será recurrible.",
+    "B": "Auto y será recurrible en reposición.",
+    "C": "Decreto y será recurrible en reposición.",
+    "D": "Decreto y no será recurrible."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 112,
+   "pregunta": "En el presente caso, recibido el expediente administrativo, se entregará al:",
+   "opciones": {
+    "A": "Actor, para que pueda hacer alegaciones en el acto de la vista.",
+    "B": "Actor, para que pueda hacer alegaciones por escrito.",
+    "C": "Demandado, para que pueda hacer alegaciones en el acto de la vista.",
+    "D": "Demandado, para que pueda hacer alegaciones por escrito."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 113,
+   "pregunta": "En el supuesto de que, en el presente caso, al acto de la vista no compareciere la parte actora:",
+   "opciones": {
+    "A": "Se suspenderá la vista.",
+    "B": "Proseguirá la vista.",
+    "C": "Se la tendrá por desistida del recurso sin condena en costas.",
+    "D": "Se la tendrá por desistida del recurso y se le condenará en costas."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 114,
+   "pregunta": "En el supuesto de celebrarse la vista, la sentencia se dictará en el plazo de:",
+   "opciones": {
+    "A": "5 días.",
+    "B": "10 días.",
+    "C": "15 días.",
+    "D": "20 días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 115,
+   "pregunta": "En el presente caso, si la sentencia que se dicte fuera desestimatoria, las partes podrán interponer:",
+   "opciones": {
+    "A": "Recurso de reposición.",
+    "B": "Recurso de súplica.",
+    "C": "Recurso de apelación.",
+    "D": "No cabe recurso."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 116,
+   "pregunta": "De dictarse sentencia, la notificación de la misma a la parte actora se realizará en el presente caso a:",
+   "opciones": {
+    "A": "Don Juan Sánchez Hernández, vía Lexnet.",
+    "B": "Doña Ana Ibarrondo Alto, vía Lexnet.",
+    "C": "Doña Lucrecia Rojas Blanco, por correo certificado con acuse de recibo.",
+    "D": "Doña Lucrecia Rojas Blanco, mediante Exhorto al Tribunal de Instancia de Sigüenza."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 117,
+   "pregunta": "De dictarse sentencia, la notificación de la misma a la Viceconsejería de Medio Ambiente, Agricultura y Ordenación del Territorio de la Comunidad de Madrid se entenderá por realizada a la Abogacía General de la Comunidad de Madrid:",
+   "opciones": {
+    "A": "Al día siguiente hábil a la fecha de recepción.",
+    "B": "Al día siguiente natural a la fecha de recepción.",
+    "C": "El mismo día de la recepción.",
+    "D": "A los tres días sin que el destinatario acceda a su contenido."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 118,
+   "pregunta": "En el supuesto de que la notificación de la sentencia a la representación procesal de la parte actora fuera enviada por el Tribunal de Instancia el lunes 8 de junio de 2026 a las 15:30 horas se tendrá por realizada (siendo todos los días hábiles):",
+   "opciones": {
+    "A": "El lunes 8 de junio de 2026.",
+    "B": "El martes 9 de junio de 2026.",
+    "C": "El miércoles 10 de junio de 2026.",
+    "D": "El jueves 11 de junio de 2026."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 119,
+   "pregunta": "En el supuesto anterior, si Doña Lucrecia quiere pedir la aclaración de la sentencia, el plazo empezará a contar:",
+   "opciones": {
+    "A": "El martes 9 de junio de 2026.",
+    "B": "El miércoles 10 de junio de 2026.",
+    "C": "El jueves 11 de junio de 2026.",
+    "D": "El viernes 12 de junio de 2026."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 120,
+   "pregunta": "En relación al caso expuesto, en el supuesto de haberse acordado la celebración de vista, la administración demandada deberá remitir el expediente administrativo:",
+   "opciones": {
+    "A": "Con al menos 15 días de antelación del término señalado para la vista.",
+    "B": "Con al menos 10 días de antelación del término señalado para la vista.",
+    "C": "En el plazo de 15 días desde la citación para la vista.",
+    "D": "En el plazo de 10 días desde la citación para la vista."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 121,
+   "pregunta": "De conformidad con lo dispuesto en el art 128 de la Ley reguladora de la Jurisdicción Contenciosoadministrativa, transcurrido un plazo el letrado de la Administración de Justicia tendrá por caducado el derecho y por perdido el trámite que hubiere dejado de utilizarse. No obstante, se admitirá el escrito que proceda y producirá sus efectos legales:",
+   "opciones": {
+    "A": "En ningún caso.",
+    "B": "En todos los casos.",
+    "C": "Si se presenta dentro del día en que se notifique la resolución cuando se trate de plazos para preparar o interponer recursos.",
+    "D": "Si se presenta dentro del día en que se notifique la resolución, salvo cuando se trate de plazos para preparar o interponer recursos."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 122,
+   "pregunta": "En el supuesto de solicitud de medida cautelar, esta se sustanciará de conformidad con lo dispuesto en el artículo 131 de la Ley reguladora de la Jurisdicción Contencioso-administrativa:",
+   "opciones": {
+    "A": "En pieza separada con audiencia de la parte contraria.",
+    "B": "En los autos principales con audiencia de la parte contraria.",
+    "C": "En pieza separada sin oír a la parte contraria.",
+    "D": "En los autos principales sin oír a la parte contraria."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 123,
+   "pregunta": "Conforme al artículo 5 de la Ley reguladora de la Jurisdicción Contencioso-administrativa el órgano judicial apreciará de oficio la falta de jurisdicción:",
+   "opciones": {
+    "A": "Previa audiencia de las partes y del Ministerio Fiscal por plazo común de diez días.",
+    "B": "Previa audiencia de las partes y del Ministerio Fiscal por plazo común de quince días",
+    "C": "A instancia de parte.",
+    "D": "A instancia del Ministerio Fiscal."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 124,
+   "pregunta": "En el supuesto que a la Señora Rojas Blanco le sea reconocido el derecho a la asistencia jurídica gratuita, este derecho en el transcurso de una misma instancia se extiende a:",
+   "opciones": {
+    "A": "Todos sus trámites e incidencias sin incluir la ejecución, no pudiendo aplicarse a un proceso distinto.",
+    "B": "Todos sus trámites sin incluir sin incluir incidentes ni la ejecución, pudiendo aplicarse a un proceso distinto.",
+    "C": "Todos sus trámites e incidencias, incluida la ejecución, pudiendo aplicarse a un proceso distinto.",
+    "D": "Todos sus trámites e incidencias, incluida la ejecución, no pudiendo aplicarse a un proceso distinto."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 125,
+   "pregunta": "Según lo previsto en el artículo 18 de la Ley 36/2011, reguladora de la jurisdicción social, ¿puede la Sra. Muñoz presentar la demanda por sí misma?",
+   "opciones": {
+    "A": "Sí.",
+    "B": "No, es preceptiva la intervención de procurador, abogado o graduado social colegiado.",
+    "C": "No, dado que la cuantía reclamada excede la cantidad de 2.000 euros.",
+    "D": "No, es preceptiva la intervención de abogado o graduado social colegiado, pero no la de procurador."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 126,
+   "pregunta": "Para conocimiento de este proceso, de conformidad con lo previsto en el artículo 10 de la Ley 36/2011, reguladora de la jurisdicción social, será competente la Sección de lo Social del Tribunal de Instancia que por turno corresponda de:",
+   "opciones": {
+    "A": "Segovia.",
+    "B": "Madrid o Barcelona, a elección del demandante.",
+    "C": "Solo Barcelona al radicar el domicilio de la parte demandada.",
+    "D": "Solo Madrid al ser el lugar de prestación de servicios."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 127,
+   "pregunta": "De conformidad con lo previsto en el artículo 103 de la Ley 36/2011, reguladora de la jurisdicción social, ¿en qué plazo la Sra. Muñoz puede reclamar contra el despido?",
+   "opciones": {
+    "A": "En los veinte días naturales siguientes a aquél en que se hubiera producido.",
+    "B": "En los veinte días hábiles siguientes a aquél en que se hubiera producido.",
+    "C": "En los treinta días naturales siguientes a aquél en que se hubiera producido.",
+    "D": "En los treinta días hábiles siguientes a aquél en que se hubiera producido."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 128,
+   "pregunta": "Recibida la demanda, observándose que no consta la fecha y firma por la Sra. Muñoz, el letrado de la administración de justicia, de conformidad con lo preceptuado en el artículo 81 de la Ley 36/2011, reguladora de la jurisdicción social, requerirá a la parte actora para que lo subsane en el siguiente plazo:",
+   "opciones": {
+    "A": "Cuatro días.",
+    "B": "Cinco días.",
+    "C": "Siete días.",
+    "D": "Diez días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 129,
+   "pregunta": "En el caso de que no fuera subsanada la demanda de despido por la Sra. Muñoz, de conformidad con lo preceptuado en el artículo 81 de la Ley 36/2011, reguladora de la jurisdicción social, el letrado de la administración de justicia dará cuenta al juez para que resuelva sobre su admisibilidad en el siguiente plazo:",
+   "opciones": {
+    "A": "Tres días.",
+    "B": "Cinco días.",
+    "C": "Siete días.",
+    "D": "Diez días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 130,
+   "pregunta": "No acompañándose a la demanda documentación acreditativa de haber intentado la Sra. Muñoz la previa conciliación ante el SMAC, de conformidad con lo preceptuado en el artículo 81 de la Ley 36/2011, reguladora de la jurisdicción social, el letrado de la administración de justicia:",
+   "opciones": {
+    "A": "Archivará las actuaciones sin dilación.",
+    "B": "Dará cuenta al Juez para que acuerde lo procedente.",
+    "C": "Advertirá al demandante que ha de acreditar la celebración o el intento del expresado acto en el plazo de quince días, contados a partir del día siguiente a la recepción de la notificación, con apercibimiento de archivo de las actuaciones en caso contrario.",
+    "D": "Advertirá al demandante que ha de acreditar la celebración o el intento del expresado acto en el plazo de diez días, contados a partir del día siguiente a la recepción de la notificación, con apercibimiento de archivo de las actuaciones en caso contrario."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 131,
+   "pregunta": "Según lo previsto en la Ley 36/2011, reguladora de la jurisdicción social, subsanados los defectos por la Sra. Muñoz, el letrado de la administración de justicia, en el decreto de admisión:",
+   "opciones": {
+    "A": "Señalará el día y la hora en que hayan de tener lugar, separada o sucesivamente, los actos de conciliación y juicio, debiendo mediar un mínimo de quince días entre la citación y la efectiva celebración de dichos actos.",
+    "B": "Si se solicitasen diligencias de preparación de la prueba a practicar en juicio, acordará lo que corresponda para posibilitar su práctica, sin perjuicio de lo que el juez decida sobre su admisión o inadmisión en el acto del juicio.",
+    "C": "Requerirá a la parte demandada para que, en el plazo de tres días desde la notificación de la demanda, designe letrado, salvo que litigase por sí misma.",
+    "D": "Solo podrá acordar la conciliación anticipada a instancia de parte."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 132,
+   "pregunta": "De conformidad con lo preceptuado en el artículo 60 de la Ley 36/2011, reguladora de la jurisdicción social, el acto de comunicación efectuado de forma telemática al Ministerio Fiscal, se tendrá por realizado:",
+   "opciones": {
+    "A": "El día siguiente a la fecha de recepción que conste en la diligencia o en el resguardo acreditativo de su recepción.",
+    "B": "En los dos días siguientes a la fecha de recepción que conste en la diligencia o en el resguardo acreditativo de su recepción.",
+    "C": "En los tres días siguientes a la fecha de recepción que conste en la diligencia o en el resguardo acreditativo de su recepción.",
+    "D": "En los cinco días siguientes a la fecha de recepción que conste en la diligencia o en el resguardo acreditativo de su recepción."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 133,
+   "pregunta": "De conformidad con lo preceptuado en el artículo 82 de la Ley 36/2011, reguladora de la jurisdicción social, en las cédulas de citación se hará constar las siguientes prevenciones:",
+   "opciones": {
+    "A": "La prueba se podrá presentar en formato electrónico o en papel, a elección de la parte.",
+    "B": "Los actos de conciliación y juicio no podrán suspenderse por incomparecencia del demandando, salvo causas justificadas y en los supuestos legalmente previstos.",
+    "C": "En la citación también se requerirá el previo traslado entre las partes o la aportación anticipada, con cinco días de antelación al acto de juicio, de la prueba documental o pericial de que intenten valerse.",
+    "D": "No podrán someter la cuestión litigiosa a los procedimientos de mediación."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 134,
+   "pregunta": "De conformidad con lo preceptuado en el artículo 61 de la Ley 36/2011, reguladora de la jurisdicción social, si la diligencia de citación no se hubiera practicado correctamente:",
+   "opciones": {
+    "A": "Será anulable y, no obstante, eficaz.",
+    "B": "Será nula, no pudiendo surtir efectos en ningún caso.",
+    "C": "Será válida.",
+    "D": "Será nula, salvo que el interesado se hubiere dado por enterado, surtiendo efecto desde ese momento."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 135,
+   "pregunta": "Para la práctica del primer acto de comunicación con la demandada Verde Light, realizándose por medios electrónicos, si transcurrieran tres días sin que el destinatario acceda a su contenido, de conformidad con lo preceptuado en el artículo 155 de la Ley de Enjuiciamiento Civil, se procederá a:",
+   "opciones": {
+    "A": "La comunicación domiciliaria mediante entrega.",
+    "B": "Su publicación en el Tablón Edictal Único.",
+    "C": "Su remisión mediante correo certificado.",
+    "D": "Tenerse por efectuada."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 136,
+   "pregunta": "Si la segunda comunicación con la demandada Verde Light resultara infructuosa ignorándose su paradero, habiéndose utilizado los medios oportunos para la investigación de su domicilio, de conformidad con lo previsto en el artículo 59 de la Ley 39/2011, reguladora de la jurisdicción social:",
+   "opciones": {
+    "A": "El letrado de la administración de justicia podrá dirigirse al Registro Central de Rebeldes Penales.",
+    "B": "Se dictará diligencia de ordenación acordando directamente la comunicación edictal del interesado.",
+    "C": "Se dictará providencia acordando directamente la comunicación edictal del interesado.",
+    "D": "Se dará traslado a la parte demandante a fin de que investigue el domicilio a través de los registros competentes."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 137,
+   "pregunta": "Si con posterioridad la empresa demandada Verde Light fuera declarada insolvente o desaparecida, a tenor de lo establecido en el artículo 23 de la Ley 36/2011, reguladora de la jurisdicción social, el letrado de la administración de justicia citará como parte y dará traslado de la demanda a fin de que pueda asumir sus obligaciones legales e instar lo que a su derecho convenga al:",
+   "opciones": {
+    "A": "Fondo de Garantía Salarial.",
+    "B": "Letrado de la administración de la seguridad social.",
+    "C": "Ministerio fiscal.",
+    "D": "Abogado del estado."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 138,
+   "pregunta": "De conformidad con lo previsto en el artículo 56 de la Ley 36/2011, reguladora de la jurisdicción social, la notificación realizada a la Sra. Muñoz se practicará:",
+   "opciones": {
+    "A": "Por exhorto, en todo caso.",
+    "B": "De forma telemática, ya que en el orden jurisdiccional social el trabajador está obligado a relacionarse electrónicamente con la Administración de Justicia.",
+    "C": "Por correo certificado con acuse de recibo, dando fe el letrado de la administración de justicia en los autos del contenido del sobre remitido, y uniéndose a ellos el acuse de recibo.",
+    "D": "Por medio de entrega de copia de la resolución o cédula documentándose por medio de nota."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 139,
+   "pregunta": "En el caso de que el funcionario del Cuerpo de Auxilio Judicial acuda al domicilio de la Sra. Pérez a fin de practicar la notificación y citación al acto de conciliación y juicio, y no fuere hallada, de conformidad con el artículo 57 de la Ley 36/2011, reguladora de la jurisdicción social:",
+   "opciones": {
+    "A": "Se realizará la notificación edictal.",
+    "B": "Se extenderá diligencia negativa del acto de comunicación.",
+    "C": "Se practicará la comunicación dejando copia de la resolución o la cédula de citación en el buzón.",
+    "D": "Se practicará mediante entrega de copia de la resolución al pariente más cercano, mayor de catorce años, que se hallare en el domicilio."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 140,
+   "pregunta": "De conformidad con lo establecido en el artículo 84 de la Ley 36/2011, reguladora de la jurisdicción social, en el caso de que las partes hubieran alcanzado la avenencia ante el letrado de la administración de justicia:",
+   "opciones": {
+    "A": "Se dictará decreto aprobándola y acordando, además, el archivo de las actuaciones, que se llevará a efecto por los trámites de la ejecución de sentencias.",
+    "B": "Se dictará sentencia aprobándola y acordando, además, el archivo de las actuaciones, que se llevará a efecto por los trámites de la ejecución de sentencias.",
+    "C": "El acuerdo tendrá la consideración de conciliación procesal.",
+    "D": "La conciliación y la resolución aprobatoria, oral o escrita, se documentarán mediante diligencia."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 141,
+   "pregunta": "En el caso de la incomparecencia injustificada de la parte demandada, citada en forma al acto de conciliación, de conformidad con lo previsto en el artículo 83 de la Ley 36/2011, reguladora de la jurisdicción social:",
+   "opciones": {
+    "A": "Se le volverá a citar con los apercibimientos legales.",
+    "B": "Se le tendrá por desistida de la demanda.",
+    "C": "Se le declarará en rebeldía.",
+    "D": "No impedirá la celebración de los actos de conciliación y juicio, continuando este sin necesidad de declarar su rebeldía."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 142,
+   "pregunta": "De conformidad con lo establecido en el artículo 97 de la Ley 36/2011 reguladora de la jurisdicción social, el juez o tribunal dictará sentencia en el siguiente plazo:",
+   "opciones": {
+    "A": "Tres días, publicándose inmediatamente y notificándose a las partes o a sus representantes dentro de los dos días siguientes.",
+    "B": "Cinco días, publicándose inmediatamente y notificándose a las partes o a sus representantes dentro de los tres días siguientes.",
+    "C": "Dos días, publicándose inmediatamente y notificándose a las partes o a sus representantes dentro de los cinco días siguientes.",
+    "D": "Cinco días, publicándose inmediatamente y notificándose a las partes o a sus representantes dentro de los dos días siguientes."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 143,
+   "pregunta": "En el presente caso, de conformidad con lo establecido en el artículo 110 de la Ley 36/2011, reguladora de la jurisdicción social, al declararse improcedente el despido:",
+   "opciones": {
+    "A": "Se condenará al empresario a la readmisión del trabajador en las mismas condiciones que regían antes de producirse el despido, así como al abono de los salarios de tramitación o, a elección de aquél, a que le abone una indemnización.",
+    "B": "Se condenará al empresario a la readmisión del trabajador en las mismas condiciones que regían antes de producirse el despido, así como al abono de los salarios de tramitación o, a elección del trabajador, a que le abone una indemnización.",
+    "C": "La opción deberá ejercitarse mediante escrito o comparecencia, dento del plazo de tres días desde la notificación de la sentencia que declare el despido improcedente, esperando a la firmeza de la misma.",
+    "D": "Si fuese declarado improcedente por incumplimiento de los requisitos de forma establecidos y se hubiese optado por la readmisión, podrá efectuarse un nuevo despido dentro del plazo de diez días desde la notificación de la sentencia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 144,
+   "pregunta": "De conformidad con lo establecido en el artículo 113 de la Ley 36/2011, reguladora de la jurisdicción social, si el despido se hubiera declarado nulo los efectos serían:",
+   "opciones": {
+    "A": "Se condenaría al empresario a la readmisión del trabajador en las mismas condiciones que regían antes de producirse el despido, así como al abono de los salarios de tramitación, o, a elección de aquél, a que le abone una indemnización.",
+    "B": "Se declararía convalidada la extinción del contrato que aquél produjo, sin derecho a indemnización ni a salarios de tramitación.",
+    "C": "Se condenaría a la inmediata readmisión del trabajador con abono de los salarios dejados de percibir.",
+    "D": "Se condenaría a la inmediata readmisión del trabajador y al abono de una indemnización por los daños morales y perjuicios sufridos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 145,
+   "pregunta": "De conformidad con lo establecido en el artículo 50 de la Ley reguladora de la Jurisdicción Contenciosoadministrativa, el emplazamiento a la administración se entenderá efectuado por:",
+   "opciones": {
+    "A": "El envío del expediente.",
+    "B": "La reclamación del expediente.",
+    "C": "La recepción de la demanda.",
+    "D": "La contestación a la demanda."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 146,
+   "pregunta": "En un procedimiento laboral, ¿puede el juez en el momento de terminar el juicio pronunciar sentencia de viva voz?",
+   "opciones": {
+    "A": "No, solo puede dictar resoluciones escritas.",
+    "B": "Sí, quedando documentada en el soporte audiovisual del acto, sin perjuicio de la ulterior redacción.",
+    "C": "Sí, contando el plazo para recurrir en los dos días siguientes desde que se notificase a la parte la resolución así redactada.",
+    "D": "Sí, declarando posteriormente su firmeza si alguna de las partes no estuviera presente ya que pueden expresar su decisión de no recurrir por escrito."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 42,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}

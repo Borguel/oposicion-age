@@ -151,13 +151,19 @@ def _main():
 
     ap = argparse.ArgumentParser()
     ap.add_argument("--datos", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "datos_examenes", "justicia"))
+    ap.add_argument("--cuerpo", default="gestion", choices=["gestion", "tramitacion", "auxilio"])
     ap.add_argument("--ia", action="store_true", help="clasifica con IA las preguntas sin cita")
     ap.add_argument("--tabla", action="store_true", help="imprime clave | tema | origen | pregunta para revisión")
     ap.add_argument("--salida", help="fichero JSON de salida {clave: {tema, origen, confianza}}")
     args = ap.parse_args()
 
-    filas = indice_temas(c.GESTION, c.BLOQUES_GESTION)
-    titulos = _titulos_cuerpo("GESTION", c.GESTION, c.BLOQUES_GESTION)
+    clave, lista, bloques = {
+        "gestion": ("GESTION", c.GESTION, c.BLOQUES_GESTION),
+        "tramitacion": ("TRAMITACION", c.TRAMITACION, c.BLOQUES_TRAMITACION),
+        "auxilio": ("AUXILIO", c.AUXILIO, c.BLOQUES_AUXILIO),
+    }[args.cuerpo]
+    filas = indice_temas(lista, bloques)
+    titulos = _titulos_cuerpo(clave, lista, bloques)
     nombres = {t[0]: t[2] for t in titulos}
     llamar = None
     if args.ia:
@@ -165,7 +171,7 @@ def _main():
         llamar = call_deepseek_api
 
     tareas, resultado, textos = [], {}, {}
-    for ruta in sorted(glob.glob(os.path.join(args.datos, "justicia_gestion_*.json"))):
+    for ruta in sorted(glob.glob(os.path.join(args.datos, f"justicia_{args.cuerpo}_*.json"))):
         with open(ruta, encoding="utf-8") as fh:
             ex = json.load(fh)
         if ex.get("ejercicio") not in ("1", "AD"):

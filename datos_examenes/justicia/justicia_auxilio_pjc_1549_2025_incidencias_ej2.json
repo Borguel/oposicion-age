@@ -1,0 +1,652 @@
+{
+ "cuerpo": "Auxilio Judicial (C2)",
+ "convocatoria": "PJC/1549/2025",
+ "examen": "incidencias",
+ "ejercicio": "2",
+ "modelo": "",
+ "notas": "casos prácticos de diligencia judicial",
+ "enunciado_caso": "SUPUESTO PRÁCTICO 1. En fecha quince de junio de dos mil veinticuatro, a la altura de la calle Hermosilla número 23 de Madrid, Don Marcos López Rodríguez circulaba en coche cuando se enzarzó en una discusión con el conductor del vehículo de delante, Don Sergio Pérez Rivera, en el transcurso de la cual bajan los dos del coche y Don Marcos López Rodríguez saca una navaja que portaba en el bolsillo y le propina dos puñaladas que le impactaron entre las vértebras. Una conductora de un vehículo cercano, Doña Daniela Cortés Herrera, de 23 años, fue testigo de los hechos, al haber observado la escena. Don Marcos López Rodríguez se dio a la fuga y abandonó el lugar sin prestar auxilio a la víctima, que seguía con vida. Don Sergio Pérez Rivera fue trasladado unas horas después al Hospital Universitario La Princesa, llegando al mismo sin vida. Tras la práctica de las oportunas diligencias, se identificó como conductor del vehículo a Don Marcos López Rodríguez, siendo detenido y puesto a disposición judicial. El Juzgado de Instrucción número veinte de Madrid decidió incoar el procedimiento para el juicio ante el Tribunal del Jurado. El Ministerio Fiscal solicitó la apertura del juicio oral contra Don Marcos López Rodríguez como autor de un delito de omisión del deber de socorro y un delito de homicidio doloso. Don Marcos López Rodríguez no tiene la condición de aforado. Posteriormente, constituido el Tribunal del Jurado emitió veredicto de culpabilidad del acusado, dictándose sentencia contra la que se interpuso recurso.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "SUPUESTO PRÁCTICO 1. En fecha quince de junio de dos mil veinticuatro, a la altura de la calle Hermosilla número 23 de Madrid, Don Marcos López Rodríguez circulaba en coche cuando se enzarzó en una discusión con el conductor del vehículo de delante, Don Sergio Pérez Rivera, en el transcurso de la cual bajan los dos del coche y Don Marcos López Rodríguez saca una navaja que portaba en el bolsillo y le propina dos puñaladas que le impactaron entre las vértebras. Una conductora de un vehículo cercano, Doña Daniela Cortés Herrera, de 23 años, fue testigo de los hechos, al haber observado la escena. Don Marcos López Rodríguez se dio a la fuga y abandonó el lugar sin prestar auxilio a la víctima, que seguía con vida. Don Sergio Pérez Rivera fue trasladado unas horas después al Hospital Universitario La Princesa, llegando al mismo sin vida. Tras la práctica de las oportunas diligencias, se identificó como conductor del vehículo a Don Marcos López Rodríguez, siendo detenido y puesto a disposición judicial. El Juzgado de Instrucción número veinte de Madrid decidió incoar el procedimiento para el juicio ante el Tribunal del Jurado. El Ministerio Fiscal solicitó la apertura del juicio oral contra Don Marcos López Rodríguez como autor de un delito de omisión del deber de socorro y un delito de homicidio doloso. Don Marcos López Rodríguez no tiene la condición de aforado. Posteriormente, constituido el Tribunal del Jurado emitió veredicto de culpabilidad del acusado, dictándose sentencia contra la que se interpuso recurso."
+  },
+  {
+   "num": 2,
+   "enunciado": "SUPUESTO PRÁCTICO 2. Por el Banco C.D.A.A se interpuso demanda de ejecución en virtud de póliza de préstamo suscrita entre dicha entidad y D. Marcos Figueroa Soriano como prestatario, en la que se le otorgaba un préstamo de 16.700 euros. Como título ejecutivo que acompañaba a la demanda, se presentó por BANCO C.D.A.A, testimonio expedido por el notario del original de la póliza debidamente conservada en su Libro-Registro, habiéndose pactado en dicho título ejecutivo que la cantidad exigible en caso de ejecución sería la resultante de la liquidación efectuada por BANCO C.D.A.A en la forma convenida por las partes en el propio título ejecutivo y habiéndose acreditado por el Banco C.D.A.A haber notificado previamente a D. Marcos Figueroa Soriano la cantidad exigible resultante de dicha liquidación. Con la demanda de ejecución, se adjuntaba, entre otros documentos, acta notarial que acreditaba haberse requerido de pago a D. Marcos con al menos diez días de antelación. Despachada ejecución, a lo largo del procedimiento, entre otras medidas ejecutivas se acordó el embargo del vehículo SEAT IBIZA MATRÍCULA 3456 XXX propiedad de D. Marcos Figueroa Soriano, pero que estaba en poder de su hijo mayor de edad D. Diego Figueroa Abad, que conocía del embargo de dicho vehículo."
+  }
+ ],
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "¿Es competente el Tribunal del Jurado para el conocimiento y fallo de los delitos de homicidio y de omisión del deber de socorro, según el artículo 1.2 de Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "Es competente para el delito de homicidio, pero no para el delito de omisión del deber de socorro.",
+    "B": "No es competente para ninguno de los dos.",
+    "C": "Es competente para el delito de omisión del deber de socorro, pero no para el delito de homicidio.",
+    "D": "Sí, es competente en relación con ambos delitos, el de omisión del deber de socorro y el de homicidio."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 106,
+   "pregunta": "Para el conocimiento de este proceso, de conformidad con lo previsto en el artículo 1.3 de Ley Orgánica del Tribunal del Jurado, el juicio del Jurado se celebrará:",
+   "opciones": {
+    "A": "En la Sala de Apelación de la Audiencia Nacional.",
+    "B": "En la Audiencia Provincial de Madrid.",
+    "C": "En la Sala Civil y Penal, conociendo como Sala de lo Penal, del Tribunal Superior de Justicia de Madrid.",
+    "D": "Sala de lo Penal de la Audiencia Nacional."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 107,
+   "pregunta": "En caso de que llegue a celebrarse ¿cuántos miembros deben componer el Jurado según el artículo 2.1 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "Nueve, más el Presidente.",
+    "B": "Once, más el Presidente.",
+    "C": "Trece, más el Presidente.",
+    "D": "Siete, incluido el Presidente."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 108,
+   "pregunta": "En el caso de que sea citada para ser jurado una mujer de 28 años que resulta ser funcionaria de Instituciones Penitenciarias ¿puede ser elegida según los artículos 10, 11 y 12 de Ley la Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "Sí puede ser elegida si no se excusa.",
+    "B": "No puede ser elegida porque es una causa de incompatibilidad.",
+    "C": "No puede ser elegida porque es una causa de prohibición.",
+    "D": "Sí que puede ser elegida para ser jurado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 109,
+   "pregunta": "Concluida la audiencia preliminar ¿en qué plazo decidirá el juez de Instrucción sobre la apertura o no del juicio oral según el artículo 32.1 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "En el mismo acto o dentro de los diez días siguientes.",
+    "B": "Dentro de los cinco días siguientes.",
+    "C": "En el mismo acto o dentro de los tres días siguientes.",
+    "D": "Dentro de los diez días siguientes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 110,
+   "pregunta": "En el presente caso el juez de Instrucción acuerda la apertura del juicio oral ¿cabe recurso contra esta resolución conforme al artículo 32.2 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "Sí, recurso de apelación.",
+    "B": "Sí, recurso de queja.",
+    "C": "Sí, recurso de reforma.",
+    "D": "No es recurrible, sin perjuicio de lo previsto en el artículo 36 de la Ley Orgánica 5/1995 del Tribunal del Jurado."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 111,
+   "pregunta": "Decretada la apertura del juicio oral, ¿en qué plazo el Juez mandará emplazar a las partes para que se personen ante el Tribunal competente para el enjuiciamiento según el artículo 35.1 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "Cinco días.",
+    "B": "Diez días.",
+    "C": "Quince días.",
+    "D": "Veinte días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 112,
+   "pregunta": "Conforme al artículo 37 de la Ley Orgánica del Tribunal del Jurado ¿a quién corresponde fijar el día de la vista para la celebración del juicio oral?",
+   "opciones": {
+    "A": "Al Magistrado-Presidente que haya de presidir el Tribunal del Jurado.",
+    "B": "Al letrado de la Administración de Justicia del Tribunal del Jurado.",
+    "C": "Al juez del Juzgado de Instrucción.",
+    "D": "Al letrado de la Administración de Justicia del Juzgado de Instrucción."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 113,
+   "pregunta": "Para la constitución del Jurado, en el presente caso, la parte defensora después de formular a los nombrados las preguntas que estimen oportunas y el Magistrado-Presidente declare pertinentes, ¿a cuántos jurados podrá recusar sin alegación de motivo según el artículo 40.3 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "Hasta cinco.",
+    "B": "Hasta seis.",
+    "C": "Hasta cuatro.",
+    "D": "No puede recusar a nadie sin alegación de motivo."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 114,
+   "pregunta": "Si el Señor López Rodríguez no comparece al acto del juicio, pero sí su abogado ¿es posible la celebración del acto conforme al artículo 44 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "Sí, la presencia del acusado y de su abogado defensor no son necesarias.",
+    "B": "No, deben comparecer tanto el acusado como el abogado defensor.",
+    "C": "Sí, la única presencia obligatoria es la del abogado defensor.",
+    "D": "No, es obligatoria la presencia del acusado, aunque lo haga sin la asistencia de su abogado defensor."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 115,
+   "pregunta": "En el caso de que el Señor López Rodríguez tuviera señalada con anterioridad una vista por un despido ante el Juzgado de lo Social para el mismo día, ¿cuál tendrá prioridad según el artículo 44 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "El despido puesto que está señalado con anterioridad.",
+    "B": "El que decida el acusado.",
+    "C": "El Tribunal del Jurado.",
+    "D": "El que decidan las partes poniéndose de acuerdo en ambos juicios."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 116,
+   "pregunta": "La Señora Cortés Herrera va a declarar como testigo el día del juicio oral ¿podrán los Jurados dirigirle preguntas a fin de aclarar los hechos de la prueba conforme al artículo 46.1 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "No, solo pueden las partes acusadoras y las partes defensoras.",
+    "B": "Sí, pueden oralmente en cualquier momento de la sesión.",
+    "C": "No pueden salvo que el Ministerio Fiscal lo solicite.",
+    "D": "Pueden mediante escrito, por medio del Magistrado-Presidente y previa declaración de pertinencia."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 117,
+   "pregunta": "Cuando el Jurado se retire a deliberar ¿quién será elegido como portavoz según el artículo 55.2 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "El de menor edad.",
+    "B": "El elegido entre ellos.",
+    "C": "El de mayor edad.",
+    "D": "El que resulte elegido el último en el sorteo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 118,
+   "pregunta": "¿Cómo se hará la votación entre los Jurados conforme al artículo 58.1 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "Será nominal, en alta voz y por orden alfabético, votando en último lugar el portavoz.",
+    "B": "Se hará por escrito y sin que nadie sepa qué han votado los demás.",
+    "C": "Será nominal, en alta voz y por orden alfabético, votando en primer lugar el portavoz.",
+    "D": "Será nominal, en alta voz en el orden que se establezca entre ellos."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 119,
+   "pregunta": "Para emitir el veredicto de culpabilidad del Señor López Rodríguez ¿cuántos votos se necesitan según el artículo 60.2 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "Cinco.",
+    "B": "Siete.",
+    "C": "Nueve.",
+    "D": "Once."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 120,
+   "pregunta": "¿Quién firmará el acta final de cada sesión conforme a lo establecido en el artículo 69.2 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "El Magistrado-Presidente, los jurados y el acusado.",
+    "B": "El Letrado de la Administración de Justicia, los jurados y el acusado.",
+    "C": "El Magistrado-Presidente, los jurados y los abogados de las partes.",
+    "D": "El Magistrado-Presidente, los jurados, los abogados de las partes y el acusado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 121,
+   "pregunta": "Al tratarse de un veredicto de culpabilidad ¿qué hará el Magistrado-Presidente conforme al artículo 68 de la Ley Orgánica del Tribunal del Jurado?",
+   "opciones": {
+    "A": "Concederá la palabra al Fiscal y demás partes para que, por su orden, informen sobre la pena o medidas que debe imponerse al culpable y sobre la responsabilidad civil.",
+    "B": "Dictará en el acto la sentencia.",
+    "C": "Concederá la palabra al Fiscal y demás partes para que, por su orden, informen sobre la pena o medidas que debe imponerse al culpable sin que deban de pronunciarse sobre la responsabilidad civil.",
+    "D": "Dictará sentencia en un plazo de tres días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 122,
+   "pregunta": "Si el veredicto hubiera sido de inculpabilidad, según el artículo 67 de la Ley Orgánica del Tribunal del Jurado, el Magistrado-Presidente dictará:",
+   "opciones": {
+    "A": "En el acto sentencia absolutoria del Señor López Rodríguez.",
+    "B": "En un plazo de tres días sentencia absolutoria del Señor López Rodríguez.",
+    "C": "En el acto sentencia de culpabilidad del Señor López Rodríguez.",
+    "D": "En un plazo de tres días sentencia de culpabilidad del Señor López Rodríguez."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 123,
+   "pregunta": "¿Qué recurso cabe en el presente supuesto conforme al artículo 846. bis a) de la Ley de Enjuiciamiento Criminal?",
+   "opciones": {
+    "A": "Casación ante el Tribunal Supremo.",
+    "B": "Queja ante el Tribunal Superior de Justicia de Madrid.",
+    "C": "Apelación ante el Tribunal Supremo.",
+    "D": "Apelación ante el Tribunal Superior de Justicia de Madrid."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 124,
+   "pregunta": "Este recurso mencionado en la pregunta anterior ¿en qué plazo puede interponerse según el artículo 846. bis b) de la Ley de Enjuiciamiento Criminal?",
+   "opciones": {
+    "A": "Dentro de los cinco días siguientes a la última notificación de la sentencia.",
+    "B": "Dentro de los diez días siguientes a la última notificación de la sentencia.",
+    "C": "Dentro de los quince días siguientes a la última notificación de la sentencia.",
+    "D": "Dentro de los veinte días siguientes a la última notificación de la sentencia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 125,
+   "pregunta": "El título ejecutivo que se acompaña a la demanda y por el que se despacha ejecución es:",
+   "opciones": {
+    "A": "Título no judicial.",
+    "B": "Laudo notarial.",
+    "C": "Título judicial.",
+    "D": "Título arbitral."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 126,
+   "pregunta": "En relación a la competencia del Tribunal para el conocimiento de la ejecución, indique la respuesta incorrecta de entre las numeradas a continuación:",
+   "opciones": {
+    "A": "La ejecución podrá instarse a elección del Banco C.D.A.A en el Tribunal del lugar de cumplimiento de la ejecución según el título.",
+    "B": "La ejecución podrá instarse a elección del Banco C.D.A.A en cualquier lugar en que se encuentren bienes de D. Marcos Figueroa Soriano que puedan ser embargados.",
+    "C": "El tribunal no podrá examinar de oficio su competencia territorial antes de despachar ejecución.",
+    "D": "D. Marcos Figueroa Soriano podrá impugnar la competencia del tribunal proponiendo declinatoria."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 127,
+   "pregunta": "En el presente caso, se deberá practicar el requerimiento de pago a D. Marcos Figueroa Soriano de conformidad con el artículo 581 de la Ley de Enjuiciamiento Civil.",
+   "opciones": {
+    "A": "Sí, pudiendo practicarse directamente por edictos.",
+    "B": "Sí, debiendo practicarse a través de la sede electrónica.",
+    "C": "Sí, debiendo practicarse por el Procurador habilitado al efecto.",
+    "D": "No."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 128,
+   "pregunta": "Despachada ejecución, las medidas de localización y averiguación de bienes del ejecutado se llevarán a efecto, de conformidad con el artículo 554 de la Ley de Enjuiciamiento Civil:",
+   "opciones": {
+    "A": "Tras dar audiencia al ejecutado.",
+    "B": "Tras la notificación del despacho de la ejecución al ejecutado.",
+    "C": "Tras el requerimiento de pago al ejecutado.",
+    "D": "De inmediato."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 129,
+   "pregunta": "Si D. Marcos se opusiera a la ejecución alegando que el título ejecutivo contiene cláusulas abusivas:",
+   "opciones": {
+    "A": "Se suspenderá el curso de la ejecución por el letrado de la Administración de Justicia mediante diligencia de ordenación.",
+    "B": "Se suspenderá el curso de la ejecución por el Tribunal mediante auto.",
+    "C": "Se suspenderá el curso de la ejecución por el letrado de la Administración de Justicia mediante decreto.",
+    "D": "No se suspenderá el curso de la ejecución."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 130,
+   "pregunta": "De conformidad con el artículo 556 de la Ley de Enjuiciamiento Civil, el plazo para oponerse a la ejecución por D. Marcos será:",
+   "opciones": {
+    "A": "Dentro de los cinco días siguientes a la notificación del auto despachando ejecución.",
+    "B": "Dentro de los diez días siguientes al despacho de la ejecución.",
+    "C": "Dentro de los cinco días siguientes al despacho de la ejecución.",
+    "D": "Dentro de los diez días siguientes a la notificación del auto despachando ejecución."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 131,
+   "pregunta": "El plazo de impugnación a la oposición por el Banco C.D.A.A será:",
+   "opciones": {
+    "A": "Cinco días.",
+    "B": "Diez días.",
+    "C": "Veinte días.",
+    "D": "Quince días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 132,
+   "pregunta": "De conformidad con el artículo 585 de la Ley de Enjuiciamiento Civil, si D. Marcos, consignara la cantidad objeto de despacho de la ejecución después del embargo del vehículo y antes de la resolución de la oposición a la ejecución planteada:",
+   "opciones": {
+    "A": "No podrá efectuar la consignación con posterioridad al embargo.",
+    "B": "Se alzará el embargo trabado.",
+    "C": "El embargo quedará en suspenso.",
+    "D": "La cantidad consignada se entregará el ejecutante."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 133,
+   "pregunta": "¿Desde qué momento se entenderá hecho el embargo del vehículo?",
+   "opciones": {
+    "A": "Desde que se inscriba el embargo en el Registro de Propiedad de Bienes Muebles.",
+    "B": "Desde que se decrete por el letrado de la Administración de Justicia.",
+    "C": "Desde que el decreto acordando el embargo sea firme.",
+    "D": "Desde que se notifique a D. Marcos el decreto acordando el embargo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 134,
+   "pregunta": "La anotación preventiva del embargo del vehículo en el Registro correspondiente, se acordará, de conformidad con el artículo 629 de la Ley de Enjuiciamiento Civil:",
+   "opciones": {
+    "A": "Mediante exhorto, librado por el Letrado de la Administración de Justicia, de oficio.",
+    "B": "Mediante mandamiento, librado por el Letrado de la Administración de Justicia, a instancia de del ejecutante.",
+    "C": "Mediante oficio, librado por el Letrado de la Administración de Justicia, a instancia del ejecutante.",
+    "D": "No se deberá anotar el embargo, al tener lo embargado la consideración de bien mueble."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 135,
+   "pregunta": "De conformidad con el orden de embargos establecido en el artículo 592 de la Ley de Enjuiciamiento Civil, el embargo del vehículo será anterior al embargo de:",
+   "opciones": {
+    "A": "Joyas y objetos de arte.",
+    "B": "Intereses.",
+    "C": "Sueldo.",
+    "D": "Créditos realizables en el acto."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 136,
+   "pregunta": "De conformidad con dicho orden de embargo, el embargo del vehículo será posterior al embargo de:",
+   "opciones": {
+    "A": "Sueldo.",
+    "B": "Créditos realizables en el acto.",
+    "C": "Créditos realizables a largo plazo.",
+    "D": "Bienes inmuebles."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 137,
+   "pregunta": "Si el embargo del vehículo se hubiere trabado mediante diligencia de embargo, en el acta de dicha diligencia no será necesario hacer constar, de conformidad con el artículo 624 de la Ley de Enjuiciamiento Civil:",
+   "opciones": {
+    "A": "Manifestaciones efectuadas por quienes hayan intervenido en dicha diligencia.",
+    "B": "Persona designada depositario.",
+    "C": "Estado de uso y conservación del vehículo embargado.",
+    "D": "Identidad de los testigos presentes en dicha diligencia."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 138,
+   "pregunta": "De conformidad con el artículo 626 de la Ley de Enjuiciamiento Civil, ¿se podrá nombrar depositario a D. Diego Figueroa Abad?",
+   "opciones": {
+    "A": "Sí, salvo que el letrado de la administración de justicia motivadamente resuelva otra cosa.",
+    "B": "Sí, salvo que el Tribunal motivadamente resuelva otra cosa.",
+    "C": "No, deberá nombrarse depositario en todo caso a D. Marcos Figueroa Soriano.",
+    "D": "No, deberá nombrarse depositario en todo caso al representante legal de C.D.A.A."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 139,
+   "pregunta": "En el presente caso práctico, de conformidad con el artículo 627 de la Ley de Enjuiciamiento Civil, hasta que se nombre depositario y se le entregue el vehículo, las obligaciones derivadas del depósito incumbirán:",
+   "opciones": {
+    "A": "Al representante legal de C.D.A.A",
+    "B": "A D. Marcos Figueroa Soriano.",
+    "C": "A D. Diego Figueroa Abad.",
+    "D": "No existirán obligaciones al no haberse nombrado depositario."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 140,
+   "pregunta": "Será obligación del depositario:",
+   "opciones": {
+    "A": "Conservar los bienes a disposición del ejecutante.",
+    "B": "Exhibirlos en las condiciones que el ejecutante indique.",
+    "C": "A enajenarlos.",
+    "D": "A entregarlos a la persona que el letrado de la Administración de Justicia designe."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 141,
+   "pregunta": "La remoción del cargo de depositario, de conformidad con el artículo 627 de la Ley de Enjuiciamiento Civil, se acordará por:",
+   "opciones": {
+    "A": "Decreto.",
+    "B": "Auto.",
+    "C": "Providencia.",
+    "D": "Diligencia de ordenación."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 142,
+   "pregunta": "De conformidad con el artículo 636 de la Ley de Enjuiciamiento Civil, a falta de convenio de realización, la enajenación del vehículo embargado se llevará a cabo mediante:",
+   "opciones": {
+    "A": "Enajenación por el ejecutante.",
+    "B": "Enajenación por el administrador judicial.",
+    "C": "Enajenación por el depositario del bien.",
+    "D": "Mediante subasta judicial."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 143,
+   "pregunta": "Si finalmente se decretare la subasta del vehículo embargado, dicha subasta se llevará a cabo:",
+   "opciones": {
+    "A": "De forma presencial, cuando lo solicite la parte ejecutante, bajo la responsabilidad del Tribunal.",
+    "B": "De forma electrónica, bajo la responsabilidad del letrado de la Administración de Justicia.",
+    "C": "Por edictos, en el Portal de Subastas, bajo la responsabilidad del letrado de la Administración de Justicia.",
+    "D": "De forma electrónica, bajo la responsabilidad del Tribunal."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 144,
+   "pregunta": "De conformidad con el artículo 651 de la Ley de Enjuiciamiento Civil, si en el acto de la subasta no hubiera ningún postor:",
+   "opciones": {
+    "A": "Se convocará nueva subasta.",
+    "B": "El letrado de la Administración de Justicia procederá al alzamiento del embargo, a instancia del D. Marcos Figueroa Soriano.",
+    "C": "El letrado de la Administración de Justicia procederá al alzamiento del embargo, a instancia del Banco C.S.A.A.",
+    "D": "El letrado de la Administración de Justicia procederá al alzamiento del embargo de oficio."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 145,
+   "pregunta": "Según el artículo 16.2 de la Ley Orgánica del Tribunal del Jurado, los incluidos en la lista de candidatos a jurados podrán ser convocados a formar parte del Tribunal del Jurado durante:",
+   "opciones": {
+    "A": "Tres años a contar del uno de enero siguiente.",
+    "B": "El año en curso y el siguiente.",
+    "C": "Cuatro años desde el año en curso.",
+    "D": "Dos años a contar del uno de enero siguiente."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 146,
+   "pregunta": "La investigación judicial del patrimonio del ejecutado, de conformidad con el artículo 590 de la Ley de Enjuiciamiento Civil se acordará:",
+   "opciones": {
+    "A": "De oficio, por diligencia de ordenación.",
+    "B": "De oficio, por providencia.",
+    "C": "A instancia del ejecutante, por diligencia de ordenación.",
+    "D": "A instancia del ejecutante, por providencia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  }
+ ],
+ "avisos": []
+}

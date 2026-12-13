@@ -27,6 +27,16 @@ on:
           - vigencia
           - volcar
 
+      cuerpo:
+        description: "Cuerpo (para etiquetar y volcar)"
+        required: false
+        default: "gestion"
+        type: choice
+        options:
+          - gestion
+          - auxilio
+          - tramitacion
+
 jobs:
   cargar:
     runs-on: ubuntu-latest
@@ -46,7 +56,7 @@ jobs:
         if: ${{ github.event.inputs.accion == 'etiquetar' }}
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-        run: python etiquetar_examenes_justicia.py --ia --tabla
+        run: python etiquetar_examenes_justicia.py --cuerpo "${{ github.event.inputs.cuerpo }}" --ia --tabla
 
       - name: Vista previa
         if: ${{ github.event.inputs.accion == 'preview' }}
@@ -69,4 +79,9 @@ jobs:
         if: ${{ github.event.inputs.accion == 'volcar' }}
         env:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
-        run: python volcar_examenes_justicia.py
+        run: |
+          case "${{ github.event.inputs.cuerpo }}" in
+            auxilio) python volcar_examenes_justicia.py AUXILIO_JUDICIAL ;;
+            tramitacion) python volcar_examenes_justicia.py TRAMITACION_PROCESAL ;;
+            *) python volcar_examenes_justicia.py GESTION_PROCESAL ;;
+          esac

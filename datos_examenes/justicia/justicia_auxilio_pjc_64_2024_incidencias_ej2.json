@@ -1,0 +1,652 @@
+{
+ "cuerpo": "Auxilio Judicial (C2)",
+ "convocatoria": "PJC/64/2024",
+ "examen": "incidencias",
+ "ejercicio": "2",
+ "modelo": "",
+ "notas": "casos prácticos de diligencia judicial",
+ "enunciado_caso": "SUPUESTO PRÁCTICO Nº1 En fecha diez de octubre de dos mil veinticuatro, a la altura de la calle de Alcalá número 67 de Madrid, el Señor José R.G, de 27 años, sustrajo el bolso de Doña Hilda P.C dándole un tirón y cayendo esta al suelo, sin producirse lesión alguna. Dos ciudadanos presentes persiguieron al detenido y lo retuvieron hasta que llegó la Policía, mientras otra mujer llamaba al servicio del 091. El Sr. José R.G. fue detenido por los funcionarios del Cuerpo Nacional de Policía y puesto a disposición del Juzgado de Guardia, al que se remitió el correspondiente atestado policial, incoándose Diligencias Urgentes. Se acusa al Sr. José R.G. de un delito de robo con violencia, tipificado en el artículo 242 del Código Penal y castigado con pena de prisión de dos a cinco años.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "SUPUESTO PRÁCTICO Nº1 En fecha diez de octubre de dos mil veinticuatro, a la altura de la calle de Alcalá número 67 de Madrid, el Señor José R.G, de 27 años, sustrajo el bolso de Doña Hilda P.C dándole un tirón y cayendo esta al suelo, sin producirse lesión alguna. Dos ciudadanos presentes persiguieron al detenido y lo retuvieron hasta que llegó la Policía, mientras otra mujer llamaba al servicio del 091. El Sr. José R.G. fue detenido por los funcionarios del Cuerpo Nacional de Policía y puesto a disposición del Juzgado de Guardia, al que se remitió el correspondiente atestado policial, incoándose Diligencias Urgentes. Se acusa al Sr. José R.G. de un delito de robo con violencia, tipificado en el artículo 242 del Código Penal y castigado con pena de prisión de dos a cinco años."
+  },
+  {
+   "num": 2,
+   "enunciado": "SUPUESTO PRÁCTICO Nº2 Por el Servicio Común de Notificaciones y Embargos de Albacete, compuesto por el funcionario de auxilio judicial y funcionario de gestión procesal y administrativa, se practicó diligencia de lanzamiento en virtud de ejecución de sentencia dictada en un procedimiento de Juicio Verbal de desahucio en que figuraban como demandante D. Jose Luis Hurtado Villalba y demandado D. César Montoro Muñoz. En dicho procedimiento se efectuaron todos los apercibimientos y requerimientos legales contemplados en la ley para efectuar el lanzamiento el día señalado. Personados en la dirección al objeto de la práctica de la diligencia, por el ejecutado se procede a desalojar la finca, dejando numerosos muebles y objetos que no pudo retirar con anterioridad al día señalado para el lanzamiento. Se hace constar en la diligencia de lanzamiento por manifestaciones del ejecutado, que ha acondicionado el inmueble con instalaciones para su óptima utilización, y que las mismas no pueden se separadas de dicho inmueble, estando valoradas en 3.000 euros. Por la parte ejecutante se hace constar desperfectos en el inmueble no ocasionados por su uso normal del mismo. En la sentencia se condenaba al Sr. Montoro Muñoz a abonar la cantidad de 6.540 euros en concepto de rentas debidas."
+  }
+ ],
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "En el supuesto planteado la Policía Judicial deberá practicar las correspondientes diligencias:",
+   "opciones": {
+    "A": "Sin dilación, dentro del plazo máximo de 48 horas.",
+    "B": "A la mayor brevedad, dentro del plazo máximo de 48 horas.",
+    "C": "En el tiempo imprescindible, dentro del plazo máximo de 48 horas.",
+    "D": "En el tiempo imprescindible y, en todo caso, durante el tiempo de la detención."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 106,
+   "pregunta": "¿Quién citará ante el Juzgado de Guardia a los miembros del Cuerpo de Policía que hubieren intervenido en el atestado cuando su declaración conste en el mismo?",
+   "opciones": {
+    "A": "La Policía Judicial.",
+    "B": "El funcionario del Cuerpo de Auxilio Judicial que esté en funciones de guardia.",
+    "C": "El funcionario del Cuerpo de Gestión Procesal y Administrativa que esté en funciones de guardia.",
+    "D": "No procederá su citación, salvo que, excepcionalmente se considere imprescindible."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 107,
+   "pregunta": "¿A quién corresponde recabar los antecedentes penales del Sr. José R.G., conforme al artículo 797 de la Ley de Enjuiciamiento Criminal?",
+   "opciones": {
+    "A": "Los remite de oficio la Interpol una vez comunicada la detención.",
+    "B": "Los remite de oficio el Registro Central de Penados una vez comunicada la detención.",
+    "C": "Al Juzgado de Guardia.",
+    "D": "A la Policía Judicial."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 108,
+   "pregunta": "Si el Sr. José R.G no manifestare expresamente su voluntad de comparecer asistido de abogado ante el Juzgado de Guardia:",
+   "opciones": {
+    "A": "La Policía Judicial recabará del Colegio de Abogados la designación de un letrado de oficio.",
+    "B": "La Policía Judicial le apercibirá de que la asistencia letrada es facultativa hasta la apertura del juicio oral.",
+    "C": "El Juez de Guardia le apercibirá de que la asistencia letrada es facultativa hasta la apertura del juicio oral.",
+    "D": "El Juez de Guardia recabará del Colegio de Abogados la designación de un letrado de oficio."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 109,
+   "pregunta": "¿Cabe la posibilidad de prorrogar el plazo para la práctica de diligencias durante el servicio de guardia?",
+   "opciones": {
+    "A": "Sí, en todos los servicios de guardia.",
+    "B": "Sí, en aquellos partidos judiciales en los que el servicio de guardia sea permanente.",
+    "C": "Sí, en aquellos partidos judiciales en los que el servicio de guardia no sea superior a veinticuatro horas.",
+    "D": "Ninguna es correcta."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 110,
+   "pregunta": "Una vez incoadas diligencias urgentes:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia dará traslado de copia del atestado y citará al Sr. José R.G. para que comparezca en el día y hora que se le indique a fin de recibirle declaración.",
+    "B": "El Juez dispondrá que se dé traslado al abogado del Sr. José R.G. de copia del atestado y de cuantas actuaciones se hayan realizado o se realicen en el Juzgado de Guardia.",
+    "C": "El Letrado de la Administración de Justicia remitirá al Instituto Toxicológico las pruebas de alcoholemia y drogas aprehendidas para su análisis, en atención a una posible concurrencia de alguna de las eximentes del artículo 20 del Código Penal.",
+    "D": "El Juez de Guardia ordenará la remisión al Instituto Toxicológico de las pruebas de alcoholemia y drogas aprehendidas para su análisis, en atención a una posible concurrencia de alguna de las eximentes del artículo 20 del Código Penal."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 111,
+   "pregunta": "¿Qué resolución dictará el Juez de Guardia si considera suficientes las diligencias practicadas?",
+   "opciones": {
+    "A": "Providencia ordenando continuar el procedimiento.",
+    "B": "Providencia remitiendo las actuaciones al Juzgado de lo Penal.",
+    "C": "Auto ordenando continuar el procedimiento.",
+    "D": "Auto ordenando remitir las actuaciones al Juzgado de lo Penal."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 112,
+   "pregunta": "En el caso de que el Juez de Guardia considerase insuficientes las diligencias practicadas, ordenará:",
+   "opciones": {
+    "A": "El sobreseimiento provisional de la causa.",
+    "B": "Que el procedimiento continúe conforme a lo previsto para los delitos leves.",
+    "C": "Que el procedimiento continúe, debiendo señalar motivadamente cuáles son las diligencias urgentes cuya práctica resulta necesaria para concluir la instrucción de la causa o las circunstancias que lo hacen imposible.",
+    "D": "Que el procedimiento continúe como diligencias previas del procedimiento abreviado."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 113,
+   "pregunta": "En el supuesto de que el Juez de Guardia acuerde continuar el procedimiento para el Enjuiciamiento Rápido, oirá:",
+   "opciones": {
+    "A": "En el mismo acto al Ministerio Fiscal y a las partes personadas para que se pronuncien sobre si procede la apertura del juicio oral o el sobreseimiento y, en su caso, respecto de la adopción de medidas cautelares.",
+    "B": "En el mismo acto al Ministerio Fiscal y a las partes personadas sobre la apertura del juicio oral o el sobreseimiento, y dentro del servicio de guardia el Ministerio Fiscal deberá pronunciarse respecto de la adopción de medidas cautelares.",
+    "C": "En el mismo acto al Ministerio Fiscal respecto de la adopción de medidas cautelares, y dentro de los tres días siguientes el Ministerio Fiscal y las partes personadas deberán pronunciarse sobre la apertura del juicio oral o el sobreseimiento de la causa.",
+    "D": "En el mismo acto a las partes personadas respecto de la adopción de medidas cautelares, y dentro de los tres días siguientes el Ministerio Fiscal y las partes personadas deberán presentar escrito solicitando la apertura del juicio oral o el sobreseimiento de la causa."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 114,
+   "pregunta": "Todas las diligencias sobre fianzas y embargos se instruirán:",
+   "opciones": {
+    "A": "En el procedimiento principal.",
+    "B": "En la causa principal, salvo que el importe de la misma sea superior a 1.000.000 de euros.",
+    "C": "En el procedimiento de situación personal correspondiente.",
+    "D": "En pieza separada."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 115,
+   "pregunta": "¿Qué sucede si solo el Ministerio Fiscal solicita la apertura del juicio oral?",
+   "opciones": {
+    "A": "El Juez acordará el sobreseimiento provisional de las actuaciones.",
+    "B": "El Juez requerirá a Doña Hilda para que manifieste su conformidad o no con la solicitud del Ministerio Fiscal en el plazo de cinco días.",
+    "C": "Se acordará la apertura del juicio oral, salvo que el hecho no sea constitutivo de delito o que no existan indicios racionales de criminalidad contra el acusado.",
+    "D": "Se acordará la apertura del juicio oral en todo caso."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 116,
+   "pregunta": "Abierto el juicio oral para el Enjuiciamiento Rápido, si no se constituye acusación particular, el Ministerio Fiscal presentará su acusación:",
+   "opciones": {
+    "A": "De inmediato por escrito, o la formulará oralmente.",
+    "B": "Mediante escrito de acusación en el término de una audiencia.",
+    "C": "Mediante escrito de acusación en el plazo improrrogable de dos días.",
+    "D": "Mediante escrito de acusación en el plazo que fije prudencialmente el Juez dentro de los tres días siguientes."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 117,
+   "pregunta": "¿Podría prestar su conformidad el Señor José R.G con la acusación formulada por el Ministerio Fiscal?",
+   "opciones": {
+    "A": "Sí, en el mismo acto.",
+    "B": "Sí, dentro de los tres días siguientes a la presentación del escrito de acusación.",
+    "C": "No, puesto que no cabe conformidad en el enjuiciamiento rápido.",
+    "D": "No, al no ajustarse a lo prevenido en el artículo 785.3. de la Ley de Enjuiciamiento Criminal."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 118,
+   "pregunta": "Si concurrieran los requisitos establecidos para la conformidad prestada anteriormente ¿qué órgano sería el competente para dictar la sentencia de conformidad y para su ejecución?",
+   "opciones": {
+    "A": "El Juzgado de Guardia, en ambos casos.",
+    "B": "El Juzgado de lo Penal, en ambos casos.",
+    "C": "El Juzgado de Guardia, y para su ejecución el Juzgado de lo Penal.",
+    "D": "El Juzgado de lo Penal, y para su ejecución el Servicio Común de Ejecutorias Penal."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 119,
+   "pregunta": "En el supuesto de que el Sr. José R.G no preste su conformidad con la acusación formulada:",
+   "opciones": {
+    "A": "En el mismo acto formulará su defensa oralmente, que deberá documentar por escrito en el plazo de tres días.",
+    "B": "Presentará su escrito de defensa dentro del plazo máximo e improrrogable de tres días.",
+    "C": "Presentará inmediatamente su escrito de defensa o formulará ésta oralmente, pudiendo solicitar la concesión de un plazo para la presentación de escrito de defensa.",
+    "D": "Presentará su escrito de defensa en el plazo que el Juez fije prudencialmente dentro de los tres días siguientes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 120,
+   "pregunta": "Si la Sra. Hilda P.C hubiere constituido acusación particular que hubiere solicitado la apertura del juicio oral y así lo hubiere acordado el Juez de guardia, este emplazará en el acto a aquella y al Ministerio Fiscal para que presenten sus escritos dentro de un plazo:",
+   "opciones": {
+    "A": "Improrrogable y no superior a tres días.",
+    "B": "Improrrogable y no superior a dos días.",
+    "C": "De tres días, prorrogables por otros tres.",
+    "D": "De dos días, prorrogables por otros tres."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 121,
+   "pregunta": "El juicio oral se desarrollará en los términos previstos:",
+   "opciones": {
+    "A": "Por los artículos 686 a 689 (Procedimiento Ordinario).",
+    "B": "Por los artículos 786 a 788 (Procedimiento Abreviado).",
+    "C": "Por los artículos 886 a 889 (Proceso por aceptación de Decreto).",
+    "D": "Por los artículos 986 a 989 (Procesos Especiales)."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 122,
+   "pregunta": "Conforme al artículo 802 de la Ley de Enjuiciamiento Criminal, la sentencia se dictará:",
+   "opciones": {
+    "A": "Dentro de los cinco días siguientes a la celebración de la vista, en los términos previstos por el artículo 798.",
+    "B": "Dentro de los cinco días siguientes a la terminación de la vista, en los términos previstos por el artículo 789.",
+    "C": "Dentro de los tres días siguientes a la terminación de la vista.",
+    "D": "Oralmente, en todo caso, en el acto de la vista."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 123,
+   "pregunta": "¿A quién de las siguientes personas no se le notificará la sentencia dictada?",
+   "opciones": {
+    "A": "A Doña Hilda cuando se haya constituido en acusación particular.",
+    "B": "A Doña Hilda cuando no se haya mostrado parte en la causa.",
+    "C": "Al Ministerio Fiscal.",
+    "D": "A todas las personas anteriores se les deberá notificar la sentencia."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 124,
+   "pregunta": "De conformidad con el artículo 174 de la Ley de Enjuiciamiento Criminal, cuando no se pueda practicar una notificación por cualquier causa:",
+   "opciones": {
+    "A": "Se hará constar en la copia de la cédula.",
+    "B": "Se dará cuenta inmediatamente al Juez, haciendo mérito de ello en la diligencia de constancia que se extienda.",
+    "C": "Se dará cuenta inmediatamente al Letrado de la Administración de Justicia, haciendo mérito de ello en la diligencia de constancia que se extienda.",
+    "D": "Se hará constar en la cédula original."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 125,
+   "pregunta": "El ejecutado Sr. Montoro Muñoz, ¿puede reclamar el valor de los bienes muebles que no pudo retirar del inmueble con anterioridad a la fecha de lanzamiento?",
+   "opciones": {
+    "A": "Podrá reclamarlos en el procedimiento declarativo correspondiente según el valor de los mismos.",
+    "B": "Deberá interponer tercería de dominio para recuperarlos.",
+    "C": "Se considerarán bienes abandonados a todos los efectos.",
+    "D": "Deberá interponer tercería de mejor derecho para recuperarlos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 126,
+   "pregunta": "Respecto a las instalaciones realizadas para la mejora del inmueble por el ejecutado, ¿en qué plazo y a qué tipo de procedimiento deberá acudir para reclamar su abono, de conformidad con el artículo 703.2 de la Ley de Enjuiciamiento Civil?",
+   "opciones": {
+    "A": "Cinco días desde el desalojo, interponiendo demanda de juicio verbal.",
+    "B": "Diez días desde el desalojo, resolviéndose en la ejecución.",
+    "C": "Diez días desde el desalojo, interponiendo demanda de juicio verbal.",
+    "D": "Cinco días desde el desalojo, resolviéndose en la ejecución."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 127,
+   "pregunta": "¿A qué funcionario corresponde documentar y ejecutar la diligencia de lanzamiento?",
+   "opciones": {
+    "A": "La ejecución corresponde al funcionario de auxilio judicial y la documentación al funcionario de gestión procesal y administrativa.",
+    "B": "La documentación corresponde al funcionario de auxilio judicial y su ejecución al funcionario de gestión procesal y administrativa.",
+    "C": "Tanto la ejecución como la documentación de la diligencia corresponde al funcionario de auxilio judicial.",
+    "D": "Tanto la ejecución como la documentación de la diligencia corresponde al funcionario de gestión procesal y administrativa."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 128,
+   "pregunta": "¿Se pueden practicar las diligencias de lanzamiento por un solo funcionario de la administración de Justicia?",
+   "opciones": {
+    "A": "No, es preceptiva la intervención de ambos funcionarios para la práctica de cualquier diligencia de lanzamiento.",
+    "B": "Si, previa autorización del Letrado de la Administración de Justicia en los lanzamientos de ejecuciones hipotecarias.",
+    "C": "Si, previa autorización del Letrado de la Administración de Justicia en los casos de desahucio por falta de pago de rentas.",
+    "D": "Si, previa autorización del juez en cualquier tipo de lanzamiento."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 129,
+   "pregunta": "En relación a los desperfectos en el inmueble originados por el ejecutado, de conformidad con el artículo 703.3 de la Ley de Enjuiciamiento Civil:",
+   "opciones": {
+    "A": "Se procederá a la retención y depósito de bienes del posible responsable, que se liquidarán de oficio de conformidad con lo previsto en el artículo 712 y siguientes de la Ley de Enjuiciamiento Civil.",
+    "B": "Se procederá a la retención y depósito de bienes del posible responsable, que se liquidarán a petición del ejecutante en el procedimiento declarativo correspondiente.",
+    "C": "Se procederá a la retención de depósito de bienes del posible responsable, que se liquidarán a petición del ejecutante de conformidad con lo previsto en el artículo 712 y siguientes de la Ley de Enjuiciamiento Civil.",
+    "D": "Se procederá a la retención y depósito de bienes del posible responsable, que se liquidarán de oficio en el procedimiento declarativo correspondiente."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 130,
+   "pregunta": "Si el inmueble fuera la vivienda habitual del Sr. Montoro Muñoz, de conformidad con el artículo 704.1 de la Ley de Enjuiciamiento Civil, el Letrado de la Administración de Justicia le dará un plazo para desalojar el inmueble de:",
+   "opciones": {
+    "A": "Un mes que podrá prorrogarse por un mes más.",
+    "B": "Dos meses que podrán prorrogarse por dos meses más.",
+    "C": "Un mes sin que pueda prorrogarse el mismo.",
+    "D": "Dos meses sin que pueda prorrogarse el mismo."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 131,
+   "pregunta": "Si el inmueble objeto de lanzamiento estuviera ocupado por terceras personas que no tuvieran ningún tipo de relación con el ejecutado Sr Montoro Muñoz, de conformidad con el artículo 704.2 de la Ley de Enjuiciamiento Civil:",
+   "opciones": {
+    "A": "Se procederá a su inmediato lanzamiento.",
+    "B": "Se les notificará la ejecución para que, en el plazo de diez días, presenten los títulos que justifiquen su situación.",
+    "C": "Se les citará a vista en el plazo máximo de un mes.",
+    "D": "Se les citará a vista en el plazo máximo de veinte días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 132,
+   "pregunta": "Si el Sr. Montoro Muñoz hubiera entregado la posesión efectiva del inmueble al ejecutante con anterioridad al día señalado para el lanzamiento:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia dictará decreto declarando ejecutada la sentencia.",
+    "B": "El Juez responsable de la ejecución dictará auto declarando ejecutada la sentencia.",
+    "C": "Se efectuará la diligencia de lanzamiento en todo caso para verificar el estado de la finca.",
+    "D": "Se cancelará la diligencia de lanzamiento en todo el caso."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 133,
+   "pregunta": "El Sr. Hurtado Villalba tuvo que esperar para interponer la demanda de ejecución de la sentencia dictada en el juicio verbal de desahucio:",
+   "opciones": {
+    "A": "Veinte días posteriores a la notificación de la sentencia a las partes.",
+    "B": "Veinte días posteriores a la publicación de la sentencia.",
+    "C": "Veinte días posteriores a la firmeza de la sentencia.",
+    "D": "La pudo ejecutar sin necesidad de plazo de espera."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 134,
+   "pregunta": "De conformidad con el artículo 439.3 de la Ley de Enjuiciamiento Civil, la demanda de desahucio por falta de pago presentada por el Sr. Hurtado Villalba no se admitiría a trámite si no se hubiese:",
+   "opciones": {
+    "A": "Pagado la tasa judicial para el ejercicio de la potestad jurisdiccional.",
+    "B": "Indicado las circunstancias concurrentes que puedan permitir o no la enervación del desahucio.",
+    "C": "Acreditado el requerimiento de pago al deudor con carácter previo.",
+    "D": "Solicitado la condonación de la deuda a cambio del desalojo voluntario de la finca por el demandado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 135,
+   "pregunta": "Al demandado Sr. Montoro Muñoz se le apercibió en el requerimiento que se le practicó para darle traslado de la demanda de desahucio, de conformidad con el artículo 438.6 de la Ley de Enjuiciamiento Civil:",
+   "opciones": {
+    "A": "Que deberá comparecer con abogado y procurador.",
+    "B": "Que deberá comparecer con los medios de prueba que intente valerse.",
+    "C": "Que de no comparecer a la vista se declarará el desahucio sin más tramites.",
+    "D": "Que deberá pronunciarse sobre la pertinencia de la celebración de vista."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 136,
+   "pregunta": "El requerimiento en la demanda de desahucio al Sr. Montoro Muñoz se deberá practicar:",
+   "opciones": {
+    "A": "Por correo certificado con acuse de recibo.",
+    "B": "Personalmente, de conformidad con el artículo 161 de la Ley de Enjuiciamiento Civil.",
+    "C": "Por edictos directamente.",
+    "D": "Mediante aviso a la dirección de correo electrónico del demandado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 137,
+   "pregunta": "Si no se pudiera practicar el requerimiento al demandado en el domicilio indicado y no se tuviera conocimiento de otro domicilio donde practicar la diligencia:",
+   "opciones": {
+    "A": "Se procederá a la práctica de la averiguación domiciliaria del demandado.",
+    "B": "Se procederá a entregar el requerimiento a un vecino.",
+    "C": "Se requerirá por edictos.",
+    "D": "Se intentará un segundo requerimiento en el domicilio que figura en el contrato de arrendamiento."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 138,
+   "pregunta": "Practicado el requerimiento al Sr Montoro Muñoz, en el caso de solicitar asistencia jurídica gratuita deberá hacerlo:",
+   "opciones": {
+    "A": "En los cinco primeros días desde el requerimiento.",
+    "B": "El día señalado para la vista de oposición.",
+    "C": "En los tres primeros días desde que se practicó el requerimiento.",
+    "D": "En los diez primeros días desde que se practicó el requerimiento."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 139,
+   "pregunta": "Si el demandado Sr. Montoro Muñoz no hubiera atendido al requerimiento de pago y no hubiera comparecido en el procedimiento:",
+   "opciones": {
+    "A": "El juez dictará auto finalizando el procedimiento de desahucio.",
+    "B": "El juez dictará sentencia finalizando el procedimiento de desahucio.",
+    "C": "El Letrado de la Administración de Justicia dictará decreto finalizando el procedimiento de desahucio.",
+    "D": "Se despachará ejecución y se procederá al lanzamiento en el día y hora fijados."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 140,
+   "pregunta": "Si en la demanda de juicio verbal de desahucio, el demandante Sr Hurtado Villalba hubiera anunciado en ella que asume el compromiso de condonar la deuda al demandado, condicionándolo al desalojo voluntario de la finca, el plazo de desalojo de la finca no podrá ser inferior a:",
+   "opciones": {
+    "A": "Quince días desde la notificación de la demanda.",
+    "B": "Veinte días desde la notificación de la demanda.",
+    "C": "Un mes desde la notificación de la demanda.",
+    "D": "Dos meses desde la notificación de la demanda."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 141,
+   "pregunta": "Las sentencias en los juicios verbales en que se pida el desahucio de finca urbana se dictarán:",
+   "opciones": {
+    "A": "En el plazo de veinte días siguientes a la terminación de la vista.",
+    "B": "En el plazo de diez días siguientes a la terminación de la vista.",
+    "C": "En los cinco días siguientes a la terminación de la vista.",
+    "D": "Se podrá dictar verbalmente y se documentarán posteriormente."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 142,
+   "pregunta": "Si no se hubiera formulado oposición al procedimiento de desahucio, el decreto que finalice el mismo:",
+   "opciones": {
+    "A": "No condenará en costas al demandado e incluirá las rentas debidas que se devenguen hasta la fecha de interposición de la demanda.",
+    "B": "Condenará en costas al demandado e incluirá las rentas debidas que se devenguen hasta el dictado del decreto.",
+    "C": "No condenará en costas al demandado e incluirá las rentas debidas que se devenguen hasta la entrega de la posesión efectiva de la finca.",
+    "D": "Condenará en costas al demandado e incluirá las rentas debidas que se devenguen hasta la entrega de la posesión efectiva de la finca."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 143,
+   "pregunta": "Si se embargare el sueldo del ejecutado Sr Montoro Muñoz para el pago de las cantidades despachadas en la ejecución, el Letrado de la Administración de Justicia podrá aplicar una rebaja sobre el porcentaje embargado en atención a las cargas familiares de dicho ejecutado de:",
+   "opciones": {
+    "A": "Entre un 10 a un 15 %.",
+    "B": "Entre un 15 a un 20 %.",
+    "C": "Entre un 20 a un 25 %.",
+    "D": "Entre un 25 a un 30%."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 144,
+   "pregunta": "El ejecutado Sr. Montoro Muñoz es perceptor de dos salarios, para el embargo de dichos salarios:",
+   "opciones": {
+    "A": "Se deducirá de cada uno de los salarios la parte inembargable.",
+    "B": "Se embargará el salario de mayor cuantía.",
+    "C": "Se acumularán los dos salarios para deducir una sola vez la parte inembargable.",
+    "D": "Se embargará el salario de menor cuantía."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 145,
+   "pregunta": "El demandante Sr. Hurtado Villalba, ¿podrá interesar en la demanda de desahucio la ejecución del lanzamiento el día señalado?",
+   "opciones": {
+    "A": "No, debe presentar demanda de ejecución para hacer efectivo el desahucio.",
+    "B": "Sí, lo podrá interesar en la demanda de desahucio.",
+    "C": "Sí, pero solo en el caso de que se hubiera condonado la deuda.",
+    "D": "Sí, pero solo en el caso de enervación de la acción de desahucio."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 146,
+   "pregunta": "Conforme al artículo 184 de la Ley de Enjuiciamiento Criminal, cuando una diligencia hubiere de ser ejecutada por un Tribunal distinto del que la haya ordenado, si ésta se dirige a un Tribunal superior en grado se empleará la forma de:",
+   "opciones": {
+    "A": "Carta-orden.",
+    "B": "Exhorto.",
+    "C": "Mandamiento.",
+    "D": "Suplicatorio."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  }
+ ],
+ "avisos": []
+}

@@ -38,9 +38,15 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # reserva (101+) son preguntas válidas: solo se anulan si el acuerdo o la
 # plantilla lo dicen.
 ACUERDOS = {
-    ("PJC/64/2024", "ordinario", "1"): {"A": {7, 75}, "B": {8, 68}},
-    ("PJC/1437/2024", "ordinario", "1"): {"A": {9, 79, 98, 103}, "B": {82, 52, 71, 103}},
-    ("PJC/1549/2025", "ordinario", "1"): {"A": {27}, "B": {28}},
+    # (cuerpo, convocatoria, examen, ejercicio): {modelo: {números anulados}}
+    ("gestion", "PJC/64/2024", "ordinario", "1"): {"A": {7, 75}, "B": {8, 68}},
+    ("gestion", "PJC/1437/2024", "ordinario", "1"): {"A": {9, 79, 98, 103}, "B": {82, 52, 71, 103}},
+    ("gestion", "PJC/1549/2025", "ordinario", "1"): {"A": {27}, "B": {28}},
+    ("auxilio", "PJC/64/2024", "ordinario", "2"): {"A": {105, 109}, "B": {110, 114}},
+    ("auxilio", "PJC/1437/2024", "ordinario", "1"): {"A": {24}, "B": {89}},
+    ("auxilio", "PJC/1437/2024", "ordinario", "2"): {"A": {131, 139}, "B": {111, 119}},
+    ("auxilio", "PJC/1549/2025", "ordinario", "1"): {"A": {69, 64}, "B": {21, 16}},
+    ("auxilio", "PJC/1549/2025", "ordinario", "2"): {"A": {111}, "B": {131}},
 }
 
 # Correcciones de plantilla indicadas en el acuerdo (pregunta A / pregunta B).
@@ -51,9 +57,10 @@ CORRECCIONES_PLANTILLA = {
 }
 
 _PAGINA = re.compile(r"^\s*P[aá]gina\s*\d+\s*de\s*\d+.*$", re.IGNORECASE)
-_OPCION = re.compile(r"^([a-hA-H])\)\s*(.*)$")
+_OPCION = re.compile(r"^([a-hA-H])(?:\)\s*|\.\s+)(.*)$")
 _INICIO_PREGUNTA = re.compile(r"^(\d{1,3})(?:\s*(?:\.-|\.|-|\)|,)\s*|\s+|(?=[^\d\s.,\-)]))(.*)$|^(\d{1,3})\s*[.,\-)]*$")
-_RESERVA = re.compile(r"^RESERVA\.?$", re.IGNORECASE)
+_RESERVA = re.compile(r"^RESERVA\s*[.:]?$", re.IGNORECASE)
+_CASO = re.compile(r"^(?:CASO|SUPUESTO)\s+PR[AÁ]CTICO\s*(\d+)?", re.IGNORECASE)
 
 
 # Los cuadernillos oficiales llevan espacios "falsos" dentro de algunas
@@ -88,12 +95,22 @@ def _limpiar(texto):
     return texto.strip()
 
 
+# Pie de página pegado a la última línea de la página: «… auxilio judicial. AUXILIO JUDICIAL - MODELO A»
+_PIE = re.compile(r"\s*(?:AUXILIO\s*JUDICIAL|TRAMITACI[OÓ]N\s*PROCESAL|GESTI[OÓ]N\s*PROCESAL|GES[_ ]?LI)[^\n]{0,60}?MODELO\s*[AB]\s*$")
+_RESERVA_FINAL = re.compile(r"(?<=[.\w;:)])\s*RESERVA\s*[:.]?\s*$")
+
+
 def _lineas_cuadernillo(texto):
     lineas = []
     for linea in texto.splitlines():
         if _PAGINA.match(linea):
             continue
-        linea = _limpiar(linea)
+        linea = _PIE.sub("", _limpiar(linea))
+        if _RESERVA_FINAL.search(linea) and not _RESERVA.match(linea):
+            linea = _RESERVA_FINAL.sub("", linea)
+            if linea:
+                lineas.append(linea)
+            linea = "RESERVA."  # marcador de reserva pegado al final de la última pregunta ordinaria
         if linea:
             lineas.append(linea)
     return lineas
@@ -108,16 +125,26 @@ def _num_y_resto(linea):
     return int(m.group(3)), ""
 
 
+def _abre_pregunta(lineas, i):
+    numero, _resto = _num_y_resto(lineas[i])
+    return numero is not None and any(_OPCION.match(x) for x in lineas[i + 1:i + 10]), numero
+
+
 def _encontrar_inicio(lineas, desde=0):
     """Índice de la primera línea que abre una pregunta: «N.», «N.-» o «N »
-    seguida, en las 10 líneas siguientes, de «a)». Devuelve (indice, numero)."""
-    for i in range(desde, len(lineas)):
-        numero, resto = _num_y_resto(lineas[i])
-        if numero is None:
-            continue
-        if any(_OPCION.match(x) for x in lineas[i + 1:i + 10]):
-            # En un cuadernillo normal arranca en 1; en un caso, en >= 100.
-            return i, numero
+    seguida, en las 10 líneas siguientes, de «a)», y cuya SIGUIENTE pregunta (N+1)
+    también aparece poco después con sus opciones -- así no se confunde con las
+    instrucciones numeradas de la portada. Se prefiere la que lleva el número 1
+    (examen) o >= 100 (casos prácticos). Devuelve (indice, numero)."""
+    for solo_validos_de_arranque in (True, False):
+        for i in range(desde, len(lineas)):
+            ok, numero = _abre_pregunta(lineas, i)
+            if not ok or (solo_validos_de_arranque and not (numero == 1 or numero >= 100)):
+                continue
+            for j in range(i + 1, min(i + 80, len(lineas))):
+                ok2, n2 = _abre_pregunta(lineas, j)
+                if ok2 and n2 == numero + 1:
+                    return i, numero
     return None, None
 
 
@@ -146,13 +173,30 @@ def parsear_cuadernillo(texto):
     inicio, primero = _encontrar_inicio(lineas)
     if inicio is None:
         raise ValueError("No se encontró la primera pregunta en el cuadernillo")
-    enunciado = unir(lineas[:inicio]) or None
+    previas = lineas[:inicio]
+    enunciado = unir(previas) or None
+
+    # Cuadernillos con varios casos prácticos (p. ej. Auxilio: «CASO PRÁCTICO 1/2»): cada caso lleva su
+    # enunciado y sus preguntas. Sin marcadores, todo el texto previo es el enunciado del único caso.
+    casos = []
+    if any(_CASO.match(x) for x in previas):
+        for x in previas:
+            if _CASO.match(x):
+                casos.append({"num": len(casos) + 1, "lineas": [x]})
+            elif casos:
+                casos[-1]["lineas"].append(x)
 
     preguntas = []
     actual = None
     esperado = primero
     en_reserva = False
     for linea in lineas[inicio:]:
+        if _CASO.match(linea):
+            if actual:
+                preguntas.append(actual)
+                actual = None
+            casos.append({"num": len(casos) + 1, "lineas": [linea]})
+            continue
         if _RESERVA.match(linea):
             en_reserva = True
             continue
@@ -161,12 +205,14 @@ def parsear_cuadernillo(texto):
             if actual:
                 preguntas.append(actual)
             actual = {"numero": esperado, "enun_partes": [], "opciones_partes": {}, "_ultima": None,
-                      "reserva_marcada": en_reserva}
+                      "reserva_marcada": en_reserva, "caso": casos[-1]["num"] if casos else None}
             esperado += 1
             if resto:
                 _consumir(actual, resto)
             continue
         if actual is None:
+            if casos:
+                casos[-1]["lineas"].append(linea)  # enunciado del caso siguiente
             continue
         _consumir(actual, linea)
     if actual:
@@ -181,8 +227,10 @@ def parsear_cuadernillo(texto):
             "opciones": opciones,
             "reserva_marcada": p["reserva_marcada"],
             "rotulos_raros": p.get("rotulos_raros", []),
+            "caso": p["caso"],
         })
-    return {"enunciado_caso": enunciado, "preguntas": salida}
+    return {"enunciado_caso": enunciado, "preguntas": salida,
+            "casos": [{"num": c["num"], "enunciado": unir(c["lineas"])} for c in casos]}
 
 
 def _consumir(actual, linea):
@@ -235,6 +283,28 @@ def parsear_plantilla(texto):
     return respuestas
 
 
+def reservas_de_plantilla(texto):
+    """Números de reserva según la plantilla: tras el rótulo «RESERVA», los números
+    mayores que todos los vistos antes (la rejilla va en columnas y el rótulo cae junto
+    a la última fila de la columna de reserva)."""
+    fichas = [t for t in (_limpiar(x) for x in texto.splitlines()) if t]
+    vistos, marcador = [], False
+    reservas = set()
+    for ficha in fichas:
+        if re.fullmatch(r"RESERVA\.?:?", ficha, re.IGNORECASE):
+            marcador = True
+            maximo = max(vistos) if vistos else 0
+            continue
+        m = _NUM.match(ficha)
+        if m:
+            n = int(m.group(1))
+            if marcador and n > maximo:
+                reservas.add(n)
+            elif not marcador:
+                vistos.append(n)
+    return reservas
+
+
 def _normalizar(texto):
     t = unicodedata.normalize("NFKD", texto.lower())
     t = "".join(c for c in t if not unicodedata.combining(c))
@@ -271,13 +341,22 @@ def _slug(texto):
     return re.sub(r"[^a-z0-9]+", "_", _normalizar(texto)).strip("_")
 
 
+def cuerpo_de_fila(fila):
+    """gestion | tramitacion | auxilio, a partir de la primera palabra del cuerpo del índice."""
+    primera = unicodedata.normalize("NFKD", fila["cuerpo"].split()[0].lower())
+    return "".join(ch for ch in primera if not unicodedata.combining(ch))
+
+
 def procesar_fila(raiz, fila):
     """Devuelve el dict del examen (modelo A) o None si la fila no es test."""
     if not fila["plantilla_definitiva"]:
         return None  # tercer ejercicio (desarrollo) o plantilla aún no publicada
     cuaderno = parsear_cuadernillo(texto_pdf(os.path.join(raiz, fila["cuadernillo"]), True))
-    resp = parsear_plantilla(texto_pdf(os.path.join(raiz, fila["plantilla_definitiva"])))
-    clave = (fila["convocatoria"].replace("Orden ", ""), fila["examen"], fila["ejercicio"])
+    texto_plantilla = texto_pdf(os.path.join(raiz, fila["plantilla_definitiva"]))
+    resp = parsear_plantilla(texto_plantilla)
+    reservas_pl = reservas_de_plantilla(texto_plantilla)
+    cuerpo_clave = cuerpo_de_fila(fila)
+    clave = (cuerpo_clave, fila["convocatoria"].replace("Orden ", ""), fila["examen"], fila["ejercicio"])
     modelo = fila["modelo"] if fila["modelo"] != "-" else ""
     anuladas_acuerdo = ACUERDOS.get(clave, {}).get(modelo or "A", set())
 
@@ -299,8 +378,9 @@ def procesar_fila(raiz, fila):
             "opciones": p["opciones"],
             "respuesta_correcta": letra,
             "anulada": anulada,
-            "reserva": bool(p["reserva_marcada"]) or (n > 100 and fila["ejercicio"] == "1"),
+            "reserva": bool(p["reserva_marcada"]) or n in reservas_pl or (n > 100 and fila["ejercicio"] == "1"),
             "rotulos_raros": p["rotulos_raros"],
+            **({"caso": p["caso"]} if p.get("caso") else {}),
         })
     sobran = sorted(set(resp) - {p["numero"] for p in cuaderno["preguntas"]})
     if sobran:
@@ -314,6 +394,7 @@ def procesar_fila(raiz, fila):
         "modelo": modelo,
         "notas": fila["notas"],
         "enunciado_caso": cuaderno["enunciado_caso"],
+        **({"casos": cuaderno["casos"]} if cuaderno["casos"] else {}),
         "preguntas": preguntas,
         "avisos": avisos,
         "_clave": clave,

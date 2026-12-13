@@ -101,17 +101,22 @@ def construir_documentos(dir_datos=DIR_DATOS):
         for ruta in sorted(glob.glob(os.path.join(dir_datos, f"justicia_{cuerpo}_*.json"))):
             ex = _leer(ruta, None)
             if ex["ejercicio"] == "2":
-                docs.append((coleccion, f"{_id_base(ex)}_caso", {
-                    "tipo": "caso_practico",
-                    "examen": nombre_examen(ex).replace("1er ejercicio", "2.º ejercicio (caso práctico)"),
-                    "convocatoria": ex["convocatoria"],
-                    "enunciado": ex["enunciado_caso"],
-                    "preguntas": [
-                        {k: p[k] for k in ("numero", "pregunta", "opciones", "respuesta_correcta", "reserva")}
-                        for p in ex["preguntas"] if not p["anulada"]
-                    ],
-                    "activa": False,  # fuera de cualquier pool de tests
-                }))
+                # Un doc por caso práctico (Auxilio tiene 2 casos de ~20 preguntas; Gestión y Tramitación, 1).
+                casos = ex.get("casos") or [{"num": None, "enunciado": ex["enunciado_caso"]}]
+                for caso in casos:
+                    docs.append((coleccion, f"{_id_base(ex)}_caso" + (f"{caso['num']}" if caso["num"] else ""), {
+                        "tipo": "caso_practico",
+                        "examen": nombre_examen(ex).replace("1er ejercicio", "2.º ejercicio (caso práctico)"),
+                        "convocatoria": ex["convocatoria"],
+                        "caso": caso["num"] or 1,
+                        "enunciado": caso["enunciado"],
+                        "preguntas": [
+                            {k: p.get(k) for k in ("numero", "pregunta", "opciones", "respuesta_correcta", "reserva")}
+                            for p in ex["preguntas"]
+                            if not p["anulada"] and (caso["num"] is None or p.get("caso") == caso["num"])
+                        ],
+                        "activa": False,  # fuera de cualquier pool de tests
+                    }))
                 continue
             for p in ex["preguntas"]:
                 k = clave_pregunta(ex, p["numero"])

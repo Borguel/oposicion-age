@@ -1,0 +1,656 @@
+{
+ "cuerpo": "Auxilio Judicial (C2)",
+ "convocatoria": "PJC/1437/2024",
+ "examen": "incidencias",
+ "ejercicio": "2",
+ "modelo": "",
+ "notas": "casos prácticos de diligencia judicial",
+ "enunciado_caso": "SUPUESTO PRÁCTICO 1. En fecha veinte de mayo de dos mil veinticinco, a la altura de la avenida donostiarra número 11 de Madrid, el Señor José P.P., de 27 años y sin antecedentes penales, se enzarzó en una discusión con su entonces vecino el Señor Ángel G.G., de 54 años, en el transcurso de la cual le propinó dos puñetazos que le impactaron en labio y en el ojo izquierdo. Una empleada de un local cercano, la Señora Marta R.R., de 38 años, fue testigo de los hechos, al haber observado la escena a escasos metros de distancia. Ángel G.G. fue atendido de urgencias en el Hospital Ramón y Cajal, que le emitió el correspondiente parte de lesiones por una herida penetrante en el globo ocular y otra en el labio. Para su curación precisó, además de una primera asistencia facultativa, tratamiento médico quirúrgico. Como consecuencia de estos hechos, Ángel permaneció ingresado cuatro días en el hospital y precisó para la curación de sus lesiones 50 días, además perdió el 33% de visión en el ojo y tuvo unos gastos médicos de 49.000 €. José P.P. fue condenado como autor responsable de un delito de lesiones del artículo 147.1 del Código Penal, sin la concurrencia de circunstancias modificativas de la responsabilidad penal, a la pena de doce meses de prisión, con la accesoria de inhabilitación especial para el derecho de sufragio pasivo durante el tiempo de la condena; así como a indemnizar a don Ángel G.G. en la cantidad de 64.520€ como resarcimiento por las lesiones y secuelas inferidas y al pago de las costas.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "SUPUESTO PRÁCTICO 1. En fecha veinte de mayo de dos mil veinticinco, a la altura de la avenida donostiarra número 11 de Madrid, el Señor José P.P., de 27 años y sin antecedentes penales, se enzarzó en una discusión con su entonces vecino el Señor Ángel G.G., de 54 años, en el transcurso de la cual le propinó dos puñetazos que le impactaron en labio y en el ojo izquierdo. Una empleada de un local cercano, la Señora Marta R.R., de 38 años, fue testigo de los hechos, al haber observado la escena a escasos metros de distancia. Ángel G.G. fue atendido de urgencias en el Hospital Ramón y Cajal, que le emitió el correspondiente parte de lesiones por una herida penetrante en el globo ocular y otra en el labio. Para su curación precisó, además de una primera asistencia facultativa, tratamiento médico quirúrgico. Como consecuencia de estos hechos, Ángel permaneció ingresado cuatro días en el hospital y precisó para la curación de sus lesiones 50 días, además perdió el 33% de visión en el ojo y tuvo unos gastos médicos de 49.000 €. José P.P. fue condenado como autor responsable de un delito de lesiones del artículo 147.1 del Código Penal, sin la concurrencia de circunstancias modificativas de la responsabilidad penal, a la pena de doce meses de prisión, con la accesoria de inhabilitación especial para el derecho de sufragio pasivo durante el tiempo de la condena; así como a indemnizar a don Ángel G.G. en la cantidad de 64.520€ como resarcimiento por las lesiones y secuelas inferidas y al pago de las costas."
+  },
+  {
+   "num": 2,
+   "enunciado": "SUPUESTO PRÁCTICO 2. Por la empresa GESTIÓN DE XXXXX con domicilio social en la ciudad de Madrid, se interpuso procedimiento monitorio para reclamar la deuda que D. Francisco XXXX, domiciliado en Valencia había contraído por la cantidad de 17.500 euros. Requerido de pago, D. Francisco XXXX no estando conforme con la reclamación de dicha deuda se opuso en forma a la misma, continuándose el procedimiento por todos sus trámites, habiéndose dictado sentencia por la que se condenaba a D. Francisco al pago de la cantidad de 17.500 euros reclamada inicialmente en el procedimiento monitorio. No habiéndose efectuado el pago voluntariamente por D. Francisco XXX, la empresa GESTIÓN DE XXXX interpuso la correspondiente demanda de ejecución en la que se solicitaba distintas medidas ejecutivas concretas, así como la averiguación de los bienes del ejecutado. Entre las medidas ejecutivas solicitadas en la demanda ejecutiva, se acordó el embargo de los distintos bienes del ejecutado para la satisfacción de la cantidad reclamada."
+  }
+ ],
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "Conforme al artículo 757 de la Ley de Enjuiciamiento Criminal, sin perjuicio de lo establecido para los procesos especiales, el procedimiento abreviado se aplicará al enjuiciamiento de los delitos castigados con pena privativa de libertad:",
+   "opciones": {
+    "A": "No superior a cinco años.",
+    "B": "No inferior a cinco años.",
+    "C": "No superior a nueve años.",
+    "D": "No inferior a nueve años."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 106,
+   "pregunta": "Según el artículo 487 de la Ley de Enjuiciamiento Criminal, si se citase a José P.P. sólo para ser oído, y este no compareciere ni justificare causa legítima que se lo impidiese:",
+   "opciones": {
+    "A": "La orden de comparecencia podrá convertirse en orden de detención.",
+    "B": "Se le impondrá una multa de 100 a 5.000 euros.",
+    "C": "Se le citará por segunda vez bajo apercibimiento de ser perseguido por el delito de obstrucción a la justicia tipificado en el artículo 634 del Código Penal.",
+    "D": "La orden de comparecencia podrá convertirse en orden de prisión correccional."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 107,
+   "pregunta": "Conforme al artículo 776 de la Ley de Enjuiciamiento Criminal, ¿quién informará a Ángel G.G. de los derechos que le asisten en los términos previstos en los artículos 109 y 110, cuando previamente no lo hubiera hecho la Policía Judicial?",
+   "opciones": {
+    "A": "El letrado de la Administración de Justicia.",
+    "B": "El juez de Guardia.",
+    "C": "El juez de Instrucción.",
+    "D": "El funcionario del Cuerpo de Auxilio Judicial."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 108,
+   "pregunta": "Según el artículo 762 de la Ley de Enjuiciamiento Criminal, las requisitorias que hayan de expedirse se insertarán:",
+   "opciones": {
+    "A": "En el Boletín Oficial correspondiente y en los medios de comunicación escrita.",
+    "B": "En el Boletín Oficial del Estado y, cuando se considere oportuno, en los medios de comunicación escrita.",
+    "C": "En el Registro General de Penados y Rebeldes, así como en los medios de comunicación escrita.",
+    "D": "En el fichero automatizado correspondiente de las Fuerzas y Cuerpos de Seguridad y, cuando se considere oportuno, en los medios de comunicación escrita."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 109,
+   "pregunta": "Conforme al artículo 764 de la Ley de Enjuiciamiento Criminal, las medidas cautelares para el aseguramiento de las responsabilidades pecuniarias se adoptarán mediante:",
+   "opciones": {
+    "A": "Decreto.",
+    "B": "Diligencia de Ordenación.",
+    "C": "Providencia.",
+    "D": "Auto."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 110,
+   "pregunta": "Todas las diligencias sobre fianzas y embargos se instruirán:",
+   "opciones": {
+    "A": "En la causa principal, al no exceder la cuantía de la indemnización de 100.000 €.",
+    "B": "La fianza se instruirá en el procedimiento principal y los embargos en el procedimiento de situación personal del perjudicado.",
+    "C": "En pieza separada.",
+    "D": "En el procedimiento de situación personal correspondiente."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 111,
+   "pregunta": "¿A quién corresponde de manera especial, impulsar y simplificar la tramitación del procedimiento abreviado, de acuerdo con el artículo 773 de la Ley de Enjuiciamiento Criminal?",
+   "opciones": {
+    "A": "Al juez.",
+    "B": "Al juez y al letrado de la Administración de Justicia.",
+    "C": "Al letrado de la Administración de Justicia.",
+    "D": "Al Ministerio Fiscal."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 112,
+   "pregunta": "Según el artículo 776.3 de la Ley de Enjuiciamiento Criminal, ¿desde qué momento podría el Sr. Ángel G.G. tomar conocimiento de lo actuado e instar la práctica de diligencias?",
+   "opciones": {
+    "A": "Desde el Auto de incoación de Diligencias Previas.",
+    "B": "En el momento en el que le informen de sus derechos, en los términos previstos en los artículos 109 y 110 de la Ley de Enjuiciamiento Criminal.",
+    "C": "Desde que se persone.",
+    "D": "Desde el momento en el que la Policía Judicial le informe de sus derechos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 113,
+   "pregunta": "De conformidad con el artículo 778 de la Ley de Enjuiciamiento Criminal, en el procedimiento abreviado:",
+   "opciones": {
+    "A": "El informe pericial podrá ser prestado sólo por un perito.",
+    "B": "El informe pericial deberá ser prestado por dos peritos.",
+    "C": "En los casos de lesiones será preciso esperar a la sanidad del lesionado cuando fuera procedente el archivo o el sobreseimiento.",
+    "D": "La respuesta a) y la c) son correctas."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 114,
+   "pregunta": "Si el Ministerio Fiscal no presentare su escrito de acusación en el plazo establecido en el artículo 781.3 de la Ley de Enjuiciamiento Criminal, el juez:",
+   "opciones": {
+    "A": "Requerirá al superior jerárquico del fiscal actuante para que presente el escrito que proceda.",
+    "B": "Requerirá al fiscal actuante para que presente el escrito que proceda en el plazo de cinco días.",
+    "C": "Requerirá al fiscal actuante para que indique los motivos de su falta de presentación y acordar un nuevo plazo no superior a cinco días.",
+    "D": "Requerirá al fiscal actuante para que indique los motivos de su falta de presentación, pudiendo acordar la prórroga de dicho plazo por un máximo de otros cinco días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 115,
+   "pregunta": "¿Qué recurso cabe contra el auto que acuerde la apertura del juicio oral de acuerdo con el artículo 783 de la Ley de Enjuiciamiento Criminal?",
+   "opciones": {
+    "A": "Apelación.",
+    "B": "Súplica.",
+    "C": "Reforma.",
+    "D": "No cabe recurso, excepto en lo relativo a la situación personal."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 116,
+   "pregunta": "Conforme al artículo 784 de la Ley de Enjuiciamiento Criminal, abierto el juicio oral, el letrado de la Administración de Justicia emplazará a Jose P.P para que comparezca en la causa con abogado y procurador en el plazo de:",
+   "opciones": {
+    "A": "24 horas.",
+    "B": "Tres días.",
+    "C": "Cinco días.",
+    "D": "Diez días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 117,
+   "pregunta": "¿Qué plazo tiene el abogado de José P.P. para presentar escrito de defensa?",
+   "opciones": {
+    "A": "Diez días.",
+    "B": "Siete días.",
+    "C": "Cinco días.",
+    "D": "Tres días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 118,
+   "pregunta": "Si el letrado de Jose P.P. no presentase escrito de defensa en el plazo establecido:",
+   "opciones": {
+    "A": "Se entenderá que está conforme con la acusación y seguirá su curso el procedimiento.",
+    "B": "Se entenderá que admite los hechos relacionados en los escritos de acusación, quedando el procedimiento visto para sentencia.",
+    "C": "Se entenderá que se opone a las acusaciones y seguirá su curso el procedimiento.",
+    "D": "El letrado de la Administración de Justicia procederá a nombrarle abogado de oficio a fin de presentar escrito de defensa."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 119,
+   "pregunta": "Si citada en forma Marta R.R. no compareciere al primer llamamiento judicial, según el artículo 420 de la Ley de Enjuiciamiento Criminal, incurrirá en la multa de:",
+   "opciones": {
+    "A": "100 a 5.000 euros.",
+    "B": "200 a 5.000 euros.",
+    "C": "100 a 3.000 euros.",
+    "D": "200 a 3.000 euros."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 120,
+   "pregunta": "Conforme al artículo 446 de la Ley de Enjuiciamiento Criminal, ¿qué obligación de las siguientes tiene Marta R.R. una vez terminada su declaración?",
+   "opciones": {
+    "A": "Comunicar los cambios de domicilio que hiciere hasta la celebración del juicio oral.",
+    "B": "Guardar secreto sobre el contenido de su declaración hasta la celebración del juicio oral.",
+    "C": "Comunicar los cambios de domicilio que hiciese hasta ser citada para el juicio oral.",
+    "D": "Guardar secreto sobre el contenido de su declaración hasta que se dicte sentencia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 121,
+   "pregunta": "De acuerdo con el artículo 788 de la Ley de Enjuiciamiento Criminal, excepcionalmente, el juez podrá suspender o aplazar la sesión del juicio oral, hasta el límite máximo de:",
+   "opciones": {
+    "A": "Diez días.",
+    "B": "Quince días.",
+    "C": "Veinte días.",
+    "D": "Treinta días."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [
+    "a",
+    "b",
+    "c"
+   ],
+   "caso": 1
+  },
+  {
+   "numero": 122,
+   "pregunta": "Conforme al artículo 789 de la Ley de Enjuiciamiento Criminal, la Sentencia se dictará dentro de los:",
+   "opciones": {
+    "A": "Cinco días siguientes a la finalización del juicio oral.",
+    "B": "Diez días siguientes a la finalización del juicio oral.",
+    "C": "Tres días siguientes a la finalización del juicio oral, en los términos previstos por el artículo 808.",
+    "D": "Tres días siguientes a la finalización del juicio oral, en los términos previstos por el artículo 818."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 123,
+   "pregunta": "Según el artículo 166 de la Ley de Enjuiciamiento Criminal, los actos de comunicación que tuvieren lugar en los estrados se practicarán:",
+   "opciones": {
+    "A": "Leyendo íntegramente la resolución a la persona a quien se notifiquen, dándole en el acto copia de ella si la pidiere, y haciendo mérito de uno y otro en la diligencia que se extienda.",
+    "B": "Leyendo íntegramente la resolución a la persona a quien se notifiquen, dándole en el acto copia de ella, aunque no la pidiere, y haciendo mérito de uno y otro en la diligencia que se extienda.",
+    "C": "Leyendo la parte dispositiva de la resolución a la persona a quien se notifiquen, dándole en el acto copia de ella si la pidiere, y haciendo mérito de uno y otro en la diligencia que se extienda.",
+    "D": "Dándole en el acto copia de la resolución a la persona a quien se notifique, aunque no la pidiere, y haciendo mérito de ello en la diligencia que se extienda, que suscribirá en todo caso el letrado de la Administración de Justicia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 124,
+   "pregunta": "Conforme al artículo 790 de la Ley de Enjuiciamiento Criminal, durante el período de interposición del recurso, las partes podrán solicitar copia de los soportes en los que se hayan grabado las sesiones en el plazo de:",
+   "opciones": {
+    "A": "Los tres días siguientes a la notificación de la sentencia.",
+    "B": "Los cinco días siguientes a la notificación de la sentencia.",
+    "C": "Los diez días siguientes a la notificación de la sentencia.",
+    "D": "Los diez días siguientes a la celebración del juicio oral."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 125,
+   "pregunta": "¿Qué juzgado será competente para conocer del proceso monitorio interpuesto por la empresa GESTIÓN?",
+   "opciones": {
+    "A": "El Juzgado de 1º Instancia que por turno corresponda de Madrid.",
+    "B": "El Juzgado de 1º Instancia que por turno corresponda de Madrid o Valencia, a elección de la parte demandante.",
+    "C": "El Juzgado de 1º Instancia que por turno corresponda de Valencia.",
+    "D": "El juzgado de 1º Instancia en que las partes hayan acordado expresamente someterse."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 126,
+   "pregunta": "El requerimiento de pago a D. Francisco se practicará:",
+   "opciones": {
+    "A": "Por correo certificado con acuse de recibo.",
+    "B": "De conformidad con el artículo 161 de la Ley de Enjuiciamiento Civil.",
+    "C": "Se podrá practicar por edictos, si el deudor no es localizado en su domicilio.",
+    "D": "Por razones de economía procesal, se podrá practicar por telegrama."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 127,
+   "pregunta": "Si el requerimiento de pago al demandado se practicara de forma personal por el funcionario de auxilio judicial en el domicilio del demandado a través del conserje de la finca, se realizará la comunicación:",
+   "opciones": {
+    "A": "En sobre cerrado, firmando la diligencia solamente el funcionario de auxilio judicial.",
+    "B": "Sin necesidad de sobre cerrado, con entrega de copia de las resolución o cédula, firmando la diligencia el funcionario de auxilio judicial y el conserje.",
+    "C": "En sobre cerrado, firmando la diligencia el funcionario de auxilio judicial y el conserje.",
+    "D": "No se podrá practicar la diligencia con el conserje de la finca, al no residir en el domicilio del demandado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 128,
+   "pregunta": "Si el requerimiento de pago al demandado se practicará de forma personal por el funcionario de auxilio judicial en el domicilio del demandado a través de la vecina del piso de al lado, se realizará la comunicación:",
+   "opciones": {
+    "A": "Con entrega de la resolución o cédula a la vecina, sin necesidad de ningún tipo de apercibimiento.",
+    "B": "En sobre cerrado, sin necesidad de ningún tipo de apercibimiento.",
+    "C": "En sobre cerrado, advirtiendo al receptor que está obligado a entregar la copia de la resolución o la cédula al destinatario de ésta.",
+    "D": "No se podrá practicar la diligencia con la vecina."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 129,
+   "pregunta": "Si el demandado D. Francisco no fuera localizado en su domicilio y practicada la averiguación domiciliaria por el letrado de la Administración de Justicia, figurara un nuevo domicilio en la localidad de Valladolid:",
+   "opciones": {
+    "A": "Por el letrado de la Administración de Justicia se dictará decreto finalizando el monitorio.",
+    "B": "Por el juez se dictará auto de inhibición a los Juzgados de Valladolid para la continuación del procedimiento.",
+    "C": "Se remitirá exhorto al Juzgado de Valladolid para el requerimiento de pago.",
+    "D": "Por el juez se dictará auto dando por terminado el proceso."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 130,
+   "pregunta": "Practicado en legal forma el requerimiento de pago al demandado en su domicilio, D. Francisco tendrá un plazo de oposición al procedimiento monitorio, de conformidad con el artículo 815 de la ley de Enjuiciamiento Civil, de:",
+   "opciones": {
+    "A": "10 días.",
+    "B": "5 días.",
+    "C": "20 días.",
+    "D": "Un mes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 131,
+   "pregunta": "El escrito de oposición presentado por D. Francisco:",
+   "opciones": {
+    "A": "No será preciso valerse de abogado y procurador.",
+    "B": "Deberá ir firmado por abogado y procurador.",
+    "C": "Podrá ir firmado solo por procurador.",
+    "D": "Podrá ir firmado solo por abogado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 132,
+   "pregunta": "Presentado en legal forma escrito de oposición por el demandado:",
+   "opciones": {
+    "A": "El letrado de la Administración de Justicia dictará decreto dando por terminado el proceso monitorio, dando traslado de la oposición al actor para que la impugne por escrito en el plazo de cinco días.",
+    "B": "El juez dictará auto dando por terminado el proceso monitorio, dando traslado de la oposición al actor para que la impugne por escrito en el plazo de cinco días.",
+    "C": "El demandante deberá interponer demanda en el plazo de un mes desde el traslado del escrito de oposición.",
+    "D": "El demandante deberá interponer demanda en el plazo de veinte días desde el traslado del escrito de oposición."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 133,
+   "pregunta": "Continuando el procedimiento tras la oposición del demandado, de conformidad con el artículo 429 de la Ley de Enjuiciamiento Civil, las partes propondrán pruebas.",
+   "opciones": {
+    "A": "En la demanda y en la contestación a la demanda.",
+    "B": "En el acto del juicio.",
+    "C": "En la audiencia previa al juicio.",
+    "D": "En la reconvención."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 134,
+   "pregunta": "Si al acto del juicio no compareciera ninguna de las partes, de conformidad con el artículo 432 de la Ley de Enjuiciamiento Civil:",
+   "opciones": {
+    "A": "Se tendrá al demandante por desistido.",
+    "B": "El tribunal declarará el pleito visto para sentencia.",
+    "C": "Se tendrá al demandado por allanado a la demanda.",
+    "D": "Se suspenderá y se citará nuevamente a las partes."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 135,
+   "pregunta": "Si el juicio se hubiera celebrado con asistencia de todas las partes, la sentencia se dictará dentro de los:",
+   "opciones": {
+    "A": "Diez días siguientes a la finalización del juicio.",
+    "B": "Cinco días siguientes a la finalización del juicio.",
+    "C": "Veinte días siguientes a la finalización del juicio.",
+    "D": "Sin dilación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 136,
+   "pregunta": "Dictada sentencia que condena a D. Francisco al pago de la cantidad de 17.500 euros, de conformidad con el artículo 518 de la Ley de Enjuiciamiento Civil, el plazo de caducidad para presentar la demanda de ejecución será:",
+   "opciones": {
+    "A": "Cinco años siguientes a la notificación de la sentencia al demandante.",
+    "B": "Cinco años siguientes a la notificación de la sentencia al demandado.",
+    "C": "Cinco años siguientes a la fecha de publicación de la sentencia.",
+    "D": "Cinco años siguientes a la firmeza de la sentencia."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 137,
+   "pregunta": "Despachada ejecución, el decreto dictado en dicho despacho contendrá:",
+   "opciones": {
+    "A": "Si la ejecución se despacha de forma solidaria o mancomunada.",
+    "B": "La cantidad por la que se despacha ejecución.",
+    "C": "Las precisiones que resulte necesario realizar respecto al contenido de la ejecución.",
+    "D": "Las medidas ejecutivas concretas que resulten procedentes."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 138,
+   "pregunta": "El requerimiento al ejecutado para que manifieste bienes para cubrir la cuantía de la ejecución se acordará:",
+   "opciones": {
+    "A": "De oficio, por diligencia de ordenación.",
+    "B": "A instancia del ejecutante, por providencia.",
+    "C": "De oficio, por decreto.",
+    "D": "A instancia de parte, por auto."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 139,
+   "pregunta": "De conformidad con el artículo 580 de la Ley de Enjuiciamiento Civil, para el embargo de bienes de D. Francisco:",
+   "opciones": {
+    "A": "Será necesario el requerimiento de pago al ejecutado, pudiendo practicarse el mismo por correo certificado.",
+    "B": "Será necesario el requerimiento de pago al ejecutado, debiendo practicarse de conformidad con el artículo 161 de la Ley de Enjuiciamiento Civil.",
+    "C": "No será necesario el requerimiento de pago al ejecutado.",
+    "D": "Se deberá realizar el requerimiento de manifestación de bienes al ejecutado con carácter previo al embargo."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 140,
+   "pregunta": "Durante la ejecución y ante la insuficiencia de bienes titularidad del ejecutado, se acuerda el embargo de un garaje titularidad del ejecutado D. Francisco y de su esposa, el embargo de dicho inmueble:",
+   "opciones": {
+    "A": "Deberá notificarse al cónyuge no deudor.",
+    "B": "Deberá ampliarse la ejecución, teniendo como ejecutada a la esposa.",
+    "C": "Deberá emplazarse a la esposa para que se persone a la ejecución.",
+    "D": "Se podrá embargar los bienes comunes sin necesidad de notificación a ninguno de los cónyuges."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 141,
+   "pregunta": "Por el Servicio Común de Notificaciones y Embargos se procede a practicar diligencia de embargo en el domicilio del ejecutado D. Francisco un día hábil a las nueve de la noche. ¿Será válida dicha diligencia?",
+   "opciones": {
+    "A": "Sí.",
+    "B": "Sí, debiéndose habilitar las horas.",
+    "C": "No, se consideran horas inhábiles.",
+    "D": "Sí, siempre que el ejecutado otorgue su autorización para practicar dicha diligencia en horario nocturno."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 142,
+   "pregunta": "Personados la Comisión Judicial en el domicilio del ejecutado para la práctica de la diligencia de embargo, ¿qué bien se embargará en último lugar de los relacionados a continuación?",
+   "opciones": {
+    "A": "Bienes semovientes.",
+    "B": "Joyas.",
+    "C": "Objetos de arte.",
+    "D": "Dinero."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 143,
+   "pregunta": "En relación con el embargo del salario del ejecutado, para la primera cuantía adicional hasta la que se suponga el importe del doble del salario mínimo interprofesional, se embargará el:",
+   "opciones": {
+    "A": "50%.",
+    "B": "25%.",
+    "C": "30%.",
+    "D": "60%."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 144,
+   "pregunta": "De conformidad con el artículo 585 de la Ley de Enjuiciamiento Civil, si el ejecutado consignara la cantidad por la que se haya despachado ejecución, los embargos sobre sus bienes:",
+   "opciones": {
+    "A": "Se alzarán, a solicitud del ejecutado.",
+    "B": "Continuará la traba de los embargos hasta la finalización de la ejecución.",
+    "C": "Se suspenderán, en su caso.",
+    "D": "Se alzarán de oficio. PREGUNTAS DE"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 145,
+   "pregunta": "De acuerdo con el artículo 166 de la Ley de Enjuiciamiento Criminal, las notificaciones por correo se entenderán practicadas:",
+   "opciones": {
+    "A": "Al día siguiente al de la fecha en que conste su recepción en el acuse de recibo.",
+    "B": "En la fecha en que el destinatario haga constar su recepción en el acuse de recibo.",
+    "C": "En la fecha que indique el funcionario del Cuerpo de Auxilio Judicial en el acuse de recibo.",
+    "D": "Al día siguiente del indicado por el funcionario del Cuerpo de Auxilio Judicial en el acuse de recibo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 146,
+   "pregunta": "De conformidad con el artículo 612 de la Ley de Enjuiciamiento Civil, los embargos trabados sobre los bienes del ejecutado se mejorarán por:",
+   "opciones": {
+    "A": "Diligencia de ordenación.",
+    "B": "Providencia.",
+    "C": "Decreto.",
+    "D": "Por la misma resolución por la que se hayan acordado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  }
+ ],
+ "avisos": []
+}

@@ -1,0 +1,657 @@
+{
+ "cuerpo": "Auxilio Judicial (C2)",
+ "convocatoria": "PJC/64/2024",
+ "examen": "ordinario",
+ "ejercicio": "2",
+ "modelo": "A",
+ "notas": "casos prácticos de diligencia judicial",
+ "enunciado_caso": "SUPUESTO PRÁCTICO Nº1 D. Pedro Valgañón García, presidente de la Comunidad de Propietarios de la Calle Serrano Nº 1-3 de Madrid presenta, a través de la sede electrónica, escrito de petición de procedimiento monitorio frente a Dª Sandra Villarreal Gutiérrez, propietaria del inmueble sito en Calle Serrano Nº 1 piso 4ºA de Madrid, designando este domicilio de la parte deudora a efectos de notificaciones, en reclamación de cantidad por importe de 7.950 euros de impago de cuotas de comunidad de los meses de enero de 2023 a noviembre de 2023. Como consecuencia del impago, la Junta de Propietarios de la Comunidad aprobó, en Junta General Ordinaria celebrada el 1 de diciembre de 2023, la liquidación de la deuda pendiente de pago por parte de la Sra. Villarreal, expedida por el Secretario de la Comunidad, autorizando la formulación de la reclamación, con el visto bueno del presidente, documento que se acompaña a la petición. Se intentó notificar a la Sra. Villarreal el importe de la deuda pendiente mediante burofax, pero el resultado fue negativo, por lo que ante esta circunstancia se efectuó la publicación de la misma en el tablón de anuncios del inmueble, adjuntándose a la petición la documentación acreditativa de este extremo. Los gastos generados por el requerimiento de pago ascendieron a 50 euros.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "SUPUESTO PRÁCTICO Nº1 D. Pedro Valgañón García, presidente de la Comunidad de Propietarios de la Calle Serrano Nº 1-3 de Madrid presenta, a través de la sede electrónica, escrito de petición de procedimiento monitorio frente a Dª Sandra Villarreal Gutiérrez, propietaria del inmueble sito en Calle Serrano Nº 1 piso 4ºA de Madrid, designando este domicilio de la parte deudora a efectos de notificaciones, en reclamación de cantidad por importe de 7.950 euros de impago de cuotas de comunidad de los meses de enero de 2023 a noviembre de 2023. Como consecuencia del impago, la Junta de Propietarios de la Comunidad aprobó, en Junta General Ordinaria celebrada el 1 de diciembre de 2023, la liquidación de la deuda pendiente de pago por parte de la Sra. Villarreal, expedida por el Secretario de la Comunidad, autorizando la formulación de la reclamación, con el visto bueno del presidente, documento que se acompaña a la petición. Se intentó notificar a la Sra. Villarreal el importe de la deuda pendiente mediante burofax, pero el resultado fue negativo, por lo que ante esta circunstancia se efectuó la publicación de la misma en el tablón de anuncios del inmueble, adjuntándose a la petición la documentación acreditativa de este extremo. Los gastos generados por el requerimiento de pago ascendieron a 50 euros."
+  },
+  {
+   "num": 2,
+   "enunciado": "SUPUESTO PRÁCTICO Nº2 Por el Juzgado de Instrucción Nº 8 de Madrid, en funciones de Guardia, se ha recibido Atestado de la Comisaría de Huertas donde constan los siguientes hechos denunciados: “En Madrid, en el Centro Comercial El Corte Francés el pasado 10 de marzo de 2024, siendo aproximadamente las 11 horas el Vigilante de Seguridad Don Antonio López Samaniego estando realizando sus labores de jefe de coordinación de seguridad en la sección de moda observa como Doña Ana María Soto Santamaría aprehende dos camisetas de la firma Dulce&Golosa de color blanco y accede a un probador con ellas. A los pocos momentos abandona el probador llevando únicamente una de las camisetas con las que entró, devolviendo la misma en la zona de donde la cogió. Revisado el probador por el Sr. López Samaniego se encuentra el mismo completamente vacío de prendas, pero localiza oculta una protección antihurto. Acto seguido la Sra. Soto Santamaría de forma apresurada se dirige a la línea de cajas sin abonar la mercancía que faltaba. Una vez en el exterior del centro comercial la persona es intervenida solicitándole la camiseta, la Sra. Soto Santamaría manifiesta que la lleva en su bolso sin que pueda aportar justificante de pago y haciendo entrega de un imán con el que retiró las protecciones antihurto de las que disponía la camiseta. La prenda sufrió daños que impiden su puesta a la venta.” Recibido el Atestado en el Juzgado de Guardia se dictó resolución incoando Juicio Sobre Delitos Leves y acordando la celebración inmediata del juicio oral Por los hechos descritos Doña Ana María Soto Santamaría fue condenada como responsable en concepto de autor de un delito leve de hurto en grado de tentativa, a la pena de multa de 30 días con una cuota diaria de 4 euros y a abonar al titular del establecimiento El Corte Francés el importe de la camiseta, así como al pago de las costas del juicio. Firme la resolución que condena a la Sra. Soto Santamaría, al no abonar la multa ni la indemnización, se incoó la oportuna ejecutoria."
+  }
+ ],
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "¿En este tipo de procedimientos es preceptiva la intervención de abogado y procurador?:",
+   "opciones": {
+    "A": "Sí, al exceder la cuantía reclamada la cantidad de 2.000 euros.",
+    "B": "Sí, cualquiera que sea la cuantía reclamada.",
+    "C": "No.",
+    "D": "Es preceptiva la intervención de abogado, pero no la de procurador."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 106,
+   "pregunta": "De conformidad con lo previsto en el artículo 814 de la Ley de Enjuiciamiento Civil, ¿es válida la presentación de la petición a través de la sede electrónica?:",
+   "opciones": {
+    "A": "No, únicamente podrá extenderse en impreso presentándose en la oficina de registro y reparto civil.",
+    "B": "No, únicamente podrá extenderse en impreso o formulario obtenido en papel presentándose en la oficina de registro y reparto civil.",
+    "C": "Sí, facilitando todos los extremos de identidad de las partes, domicilios, origen y cuantía de la deuda y acompañándose de los documentos a que se refiere el artículo 812 de la Ley de Enjuiciamiento Civil.",
+    "D": "Si, sin necesidad de acompañar los documentos a que se refiere el artículo 812 de la Ley de Enjuiciamiento Civil."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 107,
+   "pregunta": "En los procedimientos monitorios de reclamación de deuda a que se refiere el número 2 del apartado 2 del artículo 812 de la Ley de Enjuiciamiento Civil, será competente el Juzgado de Primera Instancia correspondiente:",
+   "opciones": {
+    "A": "Al del lugar del domicilio del solicitante.",
+    "B": "Únicamente al del lugar del domicilio o residencia del deudor.",
+    "C": "Al del lugar del domicilio o residencia del deudor o lugar en donde se halle la finca, a elección del solicitante.",
+    "D": "Al del lugar del domicilio del solicitante o domicilio del deudor, a elección del solicitante."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 108,
+   "pregunta": "Admitida la solicitud inicial del proceso monitorio, ¿en qué plazo el Letrado de la Administración de Justicia requerirá al deudor para que pague al peticionario, o presente escrito de oposición alegando las razones por las que, a su entender, no debe, en todo o en parte, la cantidad reclamada?:",
+   "opciones": {
+    "A": "10 días.",
+    "B": "15 días.",
+    "C": "20 días.",
+    "D": "30 días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 109,
+   "pregunta": "Si el último día del plazo del requerimiento fuere inhábil:",
+   "opciones": {
+    "A": "Expirará el plazo a las veinticuatro horas del día.",
+    "B": "Se entenderá que el plazo expira a las quince horas del día hábil siguiente.",
+    "C": "Se entenderá que el plazo expira a las diecisiete horas del día hábil siguiente.",
+    "D": "Se entenderá que el plazo expira a las diecisiete horas del día natural siguiente."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 110,
+   "pregunta": "El requerimiento de pago a la deudora en los procedimientos monitorios, según dispone el artículo 161 de la Ley de Enjuiciamiento Civil, se efectuará:",
+   "opciones": {
+    "A": "Por correo certificado con acuse de recibo, si así lo dispone el tribunal.",
+    "B": "Por entrega al destinatario de la comunicación de la copia de la resolución o de la cédula en la sede judicial electrónica, en la sede del tribunal o en el domicilio de la persona que deba ser requerida.",
+    "C": "Por entrega al destinatario de la comunicación de la copia de la resolución judicial o de la cédula solo en el domicilio de la persona que deba ser requerida.",
+    "D": "Por edictos, si su domicilio fuese conocido."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 111,
+   "pregunta": "En el requerimiento de pago a la deudora, según lo establecido en el artículo 815 de la Ley de Enjuiciamiento Civil, se le apercibirá:",
+   "opciones": {
+    "A": "Que si no paga ni comparece alegando las razones de la negativa al pago, se despachará contra ella ejecución.",
+    "B": "No se le realiza ningún apercibimiento, solo se le entrega la documentación.",
+    "C": "Que si no paga ni comparece alegando las razones de la negativa al pago, se le incluirá en una lista de morosos.",
+    "D": "Que si no paga ni comparece alegando las razones de la negativa al pago, se le concederá un nuevo plazo."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 112,
+   "pregunta": "En el presente caso, en la petición de procedimiento monitorio, la cantidad reclamada asciende a:",
+   "opciones": {
+    "A": "7.950 euros que corresponde a las cuotas de comunidad impagadas.",
+    "B": "7.950 euros, que corresponde a las cuotas de comunidad impagadas, más 50 euros de gastos de reclamación.",
+    "C": "7.950 euros que corresponde a las cuotas de comunidad impagadas, más los intereses del artículo 576 de la Ley de Enjuiciamiento Civil.",
+    "D": "7.950 euros, que corresponde a las cuotas de comunidad impagadas, más 50 euros de gastos de reclamación, más los intereses del artículo 576 de la Ley de Enjuiciamiento Civil."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 113,
+   "pregunta": "En el supuesto de que el requerimiento de pago se hubiera practicado a la Sra. Villarreal dos veces, la primera en su domicilio y la segunda en la sede del tribunal, según lo establecido en el artículo 152.6 de la Ley de Enjuiciamiento Civil:",
+   "opciones": {
+    "A": "Tendrá eficacia a efectos procesales la segunda fecha en que se hubiese verificado, con independencia del medio que se hubiere empleado.",
+    "B": "Tendrá eficacia a efectos procesales la primera fecha en que se hubiese verificado, con independencia del medio que se hubiere empleado.",
+    "C": "Se declarará la nulidad de los dos actos de comunicación.",
+    "D": "Se efectuará un nuevo acto de comunicación a través de la sede electrónica ya que la deudora está obligada a relacionarse electrónicamente con la Administración de Justicia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 114,
+   "pregunta": "El funcionario del Cuerpo de Auxilio Judicial, cuando practica el requerimiento de pago a la Sra. Villarreal, esta podrá:",
+   "opciones": {
+    "A": "Realizar respuesta consignándose esta sucintamente en la cédula.",
+    "B": "Solo se admitirá respuesta en los actos de notificación.",
+    "C": "Realizar respuesta, consignándose esta sucintamente en la diligencia.",
+    "D": "Se admitirá respuesta en los requerimientos si así lo hubiera acordado el Juzgado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 115,
+   "pregunta": "En el caso de que el funcionario del Cuerpo de Auxilio Judicial, acuda al domicilio de la deudora para practicar el requerimiento de pago, y no encontrara a nadie. ¿Cómo se procederá según lo dispuesto en el artículo 815.2 de la Ley de Enjuiciamiento Civil?:",
+   "opciones": {
+    "A": "Se realizará la notificación edictal.",
+    "B": "Se realizará la comunicación con el portero de la finca si la misma dispusiera dicho servicio.",
+    "C": "Se practicará la comunicación con el presidente de la Comunidad de propietarios.",
+    "D": "Se practicará la comunicación con un vecino."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 116,
+   "pregunta": "Si el funcionario del cuerpo de Auxilio Judicial, encontrara a la Sra Villarreal en su domicilio, el acto de comunicación se documentará:",
+   "opciones": {
+    "A": "Por medio de acta que será firmada por el funcionario y por la Sra Villarreal, cuyos datos identificativos se harán constar.",
+    "B": "Por medio de diligencia que será firmada solo por el Sr Valgañón, cuyos datos identificativos se harán constar.",
+    "C": "Por medio de nota que será firmada por el funcionario y por la Sra Villarreal, cuyos datos identificativos se harán constar.",
+    "D": "Por medio de diligencia que será firmada por el funcionario y por la Sra Villarreal, cuyos datos identificativos se harán constar."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 117,
+   "pregunta": "¿Es válido el requerimiento de pago a la Sra Villarreal si se hubiera practicado el jueves 4 de enero de 2024?:",
+   "opciones": {
+    "A": "Sí, ya que solo fue inhábil a efectos procesales el mes de agosto.",
+    "B": "Sí, ya que son solo inhábiles a efectos procesales los sábados, y domingos, los días de fiesta nacional y los festivos a efectos laborales en la respectiva Comunidad Autónoma o localidad. También los días del mes de agosto.",
+    "C": "No, ya que fueron inhábiles a efectos procesales los días que mediaron entre el 24 de diciembre de 2023 y el 6 de enero de 2024.",
+    "D": "Si, ya que el jueves es un día hábil a efectos procesales."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 118,
+   "pregunta": "En el supuesto de que la Sra Villarreal no atienda al requerimiento de pago o no compareciere:",
+   "opciones": {
+    "A": "El Juez dictará auto dando por terminado el proceso monitorio.",
+    "B": "El Letrado de la Administración de Justicia dictará diligencia de ordenación dando por terminado el proceso monitorio.",
+    "C": "El Letrado de la Administración de Justicia dictará decreto dando por terminado el proceso monitorio.",
+    "D": "El Juez dictará providencia dando por terminado el proceso monitorio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 119,
+   "pregunta": "Terminado el proceso monitorio por incomparecencia de la Sra Villarreal, el Sr Valgañón podrá instar el despacho de la ejecución:",
+   "opciones": {
+    "A": "Solo por demanda.",
+    "B": "Mediante mera solicitud, debiendo esperar el transcurso del plazo de veinte días previsto para la ejecución de títulos judiciales.",
+    "C": "Mediante mera solicitud, sin necesidad de que transcurra el plazo de veinte días previsto para la ejecución de títulos judiciales.",
+    "D": "Ninguna de las anteriores son ciertas ya que el despacho de la ejecución es de oficio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 120,
+   "pregunta": "Si la Sra Villarreal paga la cantidad reclamada, acreditándolo mediante la presentación de documento bancario, de conformidad con lo establecido en el artículo 817 de la Ley de Enjuiciamiento Civil, el Letrado de la Administración de Justicia:",
+   "opciones": {
+    "A": "Dará cuenta al Juez para que acuerde lo procedente.",
+    "B": "Dará traslado a la parte actora para que inste lo que a su derecho convenga.",
+    "C": "Acordará el archivo de las actuaciones.",
+    "D": "Acordará el archivo provisional de las actuaciones."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 121,
+   "pregunta": "Si la deudora se opone a la petición inicial de proceso monitorio, ¿cómo debe efectuarse dicha oposición?:",
+   "opciones": {
+    "A": "Mediante comparecencia ante el Juez alegando los motivos de su oposición.",
+    "B": "Presentará escrito en el Juzgado alegando los motivos de su oposición, sin necesidad de que el mismo vaya firmado por procurador y abogado.",
+    "C": "Presentará escrito debidamente firmado por procurador y abogado alegando los motivos de oposición.",
+    "D": "Presentará escrito debidamente firmado por abogado alegando los motivos de oposición."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 122,
+   "pregunta": "De conformidad con lo previsto en el artículo 818 de la Ley de Enjuiciamiento Civil, si la deudora alega en su escrito de oposición la existencia de pluspetición en la cantidad reclamada:",
+   "opciones": {
+    "A": "Se actuará respecto de la cantidad reconocida como debida, como si se tratara de un allanamiento parcial.",
+    "B": "Se actuará, respecto de la cantidad no reconocida como debida, como si se tratara de un allanamiento parcial.",
+    "C": "Se despachará ejecución por la cantidad reconocida como no debida.",
+    "D": "No se puede alegar pluspetición como causa de oposición."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 123,
+   "pregunta": "Presentado escrito de oposición por la Sra Villarreal:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia dictará decreto dando por terminado el proceso monitorio sin más trámites.",
+    "B": "El Letrado de la Administración de Justicia dictará decreto dando por terminado el proceso monitorio y acordando seguir la tramitación por los trámites de juicio verbal.",
+    "C": "El Juez dictará auto dando por terminado el proceso monitorio y acordando seguir la tramitación por los trámites de juicio verbal.",
+    "D": "El Letrado de la Administración de Justicia dará traslado del escrito de oposición al peticionario, quién tendrá un mes para presentar la demanda de procedimiento ordinario."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 124,
+   "pregunta": "El Letrado de la Administración de Justicia, en el decreto de medidas acuerda el embargo de bienes de la parte ejecutada. Conforme a lo dispuesto en el artículo 592.2 de la Ley de Enjuiciamiento Civil, se embargará en primer lugar:",
+   "opciones": {
+    "A": "Sueldos, salarios, pensiones e ingresos procedentes de actividades profesionales y mercantiles autónomas.",
+    "B": "Joyas y objetos de arte.",
+    "C": "Dinero o cuentas corrientes de cualquier clase.",
+    "D": "Intereses, rentas y frutos de toda especie."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 125,
+   "pregunta": "Corresponde practicar la citación a juicio de Don López Samaniego a:",
+   "opciones": {
+    "A": "La policía judicial.",
+    "B": "El Juzgado de Guardia.",
+    "C": "Al funcionario del Cuerpo de Auxilio Judicial",
+    "D": "Al titular del Centro Comercial."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 126,
+   "pregunta": "La información de los hechos denunciados a Doña Ana María Soto Santamaría y de su derecho a comparecer asistida de abogado se debe practicar:",
+   "opciones": {
+    "A": "En todo caso verbalmente.",
+    "B": "En todo caso por escrito.",
+    "C": "Verbalmente o por escrito.",
+    "D": "A través de la dirección de correo electrónico o al número de teléfono designado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 127,
+   "pregunta": "El apercibimiento “que de no personarse en la causa y no hacer renuncia ni reserva de acciones civiles, el Ministerio Fiscal las ejercitará si correspondiere” se ha de realizar en la citación a:",
+   "opciones": {
+    "A": "Doña Ana María Soto Santamaría.",
+    "B": "Don Antonio López Samaniego.",
+    "C": "Al titular del establecimiento el Corte Francés.",
+    "D": "A ninguno de ellos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 128,
+   "pregunta": "La incoación del Juicio sobre delito leve revestirá la forma de:",
+   "opciones": {
+    "A": "Auto.",
+    "B": "Decreto.",
+    "C": "Providencia.",
+    "D": "Diligencia de Ordenación."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 129,
+   "pregunta": "El Sr. López Samaniego:",
+   "opciones": {
+    "A": "Deberá comparecer, al acto del juicio, con todos los medios de prueba de los que intenten valerse.",
+    "B": "Deberá comparecer, al acto del juicio, asistido de abogado.",
+    "C": "Deberá comparecer, al acto del juicio, asistido de procurador.",
+    "D": "Si no comparece, al acto del juicio, ni alega justa causa para dejar de hacerlo, podrá ser sancionado."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 130,
+   "pregunta": "En el supuesto de no comparecer al acto de juicio el denunciante, estando citado en legal forma y no habiendo alegado justa causa, podrá ser sancionado:",
+   "opciones": {
+    "A": "Con multa de 20 a 200 euros",
+    "B": "Con multa de 200 a 2.000 euros.",
+    "C": "Con multa de 2.000 a 20.000 euros.",
+    "D": "No podrá ser sancionado al no ser denunciado ni testigo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 131,
+   "pregunta": "En los Juicios Inmediatos por delito leve la Policía Judicial hará entrega del correspondiente atestado:",
+   "opciones": {
+    "A": "En cualquier caso, al Juzgado de Guardia.",
+    "B": "Al Juzgado Decano para su reparto al competente.",
+    "C": "Al Juzgado de Violencia sobre la Mujer si es competente para conocer.",
+    "D": "No es preceptiva la entrega de atestado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 132,
+   "pregunta": "Los Reglamentos para la Ordenación de los Servicios de Guardia de los Juzgados de Instrucción se dictarán:",
+   "opciones": {
+    "A": "Por el Consejo General del Poder Judicial.",
+    "B": "Por el Ministerio de Justicia a propuesta del Consejo General del Poder Judicial.",
+    "C": "Por el Ministerio de Justicia a propuesta del Ministerio del Interior.",
+    "D": "Por el Juez Decano de cada Partido Judicial correspondiente."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 133,
+   "pregunta": "El Juez de Guardia, en su caso, podría haber acordado el sobreseimiento y archivo de las actuaciones:",
+   "opciones": {
+    "A": "De oficio o a instancia del Ministerio Fiscal",
+    "B": "De oficio o a instancia de parte.",
+    "C": "Cuando lo solicite el Ministerio Fiscal.",
+    "D": "En ningún caso."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 134,
+   "pregunta": "De conformidad con lo establecido en el artículo 963.2 de la Ley de Enjuiciamiento Criminal, el juez de guardia, recibido el atestado, acordará la inmediata celebración del juicio:",
+   "opciones": {
+    "A": "Si el asunto le corresponde en virtud de las normas de competencia y reparto.",
+    "B": "Si hay interés público relevante en la persecución del hecho.",
+    "C": "Si los efectos sustraídos están valorados en menos de 400 euros.",
+    "D": "En todo caso."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 135,
+   "pregunta": "En el supuesto de que la Sra. Soto Santamaría tuviera su residencia en Toledo:",
+   "opciones": {
+    "A": "No tendrá obligación de concurrir al acto del juicio presencialmente, debiéndolo hacer telemáticamente.",
+    "B": "Tendrá la obligación de concurrir presencialmente al acto del juicio.",
+    "C": "Podrá dirigir al Juez escrito alegando lo que estime conveniente en su defensa.",
+    "D": "Tendrá la obligación de apoderar a un abogado para que pueda presentar en el acto del juicio, las alegaciones y las pruebas de descargo oportunas."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 136,
+   "pregunta": "En el caso de que por motivo justo no pueda celebrarse el juicio oral en el día señalado o de que no pueda concluirse en un solo acto, se señalará para su celebración o continuación el día más inmediato posible y, en todo caso, dentro de los:",
+   "opciones": {
+    "A": "Tres siguientes.",
+    "B": "Cinco siguientes.",
+    "C": "Siete siguientes.",
+    "D": "Diez siguientes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 137,
+   "pregunta": "Celebrado el juicio inmediato, el juez dictará sentencia, en el acto de finalizar el juicio, y a no ser posible dentro de los:",
+   "opciones": {
+    "A": "Tres días siguientes.",
+    "B": "Cinco días siguientes.",
+    "C": "Siete días siguientes.",
+    "D": "Diez días siguientes."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 138,
+   "pregunta": "Contra la sentencia dictada, en el presente caso, cabe recurso de:",
+   "opciones": {
+    "A": "Reforma.",
+    "B": "Apelación.",
+    "C": "Reforma y subsidiario de apelación.",
+    "D": "No habrá lugar a recurso alguno."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 139,
+   "pregunta": "Es competente para resolver el recurso:",
+   "opciones": {
+    "A": "El Juzgado en funciones de Guardia.",
+    "B": "El Juzgado de Instrucción",
+    "C": "El Juzgado de lo Penal",
+    "D": "La Audiencia Provincial."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 140,
+   "pregunta": "Contra la sentencia que se dicte en segunda instancia cabe recurso de:",
+   "opciones": {
+    "A": "Reforma.",
+    "B": "Suplica.",
+    "C": "Casación.",
+    "D": "No habrá lugar a recurso alguno."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 141,
+   "pregunta": "La ejecución de la sentencia dictada corresponderá de conformidad con lo dispuesto en el artículo 984 de la Ley de Enjuiciamiento Criminal:",
+   "opciones": {
+    "A": "Al Juzgado de lo Penal.",
+    "B": "Al Juzgado de Primera Instancia.",
+    "C": "Al Órgano que haya conocido del juicio.",
+    "D": "Al Juez de Instrucción que haya conocido en apelación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 142,
+   "pregunta": "Firme la Sentencia Condenatoria dictada por el Juzgado de Instrucción Nº 8 de Madrid se procederá a su ejecución:",
+   "opciones": {
+    "A": "A instancia de parte.",
+    "B": "A Instancia del perjudicado u ofendido por el delito.",
+    "C": "A instancia del perjudicado, ofendido o el Ministerio Público.",
+    "D": "De oficio por el Juez que la dictó."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 143,
+   "pregunta": "En ejecución de sentencia, se podrá trabar embargo sobre el sueldo que perciba como trabajadora por cuenta ajena la Sra. Soto Santamaría; para la cuantía adicional hasta el importe equivalente a un cuarto salario mínimo interprofesional, se embargará el:",
+   "opciones": {
+    "A": "30 por 100.",
+    "B": "40 por 100.",
+    "C": "50 por 100.",
+    "D": "60 por 100."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 144,
+   "pregunta": "En el presente caso, practicada la prueba en el acto del juicio oral expondrán de palabra las partes lo que crean conveniente en apoyo de sus respectivas pretensiones, hablando primero:",
+   "opciones": {
+    "A": "El Fiscal.",
+    "B": "El Sr. López Samaniego.",
+    "C": "La Sra. Soto Santamaría.",
+    "D": "El titular del Corte Francés. PREGUNTAS DE"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 145,
+   "pregunta": "La sentencia en el caso de oposición de la Sra Villarreal, deberá dictarse en un plazo de:",
+   "opciones": {
+    "A": "3 días.",
+    "B": "5 días.",
+    "C": "10 días.",
+    "D": "20 días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 146,
+   "pregunta": "Si la Sra. Soto Santamaría es beneficiaria de más de una percepción, para deducir la parte inembargable:",
+   "opciones": {
+    "A": "Se acumularán todas, haciendo la deducción una sola vez.",
+    "B": "Se hará la deducción que corresponda a cada percepción.",
+    "C": "Se hará la deducción únicamente respecto de la percepción más alta.",
+    "D": "No se hará deducción alguna a la percepción más baja."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 42,
+  "discrepancias": [],
+  "sin_pareja": []
+ }
+}
