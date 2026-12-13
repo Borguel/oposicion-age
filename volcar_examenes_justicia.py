@@ -25,10 +25,12 @@ def main(opos="GESTION_PROCESAL"):
         d = doc.to_dict() or {}
         if d.get("tipo") != "pregunta":
             continue
-        print("VOLCADO " + json.dumps({"id": doc.id, "q": d.get("pregunta"), "o": d.get("opciones"),
-                                       "r": d.get("respuesta_correcta"), "e": d.get("explicacion", ""),
-                                       "t": d.get("tema_id"), "a": d.get("activa"), "n": d.get("nota_vigencia", "")},
-                                      ensure_ascii=False))
+        # Lista (no dict): GitHub enmascara las llaves del log porque el secreto de
+        # Firebase es un JSON que empieza por "{".
+        o = d.get("opciones") or {}
+        print("VOLCADO " + json.dumps([doc.id, d.get("pregunta"), [o.get(k, "") for k in "ABCD"],
+                                       d.get("respuesta_correcta"), d.get("explicacion", ""), d.get("tema_id"),
+                                       d.get("activa"), d.get("nota_vigencia", "")], ensure_ascii=False))
     return 0
 
 
