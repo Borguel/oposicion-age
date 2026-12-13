@@ -184,7 +184,8 @@ BLOQUES_AUXILIO = [("Organización del Estado y de la Administración de Justici
 def construir(clave, lista, bloques, coleccion):
     """(TEMAS, BLOQUES) de un cuerpo. `clave`: GESTION|TRAMITACION|AUXILIO (programa oficial)."""
     enunciados = PROGRAMA[clave]
-    assert len(enunciados) == len(lista), (clave, len(enunciados), len(lista))
+    if len(enunciados) != len(lista):
+        raise ValueError(f"{clave}: {len(enunciados)} temas en el programa y {len(lista)} en la lista de tópicos")
     temas, bl = {}, {}
     for b, (titulo, ini, fin) in enumerate(bloques, 1):
         bl[f"bloque_{b:02d}"] = titulo
@@ -194,5 +195,6 @@ def construir(clave, lista, bloques, coleccion):
                 "titulo": enunciados[n - 1], "propias": top.get("propias", []),
                 "fuentes": top["fuentes"], "copias": top.get("copias", []),
             }
-    assert sum(fin - ini + 1 for _, ini, fin in bloques) == len(enunciados)
+    if sum(fin - ini + 1 for _, ini, fin in bloques) != len(enunciados):
+        raise ValueError(f"{clave}: los bloques no cubren todos los temas del programa")
     return temas, bl
