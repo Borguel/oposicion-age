@@ -30,7 +30,7 @@ ALIAS_NORMAS = [
     (r"Ley 50/1997|Ley del Gobierno", c.LGOB[0]),
     (r"Ley 40/2015", c.LRJSP_[0]),
     (r"Ley 7/1985|Bases del R[eé]gimen Local", c.LBRL_[0]),
-    (r"Constituci[oó]n Espa[nñ]ola|\bCE\b|\bConstituci[oó]n\b", "CE"),
+    (r"Constituci[oó]n Espa[nñ]ola|\bCE\b|\bConstituci[oó]n\b", c.CE[0]),
     (r"Ley 50/1981|Estatuto Org[aá]nico del Ministerio Fiscal", c.EOMF[0]),
     (r"Ley 1/1996|Asistencia Jur[ií]dica Gratuita", c.JGRATUITA[0]),
     (r"Ley Org[aá]nica 5/2024|Derecho de Defensa", c.DEFENSA[0]),
