@@ -7,33 +7,35 @@ import json
 import cargar_temario_gace_iii1 as base
 
 NORMAS = [
-    ("Ley 20/2011 Registro Civil", "20/2011", "Registro Civil"),
-    ("RD estructura orgánica Ministerio Presidencia, Justicia y Relaciones con las Cortes", "1009/2023", "estructura orgánica básica"),
-    ("RD 1/2024? estructura Ministerio (alternativa)", "1/2024", "estructura"),
-    ("Ley 9/1987 órganos de representación", "9/1987", "órganos de representación"),
-    ("RDL 17/1977 relaciones de trabajo (huelga)", "17/1977", "relaciones de trabajo"),
-    ("Ley 29/2015 cooperación jurídica internacional civil", "29/2015", "cooperación jurídica"),
-    ("Ley 10/2012 tasas Administración de Justicia", "10/2012", "tasas"),
-    ("RD 467/2006 depósitos y consignaciones judiciales", "467/2006", "depósitos"),
-    ("Ley 4/2015 Estatuto de la víctima", "4/2015", "víctima"),
-    ("LO 8/2021 protección infancia", "8/2021", "infancia"),
-    ("RD 1774/2004 reglamento LO 5/2000", "1774/2004", "responsabilidad penal"),
-    ("RD 796/2005 régimen disciplinario funcionarios Justicia", "796/2005", "disciplinario"),
-    ("Ley 6/2020 servicios electrónicos de confianza", "6/2020", "confianza"),
-    ("LO 3/2018 protección de datos", "3/2018", "protección de datos"),
-    ("LO 7/2021 protección de datos penales", "7/2021", "protección de datos"),
-    ("RD 1011/2015 Portal de Subastas", "1011/2015", "subastas"),
-    ("RD 996/2003 reglamento asistencia jurídica gratuita", "996/2003", "asistencia jurídica gratuita"),
-    ("RD 1450/2005 retribuciones Cuerpos Justicia", "1450/2005", "retribuciones"),
-    ("Ley 5/2012 mediación", "5/2012", "mediación"),
-    ("RD 396/2013 comité técnico estatal administración judicial electrónica", "396/2013", "judicial electrónica"),
-    ("RD 1065/2015 LexNET (control)", "1065/2015", "LexNET"),
-    ("Ley 50/1981 Estatuto Ministerio Fiscal (control)", "50/1981", "Fiscal"),
-    ("LO 4/2000 extranjería (control no necesario)", "4/2000", "extranjeros"),
+    ("Ley 9/1987 órganos de representación (palabras exactas)", "9/1987", "determinación de las condiciones de trabajo y participación del personal"),
+    ("Ley 4/2015 Estatuto de la víctima del delito", "4/2015", "Estatuto de la víctima del delito"),
+    ("RDL 17/1977 sobre relaciones de trabajo", "17/1977", "sobre relaciones de trabajo"),
+    ("Ley 5/2012 mediación en asuntos civiles y mercantiles", "5/2012", "mediación en asuntos civiles y mercantiles"),
+    ("RD 1450/2005 retribuciones", "1450/2005", "retribuciones de los funcionarios de los Cuerpos"),
+    ("Reglamento del Registro Civil 1958", "1958", "Reglamento del Registro Civil"),
+    ("RD 1011/2015 (control de título)", "1011/2015", "Portal de Subastas"),
+    ("Ley 20/2011 Registro Civil (control)", "20/2011", "del Registro Civil"),
+    ("Ley 1/1996 asistencia jurídica gratuita (control)", "1/1996", "asistencia jurídica gratuita"),
+    ("LO 5/1985 Régimen Electoral? no: Ley 31/1995 PRL (control)", "31/1995", "Prevención de Riesgos Laborales"),
+]
+
+# Ids propuestos a mano, para comprobar su título real (no se fían hasta ver la línea «ID»).
+IDS_CANDIDATOS = [
+    ("Estatuto de la víctima del delito", "BOE-A-2015-4606"),
+    ("RDL 17/1977 relaciones de trabajo", "BOE-A-1977-6081"),
+    ("Ley 5/2012 mediación", "BOE-A-2012-9112"),
+    ("Ley 9/1987 órganos de representación", "BOE-A-1987-14289"),
+    ("Reglamento del Registro Civil (Decreto 14-11-1958)", "BOE-A-1958-18359"),
 ]
 
 
 def main():
+    import boe_texto
+    for nombre, ident in IDS_CANDIDATOS:
+        try:
+            print(f"ID  {nombre}: {ident} | {(boe_texto.titulo_norma(ident) or '(sin título)')[:110]}")
+        except Exception as e:
+            print(f"ID? {nombre}: {ident} | {str(e)[:80]}")
     for nombre, numero, palabra in NORMAS:
         try:
             ident, titulo = base.resolver_id_boe(numero=numero, palabras=palabra)
