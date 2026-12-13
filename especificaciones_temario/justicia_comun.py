@@ -122,7 +122,7 @@ TOPICOS = {
     "COSTAS": {"fuentes": [f(LEC, [(241, 247), (394, 398)]), f(L10_2012), f(RD467), f(JGRATUITA), f(RD996)]},
     "RC_GENERAL": {"fuentes": [f(LRC, [(1, 29)])]},
     "RC_ASIENTOS": {"fuentes": [f(LRC, [(30, 79)])]},
-    "RC_PUBLICIDAD": {"fuentes": [f(LRC, [(80, 110)])]},
+    "RC_PUBLICIDAD": {"fuentes": [f(LRC, [(80, 100)])]},
     "RC_TODO": {"fuentes": [f(LRC)]},
     "PENAL_SISTEMA": {"fuentes": [f(LECRIM, [(1, 99)]), f(L4_2015)]},
     "PENAL_PARTES": {"fuentes": [f(LECRIM, [(100, 128), (259, 281)]), f(L4_2015), f(JGRATUITA), f(RD996)]},
