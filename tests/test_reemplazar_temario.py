@@ -177,3 +177,12 @@ def test_los_tres_cuerpos_de_justicia_cuadran_con_el_programa_oficial():
     for m in (justicia_gestion, justicia_tramitacion, justicia_auxilio):
         for spec in m.TEMAS.values():
             assert spec["titulo"] and (spec["fuentes"] or spec["copias"])
+
+
+def test_bloques_plurales_cubren_varios_articulos():
+    import boe_texto
+    assert boe_texto.numeros_articulo("Artículos 49 y 50") == {49, 50}
+    assert boe_texto.numeros_articulo("Artículos 3, 4 y 5") == {3, 4, 5}
+    assert boe_texto.numeros_articulo("Artículo 16 bis") == {16}
+    filas = [("a", "Artículos 49 y 50"), ("b", "Artículo 51")]
+    assert [i for i, _ in boe_texto.seleccionar(filas, [(50, 50)])] == ["a"]

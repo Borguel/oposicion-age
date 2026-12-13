@@ -80,6 +80,17 @@ def numero_articulo(titulo_bloque):
     return total if visto else None
 
 
+def numeros_articulo(titulo_bloque):
+    """Números que cubre un bloque: «Artículo 5» -> {5}; «Artículos 49 y 50» -> {49, 50}; «Artículos 3, 4 y 5» -> {3, 4, 5}."""
+    t = titulo_bloque or ""
+    if re.match(r"^Art[ií]culos\s", t, re.I):
+        nums = {int(n) for n in re.findall(r"\d+", t)}
+        if nums:
+            return nums
+    n = numero_articulo(t)
+    return {n} if n is not None else set()
+
+
 def _pedidos(articulos):
     if articulos == "todos" or articulos is None:
         return None
@@ -108,8 +119,7 @@ def seleccionar(filas, articulos=None, desde=None, hasta=None):
             continue
         if re.match(r"^Art[ií]culos\s", t, re.I) and re.search(r"\sa\s", t):
             continue  # bloque-resumen «Artículos X a Y»: duplicaría (o sustituye) a los artículos sueltos
-        n = numero_articulo(t)
-        if pedidos is not None and (n is None or n not in pedidos):
+        if pedidos is not None and not (numeros_articulo(t) & pedidos):
             continue
         elegidos.append((i, t))
     return elegidos

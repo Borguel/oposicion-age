@@ -71,8 +71,9 @@ def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None, lee
             raise ValueError(f"{f['norma']}: no se ha descargado ningún artículo.")
         pedidos = boe_texto._pedidos(f.get("articulos"))
         if pedidos is not None:
-            encontrados = {boe_texto.numero_articulo(t) for _, t, _ in bloques}
-            faltan = sorted(pedidos - encontrados - {boe_texto.numero_articulo(d) for d in derogados})
+            encontrados = set().union(*(boe_texto.numeros_articulo(t) for _, t, _ in bloques))
+            derogados_n = set().union(set(), *(boe_texto.numeros_articulo(d) for d in derogados))
+            faltan = sorted(pedidos - encontrados - derogados_n)
             if faltan:
                 raise ValueError(f"{f['norma']}: faltan los artículos {faltan}.")
         texto = "\n\n".join(t for _, _, t in bloques)
