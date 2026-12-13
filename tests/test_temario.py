@@ -163,6 +163,7 @@ def test_temas_disponibles_devuelve_bloque_y_tema(client, db, usuario_autenticad
     assert datos["temas"] == [{
         "id": "bloque_01-tema_01",
         "titulo": "La Constitución",
+        "titulo_oficial": "La Constitución",
         "bloque_id": "bloque_01",
         "bloque_titulo": "Derecho constitucional",
     }]

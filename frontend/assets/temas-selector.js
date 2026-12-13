@@ -9,7 +9,7 @@ export async function renderizarSelectorTemas(contenedor, temas, preseleccionado
 
   contenedor.innerHTML = grupos.map(({ bloqueId, numeroRomano, titulo, temas: temasBloque }) => {
     const temasHTML = temasBloque.map((t) => `
-      <label class="tema-check-label">
+      <label class="tema-check-label"${t.titulo_oficial && t.titulo_oficial !== t.titulo ? ` title="${String(t.titulo_oficial).replace(/"/g, "&quot;")}"` : ""}>
         <input type="checkbox" name="tema" value="${t.id}" data-bloque="${bloqueId}" ${preseleccionados.has(t.id) ? "checked" : ""}>
         ${t.numeroTema}. ${t.titulo}
       </label>

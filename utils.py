@@ -216,10 +216,14 @@ def obtener_temas_navegables(db, coleccion) -> List[dict]:
                 tema_id = tema.id
                 if tema_data.get("publicado", True) is False:
                     continue
-                titulo = tema_data.get("titulo", f"{tema_id}")
+                titulo_oficial = tema_data.get("titulo", f"{tema_id}")
+                # El selector muestra la etiqueta corta (`titulo_corto`) si existe;
+                # el enunciado oficial, larguísimo, va aparte como ayuda (tooltip).
+                titulo = tema_data.get("titulo_corto") or titulo_oficial
                 temas_disponibles.append({
                     "id": f"{bloque_id}-{tema_id}",
                     "titulo": titulo,
+                    "titulo_oficial": titulo_oficial,
                     "bloque_id": bloque_id,
                     "bloque_titulo": bloque_titulo,
                 })
