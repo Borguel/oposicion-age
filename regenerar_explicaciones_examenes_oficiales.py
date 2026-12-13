@@ -648,7 +648,7 @@ def _ejecutar_verificacion(db, aplicar):
         if nueva is None:
             return (oposicion, item["doc_id"], False)
         db.collection(coleccion_examenes_oficiales(oposicion)).document(item["doc_id"]).update(
-            {"explicacion": nueva}
+            {"explicacion": nueva, "explicacion_pendiente_revision": False}
         )
         return (oposicion, item["doc_id"], True)
 
@@ -794,7 +794,7 @@ def _aplicar(db, pendientes):
         if nueva is None:
             return (oposicion, item["doc_id"], False)
         db.collection(coleccion_examenes_oficiales(oposicion)).document(item["doc_id"]).update(
-            {"explicacion": nueva}
+            {"explicacion": nueva, "explicacion_pendiente_revision": False}
         )
         return (oposicion, item["doc_id"], True)
 
