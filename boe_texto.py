@@ -5,6 +5,7 @@ IMPORTANTE: los ids de bloque de la API NO son fiables como número de artículo
 siempre por el TÍTULO del bloque en el índice («Artículo 10», «Artículo 10 bis», «TÍTULO VII»...).
 Solo lectura."""
 import re
+import time
 from functools import lru_cache
 
 import cargar_temario_gace_iii1 as base
@@ -137,8 +138,17 @@ def _bloque(boe_id, i):
     """Texto del bloque (con caché en memoria: la misma norma se reutiliza en varios temas)."""
     clave = (boe_id, i)
     if clave not in _CACHE_BLOQUES:
-        xml = base._get(f"{base.BASE_BOE}/legislacion-consolidada/id/{boe_id}/texto/bloque/{i}", accept="application/xml")
-        _CACHE_BLOQUES[clave] = base._versiones_desde_xml(xml.content)
+        ultimo = None
+        for intento in range(4):  # el BOE da algún timeout suelto: se reintenta antes de dar el bloque por perdido
+            try:
+                xml = base._get(f"{base.BASE_BOE}/legislacion-consolidada/id/{boe_id}/texto/bloque/{i}", accept="application/xml")
+                _CACHE_BLOQUES[clave] = base._versiones_desde_xml(xml.content)
+                break
+            except Exception as e:  # noqa: BLE001
+                ultimo = e
+                time.sleep(2 * (intento + 1))
+        else:
+            raise ultimo
     return _CACHE_BLOQUES[clave]
 
 
