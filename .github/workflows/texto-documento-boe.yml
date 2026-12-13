@@ -1,0 +1,32 @@
+name: Texto de un documento del BOE no consolidado (solo lectura)
+on:
+  workflow_dispatch:
+    inputs:
+      boe_id:
+        description: "Identificador BOE-A-..."
+        required: true
+      desde:
+        description: "Regex del primer párrafo (opcional)"
+        required: false
+        default: ""
+      hasta:
+        description: "Regex del párrafo donde termina (opcional)"
+        required: false
+        default: ""
+jobs:
+  texto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Descargar
+        env:
+          ID: ${{ inputs.boe_id }}
+          DESDE: ${{ inputs.desde }}
+          HASTA: ${{ inputs.hasta }}
+        run: python texto_documento_boe.py "$ID" ${DESDE:+--desde "$DESDE"} ${HASTA:+--hasta "$HASTA"}

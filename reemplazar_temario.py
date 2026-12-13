@@ -53,7 +53,7 @@ def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None, lee
         from cargar_temario_boe import dividir_en_subbloques as dividir
     fichas, informe = [], {"fuentes": []}
     for p in tema_spec.get("propias", []):
-        fichas.append({"titulo": p["titulo"][:120], "texto": p["texto"], "fuente": "Contenido original de la plataforma"})
+        fichas.append({"titulo": p["titulo"][:120], "texto": p["texto"], "fuente": p.get("fuente") or "Contenido original de la plataforma"})
     for c in tema_spec.get("copias", []):
         if leer_origen is None:
             raise ValueError("La especificación pide copias pero no hay forma de leer el origen.")
