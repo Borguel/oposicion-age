@@ -305,7 +305,9 @@ def _texto_legal_para_pregunta(subbloques, pregunta, opciones, texto_adicional="
             numero = frag["articulo"].rsplit(" ", 1)[-1]
             if numero not in articulos:
                 continue
-            clave = (sub["titulo"], frag["articulo"])
+            # Sin el inicio del texto como parte de la clave, «Artículo 11 bis» se tomaba por
+            # un duplicado de «Artículo 11» (mismo número) y se perdía.
+            clave = (sub["titulo"], frag["articulo"], frag["texto"][:40])
             if clave in vistos:
                 continue
             vistos.add(clave)
