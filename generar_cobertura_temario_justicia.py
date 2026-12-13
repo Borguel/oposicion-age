@@ -11,15 +11,8 @@ from especificaciones_temario import titulos_cortos as tc
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 
 # Documentos que el programa oficial exige y que NO se pueden cargar desde el BOE consolidado (hay que aportarlos).
-FALTA = {
-    "Plan de Transparencia Judicial": ["CARTA"],
-    "Instrucción 2/2003 del CGPJ (Código de conducta de usuarios de sistemas informáticos)": ["OFICINA"],
-    "Real Decreto-ley 17/1977 sobre relaciones de trabajo (derecho de huelga)": ["SINDICAL"],
-    "Reglamento del Registro Civil (Decreto de 14-11-1958), parte vigente": ["RC_GENERAL", "RC_ASIENTOS", "RC_PUBLICIDAD", "RC_TODO"],
-    "Reglamentos de la UE: monitorio europeo (CE 1896/2006), título ejecutivo europeo (CE 805/2004), Bruselas I bis (UE 1215/2012)":
-        ["MONITORIO", "EJEC"],
-    "Norma vigente de jornada, horarios, vacaciones, permisos y licencias del personal de Justicia": ["CUERPOS_I"],
-}
+# Con el lote 2 (13-12-2026) ya se han aportado todos; si en el futuro falta alguno, se añade aquí: {"Documento": ["TOPICO"]}.
+FALTA = {}
 
 
 def _rangos(fu):
@@ -43,6 +36,8 @@ def generar():
     out = ["# Cobertura del temario de Justicia (programa oficial Orden PJC/1549/2025)\n",
            "Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y artículos que lo desarrollan en la plataforma.\n",
            "## Documentos que faltan (no están en el BOE consolidado; hay que aportarlos)\n"]
+    if not FALTA:
+        out.append("Ninguno: los documentos de los lotes 1 y 2 están integrados en las especificaciones.")
     for doc, topicos in FALTA.items():
         out.append(f"- **{doc}** → afecta a los tópicos {', '.join(topicos)}")
     for clave, lista, bloques, cortos in (("GESTION", c.GESTION, c.BLOQUES_GESTION, tc.GESTION_PROCESAL),

@@ -4,12 +4,7 @@ Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y a
 
 ## Documentos que faltan (no están en el BOE consolidado; hay que aportarlos)
 
-- **Plan de Transparencia Judicial** → afecta a los tópicos CARTA
-- **Instrucción 2/2003 del CGPJ (Código de conducta de usuarios de sistemas informáticos)** → afecta a los tópicos OFICINA
-- **Real Decreto-ley 17/1977 sobre relaciones de trabajo (derecho de huelga)** → afecta a los tópicos SINDICAL
-- **Reglamento del Registro Civil (Decreto de 14-11-1958), parte vigente** → afecta a los tópicos RC_GENERAL, RC_ASIENTOS, RC_PUBLICIDAD, RC_TODO
-- **Reglamentos de la UE: monitorio europeo (CE 1896/2006), título ejecutivo europeo (CE 805/2004), Bruselas I bis (UE 1215/2012)** → afecta a los tópicos MONITORIO, EJEC
-- **Norma vigente de jornada, horarios, vacaciones, permisos y licencias del personal de Justicia** → afecta a los tópicos CUERPOS_I
+Ninguno: los documentos de los lotes 1 y 2 están integrados en las especificaciones.
 
 ## Gestion (68 temas)
 
@@ -24,13 +19,13 @@ Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y a
 | 7 | Tribunal Supremo, Audiencia Nacional y TSJ | Ley Orgánica 6/1985 (arts. 53-83) |  |
 | 8 | Tribunales de Instancia | Ley Orgánica 6/1985 (arts. 26-37, 84-98) |  |
 | 9 | La Justicia de Paz | Ley Orgánica 6/1985 (arts. 99-103, 434-439); texto propio: Reglamento 3/1995 de los Jueces de Paz (CGPJ). Tít; texto propio: Reglamento 3/1995 de los Jueces de Paz (CGPJ). Tít |  |
-| 10 | Carta de Derechos de los Ciudadanos ante la Justicia | Ley Orgánica 6/1985 (arts. 229-236); Ley 1/1996; Real Decreto 996/2003; texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic | Plan de Transparencia Judicial |
-| 11 | La Oficina judicial y su modernización | Ley Orgánica 6/1985 (arts. 435-453); Ley Orgánica 1/2025 (arts. 14-24); Ley 18/2011; Real Decreto 1065/2015 (LexNET); Ley 6/2020; Ley Orgánica 3/2018 (arts. 1-34) | Instrucción 2/2003 del CGPJ |
+| 10 | Carta de Derechos de los Ciudadanos ante la Justicia | Ley Orgánica 6/1985 (arts. 229-236); Ley 1/1996; Real Decreto 996/2003; Plan de Transparencia Judicial (Acuerdo del Consejo de Ministros 21-10-2005); texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic |  |
+| 11 | La Oficina judicial y su modernización | Ley Orgánica 6/1985 (arts. 435-453); Ley Orgánica 1/2025 (arts. 14-24); Ley 18/2011; Real Decreto 1065/2015 (LexNET); Ley 6/2020; Ley Orgánica 3/2018 (arts. 1-34); texto propio: Instrucción 2/2003 del CGPJ (Código de conducta in; texto propio: Instrucción 2/2003 del CGPJ (Código de conducta in; texto propio: Instrucción 2/2003 del CGPJ (Código de conducta in |  |
 | 12 | El Letrado de la Administración de Justicia | Ley Orgánica 6/1985 (arts. 440-469); Real Decreto 1608/2005 |  |
 | 13 | Cuerpos de funcionarios de Justicia | Ley Orgánica 6/1985 (arts. 470-540) |  |
-| 14 | Cuerpos Generales (I) | Ley Orgánica 6/1985 (arts. 470-540); Real Decreto 1451/2005 | Norma vigente de jornada, horarios, vacaciones, permisos y licencias del personal de Justicia |
+| 14 | Cuerpos Generales (I) | Ley Orgánica 6/1985 (arts. 470-540); Real Decreto 1451/2005; Resolución de 15-09-2026 (jornada en Justicia); Resolución de 5-12-1996 (jornada, horarios y guardias); Resolución de 14-04-2026 (jornada AGE); RDLeg 5/2015 (EBEP) (arts. 47-50) |  |
 | 15 | Cuerpos Generales (II) | Ley Orgánica 6/1985 (arts. 470-540); Real Decreto 1451/2005; Real Decreto 796/2005; RDLeg 5/2015 (EBEP) (arts. 85-92, 93-98) |  |
-| 16 | Libertad sindical | Constitución Española (arts. 28, 37); Ley Orgánica 11/1985; Ley 9/1987; RDLeg 5/2015 (EBEP) (arts. 31-46); Ley 31/1995 | Real Decreto-ley 17/1977 sobre relaciones de trabajo |
+| 16 | Libertad sindical | Constitución Española (arts. 28, 37); Ley Orgánica 11/1985; Ley 9/1987; RDLeg 5/2015 (EBEP) (arts. 31-46); Ley 31/1995; Real Decreto-ley 17/1977 |  |
 | 17 | Las partes en el proceso civil | Ley 1/2000 (arts. 5-22) |  |
 | 18 | Representación, legitimación y asistencia letrada | Ley 1/2000 (arts. 10-11, 23-35); Ley Orgánica 5/2024; Ley 1/1996; Real Decreto 996/2003 |  |
 | 19 | Jurisdicción y competencia | Ley 1/2000 (arts. 36-128) |  |
@@ -43,20 +38,20 @@ Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y a
 | 26 | El juicio ordinario | Ley 1/2000 (arts. 248-255, 264-292, 387-393, 399-436) |  |
 | 27 | El juicio verbal | Ley 1/2000 (arts. 248-255, 437-447) |  |
 | 28 | División judicial de patrimonios | Ley 1/2000 (arts. 782-811) |  |
-| 29 | Proceso monitorio y juicio cambiario | Ley 1/2000 (arts. 812-827) | Reglamentos de la UE: monitorio europeo |
+| 29 | Proceso monitorio y juicio cambiario | Ley 1/2000 (arts. 812-827); texto propio: Reglamento (CE) 1896/2006 (proceso monitorio europ; texto propio: Reglamento (CE) 1896/2006 (proceso monitorio europ; texto propio: Reglamento (CE) 1896/2006 (proceso monitorio europ |  |
 | 30 | Procesos matrimoniales y de menores | Ley 1/2000 (arts. 748-781) |  |
 | 31 | Jurisdicción voluntaria | Ley 15/2015 |  |
 | 32 | Los recursos en el proceso civil | Ley 1/2000 (arts. 448-476, 494-495) |  |
 | 33 | Casación y revisión de sentencias | Ley 1/2000 (arts. 477-493, 496-516) |  |
-| 34 | La ejecución forzosa | Ley 1/2000 (arts. 517-570) | Reglamentos de la UE: monitorio europeo |
+| 34 | La ejecución forzosa | Ley 1/2000 (arts. 517-570); texto propio: Reglamento (CE) 805/2004 (título ejecutivo europeo; texto propio: Reglamento (CE) 805/2004 (título ejecutivo europeo; texto propio: Reglamento (CE) 805/2004 (título ejecutivo europeo |  |
 | 35 | Ejecución dineraria | Ley 1/2000 (arts. 571-633) |  |
 | 36 | El procedimiento de apremio | Ley 1/2000 (arts. 634-698) |  |
 | 37 | Ejecuciones no dinerarias | Ley 1/2000 (arts. 699-720) |  |
 | 38 | Medidas cautelares | Ley 1/2000 (arts. 721-747) |  |
 | 39 | Costas y gastos procesales | Ley 1/2000 (arts. 241-247, 394-398); Ley 10/2012; Real Decreto 467/2006; Ley 1/1996; Real Decreto 996/2003 |  |
-| 40 | El Registro Civil | Ley 20/2011 (arts. 1-29) | Reglamento del Registro Civil |
-| 41 | Los asientos registrales | Ley 20/2011 (arts. 30-79) | Reglamento del Registro Civil |
-| 42 | Publicidad del Registro Civil | Ley 20/2011 (arts. 80-100) | Reglamento del Registro Civil |
+| 40 | El Registro Civil | Ley 20/2011 (arts. 1-29); Reglamento del Registro Civil (Decreto de 14-11-1958) (arts. 1-79); Instrucción DGSJFP 16-09-2021 (Registro Civil electrónico); Instrucción DGSJFP 9-07-2021 (Ministerio Fiscal); Instrucción DGSJFP 9-01-2026 (oficinas consulares) |  |
+| 41 | Los asientos registrales | Ley 20/2011 (arts. 30-79); Reglamento del Registro Civil (Decreto de 14-11-1958) (arts. 80-369); Instrucción DGSJFP 3-06-2021 (matrimonio ante notario); Instrucción DGSJFP 25-10-2022 (opción a la nacionalidad); Instrucción DGSJFP 31-07-2023 (nacidos sin vida); Instrucción DGSJFP 23-07-2025 (traslado de inscripciones) |  |
+| 42 | Publicidad del Registro Civil | Ley 20/2011 (arts. 80-100); Reglamento del Registro Civil (Decreto de 14-11-1958) (arts. 17-40) |  |
 | 43 | El sistema procesal penal | Ley de Enjuiciamiento Criminal (arts. 1-99); Ley 4/2015 |  |
 | 44 | Las partes en el proceso penal | Ley de Enjuiciamiento Criminal (arts. 100-128, 259-281); Ley 4/2015; Ley 1/1996; Real Decreto 996/2003 |  |
 | 45 | El sumario | Ley de Enjuiciamiento Criminal (arts. 282-485) |  |
@@ -96,13 +91,13 @@ Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y a
 | 6 | El Poder Judicial | Constitución Española (arts. 117-127); Ley Orgánica 6/1985 (arts. 1-20, 104-148, 298-323, 378-404, 541-550, 558-584); Ley 50/1981 |  |
 | 7 | Tribunal Supremo, Audiencia Nacional y TSJ | Ley Orgánica 6/1985 (arts. 53-83) |  |
 | 8 | Tribunales de Instancia y Justicia de Paz | Ley Orgánica 6/1985 (arts. 26-37, 84-103); texto propio: Reglamento 3/1995 de los Jueces de Paz (CGPJ). Tít; texto propio: Reglamento 3/1995 de los Jueces de Paz (CGPJ). Tít |  |
-| 9 | Carta de Derechos de los Ciudadanos ante la Justicia | Ley Orgánica 6/1985 (arts. 229-236); Ley 1/1996; Real Decreto 996/2003; texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic | Plan de Transparencia Judicial |
-| 10 | La Oficina judicial y su modernización | Ley Orgánica 6/1985 (arts. 435-453); Ley Orgánica 1/2025 (arts. 14-24); Ley 18/2011; Real Decreto 1065/2015 (LexNET); Ley 6/2020; Ley Orgánica 3/2018 (arts. 1-34) | Instrucción 2/2003 del CGPJ |
+| 9 | Carta de Derechos de los Ciudadanos ante la Justicia | Ley Orgánica 6/1985 (arts. 229-236); Ley 1/1996; Real Decreto 996/2003; Plan de Transparencia Judicial (Acuerdo del Consejo de Ministros 21-10-2005); texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic |  |
+| 10 | La Oficina judicial y su modernización | Ley Orgánica 6/1985 (arts. 435-453); Ley Orgánica 1/2025 (arts. 14-24); Ley 18/2011; Real Decreto 1065/2015 (LexNET); Ley 6/2020; Ley Orgánica 3/2018 (arts. 1-34); texto propio: Instrucción 2/2003 del CGPJ (Código de conducta in; texto propio: Instrucción 2/2003 del CGPJ (Código de conducta in; texto propio: Instrucción 2/2003 del CGPJ (Código de conducta in |  |
 | 11 | El Letrado de la Administración de Justicia | Ley Orgánica 6/1985 (arts. 440-469); Real Decreto 1608/2005 |  |
 | 12 | Cuerpos de funcionarios de Justicia | Ley Orgánica 6/1985 (arts. 470-540) |  |
-| 13 | Cuerpos Generales (I) | Ley Orgánica 6/1985 (arts. 470-540); Real Decreto 1451/2005 | Norma vigente de jornada, horarios, vacaciones, permisos y licencias del personal de Justicia |
+| 13 | Cuerpos Generales (I) | Ley Orgánica 6/1985 (arts. 470-540); Real Decreto 1451/2005; Resolución de 15-09-2026 (jornada en Justicia); Resolución de 5-12-1996 (jornada, horarios y guardias); Resolución de 14-04-2026 (jornada AGE); RDLeg 5/2015 (EBEP) (arts. 47-50) |  |
 | 14 | Cuerpos Generales (II) | Ley Orgánica 6/1985 (arts. 470-540); Real Decreto 1451/2005; Real Decreto 796/2005; RDLeg 5/2015 (EBEP) (arts. 85-92, 93-98) |  |
-| 15 | Libertad sindical | Constitución Española (arts. 28, 37); Ley Orgánica 11/1985; Ley 9/1987; RDLeg 5/2015 (EBEP) (arts. 31-46); Ley 31/1995 | Real Decreto-ley 17/1977 sobre relaciones de trabajo |
+| 15 | Libertad sindical | Constitución Española (arts. 28, 37); Ley Orgánica 11/1985; Ley 9/1987; RDLeg 5/2015 (EBEP) (arts. 31-46); Ley 31/1995; Real Decreto-ley 17/1977 |  |
 | 16 | Medios adecuados de solución de controversias y declarativos civiles | Ley Orgánica 1/2025 (arts. 1-13); Ley 5/2012; Ley 1/2000 (arts. 248-298, 399-447, 748-827); Ley 15/2015 |  |
 | 17 | La ejecución civil | Ley 1/2000 (arts. 517-747) |  |
 | 18 | Procesos especiales civiles | Ley 1/2000 (arts. 748-827) |  |
@@ -116,8 +111,8 @@ Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y a
 | 26 | Las resoluciones judiciales | Ley 1/2000 (arts. 178-224, 225-235, 236-240); Ley de Enjuiciamiento Criminal (arts. 141-165); Ley Orgánica 6/1985 (arts. 237-261) |  |
 | 27 | Comunicación con otros tribunales y autoridades | Ley 1/2000 (arts. 169-177); Ley de Enjuiciamiento Criminal (arts. 183-196); Ley Orgánica 6/1985 (arts. 270-278); Ley 29/2015 |  |
 | 28 | Comunicación con las partes | Ley 1/2000 (arts. 149-168); Ley de Enjuiciamiento Criminal (arts. 166-182); Real Decreto 1065/2015 (LexNET) |  |
-| 29 | El Registro Civil | Ley 20/2011 (arts. 1-29) | Reglamento del Registro Civil |
-| 30 | Inscripciones del Registro Civil | Ley 20/2011 (arts. 30-79) | Reglamento del Registro Civil |
+| 29 | El Registro Civil | Ley 20/2011 (arts. 1-29); Reglamento del Registro Civil (Decreto de 14-11-1958) (arts. 1-79); Instrucción DGSJFP 16-09-2021 (Registro Civil electrónico); Instrucción DGSJFP 9-07-2021 (Ministerio Fiscal); Instrucción DGSJFP 9-01-2026 (oficinas consulares) |  |
+| 30 | Inscripciones del Registro Civil | Ley 20/2011 (arts. 30-79); Reglamento del Registro Civil (Decreto de 14-11-1958) (arts. 80-369); Instrucción DGSJFP 3-06-2021 (matrimonio ante notario); Instrucción DGSJFP 25-10-2022 (opción a la nacionalidad); Instrucción DGSJFP 31-07-2023 (nacidos sin vida); Instrucción DGSJFP 23-07-2025 (traslado de inscripciones) |  |
 | 31 | Archivos judiciales | Real Decreto 937/2003; Real Decreto 1708/2011; Ley 16/1985; Ley 1/2000 (arts. 145-148) |  |
 | 32 | Informática básica | copia de fichas oficiales ya cargadas (UE / ofimática) |  |
 | 33 | Windows | copia de fichas oficiales ya cargadas (UE / ofimática) |  |
@@ -138,13 +133,13 @@ Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y a
 | 6 | El Poder Judicial | Constitución Española (arts. 117-127); Ley Orgánica 6/1985 (arts. 1-20, 104-148, 298-323, 378-404, 541-550, 558-584); Ley 50/1981 |  |
 | 7 | Tribunal Supremo, Audiencia Nacional y TSJ | Ley Orgánica 6/1985 (arts. 53-83) |  |
 | 8 | Tribunales de Instancia y Justicia de Paz | Ley Orgánica 6/1985 (arts. 26-37, 84-103); texto propio: Reglamento 3/1995 de los Jueces de Paz (CGPJ). Tít; texto propio: Reglamento 3/1995 de los Jueces de Paz (CGPJ). Tít |  |
-| 9 | Carta de Derechos de los Ciudadanos ante la Justicia | Ley Orgánica 6/1985 (arts. 229-236); Ley 1/1996; Real Decreto 996/2003; texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic | Plan de Transparencia Judicial |
-| 10 | La Oficina judicial y su modernización | Ley Orgánica 6/1985 (arts. 435-453); Ley Orgánica 1/2025 (arts. 14-24); Ley 18/2011; Real Decreto 1065/2015 (LexNET); Ley 6/2020; Ley Orgánica 3/2018 (arts. 1-34) | Instrucción 2/2003 del CGPJ |
+| 9 | Carta de Derechos de los Ciudadanos ante la Justicia | Ley Orgánica 6/1985 (arts. 229-236); Ley 1/1996; Real Decreto 996/2003; Plan de Transparencia Judicial (Acuerdo del Consejo de Ministros 21-10-2005); texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic; texto propio: Carta de Derechos de los Ciudadanos ante la Justic |  |
+| 10 | La Oficina judicial y su modernización | Ley Orgánica 6/1985 (arts. 435-453); Ley Orgánica 1/2025 (arts. 14-24); Ley 18/2011; Real Decreto 1065/2015 (LexNET); Ley 6/2020; Ley Orgánica 3/2018 (arts. 1-34); texto propio: Instrucción 2/2003 del CGPJ (Código de conducta in; texto propio: Instrucción 2/2003 del CGPJ (Código de conducta in; texto propio: Instrucción 2/2003 del CGPJ (Código de conducta in |  |
 | 11 | El Letrado de la Administración de Justicia | Ley Orgánica 6/1985 (arts. 440-469); Real Decreto 1608/2005 |  |
 | 12 | Cuerpos de funcionarios de Justicia | Ley Orgánica 6/1985 (arts. 470-540) |  |
-| 13 | Cuerpos Generales (I) | Ley Orgánica 6/1985 (arts. 470-540); Real Decreto 1451/2005 | Norma vigente de jornada, horarios, vacaciones, permisos y licencias del personal de Justicia |
+| 13 | Cuerpos Generales (I) | Ley Orgánica 6/1985 (arts. 470-540); Real Decreto 1451/2005; Resolución de 15-09-2026 (jornada en Justicia); Resolución de 5-12-1996 (jornada, horarios y guardias); Resolución de 14-04-2026 (jornada AGE); RDLeg 5/2015 (EBEP) (arts. 47-50) |  |
 | 14 | Cuerpos Generales (II) | Ley Orgánica 6/1985 (arts. 470-540); Real Decreto 1451/2005; Real Decreto 796/2005; RDLeg 5/2015 (EBEP) (arts. 85-92, 93-98) |  |
-| 15 | Libertad sindical | Constitución Española (arts. 28, 37); Ley Orgánica 11/1985; Ley 9/1987; RDLeg 5/2015 (EBEP) (arts. 31-46); Ley 31/1995 | Real Decreto-ley 17/1977 sobre relaciones de trabajo |
+| 15 | Libertad sindical | Constitución Española (arts. 28, 37); Ley Orgánica 11/1985; Ley 9/1987; RDLeg 5/2015 (EBEP) (arts. 31-46); Ley 31/1995; Real Decreto-ley 17/1977 |  |
 | 16 | Procedimientos declarativos civiles | Ley Orgánica 1/2025 (arts. 1-13); Ley 5/2012; Ley 1/2000 (arts. 248-298, 399-447, 748-827); Ley 15/2015 |  |
 | 17 | La ejecución civil | Ley 1/2000 (arts. 517-747) |  |
 | 18 | Procedimientos penales | Ley de Enjuiciamiento Criminal (arts. 259-803); Ley Orgánica 5/1995; Ley 4/2015 |  |
@@ -154,5 +149,5 @@ Generado por `generar_cobertura_temario_justicia.py`. Para cada tema: normas y a
 | 22 | Las resoluciones judiciales | Ley 1/2000 (arts. 178-224, 225-235, 236-240); Ley de Enjuiciamiento Criminal (arts. 141-165); Ley Orgánica 6/1985 (arts. 237-261) |  |
 | 23 | Comunicación con otros tribunales y autoridades | Ley 1/2000 (arts. 169-177); Ley de Enjuiciamiento Criminal (arts. 183-196); Ley Orgánica 6/1985 (arts. 270-278); Ley 29/2015 |  |
 | 24 | Comunicación con las partes | Ley 1/2000 (arts. 149-168); Ley de Enjuiciamiento Criminal (arts. 166-182); Real Decreto 1065/2015 (LexNET) |  |
-| 25 | El Registro Civil | Ley 20/2011 | Reglamento del Registro Civil |
+| 25 | El Registro Civil | Ley 20/2011; Reglamento del Registro Civil (Decreto de 14-11-1958); Instrucción DGSJFP 16-09-2021 (Registro Civil electrónico); Instrucción DGSJFP 3-06-2021 (matrimonio ante notario); Instrucción DGSJFP 9-07-2021 (Ministerio Fiscal); Instrucción DGSJFP 25-10-2022 (opción a la nacionalidad); Instrucción DGSJFP 31-07-2023 (nacidos sin vida); Instrucción DGSJFP 23-07-2025 (traslado de inscripciones); Instrucción DGSJFP 9-01-2026 (oficinas consulares) |  |
 | 26 | Archivos judiciales | Real Decreto 937/2003; Real Decreto 1708/2011; Ley 16/1985; Ley 1/2000 (arts. 145-148) |  |
