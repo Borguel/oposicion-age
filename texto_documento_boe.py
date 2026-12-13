@@ -16,7 +16,11 @@ def texto(boe_id):
     raiz = ET.fromstring(r.content)
     nodo = raiz.find(".//texto")
     if nodo is None:
+        print("TAGS:", sorted({e.tag for e in raiz.iter()}))
+        print("MUESTRA:", r.text[:1500])
         raise SystemExit("El XML no trae <texto>.")
+    if not list(nodo.iter("p")):
+        print("TEXTO sin <p>; etiquetas:", sorted({e.tag for e in nodo.iter()})[:30], "| muestra:", "".join(nodo.itertext())[:800])
     lineas = []
     for p in nodo.iter():
         if p.tag in ("p", "blockquote") or p.tag.startswith("p"):
