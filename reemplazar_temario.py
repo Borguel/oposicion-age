@@ -105,10 +105,11 @@ def aplicar(db, coleccion, bloque, tema, titulo_oficial, fichas, conservar=None,
     (alta de una oposición nueva); sin él, un tema inexistente es un error y no se crea nada."""
     tema_ref, subs = _refs(db, coleccion, bloque, tema)
     snap = tema_ref.get()
-    if not snap.exists and crear_bloques is not None:
-        db.collection(coleccion).document(bloque).set({"titulo": crear_bloques[bloque]})
-        tema_ref.set({"titulo": titulo_oficial})
-        snap = tema_ref.get()
+    if crear_bloques is not None:
+        db.collection(coleccion).document(bloque).set({"titulo": crear_bloques[bloque]})  # alta o renombrado del bloque
+        if not snap.exists:
+            tema_ref.set({"titulo": titulo_oficial})
+            snap = tema_ref.get()
     if not snap.exists:
         raise ValueError(f"{coleccion}/{bloque}/{tema} no existe: no se crea nada.")
     fecha = datetime.utcnow().isoformat()
@@ -128,11 +129,48 @@ def aplicar(db, coleccion, bloque, tema, titulo_oficial, fichas, conservar=None,
     return len(existentes)
 
 
+def huerfanos(db, coleccion, rutas_validas):
+    """Rutas (bloque, tema) existentes en la colección que NO están en la especificación, y bloques sin
+    ningún tema válido. Sirve para limpiar una estructura antigua tras reorganizar bloques."""
+    validos = {tuple(r.split("/")) for r in rutas_validas}
+    bloques_validos = {b for b, _ in validos}
+    sobran_temas, sobran_bloques = [], []
+    for bd in db.collection(coleccion).stream():
+        if bd.id not in bloques_validos:
+            sobran_bloques.append(bd.id)
+        for td in db.collection(coleccion).document(bd.id).collection("temas").stream():
+            if (bd.id, td.id) not in validos:
+                sobran_temas.append((bd.id, td.id))
+    return sobran_temas, sobran_bloques
+
+
+def limpiar_huerfanos(db, coleccion, sobran_temas, sobran_bloques):
+    """Copia a `backup_reemplazo_temario` y borra los temas (con sus fichas) y bloques que sobran."""
+    fecha = datetime.utcnow().isoformat()
+    n_fichas = 0
+    for bloque, tema in sobran_temas:
+        tema_ref, subs = _refs(db, coleccion, bloque, tema)
+        for d in subs.stream():
+            db.collection(COL_BACKUP).document(f"{coleccion}__{bloque}__{tema}__{d.id}".replace(" ", "_")).set(
+                {"coleccion": coleccion, "bloque": bloque, "tema": tema, "sub": d.id, "datos": d.to_dict() or {}, "fecha": fecha})
+            d.reference.delete()
+            n_fichas += 1
+        snap = tema_ref.get()
+        db.collection(COL_BACKUP).document(f"{coleccion}__{bloque}__{tema}__TEMA".replace(" ", "_")).set(
+            {"coleccion": coleccion, "bloque": bloque, "tema": tema, "sub": None, "datos": snap.to_dict() or {}, "fecha": fecha})
+        tema_ref.delete()
+    for bloque in sobran_bloques:
+        db.collection(coleccion).document(bloque).delete()
+    return n_fichas
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("especificacion")
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--subir", action="store_true")
+    ap.add_argument("--limpiar-huerfanos", action="store_true",
+                    help="No descarga nada: lista (--preview) o borra con copia de seguridad (--subir) los bloques/temas que ya no están en la especificación")
     ap.add_argument("--solo", default=None, help="Ruta(s) de tema (bloque_02/tema_01) o de bloque entero (bloque_02), separadas por comas")
     args = ap.parse_args()
     if not (args.preview or args.subir):
@@ -141,6 +179,14 @@ def main():
     db = base._db()
     if db is None:
         sys.exit("Sin credenciales de Firebase.")
+    if args.limpiar_huerfanos:
+        sobran_temas, sobran_bloques = huerfanos(db, modulo.COLECCION, modulo.TEMAS.keys())
+        print(f"Temas que sobran en {modulo.COLECCION}: {len(sobran_temas)} -> {sobran_temas[:60]}")
+        print(f"Bloques que sobran: {sobran_bloques}")
+        if args.subir:
+            n = limpiar_huerfanos(db, modulo.COLECCION, sobran_temas, sobran_bloques)
+            print(f"✅ Limpieza: {len(sobran_temas)} temas, {n} fichas y {len(sobran_bloques)} bloques guardados en {COL_BACKUP} y borrados.")
+        return
     informe = {}
     construidos = {}
     for ruta, spec in modulo.TEMAS.items():

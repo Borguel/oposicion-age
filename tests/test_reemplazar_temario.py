@@ -225,3 +225,21 @@ def test_solo_acepta_varias_rutas_separadas_por_comas():
     spec = {"propias": [{"titulo": "x", "texto": "y", "fuente": "Fuente real"}], "fuentes": []}
     fichas, _ = r.construir_fichas(spec, dividir=lambda t: [])
     assert fichas[0]["fuente"] == "Fuente real"
+
+
+def test_limpiar_huerfanos_guarda_copia_y_borra_solo_lo_que_sobra():
+    db = FakeFirestore()
+    col = db.collection("Temario Nuevo")
+    col.document("bloque_01").set({"titulo": "B1"})
+    col.document("bloque_02").set({"titulo": "B2 antiguo"})
+    for b, t in (("bloque_01", "tema_01"), ("bloque_01", "tema_02"), ("bloque_02", "tema_01")):
+        ref = col.document(b).collection("temas").document(t)
+        ref.set({"titulo": f"{b}/{t}"})
+        ref.collection("subbloques").document("sub_div_001").set({"titulo": "f", "texto": "x"})
+    sobran_temas, sobran_bloques = r.huerfanos(db, "Temario Nuevo", ["bloque_01/tema_01"])
+    assert sorted(sobran_temas) == [("bloque_01", "tema_02"), ("bloque_02", "tema_01")] and sobran_bloques == ["bloque_02"]
+    n = r.limpiar_huerfanos(db, "Temario Nuevo", sobran_temas, sobran_bloques)
+    assert n == 2
+    assert [d.id for d in col.stream()] == ["bloque_01"]
+    assert [d.id for d in col.document("bloque_01").collection("temas").stream()] == ["tema_01"]
+    assert len(list(db.collection(r.COL_BACKUP).stream())) == 4  # 2 fichas + 2 temas

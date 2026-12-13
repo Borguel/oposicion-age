@@ -18,6 +18,14 @@ on:
         options:
           - preview
           - subir
+      limpiar_huerfanos:
+        description: "si = no descarga nada: solo limpia (con copia) los bloques/temas que ya no están en la especificación"
+        required: false
+        default: "no"
+        type: choice
+        options:
+          - "no"
+          - "si"
       solo:
         description: "Opcional: un solo tema (p. ej. bloque_02/tema_01)"
         required: false
@@ -39,7 +47,8 @@ jobs:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
           ESPEC: ${{ github.event.inputs.especificacion }}
           SOLO: ${{ github.event.inputs.solo }}
-        run: python reemplazar_temario.py "$ESPEC" --${{ github.event.inputs.accion }} ${SOLO:+--solo "$SOLO"}
+          LIMPIAR: ${{ github.event.inputs.limpiar_huerfanos }}
+        run: python reemplazar_temario.py "$ESPEC" --${{ github.event.inputs.accion }} ${SOLO:+--solo "$SOLO"} $([ "$LIMPIAR" = "si" ] && echo --limpiar-huerfanos)
       - uses: actions/upload-artifact@v7
         if: always()
         with:

@@ -70,6 +70,8 @@ TOPICOS = {
     "PJ": {"fuentes": [f(CE, [(117, 127)]), f(LOPJ, [(1, 20), (541, 550), (558, 584)]), f(EOMF)]},
     "TRIB_SUP": {"fuentes": [f(LOPJ, [(53, 83)])]},
     "TRIB_INST": {"fuentes": [f(LOPJ, [(84, 98)])]},
+    # En Tramitación y Auxilio el tema 8 incluye también la Justicia de Paz (programa oficial).
+    "TRIB_INST_PAZ": {"fuentes": [f(LOPJ, [(84, 103)])], "propias": docs.REGLAMENTO_JUECES_DE_PAZ},
     "JUSTICIA_PAZ": {"fuentes": [f(LOPJ, [(99, 103)])], "propias": docs.REGLAMENTO_JUECES_DE_PAZ},
     "CARTA": {"fuentes": [f(LOPJ, [(229, 236)])], "propias": docs.CARTA_DERECHOS},
     "OFICINA": {"fuentes": [f(LOPJ, [(435, 453)]), f(LO1_2025, [(14, 24)]), f(L18_2011), f(RD1065)]},
@@ -159,26 +161,24 @@ GESTION = ["CE", "IGUALDAD", "GOBIERNO", "TERRITORIAL", "UE", "PJ", "TRIB_SUP", 
            "PENAL_EJECUCION",
            "CA_ORGANIZACION", "CA_PARTES", "CA_INTERPOSICION", "CA_DEMANDA", "CA_ABREVIADO", "CA_RECURSOS", "CA_ESPECIALES",
            "CA_COMUNES", "LAB_GENERAL", "LAB_ORDINARIO", "LAB_ESPECIALES", "CONCURSO"]
-BLOQUES_GESTION = [("Organización del Estado y de la Administración de Justicia", 1, 16), ("Proceso civil", 17, 39),
-                   ("Registro Civil", 40, 42), ("Proceso penal", 43, 56), ("Proceso contencioso-administrativo", 57, 64),
-                   ("Proceso laboral y concursal", 65, 68)]
+BLOQUES_GESTION = [("Organización del Estado", 1, 5),
+                   ("Organización y funcionamiento de la Administración de Justicia", 6, 24),
+                   ("Derecho procesal", 25, 68)]
 
-TRAMITACION = ["CE", "IGUALDAD", "GOBIERNO", "TERRITORIAL", "UE", "PJ", "TRIB_SUP", "TRIB_INST", "CARTA", "OFICINA", "LAJ",
+TRAMITACION = ["CE", "IGUALDAD", "GOBIERNO", "TERRITORIAL", "UE", "PJ", "TRIB_SUP", "TRIB_INST_PAZ", "CARTA", "OFICINA", "LAJ",
                "CUERPOS", "CUERPOS_I", "CUERPOS_II", "SINDICAL",
                "MASC_DECLARATIVOS", "EJEC_BASICO", "ESPECIALES_CIVIL", "JV", "PENAL_PROCEDIMIENTOS", "PENAL_LEVES_EJEC",
                "CA_TODO", "LAB_BASICO", "RECURSOS_CIVIL",
                "ACTOS", "RESOLUCIONES", "COM_TRIBUNALES", "COM_PARTES", "RC_GENERAL", "RC_ASIENTOS", "ARCHIVO",
                "OFI_1", "OFI_2", "OFI_3", "OFI_4", "OFI_7", "OFI_8"]
-BLOQUES_TRAMITACION = [("Organización del Estado y de la Administración de Justicia", 1, 15), ("Procedimientos judiciales", 16, 24),
-                       ("Actos procesales y de comunicación", 25, 28), ("Registro Civil y archivo judicial", 29, 31),
-                       ("Informática y ofimática", 32, 37)]
+BLOQUES_TRAMITACION = [("Organización del Estado y de la Administración de Justicia", 1, 15),
+                       ("Derecho procesal", 16, 31), ("Ofimática", 32, 37)]
 
-AUXILIO = ["CE", "IGUALDAD", "GOBIERNO", "TERRITORIAL", "UE", "PJ", "TRIB_SUP", "TRIB_INST", "CARTA", "OFICINA", "LAJ",
+AUXILIO = ["CE", "IGUALDAD", "GOBIERNO", "TERRITORIAL", "UE", "PJ", "TRIB_SUP", "TRIB_INST_PAZ", "CARTA", "OFICINA", "LAJ",
            "CUERPOS", "CUERPOS_I", "CUERPOS_II", "SINDICAL",
            "MASC_DECLARATIVOS", "EJEC_BASICO", "PENAL_PROCEDIMIENTOS", "CA_TODO", "LAB_BASICO",
            "ACTOS", "RESOLUCIONES", "COM_TRIBUNALES", "COM_PARTES", "RC_TODO", "ARCHIVO"]
-BLOQUES_AUXILIO = [("Organización del Estado y de la Administración de Justicia", 1, 15), ("Procedimientos judiciales", 16, 20),
-                   ("Actos procesales y de comunicación", 21, 24), ("Registro Civil y archivo judicial", 25, 26)]
+BLOQUES_AUXILIO = [("Organización del Estado y de la Administración de Justicia", 1, 15), ("Derecho procesal", 16, 26)]
 
 
 def construir(clave, lista, bloques, coleccion):
