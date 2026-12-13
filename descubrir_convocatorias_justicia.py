@@ -35,12 +35,47 @@ def _url_pdf(item):
     return u or ""
 
 
+def imprimir_programa(boe_id, fecha):
+    """Imprime los encabezados de bloque y el texto completo de cada tema del PDF (solo lectura)."""
+    import pypdf
+
+    anio, mes, dia = fecha[:4], fecha[4:6], fecha[6:]
+    url = f"https://www.boe.es/boe/dias/{anio}/{mes}/{dia}/pdfs/{boe_id}.pdf"
+    r = requests.get(url, timeout=90)
+    r.raise_for_status()
+    lector = pypdf.PdfReader(io.BytesIO(r.content))
+    texto = "\n".join((p.extract_text() or "") for p in lector.pages)
+    lineas = [l.strip() for l in texto.splitlines()]
+    actual = None
+    for l in lineas:
+        if re.match(r"^(ANEXO|Anexo|PROGRAMA|Programa|BLOQUE|Bloque|PARTE|Parte|CUERPO DE|Cuerpo de)\b", l) and len(l) < 160:
+            if actual:
+                print(" ".join(actual)[:700])
+                actual = None
+            print(f"##### {l}")
+            continue
+        m = re.match(r"^Tema\s+(\d+)\.\s*(.*)", l)
+        if m:
+            if actual:
+                print(" ".join(actual)[:700])
+            actual = [f"T{m.group(1)}.", m.group(2)]
+        elif actual is not None:
+            if re.match(r"^(Página|BOLET|Núm|cve:|Verificable|https://www.boe)", l) or not l:
+                continue
+            actual.append(l)
+    if actual:
+        print(" ".join(actual)[:700])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("fechas", nargs="+")
     ap.add_argument("--patron", default=PATRON)
     ap.add_argument("--pdf", action="store_true")
+    ap.add_argument("--programa", default=None, help="Id BOE-A-... del que imprimir el programa (temas completos)")
     a = ap.parse_args()
+    if a.programa:
+        return imprimir_programa(a.programa, a.fechas[0])
     rx = re.compile(a.patron, re.I)
     for fecha in a.fechas:
         try:

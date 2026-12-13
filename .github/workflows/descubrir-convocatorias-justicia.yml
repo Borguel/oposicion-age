@@ -6,6 +6,10 @@ on:
         description: "Fechas del BOE (AAAAMMDD) separadas por espacios"
         required: true
         default: "20251230 20241219 20251223"
+      programa:
+        description: "Id BOE-A-... cuyo programa se imprime (opcional; entonces solo se usa la primera fecha)"
+        required: false
+        default: ""
       pdf:
         description: "Descargar cada PDF y contar temas (si/no)"
         required: false
@@ -22,4 +26,9 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
       - name: Buscar
-        run: python descubrir_convocatorias_justicia.py ${{ inputs.fechas }} $([ "${{ inputs.pdf }}" = "si" ] && echo --pdf)
+        run: |
+          if [ -n "${{ inputs.programa }}" ]; then
+            python descubrir_convocatorias_justicia.py ${{ inputs.fechas }} --programa "${{ inputs.programa }}"
+          else
+            python descubrir_convocatorias_justicia.py ${{ inputs.fechas }} $([ "${{ inputs.pdf }}" = "si" ] && echo --pdf)
+          fi
