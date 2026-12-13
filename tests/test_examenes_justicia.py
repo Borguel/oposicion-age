@@ -99,7 +99,7 @@ def test_los_datos_cargados_son_consistentes():
 
 
 def test_carga_anuladas_y_casos_no_entran_en_el_pool():
-    docs = carga.construir_documentos()
+    docs = [x for x in carga.construir_documentos() if x[0] == "examenes_oficiales_GESTION_PROCESAL"]
     preguntas = [d for _c, _i, d in docs if d["tipo"] == "pregunta"]
     casos = [d for _c, _i, d in docs if d["tipo"] == "caso_practico"]
     assert len(casos) == 6 and all(d["activa"] is False for d in casos)
@@ -134,7 +134,8 @@ def test_decision_de_vigencia_reactiva(tmp_path):
 
 
 def test_decisiones_de_vigencia_reales_son_coherentes():
-    docs = [d for _c, _i, d in carga.construir_documentos() if d["tipo"] == "pregunta"]
+    docs = [d for c, _i, d in carga.construir_documentos()
+            if c == "examenes_oficiales_GESTION_PROCESAL" and d["tipo"] == "pregunta"]
     assert not any(d.get("revisar_vigencia") for d in docs)  # todas las marcadas ya tienen decisión
     obsoletas = [d for d in docs if d.get("nota_vigencia") and not d["activa"] and not d["anulada"]]
     assert len(obsoletas) == 6
