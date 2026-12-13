@@ -133,7 +133,7 @@ def main():
     ap.add_argument("especificacion")
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--subir", action="store_true")
-    ap.add_argument("--solo", default=None, help="Ruta de un tema (bloque_02/tema_01) o de un bloque entero (bloque_02)")
+    ap.add_argument("--solo", default=None, help="Ruta(s) de tema (bloque_02/tema_01) o de bloque entero (bloque_02), separadas por comas")
     args = ap.parse_args()
     if not (args.preview or args.subir):
         sys.exit("Indica --preview o --subir.")
@@ -144,7 +144,7 @@ def main():
     informe = {}
     construidos = {}
     for ruta, spec in modulo.TEMAS.items():
-        if args.solo and not (ruta == args.solo or ruta.startswith(args.solo + "/")):
+        if args.solo and not any(ruta == x or ruta.startswith(x + "/") for x in args.solo.split(",")):
             continue
         bloque, tema = ruta.split("/")
         fichas, inf = construir_fichas(spec, leer_origen=lambda c, b, t: [(d.id, d.to_dict() or {}) for d in _refs(db, c, b, t)[1].stream()])

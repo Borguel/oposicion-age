@@ -7,6 +7,7 @@ estructura real de cada norma (herramienta `estructura_norma_boe.py`)."""
 import json
 import os
 
+from especificaciones_temario import contenido_justicia_documentos as docs
 from especificaciones_temario.aux_bloque1 import CE, f
 
 _AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -43,6 +44,9 @@ LGOB = ("BOE-A-1997-25336", "Ley 50/1997", "Gobierno")
 LO2_1979 = ("BOE-A-1979-23709", "Ley Orgánica 2/1979", "Tribunal Constitucional")
 RD1708 = ("BOE-A-2011-18541", "Real Decreto 1708/2011", "1708/2011")
 LPH = ("BOE-A-1985-12534", "Ley 16/1985", "16/1985")
+REGLAMENTO_1_2005 = ("BOE-A-2005-15939", "Reglamento 1/2005 (CGPJ)", "aspectos accesorios")
+RD1065 = ("BOE-A-2015-12999", "Real Decreto 1065/2015 (LexNET)", "LexNET")
+RD937 = ("BOE-A-2003-15237", "Real Decreto 937/2003", "archivos judiciales")
 
 # Fuentes de cada tópico: lista de f(...) y, si procede, copias de fichas oficiales ya cargadas.
 _UE_COPIAS = [
@@ -66,9 +70,9 @@ TOPICOS = {
     "PJ": {"fuentes": [f(CE, [(117, 127)]), f(LOPJ, [(1, 20), (541, 550), (558, 584)]), f(EOMF)]},
     "TRIB_SUP": {"fuentes": [f(LOPJ, [(53, 83)])]},
     "TRIB_INST": {"fuentes": [f(LOPJ, [(84, 98)])]},
-    "JUSTICIA_PAZ": {"fuentes": [f(LOPJ, [(99, 103)])]},
-    "CARTA": {"fuentes": [f(LOPJ, [(229, 236)])]},
-    "OFICINA": {"fuentes": [f(LOPJ, [(435, 453)]), f(LO1_2025, [(14, 24)]), f(L18_2011)]},
+    "JUSTICIA_PAZ": {"fuentes": [f(LOPJ, [(99, 103)])], "propias": docs.REGLAMENTO_JUECES_DE_PAZ},
+    "CARTA": {"fuentes": [f(LOPJ, [(229, 236)])], "propias": docs.CARTA_DERECHOS},
+    "OFICINA": {"fuentes": [f(LOPJ, [(435, 453)]), f(LO1_2025, [(14, 24)]), f(L18_2011), f(RD1065)]},
     "LAJ": {"fuentes": [f(LOPJ, [(440, 453)]), f(RD1608)]},
     "CUERPOS": {"fuentes": [f(LOPJ, [(470, 540)])]},
     "CUERPOS_I": {"fuentes": [f(LOPJ, [(470, 540)]), f(RD1451)]},
@@ -77,11 +81,11 @@ TOPICOS = {
     "PARTES": {"fuentes": [f(LEC, [(6, 22)])]},
     "REPRESENTACION": {"fuentes": [f(LEC, [(23, 35)]), f(DEFENSA), f(JGRATUITA)]},
     "JURISDICCION": {"fuentes": [f(LEC, [(36, 98)])]},
-    "ACTOS": {"fuentes": [f(LEC, [(129, 148)])]},
+    "ACTOS": {"fuentes": [f(LEC, [(129, 148)]), f(REGLAMENTO_1_2005)]},
     "RESOLUCIONES": {"fuentes": [f(LEC, [(206, 224), (225, 235)])]},
     "COM_TRIBUNALES": {"fuentes": [f(LEC, [(169, 177)]), f(LECRIM, [(183, 196)])]},
-    "COM_PARTES": {"fuentes": [f(LEC, [(149, 168)]), f(LECRIM, [(166, 182)])]},
-    "ARCHIVO": {"fuentes": [f(RD1708), f(LPH, desde="^TITULO VII$", hasta="^TITULO VIII$"), f(LEC, [(145, 148)])]},
+    "COM_PARTES": {"fuentes": [f(LEC, [(149, 168)]), f(LECRIM, [(166, 182)]), f(RD1065)]},
+    "ARCHIVO": {"fuentes": [f(RD937), f(RD1708), f(LPH, desde="^TITULO VII$", hasta="^TITULO VIII$"), f(LEC, [(145, 148)])]},
     "DECL_PRELIM": {"fuentes": [f(LEC, [(248, 263), (293, 298)])]},
     "ORDINARIO": {"fuentes": [f(LEC, [(399, 436)])]},
     "VERBAL": {"fuentes": [f(LEC, [(437, 447)])]},

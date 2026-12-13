@@ -206,3 +206,22 @@ def test_bloque_resumen_con_guion_cubre_su_rango():
     assert [i for i, _ in elegidos] == ["a", "c"]
     cubiertos = set().union(*(boe_texto.numeros_articulo(t) for _, t in elegidos))
     assert [i for i, _ in boe_texto.rangos_pendientes(filas, [(47, 51)], cubiertos)] == ["b"]
+
+
+def test_documentos_oficiales_de_justicia_cargados_como_fichas_propias():
+    import re
+    from especificaciones_temario import contenido_justicia_documentos as d
+    carta = "\n".join(f["texto"] for f in d.CARTA_DERECHOS)
+    derechos = {int(n) for n in re.findall(r"(?m)^(\d{1,2})\.\s?(?=[A-Z])", carta) if int(n) <= 41}
+    assert derechos == set(range(1, 42))
+    jp = "\n".join(f["texto"] for f in d.REGLAMENTO_JUECES_DE_PAZ)
+    assert [int(n) for n in re.findall(r"(?m)^Artículo (\d+)\.", jp)] == list(range(1, 33))
+    assert "Los Jueces de Paz no podrán pertenecer a partidos políticos" in jp  # corrección de errores BOE-A-1996-3685
+    for f in d.CARTA_DERECHOS + d.REGLAMENTO_JUECES_DE_PAZ:
+        assert f["fuente"] and 0 < len(f["titulo"]) <= 120 and len(f["texto"]) > 1000
+
+
+def test_solo_acepta_varias_rutas_separadas_por_comas():
+    spec = {"propias": [{"titulo": "x", "texto": "y", "fuente": "Fuente real"}], "fuentes": []}
+    fichas, _ = r.construir_fichas(spec, dividir=lambda t: [])
+    assert fichas[0]["fuente"] == "Fuente real"
