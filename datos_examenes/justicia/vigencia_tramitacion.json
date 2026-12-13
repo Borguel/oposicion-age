@@ -1,0 +1,154 @@
+{
+ "pjc_1437_2024|incidencias|1|17": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1437_2024|incidencias|1|18": {
+  "estado": "obsoleta",
+  "nota": "Las circunscripciones con «más de un Juzgado de la misma clase» desaparecen: pasan a ser Secciones del Tribunal de Instancia (LO 1/2025) y el art. 98 LOPJ ya no tiene esta redacción."
+ },
+ "pjc_1437_2024|incidencias|1|19": {
+  "estado": "obsoleta",
+  "nota": "Los Juzgados de lo Penal desaparecen como órganos independientes (Secciones de lo Penal del Tribunal de Instancia, LO 1/2025): la sede ya no se fija así."
+ },
+ "pjc_1437_2024|ordinario|1|10": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1437_2024|ordinario|1|13": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1437_2024|ordinario|1|16": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_1437_2024|ordinario|1|17": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_1437_2024|ordinario|1|19": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_1437_2024|ordinario|1|20": {
+  "estado": "obsoleta",
+  "nota": "Los Juzgados de Vigilancia Penitenciaria pasan a ser Secciones del Tribunal de Instancia (LO 1/2025): extensión, número y sede ya no se regulan como dice la pregunta."
+ },
+ "pjc_1437_2024|ordinario|1|65": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1437_2024|ordinario|1|66": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1437_2024|ordinario|1|78": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1437_2024|ordinario|1|82": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1437_2024|ordinario|1|99": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_1437_2024|ordinario|3|125": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1549_2025|incidencias|1|18": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1549_2025|incidencias|1|62": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1549_2025|ordinario|1|16": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1549_2025|ordinario|1|18": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1549_2025|ordinario|1|20": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_1549_2025|ordinario|1|21": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_64_2024|incidencias|1|12": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_64_2024|incidencias|1|14": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_64_2024|incidencias|1|16": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_64_2024|incidencias|1|19": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_64_2024|incidencias|1|20": {
+  "estado": "obsoleta",
+  "nota": "Los Juzgados de lo Mercantil desaparecen como órganos independientes: son Secciones de lo Mercantil del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_64_2024|incidencias|1|22": {
+  "estado": "obsoleta",
+  "nota": "Los Juzgados de Vigilancia Penitenciaria pasan a ser Secciones del Tribunal de Instancia (LO 1/2025): el art. 95 LOPJ ya no tiene esa redacción."
+ },
+ "pjc_64_2024|incidencias|1|23": {
+  "estado": "dudosa",
+  "nota": "Competencias civiles de los Juzgados de Violencia sobre la Mujer (art. 87 ter LOPJ): comprobar la redacción vigente tras la LO 1/2025 (ahora Secciones de Violencia sobre la Mujer)."
+ },
+ "pjc_64_2024|incidencias|1|52": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_64_2024|ordinario|1|16": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_64_2024|ordinario|1|17": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_64_2024|ordinario|1|20": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_64_2024|ordinario|1|21": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_64_2024|ordinario|1|22": {
+  "estado": "vigente",
+  "nota": "Respuesta vigente con la norma actual; el órgano citado es ahora una Sección del Tribunal de Instancia (LO 1/2025)."
+ },
+ "pjc_64_2024|ordinario|1|52": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_64_2024|ordinario|1|64": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_64_2024|ordinario|1|66": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ },
+ "pjc_64_2024|ordinario|1|67": {
+  "estado": "vigente",
+  "nota": "No afectada por la LO 1/2025: la respuesta oficial sigue siendo válida."
+ }
+}

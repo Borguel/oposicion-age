@@ -61,7 +61,7 @@
  },
  "pjc_1437_2024|incidencias|1|19": {
   "origen": "ia",
-  "tema": "bloque_01-tema_08"
+  "tema": "bloque_01-tema_07"
  },
  "pjc_1437_2024|incidencias|1|2": {
   "origen": "ia",
@@ -85,7 +85,7 @@
  },
  "pjc_1437_2024|incidencias|1|24": {
   "origen": "ia",
-  "tema": "bloque_01-tema_10"
+  "tema": "bloque_03-tema_06"
  },
  "pjc_1437_2024|incidencias|1|25": {
   "origen": "ia",
@@ -225,7 +225,7 @@
  },
  "pjc_1437_2024|incidencias|1|56": {
   "origen": "ia",
-  "tema": "bloque_02-tema_02"
+  "tema": "bloque_02-tema_09"
  },
  "pjc_1437_2024|incidencias|1|57": {
   "origen": "cita",
@@ -397,7 +397,7 @@
  },
  "pjc_1437_2024|incidencias|1|95": {
   "origen": "ia",
-  "tema": "bloque_02-tema_01"
+  "tema": "bloque_02-tema_13"
  },
  "pjc_1437_2024|incidencias|1|96": {
   "origen": "ia",
@@ -415,6 +415,102 @@
   "origen": "ia",
   "tema": "bloque_02-tema_14"
  },
+ "pjc_1437_2024|incidencias|3|117": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1437_2024|incidencias|3|118": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1437_2024|incidencias|3|119": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1437_2024|incidencias|3|120": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1437_2024|incidencias|3|121": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1437_2024|incidencias|3|122": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1437_2024|incidencias|3|123": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1437_2024|incidencias|3|124": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1437_2024|incidencias|3|125": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1437_2024|incidencias|3|126": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1437_2024|incidencias|3|127": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1437_2024|incidencias|3|128": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1437_2024|incidencias|3|129": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1437_2024|incidencias|3|130": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1437_2024|incidencias|3|131": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1437_2024|incidencias|3|132": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|incidencias|3|133": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|incidencias|3|134": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|incidencias|3|135": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|incidencias|3|136": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|incidencias|3|137": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1437_2024|incidencias|3|138": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1437_2024|incidencias|3|139": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1437_2024|incidencias|3|140": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
  "pjc_1437_2024|ordinario|1|1": {
   "origen": "ia",
   "tema": "bloque_01-tema_01"
@@ -429,7 +525,7 @@
  },
  "pjc_1437_2024|ordinario|1|101": {
   "origen": "ia",
-  "tema": "bloque_02-tema_01"
+  "tema": "bloque_02-tema_03"
  },
  "pjc_1437_2024|ordinario|1|102": {
   "origen": "ia",
@@ -477,7 +573,7 @@
  },
  "pjc_1437_2024|ordinario|1|19": {
   "origen": "ia",
-  "tema": "bloque_02-tema_08"
+  "tema": "bloque_01-tema_08"
  },
  "pjc_1437_2024|ordinario|1|2": {
   "origen": "ia",
@@ -633,7 +729,7 @@
  },
  "pjc_1437_2024|ordinario|1|54": {
   "origen": "ia",
-  "tema": "bloque_02-tema_03"
+  "tema": "bloque_02-tema_02"
  },
  "pjc_1437_2024|ordinario|1|55": {
   "origen": "cita",
@@ -831,6 +927,94 @@
   "origen": "ia",
   "tema": "bloque_02-tema_14"
  },
+ "pjc_1437_2024|ordinario|3|117": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1437_2024|ordinario|3|118": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|ordinario|3|119": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|ordinario|3|121": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1437_2024|ordinario|3|122": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1437_2024|ordinario|3|123": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1437_2024|ordinario|3|124": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1437_2024|ordinario|3|125": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1437_2024|ordinario|3|127": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1437_2024|ordinario|3|128": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1437_2024|ordinario|3|129": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1437_2024|ordinario|3|130": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1437_2024|ordinario|3|131": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1437_2024|ordinario|3|132": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|ordinario|3|133": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|ordinario|3|134": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|ordinario|3|135": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|ordinario|3|136": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1437_2024|ordinario|3|137": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1437_2024|ordinario|3|138": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1437_2024|ordinario|3|139": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1437_2024|ordinario|3|140": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
  "pjc_1549_2025|incidencias|1|1": {
   "origen": "ia",
   "tema": "bloque_01-tema_01"
@@ -893,7 +1077,7 @@
  },
  "pjc_1549_2025|incidencias|1|19": {
   "origen": "ia",
-  "tema": "bloque_01-tema_08"
+  "tema": "bloque_01-tema_10"
  },
  "pjc_1549_2025|incidencias|1|2": {
   "origen": "ia",
@@ -961,7 +1145,7 @@
  },
  "pjc_1549_2025|incidencias|1|34": {
   "origen": "ia",
-  "tema": "bloque_01-tema_08"
+  "tema": "bloque_01-tema_06"
  },
  "pjc_1549_2025|incidencias|1|35": {
   "origen": "ia",
@@ -1247,6 +1431,102 @@
   "origen": "cita",
   "tema": "bloque_02-tema_15"
  },
+ "pjc_1549_2025|incidencias|3|117": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|118": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1549_2025|incidencias|3|119": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1549_2025|incidencias|3|120": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1549_2025|incidencias|3|121": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1549_2025|incidencias|3|122": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|123": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|124": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|125": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|126": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|127": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|128": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1549_2025|incidencias|3|129": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1549_2025|incidencias|3|130": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1549_2025|incidencias|3|131": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|132": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|133": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1549_2025|incidencias|3|134": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1549_2025|incidencias|3|135": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|136": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|137": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1549_2025|incidencias|3|138": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1549_2025|incidencias|3|139": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|incidencias|3|140": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
  "pjc_1549_2025|ordinario|1|1": {
   "origen": "ia",
   "tema": "bloque_01-tema_01"
@@ -1305,7 +1585,7 @@
  },
  "pjc_1549_2025|ordinario|1|19": {
   "origen": "ia",
-  "tema": "bloque_01-tema_10"
+  "tema": "bloque_01-tema_08"
  },
  "pjc_1549_2025|ordinario|1|2": {
   "origen": "ia",
@@ -1658,6 +1938,94 @@
  "pjc_1549_2025|ordinario|1|99": {
   "origen": "ia",
   "tema": "bloque_02-tema_14"
+ },
+ "pjc_1549_2025|ordinario|3|118": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|119": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|120": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1549_2025|ordinario|3|121": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_05"
+ },
+ "pjc_1549_2025|ordinario|3|122": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1549_2025|ordinario|3|123": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|124": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|125": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|126": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|127": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|128": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1549_2025|ordinario|3|130": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|131": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|132": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|133": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1549_2025|ordinario|3|134": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_03"
+ },
+ "pjc_1549_2025|ordinario|3|135": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|136": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|137": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_06"
+ },
+ "pjc_1549_2025|ordinario|3|138": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_1549_2025|ordinario|3|139": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_02"
+ },
+ "pjc_1549_2025|ordinario|3|140": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
  },
  "pjc_64_2024|incidencias|1|1": {
   "origen": "ia",
@@ -2075,6 +2443,102 @@
   "origen": "ia",
   "tema": "bloque_02-tema_14"
  },
+ "pjc_64_2024|incidencias|3|117": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|118": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|119": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|120": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|121": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|122": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|123": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|124": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|125": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|126": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|127": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|128": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|129": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|130": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|131": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|132": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|133": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|134": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|135": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|136": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|137": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|138": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|139": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|incidencias|3|140": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
  "pjc_64_2024|ordinario|1|1": {
   "origen": "ia",
   "tema": "bloque_01-tema_01"
@@ -2373,7 +2837,7 @@
  },
  "pjc_64_2024|ordinario|1|73": {
   "origen": "ia",
-  "tema": "bloque_02-tema_09"
+  "tema": "bloque_02-tema_08"
  },
  "pjc_64_2024|ordinario|1|74": {
   "origen": "ia",
@@ -2482,5 +2946,97 @@
  "pjc_64_2024|ordinario|1|99": {
   "origen": "ia",
   "tema": "bloque_02-tema_14"
+ },
+ "pjc_64_2024|ordinario|3|117": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|118": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|119": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|120": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|121": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|122": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|123": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|124": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|125": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|126": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|127": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|128": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|129": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|130": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|131": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|132": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|133": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|134": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|135": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|136": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|137": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|138": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
+ },
+ "pjc_64_2024|ordinario|3|140": {
+  "origen": "ia",
+  "tema": "bloque_03-tema_04"
  }
 }
