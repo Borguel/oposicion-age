@@ -50,3 +50,26 @@ Número de preguntas, tiempo y penalización de cada ejercicio de cada cuerpo en
 > 5) Reglamento del Registro Civil, Decreto de 14 de noviembre de 1958, texto consolidado con la parte vigente; 6) Reglamento (CE)
 > 1896/2006 (proceso monitorio europeo), 7) Reglamento (CE) 805/2004 (título ejecutivo europeo) y 8) Reglamento (UE) 1215/2012 (Bruselas I
 > bis), todos en versión consolidada en español de EUR-Lex. Prioriza fuentes oficiales (BOE, EUR-Lex, CGPJ, Ministerio de Justicia).
+
+
+## Lote 3 (14-12-2026): documentos para completar el blog de cada cuerpo (sueldos, notas de corte, calendario…)
+
+Con las bases de la Orden PJC/1549/2025 ya están hechos: convocatoria, plazas por ámbito, tasas, inscripción, lenguas cooficiales,
+tras aprobar, examen resuelto, qué cae, plan de estudio y temario de los tres cuerpos. Para el resto hacen falta **documentos oficiales**
+(BOE, Ministerio de Justicia, Función Pública, sedes electrónicas; no blogs ni academias). Pedir a la otra IA, por orden de prioridad:
+
+1. **Retribuciones 2026 de Gestión Procesal (A2), Tramitación Procesal (C1) y Auxilio Judicial (C2)**: sueldo base y trienios por grupo, pagas
+   extraordinarias, complemento general del puesto y complemento específico (por tipo de órgano o destino) vigentes en 2026. Norma que las fija
+   (Ley de PGE o prórroga + Real Decreto-ley/Acuerdo de subida salarial + resolución de retribuciones de Justicia), con enlace al BOE y la tabla.
+2. **Resultados y notas de corte** publicados por el Ministerio de Justicia de PJC/64/2024, PJC/1437/2024 y PJC/1549/2025 (y JUS/1254/2022 si existen):
+   presentados, aprobados y nota del último aprobado, por cuerpo y por ámbito, con la fecha de cada lista y el enlace a la publicación oficial.
+3. **Oferta de Empleo Público 2026 de Justicia** (Real Decreto de la OEP 2026): plazas de turno libre y promoción interna por cuerpo y reserva de
+   discapacidad; y, si ya se ha publicado, la **convocatoria 2026** (orden, BOE, plazo, fechas de examen).
+4. **Calendario histórico** de las últimas 4-5 convocatorias de cada cuerpo: BOE de la convocatoria, fin del plazo, fecha del primer ejercicio,
+   plantilla provisional y definitiva, lista de aprobados, orden de nombramiento y fecha de toma de posesión.
+5. **Tras aprobar**: orden de nombramiento y oferta de destinos de una convocatoria ya resuelta (p. ej. 2024), con plazos de toma de posesión y
+   cómo se eligen las vacantes por orden de puntuación.
+6. **Promoción interna y movilidad**: Orden PJC/1550/2025 (Tramitación, promoción interna) y las equivalentes de Gestión y Auxilio, y la norma
+   vigente del concurso de traslados de los Cuerpos Generales de Justicia y de las bolsas de interinos (Ministerio y comunidades principales).
+7. **Funciones de cada cuerpo**: lo resuelvo yo con el texto consolidado de la LOPJ (arts. 475-480), que descargo desde el BOE con un workflow;
+   no hace falta aportarlo.

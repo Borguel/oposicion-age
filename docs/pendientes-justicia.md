@@ -57,7 +57,8 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
    Dato de la prueba adicional de Auxilio 2025: 50 preguntas + 3 de reserva, 45 minutos, error resta 0,25.
 7. **Temario**: revisar Justicia de Paz (fino), el texto del Reglamento 3/1995 (transcrito a mano de un escaneo: debe leerlo una
    persona) y los temas de Tramitación/Auxilio que dependen de los rangos recién ampliados.
-8. **Blog y web**: hecho el borrador de «qué cae» por cuerpo y de puntuación. Pendiente: páginas `temario-*` y PDF de Justicia,
+8. **Blog por oposición (14-12-2026, borrador)**: selector Estado/Justicia, listado de Justicia con filtro por cuerpo y, por cada cuerpo, convocatoria, examen resuelto, qué cae, plan de estudio y temario; generales: inscripción, plazas, lenguas, tras aprobar, puntuación, LO 1/2025, diferencias. Pendiente: sueldo, nota de corte, calendario histórico, funciones (LOPJ), promoción interna y movilidad (ver `docs/documentos-que-faltan-justicia.md`, lote 3). Al liberar: sustituir `/blog/` por el selector y mover el listado actual a `/blog/administracion-del-estado/`.
+   Resto de la antigua tarea 8: hecho el borrador de «qué cae» por cuerpo y de puntuación. Pendiente: páginas `temario-*` y PDF de Justicia,
    glosario y orden de estudio, hub definitivo en `/oposiciones/` y comparativa. Sin cifras de sueldos; plazas solo las de las bases.
 9. **Vigilancia del BOE** de las normas de Justicia y avisos.
 10. **Lanzamiento** (solo con el visto bueno del dueño): quitar `oculta`, planes y precios en Stripe, quitar `noindex`,
