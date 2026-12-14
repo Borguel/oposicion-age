@@ -1,5 +1,9 @@
 # Justicia (Auxilio, Tramitación, Gestión): qué está hecho y qué queda pendiente
 
+> **LIBERADA AL PÚBLICO el 14-12-2026** (con el visto bueno del dueño). Qué cambió: `oposiciones.py` sin `oculta`; `frontend/assets/oposicion.js` con las tres en `OPOSICIONES`; guías en `/oposicion-<cuerpo>/`, artículos en `/blog/<slug>/`, selector en `/blog/` (Estado en `/blog/administracion-del-estado/`, Justicia en `/blog/justicia/`), hub `/oposiciones/`, temarios en PDF `/temario-<cuerpo>/`; sitemap y robots actualizados; «Avísame» y listas de Brevo con las tres; vigilancia del BOE de las normas del temario y avisos de convocatorias/listas (`vigilancia_boe.py`).
+> **Para volver a ocultarla** (reversible): añadir `"oculta": True` a las tres en `oposiciones.py`, devolverlas de `OPOSICIONES` a `OPOSICIONES_OCULTAS` en `oposicion.js` y quitar las páginas del sitemap/menú (o `git revert` del commit de liberación).
+> **Pendiente tras la liberación:** probar con una cuenta real el flujo completo (alta → prueba gratuita → Test Oficial/Personalizado → pago) en cada cuerpo; pedir la indexación del nuevo sitemap en Search Console; revisar en el panel admin los avisos y propuestas de la vigilancia del BOE que vayan llegando.
+
 Última actualización: 14-12-2026. Las tres oposiciones siguen **ocultas**: solo las ve quien tenga un plan concedido desde
 el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público hasta que el dueño dé el visto bueno.
 
