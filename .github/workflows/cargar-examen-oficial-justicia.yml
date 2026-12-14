@@ -28,6 +28,7 @@ on:
           - vigencia
           - vigencia_general
           - volcar
+          - volcar_pendientes
 
       cuerpo:
         description: "Cuerpo (para etiquetar y volcar)"
@@ -98,4 +99,15 @@ jobs:
             auxilio) python volcar_examenes_justicia.py AUXILIO_JUDICIAL ;;
             tramitacion) python volcar_examenes_justicia.py TRAMITACION_PROCESAL ;;
             *) python volcar_examenes_justicia.py GESTION_PROCESAL ;;
+          esac
+
+      - name: Volcar solo las preguntas con explicación por redactar (solo lectura)
+        if: ${{ github.event.inputs.accion == 'volcar_pendientes' }}
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+        run: |
+          case "${{ github.event.inputs.cuerpo }}" in
+            auxilio) python volcar_examenes_justicia.py AUXILIO_JUDICIAL pendientes ;;
+            tramitacion) python volcar_examenes_justicia.py TRAMITACION_PROCESAL pendientes ;;
+            *) python volcar_examenes_justicia.py GESTION_PROCESAL pendientes ;;
           esac

@@ -1,0 +1,49 @@
+name: Aplicar explicaciones redactadas a mano (Justicia)
+
+# Aplica datos_examenes/justicia/explicaciones_manuales_<cuerpo>.json a Firestore:
+# solo cambia `explicacion` y quita la marca «explicación por revisar» de las
+# preguntas indicadas; las dudosas pasan a «A revisar». Sin borrados.
+#   preview -> cuenta lo que haría (no escribe)
+#   subir   -> escribe
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "Qué hacer"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - subir
+      cuerpo:
+        description: "Cuerpo"
+        required: true
+        default: "gestion"
+        type: choice
+        options:
+          - gestion
+          - auxilio
+          - tramitacion
+
+jobs:
+  aplicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Aplicar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+        run: |
+          if [ "${{ github.event.inputs.accion }}" = "subir" ]; then
+            python aplicar_explicaciones_manuales.py "${{ github.event.inputs.cuerpo }}" --subir
+          else
+            python aplicar_explicaciones_manuales.py "${{ github.event.inputs.cuerpo }}"
+          fi
