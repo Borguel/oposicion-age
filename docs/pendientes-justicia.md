@@ -31,7 +31,10 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
    se transcribió de un escaneado. Método de los escaneados: lectura OCR de los modelos A y B, contraste con la plantilla definitiva (leída a ojo cuando era imagen) y revisión visual de los puntos dudosos;
    **JUS/60/2020 tiene un solo modelo, así que su transcripción solo tiene una lectura (más riesgo de errores sueltos)**. Las preguntas de los casos prácticos no se sirven en Test Oficial.
    **No cargados**: JUS/1327/2022 ordinario de Gestión (la carpeta trae el cuadernillo de PJC/64/2024, no corresponde a su plantilla), JUS/764/2019 y JUS/2293/2015 (sin cuadernillos publicados).
-   Pendiente: las vigencias «dudosas» de estas tres tandas (≈100 preguntas, sobre todo LEC/LOPJ/LECrim tocadas por LO 1/2025 y RDL 6/2023) y 41 explicaciones que quedaron «por revisar».
+   **Vigencia dudosa revisada a mano (14-12-2026, 157 preguntas contra el texto vigente de las fichas)**: 87 pasaron a publicadas, 11 se descartaron como obsoletas
+   (p. ej. LEC 671, TRLC 21, LECrim 324, LOPJ 601/462, edicto en el Tablón Edictal Judicial Único) y **66 siguen en «A revisar»** (Gestión 27, Auxilio 38, Tramitación 1) por dos motivos:
+   (1) el enunciado nombra órganos que la LO 1/2025 suprimió (juzgados → secciones de Tribunales de Instancia; hay que reformularlos), y (2) el temario no tiene el artículo
+   (Ley 23/2014 de reconocimiento mutuo penal, Ley del Jurado completa, LO 3/2013 salud del deportista, art. 815.4 y 183 LEC, art. 232 LOPJ, RD 1451/2005…). Cada una lleva en el admin el motivo exacto.
 2. **Convocatorias anteriores** (JUS/1166/2017, JUS/903/2019, JUS/1254/2022, estabilización JUS/1327/2022) de los tres cuerpos:
    formatos distintos (varias «pruebas» por ejercicio, algunas sin cuadernillo). Hay que adaptar el extractor. Tampoco se pudo
    cargar la prueba adicional de Tramitación 2024 (solo hay plantilla, no el cuadernillo con las preguntas).
