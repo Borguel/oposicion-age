@@ -127,7 +127,8 @@ def blog_convocatoria(slug):
     tasa, tasa_fn = TASAS[slug]
     ejercicios = BASES[slug]["ejercicios"]
     n_ej = len(cu["ejercicios"])
-    assert total == BASES[slug]["plazas"] and res == BASES[slug]["reserva"]
+    if (total, res) != (BASES[slug]["plazas"], BASES[slug]["reserva"]):
+        raise ValueError(f"Las plazas por ámbito de {slug} no suman las de las bases")
     corto = cu["corto"]
     h = esencial([
         f"<strong>Plazas:</strong> {total} de turno libre ({gen} de cupo general y {res} reservadas a personas con discapacidad igual o superior al 33 %), "
