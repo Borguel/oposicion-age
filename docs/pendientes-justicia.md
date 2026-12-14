@@ -24,13 +24,14 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
    `subir` + `vigencia_general` cuerpo=auxilio + explicaciones se lanzan al recargar) y repetir la vigencia de las ~55 preguntas de Gestión
    2017/2022 que quedaron «no interpretable» (probablemente por falta de saldo). Comprobar también que la web (tests con IA, Tu Tutor)
    no esté usando la misma clave sin saldo.
-1. **Auxilio parte 1 (recibido 14-12-2026)**: extraído y etiquetado JUS/1327/2022 (estabilización). Escaneados sin texto (hay que
-   transcribirlos): JUS/1164/2017 ordinario y JUS/60/2020 incidencias. Sin cuadernillo publicado: JUS/2681/2015, JUS/1254/2022 y
-   JUS/60/2020 ordinario.
-1b. **Gestión 2017 y 2022 y Auxilio JUS/1327/2022 (cargados el 14-12-2026; vigencia revisada en parte por IA y en parte a mano; 34 preguntas dudosas por reformas recientes quedan en «A revisar»)**: solo se publican las preguntas que una revisión asistida con el texto vigente dio por
-   vigentes; el resto está en «A revisar». **No cargados**: JUS/1254/2022 ordinario (1.º y 2.º ejercicio: PDF escaneado; el OCR falla
-   en varias páginas, hay que transcribirlo con revisión visual), JUS/1327/2022 ordinario (la carpeta trae el cuadernillo de
-   PJC/64/2024, no corresponde a su plantilla), JUS/764/2019 y JUS/2293/2015 (sin cuadernillos publicados).
+1. **Auxilio parte 1 (recibido 14-12-2026)**: cargado JUS/1327/2022 (estabilización) y, **transcritos de PDF escaneados el 14-12-2026**, JUS/1164/2017 ordinario
+   (1.º test + 2.º casos) y JUS/60/2020 incidencias (1.º test + 2.º casos). Sin cuadernillo publicado (no cargables): JUS/2681/2015, JUS/1254/2022 y JUS/60/2020 ordinario.
+1b. **Gestión 2017 y 2022 y Auxilio JUS/1327/2022, JUS/1164/2017 y JUS/60/2020 (cargados el 14-12-2026)**: solo se publican las preguntas que se dieron por vigentes (revisión
+   asistida o revisión manual mía con la normativa de dic. 2026); el resto está en «A revisar». Gestión JUS/1254/2022 ordinario (1.º test y 2.º caso práctico) también
+   se transcribió de un escaneado. Método de los escaneados: lectura OCR de los modelos A y B, contraste con la plantilla definitiva (leída a ojo cuando era imagen) y revisión visual de los puntos dudosos;
+   **JUS/60/2020 tiene un solo modelo, así que su transcripción solo tiene una lectura (más riesgo de errores sueltos)**. Las preguntas de los casos prácticos no se sirven en Test Oficial.
+   **No cargados**: JUS/1327/2022 ordinario de Gestión (la carpeta trae el cuadernillo de PJC/64/2024, no corresponde a su plantilla), JUS/764/2019 y JUS/2293/2015 (sin cuadernillos publicados).
+   Pendiente: las vigencias «dudosas» de estas tres tandas (≈100 preguntas, sobre todo LEC/LOPJ/LECrim tocadas por LO 1/2025 y RDL 6/2023) y 41 explicaciones que quedaron «por revisar».
 2. **Convocatorias anteriores** (JUS/1166/2017, JUS/903/2019, JUS/1254/2022, estabilización JUS/1327/2022) de los tres cuerpos:
    formatos distintos (varias «pruebas» por ejercicio, algunas sin cuadernillo). Hay que adaptar el extractor. Tampoco se pudo
    cargar la prueba adicional de Tramitación 2024 (solo hay plantilla, no el cuadernillo con las preguntas).
