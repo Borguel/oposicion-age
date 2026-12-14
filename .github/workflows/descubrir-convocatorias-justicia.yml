@@ -10,6 +10,10 @@ on:
         description: "Id BOE-A-... cuyo programa se imprime (opcional; entonces solo se usa la primera fecha)"
         required: false
         default: ""
+      bases:
+        description: "Id BOE-A-... cuyo texto de bases (antes del programa) se imprime (opcional; usa la primera fecha)"
+        required: false
+        default: ""
       pdf:
         description: "Descargar cada PDF y contar temas (si/no)"
         required: false
@@ -27,7 +31,9 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Buscar
         run: |
-          if [ -n "${{ inputs.programa }}" ]; then
+          if [ -n "${{ inputs.bases }}" ]; then
+            python descubrir_convocatorias_justicia.py ${{ inputs.fechas }} --bases "${{ inputs.bases }}"
+          elif [ -n "${{ inputs.programa }}" ]; then
             python descubrir_convocatorias_justicia.py ${{ inputs.fechas }} --programa "${{ inputs.programa }}"
           else
             python descubrir_convocatorias_justicia.py ${{ inputs.fechas }} $([ "${{ inputs.pdf }}" = "si" ] && echo --pdf)

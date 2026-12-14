@@ -67,13 +67,32 @@ def imprimir_programa(boe_id, fecha):
         print(" ".join(actual)[:4000])
 
 
+def imprimir_bases(boe_id, fecha, maximo=90000):
+    """Imprime el texto de las bases (antes del programa de temas) de un PDF del BOE (solo lectura)."""
+    import pypdf
+
+    anio, mes, dia = fecha[:4], fecha[4:6], fecha[6:]
+    url = f"https://www.boe.es/boe/dias/{anio}/{mes}/{dia}/pdfs/{boe_id}.pdf"
+    r = requests.get(url, timeout=90)
+    r.raise_for_status()
+    lector = pypdf.PdfReader(io.BytesIO(r.content))
+    texto = "\n".join((p.extract_text() or "") for p in lector.pages)
+    corte = re.search(r"(?m)^\s*Tema\s+1\.", texto)
+    cuerpo = texto[: corte.start()] if corte else texto
+    print(f"BASES {boe_id}: {len(lector.pages)} paginas, {len(texto)} caracteres, impresos {min(len(cuerpo), maximo)}")
+    print(cuerpo[:maximo])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("fechas", nargs="+")
     ap.add_argument("--patron", default=PATRON)
     ap.add_argument("--pdf", action="store_true")
+    ap.add_argument("--bases", default=None, help="Id BOE-A-... del que imprimir el texto de las bases (antes del programa)")
     ap.add_argument("--programa", default=None, help="Id BOE-A-... del que imprimir el programa (temas completos)")
     a = ap.parse_args()
+    if a.bases:
+        return imprimir_bases(a.bases, a.fechas[0])
     if a.programa:
         return imprimir_programa(a.programa, a.fechas[0])
     rx = re.compile(a.patron, re.I)
