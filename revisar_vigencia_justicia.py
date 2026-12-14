@@ -71,7 +71,9 @@ def main(general=None, cuerpo=None):
     if general:
         docs = [(c, i, d) for c, i, d in carga.construir_documentos()
                 if d.get("tipo") == "pregunta" and not d.get("anulada") and re.search(general, d.get("convocatoria", ""))
-                and (not cuerpo or c == f"examenes_oficiales_{cuerpo}")]
+                and (not cuerpo or c == f"examenes_oficiales_{cuerpo}")
+                # ya decididas (vigente → activa; obsoleta → descartada): no se vuelven a pagar a la IA
+                and not d.get("activa") and d.get("estado_revision") != "descartada"]
     else:
         docs = [(c, i, d) for c, i, d in carga.construir_documentos() if d.get("revisar_vigencia")]
     print(f"Preguntas a revisar: {len(docs)}")

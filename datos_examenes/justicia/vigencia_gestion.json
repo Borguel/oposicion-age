@@ -1,7 +1,7 @@
 {
  "jus_1165_2017|incidencias|1|1": {
   "estado": "obsoleta",
-  "nota": "Los artículos 490-492 LEC que regulaban el recurso en interés de la ley han quedado sin contenido, por lo que la institución ya no existe en la LEC vigente y la respuesta oficial A no puede considerarse correcta."
+  "nota": "Los artículos 490 a 492 de la LEC están sin contenido desde el 29 de julio de 2023, por lo que el recurso en interés de la ley ya no existe en la LEC vigente."
  },
  "jus_1165_2017|incidencias|1|10": {
   "estado": "vigente",
@@ -17,7 +17,7 @@
  },
  "jus_1165_2017|incidencias|1|102": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "No se pudo verificar automáticamente: El texto aportado es el artículo 40 de la LJCA (cuantía del recurso) y no el artículo 40 de la Ley Orgánica de Protección de la Salud del Deportista citado en la pregunta, por lo que no permite verificar la legitimación."
  },
  "jus_1165_2017|incidencias|1|103": {
   "estado": "vigente",
@@ -61,7 +61,7 @@
  },
  "jus_1165_2017|incidencias|1|19": {
   "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El art. 671 LEC vigente (tras la LO 1/2025) ya no permite al acreedor pedir la adjudicación en veinte días por el 50%, sino que atribuye al ejecutado la designación de adjudicatario desde la subasta desierta."
+  "nota": "Posible cambio normativo, a comprobar: El artículo 671 vigente no prevé un plazo de veinte días para que el acreedor pida la adjudicación por el 50%; regula la subasta desierta permitiendo al ejecutado, por sí o a propuesta del ejecutante, designar a una persona que se"
  },
  "jus_1165_2017|incidencias|1|2": {
   "estado": "vigente",
@@ -128,8 +128,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|34": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|35": {
   "estado": "vigente",
@@ -161,7 +161,7 @@
  },
  "jus_1165_2017|incidencias|1|41": {
   "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El art. 21 TRLC vigente establece que el LAJ citará a las partes a una vista en el plazo de diez días siguientes, no de tres días."
+  "nota": "Posible cambio normativo, a comprobar: El artículo 21 del TRLC vigente dispone que el LAJ citará al siguiente día a vista, pero a celebrar en el plazo de diez días, no tres."
  },
  "jus_1165_2017|incidencias|1|42": {
   "estado": "vigente",
@@ -197,11 +197,11 @@
  },
  "jus_1165_2017|incidencias|1|5": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente: El texto legal aportado no contiene ningún artículo que atribuya a los juzgados de lo penal la competencia para el reconocimiento y ejecución de resoluciones sobre sanciones pecuniarias de otros Estados de la UE, por lo que no per"
+  "nota": "No se pudo verificar automáticamente: El texto legal aportado no regula el reconocimiento y ejecución de sanciones pecuniarias de otros Estados miembros, por lo que no permite confirmar que corresponda a los juzgados de lo penal."
  },
  "jus_1165_2017|incidencias|1|50": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|51": {
   "estado": "dudosa",
@@ -281,7 +281,7 @@
  },
  "jus_1165_2017|incidencias|1|69": {
   "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El artículo 324 LECrim vigente fija un plazo máximo de doce meses y no contempla un plazo especial de dieciocho meses para la instrucción declarada compleja."
+  "nota": "Posible cambio normativo, a comprobar: El artículo 324 LECrim vigente no contempla la declaración de instrucción compleja y fija un plazo máximo de doce meses para toda investigación, prorrogable por periodos de hasta seis meses."
  },
  "jus_1165_2017|incidencias|1|7": {
   "estado": "vigente",
@@ -289,7 +289,7 @@
  },
  "jus_1165_2017|incidencias|1|70": {
   "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "nota": "No se pudo verificar automáticamente: El texto legal vigente no ha sido facilitado, por lo que no es posible verificar si el artículo 601 mantiene que la Comisión Permanente está compuesta por otros siete vocales."
  },
  "jus_1165_2017|incidencias|1|71": {
   "estado": "dudosa",
@@ -380,16 +380,16 @@
   "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
  },
  "jus_1165_2017|incidencias|1|91": {
-  "estado": "obsoleta",
-  "nota": "El artículo 29.1 vigente atribuye la formulación de las políticas públicas a la Delegación del Gobierno contra la Violencia de Género, no a la Delegación Especial del Gobierno contra la Violencia sobre la Mujer."
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|92": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|93": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente: El texto aportado no regula la competencia para ejecutar una orden europea de detención, por lo que no permite verificar la respuesta oficial."
+  "nota": "No se pudo verificar automáticamente: El texto legal aportado no regula la autoridad judicial competente para ejecutar una orden europea de detención, por lo que no permite confirmar la respuesta."
  },
  "jus_1165_2017|incidencias|1|94": {
   "estado": "dudosa",
@@ -400,8 +400,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|96": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|97": {
   "estado": "vigente",
@@ -428,16 +428,16 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|101": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|102": {
   "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El Plan de Transparencia Judicial vigente establece que la Carta fue aprobada como Proposición no de Ley el 22 de abril de 2002, no el 16, por lo que la opción A ya no es correcta."
+  "nota": "Posible cambio normativo, a comprobar: El texto vigente establece que fue aprobada por el Pleno del Congreso de los Diputados como Proposición no de Ley el 22 de abril de 2002, no el 16 de abril de 2002, por lo que la opción A ya no es correcta."
  },
  "jus_1165_2017|ordinario|1|103": {
   "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El art. 454 bis LEC vigente permite recurso de revisión contra el decreto resolutivo de la reposición, por lo que ya no cabe sostener que no procede recurso alguno."
+  "nota": "Posible cambio normativo, a comprobar: El artículo 454 bis.1 LEC vigente establece que cabe recurso de revisión ante el tribunal contra el decreto resolutivo de la reposición."
  },
  "jus_1165_2017|ordinario|1|104": {
   "estado": "vigente",
@@ -456,8 +456,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|14": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|15": {
   "estado": "vigente",
@@ -469,7 +469,7 @@
  },
  "jus_1165_2017|ordinario|1|17": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Posible cambio normativo, a comprobar: El artículo 3.1 vigente se refiere a un Plan Estatal de Sensibilización y Prevención de la Violencia de Género, no a un Plan Nacional."
  },
  "jus_1165_2017|ordinario|1|18": {
   "estado": "dudosa",
@@ -480,12 +480,12 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|2": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|20": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|21": {
   "estado": "vigente",
@@ -596,16 +596,16 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|46": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente: El texto aportado no incluye el artículo 315 LEC, que regula este supuesto, por lo que no permite confirmar si la respuesta C sigue vigente."
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|47": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|48": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|49": {
   "estado": "vigente",
@@ -645,7 +645,7 @@
  },
  "jus_1165_2017|ordinario|1|57": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Posible cambio normativo, a comprobar: El artículo 438.4 de la LEC vigente regula los apercibimientos en los casos del artículo 250.1.7, sin referencia a pronunciarse sobre la vista, por lo que la respuesta B carece de base legal actual."
  },
  "jus_1165_2017|ordinario|1|58": {
   "estado": "vigente",
@@ -668,8 +668,8 @@
   "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
  },
  "jus_1165_2017|ordinario|1|62": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|63": {
   "estado": "vigente",
@@ -677,7 +677,7 @@
  },
  "jus_1165_2017|ordinario|1|64": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "No se pudo verificar automáticamente: El artículo 504 LOPJ solo menciona licencias por enfermedad sin fijar porcentajes; ninguno de los textos aportados regula la retribución en incapacidad temporal."
  },
  "jus_1165_2017|ordinario|1|65": {
   "estado": "vigente",
@@ -720,8 +720,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|74": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|75": {
   "estado": "vigente",
@@ -776,8 +776,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|87": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|88": {
   "estado": "vigente",
@@ -797,7 +797,7 @@
  },
  "jus_1165_2017|ordinario|1|91": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
  },
  "jus_1165_2017|ordinario|1|92": {
   "estado": "vigente",
@@ -828,8 +828,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|99": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|1": {
   "estado": "dudosa",
@@ -941,15 +941,15 @@
  },
  "jus_1254_2022|incidencias|1|33": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
  },
  "jus_1254_2022|incidencias|1|34": {
   "estado": "dudosa",
   "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
  },
  "jus_1254_2022|incidencias|1|35": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|36": {
   "estado": "vigente",
@@ -957,15 +957,15 @@
  },
  "jus_1254_2022|incidencias|1|37": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente: Ningún artículo del texto legal aportado regula el Plan de Transparencia Judicial ni el órgano competente para aprobarlo."
+  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
  },
  "jus_1254_2022|incidencias|1|38": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|39": {
-  "estado": "obsoleta",
-  "nota": "El artículo 438 vigente, tras la reforma por LO 1/2025, ya no contiene la frase 'prestarán su apoyo a todos o a alguno de los órganos judiciales...', por lo que la opción A corresponde a una redacción derogada."
+  "estado": "dudosa",
+  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
  },
  "jus_1254_2022|incidencias|1|4": {
   "estado": "vigente",
@@ -988,8 +988,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|44": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "obsoleta",
+  "nota": "El art. 499.2.a) LOPJ vigente (reformado por LO 1/2025) dice 'funcionalmente' y no 'jerárquicamente' como indica la opción D."
  },
  "jus_1254_2022|incidencias|1|45": {
   "estado": "vigente",
@@ -1045,11 +1045,11 @@
  },
  "jus_1254_2022|incidencias|1|57": {
   "estado": "obsoleta",
-  "nota": "El artículo 469 de la LEC está sin contenido desde el 20/03/2024 por el RDL 6/2023, por lo que ya no enumera motivos del recurso extraordinario por infracción procesal."
+  "nota": "El art. 469 LEC está sin contenido por el Real Decreto-ley 6/2023, por lo que la opción B ya no es conforme al texto vigente."
  },
  "jus_1254_2022|incidencias|1|58": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "obsoleta",
+  "nota": "El artículo 512.1 LEC vigente exceptúa el plazo de cinco años cuando la revisión se funde en sentencia del TEDH, que dispone de un año desde su firmeza, por lo que la opción C ya no es correcta."
  },
  "jus_1254_2022|incidencias|1|59": {
   "estado": "vigente",
@@ -1273,7 +1273,7 @@
  },
  "jus_1327_2022_estabilizacion|incidencias|1|14": {
   "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
  },
  "jus_1327_2022_estabilizacion|incidencias|1|15": {
   "estado": "vigente",
@@ -1385,7 +1385,7 @@
  },
  "jus_1327_2022_estabilizacion|incidencias|1|4": {
   "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
  },
  "jus_1327_2022_estabilizacion|incidencias|1|40": {
   "estado": "vigente",
@@ -1641,7 +1641,7 @@
  },
  "jus_1327_2022_estabilizacion|incidencias|1|98": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente: El artículo 102 suministrado regula la revisión de sentencias firmes, no el recurso de apelación, por lo que no permite confirmar el plazo de quince días."
+  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
  },
  "jus_1327_2022_estabilizacion|incidencias|1|99": {
   "estado": "vigente",
