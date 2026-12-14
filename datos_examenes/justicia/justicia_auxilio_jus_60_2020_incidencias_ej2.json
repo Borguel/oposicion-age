@@ -1,0 +1,654 @@
+{
+ "cuerpo": "Auxilio Judicial (C2)",
+ "convocatoria": "JUS/60/2020",
+ "examen": "incidencias",
+ "ejercicio": "2",
+ "modelo": "",
+ "notas": "casos prácticos",
+ "enunciado_caso": "CASO PRÁCTICO NÚMERO 1 Antonio P., domiciliado en Sevilla, tiene una casa arrendada a Luis R., sita en la calle de la Poza 5, de Toledo, el contrato se celebró el 10 de febrero de 2014, la renta acordada fue de 500 euros al mes (6.000 anualmente). Actualmente la renta asciende a 540 euros al mes. Luis R. no paga desde 2019 y adeuda la renta de 12 meses y el consumo del agua, ascendiendo la deuda a la cantidad de 6.785 euros. Antonio ha decidido no renovarle el contrato y le ha remitido un burofax comunicando su decisión. Luis no ha contestado a ese burofax.",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "¿Puede Antonio presentar una demanda de desahucio por expiración del plazo y acumuladamente la reclamación de cantidades por impago de las rentas?",
+   "opciones": {
+    "A": "No, solo podría presentar la demanda por expiración del plazo.",
+    "B": "Sí, pero la demanda debería seguirse necesariamente por los trámites del juicio ordinario al ser la cantidad adeudada superior a 6.000 euros.",
+    "C": "Sí, podría ejercitar ambas acciones acumuladamente por los trámites del juicio verbal.",
+    "D": "Sólo podría ejercitar acumuladamente ambas acciones en el plazo de 3 meses desde que remitió el burofax al arrendatario, manifestándole su voluntad de no prorrogar el contrato."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 106,
+   "pregunta": "¿Puede Antonio presentar una demanda de desahucio por falta de pago y acumuladamente la reclamación de cantidades por impago de las rentas?",
+   "opciones": {
+    "A": "Sí, podría ejercitar ambas acciones acumuladamente por los trámites del juicio verbal.",
+    "B": "No, solo podría presentar la demanda de desahucio por falta de pago y reclamar las rentas en un procedimiento posterior, :",
+    "C": "Sí, pero la demanda debería seguirse necesariamente por los trámites del juicio ordinario al ser la cantidad adeudada superior a 6.000 euros.",
+    "D": "Sólo podría ejercitar acumuladamente ambas acciones en el plazo de 3 meses desde que remitió el burofax al arrendatario, manifestándole su voluntad de no prorrogar el contrato."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 107,
+   "pregunta": "¿Sería preceptiva la intervención de letrado y procurador en el juicio de desahucio por falta de pago?",
+   "opciones": {
+    "A": "No, nunca.",
+    "B": "Sí, siempre.",
+    "C": "Solo cuando la anualidad de renta sea superior a 2,000 euros.",
+    "D": "Solo cuando el importe de las rentas reclamadas sea superior a 2.000 euros."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 108,
+   "pregunta": "¿Cómo terminan los procesos de desahucio de finca urbana o rústica por falta de pago de las rentas o cantidades debidas por el arrendatario si, requerido aquél en los términos previstos en el apartado 3 del artículo 440 de la Ley de Enjuiciamiento Civil, paga al actor o pone a su disposición en el Tribunal o notarialmente, dentro del plazo conferido en el requerimiento, el importe de las cantidades reclamadas en la demanda y el de las que adeude en el momento de dicho pago enervador del desahucio, y este es aceptado por el demandante?",
+   "opciones": {
+    "A": "Por decreto.",
+    "B": "Por auto.",
+    "C": "Por providencia.",
+    "D": "Por sentencia."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 109,
+   "pregunta": "Si el demandante se opusiere a la enervación:",
+   "opciones": {
+    "A": "Se citará a las partes a la vista prevenida en el artículo 443 de la Ley de Enjuiciamiento Civil, tras la cual el Juez dictará auto por el que declarará enervada la acción o, en otro caso, estimará la demanda habiendo lugar al desahucio.",
+    "B": "Se citará a las partes a la vista prevenida en el artículo 443 de la Ley de Enjuiciamiento Civil, tras la cual el Juez dictará sentencia por la que declarará enervada la acción o, en otro caso, estimará la demanda habiendo lugar al desahucio.",
+    "C": "Se archivará el procedimiento debiendo las partes acudir al procedimiento declarativo correspondiente.",
+    "D": "Se citará a las partes a una comparecencia ante el Letrado de la Administración de Justicia, tras la cual dictará decreto por la que declarará enervada la acción o, en otro caso, estimará la demanda habiendo lugar al desahucio."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 110,
+   "pregunta": "No cabe la enervación cuando:",
+   "opciones": {
+    "A": "El arrendatario hubiera enervado el desahucio en dos ocasiones anteriores, excepto que el cobro no hubiera tenido lugar por causas imputables al arrendador, ni cuando el arrendador hubiese requerido de pago al arrendatario por cualquier medio fehaciente con, al menos, treinta días de antelación a la presentación de la demanda y el pago no se hubiese efectuado al tiempo de dicha presentación.",
+    "B": "El arrendatario hubiera enervado el desahucio en una ocasión anterior, excepto que el cobro no hubiera tenido lugar por causas imputables al arrendatario, ni cuando el arrendador hubiese requerido de pago al arrendatario por cualquier medio fehaciente con, al menos, treinta días de antelación a la presentación de la demanda y el pago no se hubiese efectuado al tiempo de dicha presentación.",
+    "C": "El arrendatario hubiera enervado el desahucio en una ocasión anterior, excepto que el cobro no hubiera tenido lugar por causas imputables al arrendador, ni cuando el arrendador hubiese requerido de pago al arrendatario por cualquier medio fehaciente con, al menos, quince días de antelación a la presentación de la demanda y el pago no se hubiese efectuado al tiempo de dicha presentación.",
+    "D": "El arrendatario hubiera enervado el desahucio en una ocasión anterior, excepto que el cobro no hubiera tenido lugar por causas imputables al arrendador, ni cuando el arrendador hubiese requerido de pago al arrendatario por cualquier medio fehaciente con, al menos, treinta días de antelación a la presentación de la demanda y el pago no se hubiese efectuado al tiempo de dicha presentación."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 111,
+   "pregunta": "El Tribunal competente para el juicio de desahucio por falta de pago será:",
+   "opciones": {
+    "A": "El Juzgado de Primera Instancia de Toledo.",
+    "B": "El Juzgado de Primera Instancia de Sevilla.",
+    "C": "El Juzgado de Primera Instancia de Toledo o el de Sevilla a elección del demandante.",
+    "D": "El Juzgado de Primera Instancia del domicilio del demandado."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 112,
+   "pregunta": "Si en la demanda se solicitase el desahucio de finca urbana por falta de pago de las rentas o cantidades debidas al arrendador, o por expiración legal o contractual del plazo, el demandante podrá anunciar en ella que asume el compromiso de condonar al arrendatario todo o parte de la deuda y de las costas, con expresión de la cantidad concreta, condicionándolo al desalojo voluntario de la finca dentro del plazo que se indique por el arrendador:",
+   "opciones": {
+    "A": "Que no podrá ser inferior al plazo de quince días desde que se notifique la demanda.",
+    "B": "Que no podrá ser inferior al plazo de diez días desde que se notifique la demanda.",
+    "C": "Que no podrá ser inferior al plazo de quince días desde la interposición de la demanda.",
+    "D": "Que no podrá ser inferior al plazo de doce días desde que se notifique la demanda."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 113,
+   "pregunta": "¿En los juicios de desahucio de finca por falta de pago cabe formular reconvención por el demandado?",
+   "opciones": {
+    "A": "SÍ, siempre.",
+    "B": "Solo cuando la cuantía de la demanda reconvencional sea inferior a 2.000 euros.",
+    "C": "En ningún caso se admitirá reconvención.",
+    "D": "Solo cuando el demandado se comprometa a abandonar la vivienda en el plazo de quince días desde la notificación de la sentencia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 114,
+   "pregunta": "En los casos de demandas en las que se ejercite la pretensión de desahucio por falta de pago de rentas o cantidades debidas, el Letrado de la Administración de Justicia, tras la admisión, y previamente a la vista que se señale, requerirá al demandado, entre otras posibilidades, para que:",
+   "opciones": {
+    "A": "En el plazo de diez días, desaloje el inmueble.",
+    "B": "En el plazo de veinte, desaloje el inmueble.",
+    "C": "En el plazo de un mes, desaloje el inmueble.",
+    "D": "En el plazo de quince días, desaloje el inmueble."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 115,
+   "pregunta": "En los juicios de desahucio por falta de pago de rentas o cantidades debidas, el Letrado de la Administración de Justicia, tras la admisión, y previamente a la vista que se señale, en el requerimiento al demandado se expresará que:",
+   "opciones": {
+    "A": "En caso de solicitar asistencia jurídica gratuita el demandado, deberá hacerlo en los cinco días siguientes a la práctica del requerimiento.",
+    "B": "En caso de solicitar asistencia jurídica gratuita el demandado, deberá hacerlo en los diez días siguientes a la práctica del requerimiento.",
+    "C": "En caso de solicitar asistencia jurídica gratuita el demandado, deberá hacerlo en los diez días siguientes desde la interposición de la demanda.",
+    "D": "En caso de solicitar asistencia jurídica gratuita el demandado, deberá hacerlo en los tres días siguientes a la práctica del requerimiento."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 116,
+   "pregunta": "En los juicios de desahucio por falta de pago de rentas o cantidades debidas, si el demandado no atendiere el requerimiento de pago o no compareciere para oponerse o allanarse:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia dictará decreto dando por terminado el juicio de desahucio y se procederá al lanzamiento en el plazo de un mes desde la notificación de este.",
+    "B": "El Letrado de la Administración de Justicia dictará decreto dando por terminado el juicio de desahucio y se procederá al lanzamiento en el día y la hora fijados.",
+    "C": "El tribunal dictará sentencia dando por terminado el juicio de desahucio y se procederá al lanzamiento en el día y la hora fijados.",
+    "D": "El tribunal dictará auto dando por terminado el juicio de desahucio y se procederá al lanzamiento en el día y la hora fijados."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 117,
+   "pregunta": "En los juicios de desahucio por falta de pago de rentas o cantidades debidas si el demandado atendiere el requerimiento en cuanto al desalojo del inmueble sin formular oposición ni pagar la cantidad que se reclamase:",
+   "opciones": {
+    "A": "Se impondrán las costas al demandado.",
+    "B": "Se impondrán las costas al demandante.",
+    "C": "No se impondrá las costas a ninguna de las partes.",
+    "D": "Se dará traslado a la actora para que alegue lo que a su derecho convenga."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 118,
+   "pregunta": "En los juicios de desahucio por falta de pago de rentas o cantidades debidas también se apercibirá al demandado en el requerimiento que se le realice que, de no comparecer a la vista, se declarará el desahucio sin más trámites y que queda citado para recibir la notificación:",
+   "opciones": {
+    "A": "Del decreto que se dicte en el sexto día siguiente al señalado para la vista.",
+    "B": "De la sentencia que se dicte el sexto día siguiente al señalado para la vista.",
+    "C": "De la sentencia que se dicte el quinto día siguiente al señalado para la vista.",
+    "D": "De la sentencia que se dicte el sexto día siguiente desde el requerimiento."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 119,
+   "pregunta": "Cuando en el juicio verbal se pretenda la recuperación de finca, rústica o urbana, dada en arrendamiento, por impago de la renta o cantidad asimilada:",
+   "opciones": {
+    "A": "Sólo se permitirá al demandado alegar y probar el pago o las circunstancias relativas a la procedencia : de la enervación.",
+    "B": "Sólo se permitirá al demandado alegar y probar el pago, la compensación, o las circunstancias relativas a la procedencia de la enervación.",
+    "C": "Sólo se permitirá al demandado alegar y probar el pago o las circunstancias relativas a la improcedencia de la enervación.",
+    "D": "Se permitirá al demandado alegar y probar cualquier circunstancia respecto al pago, compensación y reconvención."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 120,
+   "pregunta": "En base al artículo 155 de la Ley de Enjuiciamiento Civil, referente a los actos de comunicación con las partes, de las afirmaciones que se indican, señale la respuesta incorrecta:",
+   "opciones": {
+    "A": "El domicilio del demandante será el que se haya hecho constar en la demanda o en la petición o solicitud con que se inicie el proceso.",
+    "B": "El demandado, una vez comparecido, podrá designar, para sucesivas comunicaciones, un domicilio distinto.",
+    "C": "Cuando las partes no actúen representadas por procurador o se trate del primer emplazamiento o citación, se hará constar el procurador designado por el turno de oficio.",
+    "D": "El demandante deberá indicar cuantos datos conozca del demandado y que puedan ser de utilidad para la localización de este."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 121,
+   "pregunta": "Cuando en la demanda se ejercite una acción de aquellas a las que se refiere el número 19 del apartado 1 del artículo 250 de la Ley de Enjuiciamiento Civil, se entenderá que si las partes no han acordado señalar en el contrato de arrendamiento un domicilio en el que se llevarán a cabo los actos de comunicación ¿cómo se procederá?",
+   "opciones": {
+    "A": "Se procederá de oficio a la averiguación del domicilio a través del punto neutro judicial.",
+    "B": "Se procederá al archivo de las actuaciones.",
+    "C": "Se procederá a la inadmisión de la demanda.",
+    "D": "Será a todos los efectos domicilio, el de la vivienda o local arrendados."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 122,
+   "pregunta": "De las afirmaciones que se indican cuál es la incorrecta en referencia al artículo 167 Ley de Enjuiciamiento Civil de remisión de oficios y mandamientos:",
+   "opciones": {
+    "A": "Se remitirán directamente por el Letrado de la Administración de Justicia.",
+    "B": "Si lo solicitaran las partes podrán diligenciar personalmente los mandamientos y oficios.",
+    "C": "En todo caso, la parte a cuya instancia se libren los mismos a que se refiere este artículo habrá de satisfacer los gastos que requiera el cumplimiento.",
+    "D": "Serán siempre entregados a la parte solicitante para el diligenciamiento de los mismos en base al artículo 162 de la Ley de Enjuiciamiento Civil."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 123,
+   "pregunta": "Con referencia al artículo 171 de la Ley de Enjuiciamiento Civil, relativo a los exhortos, de las afirmaciones que se indican, cuál no es correcta:",
+   "opciones": {
+    "A": "Contendrá la designación de los tribunales exhortante y exhortado.",
+    "B": "La designación de las personas que sean parte en el asunto, así como de sus representantes y defensores.",
+    "C": "La expedición y autorización de los exhortos corresponderá al auxilio judicial del órgano exhortante.",
+    "D": "La indicación del asunto que motiva la expedición del exhorto."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 124,
+   "pregunta": "Según el artículo 22.5 de la Ley de Enjuiciamiento Civil, la resolución que declare enervada la acción de desahucio:",
+   "opciones": {
+    "A": "No condenará al arrendador al pago de las costas, salvo que las rentas y cantidades debidas no se hubiesen cobrado por causas imputables al arrendatario.",
+    "B": "Condenará en costas al arrendador.",
+    "C": "Condenará al arrendatario al pago de las costas devengadas, salvo que las rentas y cantidades debidas no se hubiesen cobrado por causas imputables al arrendador.",
+    "D": "Condenará a las partes a soportar cada una sus propias costas y las comunes por mitad."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 125,
+   "pregunta": "Respecto a las actuaciones de la Policía Judicial en el seno del Procedimiento para el enjuiciamiento rápido de determinados delitos, las diligencias que la misma haya de realizar deberán practicarse:",
+   "opciones": {
+    "A": "En el plazo máximo de 82 horas.",
+    "B": "En el plazo máximo de 40 horas.",
+    "C": "En el tiempo imprescindible y, en todo caso, durante el tiempo de la detención.",
+    "D": "En el plazo máximo de 48 horas."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 126,
+   "pregunta": "La Policía Judicial en el seno del Procedimiento para el enjuiciamiento rápido de determinados delitos:",
+   "opciones": {
+    "A": "Citará a la persona que resulte denunciada en el atestado policial para comparecer en el Juzgado de guardia en el día y hora que se le señale, cuando no se haya procedido a su detención.",
+    "B": "Citará a la persona que resulte denunciada en el atestado policial para comparecer en el Juzgado de guardia el día y hora que se le señale, para recoger la sentencia.",
+    "C": "Al ser citada la persona que resulte denunciada en el atestado policial, no se le efectuará apercibimiento alguno al tratarse de una citación policial y no judicial.",
+    "D": "Al ser citada la persona que resulte denunciada, se le apercibirá de que, si no comparece ante el Juzgado de guardia, podrá ser condenado en ausencia como autor del delito que se le imputa."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 127,
+   "pregunta": "Las citaciones que efectúa la Policía Judicial para la comparecencia de los implicados en el delito ante el Juzgado de guardia en el Procedimiento para el enjuiciamiento rápido de determinados delitos:",
+   "opciones": {
+    "A": "Se realizarán, en caso de urgencia, por cualquier medio de comunicación, sin perjuicio de dejar constancia de su contenido en la pertinente acta, pero nunca verbalmente.",
+    "B": "Se realizarán, en todo caso, por cualquier medio de comunicación, sin dejar constancia de su contenido en la pertinente acta.",
+    "C": "Si la urgencia lo requiriere, se podrán hacer por cualquier medio de comunicación, incluso verbalmente, sin perjuicio de dejar constancia de su contenido en la pertinente acta.",
+    "D": "Se realizarán por cualquier medio de comunicación, incluso verbalmente, sin dejar constancia de su contenido en la pertinente acta y sin que la urgencia lo requiriere."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 128,
+   "pregunta": "Contra el auto del Juzgado de guardia, tras recibir el atestado policial y pruebas que lo acompañan incoando, si procede, diligencias urgentes cabrá:",
+   "opciones": {
+    "A": "Recurso de súplica.",
+    "B": "No cabrá recurso alguno.",
+    "C": "Recurso de apelación.",
+    "D": "Recurso de reposición."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 129,
+   "pregunta": "Incoadas diligencias urgentes en el seno del Procedimiento para el enjuiciamiento rápido de determinados delitos, el Juzgado de guardia podrá acordar que si procede, se lleven a cabo las diligencias establecidas en el art. 797 de la Ley de Enjuiciamiento Criminal, que resulten pertinentes, en el plazo de:",
+   "opciones": {
+    "A": "Durante el servicio de guardia.",
+    "B": "Quince días.",
+    "C": "Diez días.",
+    "D": "Una semana."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 130,
+   "pregunta": "Ante la falta de comparecencia de cualquier testigo a la citación policial ante el Juzgado de guardia en el Procedimiento para el enjuiciamiento rápido de determinados delitos:",
+   "opciones": {
+    "A": "Incurrirá en multa de 6 euros por día que na comparezca.",
+    "B": "Incurrirá en multa de 100 a 5.000 euros.",
+    "C": "Incurrirá en multa de 10 euros por día que no comparezca.",
+    "D": "Incurrirá en multa de 200 a 5.000 euros."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 131,
+   "pregunta": "Cuando el Juzgado de guardia hubiere acordado continuar el Procedimiento para el enjuiciamiento rápido de determinados delitos, en el mismo acto oirá al Ministerio Fiscal y a las partes personadas:",
+   "opciones": {
+    "A": "Para que se pronuncien sobre si procede la apertura del juicio oral o el sobreseimiento y para que, en ningún caso, soliciten o se ratifiquen en lo solicitado respecto de la adopción de medidas cautelares.",
+    "B": "Para que interesen la práctica de prueba anticipada al comienzo de las sesiones del juicio oral.",
+    "C": "Para que se pronuncien sobre si procede la apertura del juicio oral o el sobreseimiento y para que, en su caso, soliciten o se ratifiguen en lo solicitado respecto de la adopción de medidas cautelares.",
+    "D": "Para que interesen la práctica del no reconocimiento en rueda del investigado, aún resultando pertinente y habiendo comparecido el testigo."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 132,
+   "pregunta": "En el Procedimiento para el enjuiciamiento rápido de determinados delitos, cuando se acuerde la apertura del juicio oral solicitada por el Ministerio Fiscal o la acusación particular, el Juez de guardia dictará:",
+   "opciones": {
+    "A": "En forma oral auto motivado que deberá documentarse y no será susceptible de recurso alguno.",
+    "B": "En forma oral auto motivado, que deberá documentarse y será susceptible de recurso de reforma.",
+    "C": "En forma escrita, auto motivado, que deberá documentarse y no será susceptible de recurso alguno.",
+    "D": "En forma escrita, auto motivado, que deberá documentarse y será susceptible de recurso de reforma."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 133,
+   "pregunta": "Abierto el juicio oral por el Juez de guardia en el Procedimiento para el enjuiciamiento rápido de determinados delitos, si no se hubiere constituido acusación particular, el Ministerio Fiscal formulará acusación:",
+   "opciones": {
+    "A": "Únicamente por escrito.",
+    "B": "Por escrito formulará esta oralmente.",
+    "C": "No deberá formular acusación, aunque no se hubiere constituido acusación particular.",
+    "D": "Únicamente de manera oral."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 134,
+   "pregunta": "El Letrado de la Administración de Justicia del Juzgado de guardia en el seno del Procedimiento para el enjuiciamiento rápido de determinados delitos, hará el señalamiento para la celebración del juicio oral, según, el artículo 800.3 de la Ley de Enjuiciamiento Criminal:",
+   "opciones": {
+    "A": "Dentro de los diez días siguientes.",
+    "B": "Dentro de los cinco días siguientes.",
+    "C": "Únicamente en la fecha más próxima posible.",
+    "D": "En la fecha más próxima posible y, en cualquier caso dentro de los quince días siguientes."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 135,
+   "pregunta": "En el Procedimiento para el enjuiciamiento rápido de determinados delitos, la decisión sobre la admisión de pruebas a practicar en el acto del juicio se adopta por:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia.",
+    "B": "El Juzgado de guardia.",
+    "C": "Tanto por el Juzgado de guardia como por el órgano enjuiciador, según corresponda.",
+    "D": "El órgano enjuiciador."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 136,
+   "pregunta": "El juicio oral en el Procedimiento para el enjuiciamiento rápido de determinados delitos, se desarrollará en los términos previstos en la Ley de Enjuiciamiento Criminal según lo dispuesto:",
+   "opciones": {
+    "A": "En el Libro Y de los Procedimientos Especiales.",
+    "B": "En el procedimiento abreviado.",
+    "C": "En el Libro 111 del Procedimiento Ordinario.",
+    "D": "En el proceso por aceptación de decreto."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 137,
+   "pregunta": "El acusado podrá prestar su conformidad ante el juzgado de guardia y éste dictar sentencia de conformidad en el Procedimiento para el enjuiciamiento rápido de determinados delitos, sin perjuicio de lo dispuesto en el art. 787 de la Ley de Enjuiciamiento Criminal, cuando concurra, entre otros, los siguientes requisitos:",
+   "opciones": {
+    "A": "Que, tratándose de pena privativa de libertad, la pena solicitada o la suma de las penas solicitadas no supere, reducida en un tercio, los dos años de prisión.",
+    "B": "Que, tratándose de pena privativa de libertad, la pena solicitada o la suma de las penas solicitadas no supere, reducida en un tercio los cinco años de prisión.",
+    "C": "Que, tratándose de pena privativa de libertad, la pena solicitada o la suma de las penas solicitadas no supere, reducida en un tercio los tres años de prisión.",
+    "D": "Que, tratándose de pena privativa de libertad, la pena solicitada o la suma de las penas solicitadas no supere, reducida en un tercio los cuatro años de prisión."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 138,
+   "pregunta": "En el Procedimiento para el enjuiciamiento rápido de determinados delitos, el control de la conformidad prestada por el acusado en los términos previstos en el art. 787 de la Ley de Enjuiciamiento Criminal se realizará por:",
+   "opciones": {
+    "A": "El Ministerio Fiscal.",
+    "B": "El Juez de Vigilancia Penitenciaria.",
+    "C": "El Juez de guardia.",
+    "D": "La policía judicial."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 139,
+   "pregunta": "Si el fiscal y las partes personadas, una vez dictada oralmente sentencia de conformidad en el Procedimiento para el enjuiciamiento rápido de determinados delitos, expresaren su decisión de no recurrir, el Juez declarará oralmente la firmeza de la sentencia:",
+   "opciones": {
+    "A": "En los dos días siguientes a su documentación.",
+    "B": "En el mismo acto.",
+    "C": "En los diez días siguientes al dictado oral de la sentencia de conformidad.",
+    "D": "En los cinco días siguientes al dictado oral de la sentencia de conformidad."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 140,
+   "pregunta": "Todas las diligencias sobre fianzas y embargos:",
+   "opciones": {
+    "A": "Se instruirán en el proceso principal.",
+    "B": "Se instruirán en pieza separada.",
+    "C": "Se instruirán en la misma que lo relativo a la situación personal del procesado.",
+    "D": "La Ley de Enjuiciamiento Criminal no regula dónde se deberán instruir las diligencias sobre fianzas y : embargos."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 141,
+   "pregunta": "Para la garantía del embargo de la parte proporcional que legalmente corresponda del sueldo que percibe el ejecutado como empleado del Servicio Madrileño de Medio Ambiente:",
+   "opciones": {
+    "A": "Podrá depositarse en el establecimiento público o privado que resulte más adecuado.",
+    "B": "Se podrá acordar la administración judicial cuando se comprobare que la entidad pagadora no cumple : la orden de retención.",
+    "C": "Se ordenará al Servicio Madrileño de Medio Ambiente que la retenga a disposición del Tribunal y la i transfiera a la cuenta de Depósitos y Consignaciones.",
+    "D": "Se ordenará al ejecutado que la retenga a disposición del Tribunal y la transfiera a la cuenta de Depósitos y Consignaciones. :"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 142,
+   "pregunta": "En el curso de la diligencia de embargo, el funcionario del Cuerpo de Auxilio Judicial actúa:",
+   "opciones": {
+    "A": "Como agente de la Autoridad Policial.",
+    "B": "Como agente de la autoridad.",
+    "C": "Como auxiliar del Letrado de la Administración de Justicia que dirige la diligencia.",
+    "D": "Como auxiliar del Gestor procesal que dirige la diligencia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 143,
+   "pregunta": "Documentar los embargos corresponde:",
+   "opciones": {
+    "A": "Al Cuerpo de Gestión Procesal y Administrativa, salvo que el Letrado de la Administración de Justicia considere necesaria su intervención, ostentando en dichos actos la consideración de agente de la autoridad.",
+    "B": "Salo al funcionario del cuerpo de Auxilio Judicial que ejecuta la diligencia.",
+    "C": "Tanto al Letrado de la Administración de Justicia como al Tramitador Procesal, éste con la consideración de agente de la autoridad.",
+    "D": "Al Cuerpo de Técnicos Especialistas destinados en el correspondiente Juzgado."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 144,
+   "pregunta": "El orden en el que se deberán embargar bienes en el proceso penal:",
+   "opciones": {
+    "A": "Es el que fija especificamente la Ley de Enjuiciamiento Criminal.",
+    "B": "Es el que fija el funcionario del cuerpo de Auxilio Judicial al practicar la diligencia.",
+    "C": "Es el que se encuentra regulado en el artículo 592 de la Ley de Enjuiciamiento Civil.",
+    "D": "Es el que establece libremente el funcionario que documente el embargo."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 145,
+   "pregunta": "Las actuaciones de auxilio judicial practicadas, si no se pudieran enviar telemáticamente, se remitirán por correo certificado o se entregarán al litigante o al procurador al que se hubiere encomendado la gestión del exhorto, que las presentará en el órgano exhortante dentro de:",
+   "opciones": {
+    "A": "Los diez días siguientes.",
+    "B": "Los veinte días siguientes.",
+    "C": "Los treinta días siguientes.",
+    "D": "Al día siguiente de su cumplimentación."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 146,
+   "pregunta": "Según el artículo 800,2 de la Ley de Enjuiciamiento Criminal, una vez que el acusado solicitara la concesión de un plazo para la presentación de escrito de defensa, y fijado por el Juez dentro de los cinco días siguientes, se procederá en el acto a la citación de las partes para celebración del juicio oral y al emplazamiento del acusado por;",
+   "opciones": {
+    "A": "El funcionario del cuerpo de auxilio judicial por delegación del Letrado de la Administración de Justicia.",
+    "B": "El gestor procesal.",
+    "C": "El Letrado de la Administración de Justicia.",
+    "D": "El tramitador procesal. E IR AN A A A O E A A O RA a TEMO DE SUESUCIA MIR TERIO DE AUSTICIA MMS TERIO DE SOS TICIA 141533 TEFHO DE JUSTICIA MIS PERÍODO MUS DEDO ARESEPUO REM CiA MORAS TEIGO: DES TICIA AIRIS TETAD OE AUSTICIA MIBIETERIO DE JUETICAA MIMIETERGO DE AGS TICÍA GTICIA MAIS TE RIO DE JUS TOTS RMBIE EREO DE SUS OLITE TES DE JUSTICIA REAIETERIO DE JURTICIA NYUIS DEDIODE SUS CRA LA MISTERIO DIAS UTA NUS TORPE JUSTICIA AROS TERIO DE US TICA MISTERIO DE JUSTICIA MMS FERIO TEIDE JUICE ECRIO PL GUA META MIRES TROL SEUS TERMO PP AUS BOE LARNS RARO ALS TIO MUI OE DAL AUR PECIA UR TSO SS TICIA AA TERA DE JULIACA MIBIE FORO DE ALUSTEIA"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  }
+ ],
+ "avisos": [
+  "transcrito de un PDF escaneado (una sola lectura OCR, revisada a mano en los puntos dudosos y contrastada con la plantilla definitiva)"
+ ],
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO NÚMERO 1 Antonio P., domiciliado en Sevilla, tiene una casa arrendada a Luis R., sita en la calle de la Poza 5, de Toledo, el contrato se celebró el 10 de febrero de 2014, la renta acordada fue de 500 euros al mes (6.000 anualmente). Actualmente la renta asciende a 540 euros al mes. Luis R. no paga desde 2019 y adeuda la renta de 12 meses y el consumo del agua, ascendiendo la deuda a la cantidad de 6.785 euros. Antonio ha decidido no renovarle el contrato y le ha remitido un burofax comunicando su decisión. Luis no ha contestado a ese burofax."
+  },
+  {
+   "num": 2,
+   "enunciado": "CASO PRÁCTICO NÚMERO 2 En el Juzgado de Guardia nº 15 de Madrid se dictó Auto de incoación de Procedimiento para el Enjuiciamiento Rápido de determinados delitos, después de que el acusado J.G.V. acudiera al establecimiento AAA, sito en la calle Alcalá, 55 de Madrid, y con afán de enriquecerse ilícitamente, se apoderó de una multitud de prendas del referido establecimiento, cuyo valor de venta al público asciende a 2.585,05 euros, que iba trasladando a un vehículo que se encontraba en las inmediaciones, siendo en ese mismo momento sorprendido y detenido por la policía. Fue condenado por el Juzgado de lo Penal, en virtud de Juicio Rápido incoado por el Juzgado de Instrucción nº 15 de Madrid, como autor de un delito continuado de hurto, a la pena de trece meses de prisión. El representante legal del establecimiento comercial confirmó que alguno de los productos se recuperaron en mal estado, y que, por tanto, reclama una indemnización. Ya en ejecución de sentencia, y para cubrir las responsabilidades civiles establecidas en la misma se ha trabado embargo sobre los bienes o derechos siguientes: Parte proporcional que legalmente corresponde del sueldo que percibe el ejecutado como empleado del Servicio Madrileño de Medio Ambiente. Practicada la diligencia, se han adoptado las medidas necesarias para garantizar la traba y el depósito de los bienes."
+  }
+ ]
+}

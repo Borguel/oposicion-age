@@ -1,0 +1,804 @@
+{
+ "cuerpo": "Auxilio Judicial (C2)",
+ "convocatoria": "JUS/1164/2017",
+ "examen": "ordinario",
+ "modelo": "A",
+ "notas": "casos prácticos",
+ "ejercicio": "2",
+ "enunciado_caso": "CASO PRÁCTICO NÚMERO 1 Don Francisco Javier Echevarría López, propietario de la vivienda sita en el piso 72, letra B) del inmueble de la calle Arcos de Jalón número 58 de Madrid, ha dejado de atender los importes correspondientes a las cuotas de los meses de junio de 2016 a mayo de 2017, establecidas y aprobadas como cuotas de participación en los gastos comunes de la Comunidad, ascendiendo la suma adeudada en su conjunto a la cantidad de 6.200 euros. La Junta de Propietarios de la Comunidad aprobó, en junta celebrada el día 30 de junio del 2017, la liquidación de la deuda pendiente de pago por parte de Don Francisco Javier, expedida por el Secretario de la Comunidad, autorizando la formulación de la reclamación. El 10 de julio del mismo año se notificó a Don Francisco Javier el importe de la deuda pendiente en su propio domicilio mediante burofax con certificación de texto y acuse de recibo. Los gastos generados por el requerimiento de pago ascendieron a 50 euros. El 12 de septiembre el Presidente de la Comunidad de Propietarios interpone escrito inicial de demanda de proceso monitorio contra Don Francisco Javier Echevarría López. Archivado el proceso monitorio e incoado el procedimiento correspondiente tras la presentación de la correspondiente demanda, tras los oportunos trámites fue dictada sentencia condenando a Don . Francisco Javier Echevarría López a satisfacer a la Comunidad de Propietarios del inmueble de la calle Arcos de Jalón n? 58, la cantidad de principal reclamada más intereses y costas. Don Francisco Javier Echevarría López interpuso recurso contra la mencionada sentencia dictándose la resolución correspondiente por la Audiencia Provincial, en fecha 20 de diciembre de 2017.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO NÚMERO 1 Don Francisco Javier Echevarría López, propietario de la vivienda sita en el piso 72, letra B) del inmueble de la calle Arcos de Jalón número 58 de Madrid, ha dejado de atender los importes correspondientes a las cuotas de los meses de junio de 2016 a mayo de 2017, establecidas y aprobadas como cuotas de participación en los gastos comunes de la Comunidad, ascendiendo la suma adeudada en su conjunto a la cantidad de 6.200 euros. La Junta de Propietarios de la Comunidad aprobó, en junta celebrada el día 30 de junio del 2017, la liquidación de la deuda pendiente de pago por parte de Don Francisco Javier, expedida por el Secretario de la Comunidad, autorizando la formulación de la reclamación. El 10 de julio del mismo año se notificó a Don Francisco Javier el importe de la deuda pendiente en su propio domicilio mediante burofax con certificación de texto y acuse de recibo. Los gastos generados por el requerimiento de pago ascendieron a 50 euros. El 12 de septiembre el Presidente de la Comunidad de Propietarios interpone escrito inicial de demanda de proceso monitorio contra Don Francisco Javier Echevarría López. Archivado el proceso monitorio e incoado el procedimiento correspondiente tras la presentación de la correspondiente demanda, tras los oportunos trámites fue dictada sentencia condenando a Don . Francisco Javier Echevarría López a satisfacer a la Comunidad de Propietarios del inmueble de la calle Arcos de Jalón n? 58, la cantidad de principal reclamada más intereses y costas. Don Francisco Javier Echevarría López interpuso recurso contra la mencionada sentencia dictándose la resolución correspondiente por la Audiencia Provincial, en fecha 20 de diciembre de 2017."
+  },
+  {
+   "num": 2,
+   "enunciado": "CASO PRÁCTICO NÚMERO 2 Laura Expósito Expósito es funcionaria del Cuerpo de Gestión Procesal y Administrativa del Servicio Común de Notificaciones y Embargos de Madrid. En dicho Servicio Común tienen entrada todos los actos de comunicación de los distintos Juzgados de Instrucción y Primera Instancia de Madrid así como del Registro Civil. Los funcionarios del citado Servicio Común tienen entre sus funciones, que dejar constancia en dicha oficina de la entrada y salida de los actos de comunicación, ejecución y de su tramitación. Todos los funcionarios y, también la acusada Laura Expósito Expósito, son responsables de proteger, vigilar y conservar todos los expedientes que hayan sido depositados en el Servicio Común, existiendo criterios de distribución interna entre los mismos. Así, la acusada tenía encomendada, además, en el ejercicio de sus funciones, la tramitación de los actos de comunicación y ejecución de los Juzgado de Instrucción n? 2 a 12 de Madrid, llevando los expedientes acabados en número impar. En la mañana del día 5 de mayo de 2014 la acusada se encontraba prestando sus servicios en la sede de Madrid, sita en la calle Capitán Haya, 66 de Madrid. La acusada procedió a coger un expediente de embargo procedente del Juzgado de Instrucción número 2 de Madrid que se encontraba depositado en el despacho de la Letrada de la Administración de Justicia y lo traslado a su puesto de trabajo. La acusada, tras quitar las grapas del citado expediente de embargo, comenzó de manera deliberada a romper las hojas del mismo en varios trozos, escondiéndolos a continuación en un cajón situado junto a su puesto de trabajo. El Ministerio Fiscal, al amparo de lo dispuesto en el artículo 105 de la Ley de Enjuiciamiento Criminal y de lo prevenido en el artículo 5 de su Estatuto Orgánico formula denuncia contra doña Laura Expósito Expósito, por un presunto delito de infidelidad en la custodia de documentos a tramitar conforme a la E Ley del Jurado."
+  }
+ ],
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "¿Quién puede presentar demanda de proceso monitorio?",
+   "opciones": {
+    "A": "Únicamente el Presidente de la comunidad mediante Procurador y firma de Abogado.",
+    "B": "Únicamente el Presidente de la comunidad, cuando así lo acordase la junta de propietarios.",
+    "C": "Cualquiera de los propietarios de algún inmueble del edificio de la calle Arcos de Jalón, número 58.",
+    "D": "El Presidente o el Administrador, sí así, lo acordase la Junta de Propietarios."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 106,
+   "pregunta": "El Presidente de la comunidad de propietarios puede solicitar en la petición inicial del proceso monitorio, el embargo preventivo de bienes del demandado:",
+   "opciones": {
+    "A": "Sí, para el caso de que el deudor se oponga a la petición inicial del proceso monitorio para hacer frente a la cantidad reclamada, los intereses y costas.",
+    "B": "No, en el proceso monitorio no se puede solicitar embargo preventivo, ya que la sentencia, o en su caso el decreto no tiene efectos de cosa juzgada, y por lo tanto, se puede interponer nueva demanda.",
+    "C": "Sí para el caso de que el deudor se oponga a la petición inicial del proceso monitorio para hacer frente únicamente a la cantidad reclamada.",
+    "D": "Sí, para el caso de que el deudor se oponga a la petición inicial del proceso monitorio para hacer frente únicamente a la cantidad reclamanda e intereses moratorios."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 107,
+   "pregunta": "Si el deudor no atiende al requerimiento de pago ni comparece en el juzgado, la deuda reclamada por el acreedor en el procedimiento monitorio devengará un interés anual igual al interés legal del dinero incrementado en dos puntos desde:",
+   "opciones": {
+    "A": "La fecha de admisión de dicha petición del proceso monitorio.",
+    "B": "La fecha en que se dicte auto despachando ejecución.",
+    "C": "La fecha en que fue requerido de pago el deudor.",
+    "D": "La fecha de presentación de la petición del proceso monitorio ante el Decanato."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 108,
+   "pregunta": "En el caso de que Francisco Javier se allane parcialmente a las pretensiones de la parte actora:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia, a instancia del demandante podrá dictar decreto acogiendo las pretensiones que hayan sido objeto de dicho emplazamiento. Este decreto será ejecutivo, continuando el proceso por el resto de pretensiones.",
+    "B": "El Juez a instancia del demandante podrá dictar auto acogiendo las pretensiones que hayan sido objeto de dicho emplazamiento. Este auto no será ejecutivo, continuando el proceso por el resto de pretensiones.",
+    "C": "El Juez a instancia del demandante podrá dictar auto acogiendo las pretensiones que hayan sido objeto de dicho emplazamiento. Este auto será ejecutivo, continuando el proceso por el resto de pretensiones.",
+    "D": "El Letrado de la Administración de Justicia, a instancia del demandante podrá dictar decreto acogiendo las pretensiones que hayan sido objeto de dicho emplazamiento. Este decreto no será ejecutivo, continuando el proceso por el resto de pretensiones."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 109,
+   "pregunta": "Una vez remitida la información necesaria, la subasta electrónica de bienes muebles tendrá lugar:",
+   "opciones": {
+    "A": "En el portal dependiente de la Agencia Estatal del Boletín Oficial del Estado.",
+    "B": "En el portal dependiente de la Comunidad Autónoma.",
+    "C": "En el portal dependiente del Consejo General del Poder Judicial.",
+    "D": "En el portal dependiente del Ministerio de Justicia, o en su caso, de la Comunidad Autónoma."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 110,
+   "pregunta": "Caso de que al acudir al domicilio de Francisco Javier para notificar la demanda del proceso monitorio, el funcionario del Cuerpo de Auxilio Judicial, no encontrara a nadie. ¿Qué hará en primer lugar según el artículo 161 de la LEC?",
+   "opciones": {
+    "A": "Procurará averiguar si vive allí su destinatario.",
+    "B": "Procederá a realizar la comunicación con el portero de la finca si la misma dispusiera dicho servicio.",
+    "C": "Lo consignará directamente en la diligencia negativa del acto de comunicación.",
+    "D": "Procederá a dejar aviso del intento del acto de comunicación en el buzón de los demandados, para que tengan conocimiento del mismo."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 111,
+   "pregunta": "El depositario judicial estará obligado a conservar los bienes:",
+   "opciones": {
+    "A": "Con la debida diligencia a disposición del Tribunal, y a exhibirlos en las condiciones que el Tribunal le indique.",
+    "B": "Con la debida diligencia a disposición del letrado de la Administración de Justicia, y a exhibirlos en las condiciones que este le indique.",
+    "C": "Con la debida diligencia a disposición del Tribunal, y a exhibirlos en las condiciones que el letrado de la Administración de Justicia le indique.",
+    "D": "Con la debida diligencia a disposición del letrado de la Administración de Justicia, y a exhibirlos en las condiciones que el Tribunal le indique."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 112,
+   "pregunta": "En la subasta de bienes muebles, si no existiere ningún postor:",
+   "opciones": {
+    "A": "Podrá pedir el ejecutante su adjudicación por el valor del 50% de la tasación",
+    "B": "Podrá pedir el ejecutante la adjudicaicón por la cantidad que se le deba por todos los conceptos.",
+    "C": "Se alzará el embargo.",
+    "D": "Podrá el acreedor pedir la adjudicación de los bienes por el 30% del valor de tasación, o por la cantidad que se le deba por todos los conceptos."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 113,
+   "pregunta": "Si desarrollándose la subasta electrónica se tiene conocimiento de la declaración de concurso del deudor:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia suspenderá la ejecución mediante decreto dejando la subasta sin efecto.",
+    "B": "El Juez suspenderá la ejecución mediante auto dejando la subasta sin efecto.",
+    "C": "La subasta seguirá su curso ya que la declaración de concurso no afecta a la ejecución ya entablada.",
+    "D": "El Letrado de la Administración de Justicia dará cuenta al Juez mediante diligencia de ordenación resolviendo el Juez por auto lo que proceda."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 114,
+   "pregunta": "Si la sentencia de apelación revoca parcialmente, el Tribunal resolverá sobre los intereses de demora procesal de la siguiente manera:",
+   "opciones": {
+    "A": "No se pronunciará sobre los intereses ya que la estimación de la demanda ha sido parcial.",
+    "B": "Los prorrateará teniendo en cuenta el importe de la cantidad a la que efectivamente haya sido condenado el demandado en la sentencia.",
+    "C": "Resolverá sobre los mismos conforme a su prudente arbitrio, razonándolo al efecto.",
+    "D": "El Tribunal de apelación está vinculado por la sentencia dictada en primera instancia en materia de intereses por lo que está obligado a mantener el pronunciamiento sobre intereses que haya realizado el Juez de Primera Instancia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 115,
+   "pregunta": "El Procurador presenta la demanda por vía LexNet no presentando copia de ningún documento:",
+   "opciones": {
+    "A": "El Procurador actuó correctamente ya que el emplazamiento, citación o requerimiento, se realiza directamente por sede electrónica.",
+    "B": "El Procurador debería presentar todos los escritos por vía telemática y además en soporte papel.",
+    "C": "El Procurador únicamente deberá de presentar en soporte papel los escritos y documentos que den lugar al primer emplazamiento, citación o requerimiento del demandado o ejecutado, dentro de los tres días siguientes a la presentación.",
+    "D": "El Procurador presentará en soporte papel tanto la demanda como los documentos que dan lugar al primer emplazamiento, citación o requerimiento del demandado o ejecutado, dentro de los cinco días siguientes a la presentación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 116,
+   "pregunta": "Si el deudor no se encontrara en el domicilio consignado en la petición inicial del proceso monitorio, en el momento de la notificación del requerimiento, la entrega de la comunicación se realizará:",
+   "opciones": {
+    "A": "Con caráter preferente, a familiar o persona con la que conviva, mayor de catorce años, que se encuentre en ese lugar.",
+    "B": "A familiar o persona con la que conviva, mayor de catorce años, que se encuentre en ese lugar, o al conserje de la finca.",
+    "C": "Se deja aviso debajo de la puerta.",
+    "D": "Se hace constar la ausencia del deudor, y excepcionalmente se vuelve al domicilio transcurridas veinticuatro horas."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 117,
+   "pregunta": "Con la petición del proceso monitorio, ¿qué documentación es necesario acompañar?",
+   "opciones": {
+    "A": "Certificación del acuerdo de la Junta aprobando la liquidación de la deuda con la comunidad de propietarios por quien actúe como Secretario de la misma, siempre que tal acuerdo haya sido notificado al propietario afectado.",
+    "B": "Certificación del acuerdo de la Junta aprobando la liquidación de la deuda con la comunidad de propietarios por quien actúe como Secretario de la misma, con el visto bueno del Presidente.",
+    "C": "No hace falta aportar ningún documento, si el demandado se opone a la demanda se acuerda el archivo del proceso.",
+    "D": "Certificado expedido por el Administrador de la finca en el que conste la liquidación de la deuda de la comunidad de propietarios, siempre que haya sido notificado al propietario afectado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 118,
+   "pregunta": "Admitida la solicitud inicial del proceso monitorio:",
+   "opciones": {
+    "A": "El Juez requerirá al deudor para que pague, en el plazo de 20 días al peticionario, o presente escrito de oposición alegando las razones por las que a su entender no debe en todo o en parte la cantidad que se le reclama. .",
+    "B": "El Letrado de la Administración de Justicia requerirá al deudor, para que en el plazo de 20 días, pague al peticionario o presente escrito de oposición alegando las razones por las que a su entender no debe en todo o en parte la cantidad que se le reclama.",
+    "C": "El funcionario de Auxilio Judicial requerirá al deudor, para que en el plazo de 20 días, pague al peticionario o presente escrito de oposición alegando las razones por las que a su entender no debe en todo o en parte la cantidad que se le reclama.",
+    "D": "El funcionario del Cuerpo de Gestión requerirá al deudor, para que en el plazo de 20 días, pague al peticionario o presente escrito de oposición alegando las razones por las que a su entender no debe en todo o en parte la cantidad que se le reclama."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 119,
+   "pregunta": "Si el deudor se opone a la petición inicial de proceso monitorio, ¿cómo debe efectuarse dicha oposición?",
+   "opciones": {
+    "A": "Mediante comparecencia ante el Juez alegando los motivos de su oposición.",
+    "B": "Presentará escrito en el Juzgado alegando los motivos de su oposición, sin necesidad de que el mismo vaya firmado por procurador y abogado.",
+    "C": "Presentará escrito debidamente firmado por procurador y abogado alegando los motivos de oposición.",
+    "D": "Mediante escrito firmado por abogado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 120,
+   "pregunta": "El Procurador envía la demanda junto con los documentos por el sistema LexNet pero el sistema no permite su inclusión, impidiendo el envío en forma conjunta.¿Cómo debe proceder el Procurador?",
+   "opciones": {
+    "A": "Remitirá la demanda por el sistema LexNet y los documentos adjuntos en soporte papel en el Juzgado.",
+    "B": "Remitirá la demanda y los documentos adjuntos que permita el sistema. El resto de documentación la presentará en soporte papel ante el Juzgado.",
+    "C": "Remitirá únicamente el escrito principal a través del sistema electrónico y el resto de la documentación se presentará en soporte digital o en cualquier otro tipo de medio electrónico en el Juzgado.",
+    "D": "El sistema LexNet no regula expresamente el supuesto de exceso de cabida para la transmisión de todos los documentos adjuntos a la demanda."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 121,
+   "pregunta": "El decreto de admisión de la demanda se notifica en el plazo máximo de:",
+   "opciones": {
+    "A": "Cinco días desde su fecha o publicación.",
+    "B": "Tres días desde su fecha o publicación.",
+    "C": "Seis días desde su fecha o publicación.",
+    "D": "Dos días desde su fecha o publicación."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 122,
+   "pregunta": "El Procurador de la parte demandada recibe la notificación de la sentencia por el sistema LexNet, a través de los servicios de notificaciones organizados por el Colegio de Procuradores, en su buzón electrónico, el Lunes 2 de Octubre de 2017, a las 17 horas;¿Cuándo comenzará el primer día del plazo para presentar, en su caso, el recurso?",
+   "opciones": {
+    "A": "El Martes 3.",
+    "B": "El Miércoles 4.",
+    "C": "El Jueves 5.",
+    "D": "El Lunes 2."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 123,
+   "pregunta": "Al proceder a realizar, el funcionario del Cuerpo de Auxilio Judicial, el requerimiento de pago en el proceso monitorio a Francisco Javier, estos podrán:",
+   "opciones": {
+    "A": "Realizar respuesta, consignándose esta sucintamente en la cédula.",
+    "B": "Sólo se admitirá respuesta en los actos de notificación.",
+    "C": "Realizar respuesta, consignándose esa sucintamente en la diligencia.",
+    "D": "Se admitirá respuesta en los requerimientos si así lo hubiera acordado el Juzgado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 124,
+   "pregunta": "¿Qué se toma en cuenta para tener derecho a la Justicia Gratuita?",
+   "opciones": {
+    "A": "La renta de la ecomomía.",
+    "B": "El indicador público de renta de efectos múltiples.",
+    "C": "El salario mínimo interprofesional.",
+    "D": "El índice de precios al consumo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 125,
+   "pregunta": "Presentado el escrito de oposición por Francisco Javier:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia dictará decreto dando por terminado el proceso monitorio sin más trámites.",
+    "B": "El Letrado de la Administración de Justicia transformará el proceso monitorio en juicio verbal.",
+    "C": "El Letrado de la Administración de Justicia dictará decreto danto por terminado el proceso monitorio y acordando seguir la tramitación por los trámites de juicio verbal.",
+    "D": "El Letrado de la Administración de Justicia dará traslado del escrito de oposición al peticionario, quién tendrá un mes para presentar la demanda de procedimiento ordinario."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 126,
+   "pregunta": "En la audiencia previa del juicio ordinario:",
+   "opciones": {
+    "A": "Si las partes no pusieran fin al litigio mediante acuerdo, pero estuvieren conformes en todos los hechos y la discrepancia se reduce a cuestiones jurídicas, el Tribunal dictará sentencia dentro de 10 días a partir del siguiente al de la terminación de la audiencia.",
+    "B": "Si las partes no pusieran fin al litigio mediante acuerdo, pero estuvieren conformes en todos los hechos y la discrepancia se reduce a cuestiones jurídicas, el Tribunal dictará sentencia dentro de 20 días a partir del siguiente al de la terminación de la audiencia.",
+    "C": "Si las partes no pusieran fin al litigio mediante acuerdo, pero estuvieren conformes en todos los hechos y la discrepancia se reduce a cuestiones jurídicas, el Tribunal acordará la continuación del juicio ordinario para la proposición y práctica de la prueba.",
+    "D": "Las partes no pueden poner fin al litigio mediante acuerdo, pero si estuvieren conformes en lo hechos principales y la discrepancia se reduce a cuestiones jurídicas, el Tribunal dictará sentencia dentro de 20 días a partir del siguiente al de la terminación de la audiencia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 127,
+   "pregunta": "Formulada demanda de ejecución frente a la sentencia firme que contenga pronunciamiento de condena, se requerirá al ejecutado, para que manifieste relación de bienes y derechos mediante:",
+   "opciones": {
+    "A": "Diligencia de ordenación.",
+    "B": "Decreto.",
+    "C": "Auto.",
+    "D": "Diligencia de constancia."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 128,
+   "pregunta": "Conforme a lo dispuesto en el apartado 2 del artículo 592 de la LEC, se embargará en primer lugar:",
+   "opciones": {
+    "A": "Sueldos, salarios, pensiones e ingresos procedentes de actividades profesionales y mercantiles autónomas.",
+    "B": "Joyas y objetos de arte.",
+    "C": "Dinero o cuentas corrientes de cualquier clase.",
+    "D": "Resto de dinero, cualquiera que sea su origen y la razón de su devengo."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 129,
+   "pregunta": "¿Qué Juzgado es el competente para la instrucción de los hechos denunciados por el Ministerio Fiscal?",
+   "opciones": {
+    "A": "La Fiscalía de Madrid.",
+    "B": "El Juzgado de Instrucción de Madrid.",
+    "C": "La Audiencia Provincial de Madrid.",
+    "D": "El Tribunal Superior de Justicia de Madrid."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 130,
+   "pregunta": "El Ministerio Fiscal interesa la incoación del procedimiento previsto en la ley cuyo enjuiciamiento viene atribuido al Tribunal del Jurado:",
+   "opciones": {
+    "A": "El Juez de Instrucción procederá a dictar resolución de incoación del procedimiento.",
+    "B": "El Ministerio Fiscal no puede interesar la incoación del procedimiento.",
+    "C": "Todas las partes deberán solicitar la incoación del procedimiento.",
+    "D": "Ninguna es correcta."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 131,
+   "pregunta": "En la instrucción del procedimiento del Jurado la defensa de Laura presenta escrito de calificación y práctica de diligencias de investigación:",
+   "opciones": {
+    "A": "El Juez dictará auto de apertura de juicio oral.",
+    "B": "El Juez convocará a las partes a una comparecencia.",
+    "C": "El Juez dará traslado del escrito de calificación de la defensa.",
+    "D": "El Juez convocará a las partes a una audiencia preliminar."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 132,
+   "pregunta": "La defensa de Laura interesa que se dicte sentencia de conformidad con el escrito de calificación del Ministerio Fiscal que solicita la pena de mayor gravedad:",
+   "opciones": {
+    "A": "No cabe sentencia de conformidad en el delito de infidelidad en la custodia de documentos.",
+    "B": "La pena conformada no podrá exceder de siete años de privación de libertad.",
+    "C": "La pena conformada no podrá exceder de seis años de privación de libertad.",
+    "D": "No cabe sentencia de conformidad en las penas privativas de libertad."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 133,
+   "pregunta": "El Juez desestima la petición del Ministerio Fiscal de incoar el procedimiento previsto en la Ley del Jurado.",
+   "opciones": {
+    "A": "El Ministerio Fiscal exclusivamente podrá recurrir directamente en queja ante la Audiencia Provincial que resolverá antes de ocho días.",
+    "B": "La defensa de Laura exclusivamente podrá recurrir ante el Juez instructor que resolverá en el plazo de una audiencia.",
+    "C": "Las partes podrán recurrir directamente en queja ante la Audiencia Provincial que resolverá antes de ocho días.",
+    "D": "Las partes podrán recurrir directamente en queja ante la Audiencia Provincial que resolverá antes de cinco días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 134,
+   "pregunta": "El Jurado emite veredicto de culpabilidad; el Magistrado-Presidente concederá la palabra al Fiscal y demás partes para que, por su orden:",
+   "opciones": {
+    "A": "Informen sobre el indulto a Laura.",
+    "B": "Informen exclusivamente sobre la responsabilidad civil.",
+    "C": "Informen sobre la pena o medidas que debe imponerse a Laura y sobre la responsabilidad civil.",
+    "D": "Informen exclusivamente sobre la concurrencia de los presupuestos legales de la aplicación de los beneficios de remisión condicional."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 135,
+   "pregunta": "Los Jurados proceden a la votación sobre el objeto del veredicto:",
+   "opciones": {
+    "A": "La votación será nominal, por escrito y por orden alfabético, votando en primer lugar el portavoz.",
+    "B": "La votación será nominal, en alta voz y por orden alfabético, votando en último lugar el portavoz.",
+    "C": "La votación será nominal, en alta voz y por orden alfabético, votando en primer lugar el portavoz.",
+    "D": "La votación será por escrito, y por orden alfabético."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 136,
+   "pregunta": "El secreto del sumario deberá alzarse necesariamente con al menos:",
+   "opciones": {
+    "A": "10 días de antelación a la conclusión del sumario.",
+    "B": "15 días de antelación a la conclusión del sumario.",
+    "C": "20 días de antelación a la conclusión del sumario.",
+    "D": "30 días de antelación a la conclusión del sumario."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 137,
+   "pregunta": "Incoado el procedimiento penal contra Laura, ¿es posible iniciar un procedimiento disciplinario por los mismos hechos?",
+   "opciones": {
+    "A": "No, salvo que el bien jurídico protegido sea distinto.",
+    "B": "Sí, de forma independiente, no vinculando la resolución penal a la que se dicte en el expediente disciplinario.",
+    "C": "Sí, pero no se dictará resolución en el expediente disciplinario hasta que no haya recaído sentencia firme o auto de sobreseimiento en la causa penal.",
+    "D": "No, no pudiendo recaer sanción penal y disciplinaria sobre los mismos hechos en ningún caso."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 138,
+   "pregunta": "Iniciado procedimiento disciplinario contra Laura por negligencia en la custodia de documentos, si en la instrucción del mismo resulta la existencia de indicios fundados de criminalidad:",
+   "opciones": {
+    "A": "Se pondrá en conocimiento del Ministerio Fiscal continuándose la tramitación.",
+    "B": "Se pondrá en conocimiento del Ministerio Fiscal suspendiéndose la tramitación.",
+    "C": "Se pondrá en conocimiento del Juez Instructor continuándose la tramitación.",
+    "D": "Se pondrá en conocimiento del Juez Instructor suspendiéndose la tramitación."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 139,
+   "pregunta": "Las medidas cautelares para el aseguramiento de las responsabilidades pecunarias se adoptarán por:",
+   "opciones": {
+    "A": "Auto.",
+    "B": "Decreto.",
+    "C": "Providencia.",
+    "D": "Diligencia de ordenación."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 140,
+   "pregunta": "Abierto el juicio oral en diligencias previas, el Letrado de la Administración de Justicia comunicará la causa al Fiscal para que presente escrito de calificación de los hechos:",
+   "opciones": {
+    "A": "No será necesario escrito de calificación al haber interpuesto denuncia el Ministerio Fiscal.",
+    "B": "Para que en el término de diez días califique por escrito los hechos.",
+    "C": "Para que en el término de cinco días califique por escrito los hechos.",
+    "D": "El plazo para presentar escrito de calificación será común y simultáneo para todas las partes que intervienen en el procedimiento."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 141,
+   "pregunta": "Incoado el procedimiento por delito cuyo enjuiciamiento venga atribuido al Tribunal del Jurado, el Juez de Instrucción convocará a una comparecencia que se celebrará en el plazo de:",
+   "opciones": {
+    "A": "Diez días ante la Audiencia Provincial.",
+    "B": "Cinco días ante el Juez de Instrucción.",
+    "C": "Cinco días ante la Audiencia Provincial.",
+    "D": "Diez días ante el Juez de Instrucción."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 142,
+   "pregunta": "Al auto que dicta el Juez de Instrucción que decreta la apertura de juicio oral contra Laura, se acompañará testimonio de:",
+   "opciones": {
+    "A": "Únicamente los escritos de calificación de las partes.",
+    "B": "La documentación de las diligencias no reproducibles y que hayan de ser ratificadas en el juicio oral.",
+    "C": "Únicamente del auto de apertura del juicio oral.",
+    "D": "Original de la denuncia presentada por el Ministerio Fiscal."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 143,
+   "pregunta": "Cuando se notifique la sentencia dictada por el Magistrado-Presidente del Tribunal del Jurado a las partes se les instruirá de que la sentencia:",
+   "opciones": {
+    "A": "Es firme y contra la misma no cabe recurso ordinario.",
+    "B": "No es firme y contra la misma se puede interponer recurso de casación en el plazo de 10 días.",
+    "C": "No es firme y contra la misma se puede interponer recurso de apelación ante la Sala de lo Civil y Penal del Tribunal Superior de Justicia en el plazo de 10 días.",
+    "D": "No es firme y contra la misma se puede interponer recurso de queja en el plazo de 8 dias."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 144,
+   "pregunta": "El Jurado declara culpable a Laura, ¿Cuántos votos favorables se necesitan para pronunciarse sobre los beneficios de remisión condicional de la pena, así como sobre la petición de indulto en la sentencia?",
+   "opciones": {
+    "A": "Los jurados solo se pronunciarán sobre la culpabilidad o la inculpabilidad.",
+    "B": "Requerirán el voto favorable de siete jurados.",
+    "C": "Requerirán el voto favorable de cinco jurados.",
+    "D": "Los jurados solo se pronunciarán sobre la petición de indulto."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 145,
+   "pregunta": "El Magistrado-Presidente procederá a someter al Jurado por escrito el objeto del veredicto y precisará el hecho delictivo por el cual Laura habrá de ser declarada culpable o no culpable. Los jurados votarán si estiman probados o no dichos hechos:",
+   "opciones": {
+    "A": "Para ser declarados tales se requiere cinco votos, al menos, cuando fuesen contrarios a Laura, y siete votos, cuando fuesen favorables.",
+    "B": "Para ser declarados tales se requiere nueve votos, al menos, cuando fuesen contrarios a Laura, y siete votos, cuando fuesen favorables.",
+    "C": "Para ser declarados tales se requiere once votos, al menos, cuando fuesen contrarios a Laura, y siete votos, cuando fuesen favorables.",
+    "D": "Para ser declarados tales se requiere siete votos, al menos, cuando fuesen contrarios a Laura, y cinco votos, cuando fuesen favorables."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 146,
+   "pregunta": "Si la instrucción de la causa es declarada compleja el plazo de duración de la instrucción será:",
+   "opciones": {
+    "A": "De 18 meses.",
+    "B": "De 6 meses.",
+    "C": "De 6 meses prorrogables por otros 6 meses a instancia de las partes.",
+    "D": "De 18 meses prorrogables por otros 6 meses a instancia de la acusación particular."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 147,
+   "pregunta": "Si los perjudicados por la presunta comisión de un hecho delictivo no se muestran parte en la causa:",
+   "opciones": {
+    "A": "Se entiende que renuncian al derecho de restitución, reparación o indemnización.",
+    "B": "No por esto se entiende que renuncian al derecho de restitución, reparación o indemnización.",
+    "C": "No es necesario que la renuncia del derecho de restitución, reparación o indemnización se haga en su caso de una manera clara y terminante.",
+    "D": "Ninguna respuesta es correcta."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 148,
+   "pregunta": "Si la negligencia en la custodia de documentos de Laura fuese considerada falta muy grave, ésta prescribirá:",
+   "opciones": {
+    "A": "A los seis meses desde su comisión.",
+    "B": "A los seis meses desde la conclusión de la causa penal.",
+    "C": "Al año desde su comisión.",
+    "D": "Al año desde la conclusión de la causa penal."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 149,
+   "pregunta": "¿Podrá acordarse preventivamente, durante la tramitación del procedimiento judicial o disciplinario contra Laura, la suspensión provisional de funciones?",
+   "opciones": {
+    "A": "Sí, cuando por cualquier delito doloso el instructor del proceso penal la adopte como medida cautelar.",
+    "B": "Sí, por la autoridad que ordenó la incoación del expediente, no pudiendo exceder esta suspensión de un año, salvo en caso de paralización del procedimiento imputable al interesado.",
+    "C": "Sí, cuando por cualquier delito culposo el instructor del proceso penal la adopte como medida cautelar.",
+    "D": "No podrá acordarse, la suspensión de funciones, hasta que se imponga en virtud de condena criminal firme."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 150,
+   "pregunta": "Según la Ley Orgánica del Tribunal del Jurado, el Juez mandará emplazar a las partes para que se personen ante el Tribunal competente para el enjuiciamiento:",
+   "opciones": {
+    "A": "Dentro del término de diez días.",
+    "B": "Dentro del término de quince días.",
+    "C": "Dentro del término de veinte días.",
+    "D": "Dentro del término de cinco días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 151,
+   "pregunta": "¿A quién corresponde informar a Laura de los hechos que se le imputan?",
+   "opciones": {
+    "A": "En la primera comparecencia al funcionario del Cuerpo de Gestión Procesal y Administrativa.",
+    "B": "Al Ministerio Fiscal, en la primera comparecencia, ante el juzgado.",
+    "C": "En la primera comparecencia el Juez informará a Laura, en la forma más comprensible, de los hechos que se le imputan.",
+    "D": "En la primera comparecencia el Letrado de la Administración de Justicia informará a Laura, en la forma más comprensible, de los hechos que se le imputan."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 152,
+   "pregunta": "El Magistrado-Presidente tras una tercera devolución del acta al no haber obtenido la mayoría necesaria sobre la culpabilidad de Laura:",
+   "opciones": {
+    "A": "Podrá disolver el Jurado y dictará sentencia absolutoria a favor de Laura.",
+    "B": "El Jurado será disuelto y se convocará juico oral con un nuevo Jurado.",
+    "C": "Transcurridos dos días desde el inicio de la deliberación convocará a las partes a una comparecencia, asistido del Letrado de la Administración de Justicia y en presencia del Ministerio Fiscal y demás partes.",
+    "D": "El Magistrado-Presidente explicará detenidamente las causas que justifican la devolución y precisará la forma en que se deben subsanar los defectos del procedimiento."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 153,
+   "pregunta": "La defensa de Laura plantea la celebración del juicio a puerta cerrada:",
+   "opciones": {
+    "A": "El Magistrado-Presidente, oída la defensa, decidirá lo que estime pertinente, previa consulta al Jurado.",
+    "B": "El Magistrado-Presidente, oídas las partes, decidirá lo que estime pertinente, previa consulta al Jurado.",
+    "C": "El Magistrado-Presidente, oídas las partes, decidirá lo que estime pertinente.",
+    "D": "El Magistrado-Presidente decidirá de plano lo que corresponda y las partes podrán formular protesta a los efectos del recurso que haya lugar contra la sentencia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 154,
+   "pregunta": "Según la Ley de Enjuiciamiento Criminal en el acto de recibirse declaración al ofendido por la presunta comisión de un hecho punible, el Letrado de la Administración de Justicia le informará de los derechos recogidos en la legislación vigente. ¿Se puede delegar esta función?",
+   "opciones": {
+    "A": "Sí, en el funcionario del Cuerpo de Gestión.",
+    "B": "Sí, en el funcionario del Cuerpo de Auxilio Judicial.",
+    "C": "Sí, en el personal especializado en asistencias a víctimas.",
+    "D": "No es delegable esta función."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 155,
+   "pregunta": "(Pregunta reserva 1) Al tiempo de personarse el Ministerio Fiscal ante el Tribunal del Jurado, propone nuevos medios de prueba:",
+   "opciones": {
+    "A": "Se dará traslado a las demás partes para que en el término de diez días puedan instar por escrito su inadmisión.",
+    "B": "El Ministerio Fiscal no puede impugnar los medios de prueba.",
+    "C": "Se dará traslado a las demás partes para que en el término de tres días puedan instar por escrito su inadmisión",
+    "D": "El Ministerio Fiscal sólo podrá impugnar los medios de prueba de las demás partes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 156,
+   "pregunta": "(Pregunta reserva 2) Contra la sentencia dictada e interpuesto recurso de apelación por la parte demandada, Francisco Javier Echevarría:",
+   "opciones": {
+    "A": "No cabe la ejecución provisional de la sentencia de instancia.",
+    "B": "Cabe solicitar por la parte actora la ejecución provisional de la sentencia desde la notificación de la resolución en la que se tenga por interpuesto el recurso.",
+    "C": "Cabe solicitar la ejecución provisional, pero deberá transcurrir el plazo de veinte días desde la interposición del recurso.",
+    "D": "La ejecución provisional la resuelve la Audiencia Provincial."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  }
+ ],
+ "avisos": [
+  "transcrito de un PDF escaneado: doble lectura OCR de los modelos A y B contrastada con la plantilla definitiva (también escaneada y leída a mano) y revisada en los puntos dudosos"
+ ]
+}

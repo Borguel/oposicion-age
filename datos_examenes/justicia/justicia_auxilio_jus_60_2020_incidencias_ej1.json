@@ -1,0 +1,1470 @@
+{
+ "cuerpo": "Auxilio Judicial (C2)",
+ "convocatoria": "JUS/60/2020",
+ "examen": "incidencias",
+ "ejercicio": "1",
+ "modelo": "",
+ "notas": "",
+ "enunciado_caso": null,
+ "preguntas": [
+  {
+   "numero": 1,
+   "pregunta": "La Constitución Española de 1978 se compone de:",
+   "opciones": {
+    "A": "179 artículos.",
+    "B": "168 artículos.",
+    "C": "169 artículos.",
+    "D": "178 artículos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 2,
+   "pregunta": "El Gobierno y la administración autónoma de las provincias estarán encomendados a:",
+   "opciones": {
+    "A": "Las Diputaciones u otras Corporaciones de carácter representativo.",
+    "B": "Los Ayuntamientos y los Consejos Comarcales.",
+    "C": "Los Alcaldes.",
+    "D": "Las Haciendas Públicas y autonómicas."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 3,
+   "pregunta": "De conformidad con el artículo 51 de la Ley Orgánica 3/2007, evaluar periódicamente la efectividad del principio de igualdad en sus respectivos ámbitos de actuación:",
+   "opciones": {
+    "A": "Es uno de los deberes establecidos en la Ley.",
+    "B": "Es uno de los principios directores de la Ley Orgánica 3/2004.",
+    "C": "Es uno de los criterios de actuación de las Administraciones Públicas recogidos en la Ley Orgánica 3/2007.",
+    "D": "Es uno de los criterios de actuación de las personas físicas o jurídicas recogidas en la Ley Orgánica 3/2007."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 4,
+   "pregunta": "Según la Ley 40/2015, de 1 de octubre de Régimen Juridico del Sector Público, corresponde a los Directores Generales:",
+   "opciones": {
+    "A": "Las competencias sobre servicios comunes que les atribuya el Real Decreto de estructura del Departamento y, en todo caso, las relativas a producción normativa, asistencia jurídica y publicaciones.",
+    "B": "Las competencias inherentes a su responsabilidad de dirección sobre los órganos dependientes, contempladas en el artículo 62.2.b), así como todas aquellas que les asigne expresamente el Real Decreto de estructura del Ministerio.",
+    "C": "Impulsar y supervisar las actividades que forman parte de la gestión ordinaria del órgano directivo y velar por el buen funcionamiento de los órganos y unidades dependientes y del personal integrado en los mismos.",
+    "D": "Proponer las medidas de organización del Ministerio y dirigir el funcionamiento de los servicios comunes a través de las correspondientes instrucciones u órdenes de servicio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 5,
+   "pregunta": "Las Comunidades Autónomas, según el artículo 148 de la Constitución Española, podrán asumir competencias en las siguientes materias:",
+   "opciones": {
+    "A": "La agricultura y ganadería, de acuerdo con la ordenación general de la economía.",
+    "B": "Relaciones internacionales.",
+    "C": "Defensa y fuerzas armadas.",
+    "D": "Legislación sobre propiedad intelectual e industrial."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 6,
+   "pregunta": "El Consejo Europeo es una de las instituciones de la Unión, y viene regulado en el artículo 15 del Tratado de la Unión Europea, que establece que;",
+   "opciones": {
+    "A": "El Consejo Europeo se reunirá dos veces por semestre por convocatoria de su Presidente. :",
+    "B": "El Consejo Europeo se reunirá dos veces al año por convocatoria de su Presidente.",
+    "C": "El Consejo Europeo se reunirá tres veces por semestre por convocatoria de su Presidente.",
+    "D": "El Consejo Europeo se reunirá tres veces al año por convocatoria de su Presidente."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 7,
+   "pregunta": "El Tratado de Funcionamiento de la Unión Europea establece la cohesión económica, social y territorial dentro del ámbito de las competencias compartidas entre la Unión Europea y los Estados Miembros, lo cual permite que:",
+   "opciones": {
+    "A": "La Unión Europea y los Estados miembros puedan legislar y adoptar actos jurídicamente vinculantes en dicho ámbito.",
+    "B": "La Unión Europea y los Estados Unidos puedan legislar y adoptar actos jurídicamente vinculantes en dicho ámbito.",
+    "C": "La Unión Europea y los Estados miembros puedan legislar y adoptar actos jurídicamente vinculantes en el ámbito de la política monetaria de la zona euro.",
+    "D": "La cohesión económica, social y territorial es una competencia exclusiva de los Estados Miembros."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 8,
+   "pregunta": "Según el artículo 566 de la Ley Orgánica del Poder Judicial, el Consejo General del Poder Judicial está integrado por;",
+   "opciones": {
+    "A": "El Presidente del Tribunal Supremo, que lo presidirá, y doce Vocales.",
+    "B": "Por veinte Vocales.",
+    "C": "Por veinte Vocales, incluido el Presidente del Tribunal Supremo, que lo presidirá.",
+    "D": "Por el Presidente del Tribunal Supremo, que lo presidirá, y por veinte Vocales."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 9,
+   "pregunta": "Las Salas de lo Contencioso-administrativo de los Tribunales Superiores de Justicia conocerán, según la Ley Orgánica del Poder Judicial, en única instancia, de los recursos que se deduzcan en relación con:",
+   "opciones": {
+    "A": "Los recursos Contencioso-administrativos contra los actos y disposiciones de los órganos competentes del Tribunal de Cuentas.",
+    "B": "Las resoluciones dictadas en alzada por el Tribunal Económico-Administrativo Central en materia de tributos cedidos.",
+    "C": "Los incidentes de recusación del Presidente del Tribunal Supremo, o de los Presidentes de Sala, o de más de dos Magistrados de una Sala.",
+    "D": "Las cuestiones de competencia entre los Juzgados Centrales de lo Contencioso-administrativo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 10,
+   "pregunta": "Los Jueces de Paz y sus sustitutos serán elegidos:",
+   "opciones": {
+    "A": "Por la Diputación Provincial correspondiente.",
+    "B": "Por el Pleno del Ayuntamiento, con el voto favorable de la mayoría absoluta de sus miembros.",
+    "C": "Por el Pleno del Ayuntamiento, con el voto favorable de la mayoría simple de sus miembros.",
+    "D": "Por el Alcalde del municipio donde radique su sede."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 11,
+   "pregunta": "El Archivo Judicial de Gestión es responsabilidad del:",
+   "opciones": {
+    "A": "Consejo General del Poder Judicial.",
+    "B": "Ministerio de Justicia.",
+    "C": "Letrado de la Administración de Justicia.",
+    "D": "Secretario Coordinador."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 12,
+   "pregunta": "Según el artículo 479.1 de la Ley Orgánica del Poder Judicial, los Institutos de Medicina Legal y Ciencias Forenses:",
+   "opciones": {
+    "A": "Son órganos técnicos adscritos al Consejo General del Poder Judicial, cuya función principal es auxiliar a la Administración de Justicia.",
+    "B": "Son órganos de carácter judicial, dependientes del Ministerio de Justicia, cuya función principal es dar cobertura médica a la Administración de Justicia.",
+    "C": "Son órganos técnicos adscritos al Ministerio de Justicia, o en su caso a aquellas Comunidades Autónomas con competencias en la materia, cuya misión principal es auxiliar a la Administración de Justicia, en el ámbito de su disciplina científica y técnica.",
+    "D": "Son órganos técnicos adscritos a los respectivos Tribunales Superiores de Justicia de cada Comunidad Autónoma dependientes del Presidente de cada una."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 13,
+   "pregunta": "No es una sanción disciplinaria que pueda imponerse a los funcionarios por las faltas cometidas en el ejercicio de su cargo:",
+   "opciones": {
+    "A": "Apercibimiento.",
+    "B": "Suspensión de empleo y sueldo.",
+    "C": "Prisión preventiva.",
+    "D": "Cese en el puesto de trabajo."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 14,
+   "pregunta": "De acuerdo con el artículo 37 del Estatuto Básico del Empleado Público, no es materia objeto de negociación:",
+   "opciones": {
+    "A": "Los criterios especiales para la acción social.",
+    "B": "La determinación y aplicación de las retribuciones complementarias de los funcionarios.",
+    "C": "La aplicación del incremento de las retribuciones del personal al servicio de las Administraciones Públicas que se establezca en la Ley de Presupuestos Generales del Estado y de las comunidades autónomas.",
+    "D": "Las que así se establezcan en la normativa de prevención de riesgos laborales."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 15,
+   "pregunta": "Según el artículo 255 de la Ley de Enjuiciamiento Civil, el demandado podrá impugnar la cuantía de la demanda:",
+   "opciones": {
+    "A": "Por medio de recurso de reposición contra el decreto de admisión.",
+    "B": "Por medio de recurso de revisión contra el decreto de admisión, cuando entienda que, de haberse determinado de forma correcta, el procedimiento a seguir sería otro, o resultaría procedente el recurso de casación.",
+    "C": "En el juicio ordinario en la audiencia previa.",
+    "D": "Tanto en el juicio ordinario, como en el juicio verbal en la contestación a la demanda, cuando entienda que de haberse determinado de forma correcta, el procedimiento a seguir sería otro, o resultaría procedente el recurso de casación."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 16,
+   "pregunta": "En la consignación, regulada en los artículos 98 y siguientes de la Ley de Jurisdicción Voluntaria, cuál de las siguientes respuestas es correcta:",
+   "opciones": {
+    "A": "Es competente el Juzgado de Primera Instancia correspondiente al lugar donde deba cumplirse la obligación y, si pudiera cumplirse en distintos lugares, cualquiera de ellos a elección del solicitante. En su defecto, será competente el que corresponda al domicilio del acreedor.",
+    "B": "Es necesaria siempre la intervención de abogado.",
+    "C": "Deberá acreditar haber efectuado el ofrecimiento de pago, si procediera.",
+    "D": "El expediente termina siempre por Decreto."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 17,
+   "pregunta": "En el recurso contencioso-administrativo, la contestación a la demanda se formulará primero:",
+   "opciones": {
+    "A": "Por los coadyuvantes",
+    "B": "Por el recurrido perjudicado.",
+    "C": "Por la administración demandada.",
+    "D": "Por el investigado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 18,
+   "pregunta": "Dispone el artículo 64 de la Ley reguladora de la Jurisdicción Social que se exceptúan del l requisito del intento de conciliación o, en su caso, de mediación:",
+   "opciones": {
+    "A": "Los procesos que versen sobre Seguridad Social.",
+    "B": "Los procesos que exijan el agotamiento de la vía contencioso-administrativa.",
+    "C": "Los procesos de renovación del contrato y aumento de jornada laboral.",
+    "D": "Los iniciados a instancia de parte."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 19,
+   "pregunta": "De las siguientes afirmaciones relativas al Letrado de la Administración de Justicia, indique cuál es la respuesta incorrecta:",
+   "opciones": {
+    "A": "Dará fe, por sí o mediante el registro correspondiente, de cuyo funcionamiento será el responsable, de la recepción de escritos con los documentos y recibos que les acompañen, expidiendo las certificaciones oportunas.",
+    "B": "Dejará constancia fehaciente de la realización de actos procesales en el Tribunal.",
+    "C": "Expedirá certificaciones o testimonio de las actuaciones judiciales declaradas secretas y reservadas a las partes, con expresión del destinatario y el fin para el cual se solicitan.",
+    "D": "Autorizará y documentará conforme a lo previsto legalmente el otorgamiento de poderes para pleitos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 20,
+   "pregunta": "Según el artículo 237 de la Ley de Enjuiciamiento Civil, se tendrán por abandonadas las instancias y recursos en toda clase de pleitos civiles, si pese al impulso de oficio de las actuaciones, no se produce actividad procesal alguna en el plazo de:",
+   "opciones": {
+    "A": "Dos años, cuando el pleito se hallare en primera instancia; y de uno, si estuviere en segunda instancia o pendiente de recurso.",
+    "B": "Cuatro años, cuando el pleito se hallare en primera instancia; y de dos, si estuviere en segunda instancia o pendiente de recurso. :",
+    "C": "Un año, cuando el pleito se hallare en primera instancia; y de seis meses, si estuviere en segunda instancia o pendiente de recurso.",
+    "D": "Dos años, cuando el pleito se hallare en primera instancia; o en segunda instancia o pendiente de recurso."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 21,
+   "pregunta": "Los funcionarios del Registro Civil podrán extender asientos o expedir certificaciones referidas a:",
+   "opciones": {
+    "A": "Su persona o su cónyuge.",
+    "B": "Sus parientes o afines en línea colateral de primer grado.",
+    "C": "Sus parientes o afines en línea colateral de segundo grado.",
+    "D": "Sus parientes o afines en línea colateral de tercer grado."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 22,
+   "pregunta": "Según el Real Decreto de modernización de los archivos judiciales los documentos que puedan afectar a la seguridad de las personas, a su honor, a la intimidad de su vida privada y familiar y a su propia imagen, no podrán ser públicamente consultados:",
+   "opciones": {
+    "A": "Sin que medie consentimiento expreso de los afectados o hasta que haya transcurrido un plazo de 25 años desde su muerte, si su fecha es conocida o, en otro caso, de 50 años a partir de la fecha de los documentos.",
+    "B": "Sin que medie consentimiento expreso de los afectados o hasta que haya transcurrido un plazo de 20 años desde su muerte, si su fecha es conocida o, en otro caso, de 30 años a partir de la fecha de los documentos.",
+    "C": "Sin que medie consentimiento expreso de los afectados o hasta que haya transcurrido un plazo de 25 años desde su muerte, si su fecha es conocida o, en otro caso, de 40 años a partir de la fecha de los documentos.",
+    "D": "Sin que medie consentimiento expreso de los afectados o hasta que haya transcurrido un plazo de 25 años desde su muerte, si su fecha es conocida o, en otro caso, de 30 años a partir de la fecha de firmeza de la sentencia o de la resolución que puso fin al procedimiento."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 23,
+   "pregunta": "Según el artículo 63 de la Constitución Española, al Rey corresponde:",
+   "opciones": {
+    "A": "Manifestar el consentimiento del Estado para obligarse internacionalmente por medio de tratados, de conformidad con la Constitución y las leyes.",
+    "B": "Manifestar el consentimiento del Estado para obligarse internacionalmente por medio de tratados, previa autorización de las Cortes.",
+    "C": "Manifestar el consentimiento del Estado para obligarse internacionalmente por medio de tratados, a propuesta del Presidente del Gobierno.",
+    "D": "Manifestar el consentimiento del Estado para obligarse internacionalmente por medio de tratados, de conformidad con el Ministro de Exteriores."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 24,
+   "pregunta": "Entre los antecedentes legislativos que han supuesto un avance en la lucha contra la violencia de género en España se encuentra:",
+   "opciones": {
+    "A": "La Ley 17/2003, de 30 de junio, reguladora de la Orden de Auxilio a las Víctimas de la Violencia Doméstica.",
+    "B": "La Ley Orgánica 11/2003, de 29 de septiembre, de Medidas Concretas en Materia de Seguridad Ciudadana, Violencia Doméstica e Integración Social de los Extranjeros.",
+    "C": "La Ley Orgánica 11/1995, de 23 de diciembre, del Código Penal.",
+    "D": "La Directiva 2002/58/CE del Parlamento Europeo y del Consejo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 25,
+   "pregunta": "Según la Ley 50/97, de 27 de noviembre del Gobierno, los Secretarios de Estado:",
+   "opciones": {
+    "A": "Son órganos superiores de la Administración General del Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno.",
+    "B": "Son órganos inferiores de la Administración General del Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno.",
+    "C": "Son órganos superiores de la Administración General del Estado, indirectamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno.",
+    "D": "Son órganos superiores de la Administración General del Estado, directamente responsables de la ejecución de ta acción del Gobierno en su conjunto."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 26,
+   "pregunta": "Según el artículo 140 de la Constitución Española, el gobierno y administración de los municipios corresponde:",
+   "opciones": {
+    "A": "Al Presidente de la Diputación.",
+    "B": "A los Consejeros.",
+    "C": "Al Secretario del Ayuntamiento.",
+    "D": "Al Ayuntamiento."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 27,
+   "pregunta": "El nombramiento de los Tenientes de Alcalde corresponde:",
+   "opciones": {
+    "A": "A los Concejales.",
+    "B": "Al Alcalde.",
+    "C": "A la Junta del Gobierno Local.",
+    "D": "Al Secretario del Pleno."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 28,
+   "pregunta": "La Comisión Europea:",
+   "opciones": {
+    "A": "Ejercerá funciones de definición de políticas y de coordinación.",
+    "B": "Definirá las orientaciones y prioridades políticas generales.",
+    "C": "Ejecutará el presupuesto y gestionará los programas.",
+    "D": "Establecerá la política exterior y de seguridad."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 29,
+   "pregunta": "El Consejo de la Unión Europea estará compuesto por:",
+   "opciones": {
+    "A": "Un representante de cada Estado miembro, de rango ministerial, facultado para comprometer al Gobierno del Estado miembro al que represente y para ejercer el derecho de voto.",
+    "B": "Los Jefes de Estado o de Gobierno de los Estados miembros, así como por su Presidente y por el Presidente de la Comisión, representantes de los ciudadanos de la Unión.",
+    "C": "Un número de miembros correspondiente a los dos tercios del número de Estados miembros, que incluirá a su Presidente y al Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad.",
+    "D": "Setecientos cincuenta representantes de los ciudadanos de la Unión, más el Presidente."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 30,
+   "pregunta": "Dispone el artículo 61 ter de la Ley Orgánica del Poder Judicial que la superior dirección del Gabinete Técnico del Tribunal Supremo será ejercida por:",
+   "opciones": {
+    "A": "El Presidente de la Sala Segunda del Tribunal Supremo.",
+    "B": "Un Letrado del Gabinete Técnico.",
+    "C": "El Magistrado más antiguo y más moderno de cada una de las Salas del Tribunal Supremo.",
+    "D": "El Presidente del Tribunal Supremo o, en caso de delegación de éste, por el Vicepresidente del Tribunal Supremo. l"
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 31,
+   "pregunta": "Las Normas de funcionamiento del Gabinete Técnico del Tribunal Supremo se aprobarán por:",
+   "opciones": {
+    "A": "Los Presidentes de Sala del Tribunal Supremo.",
+    "B": "El Presidente del Gobierno, a propuesta del Consejo General del Poder Judicial.",
+    "C": "La Sala de Gobierno, a propuesta del Presidente del Tribunal Supremo.",
+    "D": "El Director del Gabinete Técnico."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 32,
+   "pregunta": "Según la Carta de Derechos de los Ciudadanos ante la Justicia, el ciudadano tiene derecho:",
+   "opciones": {
+    "A": "A conocer la identidad y categoría de la autoridad o funcionario que le atienda, en todo tipo de procedimientos.",
+    "B": "A conocer la identidad y categoría de la autoridad o funcionario que le atienda, salvo cuando esté justificado por razones de seguridad en causas criminales.",
+    "C": "A conocer la identidad y categoría de la autoridad o funcionario que le atienda, excepto cuando el Letrado de la Administración de Justicia competente indique lo contrario, en cualquier tipo de procedimiento.",
+    "D": "A conocer la identidad y categoría de la autoridad o funcionario que le atienda, excepto cuando la persona titular del órgano judicial competente indique lo contrario, en cualquier tipo de procedimiento."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 33,
+   "pregunta": "Indique cuál de los siguientes derechos no aparece recogido en la Carta de Derechos del Ciudadano ante la Justicia:",
+   "opciones": {
+    "A": "El ciudadano tiene derecho a conocer anticipadamente el coste aproximado de la intervención del profesional y la forma de pago.",
+    "B": "El ciudadano tiene derecho a exigir una formación de calidad al profesional designado por el turno de oficio en los supuestos de asistencia jurídica gratuita.",
+    "C": "El ciudadano tiene derecho a que los profesionales que le representen, asesoren o defiendan guarden riguroso secreto de cuanto les revelen o confíen en el ejercicio de estas funciones.",
+    "D": "El ciudadano tiene derecho a obtener del abogado y procurador información precisa y detallada únicamente respecto de las resoluciones que inician un procedimiento y de las resoluciones que le ponen fin."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 34,
+   "pregunta": "Las normas reguladoras del expurgo de los archivos judiciales se establecerán por: :",
+   "opciones": {
+    "A": "Ley Orgánica.",
+    "B": "Reglamento.",
+    "C": "Real Decreto.",
+    "D": "Orden del Ministerio de Justicia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 35,
+   "pregunta": "Habrá un Secretario Coordinador:",
+   "opciones": {
+    "A": "En cada Provincia y además, en la Comunidad Autónoma de Illes Balears en las islas de Menorca e Ibiza, y en la Comunidad Autónoma de Canarias, otro en las islas de La Gomera y de La Palma.",
+    "B": "En cada Provincia y además, en la Comunidad Autónoma de Illes Balears en las islas de Formentera e Ibiza, y en la Comunidad Autónoma de Canarias, otro en las islas de Lanzarote y de La Palma.",
+    "C": "En cada Provincia y además, en la Comunidad Autónoma de Illes Balears en las islas de Menorca e Ibiza, y en la Comunidad Autónoma de Canarias, otro en las islas de Fuerteventura y de La Palma.",
+    "D": "En cada Provincia y además, en la Comunidad Autónoma de Illes Balears en las islas de Menorca e Ibiza, y en la Comunidad Autónoma de Canarias, otro en las islas de Lanzarote y de La Palma."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 36,
+   "pregunta": "De acuerdo con la Orden JUS/615/2012, de 1 de marzo, la duración mínima de la jornada general del trabajo será de:",
+   "opciones": {
+    "A": "30 horas semanales.",
+    "B": "37 horas semanales.",
+    "C": "40 horas semanales.",
+    "D": "Un equivalente a 1.657 horas anuales."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 37,
+   "pregunta": "Indique cuál de las siguientes sanciones solo se podrá imponer por falta muy grave:",
+   "opciones": {
+    "A": "Apercibimiento.",
+    "B": "Separación del servicio.",
+    "C": "Traslado forzoso dentro del municipio.",
+    "D": "Multa coercitiva."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 38,
+   "pregunta": "De acuerdo con el artículo 46 del Estatuto Básico del Empleado Público, no están legitimados para convocar una reunión directamente o a través de los Delegados Sindicales:",
+   "opciones": {
+    "A": "Los Delegados de personal.",
+    "B": "Las Juntas de personal.",
+    "C": "Los empleados públicos de las Administraciones respectivas en número no inferior al 40 por 100 del colectivo convocado.",
+    "D": "Los empleados públicos de las Administraciones respectivas en número no inferior al 30 por 100 del colectivo convocado."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 39,
+   "pregunta": "¿Cuál de las siguientes respuestas es falsa, de acuerdo con el artículo 208 de la Ley de Enjuiciamiento Civil?:",
+   "opciones": {
+    "A": "En las sentencias habrá de indicarse el Tribunal que las dicte, con expresión del Juez o Magistrados que lo integren y su firma e indicación del nombre del ponente, cuando el Tribunal sea colegiado.",
+    "B": "En el caso de autos y providencias dictadas por Salas de Justicia, bastará con la firma del ponente.",
+    "C": "En las resoluciones dictadas por los Letrados de la Administración de Justicia se indicará siempre el nombre del que la hubiere dictado, con extensión de su firma.",
+    "D": "Las diligencias de ordenación y las providencias se limitarán a expresar lo que por ellas se mande e incluirán además una sucinta motivación cuando así lo disponga la ley o quien haya de dictarlas lo estime conveniente."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 40,
+   "pregunta": "De acuerdo con el artículo 778 bis de la Ley de Enjuiciamiento Civil, para solicitar autorización para el ingreso de menores con problemas de conducta en centros de protección específicos no estará legitimado:",
+   "opciones": {
+    "A": "La Entidad Pública, que ostente la tutela de un menor.",
+    "B": "Un progenitor.",
+    "C": "La Entidad Pública, que ostente la guarda de un menor.",
+    "D": "El Ministerio Fiscal."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 41,
+   "pregunta": "El tribunal competente en la ejecución de acuerdo con los artículos 545 y 684 de la Ley de Enjuiciamiento Civil es:",
+   "opciones": {
+    "A": "En el caso de ejecución hipotecaria sobre un buque el Juzgado de Primera Instancia del lugar en que se hubiere constituido la hipoteca o del puerto en que se hallare el buque, al no caber en ningún caso sumisión de las partes.",
+    "B": "Cuando el título sea un laudo arbitral será competente para denegar o autorizar la ejecución el tribunal del domicilio del deudor.",
+    "C": "Cuando el título sea un laudo arbitral será competente para denegar o autorizar la ejecución el tribunal del domicilio del acreedor.",
+    "D": "En el caso de resoluciones judiciales y acuerdos judicialmente homologados, será competente para dictar el auto de despacho de la ejecución el Tribunal que conoció del asunto en primera instancia o en el que se homologó la transacción o acuerdo."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 42,
+   "pregunta": "Indique cuál es el enunciado correcto, según la Ley de Enjuiciamiento Criminal:",
+   "opciones": {
+    "A": "Si el citado a quien se impute un acto punible, no compareciere ni justificare causa legítima que se lo impida, la orden de comparecencia podrá convertirse en orden de detención.",
+    "B": "Si el citado a quien se impute un acto punible, no comparece ni justifica causa legítima que se lo impida, la orden de comparecencia debe convertirse en orden de prisión.",
+    "C": "La persona a quien se impute un acto punible ingresará en todo caso inmediatamente en prisión, sin ser oída.",
+    "D": "No se adoptará en ningún caso la prisión provisional cuando de las investigaciones practicadas se infiera racionalmente que el hecho es constitutivo de delito."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 43,
+   "pregunta": "Del escrito formulando alegaciones previas en el recurso contencioso-administrativo, el Letrado de la Administración de Justicia dará traslado por cinco días al actor, para subsanar el defecto si procediera, en el plazo de:",
+   "opciones": {
+    "A": "Diez días.",
+    "B": "Veinte días.",
+    "C": "Quince días.",
+    "D": "Un mes."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 44,
+   "pregunta": "En el orden jurisdiccional social las resoluciones procesales se notificarán a todos los que sean parte en el juicio:",
+   "opciones": {
+    "A": "En los dos días hábiles siguientes a su fecha o publicación.",
+    "B": "En el mismo día de su fecha, o de la publicación en su caso, y no siendo posible en el día hábil siguiente.",
+    "C": "En los tres días hábiles siguientes a su fecha o publicación.",
+    "D": "En los cinco días hábiles siguientes a su fecha o publicación."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 45,
+   "pregunta": "Con referencia a la presentación de escritos en los procesos civiles, indique la respuesta incorrecta:",
+   "opciones": {
+    "A": "Se podrán presentar escritos y documentos en formato electrónico todos los días del año durante las veinticuatro horas.",
+    "B": "Se podrán presentar electrónicamente los escritos y documentos y se emitirá automáticamente recibo por el mismo medio con expresión de registro de entrada y hora de presentación.",
+    "C": "Los escritos y documentos se presentarán en soporte papel cuando los interesados no estén obligados a utilizar medios telemáticos y no hubieran optado por ello.",
+    "D": "La presentación de escritos y documentos, cualquiera que fuera la forma si estuviera sujeta a plazo, podrá efectuarse hasta las veinticuatro horas del día hábil siguiente al del vencimiento del plazo."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 46,
+   "pregunta": "Con relación a la documentación de las actuaciones mediante sistemas de grabación y reproducción de la imagen y sonido recogidos en el artículo 147 de la Ley de Enjuiciamiento Civil, indique la respuesta incorrecta:",
+   "opciones": {
+    "A": "En algunos casos, el Letrado de la Administración de Justicia, extenderá acta sucinta en los términos previstos en el artículo 146 de la Ley de Enjuiciamiento Civil.",
+    "B": "Siempre que se cuente con los medios tecnológicos necesarios, el Letrado de la Administración de Justicia no precisará la autenticidad o integridad de lo grabado o reproducido mediante la firma electrónica.",
+    "C": "Las actuaciones orales y vistas grabadas y documentadas en soporte digital no podrán transcribirse, salvo en aquellos casos que una ley así lo determine.",
+    "D": "El Letrado de la Administración de Justicia deberá custodiar el documento electrónico que sirva de soporte a la grabación. Las partes podrán pedir, a su costa, copia de las grabaciones originales."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 47,
+   "pregunta": "Según el artículo 497 de la Ley de Enjuiciamiento Civil, ¿cómo se notificará la sentencia que ponga fin al proceso al demandado que se hallare en paradero desconocido?",
+   "opciones": {
+    "A": "No cabrá ninguna notificación al estar en rebeldía y siendo imposible su localización.",
+    "B": "Por correo certificado en el domicilio que consta en la demanda.",
+    "C": "Se publicará la misma de forma íntegra en el Boletín Oficial del Estado.",
+    "D": "Publicando un extracto de la misma por medio de edicto que se publicará en el Boletín Oficial de la Comunidad Autónoma o en el Boletín Oficial del Estado."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 48,
+   "pregunta": "Conforme al artículo 162 de la Ley de Enjuiciamiento Civil, en relación a los actos de comunicación por medios electrónicos, informáticos y similares, constando la correcta remisión del acto de comunicación por dichos medios técnicos, salvo los practicados a través de los servicios de notificaciones organizados por los Colegios de Procuradores ¿cuándo se entenderá que la comunicación ha sido efectuada legalmente desplegando plenamente sus efectos?",
+   "opciones": {
+    "A": "Transcurridos diez dias sin que el destinatario acceda a su contenido.",
+    "B": "Transcurridos dos días sin que el destinatario acceda a su contenido.",
+    "C": "Transcurridos tres días sin que el destinatario acceda a su contenido.",
+    "D": "Transcurridos cinco días sin que el destinatario acceda a su contenido."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 49,
+   "pregunta": "Según el artículo 45 de la Ley de Registro Civil, de 8 de junio de 1957, las personas obligadas a declarar o dar el parte de nacimiento están también obligadas a comunicar el alumbramiento de las criaturas abortivas de más de:",
+   "opciones": {
+    "A": "Ciento veinte días, aproximadamente.",
+    "B": "Ciento cuarenta, aproximadamente.",
+    "C": "Ciento sesenta días, aproximadamente.",
+    "D": "Ciento ochenta días, aproximadamente."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 50,
+   "pregunta": "Los Archivos Judiciales de Gestión, Territoriales y Central serán gestionados mediante programas y aplicaciones informáticas que serán aprobados por:",
+   "opciones": {
+    "A": "El Ministerio de Justicia a propuesta de la Secretaría General Técnica o de las comunidades autónomas con competencias en materia de provisión de medios materiales y económicos para el funcionamiento de la Administración de Justicia.",
+    "B": "El Ministerio de Justicia a propuesta de la Dirección General de Nuevas Tecnologías o de las comunidades autónomas con competencia en materia de provisión de medios materiales y económicos para el funcionamiento de la Administración de Justicia.",
+    "C": "El Consejo General del Poder Judicial a propuesta del Ministerio de Justicia o de las comunidades autónomas con competencias en materia de provisión de medios materiales y económicos para el funcionamiento de la Administración de Justicia.",
+    "D": "El Consejo General del Poder Judicial a propuesta de los Tribunales Superiores de Justicia o de las comunidades autónomas con competencias en materia de provisión de medios materiales y económicos para el funcionamiento de la Administración de Justicia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 51,
+   "pregunta": "Las Cámaras podrán delegar en las Comisiones Legislativas Permanentes:",
+   "opciones": {
+    "A": "La reforma constitucional.",
+    "B": "Los Presupuestos Generales del Estado.",
+    "C": "Las cuestiones internacionales.",
+    "D": "La aprobación de proyectos o proposiciones de ley."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 52,
+   "pregunta": "Según establece el artículo 52 de la Ley Orgánica 3/2007, en relación a las personas titulares de órganos directivos de la Administración General del Estado:",
+   "opciones": {
+    "A": "El Gobierno atenderá al principio de presencia equilibrada de mujeres y hombres en el nombramiento de las personas titulares de los órganos directivos de la Administración General del Estado y de los organismos públicos vinculados o dependientes de ella.",
+    "B": "El Gobierno atenderá al principio de presencia paritaria de mujeres y hombres en el nombramiento de las personas titulares de los órganos directivos de la Administración General del Estado y de los organismos públicos vinculados o dependientes de ella.",
+    "C": "El Gobierno atenderá al principio de presencia neutral de mujeres y hombres en el nombramiento de las personas titulares de los órganos directivos de la Administración General del Estado y de los organismos públicos vinculados o dependientes de ella.",
+    "D": "El Gobierno atenderá al principio de presencia imparcial de mujeres y hombres en el nombramiento de las personas titulares de los órganos directivos de la Administración General del Estado y de los organismos públicos vinculados o dependientes de ella."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 53,
+   "pregunta": "La Ley Orgánica 1/2004 establece varios ámbitos de actuación para la sensibilización, prevención y detección de la violencia de género:",
+   "opciones": {
+    "A": "Internet, educativo, sanitario y deporte escolar.",
+    "B": "Publicidad y medios de comunicación, sanitario y educativo.",
+    "C": "Sanitario, policial, educativo y medios de comunicación.",
+    "D": "Judicial, sanitario, publicitario, educativo y administrativo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 54,
+   "pregunta": "Según la Ley 40/2015, de 1 octubre de Régimen Jurídico del Sector Público, corresponde a los Subsecretarios del Gobierno:",
+   "opciones": {
+    "A": "Mantener las relaciones con los órganos de las Comunidades Autónomas competentes por razón de la materia.",
+    "B": "Resolver de los recursos administrativos y declarar la lesividad de los actos administrativos cuando les corresponda.",
+    "C": "Organizar los servicios territoriales no integrados en las Delegaciones del Gobierno.",
+    "D": "Convocar y resolver pruebas selectivas de personal funcionario y laboral."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 55,
+   "pregunta": "La federación de Comunidades Autónomas:",
+   "opciones": {
+    "A": "Se admitirá en todo caso.",
+    "B": "No se admitirá en ningún caso.",
+    "C": "Se admitirá a propuesta del Congreso de los Diputados.",
+    "D": "Se admitirá a propuesta del Senado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 56,
+   "pregunta": "Según el artículo 22 de la Ley Reguladora de las Bases del Régimen Local, la aprobación del Reglamento orgánico y de las ordenanzas municipales corresponde:",
+   "opciones": {
+    "A": "Al Alcalde del municipio.",
+    "B": "Al Pleno del Ayuntamiento.",
+    "C": "A los Tenientes de Alcalde.",
+    "D": "A la Comunidad Autónoma que corresponda."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 57,
+   "pregunta": "El Consejo Europeo:",
+   "opciones": {
+    "A": "Ejerce la función legislativa.",
+    "B": "No ejerce función legislativa alguna.",
+    "C": "Ejerce conjuntamente con el Parlamento la función legislativa.",
+    "D": "Ejerce conjuntamente con el Parlamento y la Comisión la función legislativa."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 58,
+   "pregunta": "Según establece el Tratado de Funcionamiento de la Unión Europea:",
+   "opciones": {
+    "A": "Cualquier ciudadano europeo podrá recurrir al Tribunal Internacional de Justicia, si estimare que un : Estado miembro ha incumplido una de las obligaciones que le incumben en virtud de los Tratados.",
+    "B": "Cualquier Estado miembro podrá recurrir al Tribunal de Justicia de la Unión Europea, si estimare que otro Estado miembro ha incumplido una de las obligaciones que le incumben en virtud de su Constitución.",
+    "C": "Cualquier Estado miembro podrá recurrir al Tribunal Internacional de Justicia, si estimare que otro Estado miembro ha incumplido una de las obligaciones que le incumben en virtud de los Tratados.",
+    "D": "Cualquier Estado miembro podrá recurrir al Tribunal de Justicia de la Unión Europea, si estimare que otro Estado miembro ha incumplido una de las obligaciones que le incumben en virtud de los Tratados."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 59,
+   "pregunta": "Según el artículo 19.2 del Tratado de la Unión Europea, el Tribunal de Justicia de la Unión Europea estará compuesto por:",
+   "opciones": {
+    "A": "Un juez por Estado miembro.",
+    "B": "Dos jueces por Estado miembro.",
+    "C": "Un abogado general por Estado miembro. :",
+    "D": "Dos abogados generales por Estado miembro."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 60,
+   "pregunta": "El Juez o Magistrado que desee presentar su candidatura a Vocal del Consejo General del Poder Judicial deberá aportar el aval de:",
+   "opciones": {
+    "A": "12 miembros de la carrera judicial en servicio activo.",
+    "B": "15 miembros de la carrera judicial en servicio activo.",
+    "C": "20 miembros de la carrera judicial en servicio activo.",
+    "D": "25 miembros de la carrera judicial en servicio activo."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 61,
+   "pregunta": "Cada una de las Salas de la Audiencia Nacional conocerá:",
+   "opciones": {
+    "A": "De las recusaciones que se interpusieren contra los Magistrados que las compongan.",
+    "B": "De los incidentes de recusación del Presidente de la Audiencia Nacional.",
+    "C": "De los incidentes de recusación de los Presidentes de Sala.",
+    "D": "De la instrucción y enjuiciamiento de las causas contra Magistrados de la Audiencia Nacional."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 62,
+   "pregunta": "Los sistemas informáticos que se utilicen en la Administración de Justicia:",
+   "opciones": {
+    "A": "Deberán ser compatibles entre sí para facilitar su comunicación e integración, en los términos que determine el Comité Técnico Estatal de la Administración de Justicia Electrónica.",
+    "B": "No es necesario que sean compatibles entre sí siempre que esté asegurada su comunicación e integración en los términos que determine el Comité Técnico de la Administración de Justicia.",
+    "C": "Podrán ser compatibles entre sí siempre que esté asegurada su comunicación e integración en los términos que determine el Consejo General del Poder Judicial",
+    "D": "Deberán ser compatibles entre sí para facilitar la comunicación pero no la integración, en los términos que determine el Consejo General del Poder Judicial."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 63,
+   "pregunta": "Previamente a la destrucción de autos y expedientes judiciales, ¿por cuánto tiempo el Letrado de la Administración de Justicia concederá audiencia a las partes que estuvieron personadas para que interesen, en su caso, el desglose de aquellos documentos originales que hubiesen aportado o ejerciten los derechos que la Ley Orgánica del Poder Judicial les reconoce en los artículos 234 y 235?",
+   "opciones": {
+    "A": "Por un tiempo no inferior a cinco días.",
+    "B": "Por un tiempo no inferior a quince días.",
+    "C": "Por un tiempo no inferior a diez días.",
+    "D": "Por un tiempo no inferior a ocho días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 64,
+   "pregunta": "Según el artículo 478 de la Ley Orgánica del Poder Judicial, indique cuáles de estas funciones no son propias del Cuerpo de Auxilio judicial:",
+   "opciones": {
+    "A": "El registro y la clasificación de la correspondencia.",
+    "B": "La práctica de los actos de comunicación que consistan en notificaciones, citaciones, emplazamientos y requerimientos, en la forma prevista en las leyes procesales, a cuyo efecto ostentará capacidad de certificación.",
+    "C": "Como agente de la autoridad, proceder a la ejecución de embargos, lanzamientos y demás actos cuya naturaleza lo requiera.",
+    "D": "El desempeño de aquellas jefaturas que en las relaciones de puestos de trabajo de la Oficina judicial estén asignadas a este cuerpo, en la forma y condiciones que en las mismas se establezcan."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 65,
+   "pregunta": "Según del artículo 488.2 de la Ley Orgánica del Poder Judicial, los nombramientos de los funcionarios al servicio de la Administración de Justicia, una vez superado el proceso selectivo:",
+   "opciones": {
+    "A": "Se publicarán en el tablón de anuncios del Ministerio de Justicia.",
+    "B": "Desde que entró en vigor la Ley de Protección de Datos de carácter personal, en ningún caso serán publicados.",
+    "C": "Serán objeto de publicación, sucesivamente en el Boletín Oficial del Estado y en los Boletines o Diarios Oficiales de Comunidades Autónomas de origen de cada funcionario que haya superado el ejercicio.",
+    "D": "Serán objeto de publicación, simultáneamente, en el \"Boletín Oficial del Estado\" y en los Boletines o Diarios Oficiales de las Comunidades Autónomas con competencias asumidas."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 66,
+   "pregunta": "No se considerarán en servicio activo, los funcionarios que, de conformidad con el artículo 507 de la Ley Orgánica del Poder Judicial:",
+   "opciones": {
+    "A": "Accedan a la condición de miembro de las asambleas legislativas de las Comunidades Autónomas, aunque perciban retribuciones periódicas en el ejercicio de sus funciones.",
+    "B": "Presten sus servicios en las Cortes Generales, de conformidad con lo dispuesto en el Estatuto General de las mismas y no les corresponda quedar en otra situación.",
+    "C": "Accedan a puestos de trabajo de otras Administraciones Públicas, en tanto las relaciones de puestos de trabajo, contengan expresa previsión al efecto.",
+    "D": "Por razón de su condición de funcionarios presten servicios en organismos o entes públicos."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 67,
+   "pregunta": "Las diligencias finales de conformidad con el artículo 436 de la Ley de Enjuiciamiento Civil:",
+   "opciones": {
+    "A": "Se llevarán a cabo dentro del plazo de un mes.",
+    "B": "Se llevarán a cabo dentro del plazo de veinte días.",
+    "C": "Se llevarán a cabo dentro del plazo de veinte días, prorrogables por otros 20 días si la complejidad de las pruebas lo aconsejaren a juicio del Tribunal.",
+    "D": "Se llevarán a cabo dentro del plazo de diez días improrrogable."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 68,
+   "pregunta": "En la división judicial de la herencia, una vez practicadas las operaciones divisorias por el contador, ¿cuál de los siguientes enunciados es el correcto?:",
+   "opciones": {
+    "A": "Se emplazará por veinte días a las partes para que formulen oposición por escrito.",
+    "B": "Cuando se hubiere formalizado la oposición a las operaciones divisorias, el Letrado de la Administración de Justicia convocará a las partes a una comparecencia ante el Tribunal, que se celebrará dentro de los veinte días siguientes.",
+    "C": "Cuando se hubiere formalizado la oposición a las operaciones divisorias, el Letrado de la Administración de Justicia convocará al contador y a las partes a una comparecencia ante el Tribunal, que se celebrará dentro de los diez días siguientes.",
+    "D": "La sentencia que recaiga tendrá eficacia de cosa juzgada."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 69,
+   "pregunta": "Para solicitar medidas provisionales previas a la demanda de nulidad, separación o divorcio:",
+   "opciones": {
+    "A": "Es necesaria la intervención de abogado y procurador.",
+    "B": "Solo es necesaria la intervención de abogado.",
+    "C": "No es necesaria la intervención de abogado ni procurador, pero sí será necesaria dicha intervención para todo escrito y actuación posterior.",
+    "D": "No es necesaria la intervención de letrado ni procurador ni para el escrito inicial, ni en las actuaciones posteriores."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 70,
+   "pregunta": "Cuando se despache ejecución por los títulos previstos en los números 4.º, 5.º, 6.º y 7.º, así como por otros documentos con fuerza ejecutiva a que se refiere el número 9.º del apartado 2 del artículo 517 de la Ley de Enjuiciamiento Civil, ¿en cuál de los siguientes supuestos el ejecutado no podrá fundar su oposición a ella?",
+   "opciones": {
+    "A": "Prescripción y caducidad.",
+    "B": "Quita, espera o pacto o promesa de no pedir, que conste documentalmente.",
+    "C": "Transacción, siempre que conste en documento público.",
+    "D": "Concurrencia de culpas."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 71,
+   "pregunta": "En el procedimiento para el enjuiciamiento rápido de determinados delitos abierto el juicio oral, si el acusado solicitara la concesión de un plazo para la presentación de escrito de defensa, el Juez fijará prudencialmente el mismo dentro:",
+   "opciones": {
+    "A": "De los diez días siguientes.",
+    "B": "De los quince días siguientes.",
+    "C": "De los veinte días siguientes.",
+    "D": "De los cinco días siguientes."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 72,
+   "pregunta": "De acuerdo con lo dispuesto en el artículo 109 de la Ley de Jurisdicción Contencioso- administrativa, del escrito planteando la cuestión incidental en la ejecución de sentencias, el Letrado de la Administración de Justicia dará traslado a las partes para que aleguen lo que estimen procedente:",
+   "opciones": {
+    "A": "En el plazo común que no excederá de veinte días.",
+    "B": "En el plazo sucesivo que no excederá de veinte días.",
+    "C": "En el plazo común de un mes.",
+    "D": "En el plazo común de treinta días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 73,
+   "pregunta": "Según el artículo 97 de la Ley reguladora de la Jurisdicción Social en el proceso ordinario, el juez o tribunal dictará sentencia en el plazo de:",
+   "opciones": {
+    "A": "Quince días.",
+    "B": "Cinco días.",
+    "C": "Diez días.",
+    "D": "Veinte días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 74,
+   "pregunta": "De las afirmaciones que se indican sobre actuaciones judiciales indique cuál no está : comprendida en el artículo 229 de la Ley Orgánica del Poder Judicial: :",
+   "opciones": {
+    "A": "Las actuaciones judiciales serán predominantemente orales, sobre todo en materia criminal sin E perjuicio de su documentación.",
+    "B": "Las declaraciones, interrogatorios, testimonios, careos, y vistas se llevarán a efecto ante juez o tribunal con presencia o intervención, en su caso, de las partes y en audiencia pública, salvo lo dispuesto en la ley.",
+    "C": "Las actuaciones podrán realizarse a través de videoconferencia u otro sistema similar que permita la comunicación bidireccional y simultánea de la imagen y el sonido y la interacción visual, auditiva y verbal entre dos personas.",
+    "D": "El Letrado de la Administración de Justicia o tribunal que haya acordado la medida de videoconferencia no necesitará la identidad de las personas que intervengan, al ser conocedores de la parte."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 75,
+   "pregunta": "Según el artículo 149 de la Ley de Enjuiciamiento Civil, relativo a los actos de comunicación, indique cuál es la respuesta incorrecta:",
+   "opciones": {
+    "A": "Emplazamiento, para personarse y para actuar dentro de un plazo.",
+    "B": "Requerimiento, para ordenar, conforme a la ley, una conducta o inactividad.",
+    "C": "Oficio, para las comunicaciones con autoridades judiciales.",
+    "D": "Citaciones, cuando determinen lugar, fecha y hora para comparecer y actuar."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 76,
+   "pregunta": "Según el artículo 149 de la Ley de Enjuiciamiento Civil, el emplazamiento sirve:",
+   "opciones": {
+    "A": "Para personarse y para actuar dentro de un plazo.",
+    "B": "Para dar noticia de una resolución.",
+    "C": "Para determinar lugar, fecha y hora para comparecer y actuar.",
+    "D": "Para ordenar el libramiento de certificaciones o testimonios y la práctica de cualquier actuación."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 77,
+   "pregunta": "El Registro Civil se divide en:",
+   "opciones": {
+    "A": "Tres secciones.",
+    "B": "Cuatro secciones.",
+    "C": "Cinco secciones.",
+    "D": "Seis secciones."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 78,
+   "pregunta": "¿Qué Real Decreto regula la modernización de los archivos judiciales?",
+   "opciones": {
+    "A": "El 397/2003, de 18 de septiembre.",
+    "B": "El 937/2003, de 18 de septiembre.",
+    "C": "El 937/2003, de 18 de julio.",
+    "D": "El 937/2005, de 18 de julio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 79,
+   "pregunta": "Según el Real Decreto de modernización de los archivos judiciales y los articulos 287 y 473.3 de la Ley Orgánica del Poder Judicial, la ordenación, la custodia y conservación de los documentos corresponderá:",
+   "opciones": {
+    "A": "Al Presidente del Tribunal Superior de Justicia respectivo.",
+    "B": "Al Letrado de la Administración de Justicia.",
+    "C": "Al funcionario del Cuerpo de Auxilio Judicial.",
+    "D": "Al archivero adscrito al órgano por el Ministerio de Justicia o comunidad autónoma."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 80,
+   "pregunta": "Según recoge la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, la discriminación por embarazo o maternidad supone:",
+   "opciones": {
+    "A": "Discriminación personal directa.",
+    "B": "Discriminación indirecta por razón de sexo.",
+    "C": "Discriminación indirecta sexual.",
+    "D": "Discriminación directa por razón de sexo."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 81,
+   "pregunta": "El Consejo de Ministros es un órgano colegiado del gobierno al que, entre otras funciones, le corresponde:",
+   "opciones": {
+    "A": "Proponer al Congreso de los Diputados los estados de alarma y de excepción y declarar el estado de sitio.",
+    "B": "Proponer al Congreso de los Diputados los estados de alarma, de excepción y de sitio.",
+    "C": "Declarar los estados de alarma y de excepción y proponer al Rey la declaración del estado de sitio.",
+    "D": "Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 82,
+   "pregunta": "Los Subdelegados del Gobierno en las provincias son:",
+   "opciones": {
+    "A": "Órganos superiores con nivel de Secretario General.",
+    "B": "Órganos directivos con nivel de Director General.",
+    "C": "Órganos directivos con nivel de Subdirector General.",
+    "D": "Órganos superiores con nivel de Subsecretario."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 83,
+   "pregunta": "Según la Ley Orgánica del Poder Judicial, las Salas de lo Contencioso-administrativo de los Tribunales Superiores de Justicia conocerán;",
+   "opciones": {
+    "A": "Del recurso de casación para la unificación de doctrina y de casación en interés de ley en los casos previstos en la Ley reguladora de la Jurisdicción Contencioso-administrativa.",
+    "B": "De los recursos devolutivos que la ley establezca contra las resoluciones de los Juzgados Centrales de lo Contencioso-administrativo.",
+    "C": "En única instancia, de los recursos contencioso-administrativos contra actos y disposiciones del Consejo de Ministros.",
+    "D": "De la autorización para la entrada en los domicilios para la ejecución forzosa de actos de la Administración."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 84,
+   "pregunta": "¿A quién corresponde el reconocimiento y ejecución de las resoluciones que impongan sanciones pecuniarias penales transmitidas por las autoridades competentes de otros Estados miembros de la Unión Europea, cuando las mismas deban cumplirse en territorio español?",
+   "opciones": {
+    "A": "Al Juzgado de Instrucción.",
+    "B": "Al Juzgado Central de lo Penal.",
+    "C": "Al Juzgado de Vigilancia Penitenciaria.",
+    "D": "Al Juzgado de lo Penal."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 85,
+   "pregunta": "De conformidad con el artículo 456.6 de la Ley Orgánica del Poder Judicial, los Letrados de la Administración de Justicia, cuando así lo prevean las leyes procesales, tendrán competencias en las siguientes materias:",
+   "opciones": {
+    "A": "Ejecución, jurisdicción voluntaria, tramitación y, en su caso, resolución de los procedimientos monitorios y cambiarios, mediación, conciliación y cualesquiera otras que expresamente se prevean.",
+    "B": "Ejecución, jurisdicción voluntaria, tramitación y, en su caso, resolución de los procedimientos monitorios, mediación, conciliación y cualesquiera otras que expresamente se prevean.",
+    "C": "Ejecución, jurisdicción voluntaria, tramitación y, en su caso, resolución de los procedimientos monitorios e incapacitaciones de personas físicas, mediación, conciliación y cualesquiera otras que expresamente se prevean.",
+    "D": "Ejecución, jurisdicción voluntaria, tramitación y, en su caso, resolución de los procedimientos monitorios y filiación, mediación, conciliación y cualesquiera otras que expresamente se prevean."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 86,
+   "pregunta": "Los órganos superiores de gobierno del Cuerpo de Letrados de la Administración de Justicia son, por orden jerárquico, los siguientes:",
+   "opciones": {
+    "A": "El Ministro de Justicia, el Secretario de Justicia y el Secretario de Gobierno.",
+    "B": "El Secretario General de la Administración de Justicia, los Secretarios de Gobierno y los Secretarios Coordinadores Provinciales.",
+    "C": "El Presidente del Consejo General del Poder Judicial, los Secretarios de Gobierno y los Secretarios Coordinadores Provinciales.",
+    "D": "El Secretario General de la Administración de Justicia, el Presidente del Tribunal Superior de Justicia y el Secretario de Gobierno."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 87,
+   "pregunta": "De acuerdo con lo establecido en el artículo 494 de la Ley Orgánica del Poder Judicial, la autoridad competente para rehabilitar en el ejercicio de sus funciones a un funcionario que hubiera perdido su condición será:",
+   "opciones": {
+    "A": "El Ministro de Justicia.",
+    "B": "El Rey a propuesta del Ministro de Justicia.",
+    "C": "El Presidente del Gobierno a propuesta del Ministro de Justicia.",
+    "D": "El Presidente del Consejo General del Poder Judicial."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 88,
+   "pregunta": "Según el artículo 521 de la Ley Orgánica del Poder Judicial, no se considerará centro de destino:",
+   "opciones": {
+    "A": "Cada una de las Fiscalías o Adscripciones de Fiscalías.",
+    "B": "Mutualidad General Judicial.",
+    "C": "Cada Oficina judicial de apoyo directo a Juzgados de Paz de más de 7.000 habitantes o menos de 7.000 habitantes, dotados de plantilla funcionarial en razón de su carga de trabajo.",
+    "D": "Cada Oficina judicial de apoyo directo a la Dirección General del Ministerio de Justicia."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 89,
+   "pregunta": "De acuerdo con el artículo 532 de la Ley Orgánica del Poder Judicial, los concursos",
+   "opciones": {
+    "A": "Serán convocados y resueltos por el Ministerio de Administraciones Públicas en su ámbito territorial, procurando que las convocatorias y su resolución interfieran en los resultados de los concursos convocados por las respectivas Administraciones.",
+    "B": "Serán convocados y resueltos por cada Administración competente en su ámbito territorial, procurando que las convocatorias y su resolución no interfieran en los resultados de los concursos convocados por las respectivas Administraciones.",
+    "C": "Serán convocados y resueltos por el Tribunal Superior de Justicia en su ámbito territorial.",
+    "D": "Serán convocados y resueltos por el Consejo General del Poder Judicial procurando que las convocatorias y su resolución no interfieran en los resultados de los concursos convocados por las respectivas Administraciones."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 90,
+   "pregunta": "En el proceso monitorio, si el deudor no atendiere el requerimiento de pago o no compareciere:",
+   "opciones": {
+    "A": "El juez dictará auto dando por terminado el proceso monitorio y el Letrado de la Administración de Justicia dará traslado al acreedor para que formule demanda de ejecución.",
+    "B": "El Letrado de la Administración de Justicia dictará decreto dando por terminado el proceso monitorio y dará traslado al deudor para que formule demanda de ejecución.",
+    "C": "El Letrado de la Administración de Justicia dictará decreto dando por terminado el proceso monitorio y dará traslado al acreedor para que inste el despacho de ejecución, bastando para ello con la mera solicitud, una vez transcurrido el plazo de veinte días previsto en el artículo 548 de la Ley de Enjuiciamiento Civil.",
+    "D": "El Letrado de la Administración de Justicia dictará decreto dando por terminado el proceso monitorio y dará traslado al acreedor para que inste el despacho de ejecución, bastando para ello con la mera solicitud, sin necesidad de que transcurra el plazo de veinte días previsto en el artículo 548 de la Ley de Enjuiciamiento Civil."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 91,
+   "pregunta": "En el acto de la audiencia previa del juicio ordinario del artículo 414.4 de la Ley de Enjuiciamiento Civil, si no comparece el abogado del demandante:",
+   "opciones": {
+    "A": "Se hará constar en el acta y el Tribunal sobreseerá el proceso por medio de providencia, ordenando el archivo del procedimiento.",
+    "B": "Se hará constar en el acta y por el Letrado de la Administración de Justicia se dictará Decreto de sobreseimiento del proceso, ordenando el archivo de las actuaciones.",
+    "C": "Se sobreseerá el proceso, salvo que el demandado alegare interés legítimo en la continuación del procedimiento para que se dicte sentencia sobre el fondo.",
+    "D": "Se continuará en todo caso con la audiencia previa si estuviera presente el procurador del demandante."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 92,
+   "pregunta": "Según el artículo 770 de la Ley de Enjuiciamiento Civil, en los procesos matrimoniales:",
+   "opciones": {
+    "A": "Las pruebas que no puedan practicarse en el acto de la vista se practicarán dentro del plazo que el Tribunal señale, que no podrá exceder de treinta días.",
+    "B": "Las pruebas que no puedan practicarse en el acto de la vista se practicarán dentro del plazo que el Tribunal señale, que no podrá exceder de veinte días.",
+    "C": "Las pruebas deberán practicarse todas en el acto de la vista.",
+    "D": "Las pruebas que no puedan practicarse en el acto de la vista se practicarán, a petición del Ministerio Fiscal, dentro del plazo improrrogable de veinte días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 93,
+   "pregunta": "El Tribunal del Jurado no será competente para el conocimiento y fallo de los siguientes delitos:",
+   "opciones": {
+    "A": "Prevaricación.",
+    "B": "Cohecho.",
+    "C": "Malversación de caudales públicos.",
+    "D": "De la infidelidad en la custodia de presos."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 94,
+   "pregunta": "En el recurso contencioso-administrativo, una de las siguientes respuestas, relacionadas con la formulación de la demanda, es falsa. Señale cuál:",
+   "opciones": {
+    "A": "Recibido el expediente administrativo en el Juzgado o Tribunal y comprobados, y en su caso completados, los emplazamientos, por el Letrado de la Administración de Justicia se acordará que se entregue al recurrente para que se deduzca la demanda.",
+    "B": "La entrega del expediente se efectuará en original o copia por el Magistrado.",
+    "C": "El plazo para que se deduzca la demanda será de veinte días, salvo que concurra alguno de los supuestos del artículo 51 de la Ley de Jurisdicción Contencioso Administrativa.",
+    "D": "Cuando los recurrentes fuesen varios, y aunque no actuasen bajo una misma dirección, la demanda se formulará simultáneamente por todos ellos."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 95,
+   "pregunta": "En el procedimiento para la Protección de los Derechos Fundamentales de la Persona de la Jurisdicción Contencioso-administrativa al remitir el expediente, el órgano administrativo emplazará a todos los que aparezcan como interesados en el mismo para que puedan comparecer como demandados en el Juzgado o Sala en el plazo de:",
+   "opciones": {
+    "A": "Diez días.",
+    "B": "Cinco días.",
+    "C": "Veinte días.",
+    "D": "Quince días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 96,
+   "pregunta": "Según el artículo 131 de la Ley de Enjuiciamiento Civil, ¿qué recurso cabe contra las resoluciones de habilitación de días y horas inhábiles?.",
+   "opciones": {
+    "A": "No se admitirá recurso alguno.",
+    "B": "Recurso de apelación.",
+    "C": "Recurso de reposición.",
+    "D": "Recurso de revisión."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 97,
+   "pregunta": "Indique la respuesta correcta en relación al Registro Central de Rebeldes Civiles:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia una vez condenada la parte dirigirá escrito al mismo donde constará la fecha de inicio y finalización de la condena.",
+    "B": "El Letrado de la Administración de Justicia remitirá la sentencia a fin de que procedan a la anotación de la misma.",
+    "C": "El Letrado de la Administración de Justicia una vez practicadas todas las averiguaciones de domicilio del demandado y hubieren resultado infructuosas ordenará que se comunique el nombre del demandado y demás datos de identidad a dicho registro con sede en el Ministerio de Justicia.",
+    "D": "El Letrado de la Administración de Justicia una vez practicadas todas las averiguaciones de domicilio del demandado y hubieren resultado infructuosas ordenará que se comunique a dicho registro el nombre del demandado y demás datos de identidad a dicho registro con sede en el Tribunal Superior de Justicia de la Comunidad."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 98,
+   "pregunta": "Según el artículo 165 de la Ley de Enjuiciamiento Civil, cuando los actos de comunicación hayan de practicarse por tribunal distinto del que los hubiere ordenado, estos se cumplimentarán en un plazo no superior a:",
+   "opciones": {
+    "A": "Diez días, contados a partir de su recepción.",
+    "B": "Veinte días, contados a partir de su recepción.",
+    "C": "Un mes, contados a partir de su recepción.",
+    "D": "Dos meses, contados a partir de su recepción."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 99,
+   "pregunta": "Según la Ley Orgánica del Poder Judicial, el año judicial, período ordinario de actividad de los Tribunales, se extenderá desde:",
+   "opciones": {
+    "A": "El 1 de septiembre, o el día siguiente hábil, hasta el 31 de julio de cada año natural.",
+    "B": "El 31 de septiembre, o el día siguiente hábil, hasta el 31 de julio de cada año natural.",
+    "C": "El 1 de agosto, o el día siguiente hábil, hasta el 31 de julio de cada año natural.",
+    "D": "El 15 de septiembre, o el día siguiente hábil, hasta el 15 de julio de cada año natural."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 100,
+   "pregunta": "Conforme al artículo 161.2 de la Ley de Enjuiciamiento Civil, ¿qué efectos tendrá la comunicación cuando el destinatario de la misma sea hallado en el domicilio y se niegue a recibir la copia de la resolución o la cédula o no quiera firmar la diligencia acreditativa de la : entrega?",
+   "opciones": {
+    "A": "El funcionario que asuma su práctica hará constar esta circunstancia en la diligencia negativa de comunicación, procediéndose de conformidad con lo establecido en el artículo 156 de la Ley de Enjuiciamiento Civil. l",
+    "B": "El funcionario que asuma su práctica hará constar esta circunstancia en la diligencia, junto con el día y la hora en que se intentó la comunicación, intento que se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes.",
+    "C": "El funcionario que asuma su práctica le hará saber que la copia de la resolución o la cédula queda a su disposición en la oficina judicial, produciéndose los efectos de la comunicación, de todo lo cual quedará E constancia en la diligencia.",
+    "D": "El funcionario que asuma su práctica hará constar esta circunstancia en la diligencia, junto con el día y la hora en que se intentó la comunicación, ordenando el Letrado de la Administración de Justicia que la comunicación se lleve a cabo mediante edictos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 101,
+   "pregunta": "Según el artículo 66.2 de la Constitución Española, la potestad Legislativa del Estado recae en:",
+   "opciones": {
+    "A": "El Congreso.",
+    "B": "Las Cortes Generales.",
+    "C": "El Gobierno.",
+    "D": "El Consejo General del Poder Judicial."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 102,
+   "pregunta": "Según la Ley 40/2015, de 1 octubre de Régimen Jurídico del Sector Público, los Delegados del Gobierno:",
+   "opciones": {
+    "A": "Representan al Gobierno de la Nación en el territorio de la respectiva Provincia.",
+    "B": "Representan al Gobierno de la Nación en el territorio de la respectiva Comunidad Autónoma.",
+    "C": "Representan al Gobierno de la Comunidad Autónoma en el territorio de la respectiva Provincia.",
+    "D": "Representan al Gobierno de la Comunidad Autónoma en el territorio de la respectiva Localidad."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 103,
+   "pregunta": "Según establece el artículo 14 del Tratado de la Unión Europea, el Parlamento Europeo:",
+   "opciones": {
+    "A": "Ejercerá conjuntamente con el Consejo la función legislativa y la función presupuestaria.",
+    "B": "Ejercerá conjuntamente con la Comisión Europea la función legislativa y la función presupuestaria.",
+    "C": "Ejercerá conjuntamente con el Consejo de la Unión Europea la función legislativa y la función ejecutiva.",
+    "D": "Ejercerá conjuntamente con el Consejo la función económica y la función presupuestaria."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 104,
+   "pregunta": "¿Qué órgano judicial tiene competencia en el orden civil y penal?",
+   "opciones": {
+    "A": "El Juzgado de Primera Instancia.",
+    "B": "El Juzgado de Instrucción.",
+    "C": "El Juzgado de Violencia sobre la Mujer.",
+    "D": "El Juzgado Contencioso-Administrativo."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [
+  "transcrito de un PDF escaneado (una sola lectura OCR, revisada a mano en los puntos dudosos y contrastada con la plantilla definitiva)"
+ ]
+}
