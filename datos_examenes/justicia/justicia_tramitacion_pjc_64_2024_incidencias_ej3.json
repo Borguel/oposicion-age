@@ -5,7 +5,7 @@
  "ejercicio": "3",
  "modelo": "",
  "notas": "ejercicio de ofimática (Windows/Office)",
- "enunciado_caso": "Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 1 | 5 MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES Convocatoria: Orden PJC/64/2024, de 25 de enero Pruebas Selectivas para ingreso en el Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, Acceso Libre Tercer ejercicio de incidencias (Microsoft Word 2019) 12 de diciembre de 2024 INSTRUCCIONES: 1. Utilice exclusivamente bolígrafo negro o azul. Lea detenidamente antes de comenzar las instrucciones que figuran al dorso de la hoja de respuestas. 2. NO ABRA ESTE CUESTIONARIO HASTA QUE SE LE INDIQUE. 3. Todas las preguntas de este cuestionario tienen el mismo valor y una sola respuesta correcta. 4. Se calificará de 0 a 20 puntos. Sólo se calificarán las respuestas marcadas en la “Hoja de respuestas” y siempre que se tengan en cuenta estas instrucciones y las contenidas en la propia hoja de respuestas. 5. Las preguntas acertadas se valorarán con 1 punto y las preguntas no acertadas y las que contengan respuestas múltiples descontarán 0,25 puntos. Las preguntas no contestadas y aquellas en las que las marcas o correcciones efectuadas ofrezcan la conclusión de que \"no hay opción de respuesta válida\" no serán puntuadas. 6. Compruebe siempre que el número de respuesta que señale en la “Hoja de respuestas” es el que corresponde con el número de pregunta de este cuestionario (de la 117 a la 136). 7. Tenga en cuenta que las preguntas 137, 138, 139, y 140 son de reserva y sólo serán puntuadas en caso de anulaciones y siguiendo el orden que expresamente se indica en el enunciado de cada pregunta. 8. Recuerde que el tiempo de realización de este ejercicio es de 40 minutos. 9. No olvide firmar en la hoja de respuestas en el lugar reservado al efecto. - Este cuestionario es propiedad del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes. No se permite la reproducción total o parcial de este cuestionario incluso citando la procedencia. Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 2 | 5",
+ "enunciado_caso": "Administración de Justicia, Acceso Libre Tercer ejercicio de incidencias (Microsoft Word 2019) 12 de diciembre de 2024 INSTRUCCIONES: 1. Utilice exclusivamente bolígrafo negro o azul. Lea detenidamente antes de comenzar las instrucciones que figuran al dorso de la hoja de respuestas. 2. NO ABRA ESTE CUESTIONARIO HASTA QUE SE LE INDIQUE. 3. Todas las preguntas de este cuestionario tienen el mismo valor y una sola respuesta correcta. 4. Se calificará de 0 a 20 puntos. Sólo se calificarán las respuestas marcadas en la “Hoja de respuestas” y siempre que se tengan en cuenta estas instrucciones y las contenidas en la propia hoja de respuestas. 5. Las preguntas acertadas se valorarán con 1 punto y las preguntas no acertadas y las que contengan respuestas múltiples descontarán 0,25 puntos. Las preguntas no contestadas y aquellas en las que las marcas o correcciones efectuadas ofrezcan la conclusión de que \"no hay opción de respuesta válida\" no serán puntuadas. 6. Compruebe siempre que el número de respuesta que señale en la “Hoja de respuestas” es el que corresponde con el número de pregunta de este cuestionario (de la 117 a la 136). 7. Tenga en cuenta que las preguntas 137, 138, 139, y 140 son de reserva y sólo serán puntuadas en caso de anulaciones y siguiendo el orden que expresamente se indica en el enunciado de cada pregunta. 8. Recuerde que el tiempo de realización de este ejercicio es de 40 minutos. 9. No olvide firmar en la hoja de respuestas en el lugar reservado al efecto. - Este cuestionario es propiedad del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes. No se permite la reproducción total o parcial de este cuestionario incluso citando la procedencia.",
  "preguntas": [
   {
    "numero": 117,
@@ -98,7 +98,7 @@
     "A": "Ctrl+Intro",
     "B": "Ctrl+S",
     "C": "Ctrl+J",
-    "D": "Ctrl+Espacio Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 3 | 5"
+    "D": "Ctrl+Espacio"
    },
    "respuesta_correcta": "D",
    "anulada": false,
@@ -182,7 +182,7 @@
     "A": "Datos.",
     "B": "Diseño.",
     "C": "Propiedades.",
-    "D": "Presentación. Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 4 | 5"
+    "D": "Presentación."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -266,7 +266,7 @@
     "A": "Alrededor de la imagen aparecen controladores de selección (círculos blancos) y la pestaña contextual “Formato” está seleccionada en la cinta de opciones. Para modificar las dimensiones de una imagen arrastre uno de los controladores de ángulo.",
     "B": "Pinchar la pestaña contextual “Diseño” y “Modificación imagen”.",
     "C": "Pinchar la pestaña contextual “Insertar” y pinchar “Imágenes”, y después “Modificar tamaño”.",
-    "D": "Pinchar en la pestaña contextual “Insertar”; pinchar “Imágenes” y después “Modificar márgenes”. Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 5 | 5"
+    "D": "Pinchar en la pestaña contextual “Insertar”; pinchar “Imágenes” y después “Modificar márgenes”."
    },
    "respuesta_correcta": "A",
    "anulada": false,

@@ -181,6 +181,24 @@ def test_pie_de_pagina_con_letras_separadas_y_rotulo_de_reserva_partido():
     assert ex._limpiar("PREGUNTAS DE RESERVA") == "RESERVA"
 
 
+def test_pie_de_pagina_en_orden_inverso_de_tramitacion_2024():
+    assert ex._limpiar("Provincia. E j e r c i c i o 1 T r a m i t a c i ó n, t u r n o l i b r e - P á g i n a 4 | 21") == "Provincia."
+    assert ex._limpiar("Ministerio Fiscal. E J E R C I C I O 2 C A S O P R Á C T I C O P á g i n a 3 | 4") == "Ministerio Fiscal."
+    assert ex._limpiar("El Ministerio Fiscal. Primer ejercicio.- Test.- Tramitación PA, turno libre.- Página 7 | 17") == "El Ministerio Fiscal."
+    assert ex._limpiar("Ctrl+P Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 3 | 5") == "Ctrl+P"
+
+
+def test_ninguna_opcion_cargada_lleva_pie_de_pagina():
+    import glob
+    import json
+    import os
+    import re
+    for ruta in glob.glob(os.path.join(os.path.dirname(ex.__file__), "datos_examenes", "justicia", "justicia_*.json")):
+        texto = open(ruta, encoding="utf-8").read()
+        assert not re.search(r"P\s?á\s?g\s?i\s?n\s?a\s*\d+\s*\|\s*\d+", texto), os.path.basename(ruta)
+        json.loads(texto)
+
+
 def test_la_inicial_de_un_nombre_propio_no_es_una_opcion():
     c = ex.parsear_cuadernillo("1.- D. Eduardo podrá proponer reconvención:\na) Sí.\nb) No.\nc) Quizá.\nd) Nunca.\n"
                                "2.- Otra pregunta:\na) Uno.\nb) Dos.\nc) Tres.\nd) Cuatro.\n")

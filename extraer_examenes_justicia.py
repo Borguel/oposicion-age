@@ -140,6 +140,10 @@ def texto_pdf(ruta, quitar_espacios_falsos=False):
 
 # Pie de página de Tramitación 2024-2025 (letras separadas): «P á g i n a 8 | 14 EJERCICIO 1 TEST A TRAMITACION LIBRE»
 _PIE_PAGINA = re.compile(r"P\s*á\s*g\s*i\s*n\s*a\s*\d+\s*\|\s*\d+\s*EJERCICIO\s*\d[^\n]*?TRAMITACI[OÓ]N\s*LIBRE", re.IGNORECASE)
+# Variante inversa (Tramitación 2024, incidencias): «E j e r c i c i o 1 T r a m i t a c i ó n, t u r n o l i b r e - P á g i n a 7 | 21»
+_PIE_PAGINA_2 = re.compile(r"E\s*j\s*e\s*r\s*c\s*i\s*c\s*i\s*o\s*\d[^\n|]*?P\s*á\s*g\s*i\s*n\s*a\s*\d+\s*\|\s*\d+", re.IGNORECASE)
+# «Primer ejercicio.- Test.- Tramitación PA, turno libre.- Página 7 | 17» / «Tercer ejercicio.-Word 2019.- Tramitación, turno libre.- Página 3 | 5»
+_PIE_PAGINA_3 = re.compile(r"(?:Primer|Segundo|Tercer)\s+ejercicio\s*\.?\s*-[^|\n]*?P[áa]gina\s*\d+\s*\|\s*\d+", re.IGNORECASE)
 
 
 # Cabecera de página de los cuadernillos de la estabilización 2022 («MINISTERIO DE LA PRESIDENCIA… / Pruebas selectivas… /
@@ -152,6 +156,8 @@ def _limpiar(texto):
     if _CABECERA.match(texto):
         return ""
     texto = _PIE_PAGINA.sub(" ", texto)
+    texto = _PIE_PAGINA_2.sub(" ", texto)
+    texto = _PIE_PAGINA_3.sub(" ", texto)
     texto = unicodedata.normalize("NFC", texto)
     texto = texto.replace(" ", " ").replace("​", "")
     texto = re.sub(r"[ \t]+", " ", texto)
