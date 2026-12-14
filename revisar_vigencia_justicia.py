@@ -64,13 +64,14 @@ def _prompt(d, texto_legal, general=False):
     )
 
 
-def main(general=None):
+def main(general=None, cuerpo=None):
     """general: expresión regular sobre la convocatoria (p. ej. «^JUS/»): revisa TODAS las preguntas de esas
     convocatorias antiguas, no solo las afectadas por la LO 1/2025."""
     db = _init()
     if general:
         docs = [(c, i, d) for c, i, d in carga.construir_documentos()
-                if d.get("tipo") == "pregunta" and not d.get("anulada") and re.search(general, d.get("convocatoria", ""))]
+                if d.get("tipo") == "pregunta" and not d.get("anulada") and re.search(general, d.get("convocatoria", ""))
+                and (not cuerpo or c == f"examenes_oficiales_{cuerpo}")]
     else:
         docs = [(c, i, d) for c, i, d in carga.construir_documentos() if d.get("revisar_vigencia")]
     print(f"Preguntas a revisar: {len(docs)}")
@@ -101,4 +102,6 @@ if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--general", help="regex de convocatoria: revisa todas sus preguntas (p. ej. '^JUS/')")
-    sys.exit(main(ap.parse_args().general))
+    ap.add_argument("--cuerpo", help="solo esta oposición (p. ej. AUXILIO_JUDICIAL)")
+    a = ap.parse_args()
+    sys.exit(main(a.general, a.cuerpo))

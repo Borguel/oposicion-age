@@ -1,0 +1,600 @@
+{
+ "cuerpo": "Auxilio Judicial (C2)",
+ "convocatoria": "JUS/1327/2022 (estabilización)",
+ "examen": "incidencias",
+ "ejercicio": "2",
+ "modelo": "",
+ "notas": "casos prácticos de diligencia judicial",
+ "enunciado_caso": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES PruebasselectivasparaingresoenelCuerpodeAuxilioJudicialdelaAdministracióndeJusticia Convocatoria:OrdenJUS/1327/2022,de30dediciembrede2022 Examendeincidencias-Segundoejercicio Día24deabrilde2024 EJERCICIO PRÁCTICO Nº 1 Doña Irene García domiciliada en la ciudad de Madrid, tiene una relación comercial con Don Adrián Muñoz domiciliado en la ciudad de Toledo, por la que este último contrajo una deuda de 20.000 euros con ella. Para pagar dicha cantidad, Adrián Muñoz emitió una letra de cambio intervenida en la Notaría de Cuenca, fijando su vencimiento en el plazo de un mes. Llegado el día de cobro, Irene intentó cobrar la misma sin éxito. Para reclamar dicha cantidad Irene decide acudir a los Tribunales e interponer procedimiento cambiario dirigido frente a Adrián. En un trámite del procedimiento, se señala para que tenga lugar diligencia de embargo de los bienes que pudieran existir en el domicilio de Adrián. Por el Juzgado se procede a practicar dicha diligencia, embargando los siguientes bienes titularidad del demandado: • 3000 euros en efectivo. • Joyas del demandado por un valor aproximado de 4.000 euros. En dicha diligencia de embargo se plantea la duda del embargo de varios muebles antiguos que el demandado manifiesta que han sido adquiridos en una tienda de antigüedades, sin querer facilitar información sobre el precio pagado por dichos muebles, pero que pueden tener un elevado valor en el mercado.",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "De conformidad con el artículo 821.1 de la Ley de Enjuiciamiento Civil, el juicio cambiario se iniciará mediante:",
+   "opciones": {
+    "A": "Demanda sucinta a la que se acompañará el título cambiario.",
+    "B": "Demanda a la que se acompañaran las facturas reclamadas y documentos que acrediten la relación comercial con el demandado.",
+    "C": "Impreso normalizado pudiendo aportar el título cambiario antes de que se dicte resolución admitiendo el procedimiento.",
+    "D": "Petición inicial a la que se acompañará el título cambiario."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "El juzgado competente para conocer de dicho procedimiento sería:",
+   "opciones": {
+    "A": "El Juzgado de 1ª Instancia que por turno corresponda de Madrid.",
+    "B": "El Juzgado de 1ª Instancia que por turno corresponda de Cuenca.",
+    "C": "El Juzgado de 1ª Instancia que por turno corresponda de Toledo.",
+    "D": "El Juzgado de 1ª Instancia que las partes hayan pactado que conozca del asunto."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "La resolución por la que se controla la corrección formal del título cambiario corresponde:",
+   "opciones": {
+    "A": "Al Tribunal por medio de providencia.",
+    "B": "Al Letrado de la Administración de Justicia por decreto.",
+    "C": "Al Juzgado por auto.",
+    "D": "No se revisa la corrección formal del título cambiario, sino la firma que figura en el endoso de dicho título."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "De conformidad con el artículo 821.2 párrafo 1 de la Ley de Enjuiciamiento Civil entre las medidas que se adopten en la resolución que admite el procedimiento figuran:",
+   "opciones": {
+    "A": "Requerir al deudor para que pague al peticionario o se oponga en un plazo de diez días.",
+    "B": "Requerir al deudor para que pague al peticionario con emplazamiento para contestación en un plazo de diez días.",
+    "C": "Requerir al deudor para que pague el peticionario con emplazamiento para contestación en un plazo de veinte días.",
+    "D": "Requerir al deudor para que pague en el plazo de diez días."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "En la resolución que admite el juicio cambiario, de conformidad con el artículo 821 de la Ley de Enjuiciamiento Civil, ¿se podría acordar el embargo de bienes del demandado?:",
+   "opciones": {
+    "A": "No se podrá acordar embargo al no ser un procedimiento de ejecución.",
+    "B": "Se podrá acordar embargo preventivo de los bienes del deudor si no atendiera al requerimiento de pago.",
+    "C": "Se podrá acordar el embargo definitivo de los bienes del deudor por la cantidad que figure en el título ejecutivo.",
+    "D": "Se podrá acordar el embargo preventivo de los bienes del deudor por la cantidad que figure en el título ejecutivo, más otra para intereses de demora, gastos y costas."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "Contra la resolución que deniegue la adopción de las medidas referidas en las dos preguntas anteriores, de conformidad con el artículo 821.3 de la Ley de Enjuiciamiento Civil se podrá interponer:",
+   "opciones": {
+    "A": "Recurso de apelación.",
+    "B": "Recurso de revisión.",
+    "C": "No cabrá recurso, pudiendo oponerse a la resolución.",
+    "D": "Solo se podrá interponer recurso de reposición. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES PruebasselectivasparaingresoenelCuerpodeAuxilioJudicialdelaAdministracióndeJusticia Convocatoria:OrdenJUS/1327/2022,de30dediciembrede2022 Examendeincidencias-Segundoejercicio Día24deabrilde2024"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "Según el artículo 152 de la Ley de Enjuiciamiento Civil, si por la parte demandante se solicitase que su procurador pueda realizar el acto de requerimiento de pago al demandado mediante escrito dirigido al Juzgado después de interponer el procedimiento cambiario:",
+   "opciones": {
+    "A": "No podrá realizar el acto de comunicación el procurador, debiendo haber realizado dicha solicitud en el escrito que inicia el procedimiento judicial.",
+    "B": "El procurador solo podrá realizar el acto de comunicación a quienes estén personados en el proceso con representación de aquel.",
+    "C": "Podrá realizar dicho acto de comunicación, debiendo documentar la diligencia con la firma de dos testigos.",
+    "D": "Podrá realizar el acto de comunicación pidiendo la modificación del régimen inicial de forma motivada y concurriendo justa causa."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "Si en el momento del requerimiento de pago, Adrián quiere efectuar manifestaciones en relación a dicho requerimiento:",
+   "opciones": {
+    "A": "No podrá realizar manifestaciones, debiendo presentar escrito dirigido al Juzgado que conozca del procedimiento con dichas manifestaciones.",
+    "B": "Podrá efectuar manifestaciones si se hubiera mandado en la resolución judicial.",
+    "C": "Podrá efectuar manifestaciones, consignándola sucintamente en la diligencia de requerimiento.",
+    "D": "Podrá efectuar manifestaciones, pero sin consignarse las mismas en las diligencias de requerimiento."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "Personado el funcionario de auxilio judicial en el domicilio de Adrián para realizar la diligencia de requerimiento de pago, solo encuentra al hijo del demandado, quien le manifiesta que tiene trece años. ¿Cómo efectuará la entrega del acto de comunicación?",
+   "opciones": {
+    "A": "Podrá practicar la diligencia con el hijo del demandado.",
+    "B": "Podrá practicar la diligencia con un vecino del demandado, apercibiéndole en la diligencia de la obligación que contrae de entregársela al demandado a la mayor brevedad posible.",
+    "C": "Podrá depositar la documentación en sobre cerrado en el buzón del demandado, si figura su nombre en el mismo y haciendo constar dicha circunstancia en la diligencia.",
+    "D": "Podrá entregársela al conserje de la finca en sobre cerrado."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "Si Adrián atendiere al requerimiento de pago y pagare la cantidad reclamada:",
+   "opciones": {
+    "A": "Deberá pagar las costas, salvo que justifique que por causa que no le sea imputable no pudo efectuar el pago antes de que el acreedor promoviera el juicio cambiario.",
+    "B": "Las costas serán pagadas por mitad.",
+    "C": "No tendrá que pagar las costas al haber cumplido el requerimiento de pago.",
+    "D": "Las costas serán a cargo del deudor."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "¿A quién corresponde documentar y ejecutar la diligencia de embargo que se detalla en el enunciado?:",
+   "opciones": {
+    "A": "Tanto la documentación como la ejecución del embargo corresponde al funcionario de auxilio judicial, pudiendo realizar la diligencia solo dicho funcionario, si el Letrado de la Administración de Justicia lo acordara por razones de urgencia en el procedimiento.",
+    "B": "Tanto la documentación como la ejecución del embargo corresponde la funcionaria de gestión procesal, pudiendo realizar la diligencia solo dicho funcionario, si el Letrado de la Administración de Justicia lo acordara por razones de urgencia en el procedimiento.",
+    "C": "La documentación corresponde al funcionario de gestión procesal y la ejecución de la diligencia de embargo al funcionario de auxilio judicial.",
+    "D": "La documentación corresponde al funcionario de auxilio judicial y la ejecución de la diligencia de embargo al funcionario de gestión procesal."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "En el acto de la vista del procedimiento se produce un altercado entre las partes, ¿a quién corresponde mantener el orden en la Sala?",
+   "opciones": {
+    "A": "Al Juez.",
+    "B": "Al Letrado de la Administración de Justicia.",
+    "C": "Al funcionario de Auxilio Judicial.",
+    "D": "Al personal de seguridad adscrito al Juzgado. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES PruebasselectivasparaingresoenelCuerpodeAuxilioJudicialdelaAdministracióndeJusticia Convocatoria:OrdenJUS/1327/2022,de30dediciembrede2022 Examendeincidencias-Segundoejercicio Día24deabrilde2024"
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 117,
+   "pregunta": "Respecto al embargo de los 3000 euros en efectivo, de conformidad con el artículo 621.1 de la Ley de Enjuiciamiento Civil, dicha cantidad:",
+   "opciones": {
+    "A": "Se entregará directamente al ejecutante.",
+    "B": "Se ingresará en la Cuenta de Depósitos y Consignaciones.",
+    "C": "Se nombrará depositario judicial de la misma.",
+    "D": "Se nombrará administrador judicial de los mismos para rentabilizar dicha cantidad."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 118,
+   "pregunta": "En el presente caso, en relación al embargo de las joyas que estaban en poder de Adrián, de conformidad con el artículo 626.4 de la Ley de Enjuiciamiento Civil ¿se podrá nombrar a un tercero como depositario?",
+   "opciones": {
+    "A": "No, debe nombrarse depositario judicial al acreedor.",
+    "B": "No, debe nombrarse depositario judicial al deudor.",
+    "C": "No, deben depositarse las joyas en un establecimiento público o privado que resulte más adecuado.",
+    "D": "Si, oyendo previamente al acreedor ejecutante."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 119,
+   "pregunta": "Entre las obligaciones del depositario se encuentran:",
+   "opciones": {
+    "A": "Conservar los bienes con la debida diligencia a disposición del Letrado de la Administración de Justicia, a exhibirlos en las condiciones que el Tribunal le indique y a entregárselos a la persona que éste indique.",
+    "B": "Conservar los bienes con la debida diligencia a disposición del Letrado de la Administración de Justicia, a exhibirlos en las condiciones que dicho Letrado le indique y a entregarlos a la persona que éste indique.",
+    "C": "Conservar los bienes con la debida diligencia a disposición del Tribunal, a exhibirlos en la condición que dicho Tribunal le indique y a entregárselos a la persona que éste indique.",
+    "D": "Conservar los bienes con la debida diligencia a disposición del Tribunal, a exhibirlos en las condiciones que el Letrado de la Administración de Justicia le indique y a entregárselos a la persona que éste indique."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 120,
+   "pregunta": "Si Adrián se opusiera al procedimiento cambiario, ¿cómo se efectuará dicha oposición?:",
+   "opciones": {
+    "A": "Por comparecencia en el Juzgado que conozca del asunto en los diez días siguientes al requerimiento de pago.",
+    "B": "Por escrito de oposición en un plazo de diez días siguientes al requerimiento de pago.",
+    "C": "Por demanda sucinta en el plazo de veinte días siguientes al requerimiento de pago.",
+    "D": "Por demanda en el plazo de diez días siguientes al requerimiento de pago."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 121,
+   "pregunta": "Presentada la oposición por el demandado:",
+   "opciones": {
+    "A": "Por el Letrado de la Administración de Justicia se citará a las partes a vista.",
+    "B": "El Tribunal resolverá por auto, si las partes no consideran necesaria la celebración de vista.",
+    "C": "El letrado de la Administración de Justicia dará traslado de la oposición al acreedor para que lo impugnare en un plazo de diez días.",
+    "D": "El Tribunal resolverá por sentencia, si las partes no consideran necesaria la celebración de vista."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 122,
+   "pregunta": "Si Adrián no se opusiera al juicio cambiario, ¿cómo continuaría el procedimiento?:",
+   "opciones": {
+    "A": "El Juez dictará sentencia teniéndolo por allanado.",
+    "B": "El Letrado de la Administración de Justicia dictará decreto finalizando el juicio cambiario.",
+    "C": "El Juzgado despachará ejecución por las cantidades reclamadas.",
+    "D": "El demandante deberá instar el despacho de la ejecución mediante demanda."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 123,
+   "pregunta": "Si se señalare vista de oposición y no compareciera el deudor a la misma:",
+   "opciones": {
+    "A": "El tribunal resolverá sin oírle sobre la oposición.",
+    "B": "El tribunal le tendrá desistido de la oposición.",
+    "C": "Se dictará sentencia de allanamiento.",
+    "D": "Se suspenderá la vista."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 124,
+   "pregunta": "De conformidad con el artículo 827 de la Ley de Enjuiciamiento Civil, la oposición se resolverá:",
+   "opciones": {
+    "A": "Por auto en el plazo de cinco días.",
+    "B": "Por sentencia en el plazo de diez días.",
+    "C": "Por auto en el plazo de diez días.",
+    "D": "Por sentencia en el plazo de cinco días. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES PruebasselectivasparaingresoenelCuerpodeAuxilioJudicialdelaAdministracióndeJusticia Convocatoria:OrdenJUS/1327/2022,de30dediciembrede2022 Examendeincidencias-Segundoejercicio Día24deabrilde2024 EJERCICIO PRÁCTICO Nº 2 Don Francisco Martínez, procurador de los tribunales y de Don Manuel García, mayor de edad con domicilio en la calle Bailén, 8 de Madrid, bajo la dirección letrada de Doña María Jiménez, ha formulado demanda relativa a la tutela judicial civil del derecho al honor de su representado, contra Don Luis González, mayor de edad con domicilio en la calle Atarazana, 10, de Bormujos, perteneciente al partido judicial de Sevilla. La demanda se fundamenta en las declaraciones realizadas por el Sr. González en un periódico de tirada nacional, en el que afirmaba que el Sr. García había dilapidado la fortuna familiar en el juego, alcohol y otras sustancias. La cuantía de la demanda se ha fijado en seis mil euros, en concepto de compensación económica y del coste de la rectificación que se pretende. Actor y demandado ostentan capacidad para ser parte conforme al artículo 6 de la Ley de Enjuiciamiento Civil, al tratarse ambos de personas físicas en pleno uso y disfrute de sus derechos civiles."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 125,
+   "pregunta": "¿Qué tipo de procedimiento se debe interponer en el presente supuesto?:",
+   "opciones": {
+    "A": "Juicio Verbal.",
+    "B": "Juicio Monitorio.",
+    "C": "Juicio Ordinario.",
+    "D": "Juicio Verbal regulado en los artículos 748 y siguientes de la Ley de Enjuiciamiento Civil."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 126,
+   "pregunta": "¿Y si lo que se pretendiese ejercitar fuese una acción de retracto?:",
+   "opciones": {
+    "A": "Juicio Verbal.",
+    "B": "Juicio Monitorio.",
+    "C": "Juicio Ordinario.",
+    "D": "Juicio Verbal regulado en los artículos 748 y siguientes de la Ley de Enjuiciamiento Civil."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 127,
+   "pregunta": "La tramitación del presente proceso tendrá carácter:",
+   "opciones": {
+    "A": "Preferente y sumaria.",
+    "B": "Sumaria.",
+    "C": "Preferente.",
+    "D": "No tiene ninguna particularidad respecto al resto de procedimientos declarativos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 128,
+   "pregunta": "¿Qué juzgado será el competente para conocer de la demanda interpuesta por el Sr. García?:",
+   "opciones": {
+    "A": "El Juzgado de Paz de Bormujos.",
+    "B": "El Juzgado de Primera Instancia que corresponda de Sevilla.",
+    "C": "El Juzgado de Primera Instancia que corresponda de Madrid.",
+    "D": "La Sala de lo Civil del Tribunal Supremo, al tratarse de un periódico de tirada nacional."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 129,
+   "pregunta": "¿Podría comparecer el Sr. García por sí mismo?",
+   "opciones": {
+    "A": "Sí, ya que la cuantía no excede de 6.000 €.",
+    "B": "Sí, ya que en este tipo de procedimiento no es preceptiva la intervención del procurador.",
+    "C": "No, pero sí hubiera podido comparecer si la cuantía no excediese de 2.000 €.",
+    "D": "No, la intervención del procurador es preceptiva."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 130,
+   "pregunta": "¿Deberá ser parte el Ministerio Fiscal en este procedimiento?",
+   "opciones": {
+    "A": "Siempre.",
+    "B": "Nunca, puesto que se trata de un procedimiento civil.",
+    "C": "No, puesto que ambas partes son mayores de edad y ostentan plena capacidad procesal.",
+    "D": "Como norma general no sería necesario, si bien el Tribunal podría acordar su intervención si lo estima oportuno."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 131,
+   "pregunta": "Conforme al artículo 151.2 de la Ley de Enjuiciamiento Civil, ¿cuándo se tendrán por realizados los actos de comunicación al Ministerio Fiscal si el acto de comunicación se ha efectuado por los medios y con los requisitos que establece el artículo 162 de la misma Ley?",
+   "opciones": {
+    "A": "El día siguiente hábil a la fecha de recepción que conste en la diligencia o en el resguardo acreditativo de su recepción.",
+    "B": "A los tres días de la fecha de recepción que conste en la diligencia o en el resguardo acreditativo de su recepción.",
+    "C": "El día siguiente hábil a la fecha de remisión de la notificación.",
+    "D": "A los tres días de la fecha de remisión de la notificación. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES PruebasselectivasparaingresoenelCuerpodeAuxilioJudicialdelaAdministracióndeJusticia Convocatoria:OrdenJUS/1327/2022,de30dediciembrede2022 Examendeincidencias-Segundoejercicio Día24deabrilde2024"
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 132,
+   "pregunta": "Si se hubiese adoptado una medida cautelar con anterioridad a la demanda, ¿en qué plazo máximo debería haberse presentado ésta para que la medida no quede sin efecto?",
+   "opciones": {
+    "A": "Diez días siguientes a la adopción de la medida.",
+    "B": "Diez días siguientes a la solicitud de la medida.",
+    "C": "Veinte días siguientes a la adopción de la medida.",
+    "D": "Veinte días siguientes a la solicitud de la medida."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 133,
+   "pregunta": "En el presente supuesto, si examinada la demanda por el Letrado de la Administración de Justicia, cumpliera con los requisitos exigidos en la Ley de Enjuiciamiento Civil, se dictará:",
+   "opciones": {
+    "A": "Diligencia de ordenación admitiéndola.",
+    "B": "Decreto admitiéndola.",
+    "C": "Auto admitiéndola.",
+    "D": "Providencia admitiéndola."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 134,
+   "pregunta": "Indique la respuesta correcta respecto a la resolución en la que se admita la demanda en el caso que nos ocupa:",
+   "opciones": {
+    "A": "Se señalará día y hora para el juicio que habrá de tener lugar dentro del plazo máximo de un mes.",
+    "B": "Se señalará día y hora para el juicio que habrá de tener lugar dentro de los dos meses siguientes.",
+    "C": "Dará traslado de la demanda para que la contesten en el plazo de veinte días.",
+    "D": "Dará traslado de la demanda para que la contesten en el plazo de diez días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 135,
+   "pregunta": "En el caso de que el Sr. González quisiese formular reconvención, ¿cuándo podría proponerla?",
+   "opciones": {
+    "A": "Al contestar a la demanda en el plazo de veinte días.",
+    "B": "Mediante escrito en cualquier momento antes del juicio verbal.",
+    "C": "Al contestar a la demanda en el plazo máximo de diez días.",
+    "D": "Mediante escrito en la audiencia previa."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 136,
+   "pregunta": "Si a los tres días de recibir la demanda el Sr. González, las partes quisiesen intentar llegar a un acuerdo y solicitar la suspensión del proceso, ¿cuál sería el plazo máximo posible de suspensión?",
+   "opciones": {
+    "A": "Veinte días.",
+    "B": "Treinta días.",
+    "C": "Sesenta días.",
+    "D": "Un mes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 137,
+   "pregunta": "De conformidad con el artículo 440 de la Ley de Enjuiciamiento Civil, en el juicio verbal, cuando haya de celebrarse vista, esta habrá de tener lugar dentro del plazo máximo de:",
+   "opciones": {
+    "A": "Un mes.",
+    "B": "Dos meses.",
+    "C": "Diez días.",
+    "D": "Veinte días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 138,
+   "pregunta": "En el juicio ordinario, a tenor del artículo 414 de la Ley de Enjuiciamiento Civil, el Letrado de la Administración de Justicia convocará a las partes a una audiencia que habrá de celebrarse en el plazo de:",
+   "opciones": {
+    "A": "Veinte días desde el día siguiente a la contestación a la demanda o el transcurso del plazo correspondiente.",
+    "B": "Veinte días desde la convocatoria.",
+    "C": "Un mes desde la convocatoria.",
+    "D": "Un mes desde el día siguiente a la contestación a la demanda o el transcurso del plazo correspondiente."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 139,
+   "pregunta": "En el presente supuesto, ¿quién señalará el juicio si se celebrase?",
+   "opciones": {
+    "A": "El Juez, en todo caso, al tratarse de un juicio ordinario.",
+    "B": "El Letrado de la Administración de Justicia, en todo caso, independientemente del tipo del procedimiento.",
+    "C": "El Letrado de la Administración de Justicia, al ser un juicio verbal.",
+    "D": "Siempre que el señalamiento pueda hacerse en el mismo acto de la audiencia previa, se hará por el Juez."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 140,
+   "pregunta": "¿En qué momento tendrían las partes que proponer la prueba en el caso que nos ocupa?",
+   "opciones": {
+    "A": "En la vista, practicándose seguidamente las que resulten admitidas.",
+    "B": "En la demanda y, en su caso, en la contestación a la demanda.",
+    "C": "En la audiencia previa, de forma verbal, sin perjuicio de aportar en el acto escrito detallado de la misma.",
+    "D": "En la audiencia previa de forma escrita, no pudiendo completarlo durante la audiencia. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES PruebasselectivasparaingresoenelCuerpodeAuxilioJudicialdelaAdministracióndeJusticia Convocatoria:OrdenJUS/1327/2022,de30dediciembrede2022 Examendeincidencias-Segundoejercicio Día24deabrilde2024"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 141,
+   "pregunta": "En el procedimiento a que se hace referencia en el supuesto, si las partes estuviesen citadas en forma para el juicio y no se hubiere recibido ninguna comunicación solicitando un nuevo señalamiento, ¿qué sucedería si ninguna de las partes compareciere en el juicio?",
+   "opciones": {
+    "A": "Se levantaría acta haciéndolo constar y el tribunal, sin más trámites, declararía el pleito visto para sentencia.",
+    "B": "Se levantaría acta y en el propio acto se dictaría sentencia absolutoria.",
+    "C": "Se levantaría acta y en el propio acto se dictaría auto de desistimiento.",
+    "D": "Se suspendería el mismo, citándose nuevamente a las partes."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 142,
+   "pregunta": "En el caso de que se celebre juicio, ¿dentro de qué plazo máximo se dictará la sentencia?",
+   "opciones": {
+    "A": "De los veinte días siguientes a la terminación del juicio.",
+    "B": "De los diez días siguientes a la terminación del juicio.",
+    "C": "De los cinco días siguientes a la terminación del juicio.",
+    "D": "De los tres días siguientes a la terminación del juicio."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 143,
+   "pregunta": "En el tipo de procedimiento al que se refiere el supuesto ¿cabría la posibilidad de acordar la práctica de diligencias finales?",
+   "opciones": {
+    "A": "No, puesto que las diligencias finales no tienen cabida en el juicio verbal.",
+    "B": "Sí, al tratarse de un juicio verbal especial, teniendo que practicarse en el plazo de diez días.",
+    "C": "Sí, acordándose mediante auto.",
+    "D": "Sí, quedando en suspenso el plazo para dictar sentencia y reanudándose transcurridos los diez días establecidos legalmente para su práctica."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 144,
+   "pregunta": "Si al Sr. González se le hubiese declarado rebelde, ¿cómo se le notificaría la sentencia si su domicilio fuese desconocido?",
+   "opciones": {
+    "A": "Personalmente, en la forma prevista en el artículo 161 de la Ley de Enjuiciamiento Civil.",
+    "B": "Por medio de un familiar, cuyo domicilio sí se conozca.",
+    "C": "Por medio de edicto.",
+    "D": "Por correo certificado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 145,
+   "pregunta": "En el presente supuesto, ¿podría el Sr. González denunciar la falta de competencia territorial?",
+   "opciones": {
+    "A": "Sí, dentro de los diez primeros días del plazo para contestar a la demanda mediante la declinatoria.",
+    "B": "Sí, mediante la declinatoria que se resolverá en la audiencia previa.",
+    "C": "Sí, alegándolo en la audiencia previa como excepción procesal.",
+    "D": "Sí, mediante recurso contra la resolución que admita la demanda."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 146,
+   "pregunta": "En qué artículos de la Ley de Enjuiciamiento Civil se encuentra regulado el juicio cambiario:",
+   "opciones": {
+    "A": "819 y siguientes.",
+    "B": "918 y siguientes.",
+    "C": "891 y siguientes.",
+    "D": "989 y siguientes."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": []
+}

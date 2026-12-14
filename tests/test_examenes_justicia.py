@@ -144,7 +144,8 @@ def test_decisiones_de_vigencia_reales_son_coherentes():
 
 
 def test_auxilio_se_carga_con_dos_casos_y_estados_de_revision():
-    docs = [x for x in carga.construir_documentos() if x[0] == "examenes_oficiales_AUXILIO_JUDICIAL"]
+    docs = [x for x in carga.construir_documentos()
+            if x[0] == "examenes_oficiales_AUXILIO_JUDICIAL" and x[2]["convocatoria"].startswith("PJC/")]
     casos = [d for _c, _i, d in docs if d["tipo"] == "caso_practico"]
     assert len(casos) == 12 and all(d["activa"] is False for d in casos)  # 2 casos x 6 exámenes de 2.º ejercicio
     assert {d["caso"] for d in casos} == {1, 2}

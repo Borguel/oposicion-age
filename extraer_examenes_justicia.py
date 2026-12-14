@@ -359,6 +359,32 @@ def parsear_plantilla(texto):
     return respuestas
 
 
+def parsear_plantilla_layout(ruta):
+    """Plantilla leída con `pdftotext -layout` (posición física): sirve cuando PyMuPDF entrega primero todos los «Nº k» y
+    después todas las letras (Auxilio JUS/1327/2022), con lo que las respuestas quedarían sin letra."""
+    t = subprocess.run(["pdftotext", "-layout", ruta, "-"], capture_output=True, text=True, check=True).stdout  # nosec B603 B607
+    resp, base = {}, None
+    for linea in t.splitlines():
+        if re.fullmatch(r"\s*(?:PREGUNTAS\s+DE\s+)?RESERVA\s*\.?:?\s*", linea, re.IGNORECASE):
+            base = max(resp) if resp else None
+        for m in re.finditer(r"N[ºo°]\s*(\d{1,3})\s+(ANULADA|[A-D])(\s+Anulada)?", linea, re.IGNORECASE):
+            n = int(m.group(1))
+            if n in resp and base is not None:
+                n += base  # reserva renumerada desde 1 tras el rótulo RESERVA
+            resp[n] = None if (m.group(2).upper() == "ANULADA" or m.group(3)) else m.group(2).upper()
+    return resp
+
+
+def parsear_plantilla_pdf(ruta):
+    """Respuestas de una plantilla: PyMuPDF y, si deja demasiadas preguntas sin letra, `pdftotext -layout`."""
+    resp = parsear_plantilla(texto_pdf(ruta))
+    if resp and sum(1 for v in resp.values() if v is None) > 0.05 * len(resp):
+        alt = parsear_plantilla_layout(ruta)
+        if alt and sum(1 for v in alt.values() if v is None) < sum(1 for v in resp.values() if v is None):
+            return alt
+    return resp
+
+
 def reservas_de_plantilla(texto):
     """Números de reserva según la plantilla: tras el rótulo «RESERVA», los números
     mayores que todos los vistos antes (la rejilla va en columnas y el rótulo cae junto
@@ -502,7 +528,7 @@ def procesar_fila(raiz, fila):
         return None  # tercer ejercicio (desarrollo), plantilla aún no publicada o cuadernillo no publicado
     cuaderno = parsear_cuadernillo_robusto(raiz, fila["cuadernillo"])
     texto_plantilla = texto_pdf(os.path.join(raiz, fila["plantilla_definitiva"]))
-    resp = parsear_plantilla(texto_plantilla)
+    resp = parsear_plantilla_pdf(os.path.join(raiz, fila["plantilla_definitiva"]))
     reservas_pl = reservas_de_plantilla(texto_plantilla)
     cuerpo_clave = cuerpo_de_fila(fila)
     clave = (cuerpo_clave, fila["convocatoria"].replace("Orden ", ""), fila["examen"], fila["ejercicio"])
@@ -587,7 +613,7 @@ def extraer(raiz, salida=None, resumen=True, solo=None):
             r["sin_contraste_b"] = True
             continue
         cb = parsear_cuadernillo_robusto(raiz, fb["cuadernillo"])
-        rb = parsear_plantilla(texto_pdf(os.path.join(raiz, fb["plantilla_definitiva"])))
+        rb = parsear_plantilla_pdf(os.path.join(raiz, fb["plantilla_definitiva"]))
         ra = {p["numero"]: p["respuesta_correcta"] for p in r["preguntas"]}
         ok, disc, sin = comprobar_modelo_b(r["preguntas"], ra, cb["preguntas"], rb)
         r["comprobacion_modelo_b"] = {"emparejadas": ok, "discrepancias": disc, "sin_pareja": sin}

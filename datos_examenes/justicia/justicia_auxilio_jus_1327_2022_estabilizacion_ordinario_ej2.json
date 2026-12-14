@@ -1,0 +1,659 @@
+{
+ "cuerpo": "Auxilio Judicial (C2)",
+ "convocatoria": "JUS/1327/2022 (estabilización)",
+ "examen": "ordinario",
+ "ejercicio": "2",
+ "modelo": "A",
+ "notas": "casos prácticos de diligencia judicial",
+ "enunciado_caso": "CASO PRÁCTICO Nº 1 Por el Juzgado de Instrucción nº 18 de Sevilla, en el Procedimiento de la Ley del Jurado nº 528/2022, se dictó auto decretando la apertura del juicio oral contra el condenado Ramón por un presunto delito de homicidio doloso, disponiendo la remisión de particulares a la Sección Tercera de la Audiencia Provincial de Sevilla para la celebración del juicio oral quedando vista la causa por sentencia, que contiene los siguientes hechos probados, conforme al acta del veredicto: Ángel y su vecino Javier sacaron los perros a pasear, dirigiéndose a la casa de un amigo común con el que habían quedado, cuando el acusado Ramón se dirigió hacia ellos montado en una bicicleta. Ramón intentó atropellar al perro de Ángel, empezando una discusión entre ellos, en el transcurso de la cual Ramón arrojó dos piedras a Ángel, una de las cuales le dio en la pierna y otra en el hombro. A consecuencia de los gritos por la discusión, llegaron al lugar más personas, entre ellas, la pareja sentimental de Ángel, Eva. Ramón se acercó a esta última e intentó pegarle, interponiéndose Ángel para separarlos. Seguidamente, Ramón lanzó con fuerza una piedra a Ángel estando este de espaldas y diciéndole “te voy a matar”, la cual impactó en la parte de atrás de la cabeza de Ángel, en la zona de la nuca. A consecuencia del golpe recibido en la nuca con la piedra, Ángel cayó fulminado al suelo, inconsciente y sangrando. Ramón lanzó la piedra a la cabeza de Ángel con la intención de matarlo. Ramón se dio a la fuga, pero fue detenido poco después. A consecuencia del golpe recibido con la piedra, Ángel sufrió un traumatismo craneoencefálico severo, produciéndole la muerte a los pocos días, siendo su muerte consecuencia del impacto de la piedra lanzada por el acusado en la nuca. La víctima Ángel estaba divorciado y tenía dos hijos menores de edad. El acusado Ramón era propietario único de una casa ubicada en Sevilla y trabajaba como empleado en un supermercado de la misma ciudad. Se ha trabado embargo sobre indicados bienes para que, en ejecución de sentencia, se cubran las responsabilidades civiles.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO Nº 1 Por el Juzgado de Instrucción nº 18 de Sevilla, en el Procedimiento de la Ley del Jurado nº 528/2022, se dictó auto decretando la apertura del juicio oral contra el condenado Ramón por un presunto delito de homicidio doloso, disponiendo la remisión de particulares a la Sección Tercera de la Audiencia Provincial de Sevilla para la celebración del juicio oral quedando vista la causa por sentencia, que contiene los siguientes hechos probados, conforme al acta del veredicto: Ángel y su vecino Javier sacaron los perros a pasear, dirigiéndose a la casa de un amigo común con el que habían quedado, cuando el acusado Ramón se dirigió hacia ellos montado en una bicicleta. Ramón intentó atropellar al perro de Ángel, empezando una discusión entre ellos, en el transcurso de la cual Ramón arrojó dos piedras a Ángel, una de las cuales le dio en la pierna y otra en el hombro. A consecuencia de los gritos por la discusión, llegaron al lugar más personas, entre ellas, la pareja sentimental de Ángel, Eva. Ramón se acercó a esta última e intentó pegarle, interponiéndose Ángel para separarlos. Seguidamente, Ramón lanzó con fuerza una piedra a Ángel estando este de espaldas y diciéndole “te voy a matar”, la cual impactó en la parte de atrás de la cabeza de Ángel, en la zona de la nuca. A consecuencia del golpe recibido en la nuca con la piedra, Ángel cayó fulminado al suelo, inconsciente y sangrando. Ramón lanzó la piedra a la cabeza de Ángel con la intención de matarlo. Ramón se dio a la fuga, pero fue detenido poco después. A consecuencia del golpe recibido con la piedra, Ángel sufrió un traumatismo craneoencefálico severo, produciéndole la muerte a los pocos días, siendo su muerte consecuencia del impacto de la piedra lanzada por el acusado en la nuca. La víctima Ángel estaba divorciado y tenía dos hijos menores de edad. El acusado Ramón era propietario único de una casa ubicada en Sevilla y trabajaba como empleado en un supermercado de la misma ciudad. Se ha trabado embargo sobre indicados bienes para que, en ejecución de sentencia, se cubran las responsabilidades civiles."
+  },
+  {
+   "num": 2,
+   "enunciado": "CASO PRACTICO 2 El Procurador de los Tribunales D. Juan Pérez, actuando en nombre y representación de D. Jordi Planas, el 1 de enero de 2023 formula demanda de juicio verbal de desahucio por falta de pago de las rentas contra D. Albert Guardiola, en relación a la vivienda sita en la Calle de Tetuán Nº 1 4º derecha de Granollers (Barcelona). En el escrito de demanda la parte actora hizo constar que cada mensualidad de renta asciende a 600 euros, que el demandado, en el momento de presentar la demanda, adeuda 6 mensualidades atrasadas y que el valor catastral de la finca arrendada asciende a 150.000 euros. En la demanda se acumularon la acción de reclamación de rentas y la acción de desahucio de finca urbana por falta de pago de rentas y se hacía constar que la finca es vivienda habitual del arrendatario. También, que no concurrían circunstancias que impidiesen al arrendatario enervar la acción de desahucio y que se tenga por solicitada la ejecución del lanzamiento en la fecha y hora que se fije por el Juzgado a los efectos señalados en el apartado 3 del artículo 549 de la Ley de Enjuiciamiento Civil."
+  }
+ ],
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "El Tribunal del Jurado no será competente para el conocimiento y fallo de los siguientes delitos:",
+   "opciones": {
+    "A": "Del allanamiento de morada.",
+    "B": "De las amenazas.",
+    "C": "De la prevaricación.",
+    "D": "Del homicidio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 106,
+   "pregunta": "En el presente caso, el juicio del Jurado se celebró:",
+   "opciones": {
+    "A": "En la Sala de Apelación de la Audiencia Nacional.",
+    "B": "En la Audiencia Provincial de Sevilla.",
+    "C": "En la Sala Civil y Penal del Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla.",
+    "D": "En el ámbito de los Juzgados de Menores."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 107,
+   "pregunta": "El artículo 3 de la Ley Orgánica del Tribunal del Jurado establece como función de los jurados:",
+   "opciones": {
+    "A": "Dictar sentencia.",
+    "B": "Resolver sobre la responsabilidad civil del penado o terceros respecto de los cuales se hubiera efectuado reclamación.",
+    "C": "Emitir veredicto declarando probado o no probado el hecho justiciable que el Magistrado-Presidente haya determinado como tal.",
+    "D": "Emplazar a las partes para personarse ante el Tribunal para el enjuiciamiento."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 108,
+   "pregunta": "El artículo 10 de la Ley Orgánica del Tribunal del Jurado determina que serán incompatibles para el desempeño de la función de jurado:",
+   "opciones": {
+    "A": "Ser acusador particular o privado, actor civil, acusado o tercero responsable civil.",
+    "B": "Los funcionarios de Instituciones Penitenciarias.",
+    "C": "Los que sufran grave trastorno por razón de las cargas familiares.",
+    "D": "Haber intervenido en la causa como testigo, perito, fiador o intérprete."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 109,
+   "pregunta": "Incoado el procedimiento por delito cuyo enjuiciamiento venga atribuido al Tribunal del Jurado, el Juez de Instrucción lo pondrá en conocimiento de los imputados, y con objeto de concretar la imputación les convocará a una comparecencia, así como al Ministerio Fiscal y demás partes personadas, en un plazo de:",
+   "opciones": {
+    "A": "Cinco días.",
+    "B": "Diez días.",
+    "C": "Veinte días.",
+    "D": "La Ley Orgánica del Tribunal del Jurado no establece ningún plazo."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 110,
+   "pregunta": "¿Sería preceptivo que el condenado Ramón estuviera asistido de letrado en la comparecencia para concretar su imputación?:",
+   "opciones": {
+    "A": "No, nunca.",
+    "B": "Solo cuando lo estimen necesario las partes.",
+    "C": "Estará necesariamente asistido de letrado de su elección o, caso de no designarlo, de letrado de oficio.",
+    "D": "Cuando lo considere necesario el Magistrado-Presidente."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 111,
+   "pregunta": "El Magistrado-Presidente abrirá la sesión en el día y hora señalado para el juicio si concurriesen al menos:",
+   "opciones": {
+    "A": "Veinte de los candidatos a jurados convocados.",
+    "B": "La Ley Orgánica del Tribunal del Jurado no regula el número de candidatos a jurados que deben concurrir.",
+    "C": "Diez de los candidatos a jurados convocados.",
+    "D": "Quince de los candidatos a jurados convocados."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 112,
+   "pregunta": "Concluido el juicio oral, después de producidos los informes y oídos los acusados:",
+   "opciones": {
+    "A": "El Magistrado-Presidente procederá a someter al Jurado de forma verbal el objeto del veredicto.",
+    "B": "El portavoz del Jurado procederá a someter a sus miembros por escrito el objeto del veredicto.",
+    "C": "El Letrado de la Administración de Justicia procederá a someter al Jurado por escrito el objeto del veredicto.",
+    "D": "El Magistrado-Presidente procederá a someter al Jurado por escrito el objeto del veredicto."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 113,
+   "pregunta": "Según dispone el artículo 58 de la Ley Orgánica del Tribunal del Jurado, en todo caso, la abstención se entenderá voto a favor:",
+   "opciones": {
+    "A": "De no considerar probado el hecho beneficioso para la defensa.",
+    "B": "De no considerar probado el hecho perjudicial para la defensa y de la no culpabilidad del acusado.",
+    "C": "De considerar probado el hecho perjudicial para la defensa y de la culpabilidad del acusado.",
+    "D": "De no considerar probado el hecho perjudicial para la defensa y de la culpabilidad del acusado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 114,
+   "pregunta": "Para ser declarados probados los hechos se requiere:",
+   "opciones": {
+    "A": "Siete votos, al menos, cuando fuesen contrarios al acusado, y cinco votos, cuando fuesen favorables.",
+    "B": "Cinco votos, al menos, cuando fuesen contrarios al acusado, y tres votos, cuando fuesen favorables.",
+    "C": "La mayoría absoluta de votos de todos los miembros que hayan asistido como jurados.",
+    "D": "La Ley Orgánica del Tribunal del Jurado solo regula el número de votos de jurados sobre los beneficios de la remisión condicional de la pena."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 115,
+   "pregunta": "Concluida la votación se extenderá un acta que será redactada:",
+   "opciones": {
+    "A": "Por el Magistrado-Presidente.",
+    "B": "Por el Letrado de la Administración de Justicia.",
+    "C": "Por el portavoz, a no ser que disienta del parecer mayoritario, en cuyo caso los jurados designarán al redactor.",
+    "D": "Por el funcionario del cuerpo de Gestión Procesal y Administrativa."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 116,
+   "pregunta": "El Jurado cesará en sus funciones:",
+   "opciones": {
+    "A": "Leído el veredicto.",
+    "B": "Si celebrado nuevo juicio no se obtiene un veredicto por parte del tercer jurado.",
+    "C": "Si no se ha pronunciado sobre la totalidad de los hechos.",
+    "D": "Si no se ha obtenido en alguna de las votaciones la mayoría necesaria."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 117,
+   "pregunta": "En el presente caso, si el veredicto hubiera sido de inculpabilidad, el Magistrado-Presidente dictará:",
+   "opciones": {
+    "A": "En el acto sentencia de culpabilidad.",
+    "B": "En el acto sentencia absolutoria.",
+    "C": "Dentro de los diez días siguientes sentencia absolutoria.",
+    "D": "Dentro de los cinco días siguientes sentencia de culpabilidad."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 118,
+   "pregunta": "En este supuesto se dictó sentencia:",
+   "opciones": {
+    "A": "En el momento de terminar las sesiones del juicio oral.",
+    "B": "En la forma que determine el Letrado de la Administración de Justicia.",
+    "C": "De la misma manera que indica el procedimiento de protección de derechos fundamentales de la persona.",
+    "D": "En la forma ordenada en el artículo 248.3 de la Ley Orgánica del Poder Judicial, incluyendo, como hechos probados y delito objeto de condena o absolución, el contenido correspondiente del veredicto."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 119,
+   "pregunta": "La diligencia de embargo a que hace referencia el caso:",
+   "opciones": {
+    "A": "Se instruirá en pieza de situación personal.",
+    "B": "Se instruirá en expediente gubernativo.",
+    "C": "Se instruirá en el procedimiento principal.",
+    "D": "Se instruirá en pieza separada de responsabilidad civil."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 120,
+   "pregunta": "Teniendo en cuenta que el condenado Ramón percibe el salario mínimo interprofesional como empleado de un supermercado de Sevilla, qué porcentaje de su salario sería embargable:",
+   "opciones": {
+    "A": "El 30% de la cuantía que suponga el doble del salario mínimo interprofesional.",
+    "B": "El 50% de la cuantía que suponga el triple del salario mínimo interprofesional.",
+    "C": "El 60% de la cuantía que suponga el cuádruple del salario mínimo interprofesional.",
+    "D": "Es inembargable."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 121,
+   "pregunta": "Respecto del inmueble ubicado en Sevilla y siendo Ramón su único propietario, se le embargará siguiendo el orden establecido en:",
+   "opciones": {
+    "A": "El artículo 66 de la Ley Orgánica del Tribunal del Jurado.",
+    "B": "El artículo 621 de la Ley de Enjuiciamiento Civil.",
+    "C": "El artículo 592 de la Ley de Enjuiciamiento Civil.",
+    "D": "El artículo 621 de la Ley de Enjuiciamiento Criminal."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 122,
+   "pregunta": "En la causa del Tribunal del Jurado 528/2022, para que se practiquen diligencias consistentes en realizar las gestiones oportunas para que la testigo Eva, declare por el sistema de videoconferencia, debiendo ser citada en legal forma, el auxilio judicial solicitado entre el Tribunal requirente al Tribunal requerido se ha realizado mediante:",
+   "opciones": {
+    "A": "Exhorto.",
+    "B": "Emplazamiento.",
+    "C": "Mandamiento.",
+    "D": "Oficio."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 123,
+   "pregunta": "A la testigo Eva, para que preste declaración por videoconferencia como testigo sobre hechos objeto de la causa del Tribunal del Jurado 528/2022 en el lugar, fecha y hora indicados, se ha realizado a través de:",
+   "opciones": {
+    "A": "Notificación.",
+    "B": "Emplazamiento.",
+    "C": "Cédula de citación.",
+    "D": "Mandamiento."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 124,
+   "pregunta": "Según el artículo 171 de la Ley de Enjuiciamiento Civil, el exhorto contendrá:",
+   "opciones": {
+    "A": "Lugar, fecha y hora en que debe comparecer el citado.",
+    "B": "Designación de los tribunales exhortante y exhortado.",
+    "C": "La noticia de una resolución o actuación.",
+    "D": "Ordenar una conducta o inactividad."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 125,
+   "pregunta": "Para el conocimiento de este proceso, será competente el Juzgado de Primera Instancia correspondiente:",
+   "opciones": {
+    "A": "Al del lugar del domicilio del demandante.",
+    "B": "Al del lugar del domicilio del demandado.",
+    "C": "Al del lugar en que esté sito el inmueble arrendado.",
+    "D": "Al del lugar del domicilio del demandante o domicilio del demandado, a elección del demandante."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 126,
+   "pregunta": "En el supuesto planteado, la cuantía de la demanda asciende a:",
+   "opciones": {
+    "A": "150.000 euros.",
+    "B": "3.600 euros.",
+    "C": "600 euros.",
+    "D": "7.200 euros."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 127,
+   "pregunta": "¿En este tipo de procedimientos es preceptiva la intervención de abogado y procurador?",
+   "opciones": {
+    "A": "Sí, al exceder la cuantía de la demanda la cantidad de 2.000 euros.",
+    "B": "Sí, al tratarse de un procedimiento por razón de la materia.",
+    "C": "Sí, al tratarse de un desahucio de finca urbana y no rústica.",
+    "D": "Solo es preceptiva la intervención de abogado, no la de procurador."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 128,
+   "pregunta": "Según el artículo 439 de la Ley de Enjuiciamiento Civil, no se admitirán las demandas de desahucio por falta de pago de la renta, si el demandante:",
+   "opciones": {
+    "A": "No indicare la cuantía de la demanda.",
+    "B": "No indicare las circunstancias concurrentes que puedan permitir o no, en el caso concreto, la enervación del desahucio.",
+    "C": "No indicare en la demanda que asume el compromiso de condonar al arrendatario toda o parte de la deuda, condicionándolo al desalojo voluntario de la finca.",
+    "D": "No hubiese requerido de pago al arrendatario por cualquier medio fehaciente con, al menos, veinte días de antelación a la presentación de la demanda."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 129,
+   "pregunta": "Admitida a trámite la demanda, el Letrado de la Administración de Justicia, acordará que se dé traslado de la demanda al demandado para que conteste la demanda en el siguiente plazo:",
+   "opciones": {
+    "A": "20 días.",
+    "B": "10 días.",
+    "C": "15 días.",
+    "D": "30 días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 130,
+   "pregunta": "Si antes de la celebración de la vista, el arrendatario paga al actor o pone a su disposición en el Tribunal o notarialmente el importe de las cantidades reclamadas en la demanda y el de las que adeude en el momento de dicho pago enervador del desahucio:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia dictará decreto declarando terminado el proceso de desahucio y teniendo por enervada la acción.",
+    "B": "Tras una vista, el Juez dictará sentencia por la que declarará enervada la acción.",
+    "C": "Tras una vista, el Juez dictará sentencia por la que estimará la demanda habiendo lugar al desahucio.",
+    "D": "La forma de terminación del procedimiento dependerá si hay o no oposición por parte del arrendador a la enervación."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 131,
+   "pregunta": "Según la Ley de Enjuiciamiento Civil, en el presente supuesto, comunicado por el Juzgado, de oficio, la existencia del procedimiento a los servicios sociales a los solos efectos de apreciar la posible situación de vulnerabilidad de la parte demandada, en caso de que éstos confirmasen dicha situación se notificará al órgano judicial inmediatamente. Recibida dicha comunicación, el Letrado de la Administración de Justicia:",
+   "opciones": {
+    "A": "Suspenderá el proceso hasta que se adopten las medidas que los servicios sociales estimen oportunas, durante un plazo máximo de suspensión de un mes a contar desde la recepción de la comunicación de los servicios sociales al órgano judicial.",
+    "B": "Suspenderá el proceso hasta que se adopten las medidas que los servicios sociales estimen oportunas, durante un plazo máximo de suspensión de tres meses a contar desde la recepción de la comunicación de los servicios sociales al órgano judicial.",
+    "C": "Continuará con el proceso y lo comunicará a la parte demandante para que inste lo que a su derecho convenga.",
+    "D": "Suspenderá el proceso hasta que se adopten las medidas que los servicios sociales estimen oportunas, durante un plazo máximo de suspensión de dos meses a contar desde la recepción de la comunicación de los servicios sociales al órgano judicial."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 132,
+   "pregunta": "La resolución que declare enervada la acción de desahucio:",
+   "opciones": {
+    "A": "No hará especial pronunciamiento en relación a las costas del proceso, salvo que se haya estimado mala fe en el arrendatario.",
+    "B": "Impondrá las costas al arrendador.",
+    "C": "Impondrá las costas al arrendatario.",
+    "D": "Impondrá las costas al arrendatario, salvo que las rentas y cantidades debidas no se hubiesen cobrado por causas imputables al arrendador."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 133,
+   "pregunta": "Albert Guardiola solicita el reconocimiento del derecho a justicia gratuita en el quinto día siguiente a recibir la notificación de la demanda. Señale la respuesta correcta:",
+   "opciones": {
+    "A": "Está dentro de plazo ya que puede solicitarlo dentro de los cinco días siguientes a la notificación de la demanda.",
+    "B": "Está fuera de plazo, ya que se tiene que solicitar dentro de los tres días siguientes a la notificación de la demanda.",
+    "C": "La Ley de Enjuiciamiento Civil no establece plazo por lo que puede solicitarlo en cualquier momento del procedimiento.",
+    "D": "Está dentro de plazo ya que puede solicitarlo dentro de los diez días siguientes a la notificación de la demanda."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 134,
+   "pregunta": "En el presente caso, ¿puede el demandante acumular a la acción de desahucio la de reclamación de cantidad por falta de pago de rentas?:",
+   "opciones": {
+    "A": "Sí, con independencia de la cantidad que se reclame.",
+    "B": "Sí, al ser la cantidad reclamada superior a 2.000 euros.",
+    "C": "Sí, solo se permite la acumulación de las acciones de desahucio de finca por falta de pago y reclamación de rentas, no por expiración legal o contractual del plazo.",
+    "D": "Sí, solo se permite en fincas urbanas y no rústicas."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 135,
+   "pregunta": "Si el demandante hubiera anunciado en la demanda que asume el compromiso de condonar al arrendatario toda o parte de la deuda y de las costas, con expresión de la cantidad concreta, condicionándolo al desalojo voluntario de la finca dentro del plazo que se indique por el arrendador, este no podrá ser:",
+   "opciones": {
+    "A": "Inferior al plazo de veinte días desde que se notifique la demanda.",
+    "B": "Inferior al plazo de quince días desde que se notifique la demanda.",
+    "C": "Inferior al plazo de treinta días desde que se notifique la demanda.",
+    "D": "Inferior al plazo de un mes desde que se notifique la demanda."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 136,
+   "pregunta": "El funcionario de auxilio judicial cuando se dispone a practicar de forma personal la diligencia de notificación de la demanda, citación y requerimiento de pago a Albert Guardiola, en la vivienda arrendada, abre la puerta su hijo, de 17 años y manifiesta que no está su padre. Le surge la duda de si puede practicar el acto de comunicación con el hijo ya que no se encuentra en el domicilio el destinatario. Señale la respuesta correcta:",
+   "opciones": {
+    "A": "No, debe realizarlo en la persona del demandado.",
+    "B": "Sí, ya que la persona es un familiar mayor de 14 años, efectuándose la entrega en sobre cerrado.",
+    "C": "No, ya que la persona es un familiar menor de edad.",
+    "D": "Sí, ya que la persona es un familiar mayor de 14 años, dejando constancia en la diligencia que la documentación queda a disposición del demandado en el Juzgado para ser recogida."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 137,
+   "pregunta": "Según lo acordado en el artículo 164 de la Ley de Enjuiciamiento Civil, ¿se puede practicar la citación y requerimiento de pago al demandado por edictos fijando la cédula de citación o requerimiento en el tablón de anuncios de la Oficina Judicial?",
+   "opciones": {
+    "A": "Si, cuando no pudiere hallarse ni efectuarse la comunicación al arrendatario en los domicilios designados en el segundo párrafo del número 3 del artículo 155, ni hubiese comunicado de forma fehaciente con posterioridad al contrato un nuevo domicilio al arrendador al que éste no se hubiera opuesto.",
+    "B": "No, en este tipo de procedimientos no cabe la notificación edictal.",
+    "C": "No, si no se encontrara al demandado en el domicilio, se practica la notificación con un vecino.",
+    "D": "No, si no se encontrara al demandado en el domicilio, se practica la notificación con el presidente de la comunidad de propietarios."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 138,
+   "pregunta": "Cuando el funcionario de auxilio judicial cita al demandado para la vista, se le apercibirá que también queda citado para recibir la notificación de la sentencia que se dicte:",
+   "opciones": {
+    "A": "El día más próximo posible dentro de los cinco días siguientes al de la sentencia.",
+    "B": "El quinto día siguiente al señalado para la vista.",
+    "C": "El día más próximo posible dentro de los seis días siguientes al de la sentencia.",
+    "D": "El sexto día siguiente al señalado para la vista."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 139,
+   "pregunta": "Si el demandado no desaloja la vivienda y no se opone en el plazo concedido por el Juzgado:",
+   "opciones": {
+    "A": "Se remite a las partes al juicio que corresponda por razón de la materia.",
+    "B": "Se dicta sentencia estimatoria acordando el lanzamiento en la fecha fijada.",
+    "C": "Se dicta decreto dando por terminado el juicio de desahucio y se procederá al lanzamiento en la fecha fijada.",
+    "D": "Se dicta auto dando por terminado el juicio de desahucio y se procederá al lanzamiento en la fecha fijada."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 140,
+   "pregunta": "En el presente caso, para evitar demoras en la práctica del lanzamiento, ¿qué funcionarios constituirán la Comisión Judicial según el artículo 703 de la Ley de Enjuiciamiento Civil?",
+   "opciones": {
+    "A": "Previa autorización del Letrado de la Administración de Justicia, bastará con la presencia de un único funcionario con categoría de Gestor.",
+    "B": "El procurador de la parte actora y el funcionario de auxilio judicial.",
+    "C": "Previa autorización del Letrado de la Administración de Justicia, bastará con la presencia de un único funcionario con categoría de Auxilio Judicial.",
+    "D": "Previa autorización del Letrado de la Administración de Justicia, bastará con la presencia de un único funcionario con categoría de Tramitación Procesal y Administrativa."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 141,
+   "pregunta": "En el presente caso, para solicitar la ejecución de la sentencia de desahucio:",
+   "opciones": {
+    "A": "Es necesario esperar a que transcurra el plazo de 10 días desde la firmeza de la sentencia.",
+    "B": "Es necesario esperar a que transcurra el plazo de 20 días desde la firmeza de la sentencia.",
+    "C": "No es necesario que transcurra plazo alguno.",
+    "D": "Es necesario esperar a que transcurra el plazo de 30 días desde la firmeza de la sentencia."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 142,
+   "pregunta": "En el supuesto de que se proceda a la ejecución de la sentencia de desahucio, si el demandado entregare la posesión efectiva al demandante antes de la fecha del lanzamiento, y el arrendador lo acredita ante el Letrado de la Administración de Justicia:",
+   "opciones": {
+    "A": "Se suspenderá en todo caso la diligencia de lanzamiento, a no ser que el demandado interese que se mantenga la fecha para que se haga constar el estado en que se ha dejado la vivienda.",
+    "B": "Se dictará auto declarando ejecutada la sentencia y cancelando la diligencia.",
+    "C": "Se dictará decreto declarando ejecutada la sentencia y cancelando la diligencia, a no ser que el demandante interese su mantenimiento para que se levante acta del estado en que se encuentra la finca.",
+    "D": "Se procederá igualmente a efectuar el lanzamiento en la fecha señalada para levantar acta del estado en que se encuentra la finca y asegurarse que en su interior no haya ocupantes todavía."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 143,
+   "pregunta": "Si el inmueble a cuya entrega obliga el título ejecutivo estuviera ocupado por terceras personas distintas del ejecutado que no compartían con él la utilización de la finca, el Letrado de la Administración de Justicia responsable de la ejecución tan pronto como conozca su existencia:",
+   "opciones": {
+    "A": "Les notificará el despacho de la ejecución o la pendencia de ésta, para que, en el plazo de diez días, presenten al tribunal los títulos que justifiquen su situación.",
+    "B": "Les condenará un plazo de un mes para que desalojen el inmueble.",
+    "C": "Procederá a su inmediato lanzamiento, sin consideración ni prórroga de ninguna clase.",
+    "D": "Suspenderá la ejecución de la sentencia a la espera de que el ejecutante inicie otro proceso judicial en el que se decida si son ocupantes de mero hecho o con justo título."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 144,
+   "pregunta": "En el supuesto de que la Comisión Judicial encuentre en el inmueble que ha de ser entregado al ejecutante bienes u objetos que no pertenezcan a la vivienda y el ejecutado no los hubiere retirado en el plazo que previamente se le otorgó para hacerlo:",
+   "opciones": {
+    "A": "Se le entregarán al ejecutante, bajo depósito.",
+    "B": "Se retendrán en depósito por la Comisión Judicial hasta que el ejecutado los reclamare.",
+    "C": "Se considerarán bienes abandonados a todos los efectos.",
+    "D": "Cautelarmente se suspenderá la diligencia de entrega de la posesión para darle cuenta de la situación al Juez."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 145,
+   "pregunta": "Corresponde al Cuerpo de Auxilio Judicial:",
+   "opciones": {
+    "A": "El registro y la clasificación de la correspondencia.",
+    "B": "La formación de autos y expedientes.",
+    "C": "Como agente de la autoridad, proceder a la ejecución de embargos, lanzamientos y demás actos cuya naturaleza lo requiera, con el carácter y representación que le atribuyan las leyes",
+    "D": "Documentar los embargos, lanzamientos y demás actos cuya naturaleza lo requiera"
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  },
+  {
+   "numero": 146,
+   "pregunta": "Según el artículo 440 de la Ley de Enjuiciamiento Civil, el plazo para dictar sentencia en el juicio verbal de desahucio es de:",
+   "opciones": {
+    "A": "Tres días.",
+    "B": "Cinco días.",
+    "C": "Diez días.",
+    "D": "Veinte días."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 2
+  }
+ ],
+ "avisos": [],
+ "comprobacion_modelo_b": {
+  "emparejadas": 41,
+  "discrepancias": [],
+  "sin_pareja": [
+   117
+  ]
+ }
+}
