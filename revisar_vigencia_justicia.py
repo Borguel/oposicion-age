@@ -8,6 +8,8 @@ tema y devuelve un veredicto; la decisión final (vigente/obsoleta) la toma una
 persona y se guarda en datos_examenes/justicia/vigencia_<cuerpo>.json.
 
 Uso:  python revisar_vigencia_justicia.py
+      python revisar_vigencia_justicia.py --volcar-dudosas [--cuerpo OPOSICION]   (sin IA: imprime cada pregunta
+      «dudosa» con el texto legal vigente de las fichas, para decidirla a mano)
 """
 import json
 import os
@@ -64,6 +66,29 @@ def _prompt(d, texto_legal, general=False):
     )
 
 
+def volcar_dudosas(cuerpo=None):
+    """Solo lectura y SIN IA: una línea JSON por pregunta dudosa con el texto legal recuperado de las fichas."""
+    db = _init()
+    n = 0
+    for col, doc_id, d in carga.construir_documentos():
+        if d.get("tipo") != "pregunta" or d.get("anulada") or d.get("activa"):
+            continue
+        nota = d.get("nota_vigencia") or ""
+        if d.get("estado_revision") != "pendiente" or not nota or nota.startswith("Revisada"):
+            continue
+        if cuerpo and col != f"examenes_oficiales_{cuerpo}":
+            continue
+        sub = _subbloques_del_tema(db, OPOSICION[col], d.get("tema_id"))
+        texto = _texto_legal_para_pregunta(sub, d["pregunta"], d["opciones"]) if sub else ""
+        # Lista (no dict): GitHub enmascara las llaves del log.
+        print("DUDOSA " + json.dumps([doc_id, d["pregunta"], [d["opciones"].get(k, "") for k in "ABCD"],
+                                      d["respuesta_correcta"], d.get("tema_id"), nota[:160], (texto or "")[:3500]],
+                                     ensure_ascii=False))
+        n += 1
+    print(f"Dudosas volcadas: {n}")
+    return 0
+
+
 def main(general=None, cuerpo=None):
     """general: expresión regular sobre la convocatoria (p. ej. «^JUS/»): revisa TODAS las preguntas de esas
     convocatorias antiguas, no solo las afectadas por la LO 1/2025."""
@@ -108,5 +133,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--general", help="regex de convocatoria: revisa todas sus preguntas (p. ej. '^JUS/')")
     ap.add_argument("--cuerpo", help="solo esta oposición (p. ej. AUXILIO_JUDICIAL)")
+    ap.add_argument("--volcar-dudosas", action="store_true", help="sin IA: vuelca las dudosas con su texto legal")
     a = ap.parse_args()
-    sys.exit(main(a.general, a.cuerpo))
+    sys.exit(volcar_dudosas(a.cuerpo) if a.volcar_dudosas else main(a.general, a.cuerpo))

@@ -29,6 +29,7 @@ on:
           - vigencia_general
           - volcar
           - volcar_pendientes
+          - volcar_dudosas
 
       cuerpo:
         description: "Cuerpo (para etiquetar y volcar)"
@@ -110,4 +111,15 @@ jobs:
             auxilio) python volcar_examenes_justicia.py AUXILIO_JUDICIAL pendientes ;;
             tramitacion) python volcar_examenes_justicia.py TRAMITACION_PROCESAL pendientes ;;
             *) python volcar_examenes_justicia.py GESTION_PROCESAL pendientes ;;
+          esac
+
+      - name: Volcar las preguntas de vigencia dudosa con su texto legal, sin IA (solo lectura)
+        if: ${{ github.event.inputs.accion == 'volcar_dudosas' }}
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+        run: |
+          case "${{ github.event.inputs.cuerpo }}" in
+            auxilio) python revisar_vigencia_justicia.py --volcar-dudosas --cuerpo AUXILIO_JUDICIAL ;;
+            tramitacion) python revisar_vigencia_justicia.py --volcar-dudosas --cuerpo TRAMITACION_PROCESAL ;;
+            *) python revisar_vigencia_justicia.py --volcar-dudosas --cuerpo GESTION_PROCESAL ;;
           esac
