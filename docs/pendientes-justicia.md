@@ -27,7 +27,7 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
    formatos distintos (varias «pruebas» por ejercicio, algunas sin cuadernillo). Hay que adaptar el extractor. Tampoco se pudo
    cargar la prueba adicional de Tramitación 2024 (solo hay plantilla, no el cuadernillo con las preguntas).
    Cada lote: extraer → etiquetar → vigencia → cargar → explicaciones.
-3. **Explicaciones «por revisar»** (admin → Preguntas → filtro): 59 de Gestión y 175 entre Tramitación y Auxilio no pasaron la
+3. **Explicaciones «por revisar»** (admin → Preguntas → filtro): las de Gestión (incl. 2017/2022) y 175 entre Tramitación y Auxilio no pasaron la
    segunda comprobación de la IA y llevan una explicación mínima («según la plantilla definitiva… la respuesta correcta es…»).
    Hay que releerlas y mejorarlas una a una.
 4. **Revisar las preguntas de «A revisar»** (panel admin → Preguntas): obsoletas por la Ley Orgánica 1/2025 dudosas, preguntas
