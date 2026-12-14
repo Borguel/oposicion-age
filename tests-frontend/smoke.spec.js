@@ -17,6 +17,7 @@ export function marcarContenidoListo() {}
 
 const OPOSICION_STUB = `
 export function obtenerOposicionActual() { return "age"; }
+export function penalizacionFallo() { return 1 / 3; }
 `;
 
 async function mockAuth(page) {

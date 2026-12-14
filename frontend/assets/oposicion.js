@@ -93,7 +93,11 @@ function _pintarSelectorOposicion(lista) {
       btn.addEventListener("click", () => cambiarOposicionYRecargar(btn.dataset.op));
     });
     activarPopover(popover);
-    utilidades.insertBefore(popover, utilidades.firstChild);
+    // Siempre detrás del buscador si ya existe: este selector se repinta cuando llega la lista real de
+    // oposiciones del usuario (puede ser DESPUÉS de montar el buscador) y no debe colarse por delante.
+    const buscadorEscritorio = utilidades.querySelector(".age-buscador");
+    if (buscadorEscritorio) buscadorEscritorio.after(popover);
+    else utilidades.insertBefore(popover, utilidades.firstChild);
   }
 
   if (drawer) {
@@ -112,7 +116,9 @@ function _pintarSelectorOposicion(lista) {
     select.addEventListener("change", () => cambiarOposicionYRecargar(select.value));
     bloque.innerHTML = `<label class="age-oposicion-movil-label" for="age-oposicion-movil-select">Oposición</label>`;
     bloque.appendChild(select);
-    drawer.prepend(bloque);
+    const buscadorMovil = drawer.querySelector(".age-buscador-movil");
+    if (buscadorMovil) buscadorMovil.after(bloque);
+    else drawer.prepend(bloque);
   }
 }
 
