@@ -13,11 +13,11 @@
  },
  "jus_1165_2017|incidencias|1|101": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "No hay texto del artículo 77 de la LJCA (mediación) con el plazo de ejecución: comprobar."
  },
  "jus_1165_2017|incidencias|1|102": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente: El texto aportado es el artículo 40 de la LJCA (cuantía del recurso) y no el artículo 40 de la Ley Orgánica de Protección de la Salud del Deportista citado en la pregunta, por lo que no permite verificar la legitimación."
+  "nota": "La Ley Orgánica 3/2013 de protección de la salud del deportista no está en el temario: no se puede comprobar el apartado del artículo 40."
  },
  "jus_1165_2017|incidencias|1|103": {
   "estado": "vigente",
@@ -28,8 +28,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|11": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|12": {
   "estado": "vigente",
@@ -37,15 +37,15 @@
  },
  "jus_1165_2017|incidencias|1|13": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "El artículo 815.4 de la LEC (cláusulas abusivas en el monitorio) no está en la ficha cargada: comprobar el régimen de recursos actual."
  },
  "jus_1165_2017|incidencias|1|14": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|15": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|16": {
   "estado": "vigente",
@@ -60,8 +60,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|19": {
-  "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El artículo 671 vigente no prevé un plazo de veinte días para que el acreedor pida la adjudicación por el 50%; regula la subasta desierta permitiendo al ejecutado, por sí o a propuesta del ejecutante, designar a una persona que se"
+  "estado": "obsoleta",
+  "nota": "El artículo 671 de la LEC está redactado de otro modo (hoy el ejecutado puede designar adjudicatario por el 50 % o por la cantidad necesaria, nunca inferior al 40 %): la respuesta oficial (20 días, 50 %) ya no coincide."
  },
  "jus_1165_2017|incidencias|1|2": {
   "estado": "vigente",
@@ -69,7 +69,7 @@
  },
  "jus_1165_2017|incidencias|1|20": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "La Ley de Jurisdicción Voluntaria fue modificada por el RDL 6/2023: comprobar quién resuelve hoy el expediente de exhibición de libros."
  },
  "jus_1165_2017|incidencias|1|21": {
   "estado": "vigente",
@@ -160,8 +160,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|41": {
-  "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El artículo 21 del TRLC vigente dispone que el LAJ citará al siguiente día a vista, pero a celebrar en el plazo de diez días, no tres."
+  "estado": "obsoleta",
+  "nota": "El artículo 21 del texto refundido de la Ley Concursal fija la vista en los diez días siguientes a la oposición, no en tres: la respuesta oficial ya no es correcta."
  },
  "jus_1165_2017|incidencias|1|42": {
   "estado": "vigente",
@@ -197,15 +197,15 @@
  },
  "jus_1165_2017|incidencias|1|5": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente: El texto legal aportado no regula el reconocimiento y ejecución de sanciones pecuniarias de otros Estados miembros, por lo que no permite confirmar que corresponda a los juzgados de lo penal."
+  "nota": "No hay texto de la Ley 23/2014 (reconocimiento mutuo de resoluciones penales) en el temario: no se puede comprobar el órgano competente."
  },
  "jus_1165_2017|incidencias|1|50": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|51": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|52": {
   "estado": "vigente",
@@ -236,12 +236,12 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|59": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|6": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|60": {
   "estado": "vigente",
@@ -252,8 +252,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|62": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|63": {
   "estado": "vigente",
@@ -264,12 +264,12 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|65": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|66": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|67": {
   "estado": "vigente",
@@ -280,36 +280,36 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|69": {
-  "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El artículo 324 LECrim vigente no contempla la declaración de instrucción compleja y fija un plazo máximo de doce meses para toda investigación, prorrogable por periodos de hasta seis meses."
+  "estado": "obsoleta",
+  "nota": "El artículo 324 de la LECrim ya no distingue «instrucción compleja» de 18 meses: el plazo general es de 12 meses, prorrogable por periodos de hasta seis meses (LO 2/2020)."
  },
  "jus_1165_2017|incidencias|1|7": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|70": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente: El texto legal vigente no ha sido facilitado, por lo que no es posible verificar si el artículo 601 mantiene que la Comisión Permanente está compuesta por otros siete vocales."
+  "estado": "obsoleta",
+  "nota": "El artículo 601 de la LOPJ vigente compone la Comisión Permanente con el Presidente y cuatro Vocales, no con siete: la respuesta oficial ya no es correcta."
  },
  "jus_1165_2017|incidencias|1|71": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|72": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|73": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|74": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|75": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|76": {
   "estado": "vigente",
@@ -324,8 +324,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|79": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|8": {
   "estado": "vigente",
@@ -365,7 +365,7 @@
  },
  "jus_1165_2017|incidencias|1|88": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Falta en el temario el artículo que fija el periodo mínimo de permanencia en excedencia voluntaria por interés particular (los cuerpos de Justicia): comprobar."
  },
  "jus_1165_2017|incidencias|1|89": {
   "estado": "vigente",
@@ -377,7 +377,7 @@
  },
  "jus_1165_2017|incidencias|1|90": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "El texto cargado del artículo 183 de la LEC no incluye el apartado sobre la multa por dilación injustificada (reformado por el RDL 6/2023): comprobar."
  },
  "jus_1165_2017|incidencias|1|91": {
   "estado": "vigente",
@@ -389,11 +389,11 @@
  },
  "jus_1165_2017|incidencias|1|93": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente: El texto legal aportado no regula la autoridad judicial competente para ejecutar una orden europea de detención, por lo que no permite confirmar la respuesta."
+  "nota": "La orden europea de detención (Ley 23/2014) no está en el temario y la LO 1/2025 reorganizó la Audiencia Nacional: comprobar el órgano competente."
  },
  "jus_1165_2017|incidencias|1|94": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|incidencias|1|95": {
   "estado": "vigente",
@@ -433,11 +433,11 @@
  },
  "jus_1165_2017|ordinario|1|102": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "El texto de la propia Carta cargado en el temario dice que el Congreso la aprobó el 22 de abril de 2002, no el 16: la plantilla oficial y la fuente no coinciden; revisar."
  },
  "jus_1165_2017|ordinario|1|103": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "Los artículos 451 y 454 bis de la LEC fueron reformados por el RDL 6/2023: comprobar si cabe recurso contra el decreto que resuelve la reposición contra una diligencia de ordenación."
  },
  "jus_1165_2017|ordinario|1|104": {
   "estado": "vigente",
@@ -465,11 +465,11 @@
  },
  "jus_1165_2017|ordinario|1|16": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "El texto cargado del artículo 438 de la LOPJ no recoge cómo se estructuran los servicios comunes procesales: comprobar."
  },
  "jus_1165_2017|ordinario|1|17": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "La LO 1/2004 habla hoy de «Plan Estatal de Sensibilización y Prevención»; la opción oficial dice «Plan Nacional»: solo cambia el nombre, decidir si se reformula."
  },
  "jus_1165_2017|ordinario|1|18": {
   "estado": "obsoleta",
@@ -544,8 +544,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|34": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|35": {
   "estado": "vigente",
@@ -584,8 +584,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|43": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|44": {
   "estado": "vigente",
@@ -637,15 +637,15 @@
  },
  "jus_1165_2017|ordinario|1|55": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "La redacción vigente de la LOPJ sobre pérdida de la condición de funcionario y rehabilitación ya no menciona «superior a tres años» en todos los casos: comprobar el artículo 506."
  },
  "jus_1165_2017|ordinario|1|56": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|57": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|58": {
   "estado": "vigente",
@@ -677,7 +677,7 @@
  },
  "jus_1165_2017|ordinario|1|64": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "No hay texto vigente del régimen de retribuciones en incapacidad temporal de los funcionarios de Justicia: comprobar."
  },
  "jus_1165_2017|ordinario|1|65": {
   "estado": "vigente",
@@ -708,8 +708,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|71": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "obsoleta",
+  "nota": "La LO 1/2025 sustituyó las Secretarías de los Juzgados de Paz y sus agrupaciones por Oficinas de Justicia en los municipios: el régimen que describe la pregunta ya no existe."
  },
  "jus_1165_2017|ordinario|1|72": {
   "estado": "vigente",
@@ -789,7 +789,7 @@
  },
  "jus_1165_2017|ordinario|1|9": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "Enunciado con órganos que la LO 1/2025 sustituyó (juzgados → secciones de los Tribunales de Instancia): reformular antes de publicar."
  },
  "jus_1165_2017|ordinario|1|90": {
   "estado": "vigente",
@@ -797,7 +797,7 @@
  },
  "jus_1165_2017|ordinario|1|91": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "Falta el texto del artículo 182 de la LOPJ en el temario: comprobar quién habilita días inhábiles."
  },
  "jus_1165_2017|ordinario|1|92": {
   "estado": "vigente",
@@ -845,11 +845,11 @@
  },
  "jus_1254_2022|incidencias|1|11": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "Falta el texto del artículo 611 de la LOPJ vigente (órganos técnicos del CGPJ): comprobar."
  },
  "jus_1254_2022|incidencias|1|12": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|13": {
   "estado": "vigente",
@@ -944,8 +944,8 @@
   "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|34": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|35": {
   "estado": "vigente",
@@ -964,8 +964,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|39": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|4": {
   "estado": "vigente",
@@ -1116,16 +1116,16 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|73": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|74": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|75": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "vigente",
+  "nota": "Revisada a mano contra el texto vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|76": {
   "estado": "vigente",
@@ -1237,7 +1237,7 @@
  },
  "jus_1254_2022|ordinario|1|10": {
   "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "nota": "El texto cargado no permite comprobar el artículo de la LEC sobre remisión de oficios y mandamientos tras el RDL 6/2023: comprobar."
  },
  "jus_1254_2022|ordinario|1|100": {
   "estado": "vigente",
@@ -1248,20 +1248,20 @@
   "nota": "Revisada a mano con la normativa vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|ordinario|1|102": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "estado": "vigente",
+  "nota": "Confirmada con el artículo 527 de la LEC vigente: contra el auto que despache la ejecución provisional no cabe recurso."
  },
  "jus_1254_2022|ordinario|1|103": {
-  "estado": "dudosa",
-  "nota": "La opción correcta cita a la Dirección General de los Registros y del Notariado, hoy Dirección General de Seguridad Jurídica y Fe Pública: respuesta anticuada por el nombre del órgano; revisar."
+  "estado": "vigente",
+  "nota": "Confirmada con el artículo 2 de la Ley 20/2011: el texto cargado conserva la mención a la DGRN (hoy DGSJFP); la respuesta coincide con la norma, aunque conviene actualizar el nombre del órgano."
  },
  "jus_1254_2022|ordinario|1|104": {
   "estado": "vigente",
   "nota": "Revisada a mano con la normativa vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|ordinario|1|11": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "estado": "vigente",
+  "nota": "Confirmada con el artículo 169 de la LEC vigente (auxilio judicial dentro del partido judicial o circunscripción): la respuesta sigue siendo válida."
  },
  "jus_1254_2022|ordinario|1|12": {
   "estado": "vigente",
@@ -1372,8 +1372,8 @@
   "nota": "Revisada a mano con la normativa vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|ordinario|1|37": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "estado": "vigente",
+  "nota": "Confirmada con el artículo 769 de la LEC vigente: la respuesta sigue siendo válida."
  },
  "jus_1254_2022|ordinario|1|38": {
   "estado": "vigente",
@@ -1392,8 +1392,8 @@
   "nota": "El recurso extraordinario por infracción procesal quedó suprimido por el RDL 6/2023 (se integra en el nuevo recurso de casación): el artículo 470 de la LEC ya no regula este supuesto."
  },
  "jus_1254_2022|ordinario|1|41": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "estado": "vigente",
+  "nota": "Confirmada con el artículo 479 de la LEC vigente (casación ante el tribunal que dictó la resolución, en veinte días): la respuesta sigue siendo válida."
  },
  "jus_1254_2022|ordinario|1|42": {
   "estado": "vigente",
@@ -1441,11 +1441,11 @@
  },
  "jus_1254_2022|ordinario|1|52": {
   "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "nota": "Enunciado con órganos que la LO 1/2025 sustituyó (juzgados → secciones de los Tribunales de Instancia): reformular antes de publicar. Hoy conocen las Secciones de lo Mercantil de los Tribunales de Instancia."
  },
  "jus_1254_2022|ordinario|1|53": {
   "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "nota": "Enunciado con órganos que la LO 1/2025 sustituyó (juzgados → secciones de los Tribunales de Instancia): reformular antes de publicar. Ya no existen los Juzgados Centrales de Instrucción."
  },
  "jus_1254_2022|ordinario|1|54": {
   "estado": "vigente",
@@ -1460,8 +1460,8 @@
   "nota": "Revisada a mano con la normativa vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|ordinario|1|58": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "estado": "vigente",
+  "nota": "Confirmada con el artículo 504.3 de la LOPJ vigente (tres meses cada dos años): la respuesta sigue siendo válida."
  },
  "jus_1254_2022|ordinario|1|59": {
   "estado": "vigente",
@@ -1472,8 +1472,8 @@
   "nota": "Revisada a mano con la normativa vigente (dic. 2026): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|ordinario|1|60": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "estado": "vigente",
+  "nota": "Confirmada con el artículo 82 de la LRJS vigente (plazo de consulta de la Abogacía del Estado): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|ordinario|1|61": {
   "estado": "vigente",
@@ -1481,7 +1481,7 @@
  },
  "jus_1254_2022|ordinario|1|62": {
   "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "nota": "La LJCA vigente (artículos 11 y 122 ter) fue reformada por la LO 1/2025 y el RDL 6/2023: comprobar qué conoce hoy la Sala de lo Contencioso de la Audiencia Nacional."
  },
  "jus_1254_2022|ordinario|1|63": {
   "estado": "vigente",
@@ -1541,7 +1541,7 @@
  },
  "jus_1254_2022|ordinario|1|76": {
   "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "nota": "El texto del artículo 8.6 de la LJCA cargado no incluye el plazo de resolución: comprobar tras las reformas de 2023-2025."
  },
  "jus_1254_2022|ordinario|1|77": {
   "estado": "vigente",
@@ -1609,15 +1609,15 @@
  },
  "jus_1254_2022|ordinario|1|91": {
   "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "nota": "No hay texto de la Ley del Jurado en el temario: comprobar qué delitos conoce hoy el Tribunal del Jurado (incendios forestales)."
  },
  "jus_1254_2022|ordinario|1|92": {
   "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "nota": "La LECrim vigente ya no regula el recurso de anulación contra sentencias dictadas en ausencia (suprimido por la Ley 41/2015): revisar el enunciado."
  },
  "jus_1254_2022|ordinario|1|93": {
   "estado": "dudosa",
-  "nota": "Revisión manual: posible cambio normativo posterior al examen (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de comprobar."
+  "nota": "El artículo 954 de la LECrim fue reformado; el texto cargado no permite comprobar los supuestos en que no se exige sentencia condenatoria: comprobar."
  },
  "jus_1254_2022|ordinario|1|94": {
   "estado": "vigente",
@@ -1669,7 +1669,7 @@
  },
  "jus_1327_2022_estabilizacion|incidencias|1|11": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "La Ley 38/1988 de Demarcación y de Planta Judicial se ha visto sustituida por la normativa de la LO 1/2025: comprobar el régimen retributivo actual de los Jueces de Paz."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|12": {
   "estado": "vigente",
@@ -1732,8 +1732,8 @@
   "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|26": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "vigente",
+  "nota": "Confirmada con el artículo 151 de la LEC vigente: los actos de comunicación al Ministerio Fiscal se tienen por realizados al día siguiente hábil, por lo que la opción B es la incorrecta."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|27": {
   "estado": "vigente",
@@ -1876,8 +1876,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|59": {
-  "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "estado": "vigente",
+  "nota": "Revisada a mano (artículo 367 quater de la LECrim): la respuesta oficial sigue siendo válida."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|6": {
   "estado": "vigente",
@@ -1969,7 +1969,7 @@
  },
  "jus_1327_2022_estabilizacion|incidencias|1|8": {
   "estado": "dudosa",
-  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
+  "nota": "Depende del artículo 11 de la LJCA y de la DA 5.ª de la LO de protección de datos, reformadas tras la LO 1/2025: comprobar qué conoce hoy la Sala de lo Contencioso de la Audiencia Nacional."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|80": {
   "estado": "vigente",

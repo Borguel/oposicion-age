@@ -152,7 +152,7 @@ def test_auxilio_se_carga_con_dos_casos_y_estados_de_revision():
     preguntas = [d for _c, _i, d in docs if d["tipo"] == "pregunta"]
     descartadas = [d for d in preguntas if d.get("estado_revision") == "descartada"]
     pendientes = [d for d in preguntas if d.get("estado_revision") == "pendiente"]
-    assert len(descartadas) == 4 and len(pendientes) == 1
+    assert len(descartadas) == 4 and len(pendientes) == 0  # la dudosa de PJC/64/2024 se revisó a mano y quedó vigente
     assert all(not d["activa"] for d in descartadas + pendientes)
     assert all(d.get("motivo_revision") for d in descartadas + pendientes)
 
