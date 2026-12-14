@@ -17,7 +17,7 @@ def _paginas():
 
 def test_todas_las_paginas_de_justicia_son_borrador_noindex():
     rutas = list(_paginas())
-    assert len(rutas) == 28
+    assert len(rutas) == 45
     for r in rutas:
         t = open(r, encoding="utf-8").read()
         assert re.search(r'<meta name="robots" content="noindex', t), r
@@ -41,13 +41,31 @@ def test_el_blog_de_examenes_suma_las_294_preguntas_y_no_inventa_cifras():
     assert sum(sum(c.values()) for c in por_grupo.values()) == 294
     t = open(os.path.join(FRONT, "blog", "examenes-gestion-procesal-2024-2026-que-temas-caen", "index.html"), encoding="utf-8").read()
     assert "294" in t
-    # ninguna página de borrador afirma sueldos; solo las plazas verificadas en las bases (BOE-A-2025-27053)
-    verificadas = {"725", "1155", "425", "73", "116", "43", "2305"}  # 2305 = 725 + 1155 + 425
+    # solo se citan plazas verificadas: las de las bases (Orden PJC/1549/2025), la OEP 2026 y las promociones internas
+    import datos_justicia as d
+    import blog_justicia as b
+
+    verificadas = {str(x) for x in (725, 1155, 425, 73, 116, 43, 2305)}  # 2305 = 725 + 1155 + 425
+    for k in d.ORDEN:
+        verificadas |= {str(x) for x in d.OEP_2026_LIBRE[k]}
+        verificadas |= {str(x) for x in d.OEP_2026_LIBRE_MINISTERIO[k] + d.OEP_2026_LIBRE_CCAA[k]}
+        verificadas |= {str(sum(d.OEP_2026_LIBRE[x][2] for x in d.ORDEN))}
+        if d.OEP_2026_PI[k]:
+            verificadas |= {str(x) for x in d.OEP_2026_PI[k]}
+    for p in d.PROMOCION_INTERNA.values():
+        verificadas |= {str(x) for x in p["plazas"]}
+    for s in b.SLUGS:
+        verificadas |= {str(x) for x in b.plazas(s)}
+    import blog_justicia_extra as x
+
+    for procesos in x.cargar("notas_corte.json")["procesos"].values():  # plazas de cada convocatoria (informe oficial)
+        for pr in procesos:
+            for campo in ("plazas", "aprobados", "presentados", "estado", "observaciones"):
+                verificadas |= {n.replace(".", "") for n in re.findall(r"\d[\d.]*\d|\d", pr.get(campo) or "")}
     for r in _paginas():
-        if "administracion-del-estado" in r:  # copia del listado público del Estado (sus tarjetas hablan de sueldos de AGE)
+        if "administracion-del-estado" in r:  # copia del listado público del Estado
             continue
         txt = open(r, encoding="utf-8").read()
-        assert not re.search(r"sueldo de|cobra|retribucion", txt), r
         for cifra in re.findall(r"(\d[\d.]*) plazas", txt):
             assert cifra.replace(".", "") in verificadas, (r, cifra)
 
@@ -131,3 +149,59 @@ def test_el_selector_del_blog_ofrece_estado_y_justicia_y_no_esta_en_el_sitemap()
     j = open(os.path.join(FRONT, "blog", "justicia", "index.html"), encoding="utf-8").read()
     for k in ("GESTION", "TRAMITACION", "AUXILIO", "GENERAL"):
         assert f'data-filtro-oposicion="{k}"' in j
+
+
+def test_las_cifras_de_sueldo_salen_de_las_tablas_oficiales():
+    """Todo importe con decimales de los artículos de sueldo debe proceder de datos_justicia.py (SEPG, BOPA, Aragón,
+    Ley 31/2022) o de una operación rotulada (mensualidad = anual / 12; ejemplo ilustrativo)."""
+    import datos_justicia as d
+    import blog_justicia_extra as x
+
+    permitidos = set()
+    for k in d.ORDEN:
+        for anio, v in d.SUELDO_ANUAL[k].items():
+            permitidos |= {x.eur(v), x.eur(d.mensual(v))}
+        for _t, _s, i in d.CGP_2026[k]:
+            permitidos |= {x.eur(i), x.eur(d.mensual(i))}
+        for tabla in (d.ASTURIAS_2026[k], d.ARAGON_2026[k]):
+            permitidos |= {x.eur(v) for v in tabla.values()}
+        permitidos.add(x.eur(d.ejemplo_mensual_asturias(k)))
+    permitidos |= {x.eur(v) for v in (195, 180, 165)}
+    for slug in ("gestion-procesal", "tramitacion-procesal", "auxilio-judicial", None):
+        nombre = f"sueldo-{slug}-2026" if slug else "sueldo-funcionario-justicia-gestion-tramitacion-auxilio-2026"
+        t = open(os.path.join(FRONT, "blog", nombre, "index.html"), encoding="utf-8").read()
+        cuerpo = t[t.index("<h1>"):]
+        for cifra in re.findall(r"\d{1,3}(?:\.\d{3})*,\d{2}", re.sub(r"<[^>]+>", " ", cuerpo)):
+            assert cifra in permitidos or cifra in {"0,00"}, (nombre, cifra)
+
+
+def test_oep_2026_suma_lo_que_dice_el_real_decreto():
+    import datos_justicia as d
+
+    assert [d.OEP_2026_LIBRE[k][2] for k in d.ORDEN] == [658, 1010, 335]
+    for k in d.ORDEN:
+        gen, res, tot = d.OEP_2026_LIBRE[k]
+        assert gen + res == tot
+        m, c = d.OEP_2026_LIBRE_MINISTERIO[k][2], d.OEP_2026_LIBRE_CCAA[k][2]
+        assert m + c == tot
+    for k, (gen, res, tot) in ((k, v) for k, v in d.OEP_2026_PI.items() if v):
+        assert gen + res == tot
+    for p in d.PROMOCION_INTERNA.values():
+        assert p["plazas"][0] + p["plazas"][1] == p["plazas"][2]
+
+
+def test_los_datos_de_notas_de_corte_son_coherentes():
+    import blog_justicia_extra as x
+
+    datos = x.cargar("notas_corte.json")["procesos"]
+    for cuerpo, procesos in datos.items():
+        claves = [p["clave"] for p in procesos]
+        assert "PJC/1549/2025" in claves and len(claves) == 6
+        for p in procesos:
+            if p.get("tabla"):
+                assert len(p["tabla"]["filas"]) >= 7
+                assert all(len(f) == len(p["tabla"]["cabecera"]) for f in p["tabla"]["filas"])
+    cal = x.cargar("calendario.json")["cuerpos"]
+    for c in cal.values():
+        assert len(c["tabla"]["filas"]) == 6
+        assert 10 <= min(m for _c, m in x.duraciones(c)) and max(m for _c, m in x.duraciones(c)) <= 36

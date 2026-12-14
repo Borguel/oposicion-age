@@ -1,0 +1,1612 @@
+{
+ "fuente": "Informe de resultados y notas de corte (documentos oficiales BOE y Ministerio de Justicia, recopilado el 14-12-2026)",
+ "procesos": {
+  "gestion": [
+   {
+    "clave": "PJC/1549/2025",
+    "boe": "BOE-A-2025-27053",
+    "escala": "100",
+    "plazas": "725 (652 general + 73 reserva discapacidad)",
+    "examen": "03-10-2026 (incidencias 19-11-2026)",
+    "presentados": null,
+    "aprobados": null,
+    "estado": "en curso: a 14-12-2026 solo se han publicado las plantillas (provisional 06-10-2026, definitiva 29-10-2026); no hay notas ni lista de aprobados",
+    "tabla": null,
+    "minimos": "Primer ejercicio 30/60, segundo 7,5/15, tercero 12,5/25 (fijados en la Orden, anexo III)",
+    "lista": null,
+    "fuentes": [
+     [
+      "Orden PJC/1549/2025 (BOE-A-2025-27053)",
+      "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "PJC/1437/2024",
+    "boe": "BOE-A-2024-26507",
+    "escala": "100",
+    "plazas": "731 (656 + 75)",
+    "instancias": "11.805",
+    "examen": "27-09-2025 (incidencias 20-11-2025)",
+    "presentados": "5.768 calificados en el primer ejercicio (2.310 aptos y 3.458 no aptos), contado sobre las listas oficiales del Tribunal",
+    "aprobados": "667 de 731 plazas cubiertas (cupo general 656/656; reserva 11/75, 64 plazas de reserva sin cubrir)",
+    "lista": "Relación definitiva del Tribunal (Acuerdo de 06-07-2026, publicada 08-07-2026). Relación en BOE y nombramiento: aún no publicados a 14-12-2026",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G plazas",
+      "G corte",
+      "CRD plazas",
+      "CRD corte"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "86/86",
+       "67,18",
+       "2/10",
+       "66,00"
+      ],
+      [
+       "Aragón",
+       "28/28",
+       "50,30",
+       "1/3",
+       "63,05"
+      ],
+      [
+       "Asturias",
+       "20/20",
+       "66,80",
+       "0/2",
+       "—"
+      ],
+      [
+       "Canarias",
+       "48/48",
+       "57,52",
+       "1/7",
+       "65,81"
+      ],
+      [
+       "Cantabria",
+       "8/8",
+       "66,43 (tras llamamiento; 67,75 en ámbito propio)",
+       "0/1",
+       "—"
+      ],
+      [
+       "Cataluña",
+       "113/113",
+       "63,07 (final 63,07)",
+       "2/12",
+       "64,01 (mínima oposición 63,75)"
+      ],
+      [
+       "C. Valenciana",
+       "68/68",
+       "67,65 (mínima oposición 66,95)",
+       "3/7",
+       "66,41"
+      ],
+      [
+       "La Rioja",
+       "5/5",
+       "60,80",
+       "0/0",
+       "—"
+      ],
+      [
+       "Madrid",
+       "180/180",
+       "52,85",
+       "0/20",
+       "—"
+      ],
+      [
+       "Ministerio",
+       "82/82",
+       "66,05 (tras llamamiento; 53,59 en ámbito propio)",
+       "2/11",
+       "56,69"
+      ],
+      [
+       "Navarra",
+       "17/17",
+       "58,78 (mínima oposición 57,35)",
+       "0/2",
+       "—"
+      ],
+      [
+       "País Vasco",
+       "1/1",
+       "62,16 (final 74,16 con lengua)",
+       "0/0",
+       "—"
+      ]
+     ]
+    },
+    "minimos": "Primer ejercicio 30/60, segundo 7,5/15, tercero 12,5/25",
+    "observaciones": "En Cantabria (4 plazas) y Ministerio (12) se completaron plazas por llamamiento de vacantes; las notas entre paréntesis indican ese llamamiento. El tercer ejercicio se calificó sobre 4 preguntas (se anuló la pregunta 3) manteniendo el máximo de 25.",
+    "fuentes": [
+     [
+      "Orden PJC/1437/2024 (BOE-A-2024-26507)",
+      "https://www.boe.es/boe/dias/2024/12/19/pdfs/BOE-A-2024-26507.pdf"
+     ],
+     [
+      "Proceso en la web del Ministerio de Justicia",
+      "https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/gesti%C3%B3n-pa-libre-pjc14372024"
+     ]
+    ]
+   },
+   {
+    "clave": "PJC/64/2024",
+    "boe": "BOE-A-2024-1882",
+    "escala": "100",
+    "plazas": "288 (268 + 20)",
+    "examen": "28-09-2024 (incidencias 12-12-2024)",
+    "presentados": "5.339 en las listas del primer ejercicio (1.588 aptos y 3.751 no aptos), contado sobre las listas oficiales",
+    "aprobados": "Lista BOE de 30-03-2026: 270 aprobados (268 de cupo general, 2 de reserva). Relación definitiva BOE de 17-11-2026: 256; quedan plazas para una relación complementaria aún no publicada",
+    "lista": "Orden PJC/294/2026 (BOE-A-2026-7217, 30-03-2026); relación definitiva Orden PJC/1228/2026 (BOE-A-2026-24020, 17-11-2026)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G aprobados",
+      "G corte",
+      "CRD",
+      "CRD corte"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "33",
+       "68,30",
+       "1",
+       "66,20"
+      ],
+      [
+       "Aragón",
+       "11",
+       "65,35",
+       "0",
+       "—"
+      ],
+      [
+       "Asturias",
+       "7",
+       "65,85",
+       "0",
+       "—"
+      ],
+      [
+       "Canarias",
+       "19",
+       "64,70",
+       "0",
+       "—"
+      ],
+      [
+       "Cantabria",
+       "2",
+       "67,25",
+       "0",
+       "—"
+      ],
+      [
+       "Cataluña",
+       "37",
+       "53,15",
+       "0",
+       "—"
+      ],
+      [
+       "C. Valenciana",
+       "24",
+       "65,95 (66,05)",
+       "0",
+       "—"
+      ],
+      [
+       "Galicia",
+       "13",
+       "55,02 (61,02)",
+       "0",
+       "—"
+      ],
+      [
+       "La Rioja",
+       "5",
+       "69,10 (adicionales 42,50 y 37,75)",
+       "0",
+       "—"
+      ],
+      [
+       "Madrid",
+       "44",
+       "57,95",
+       "0",
+       "—"
+      ],
+      [
+       "Navarra",
+       "8",
+       "59,30 (adicionales 41,25, 37,75, 37,50)",
+       "0",
+       "—"
+      ],
+      [
+       "País Vasco",
+       "17",
+       "54,25 (61,31; adicionales 45,00 y 44,00)",
+       "0",
+       "—"
+      ],
+      [
+       "Ministerio",
+       "48",
+       "57,05",
+       "1",
+       "55,55"
+      ]
+     ]
+    },
+    "minimos": "Primer ejercicio 30/60, segundo 7,5/15, tercero 12,5/25; prueba adicional 25/50",
+    "observaciones": "Nota de corte = nota mínima total sin lengua. Entre paréntesis, la nota total con lengua del último de la relación definitiva. Los aprobados por la prueba adicional figuran con su nota adicional (0-50), no comparable.",
+    "fuentes": [
+     [
+      "Orden PJC/64/2024 (BOE-A-2024-1882)",
+      "https://www.boe.es/boe/dias/2024/02/01/pdfs/BOE-A-2024-1882.pdf"
+     ],
+     [
+      "Lista de aprobados (BOE-A-2026-7217)",
+      "https://www.boe.es/boe/dias/2026/03/30/pdfs/BOE-A-2026-7217.pdf"
+     ],
+     [
+      "Relación definitiva (BOE-A-2026-24020)",
+      "https://www.boe.es/boe/dias/2026/11/17/pdfs/BOE-A-2026-24020.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "JUS/1254/2022",
+    "boe": "BOE-A-2022-21485",
+    "escala": "100",
+    "plazas": "1.091 (1.014 + 77)",
+    "examen": "21-05-2023",
+    "presentados": "14.881 calificados en el primer ejercicio (7.502 aptos y 7.379 no aptos), contado sobre las listas oficiales",
+    "aprobados": "1.038 de 1.091 plazas (53 desiertas, todas de reserva)",
+    "lista": "Lista de aprobados BOE-A-2024-14843 (19-07-2024); nombramiento BOE-A-2024-20912 (14-10-2024)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G corte",
+      "CRD corte"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "76,57",
+       "60,00"
+      ],
+      [
+       "Aragón",
+       "73,25",
+       "0/2"
+      ],
+      [
+       "Asturias",
+       "70,10",
+       "0/1"
+      ],
+      [
+       "Canarias",
+       "71,45",
+       "66,35"
+      ],
+      [
+       "Cantabria",
+       "71,80",
+       "—"
+      ],
+      [
+       "Cataluña",
+       "67,50",
+       "65,38"
+      ],
+      [
+       "C. Valenciana",
+       "70,20 (70,51)",
+       "81,01"
+      ],
+      [
+       "Galicia",
+       "64,62",
+       "0/7"
+      ],
+      [
+       "La Rioja",
+       "71,60",
+       "—"
+      ],
+      [
+       "Madrid",
+       "59,90 (61,15)",
+       "57,20"
+      ],
+      [
+       "Navarra",
+       "70,70",
+       "0/1"
+      ],
+      [
+       "País Vasco",
+       "58,57",
+       "77,45"
+      ],
+      [
+       "Ministerio",
+       "73,70",
+       "63,60"
+      ]
+     ]
+    },
+    "minimos": "Primer ejercicio 30/60, segundo 7,5/15, tercero 12,5/25",
+    "observaciones": "Nota de corte según el anexo I del nombramiento; entre paréntesis, la de la lista BOE si difiere.",
+    "fuentes": [
+     [
+      "Orden JUS/1254/2022 (BOE-A-2022-21485)",
+      "https://www.boe.es/boe/dias/2022/12/19/pdfs/BOE-A-2022-21485.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2024-14843)",
+      "https://www.boe.es/boe/dias/2024/07/19/pdfs/BOE-A-2024-14843.pdf"
+     ],
+     [
+      "Nombramiento (BOE-A-2024-20912)",
+      "https://www.boe.es/boe/dias/2024/10/14/pdfs/BOE-A-2024-20912.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "JUS/764/2019",
+    "boe": "BOE-A-2019-10410",
+    "escala": "167 (concurso-oposición: oposición 100 + concurso 67)",
+    "plazas": "1.476 (1.374 + 102)",
+    "examen": "23-11-2019 (tercer ejercicio 23-02-2020)",
+    "presentados": "No consta cifra oficial; superan el primer ejercicio 5.408 y el segundo 2.375; superan la fase de oposición 1.416",
+    "aprobados": "1.367 de 1.476 plazas (109 desiertas)",
+    "lista": "Orden JUS/607/2021 (BOE-A-2021-10096, 17-06-2021); nombramiento Orden JUS/952/2021 (BOE-A-2021-14827)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G aprob./conv.",
+      "G último",
+      "CRD aprob./conv.",
+      "CRD último"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "162/164",
+       "74,34",
+       "1/12",
+       "84,48"
+      ],
+      [
+       "Aragón",
+       "11/11",
+       "88,08",
+       "0/1",
+       "—"
+      ],
+      [
+       "Asturias",
+       "6/6",
+       "98,23",
+       "—",
+       "—"
+      ],
+      [
+       "Canarias",
+       "106/106",
+       "86,75",
+       "2/8",
+       "94,11"
+      ],
+      [
+       "Cantabria",
+       "5/7",
+       "81,68",
+       "—",
+       "—"
+      ],
+      [
+       "Cataluña",
+       "394/403",
+       "64,21",
+       "4/30",
+       "73,74"
+      ],
+      [
+       "C. Valenciana",
+       "86/99",
+       "80,60",
+       "3/9",
+       "74,03"
+      ],
+      [
+       "La Rioja",
+       "1/3",
+       "109,81",
+       "—",
+       "—"
+      ],
+      [
+       "Madrid",
+       "191/191",
+       "83,98",
+       "15/15",
+       "79,53"
+      ],
+      [
+       "Navarra",
+       "16/16",
+       "68,43",
+       "0/1",
+       "—"
+      ],
+      [
+       "País Vasco",
+       "36/44",
+       "72,53",
+       "2/3",
+       "95,13"
+      ],
+      [
+       "Ministerio",
+       "324/324",
+       "66,24",
+       "2/23",
+       "90,04"
+      ]
+     ]
+    },
+    "observaciones": "Nota total de oposición + concurso (máximo 167) del último aprobado.",
+    "fuentes": [
+     [
+      "Orden JUS/764/2019 (BOE-A-2019-10410)",
+      "https://www.boe.es/boe/dias/2019/07/15/pdfs/BOE-A-2019-10410.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2021-10096)",
+      "https://www.boe.es/boe/dias/2021/06/17/pdfs/BOE-A-2021-10096.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "JUS/1165/2017",
+    "boe": "BOE-A-2017-13945",
+    "escala": "240 (100 + 40 + 100)",
+    "plazas": "391 (364 + 27)",
+    "examen": "24-03-2018 (tercer ejercicio 05-05-2018)",
+    "presentados": "No consta en fuente oficial",
+    "aprobados": "388 de 391 plazas (3 desiertas de reserva)",
+    "lista": "Orden JUS/981/2018 (BOE-A-2018-12956, 25-09-2018); nombramiento Orden JUS/1262/2018 (BOE-A-2018-16261)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "Cupo general",
+      "Cupo discapacidad"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "162,10",
+       "159,15"
+      ],
+      [
+       "Canarias",
+       "180,00",
+       "165,40"
+      ],
+      [
+       "C. Valenciana",
+       "165,70",
+       "151,38"
+      ],
+      [
+       "Madrid",
+       "157,92",
+       "157,50"
+      ],
+      [
+       "Navarra",
+       "183,79",
+       "155,65"
+      ],
+      [
+       "País Vasco",
+       "168,75",
+       "186,85"
+      ],
+      [
+       "Ministerio",
+       "157,00",
+       "134,00"
+      ]
+     ]
+    },
+    "observaciones": "Nota total máxima 240; los mínimos de cada ejercicio los fijó el Tribunal por ámbito.",
+    "fuentes": [
+     [
+      "Orden JUS/1165/2017 (BOE-A-2017-13945)",
+      "https://www.boe.es/boe/dias/2017/11/30/pdfs/BOE-A-2017-13945.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2018-12956)",
+      "https://www.boe.es/boe/dias/2018/09/25/pdfs/BOE-A-2018-12956.pdf"
+     ]
+    ]
+   }
+  ],
+  "tramitacion": [
+   {
+    "clave": "PJC/1549/2025",
+    "boe": "BOE-A-2025-27053",
+    "escala": "100",
+    "plazas": "1.155 (1.039 + 116)",
+    "examen": "03-10-2026 (incidencias 19-11-2026)",
+    "presentados": null,
+    "aprobados": null,
+    "estado": "en curso: plantillas definitivas del ordinario publicadas el 26-10-2026; la definitiva de incidencias aún no estaba publicada a 14-12-2026; sin notas ni lista de aprobados",
+    "tabla": null,
+    "minimos": "Primer ejercicio 30/60, segundo 10/20, tercero 10/20 (fijados en la Orden, anexo IV)",
+    "lista": null,
+    "fuentes": [
+     [
+      "Orden PJC/1549/2025 (BOE-A-2025-27053)",
+      "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "PJC/1437/2024",
+    "boe": "BOE-A-2024-26507",
+    "escala": "100",
+    "plazas": "855 (769 + 86)",
+    "instancias": "20.401",
+    "examen": "27-09-2025 (incidencias 20-11-2025)",
+    "presentados": "9.802 calificados en el primer ejercicio (3.213 aptos y 6.589 no aptos), contado sobre las listas oficiales",
+    "aprobados": "829 de 855 plazas (cupo general 769/769; reserva 60/86; 26 de reserva sin cubrir)",
+    "lista": "Listas «R» del Acuerdo del Tribunal de 11-05-2026 (ejecución de un recurso que anuló la primera relación de 04-02-2026); adjudicación de reserva 11-06-2026. Relación en BOE y nombramiento: aún no publicados",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G corte",
+      "CRD corte"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "80,30",
+       "67,85"
+      ],
+      [
+       "Aragón",
+       "73,80",
+       "58,50"
+      ],
+      [
+       "Asturias",
+       "77,25",
+       "63,70"
+      ],
+      [
+       "Canarias",
+       "71,90",
+       "62,55"
+      ],
+      [
+       "Cantabria",
+       "71,90",
+       "72,00"
+      ],
+      [
+       "Cataluña",
+       "70,00",
+       "55,90"
+      ],
+      [
+       "C. Valenciana",
+       "77,35",
+       "58,50"
+      ],
+      [
+       "La Rioja",
+       "77,00",
+       "— (0)"
+      ],
+      [
+       "Madrid",
+       "71,10",
+       "54,60"
+      ],
+      [
+       "Navarra",
+       "73,65",
+       "76,20"
+      ],
+      [
+       "País Vasco",
+       "73,50",
+       "61,25"
+      ],
+      [
+       "Ministerio",
+       "72,25",
+       "55,80"
+      ]
+     ]
+    },
+    "minimos": "Primer ejercicio 30/60, segundo 10/20, tercero 10/20",
+    "observaciones": "Nota de corte según la lista vigente «R». La lista anulada de 04-02-2026 daba cortes algo inferiores. El anexo II de la convocatoria imprime «Total 865» para Tramitación frente a 855 plazas: errata oficial.",
+    "fuentes": [
+     [
+      "Orden PJC/1437/2024 (BOE-A-2024-26507)",
+      "https://www.boe.es/boe/dias/2024/12/19/pdfs/BOE-A-2024-26507.pdf"
+     ],
+     [
+      "Proceso en la web del Ministerio de Justicia",
+      "https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/tramitaci%C3%B3n-pa-acceso-libre-pjc14372024"
+     ]
+    ]
+   },
+   {
+    "clave": "PJC/64/2024",
+    "boe": "BOE-A-2024-1882",
+    "escala": "100",
+    "plazas": "406 (378 + 28)",
+    "examen": "28-09-2024 (incidencias 12-12-2024)",
+    "presentados": "10.574 en las listas del primer ejercicio (3.212 aptos y 7.362 no aptos), contado sobre las listas oficiales",
+    "aprobados": "Lista BOE de 16-09-2025: 406 (todas las plazas). Relación definitiva BOE de 17-11-2026: 399 (7 sin cubrir)",
+    "lista": "Orden PJC/1015/2025 (BOE-A-2025-18316, 16-09-2025); relación definitiva Orden PJC/1230/2026 (BOE-A-2026-24022, 17-11-2026)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G aprobados",
+      "G corte",
+      "CRD aprobados",
+      "CRD corte"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "42",
+       "84,00",
+       "3",
+       "79,70"
+      ],
+      [
+       "Aragón",
+       "14",
+       "77,40",
+       "1",
+       "79,85"
+      ],
+      [
+       "Asturias",
+       "7",
+       "80,80",
+       "1",
+       "64,15"
+      ],
+      [
+       "Canarias",
+       "11",
+       "69,30",
+       "1",
+       "32,75 (adicional)"
+      ],
+      [
+       "Cantabria",
+       "4",
+       "74,05",
+       "1",
+       "57,55"
+      ],
+      [
+       "Cataluña",
+       "67",
+       "74,95",
+       "5",
+       "32,00 (último ordinario 64,30)"
+      ],
+      [
+       "C. Valenciana",
+       "23",
+       "82,10",
+       "2",
+       "73,65"
+      ],
+      [
+       "Galicia",
+       "20",
+       "76,55",
+       "1",
+       "76,05"
+      ],
+      [
+       "La Rioja",
+       "4",
+       "76,80",
+       "1",
+       "53,25"
+      ],
+      [
+       "Madrid",
+       "92",
+       "78,85",
+       "5",
+       "69,60"
+      ],
+      [
+       "Navarra",
+       "6",
+       "77,15",
+       "1",
+       "42,75 (adicional)"
+      ],
+      [
+       "País Vasco",
+       "14",
+       "76,70",
+       "1",
+       "55,25"
+      ],
+      [
+       "Ministerio",
+       "67",
+       "77,50",
+       "5",
+       "63,70"
+      ]
+     ]
+    },
+    "minimos": "Primer ejercicio 30/60, segundo 10/20, tercero 10/20; prueba adicional 25/50",
+    "observaciones": "Nota final BOE sin lengua. Los adjudicatarios de la prueba adicional figuran con su nota adicional (0-50), no comparable con la de oposición.",
+    "fuentes": [
+     [
+      "Orden PJC/64/2024 (BOE-A-2024-1882)",
+      "https://www.boe.es/boe/dias/2024/02/01/pdfs/BOE-A-2024-1882.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2025-18316)",
+      "https://www.boe.es/boe/dias/2025/09/16/pdfs/BOE-A-2025-18316.pdf"
+     ],
+     [
+      "Relación definitiva (BOE-A-2026-24022)",
+      "https://www.boe.es/boe/dias/2026/11/17/pdfs/BOE-A-2026-24022.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "JUS/1254/2022",
+    "boe": "BOE-A-2022-21485",
+    "escala": "100",
+    "plazas": "1.191 (1.108 + 83)",
+    "examen": "27-05-2023",
+    "presentados": "26.530 calificados en el primer ejercicio (12.389 aptos y 14.141 no aptos), contado sobre las listas oficiales",
+    "aprobados": "1.191 de 1.191 plazas (todas)",
+    "lista": "Lista de aprobados BOE-A-2024-1217 (23-01-2024), republicada en BOE-A-2024-1709 (30-01-2024); nombramiento BOE-A-2024-5066 (15-03-2024)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G corte",
+      "CRD corte"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "81,15",
+       "67,25"
+      ],
+      [
+       "Aragón",
+       "77,50",
+       "61,75"
+      ],
+      [
+       "Asturias",
+       "74,60",
+       "65,45"
+      ],
+      [
+       "Canarias",
+       "81,45",
+       "74,60"
+      ],
+      [
+       "Cantabria",
+       "76,70",
+       "—"
+      ],
+      [
+       "Cataluña",
+       "78,30",
+       "56,05"
+      ],
+      [
+       "C. Valenciana",
+       "78,95",
+       "67,40"
+      ],
+      [
+       "Galicia",
+       "77,10",
+       "53,25"
+      ],
+      [
+       "La Rioja",
+       "74,35",
+       "72,05"
+      ],
+      [
+       "Madrid",
+       "80,25",
+       "58,60"
+      ],
+      [
+       "Navarra",
+       "77,50",
+       "65,05"
+      ],
+      [
+       "País Vasco",
+       "77,00",
+       "58,40"
+      ],
+      [
+       "Ministerio",
+       "79,25",
+       "68,15"
+      ]
+     ]
+    },
+    "minimos": "Primer ejercicio 30/60, segundo 10/20, tercero 10/20",
+    "fuentes": [
+     [
+      "Orden JUS/1254/2022 (BOE-A-2022-21485)",
+      "https://www.boe.es/boe/dias/2022/12/19/pdfs/BOE-A-2022-21485.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2024-1709)",
+      "https://www.boe.es/boe/dias/2024/01/30/pdfs/BOE-A-2024-1709.pdf"
+     ],
+     [
+      "Nombramiento (BOE-A-2024-5066)",
+      "https://www.boe.es/boe/dias/2024/03/15/pdfs/BOE-A-2024-5066.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "JUS/903/2019",
+    "boe": "BOE-A-2019-12574",
+    "escala": "167 (concurso-oposición)",
+    "plazas": "2.656 (2.470 + 186)",
+    "examen": "15-12-2019 (tercer ejercicio 18-07-2020, aplazado por la COVID)",
+    "presentados": "No consta cifra oficial; superan el primer ejercicio 11.420, el segundo 9.346 y el tercero 9.083",
+    "aprobados": "2.653 de 2.656 plazas",
+    "lista": "Orden JUS/817/2021 (BOE-A-2021-12852, 30-07-2021); nombramiento Orden JUS/1157/2021 (BOE-A-2021-17582)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G aprobados",
+      "G último",
+      "CRD aprobados",
+      "CRD último"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "166",
+       "114,69",
+       "13",
+       "94,54"
+      ],
+      [
+       "Aragón",
+       "20",
+       "104,36",
+       "1",
+       "103,68"
+      ],
+      [
+       "Asturias",
+       "11",
+       "119,54",
+       "1",
+       "132,77"
+      ],
+      [
+       "Canarias",
+       "190",
+       "112,66",
+       "14",
+       "97,47"
+      ],
+      [
+       "Cantabria",
+       "8",
+       "105,59",
+       "0",
+       "—"
+      ],
+      [
+       "Cataluña",
+       "590",
+       "109,53",
+       "44",
+       "81,39"
+      ],
+      [
+       "C. Valenciana",
+       "197",
+       "116,78",
+       "15",
+       "92,96"
+      ],
+      [
+       "La Rioja",
+       "31",
+       "110,07",
+       "2",
+       "83,26"
+      ],
+      [
+       "Madrid",
+       "480",
+       "113,38",
+       "36",
+       "91,26"
+      ],
+      [
+       "Navarra",
+       "27",
+       "118,46",
+       "0",
+       "—"
+      ],
+      [
+       "País Vasco",
+       "133",
+       "112,50",
+       "11",
+       "76,59"
+      ],
+      [
+       "Ministerio",
+       "617",
+       "115,00",
+       "46",
+       "93,96"
+      ]
+     ]
+    },
+    "observaciones": "Nota total de oposición + concurso (máximo 167) del último aprobado.",
+    "fuentes": [
+     [
+      "Orden JUS/903/2019 (BOE-A-2019-12574)",
+      "https://www.boe.es/boe/dias/2019/08/31/pdfs/BOE-A-2019-12574.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2021-12852)",
+      "https://www.boe.es/boe/dias/2021/07/30/pdfs/BOE-A-2021-12852.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "JUS/1166/2017",
+    "boe": "BOE-A-2017-13946",
+    "escala": "200 (140 + 60)",
+    "plazas": "797 (741 + 56)",
+    "examen": "12-05-2018 (prueba de Word 30-06-2018)",
+    "presentados": "No consta en fuente oficial",
+    "aprobados": "797 de 797 plazas",
+    "lista": "Orden JUS/1087/2018 (BOE-A-2018-14250, 18-10-2018); nombramiento Orden JUS/1329/2018 (BOE-A-2018-17303)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "Cupo general",
+      "Cupo discapacidad"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "172,23",
+       "163,41"
+      ],
+      [
+       "Canarias",
+       "167,59",
+       "141,56"
+      ],
+      [
+       "C. Valenciana",
+       "170,60",
+       "169,06"
+      ],
+      [
+       "Madrid",
+       "165,56",
+       "155,31"
+      ],
+      [
+       "Navarra",
+       "170,59",
+       "160,69"
+      ],
+      [
+       "País Vasco",
+       "166,32",
+       "156,29"
+      ],
+      [
+       "Ministerio",
+       "168,93",
+       "157,09"
+      ]
+     ]
+    },
+    "observaciones": "Nota total máxima 200; los mínimos los fijó el Tribunal por ámbito.",
+    "fuentes": [
+     [
+      "Orden JUS/1166/2017 (BOE-A-2017-13946)",
+      "https://www.boe.es/boe/dias/2017/11/30/pdfs/BOE-A-2017-13946.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2018-14250)",
+      "https://www.boe.es/boe/dias/2018/10/18/pdfs/BOE-A-2018-14250.pdf"
+     ]
+    ]
+   }
+  ],
+  "auxilio": [
+   {
+    "clave": "PJC/1549/2025",
+    "boe": "BOE-A-2025-27053",
+    "escala": "100",
+    "plazas": "425 (382 + 43)",
+    "examen": "03-10-2026 (incidencias 19-11-2026)",
+    "presentados": null,
+    "aprobados": null,
+    "estado": "en curso: plantillas definitivas publicadas (ordinario 29-10-2026; incidencias 11-12-2026); sin notas ni lista de aprobados a 14-12-2026",
+    "tabla": null,
+    "minimos": "Primer ejercicio 30/60, segundo 20/40 (fijados en la Orden, anexo V)",
+    "lista": null,
+    "fuentes": [
+     [
+      "Orden PJC/1549/2025 (BOE-A-2025-27053)",
+      "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "PJC/1437/2024",
+    "boe": "BOE-A-2024-26507",
+    "escala": "100",
+    "plazas": "726 (654 + 72)",
+    "instancias": "24.149",
+    "examen": "27-09-2025 (incidencias 20-11-2025)",
+    "presentados": "9.564 calificados en el primer ejercicio (2.188 aptos y 7.376 no aptos), contado sobre las listas oficiales",
+    "aprobados": "718 de 726 plazas (cupo general 654/654; reserva 64/72; 8 de reserva sin cubrir)",
+    "lista": "Lista de aprobados del Tribunal de 19-01-2026; adjudicación de vacantes de reserva 28-01-2026. Relación en BOE y nombramiento: aún no publicados",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G corte",
+      "CRD corte"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "75,50",
+       "60,95"
+      ],
+      [
+       "Aragón",
+       "66,30",
+       "— (adjudicado 62,40)"
+      ],
+      [
+       "Asturias",
+       "73,30",
+       "—"
+      ],
+      [
+       "Canarias",
+       "68,75",
+       "63,85"
+      ],
+      [
+       "Cantabria",
+       "70,80",
+       "—"
+      ],
+      [
+       "Cataluña",
+       "62,10",
+       "52,25"
+      ],
+      [
+       "C. Valenciana",
+       "67,55",
+       "55,05"
+      ],
+      [
+       "Galicia",
+       "74,40",
+       "65,00 (adjudicados 59,85, 58,40, 57,00)"
+      ],
+      [
+       "La Rioja",
+       "73,90",
+       "—"
+      ],
+      [
+       "Madrid",
+       "65,05",
+       "51,75 (adjudicados 67,00–51,40)"
+      ],
+      [
+       "Navarra",
+       "69,50",
+       "—"
+      ],
+      [
+       "País Vasco",
+       "69,10",
+       "63,70"
+      ],
+      [
+       "Ministerio",
+       "74,80",
+       "69,45"
+      ]
+     ]
+    },
+    "minimos": "Primer ejercicio 30/60, segundo 20/40",
+    "observaciones": "El acuerdo de 19-01-2026 cita en su cabecera «Orden PJC/1437/2025»: errata oficial.",
+    "fuentes": [
+     [
+      "Orden PJC/1437/2024 (BOE-A-2024-26507)",
+      "https://www.boe.es/boe/dias/2024/12/19/pdfs/BOE-A-2024-26507.pdf"
+     ],
+     [
+      "Proceso en la web del Ministerio de Justicia",
+      "https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/auxilio-judicial-pjc14372024"
+     ]
+    ]
+   },
+   {
+    "clave": "PJC/64/2024",
+    "boe": "BOE-A-2024-1882",
+    "escala": "100 (nota BOE = primer + segundo ejercicio, sin lengua)",
+    "plazas": "358 (332 + 26)",
+    "examen": "28-09-2024 (incidencias 12-12-2024)",
+    "presentados": "9.765 en las listas del primer ejercicio (2.403 aptos y 7.362 no aptos), contado sobre las listas oficiales",
+    "aprobados": "Lista BOE de 16-09-2025: 358 (todas las plazas). Relación definitiva BOE de 17-11-2026: 349 (9 sin cubrir)",
+    "lista": "Orden PJC/1014/2025 (BOE-A-2025-18315, 16-09-2025); relación definitiva Orden PJC/1226/2026 (BOE-A-2026-24018, 17-11-2026)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G aprobados",
+      "G corte",
+      "CRD aprobados",
+      "CRD corte"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "13",
+       "84,80",
+       "1",
+       "81,75"
+      ],
+      [
+       "Aragón",
+       "1",
+       "63,00",
+       "—",
+       "—"
+      ],
+      [
+       "Asturias",
+       "7",
+       "80,50",
+       "1",
+       "62,15"
+      ],
+      [
+       "Canarias",
+       "60",
+       "76,60",
+       "4",
+       "63,85"
+      ],
+      [
+       "Cantabria",
+       "10",
+       "76,55",
+       "1",
+       "81,80"
+      ],
+      [
+       "Cataluña",
+       "124",
+       "69,85",
+       "8",
+       "51,25"
+      ],
+      [
+       "C. Valenciana",
+       "17",
+       "78,20",
+       "1",
+       "72,20"
+      ],
+      [
+       "Galicia",
+       "14",
+       "79,45",
+       "1",
+       "65,00"
+      ],
+      [
+       "La Rioja",
+       "8",
+       "78,65",
+       "1",
+       "70,65"
+      ],
+      [
+       "Madrid",
+       "20",
+       "76,45",
+       "2",
+       "62,40"
+      ],
+      [
+       "Navarra",
+       "13",
+       "76,55",
+       "1",
+       "65,90"
+      ],
+      [
+       "País Vasco",
+       "7",
+       "79,55",
+       "1",
+       "63,90"
+      ],
+      [
+       "Ministerio",
+       "30",
+       "76,75",
+       "3",
+       "65,85"
+      ]
+     ]
+    },
+    "minimos": "Primer ejercicio 30/60, segundo 20/40; prueba adicional 25/50",
+    "fuentes": [
+     [
+      "Orden PJC/64/2024 (BOE-A-2024-1882)",
+      "https://www.boe.es/boe/dias/2024/02/01/pdfs/BOE-A-2024-1882.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2025-18315)",
+      "https://www.boe.es/boe/dias/2025/09/16/pdfs/BOE-A-2025-18315.pdf"
+     ],
+     [
+      "Relación definitiva (BOE-A-2026-24018)",
+      "https://www.boe.es/boe/dias/2026/11/17/pdfs/BOE-A-2026-24018.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "JUS/1254/2022",
+    "boe": "BOE-A-2022-21485",
+    "escala": "100",
+    "plazas": "592 (551 + 41)",
+    "examen": "20-05-2023",
+    "presentados": "27.820 calificados en el primer ejercicio (14.957 aptos y 12.863 no aptos), contado sobre las listas oficiales",
+    "aprobados": "591 de 592 plazas (1 desierta de cupo general en Cataluña)",
+    "lista": "Lista de aprobados BOE-A-2023-21313 (16-10-2023); nombramiento BOE-A-2023-24676 (04-12-2023)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G corte",
+      "CRD corte"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "91,40 (91,48)",
+       "82,35"
+      ],
+      [
+       "Aragón",
+       "86,97",
+       "70,57"
+      ],
+      [
+       "Asturias",
+       "86,56",
+       "84,24"
+      ],
+      [
+       "Canarias",
+       "92,42",
+       "84,04"
+      ],
+      [
+       "Cantabria",
+       "89,75",
+       "—"
+      ],
+      [
+       "Cataluña",
+       "88,32",
+       "75,26"
+      ],
+      [
+       "C. Valenciana",
+       "90,05",
+       "74,77"
+      ],
+      [
+       "Galicia",
+       "87,57 (87,61)",
+       "72,16"
+      ],
+      [
+       "La Rioja",
+       "86,64",
+       "—"
+      ],
+      [
+       "Madrid",
+       "91,36",
+       "74,40"
+      ],
+      [
+       "Navarra",
+       "86,14",
+       "76,02"
+      ],
+      [
+       "País Vasco",
+       "87,61",
+       "72,84"
+      ],
+      [
+       "Ministerio",
+       "89,00 (89,07)",
+       "83,03"
+      ]
+     ]
+    },
+    "minimos": "Primer ejercicio 30/60, segundo 20/40",
+    "observaciones": "Nota de corte según el anexo I del nombramiento; entre paréntesis, la de la lista BOE si difiere.",
+    "fuentes": [
+     [
+      "Orden JUS/1254/2022 (BOE-A-2022-21485)",
+      "https://www.boe.es/boe/dias/2022/12/19/pdfs/BOE-A-2022-21485.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2023-21313)",
+      "https://www.boe.es/boe/dias/2023/10/16/pdfs/BOE-A-2023-21313.pdf"
+     ],
+     [
+      "Nombramiento (BOE-A-2023-24676)",
+      "https://www.boe.es/boe/dias/2023/12/04/pdfs/BOE-A-2023-24676.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "JUS/60/2020",
+    "boe": "BOE-A-2020-1168",
+    "escala": "167 (concurso-oposición)",
+    "plazas": "1.810 (1.683 + 127)",
+    "examen": "17-04-2021 (incidencias 04-06-2021)",
+    "presentados": "No consta cifra oficial; superan el primer ejercicio 12.022 y la fase de oposición 9.662",
+    "aprobados": "1.809 de 1.810 plazas",
+    "lista": "Orden JUS/285/2022 (BOE-A-2022-5711, 08-04-2022); nombramiento Orden JUS/518/2022 (BOE-A-2022-9442)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "G aprobados",
+      "G último",
+      "CRD aprobados",
+      "CRD último"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "166",
+       "111,75",
+       "12",
+       "99,90"
+      ],
+      [
+       "Aragón",
+       "14",
+       "111,05",
+       "1",
+       "96,70"
+      ],
+      [
+       "Asturias",
+       "19",
+       "112,35",
+       "0",
+       "—"
+      ],
+      [
+       "C. Valenciana",
+       "116",
+       "114,65",
+       "9",
+       "92,10"
+      ],
+      [
+       "Canarias",
+       "148",
+       "110,45",
+       "13",
+       "92,85"
+      ],
+      [
+       "Cantabria",
+       "21",
+       "113,20",
+       "2",
+       "88,85"
+      ],
+      [
+       "Cataluña",
+       "412",
+       "110,50",
+       "31",
+       "87,50"
+      ],
+      [
+       "Galicia",
+       "3",
+       "122,35",
+       "—",
+       "—"
+      ],
+      [
+       "La Rioja",
+       "17",
+       "117,80",
+       "1",
+       "89,80"
+      ],
+      [
+       "Madrid",
+       "200",
+       "112,20",
+       "15",
+       "93,05"
+      ],
+      [
+       "Navarra",
+       "31",
+       "113,40",
+       "2",
+       "75,50"
+      ],
+      [
+       "País Vasco",
+       "59",
+       "111,10",
+       "4",
+       "99,15"
+      ],
+      [
+       "Ministerio",
+       "477",
+       "113,70",
+       "36",
+       "99,10"
+      ]
+     ]
+    },
+    "observaciones": "Nota total de oposición + concurso (máximo 167) del último aprobado.",
+    "fuentes": [
+     [
+      "Orden JUS/60/2020 (BOE-A-2020-1168)",
+      "https://www.boe.es/boe/dias/2020/01/27/pdfs/BOE-A-2020-1168.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2022-5711)",
+      "https://www.boe.es/boe/dias/2022/04/08/pdfs/BOE-A-2022-5711.pdf"
+     ]
+    ]
+   },
+   {
+    "clave": "JUS/1164/2017",
+    "boe": "BOE-A-2017-13944",
+    "escala": "200 (100 + 100)",
+    "plazas": "525 (488 + 37)",
+    "examen": "26-05-2018",
+    "presentados": "No consta en fuente oficial; superan el primer ejercicio 1.580 y el segundo 563",
+    "aprobados": "525 de 525 plazas",
+    "lista": "Orden JUS/1163/2018 (BOE-A-2018-15248, 07-11-2018); nombramiento Orden JUS/1478/2018 (BOE-A-2019-1157)",
+    "tabla": {
+     "cabecera": [
+      "Ámbito",
+      "Cupo general",
+      "Cupo discapacidad"
+     ],
+     "filas": [
+      [
+       "Andalucía",
+       "175,25",
+       "158,00"
+      ],
+      [
+       "Canarias",
+       "166,50",
+       "160,25"
+      ],
+      [
+       "C. Valenciana",
+       "173,50",
+       "160,75"
+      ],
+      [
+       "La Rioja",
+       "170,00",
+       "149,50"
+      ],
+      [
+       "Madrid",
+       "171,75",
+       "167,50"
+      ],
+      [
+       "Navarra",
+       "168,50",
+       "140,00"
+      ],
+      [
+       "País Vasco",
+       "168,50",
+       "148,75"
+      ],
+      [
+       "Ministerio",
+       "172,75",
+       "162,00"
+      ]
+     ]
+    },
+    "observaciones": "Nota total máxima 200; los mínimos los fijó el Tribunal por ámbito.",
+    "fuentes": [
+     [
+      "Orden JUS/1164/2017 (BOE-A-2017-13944)",
+      "https://www.boe.es/boe/dias/2017/11/30/pdfs/BOE-A-2017-13944.pdf"
+     ],
+     [
+      "Aprobados (BOE-A-2018-15248)",
+      "https://www.boe.es/boe/dias/2018/11/07/pdfs/BOE-A-2018-15248.pdf"
+     ]
+    ]
+   }
+  ]
+ }
+}

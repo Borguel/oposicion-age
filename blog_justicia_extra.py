@@ -1,0 +1,595 @@
+"""Artículos del blog de Justicia (borrador) que se apoyan en los documentos oficiales de retribuciones, resultados,
+calendario, OEP 2026, promoción interna, traslados y bolsas: ver datos_justicia.py y datos_justicia_blog/*.json.
+
+Por cada cuerpo: sueldo, nota de corte, calendario y funciones. Generales: OEP 2026, promoción interna, concurso de
+traslados, bolsas de interinos y sueldo comparado. Cada cifra sale de datos_justicia.py / JSON con su fuente.
+"""
+import html
+import json
+import os
+import re
+
+import datos_justicia as d
+import generar_contenido_justicia as g
+from blog_justicia import (CLAVES, SLUGS, TASAS, articulo_faq, enlaces_cuerpo, esencial)
+from generar_contenido_justicia import CUERPOS, RAIZ, aviso, e, h2
+
+HOY = "14-12-2026"
+
+
+# ---------------------------------------------------------------------------
+# Utilidades
+# ---------------------------------------------------------------------------
+def eur(x, decimales=2):
+    """Importe a la española: 16.640,16 · 1.386,68."""
+    s = f"{x:,.{decimales}f}"
+    return s.replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def md(texto):
+    """Escapa HTML y convierte los enlaces [texto](url) de los datos (solo https)."""
+    t = e(texto).replace("NO ENCONTRADO", "no consta")
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    return re.sub(r"\[([^\]]+)\]\((https://[^)\s]+)\)", lambda m: f'<a href="{m.group(2)}" target="_blank" rel="noopener">{m.group(1)}</a>', t)
+
+
+def tabla_md(cabeceras, filas, ancha=False):
+    th = "".join(f"<th>{e(x)}</th>" for x in cabeceras)
+    tr = "".join("<tr>" + "".join(f"<td>{md(str(x))}</td>" for x in f) + "</tr>" for f in filas)
+    return f'    <div class="guia-tabla-scroll"><table class="guia-tabla guia-tabla--texto"><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>\n'
+
+
+def enlaces(lista):
+    return "    <p>" + " · ".join(f'<a href="{u}" target="_blank" rel="noopener">{e(t)} ↗</a>' for t, u in lista) + "</p>\n"
+
+
+def cargar(nombre):
+    with open(os.path.join(RAIZ, "datos_justicia_blog", nombre), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def corto(slug):
+    return CUERPOS[slug]["corto"]
+
+
+# ---------------------------------------------------------------------------
+# 1) Sueldo de cada cuerpo
+# ---------------------------------------------------------------------------
+def slug_sueldo(slug):
+    return f"sueldo-{slug}-2026"
+
+
+def blog_sueldo(slug):
+    k = CLAVES[slug]
+    cu = CUERPOS[slug]
+    s26, s25, s23 = (d.SUELDO_ANUAL[k][a] for a in (2026, 2025, 2023))
+    as_, ar = d.ASTURIAS_2026[k], d.ARAGON_2026[k]
+    cgp = d.CGP_2026[k]
+    cgp_min, cgp_max = min(x[2] for x in cgp), max(x[2] for x in cgp)
+    ej = d.ejemplo_mensual_asturias(k)
+    h = esencial([
+        f"<strong>Sueldo base 2026: {eur(s26)} € al año</strong> ({eur(d.mensual(s26))} € al mes en 12 mensualidades). Es el sueldo propio del cuerpo, fijado en el art. 28.Tres de la Ley 31/2022, no el de los grupos A2/C1/C2 de la Administración General del Estado.",
+        f"<strong>Antigüedad:</strong> cada trienio es el 5 % del sueldo (art. 519.1 de la Ley Orgánica del Poder Judicial): {eur(as_['trienio'])} € al mes por trienio en 2026 según las tablas oficiales de Asturias.",
+        f"<strong>Complemento general del puesto (CGP):</strong> entre {eur(cgp_min)} y {eur(cgp_max)} € al año según el tipo de destino (I a IV) y el subtipo.",
+        "<strong>Complemento específico:</strong> lo fija cada puesto en la relación de puestos de trabajo del Ministerio o de la comunidad autónoma: no hay una tabla estatal única.",
+        "Dos pagas extraordinarias (junio y diciembre), con sueldo, trienios y un complemento propio.",
+        "No hay Ley de Presupuestos para 2026: rige la prórroga de la Ley 31/2022 con los incrementos del Real Decreto-ley 14/2025 (+1,5 % en 2026).",
+    ])
+    h += h2("grafico", f"Sueldo base de {corto(slug)}")
+    h += tabla_md(["Año", "Sueldo anual (12 mensualidades)", "Al mes", "Norma"], [
+        ("2026", f"{eur(s26)} €", f"{eur(d.mensual(s26))} €", "Ley 31/2022 prorrogada + Real Decreto-ley 14/2025 (+2,5 % en 2025 y +1,5 % en 2026)"),
+        ("2025", f"{eur(s25)} €", f"{eur(d.mensual(s25))} €", "Real Decreto-ley 14/2025 (+2,5 %)"),
+        ("2023 (base prorrogada)", f"{eur(s23)} €", f"{eur(d.mensual(s23))} €", "Ley 31/2022, art. 28.Tres.1.b"),
+    ])
+    h += aviso(f"Fuente: {e(d.FUENTE_RETRIB)}. Datos a {HOY}.")
+    h += h2("lista", "Complemento general del puesto (CGP) según el destino")
+    h += ("    <p>El CGP depende del <strong>tipo</strong> de destino (de la I a la IV, según la localidad y el tamaño del órgano) y del <strong>subtipo</strong>. "
+          "Estas son las cuantías oficiales de 2026:</p>\n")
+    h += tabla_md(["Tipo", "Subtipo", "Anual 2026", "Mensual (12 pagas)"], [(t, st, f"{eur(i)} €", f"{eur(d.mensual(i))} €") for t, st, i in cgp])
+    h += "    <p><strong>Qué significa cada tipo:</strong></p>\n    <ul>\n"
+    h += "".join(f"      <li><strong>Tipo {t}:</strong> {e(x)}</li>\n" for t, x in d.TIPOS_PUESTO)
+    h += "    </ul>\n    <p><strong>Subtipos:</strong></p>\n    <ul>\n"
+    h += "".join(f"      <li><strong>{t}:</strong> {e(x)}</li>\n" for t, x in d.SUBTIPOS_PUESTO if t in {s for _t, s, _i in cgp})
+    h += "    </ul>\n"
+    h += aviso("Clasificación del Real Decreto 1033/2007 (texto consolidado de 25-06-2025), que determina los puestos tipo; la cuantía la fija la ley de presupuestos (aquí, la prórroga de la Ley 31/2022 actualizada).")
+    h += h2("calendario", "Pagas extraordinarias y paga adicional")
+    h += (f'    <p>Cada paga extraordinaria (junio y diciembre) incluye una mensualidad de sueldo, los trienios y una cantidad del complemento general del puesto '
+          f'(anexo XI de la Ley 39/2010). Además se abona una <strong>paga adicional complementaria</strong> en dos importes iguales, en junio y diciembre. '
+          f'En 2026, estos son los importes oficiales de dos comunidades con tabla publicada:</p>\n')
+    h += tabla_md(["Concepto (por paga)", "Asturias 2026", "Aragón 2026"], [
+        ("Complemento en paga extraordinaria, tipo III", f"{eur(as_['extra_iii'])} €", f"{eur(ar['extra_iii'])} €"),
+        ("Paga adicional complementaria", f"{eur(as_['paga_adicional'])} €", f"{eur(ar['paga_adicional'])} €"),
+    ])
+    h += aviso("Las dos comunidades imprimen importes ligeramente distintos del complemento en paga extraordinaria (unos 2 € por paga); se reproducen tal cual los publica cada boletín. Importes del complemento del tipo I en 2026: no hay tabla oficial localizada.")
+    h += h2("informacion", "Complemento específico: depende de tu puesto")
+    h += ('    <p>Todo puesto tiene un complemento específico y solo uno (art. 519.4 de la Ley Orgánica del Poder Judicial). Su cuantía la fija el Ministerio de Justicia o la comunidad autónoma en la relación de puestos de trabajo, '
+          'así que <strong>cambia de una comunidad a otra y de un puesto a otro</strong>. Ejemplos oficiales:</p>\n')
+    h += tabla_md(["Comunidad y año", "Importe mensual", "Fuente"], [
+        ("Asturias 2026 (puesto base)", f"{eur(as_['ce_base'])} €", "BOPA núm. 132, 10-07-2026, anexo VI.4"),
+        ("Aragón 2026 (complemento «C.A.T.» de su tabla)", f"{eur(ar['cat'])} €", "Tabla de retribuciones de Justicia 2026 del Gobierno de Aragón"),
+    ])
+    inc = {"GESTION": 195, "TRAMITACION": 180, "AUXILIO": 165}[k]
+    h += (f'    <p>En el ámbito gestionado por el Ministerio de Justicia, el acuerdo de la Mesa Delegada de 11 de abril de 2024 incrementó el complemento específico de {e(corto(slug))} en <strong>{inc} euros al mes</strong> '
+          '(50 % en 2024 y 50 % más en 2025), publicado en el BOE de 29-04-2024 (BOE-A-2024-8589).</p>\n')
+    h += h2("trofeo", "Ejemplo ilustrativo con importes oficiales")
+    h += (f'    <p>Para hacerse una idea, en <strong>Asturias en 2026</strong>, un puesto base de {e(corto(slug))} en un destino de tipo III-A sin trienios suma, en las 12 mensualidades ordinarias:</p>\n')
+    h += tabla_md(["Concepto", "€ al mes"], [
+        ("Sueldo", eur(as_["sueldo"])), ("Complemento general del puesto (tipo III-A)", eur(as_["cgp_iii_a"])),
+        ("Complemento específico (puesto base)", eur(as_["ce_base"])), ("Total mensual ordinario (bruto)", eur(ej)),
+    ])
+    h += aviso("Cálculo ilustrativo propio: suma de tres importes oficiales del BOPA de Asturias de 2026. No incluye trienios, pagas extraordinarias, paga adicional, productividad ni gratificaciones; en otra comunidad o puesto el complemento específico cambia. Importes brutos.")
+    h += h2("calendario", "Cómo han subido las retribuciones")
+    h += tabla_md(["Año", "Incremento", "Norma"], d.INCREMENTOS)
+    h += ('    <p>El complemento de <strong>carrera profesional</strong> (art. 519.3 de la Ley Orgánica del Poder Judicial) todavía no cuenta con un real decreto aprobado en el BOE a '
+          f'{HOY}: solo constan borradores de negociación, que no se reproducen como oficiales.</p>\n')
+    h += h2("libros", "Qué no es este sueldo")
+    h += ('    <p>Los funcionarios de Justicia <strong>no cobran el sueldo ni el complemento de destino de la Administración General del Estado</strong>: tienen sueldo propio por cuerpo, trienio del 5 % del sueldo y complemento general por tipo de puesto, sin niveles de destino. '
+          'Si comparas con un Administrativo o un Auxiliar del Estado, mira las tablas de cada régimen por separado.</p>\n')
+    h += enlaces(d.ENLACES_RETRIB)
+    h += enlaces_cuerpo(slug, slug_sueldo(slug))
+    faqs = [
+        (f"¿Cuánto cobra un funcionario de {corto(slug)}?", f"El sueldo base de 2026 es de {eur(s26)} euros al año ({eur(d.mensual(s26))} al mes). A eso se suman los trienios (5 % del sueldo por cada tres años), el complemento general del puesto (entre {eur(cgp_min)} y {eur(cgp_max)} euros al año según el destino) y un complemento específico que depende del puesto y de la comunidad."),
+        ("¿Hay Presupuestos Generales del Estado para 2026?", "No. Rige la prórroga de la Ley 31/2022 (Presupuestos de 2023), actualizada por el Real Decreto-ley 14/2025, con un 2,5 % de subida en 2025 y un 1,5 % en 2026."),
+        ("¿Cuánto vale un trienio en Justicia?", f"Un trienio es el 5 % del sueldo del cuerpo por cada tres años de servicio (art. 519.1 LOPJ). En 2026 son unos {eur(as_['trienio'])} euros al mes en {corto(slug)}, según las tablas oficiales de Asturias."),
+        ("¿El sueldo es el mismo en todas las comunidades?", "El sueldo y el complemento general del puesto son los mismos en todo el territorio. El complemento específico lo fija cada puesto en la relación de puestos de trabajo y varía entre el Ministerio y las comunidades autónomas."),
+    ]
+    return slug_sueldo(slug), articulo_faq(
+        slug_sueldo(slug), f"Sueldo de {corto(slug)} en 2026: sueldo base, complementos y pagas",
+        f"Cuánto cobra un funcionario de {cu['nombre']} en 2026: sueldo base de {eur(s26)} €, complemento general del puesto, trienios, pagas extraordinarias y complemento específico, con las tablas oficiales.",
+        "Sueldo", f"Las retribuciones de {e(cu['nombre'])} según las tablas oficiales de 2026: sueldo base, complemento general del puesto, trienios, pagas y complemento específico.", h, faqs)
+
+
+# ---------------------------------------------------------------------------
+# 2) Notas de corte y resultados
+# ---------------------------------------------------------------------------
+def slug_nota(slug):
+    return f"nota-de-corte-{slug}"
+
+
+def blog_nota_de_corte(slug):
+    cu = CUERPOS[slug]
+    k = CLAVES[slug]
+    clave = {"GESTION": "gestion", "TRAMITACION": "tramitacion", "AUXILIO": "auxilio"}[k]
+    datos = cargar("notas_corte.json")
+    procesos = datos["procesos"][clave]
+    en_curso = [p for p in procesos if p.get("estado")]
+    cien = [p for p in procesos if p.get("tabla") and p["escala"].startswith("100")]
+    antiguos = [p for p in procesos if p.get("tabla") and not p["escala"].startswith("100")]
+    h = esencial([
+        f"<strong>La nota de corte de {corto(slug)} es la nota total del último aspirante que obtiene plaza en cada ámbito territorial y cupo</strong>; no hay una única nota nacional.",
+        "Desde 2022 la nota total es sobre <strong>100 puntos</strong>. Los cortes de convocatorias anteriores usan otras escalas (167 en 2019-2020; 200 o 240 en 2017) y no son comparables sin convertir.",
+        f"Procesos con listas publicadas: {', '.join(p['clave'] for p in cien)}.",
+        "Ninguna convocatoria publica una cifra oficial de «presentados»: los datos de esta página son <strong>conteos exactos sobre las listas oficiales</strong> de aptos y no aptos, etiquetados como tales.",
+        "El proceso de la Orden PJC/1549/2025 sigue en curso: a 14-12-2026 solo hay plantillas, sin notas ni lista de aprobados.",
+    ])
+    h += aviso(f"Datos del informe de resultados elaborado a partir de los documentos oficiales del BOE y del Ministerio de Justicia (cada lista enlazada), a {HOY}. Una «nota de corte» no es una nota mínima: la mínima para aprobar cada ejercicio la fija la convocatoria (30/60 en el primero).")
+    h += h2("lista", "Cómo se calcula y qué puntúa")
+    h += ('    <ul>\n      <li><strong>Nota mínima (para pasar cada ejercicio)</strong>: la fija la convocatoria (el 50 % del máximo en 2022-2025).</li>\n'
+          '      <li><strong>Nota de corte</strong>: la nota total del último aprobado de cada ámbito y cupo según la lista oficial de aprobados.</li>\n'
+          '      <li><strong>Lengua cooficial</strong>: su puntuación solo sirve para ordenar y elegir destino en ese ámbito; las notas de corte de esta página son la nota de oposición, salvo que se indique lo contrario.</li>\n'
+          '      <li><strong>Cupo de discapacidad</strong>: las plazas de reserva desiertas no se acumulan al cupo general, por eso su corte puede ser muy inferior.</li>\n    </ul>\n')
+    for p in en_curso:
+        h += h2("calendario", f"{p['clave']}: proceso en curso")
+        h += (f'    <p>Plazas: {e(p["plazas"])}. Examen: {e(p["examen"])}. Estado a {HOY}: {e(p["estado"])}.</p>\n'
+              f'    <p>Notas mínimas fijadas en la convocatoria: {e(p["minimos"])}.</p>\n')
+    for p in cien:
+        h += h2("grafico", f"{p['clave']}: nota de corte por ámbito")
+        h += tabla_md(["Dato", "Valor"], [r for r in [
+            ("Plazas", p["plazas"]), ("Instancias recibidas (Ministerio)", p.get("instancias")), ("Examen", p["examen"]),
+            ("Presentados / calificados en el primer ejercicio", p["presentados"]), ("Aprobados", p["aprobados"]),
+            ("Lista de aprobados", p["lista"]), ("Notas mínimas de cada ejercicio", p.get("minimos"))] if r[1]])
+        cab = p["tabla"]["cabecera"]
+        cab = ["Ámbito"] + [c.replace("G ", "Cupo general: ").replace("CRD", "Reserva discapacidad") for c in cab[1:]]
+        h += tabla_md(cab, p["tabla"]["filas"])
+        if p.get("observaciones"):
+            h += aviso(md(p["observaciones"]))
+        h += enlaces([tuple(x) for x in p["fuentes"]])
+    if antiguos:
+        h += h2("reloj", "Convocatorias anteriores (otras escalas de puntuación)")
+        h += aviso("Estas convocatorias puntuaban sobre otras escalas: no compares sus cortes con los de 2022-2025 sin convertir. Las de 2019-2020 eran concurso-oposición (oposición 100 + concurso 67 = 167); la de 2017, oposición pura sobre 200 o 240 según el cuerpo.")
+        for p in antiguos:
+            h += f'    <h3>{e(p["clave"])} (escala {e(p["escala"])})</h3>\n'
+            h += tabla_md(["Dato", "Valor"], [r for r in [("Plazas", p["plazas"]), ("Examen", p["examen"]), ("Presentados / superados", p["presentados"]),
+                                                          ("Aprobados", p["aprobados"]), ("Lista de aprobados", p["lista"])] if r[1]])
+            cab = ["Ámbito"] + [c.replace("G ", "Cupo general: ").replace("CRD", "Reserva discapacidad") for c in p["tabla"]["cabecera"][1:]]
+            h += tabla_md(cab, p["tabla"]["filas"])
+            if p.get("observaciones"):
+                h += aviso(md(p["observaciones"]))
+            h += enlaces([tuple(x) for x in p["fuentes"]])
+    h += h2("informacion", "Cómo usar estos datos")
+    h += ('    <ul>\n      <li><strong>Compara dentro de tu ámbito</strong>: el corte de Madrid, Cataluña o el Ministerio es muy distinto del de Andalucía o Canarias.</li>\n'
+          '      <li><strong>Mira la tendencia</strong> de tu ámbito en las tres últimas convocatorias, no solo la última.</li>\n'
+          '      <li><strong>Apunta a pasar los mínimos con holgura</strong> y a una nota total por encima del corte de tu ámbito: usa el <a href="/borrador-oposiciones/blog/como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima/">cálculo de la puntuación</a>.</li>\n    </ul>\n')
+    h += enlaces_cuerpo(slug, slug_nota(slug))
+    faqs = [
+        (f"¿Cuál es la nota de corte de {corto(slug)}?", f"No hay una sola nota: cada ámbito territorial y cada cupo (general y reserva de discapacidad) tiene la suya. En esta página tienes la nota del último aprobado de cada ámbito en las tres últimas convocatorias resueltas o con lista publicada."),
+        ("¿Cuántos opositores se presentan?", "Ninguna convocatoria publica un total oficial de presentados. Contando las listas oficiales de aptos y no aptos del primer ejercicio se obtienen cifras exactas de calificados, que se indican con esa etiqueta."),
+        ("¿Se pueden comparar las notas de corte de distintos años?", "Solo las de 2022 a 2025, que puntúan sobre 100. Las de 2019-2020 (sobre 167, con concurso) y 2017 (sobre 200 o 240) usan otras escalas."),
+        ("¿Dónde se publican las listas de aprobados?", "En el BOE (orden con la relación de personas aprobadas) y en la página del proceso selectivo del Ministerio de Justicia, además de los diarios oficiales de las comunidades con plazas."),
+    ]
+    return slug_nota(slug), articulo_faq(
+        slug_nota(slug), f"Nota de corte de {corto(slug)}: resultados por ámbito de las últimas convocatorias",
+        f"Notas de corte por ámbito territorial y cupo de {cu['nombre']} en JUS/1254/2022, PJC/64/2024 y PJC/1437/2024, plazas cubiertas, calificados y estado de la convocatoria de 2025.",
+        "Nota de corte", f"Qué nota se necesitó para sacar plaza en cada ámbito en las últimas convocatorias de {e(cu['nombre'])}, con listas oficiales enlazadas.", h, faqs)
+
+
+# ---------------------------------------------------------------------------
+# 3) Calendario histórico
+# ---------------------------------------------------------------------------
+def slug_calendario(slug):
+    return f"calendario-convocatorias-{slug}"
+
+
+def _fecha(texto):
+    m = re.search(r"(\d{2})-(\d{2})-(\d{4})", texto)
+    return (int(m[3]), int(m[2]), int(m[1])) if m else None
+
+
+def duraciones(c):
+    """[(convocatoria, meses)] entre el BOE de la convocatoria y el BOE del nombramiento, en las ya nombradas."""
+    salida = []
+    for fila in c["tabla"]["filas"]:
+        a, b = _fecha(fila[1]), _fecha(fila[7])
+        if a and b and "NO ENCONTRADO" not in fila[7]:
+            salida.append((re.sub(r"[*]", "", fila[0]), (b[0] - a[0]) * 12 + (b[1] - a[1]) + (b[2] - a[2]) / 30))
+    return salida
+
+
+def blog_calendario(slug):
+    cu = CUERPOS[slug]
+    clave = {"GESTION": "gestion", "TRAMITACION": "tramitacion", "AUXILIO": "auxilio"}[CLAVES[slug]]
+    c = cargar("calendario.json")["cuerpos"][clave]
+    dur = duraciones(c)
+    rango = (f"entre {round(min(m for _c, m in dur))} y {round(max(m for _c, m in dur))} meses" if dur else "sin datos")
+    h = esencial([
+        f"Tabla con las <strong>seis últimas convocatorias de {corto(slug)}</strong>: BOE de la convocatoria, fin del plazo, primer ejercicio, plantillas, lista de aprobados y nombramiento.",
+        f"Desde el BOE de la convocatoria hasta el BOE del nombramiento pasaron <strong>{rango}</strong> en las convocatorias ya resueltas de la tabla (cálculo propio con las fechas oficiales).",
+        "Tras el nombramiento, la <strong>toma de posesión</strong> debe hacerse en el plazo que fija el Real Decreto 1451/2005 (art. 29.1: veinte días naturales desde el día siguiente al de la publicación del nombramiento en el BOE).",
+        f"Datos a {HOY}; los procesos más recientes siguen abiertos y se actualizarán.",
+    ])
+    h += aviso(f"† = lista publicada por el Tribunal Calificador Único cuando todavía no hay orden en el BOE. «no consta» indica que no figura en fuente oficial a {HOY}. Fuente: BOE y página de cada proceso en mjusticia.gob.es.")
+    h += h2("calendario", "Las seis últimas convocatorias")
+    h += tabla_md(c["tabla"]["cabecera"], c["tabla"]["filas"])
+    h += h2("lista", "Hitos intermedios de cada convocatoria")
+    h += "    <ul>\n" + "".join(f"      <li>{md(n)}</li>\n" for n in c["notas"]) + "    </ul>\n"
+    h += h2("informacion", "Cómo leer el calendario")
+    h += ('    <ul>\n'
+          '      <li><strong>Primer ejercicio:</strong> en 2022-2025 todos los ejercicios se celebran el mismo día y a continuación unos de otros; el examen de incidencias se hace en otra fecha para quien no pudo presentarse por causa justificada.</li>\n'
+          '      <li><strong>Plantilla provisional y definitiva:</strong> las bases fijan un máximo de dos días para publicar las plantillas tras el examen; la definitiva llega después de las alegaciones.</li>\n'
+          '      <li><strong>Lista de aprobados y nombramiento:</strong> son los hitos más lentos: requieren la valoración de lenguas, la prueba adicional (si procede), la presentación de documentos y la oferta de destinos.</li>\n'
+          '    </ul>\n')
+    h += f'    <p><a href="/borrador-oposiciones/blog/que-pasa-despues-de-aprobar-oposicion-justicia/">Qué pasa después de aprobar →</a> · <a href="/borrador-oposiciones/blog/oferta-empleo-publico-2026-justicia-plazas-y-convocatoria/">OEP 2026 y próxima convocatoria →</a></p>\n'
+    h += enlaces_cuerpo(slug, slug_calendario(slug))
+    faqs = [
+        (f"¿Cuánto tarda una convocatoria de {corto(slug)} desde que sale en el BOE hasta el nombramiento?", f"En las convocatorias ya resueltas de la tabla, {rango} entre el BOE de la convocatoria y el del nombramiento (cálculo propio con las fechas oficiales); mira las fechas de cada fila para el detalle."),
+        ("¿Cuántos días hay para presentar la solicitud?", "Veinte días hábiles desde el día siguiente a la publicación de la convocatoria en el BOE (bases de la Orden PJC/1549/2025)."),
+        ("¿Cuándo hay que tomar posesión?", "El Real Decreto 1451/2005 (art. 29.1) fija veinte días naturales desde el día siguiente al de la publicación del nombramiento en el BOE; la resolución de adjudicación de destino recoge el plazo posesorio concreto."),
+    ]
+    return slug_calendario(slug), articulo_faq(
+        slug_calendario(slug), f"Calendario de las convocatorias de {corto(slug)}: fechas de plazo, examen, aprobados y nombramiento",
+        f"Fechas reales de las seis últimas convocatorias de {cu['nombre']}: BOE, fin de plazo, examen, plantillas, lista de aprobados y nombramiento.",
+        "Calendario", f"Cuánto ha tardado cada convocatoria de {e(cu['nombre'])}: todas las fechas oficiales en una tabla.", h, faqs)
+
+
+# ---------------------------------------------------------------------------
+# 4) Funciones y destinos (LOPJ arts. 475-478)
+# ---------------------------------------------------------------------------
+FUNCIONES = {
+    "GESTION": ("476", [
+        "Gestionar la tramitación de los procedimientos y dar cuenta al Letrado de la Administración de Justicia, en especial cuando haya que interpretar la ley o las normas procesales (476.1.a).",
+        "Practicar y firmar las comparecencias de las partes, con capacidad de certificación (b).",
+        "Documentar embargos, lanzamientos y otros actos, con la consideración de agente de la autoridad salvo que el Letrado considere necesaria su intervención (c).",
+        "Extender notas para unir al procedimiento datos que no son prueba y elaborar notas de referencia, de resumen y de examen del trámite (d).",
+        "Registrar, recibir y distribuir escritos y documentos de los asuntos en tramitación (e) y expedir copias simples de lo que conste en autos no secretos ni reservados (f).",
+        "Ocupar las jefaturas de los servicios comunes procesales, repartiendo las tareas del personal (g).",
+        "Colaborar en la gestión administrativa y en la del personal y los medios materiales de la oficina judicial u Oficina de Justicia en el municipio (h).",
+        "Desempeñar la Secretaría de las Oficinas de Justicia en los municipios y otros puestos del cuerpo y de las unidades administrativas, según las relaciones de puestos (i).",
+        "Apoyar y proteger a las víctimas, y apoyar la justicia restaurativa y la solución extraprocesal (j).",
+    ], "Además, pueden ser nombrados Letrados de la Administración de Justicia sustitutos si reúnen los requisitos (476.2).",
+        "Colabora en la actividad procesal de nivel superior y realiza tareas procesales propias, bajo el principio de jerarquía"),
+    "TRAMITACION": ("477", [
+        "Tramitar los procedimientos con medios mecánicos u ofimáticos: confeccionar documentos, actas, diligencias, notificaciones y copias, y unirlos a los expedientes (477.a).",
+        "Registrar y clasificar la correspondencia (b).",
+        "Formar autos y expedientes bajo la supervisión del superior jerárquico (c).",
+        "Confeccionar las cédulas para los actos de comunicación (d).",
+        "Ocupar las jefaturas de la oficina judicial asignadas al cuerpo (e) y puestos de las unidades administrativas (f).",
+        "Apoyar a las víctimas y las actuaciones de justicia restaurativa y solución extraprocesal (g).",
+        "Apoyar la gestión administrativa y la del personal y los medios materiales de la oficina (h).",
+    ], None, "Realiza las actividades de apoyo a la gestión procesal, según el nivel de especialización del puesto, bajo el principio de jerarquía"),
+    "AUXILIO": ("478", [
+        "Practicar los actos de comunicación (notificaciones, citaciones, emplazamientos y requerimientos), con capacidad de certificación y con credencial (478.a).",
+        "Como agente de la autoridad, ejecutar embargos, lanzamientos y otros actos que lo requieran (b).",
+        "Actuar como Policía Judicial, con carácter de agente de la autoridad (c).",
+        "Archivar autos y expedientes judiciales, bajo la supervisión del Letrado de la Administración de Justicia (d).",
+        "Velar por las condiciones de uso de las salas de vistas y mantener el orden en ellas (e).",
+        "Comprobar que los medios técnicos del proceso están en condiciones de uso y avisar al Letrado de las anomalías (f).",
+        "Ocupar las jefaturas de la oficina judicial asignadas al cuerpo (g) y puestos de las unidades administrativas (h).",
+        "Auxiliar a la gestión administrativa y a la del personal y los medios materiales de la oficina (i).",
+    ], None, "Realiza las tareas de auxilio a la actividad de los órganos judiciales, bajo el principio de jerarquía"),
+}
+
+
+def slug_funciones(slug):
+    return f"funciones-{slug}-que-hace-un-funcionario"
+
+
+def blog_funciones(slug):
+    k = CLAVES[slug]
+    cu = CUERPOS[slug]
+    art, lista, extra, intro = FUNCIONES[k]
+    cgp = d.CGP_2026[k]
+    h = esencial([
+        f"Las funciones de {corto(slug)} están en el <strong>artículo {art} de la Ley Orgánica del Poder Judicial</strong>; el trabajo concreto depende del puesto que figure en la relación de puestos de trabajo.",
+        f"Grupo {cu['grupo']}; ingreso por oposición, sin curso selectivo, y nombramiento como funcionario de carrera.",
+        "Destinos: juzgados, tribunales, fiscalías, servicios comunes, Registro Civil y Oficinas de Justicia en los municipios, según el puesto.",
+        "El sueldo y los complementos dependen del cuerpo y del tipo de destino: mira el artículo de sueldo.",
+    ])
+    h += h2("edificio", f"Qué hace {corto(slug)}")
+    h += f"    <p>{e(intro)} (art. {art} LOPJ). Entre otras, le corresponden estas funciones:</p>\n    <ul>\n"
+    h += "".join(f"      <li>{e(x)}</li>\n" for x in lista) + "    </ul>\n"
+    h += "    <p>También le corresponde realizar las funciones que las leyes o reglamentos establezcan y otras de naturaleza análoga que se encomienden en el ejercicio del puesto.</p>\n"
+    if extra:
+        h += f"    <p>{e(extra)}</p>\n"
+    h += aviso(f"Resumen en nuestras palabras del artículo {art} de la Ley Orgánica del Poder Judicial (BOE-A-1985-12666, texto consolidado). Consulta el texto íntegro en el BOE.")
+    h += h2("mapa", "Dónde puedes trabajar")
+    h += ('    <p>Las plazas se ofertan por ámbito territorial (el Ministerio de Justicia o una comunidad autónoma con competencias) y, dentro de él, por puestos de las relaciones de puestos de trabajo: '
+          'órganos judiciales y servicios comunes de la Oficina judicial, Oficina Fiscal, Registro Civil, unidades administrativas y Oficinas de Justicia en los municipios.</p>\n')
+    h += tabla_md(["Tipo de destino", "Qué incluye", "CGP anual 2026 (mín.-máx. del tipo)"], [
+        (f"Tipo {t}", x, f"{eur(min(i for tt, _s, i in cgp if tt == t))} - {eur(max(i for tt, _s, i in cgp if tt == t))} €") for t, x in d.TIPOS_PUESTO if any(tt == t for tt, _s, _i in cgp)])
+    h += aviso("Tipos de puesto del Real Decreto 1033/2007; cuantías del complemento general del puesto de 2026 (SEPG).")
+    h += h2("graduacion", "Carrera: traslados y promoción interna")
+    h += ('    <ul>\n'
+          '      <li>El <strong>destino inicial</strong> se adjudica por orden de puntuación del examen entre las vacantes ofertadas en tu ámbito.</li>\n'
+          '      <li>Para <strong>cambiar de destino</strong>: el concurso de traslados (antigüedad 2 puntos por año, máximo 60). No puedes participar hasta pasados dos años desde la resolución del concurso en que obtuviste tu último destino definitivo.</li>\n'
+          + ('      <li>Para <strong>ascender</strong>: la promoción interna al cuerpo inmediatamente superior, con dos años de antigüedad como funcionario de carrera.</li>\n' if k != "GESTION" else
+             '      <li>Gestión Procesal es el cuerpo de mayor nivel de los tres generales: la promoción interna entre ellos va de Auxilio a Tramitación y de Tramitación a Gestión.</li>\n')
+          + '    </ul>\n')
+    h += '    <p><a href="/borrador-oposiciones/blog/concurso-de-traslados-justicia-baremo-y-plazos/">Concurso de traslados →</a> · <a href="/borrador-oposiciones/blog/promocion-interna-oposiciones-justicia-tramitacion-gestion/">Promoción interna →</a></p>\n'
+    h += enlaces_cuerpo(slug, slug_funciones(slug))
+    faqs = [
+        (f"¿Qué funciones tiene el cuerpo de {corto(slug)}?", f"Las recoge el artículo {art} de la Ley Orgánica del Poder Judicial: {intro[0].lower() + intro[1:]}. Las concretas dependen del puesto de la relación de puestos de trabajo."),
+        ("¿Hay curso selectivo?", "No: las bases de la Orden PJC/1549/2025 llevan de la relación de aprobados y la documentación directamente al nombramiento como funcionario de carrera."),
+        ("¿Se puede cambiar de destino?", "Sí, mediante el concurso de traslados, tras dos años desde la resolución del concurso en que se obtuvo el último destino definitivo (art. 46.1 del Real Decreto 1451/2005)."),
+    ]
+    return slug_funciones(slug), articulo_faq(
+        slug_funciones(slug), f"Qué hace un funcionario de {corto(slug)}: funciones, destinos y carrera",
+        f"Funciones del cuerpo de {cu['nombre']} según el artículo {art} de la LOPJ, dónde se trabaja, tipos de destino y cómo cambiar de puesto o promocionar.",
+        "Funciones", f"Las funciones de {e(cu['nombre'])} según la ley, con los destinos posibles y cómo se avanza en la carrera.", h, faqs)
+
+
+# ---------------------------------------------------------------------------
+# 5) Artículos generales
+# ---------------------------------------------------------------------------
+def blog_oep_2026():
+    slug = "oferta-empleo-publico-2026-justicia-plazas-y-convocatoria"
+    libre, pi = d.OEP_2026_LIBRE, d.OEP_2026_PI
+    filas = []
+    for k in d.ORDEN:
+        c = {"GESTION": "Gestión Procesal", "TRAMITACION": "Tramitación Procesal", "AUXILIO": "Auxilio Judicial"}[k]
+        filas.append((c, eur(libre[k][0], 0), eur(libre[k][1], 0), eur(libre[k][2], 0), eur(d.OEP_2025[k], 0), "—" if pi[k] is None else eur(pi[k][2], 0)))
+    tot = sum(libre[k][2] for k in d.ORDEN)
+    h = esencial([
+        f"<strong>La Oferta de Empleo Público 2026 de Justicia</strong> (Real Decreto 387/2026, BOE de 07-05-2026) autoriza <strong>{libre['GESTION'][2]} plazas de Gestión Procesal, {eur(libre['TRAMITACION'][2], 0)} de Tramitación Procesal y {libre['AUXILIO'][2]} de Auxilio Judicial</strong> por turno libre ({eur(tot, 0)} en total).",
+        f"Promoción interna: {pi['GESTION'][2]} de Gestión y {pi['TRAMITACION'][2]} de Tramitación; Auxilio Judicial no tiene plazas de promoción interna.",
+        f"<strong>La convocatoria 2026 aún no se ha publicado</strong> (a {HOY}). El propio real decreto dice que {d.OEP_2026_ART_3_4}: es decir, antes de que acabe 2026.",
+        "Son menos plazas de turno libre que las de la convocatoria de 2025 (725, 1.155 y 425): la última convocatoria publicada es la Orden PJC/1549/2025.",
+    ])
+    h += h2("grafico", "Plazas de turno libre y de promoción interna")
+    h += tabla_md(["Cuerpo", "Cupo general", "Reserva discapacidad", "Total OEP 2026", "Convocatoria 2025 (OEP 2025)", "Promoción interna OEP 2026"], filas)
+    h += aviso(f"Fuente: {e(d.FUENTE_OEP)}. La reserva de discapacidad está incluida en el total de cada cuerpo.")
+    h += h2("mapa", "Reparto entre el Ministerio y las comunidades autónomas")
+    filas2 = []
+    for k in d.ORDEN:
+        c = {"GESTION": "Gestión Procesal", "TRAMITACION": "Tramitación Procesal", "AUXILIO": "Auxilio Judicial"}[k]
+        filas2.append((c, d.OEP_2026_LIBRE_MINISTERIO[k][2], d.OEP_2026_LIBRE_CCAA[k][2], libre[k][2]))
+    h += tabla_md(["Cuerpo (turno libre)", "Ministerio de Justicia", "Comunidades autónomas", "Total"], filas2)
+    h += ('    <p>El reparto por comunidad autónoma lo fijará el anexo de distribución territorial de la orden de convocatoria; la OEP solo distingue entre el Ministerio y las comunidades con medios traspasados.</p>\n')
+    h += h2("calendario", "Cuándo sale la convocatoria")
+    h += (f'    <p>Según el art. 3.4 del Real Decreto 387/2026, {e(d.OEP_2026_ART_3_4)}. Además, las convocatorias deben ejecutarse en un máximo de dos años desde su publicación y la fase de oposición en un año, salvo causa motivada. '
+          'A 14-12-2026 no hay ninguna orden de convocatoria del acceso libre ni de promoción interna de la OEP 2026 en el BOE, ni una fecha oficial del primer ejercicio. '
+          'Cualquier fecha que circule fuera de fuentes oficiales no es oficial.</p>\n')
+    h += ('    <p>Mientras tanto, lo más fiable para planificar es el calendario de las últimas convocatorias: <a href="/borrador-oposiciones/blog/' + slug_calendario("gestion-procesal") + '/">Gestión</a>, '
+          '<a href="/borrador-oposiciones/blog/' + slug_calendario("tramitacion-procesal") + '/">Tramitación</a> y <a href="/borrador-oposiciones/blog/' + slug_calendario("auxilio-judicial") + '/">Auxilio</a>.</p>\n')
+    h += enlaces([("Real Decreto 387/2026 (BOE-A-2026-9946)", "https://www.boe.es/boe/dias/2026/05/07/pdfs/BOE-A-2026-9946.pdf"),
+                  ("Empleo público del Ministerio de Justicia", "https://www.mjusticia.gob.es/ciudadania/empleo-publico")])
+    faqs = [
+        ("¿Cuántas plazas de Justicia hay en la OEP 2026?", f"Turno libre: {libre['GESTION'][2]} de Gestión Procesal, {eur(libre['TRAMITACION'][2], 0)} de Tramitación Procesal y {libre['AUXILIO'][2]} de Auxilio Judicial. Promoción interna: {pi['GESTION'][2]} de Gestión y {pi['TRAMITACION'][2]} de Tramitación."),
+        ("¿Cuándo se publica la convocatoria de 2026?", "El Real Decreto 387/2026 establece que debe publicarse dentro del mismo año natural de la oferta, es decir, antes del 31 de diciembre de 2026. A 14-12-2026 aún no se había publicado."),
+        ("¿Y la promoción interna a Auxilio Judicial?", "No existe: Auxilio Judicial es el cuerpo general de entrada y la OEP 2026 solo incluye plazas de acceso libre para ese cuerpo."),
+    ]
+    return slug, articulo_faq(
+        slug, "Oferta de Empleo Público 2026 de Justicia: plazas de Gestión, Tramitación y Auxilio y convocatoria",
+        "Plazas de la OEP 2026 de Justicia (Real Decreto 387/2026): 658 de Gestión Procesal, 1.010 de Tramitación y 335 de Auxilio Judicial, promoción interna y cuándo debe salir la convocatoria.",
+        "Plazas", "Cuántas plazas autoriza la OEP 2026 para los cuerpos generales de Justicia y qué dice el BOE sobre cuándo se convocarán.", h, faqs)
+
+
+def blog_promocion_interna():
+    slug = "promocion-interna-oposiciones-justicia-tramitacion-gestion"
+    pi = d.PROMOCION_INTERNA
+    ej = d.PI_EJERCICIO
+    h = esencial([
+        f"En la última convocatoria (OEP 2025) hubo promoción interna a <strong>Tramitación ({pi['TRAMITACION']['plazas'][2]} plazas)</strong> y a <strong>Gestión ({pi['GESTION']['plazas'][2]} plazas)</strong>; no existe promoción interna a Auxilio Judicial.",
+        "Se necesitan <strong>dos años de antigüedad como funcionario de carrera</strong> en el cuerpo inmediatamente inferior y la titulación del cuerpo al que se aspira.",
+        f"Sistema de concurso-oposición: un examen tipo test de {ej['preguntas']} preguntas (+{ej['reserva']} de reserva) en {ej['minutos']} minutos, de 0 a {ej['maximo']} (mínimo {ej['minimo']}), y después un concurso de méritos de hasta {ej['concurso_maximo']} puntos.",
+        f"La OEP 2026 prevé {d.OEP_2026_PI['GESTION'][2]} plazas de promoción interna a Gestión y {d.OEP_2026_PI['TRAMITACION'][2]} a Tramitación; su convocatoria aún no se había publicado a {HOY}.",
+    ])
+    for k, nombre in (("TRAMITACION", "Tramitación Procesal y Administrativa"), ("GESTION", "Gestión Procesal y Administrativa")):
+        p = pi[k]
+        h += h2("graduacion", f"Promoción interna a {nombre}")
+        h += tabla_md(["Dato", "Valor"], [
+            ("Convocatoria", f"{p['orden']} ({p['boe']}, BOE {p['fecha']})"),
+            ("Plazas", f"{p['plazas'][2]} ({p['plazas'][0]} cupo general + {p['plazas'][1]} reserva de discapacidad)"),
+            ("Requisito de antigüedad", p["requisito"][0].upper() + p["requisito"][1:]),
+            ("Titulación", p["titulo"]), ("Tasa", f"{p['tasa'][0]} € ({p['tasa'][1]} € familias numerosas de categoría general)"),
+            ("Programa", f"{p['temas']} temas"), ("Plazo de solicitud", "20 días hábiles desde el día siguiente a la publicación en el BOE (modelo 790, vía telemática)"),
+        ])
+    h += h2("reloj", "El examen y el concurso")
+    h += (f'    <ul>\n      <li><strong>Fase de oposición</strong> (primero, eliminatoria): ejercicio único tipo test de {ej["preguntas"]} preguntas más {ej["reserva"]} de reserva, {ej["minutos"]} minutos, acierto +{ej["acierto"]}, fallo −{str(ej["fallo"]).replace(".", ",")}, sin penalización en blanco; mínimo {ej["minimo"]} puntos.</li>\n'
+          f'      <li><strong>Fase de concurso</strong> (solo tras aprobar): méritos profesionales hasta 39 puntos (por meses de servicio en cada cuerpo) y académicos hasta 26 (títulos, cursos, idiomas y exámenes aprobados en convocatorias anteriores); máximo {ej["concurso_maximo"]} puntos.</li>\n'
+          '      <li><strong>Lenguas cooficiales</strong>: hasta 18 puntos por lengua (y 6 por Derecho Civil Vasco), solo para el orden dentro del ámbito.</li>\n'
+          '      <li>La puntuación del concurso <strong>no puede usarse para superar</strong> los ejercicios de la oposición (art. 32.2 del Real Decreto 1451/2005).</li>\n    </ul>\n')
+    h += h2("informacion", "Norma que lo regula")
+    h += ('    <ul>\n      <li><strong>Art. 490 LOPJ:</strong> garantiza la promoción interna y reserva para ella un número de plazas equivalente al 50 % de las de la oferta de empleo público de cada cuerpo.</li>\n'
+          '      <li><strong>Real Decreto 1451/2005, arts. 31 a 37:</strong> los funcionarios deben tener al menos dos años de antigüedad en el cuerpo inferior; quien promociona tiene preferencia para elegir puestos vacantes sobre los aspirantes de turno libre (art. 34).</li>\n'
+          '    </ul>\n')
+    h += aviso(f"Datos de las Órdenes PJC/1550/2025 (BOE-A-2025-27054) y PJC/1572/2025 (BOE-A-2026-85), del Real Decreto 387/2026 y de la LOPJ, leídos a {HOY}. Este artículo describe la promoción interna; la web prepara el turno libre.")
+    h += enlaces([("Orden PJC/1550/2025 (Tramitación)", "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27054.pdf"),
+                  ("Orden PJC/1572/2025 (Gestión)", "https://www.boe.es/boe/dias/2026/01/02/pdfs/BOE-A-2026-85.pdf"),
+                  ("Real Decreto 1451/2005 consolidado", "https://www.boe.es/buscar/pdf/2005/BOE-A-2005-21264-consolidado.pdf")])
+    faqs = [
+        ("¿Puedo promocionar de Auxilio Judicial a Tramitación?", "Sí: la convocatoria de promoción interna a Tramitación exige ser funcionario de carrera de Auxilio Judicial con al menos dos años de antigüedad y el título de Bachillerato o equivalente."),
+        ("¿Y de Tramitación a Gestión?", "Sí, con dos años de antigüedad como funcionario de carrera de Tramitación y la titulación universitaria exigida (Grado, Licenciatura, Diplomatura o equivalente)."),
+        ("¿Cuántas plazas de promoción interna hay en 2026?", f"La OEP 2026 autoriza {d.OEP_2026_PI['GESTION'][2]} a Gestión y {d.OEP_2026_PI['TRAMITACION'][2]} a Tramitación; la convocatoria no se había publicado a {HOY}."),
+    ]
+    return slug, articulo_faq(
+        slug, "Promoción interna en Justicia: de Auxilio a Tramitación y de Tramitación a Gestión",
+        "Requisitos, plazas, examen y concurso de méritos de la promoción interna a Tramitación (578 plazas) y a Gestión (363 plazas) según las Órdenes PJC/1550/2025 y PJC/1572/2025.",
+        "Promoción interna", "Cómo se asciende de cuerpo en Justicia: requisitos, examen y baremo de méritos de las últimas convocatorias.", h, faqs)
+
+
+def blog_traslados():
+    slug = "concurso-de-traslados-justicia-baremo-y-plazos"
+    c = d.CONCURSO_TRASLADOS
+    h = esencial([
+        f"Es el sistema ordinario para cambiar de destino entre puestos genéricos (art. 40 del Real Decreto 1451/2005). La última convocatoria publicada es la {c['convocatoria']}.",
+        f"Plazo de solicitud: {c['plazo']}; máximo de {c['maximo_peticiones']} números de orden entre vacantes y resultas.",
+        f"Baremo: antigüedad ({c['antiguedad']}) y {c['lengua']}.",
+        f"Para participar, {c['espera']}.",
+        "A 14-12-2026 no consta en el BOE la convocatoria del concurso de 2026.",
+    ])
+    h += h2("lista", "Cómo funciona")
+    h += ('    <ul>\n'
+          '      <li>El Ministerio de Justicia y las comunidades autónomas con medios traspasados convocan un <strong>concurso de ámbito estatal</strong> para las vacantes de todo el territorio (art. 44.1 del Real Decreto 1451/2005); la obligación de hacerlo en el primer trimestre está suspendida mientras no finalicen los procesos de acoplamiento de los Tribunales de Instancia (Real Decreto 530/2025).</li>\n'
+          '      <li>El plazo máximo de resolución de los concursos de puestos genéricos es de seis meses desde el fin del plazo de solicitudes (art. 51.2).</li>\n'
+          '      <li>Toma de posesión tras el concurso: <strong>tres días</strong> si no hay cambio de localidad, <strong>ocho días</strong> si lo hay dentro de la comunidad y <strong>veinte días</strong> si cambia de comunidad (un mes en Canarias, Illes Balears, Ceuta y Melilla), según el art. 52.1; veinte días si supone reingreso al servicio activo.</li>\n'
+          '    </ul>\n')
+    h += h2("grafico", "Baremo")
+    h += tabla_md(["Mérito", "Puntuación"], [("Antigüedad: servicios efectivos en el cuerpo", "2 puntos por año completo (proporcional por meses o días, con meses de 30 días); máximo 60 puntos"),
+                                             ("Lengua oficial propia de la comunidad autónoma", "Conocimiento oral y escrito: hasta 12 puntos (en Illes Balears: B2 4, C1 8, C2 12)"),
+                                             ("Desempate", "Número de escalafón")])
+    h += h2("calendario", "El último concurso publicado")
+    h += tabla_md(["Hito", "Dato"], [("Convocatoria", c["convocatoria"]), ("Resolución definitiva", c["resolucion"]),
+                                     ("Ceses", c["ceses"] + "; toma de posesión en los tres días hábiles siguientes al cese (veinte si comporta reingreso al servicio activo)"),
+                                     ("Modificación posterior", "Orden PJC/739/2026, de 14 de julio (BOE-A-2026-15946): excluye a tres funcionarios por incumplir el requisito de los dos años (art. 46.1)")])
+    h += aviso(f"Fuente: Real Decreto 1451/2005, título III (BOE-A-2005-21264) y Orden PJC/1253/2025 (BOE-A-2025-22538), leídos a {HOY}.")
+    h += enlaces([("Orden PJC/1253/2025", "https://www.boe.es/boe/dias/2025/11/07/pdfs/BOE-A-2025-22538.pdf"), ("Resolución definitiva (BOE-A-2026-9708)", "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9708")])
+    faqs = [
+        ("¿Cuándo puedo participar en un concurso de traslados?", "Cuando hayan pasado dos años desde la resolución del concurso en que obtuviste tu último destino definitivo; el primer año es el año natural de la resolución y el segundo, el siguiente (art. 46.1 del Real Decreto 1451/2005)."),
+        ("¿Cuántos puntos da la antigüedad?", "Dos puntos por cada año completo de servicios efectivos en el cuerpo, con un máximo de 60 puntos."),
+        ("¿Puntúa la lengua cooficial?", "Sí: hasta 12 puntos por el conocimiento oral y escrito de la lengua oficial propia de la comunidad autónoma."),
+    ]
+    return slug, articulo_faq(
+        slug, "Concurso de traslados en Justicia: baremo, plazos y última convocatoria",
+        "Cómo funciona el concurso de traslados de los cuerpos de Gestión, Tramitación y Auxilio Judicial: baremo (antigüedad hasta 60 puntos), plazos, requisito de dos años y última convocatoria publicada.",
+        "Traslados", "Cómo se cambia de destino en Justicia y qué puntúa en el concurso de traslados.", h, faqs)
+
+
+def blog_bolsas():
+    slug = "bolsas-de-interinos-justicia-como-entrar"
+    h = esencial([
+        "Las bolsas de interinos las convoca y gestiona <strong>cada administración competente</strong>: el Ministerio de Justicia (por Gerencia Territorial y provincia) y cada comunidad autónoma con medios traspasados.",
+        "Norma común: art. 489.1 de la LOPJ y art. 30 del Real Decreto 1451/2005.",
+        "Casi todas exigen <strong>haber superado al menos un ejercicio de la oposición</strong> (o un porcentaje de la nota máxima) o acreditar servicios en el cuerpo.",
+        f"A {HOY} no hay un plazo general de inscripción abierto en el Ministerio, Madrid, Andalucía, Cataluña ni la Comunitat Valenciana.",
+    ])
+    h += h2("mapa", "Cinco ámbitos, cinco sistemas")
+    h += tabla_md(["Ámbito", "Norma vigente", "Qué se exige y cómo se ordena", "Estado a 14-12-2026"], [
+        ("Ministerio de Justicia (territorio no transferido)", "Orden JUS/2296/2005, de 12 de julio (BOE-A-2005-12272)",
+         "Bolsas por cuerpo y provincia de dos años de vigencia; entre los requisitos, haberse presentado al primer ejercicio de las pruebas selectivas; baremo con experiencia (hasta 18 puntos) y ejercicios aprobados.",
+         "Convocatorias por Gerencia Territorial; sin plazo general abierto"),
+        ("Comunidad de Madrid", "Decreto 73/2025, de 10 de septiembre (BOCM-20250911-1)",
+         "Requisito específico: haber superado algún ejercicio, o al menos el 30 % de la puntuación máxima del proceso, o acreditar formación jurisdiccional; 10 puntos por ejercicio superado (máximo 40) y experiencia.",
+         "Bolsas aprobadas el 29-05-2026 (BOCM de 02-06-2026), con vigencia máxima de tres años; plazo de inscripción cerrado"),
+        ("Andalucía", "Decreto 207/2025, de 10 de diciembre; Resolución de 19-02-2026 (BOJA núm. 38)",
+         "Haber superado algún ejercicio del cuerpo o 360 días de servicios; baremo con experiencia (hasta 90 puntos) y pruebas selectivas (hasta 64).",
+         "Plazo de la convocatoria cerrado; las nuevas bolsas aún no están constituidas (resolución ampliada hasta el 28-04-2027)"),
+        ("Cataluña", "Ordre JUS/141/2017; Resolució JUS/1755/2017 (DOGC núm. 7418)",
+         "Bolsa única con cuatro ámbitos (Barcelona, Girona, Lleida y Tarragona); listas por colectivos y méritos valorados hasta el 30-09-2017.",
+         "Incorporación de opositores de Tramitación: plazo del 8 de junio al 8 de julio de 2026, cerrado"),
+        ("Comunitat Valenciana", "Orden 30/2025, de 1 de agosto (DOGV núm. 10166)",
+         "Listas por ediciones bienales con tres grupos; baremo con servicios (hasta 125 puntos) y superación de pruebas (hasta 70).",
+         "Sin plazo general abierto; entrada por el grupo 3 (aprobados), ampliación o edición bienal"),
+    ])
+    h += aviso(f"Resumen de las normas oficiales de cada ámbito (BOE, BOCM, BOJA, DOGC y DOGV) leídas a {HOY}. Los baremos completos y los plazos de cada convocatoria cambian: consulta siempre la resolución vigente de tu ámbito.")
+    h += h2("informacion", "Qué suele pedirse")
+    h += ('    <ul>\n      <li><strong>Titulación</strong> del cuerpo: Gestión, Grado, Diplomatura, Ingeniería Técnica o equivalente; Tramitación, Bachillerato o equivalente; Auxilio Judicial, Graduado en ESO.</li>\n'
+          '      <li><strong>Auxilio Judicial</strong>: en Madrid, Andalucía, Cataluña y la Comunitat Valenciana se exige edad mínima de 18 años por su condición de agente de la autoridad.</li>\n'
+          '      <li><strong>Tramitación</strong>: según el ámbito, conocimientos de ofimática o mecanografía acreditados.</li>\n'
+          '      <li><strong>Haber aprobado ejercicios de la oposición</strong> suma puntos en todos los ámbitos: opositar y entrar en una bolsa se complementan.</li>\n    </ul>\n')
+    h += enlaces([("Bolsas del Ministerio de Justicia", "https://www.mjusticia.gob.es/ciudadania/empleo-publico/bolsas-interinos"),
+                  ("Bolsas de la Junta de Andalucía", "https://www.juntadeandalucia.es/organismos/turismojusticiadesregulacionyadministracionlocal/areas/justicia/personal-administracion/acceso-empleo/bolsas-trabajo.html"),
+                  ("Bolsas de la Generalitat Valenciana", "https://cjusticia.gva.es/es/web/justicia/borses-de-treball")])
+    faqs = [
+        ("¿Se puede entrar en una bolsa de interinos sin haber aprobado la oposición?", "Depende del ámbito: casi todas exigen haber superado algún ejercicio, haber obtenido un porcentaje de la nota o acreditar servicios en el cuerpo. Mira el requisito específico de la convocatoria de tu ámbito."),
+        ("¿Dónde se convocan las bolsas?", "Cada administración competente publica la suya: el Ministerio de Justicia (por Gerencia Territorial) y cada comunidad con medios traspasados, en su boletín oficial y en su página web."),
+        ("¿Hay ahora plazo abierto?", f"A {HOY} no se ha localizado ningún plazo general de inscripción abierto en los cinco ámbitos revisados."),
+    ]
+    return slug, articulo_faq(
+        slug, "Bolsas de interinos de Justicia: cómo entrar, requisitos y baremo por comunidad",
+        "Cómo funcionan las bolsas de personal interino de Gestión, Tramitación y Auxilio Judicial en el Ministerio, Madrid, Andalucía, Cataluña y la Comunitat Valenciana: normas, requisitos y estado.",
+        "Bolsas de interinos", "Qué normas rigen las bolsas de interinos de Justicia y cómo se ordena a los candidatos en cinco ámbitos.", h, faqs)
+
+
+def blog_sueldo_comparado():
+    slug = "sueldo-funcionario-justicia-gestion-tramitacion-auxilio-2026"
+    h = esencial([
+        "Los tres cuerpos generales de Justicia tienen <strong>sueldo propio</strong> (art. 28.Tres de la Ley 31/2022), distinto del de los grupos A2, C1 y C2 de la Administración General del Estado.",
+        f"Sueldo base anual 2026: Gestión {eur(d.SUELDO_ANUAL['GESTION'][2026])} €, Tramitación {eur(d.SUELDO_ANUAL['TRAMITACION'][2026])} € y Auxilio Judicial {eur(d.SUELDO_ANUAL['AUXILIO'][2026])} €.",
+        "A eso se suman trienios (5 % del sueldo), complemento general del puesto según el tipo de destino, complemento específico por puesto y pagas extraordinarias.",
+        "Subidas: +2,5 % en 2025 y +1,5 % en 2026 (Real Decreto-ley 14/2025); un 0,5 % más en 2026 solo si el IPC lo permite y se apruebe.",
+    ])
+    h += h2("grafico", "Sueldo base y complemento general: los tres cuerpos")
+    filas = []
+    for k, nombre in (("GESTION", "Gestión Procesal (A2)"), ("TRAMITACION", "Tramitación Procesal (C1)"), ("AUXILIO", "Auxilio Judicial (C2)")):
+        cg = d.CGP_2026[k]
+        filas.append((nombre, f"{eur(d.SUELDO_ANUAL[k][2026])} €", f"{eur(d.mensual(d.SUELDO_ANUAL[k][2026]))} €",
+                      f"{eur(min(x[2] for x in cg))} - {eur(max(x[2] for x in cg))} €", f"{eur(d.ASTURIAS_2026[k]['trienio'])} €"))
+    h += tabla_md(["Cuerpo", "Sueldo anual 2026", "Sueldo mensual", "CGP anual (mín.-máx.)", "Trienio mensual"], filas)
+    h += aviso(f"Fuente: {e(d.FUENTE_RETRIB)}; trienio según las tablas oficiales de Asturias 2026 (5 % del sueldo). Datos a {HOY}.")
+    h += h2("lista", "Ejemplo ilustrativo (Asturias 2026, tipo III-A, puesto base)")
+    h += tabla_md(["Cuerpo", "Sueldo", "CGP III-A", "Complemento específico", "Total mensual ordinario (bruto)"], [
+        (nombre, eur(d.ASTURIAS_2026[k]["sueldo"]), eur(d.ASTURIAS_2026[k]["cgp_iii_a"]), eur(d.ASTURIAS_2026[k]["ce_base"]), eur(d.ejemplo_mensual_asturias(k)))
+        for k, nombre in (("GESTION", "Gestión Procesal"), ("TRAMITACION", "Tramitación Procesal"), ("AUXILIO", "Auxilio Judicial"))])
+    h += aviso("Cálculo ilustrativo propio con importes oficiales de Asturias (BOPA núm. 132, 10-07-2026). Sin trienios, pagas extraordinarias, productividad ni gratificaciones; el complemento específico cambia según el puesto y la comunidad.")
+    h += ('    <p>Detalle por cuerpo: ' + ", ".join(f'<a href="/borrador-oposiciones/blog/{slug_sueldo(s)}/">{e(corto(s))}</a>' for s in SLUGS) + '.</p>\n')
+    h += h2("informacion", "Tablas del régimen general de la AGE: no se aplican")
+    h += ('    <p>Los funcionarios de Justicia no perciben el sueldo ni el complemento de destino por niveles de la Administración General del Estado. Por eso las cifras de un Administrativo o un Auxiliar del Estado '
+          '(grupos C1 y C2 con sueldo y complemento de destino propios) no sirven para estimar lo que cobra un funcionario de Justicia.</p>\n')
+    h += enlaces(d.ENLACES_RETRIB)
+    faqs = [
+        ("¿Cobra lo mismo un funcionario de Justicia que uno de la Administración General del Estado?", "No. Los cuerpos de Justicia tienen sueldo propio y complemento general del puesto por tipo de destino, sin complemento de destino por niveles, y su complemento específico depende del puesto."),
+        ("¿Cuánto cobra un Gestor Procesal, un Tramitador y un Auxilio Judicial?", f"Sueldo base anual de 2026: {eur(d.SUELDO_ANUAL['GESTION'][2026])}, {eur(d.SUELDO_ANUAL['TRAMITACION'][2026])} y {eur(d.SUELDO_ANUAL['AUXILIO'][2026])} euros respectivamente, más complemento general, específico, trienios y pagas extraordinarias."),
+    ]
+    return slug, articulo_faq(
+        slug, "Sueldo de un funcionario de Justicia en 2026: Gestión, Tramitación y Auxilio Judicial",
+        "Comparativa de retribuciones 2026 de Gestión Procesal, Tramitación Procesal y Auxilio Judicial: sueldo base, complemento general, trienios y ejemplo con importes oficiales.",
+        "Sueldo", "Cuánto cobra un funcionario de cada cuerpo general de Justicia según las tablas oficiales de 2026.", h, faqs)
+
+
+# ---------------------------------------------------------------------------
+def registro_extra():
+    r = []
+
+    def add(slug, cuerpos, tipo, titulo, desc):
+        r.append({"slug": slug, "cuerpos": cuerpos, "tipo": tipo, "titulo": titulo, "desc": desc})
+
+    for s in SLUGS:
+        k, cu = CLAVES[s], CUERPOS[s]
+        add(slug_sueldo(s), k, "Sueldo", f"Sueldo de {cu['corto']} en 2026: sueldo base, complementos y pagas", "Sueldo base, complemento general del puesto, trienios, pagas y complemento específico con tablas oficiales.")
+        add(slug_nota(s), k, "Nota de corte", f"Nota de corte de {cu['corto']}: resultados por ámbito de las últimas convocatorias", "Nota del último aprobado por ámbito y cupo, calificados y estado de la convocatoria de 2025.")
+        add(slug_calendario(s), k, "Calendario", f"Calendario de las convocatorias de {cu['corto']}: fechas de plazo, examen, aprobados y nombramiento", "Seis últimas convocatorias: BOE, plazo, examen, plantillas, lista de aprobados y nombramiento.")
+        add(slug_funciones(s), k, "Funciones", f"Qué hace un funcionario de {cu['corto']}: funciones, destinos y carrera", "Funciones según la LOPJ, destinos posibles, traslados y promoción.")
+    gen = "GESTION TRAMITACION AUXILIO"
+    add("oferta-empleo-publico-2026-justicia-plazas-y-convocatoria", gen, "Plazas", "Oferta de Empleo Público 2026 de Justicia: plazas de Gestión, Tramitación y Auxilio y convocatoria", "Plazas de la OEP 2026 y qué dice el BOE sobre cuándo se convoca.")
+    add("promocion-interna-oposiciones-justicia-tramitacion-gestion", gen, "Promoción interna", "Promoción interna en Justicia: de Auxilio a Tramitación y de Tramitación a Gestión", "Requisitos, plazas, examen y concurso de méritos.")
+    add("concurso-de-traslados-justicia-baremo-y-plazos", gen, "Traslados", "Concurso de traslados en Justicia: baremo, plazos y última convocatoria", "Baremo, plazos y requisito de dos años.")
+    add("bolsas-de-interinos-justicia-como-entrar", gen, "Bolsas de interinos", "Bolsas de interinos de Justicia: cómo entrar, requisitos y baremo por comunidad", "Normas y estado de las bolsas en cinco ámbitos.")
+    add("sueldo-funcionario-justicia-gestion-tramitacion-auxilio-2026", gen, "Sueldo", "Sueldo de un funcionario de Justicia en 2026: Gestión, Tramitación y Auxilio Judicial", "Comparativa de retribuciones 2026 con tablas oficiales.")
+    return r
+
+
+def generar_articulos():
+    arts = [blog_oep_2026(), blog_promocion_interna(), blog_traslados(), blog_bolsas(), blog_sueldo_comparado()]
+    for s in SLUGS:
+        arts += [blog_sueldo(s), blog_nota_de_corte(s), blog_calendario(s), blog_funciones(s)]
+    return arts

@@ -138,14 +138,25 @@ def blog_convocatoria(slug):
         "<strong>Solicitud:</strong> solo electrónica (modelo 790 en el servicio IPS, con certificado digital), en 20 días hábiles desde el día siguiente a la publicación en el BOE (30-12-2025).",
         f"<strong>Examen:</strong> {n_ej} ejercicios eliminatorios el mismo día; el primero es un test de 100 preguntas en 100 minutos.",
         "<strong>Importante:</strong> solo puedes concurrir por <strong>un ámbito territorial</strong> y no se puede cambiar después de presentar la solicitud.",
+        "<strong>Estado:</strong> examen ordinario celebrado el 03-10-2026; a 14-12-2026 solo se han publicado las plantillas.",
     ])
+    import blog_justicia_extra as x  # import tardío
+    fila = next(f for f in x.cargar("calendario.json")["cuerpos"][{"GESTION": "gestion", "TRAMITACION": "tramitacion", "AUXILIO": "auxilio"}[CLAVES[slug]]]["tabla"]["filas"] if "1549" in f[0])
+    h += h2("calendario", "Fechas clave del proceso")
+    h += x.tabla_md(["Hito", "Fecha"], [
+        ("Publicación en el BOE", "30-12-2025"), ("Fin del plazo de solicitudes", fila[2]), ("Primer ejercicio (examen ordinario)", fila[3]),
+        ("Plantilla provisional", fila[4]), ("Plantilla definitiva", fila[5]), ("Examen de incidencias", "19-11-2026"),
+        ("Lista de aprobados", "Pendiente: a 14-12-2026 no se han publicado notas ni lista de aprobados")])
+    h += aviso("Fechas de los acuerdos del Tribunal Calificador Único y de la convocatoria (BOE-A-2025-27053), leídas el 14-12-2026. "
+               f'<a href="/borrador-oposiciones/blog/{x.slug_calendario(slug)}/">Calendario de las seis últimas convocatorias →</a>')
     h += h2("calendario", "Qué es esta convocatoria")
     h += (f'    <p>La <strong>{CITA_BASES}</strong>, convoca conjuntamente los procesos selectivos de acceso libre a los cuerpos de Gestión Procesal y Administrativa ({BASES["gestion-procesal"]["plazas"]} plazas), '
           f'Tramitación Procesal y Administrativa ({BASES["tramitacion-procesal"]["plazas"]}) y Auxilio Judicial ({BASES["auxilio-judicial"]["plazas"]}). '
           f'Este artículo recoge lo que afecta al cuerpo de <strong>{e(cu["nombre"])}</strong> (grupo {cu["grupo"]}). '
           'Los tres procesos se celebran el mismo día y a la misma hora, y el primer ejercicio se realiza dentro de los tres meses siguientes a la publicación (base 7.1).</p>\n')
-    h += aviso("Esta es la última convocatoria de turno libre de Justicia que tenemos publicada en el BOE y su plazo de solicitudes ya terminó. "
-               "Cuando se publique la siguiente actualizaremos este artículo y te avisaremos.")
+    h += aviso("Esta es la última convocatoria de turno libre de Justicia publicada en el BOE: su plazo de solicitudes terminó el 29-01-2026 y el proceso sigue en curso. "
+               'La Oferta de Empleo Público 2026 ya está aprobada y su convocatoria debe publicarse antes del 31-12-2026: '
+               '<a href="/borrador-oposiciones/blog/oferta-empleo-publico-2026-justicia-plazas-y-convocatoria/">plazas de la OEP 2026 →</a>')
     h += h2("lista", "Requisitos para presentarte")
     h += ('    <p>Hay que cumplirlos el último día del plazo de solicitudes y mantenerlos hasta la toma de posesión (bases 4.1 a 4.6):</p>\n'
           '    <ul>\n'
@@ -482,35 +493,66 @@ def blog_lenguas():
         "En algunos territorios el conocimiento de la lengua propia suma puntos para elegir destino. Esto es lo que establecen las bases.", h, faqs)
 
 
+CONCURSO = "concurso-de-traslados-justicia-baremo-y-plazos"
+
+
+def tabla_md_local(cabeceras, filas):
+    th = "".join(f"<th>{e(x)}</th>" for x in cabeceras)
+    tr = "".join("<tr>" + "".join(f"<td>{e(str(x))}</td>" for x in f) + "</tr>" for f in filas)
+    return f'    <div class="guia-tabla-scroll"><table class="guia-tabla guia-tabla--texto"><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>\n'
+
+
 def blog_tras_aprobar():
     slug = "que-pasa-despues-de-aprobar-oposicion-justicia"
+    import datos_justicia as d
     h = esencial([
         "Aprobar todos los ejercicios <strong>no basta</strong>: hay que quedar dentro del número de plazas de tu ámbito territorial.",
-        "El Tribunal publica en el BOE la relación de aprobados de cada ámbito con la nota de cada ejercicio y la total.",
-        "Los aprobados tienen <strong>10 días hábiles</strong> para presentar la documentación y solicitar destino.",
-        "El nombramiento como <strong>funcionario de carrera</strong> es por orden del Ministerio, publicada en el BOE; las bases no prevén curso selectivo.",
+        "El Tribunal publica la relación de aprobados de cada ámbito con la nota de cada ejercicio y la total; después viene la documentación, la oferta de destinos y el nombramiento.",
+        "<strong>Documentación en 10 días hábiles</strong> desde la publicación de la relación definitiva (base 8.1).",
+        "<strong>Destino por orden de puntuación</strong>: pides puestos de la oferta de tu ámbito y se adjudican según tu nota; el destino es definitivo y no puedes concursar hasta pasados dos años.",
+        "Nombramiento como <strong>funcionario de carrera</strong> por orden del Ministerio, <strong>sin curso selectivo</strong>; la toma de posesión es en veinte días naturales desde el día siguiente a la publicación del nombramiento en el BOE (art. 29.1 del Real Decreto 1451/2005).",
     ])
     h += h2("lista", "Los pasos, en orden")
     h += ('    <ol>\n'
           '      <li><strong>Lista de aprobados</strong> (base 7.7): una por ámbito, con número de orden, DNI, nota de cada ejercicio y nota total. Su número no puede superar el de plazas convocadas.</li>\n'
           '      <li><strong>Lengua cooficial</strong>, si procede (base 7.5): se valora a los aprobados de los ámbitos que la puntúan y se publica una nueva nota que determina el orden final.</li>\n'
           '      <li><strong>Documentación</strong> (base 8.1), en 10 días hábiles desde la publicación: solicitud de destino, certificado médico oficial de capacidad funcional y, si procede, certificado de discapacidad, copia de DNI y título.</li>\n'
+          '      <li><strong>Oferta de destinos</strong>: el Ministerio y cada comunidad publican las plazas de su ámbito.</li>\n'
           '      <li><strong>Plazas no cubiertas</strong> (bases 7.8 y 1.3): si un ámbito queda con vacantes, el Ministerio puede llamar a quienes sacaron al menos el 50 % de la nota máxima del último ejercicio y no aprobaron.</li>\n'
           '      <li><strong>Nombramiento</strong> (base 9): orden del Ministerio publicada en el BOE y en los diarios oficiales de las comunidades; se hacen dos listas por ámbito (fases comunes y lengua propia).</li>\n'
+          '      <li><strong>Toma de posesión</strong>: se adquiere la condición de funcionario de carrera al tomar posesión del primer destino, previo juramento o promesa; plazo de veinte días naturales desde el día siguiente a la publicación del nombramiento en el BOE, prorrogable en caso de fuerza mayor (art. 29.1 del Real Decreto 1451/2005).</li>\n'
           '    </ol>\n')
+    h += h2("mapa", "Cómo se elige destino")
+    h += ('    <p>Un ejemplo real, el de la convocatoria de la Orden PJC/64/2024, cuyas órdenes de oferta de destinos se publicaron en el BOE de 17-11-2026:</p>\n'
+          '    <ul>\n'
+          '      <li>Se presenta la <strong>solicitud de destino</strong> en un plazo de <strong>cinco días hábiles</strong> desde el día siguiente a la publicación de la orden de oferta de destinos de tu ámbito.</li>\n'
+          '      <li>Hay que pedir <strong>como mínimo tantas plazas como número de opositor tengas</strong> (si eres el 21, al menos 21); si no pides las suficientes y ninguna te corresponde, se te adjudica un destino por orden alfabético de localidades.</li>\n'
+          '      <li>La adjudicación es <strong>forzosa</strong> y por <strong>orden de puntuación</strong> en las pruebas selectivas, respetando el orden de preferencia que hayas marcado.</li>\n'
+          '      <li>El destino es <strong>definitivo</strong>, a todos los efectos equivalente a uno obtenido por concurso, pero <strong>no puedes participar en el concurso de traslados hasta que pasen dos años</strong> desde la resolución que te adjudique destino definitivo.</li>\n'
+          '    </ul>\n')
+    h += tabla_md_local(["Cuerpo", "Relación de aprobados (proceso PJC/64/2024)", "Oferta de destinos (ámbito Ministerio)"],
+                        [(CUERPOS[sl]["corto"], d.PROCESO_PJC64[CLAVES[sl]]["relacion"], d.PROCESO_PJC64[CLAVES[sl]]["oferta"]) for sl in SLUGS])
+    h += aviso("Fuente: bases 7 a 9 de las Órdenes PJC/64/2024 (BOE-A-2024-1882) y PJC/1549/2025 (BOE-A-2025-27053); Real Decreto 1451/2005 (BOE-A-2005-21264), arts. 24, 27, 28 y 29; órdenes de oferta de destinos de 17-11-2026. "
+               "A 14-12-2026 el nombramiento de ese proceso todavía no se había publicado: la fecha de toma de posesión depende de esa orden.")
     h += h2("informacion", "Qué pasa si renuncias o falta documentación")
     h += ('    <p>Quien no presente la documentación en plazo, salvo fuerza mayor, o no cumpla un requisito, no puede ser nombrado y se anulan sus actuaciones. '
-          'En ese caso, o si alguien renuncia antes del nombramiento, el Ministerio pide al Tribunal una <strong>relación complementaria</strong> con los siguientes aspirantes que aprobaron todos los ejercicios, que tienen 5 días hábiles para presentar la documentación (base 8.3).</p>\n')
-    h += aviso(f"Datos de las bases 7 a 9 de la {CITA_BASES}. Los plazos de toma de posesión y la adjudicación de destinos concretos dependen de la orden de nombramiento y de la oferta de vacantes de cada convocatoria; los detallaremos cuando tengamos el documento oficial de una convocatoria ya resuelta.")
+          'En ese caso, o si alguien renuncia antes del nombramiento, el Ministerio pide al Tribunal una <strong>relación complementaria</strong> con los siguientes aspirantes que aprobaron todos los ejercicios, que tienen 5 días hábiles para presentar la documentación (base 8.3). '
+          'Quien se niega a prestar juramento o promesa o no toma posesión sin causa justificada se entiende que renuncia a la condición de funcionario (art. 29.4 del Real Decreto 1451/2005).</p>\n')
+    h += h2("graduacion", "¿Y el curso selectivo?")
+    h += ('    <p>El Reglamento de Ingreso prevé con carácter general un curso o periodo de prácticas selectivo (art. 24.1), pero <strong>las bases de las convocatorias de los cuerpos generales por oposición no lo incluyen</strong>: ni la Orden PJC/64/2024 ni la Orden PJC/1549/2025 contienen las expresiones «curso selectivo», «periodo de prácticas» ni «funcionario en prácticas». '
+          'Las bases pasan de la relación de aprobados y la documentación directamente al nombramiento.</p>\n')
+    h += f'    <p><a href="/borrador-oposiciones/blog/{CONCURSO}/">Concurso de traslados →</a> · <a href="/borrador-oposiciones/blog/promocion-interna-oposiciones-justicia-tramitacion-gestion/">Promoción interna →</a></p>\n'
     faqs = [
-        ("¿Hay curso selectivo en Justicia?", "Las bases de la Orden PJC/1549/2025 no lo prevén: los aprobados son nombrados funcionarios de carrera mediante orden del Ministerio."),
-        ("¿Puedo elegir destino?", "Dentro del ámbito territorial por el que concursaste, a partir de la oferta de vacantes publicada por el Ministerio y las comunidades, por orden de puntuación."),
+        ("¿Hay curso selectivo en Justicia?", "No. Las bases de la Orden PJC/1549/2025 no lo prevén: los aprobados son nombrados funcionarios de carrera mediante orden del Ministerio."),
+        ("¿Puedo elegir destino?", "Dentro del ámbito territorial por el que concursaste, entre las vacantes de la oferta, por orden de puntuación y pidiendo como mínimo tantas plazas como número de opositor tengas."),
         ("¿Cuánto tiempo tengo para presentar la documentación?", "Diez días hábiles desde la publicación de la relación definitiva de aprobados; cinco si entras por relación complementaria."),
+        ("¿Cuándo hay que tomar posesión?", "En veinte días naturales desde el día siguiente a la publicación del nombramiento en el BOE (art. 29.1 del Real Decreto 1451/2005), salvo prórroga por fuerza mayor."),
+        ("¿Puedo pedir traslado nada más tomar posesión?", "No: el destino adjudicado es definitivo y no se puede participar en el concurso de traslados hasta que pasen dos años desde la resolución que lo adjudica."),
     ]
     return slug, articulo_faq(
-        slug, "Qué pasa después de aprobar una oposición de Justicia: lista, documentación y nombramiento",
-        "Los pasos tras superar el examen en Auxilio Judicial, Tramitación o Gestión Procesal: relación de aprobados, documentación en 10 días hábiles, plazas sin cubrir y nombramiento como funcionario de carrera.",
-        "Guía paso a paso", "Qué ocurre desde que termina el último ejercicio hasta el nombramiento, según las bases de la última convocatoria.", h, faqs)
+        slug, "Qué pasa después de aprobar una oposición de Justicia: lista, destino, nombramiento y toma de posesión",
+        "Los pasos tras superar el examen en Auxilio Judicial, Tramitación o Gestión Procesal: relación de aprobados, documentación en 10 días hábiles, elección de destino por orden de puntuación, nombramiento y toma de posesión.",
+        "Guía paso a paso", "Qué ocurre desde que termina el último ejercicio hasta tomar posesión, según las bases y el Reglamento de Ingreso.", h, faqs)
 
 
 def blog_plazas():
@@ -532,6 +574,8 @@ def blog_plazas():
     h += tabla(["Cuerpo", "Cupo general", "Reserva discapacidad", "Total"], [(CUERPOS[s]["corto"], plazas(s)[1], plazas(s)[2], plazas(s)[0]) for s in SLUGS])
     h += aviso("«Ámbito territorial» es el territorio por el que concurres: el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes o una comunidad autónoma con competencias en medios personales de la Administración de Justicia. Galicia no ofertó plazas de Gestión Procesal en esta convocatoria. "
                "Las cifras corresponden a la convocatoria de 2025; las de la siguiente oferta de empleo público pueden ser distintas.")
+    h += ('    <p><strong>Próxima convocatoria:</strong> la OEP 2026 autoriza 658 plazas de Gestión, 1.010 de Tramitación y 335 de Auxilio Judicial por turno libre; el reparto por comunidad lo fijará su convocatoria, que debe publicarse antes del 31-12-2026. '
+          '<a href="/borrador-oposiciones/blog/oferta-empleo-publico-2026-justicia-plazas-y-convocatoria/">Ver la OEP 2026 →</a></p>\n')
     h += ('    <p>Por cuerpo, el detalle con cupo general y reserva: ' + ", ".join(
         f'<a href="/borrador-oposiciones/blog/{slug_convocatoria(s)}/">{e(CUERPOS[s]["corto"])}</a>' for s in SLUGS) + '.</p>\n')
     faqs = [
@@ -579,10 +623,11 @@ def registro():
     add("como-inscribirse-oposicion-justicia-ips-ambito-y-tasas", "GESTION TRAMITACION AUXILIO", "Guía paso a paso",
         "Cómo inscribirte a una oposición de Justicia: IPS, ámbito territorial y tasas", "Certificado digital, modelo 790, tasas y exenciones, ámbito y cupo de discapacidad.")
     add("que-pasa-despues-de-aprobar-oposicion-justicia", "GESTION TRAMITACION AUXILIO", "Guía paso a paso",
-        "Qué pasa después de aprobar una oposición de Justicia: lista, documentación y nombramiento", "Relación de aprobados, documentación en 10 días hábiles, plazas sin cubrir y nombramiento.")
+        "Qué pasa después de aprobar una oposición de Justicia: lista, destino, nombramiento y toma de posesión", "Relación de aprobados, documentación, elección de destino por orden de puntuación, nombramiento y toma de posesión.")
     add("lenguas-cooficiales-derecho-civil-foral-oposiciones-justicia", "GESTION TRAMITACION AUXILIO", "Normativa",
         "Lenguas cooficiales y Derecho civil foral en las oposiciones de Justicia", "Cómo puntúa el conocimiento de la lengua propia (hasta 18 puntos) y qué ámbitos lo valoran.")
-    return r
+    import blog_justicia_extra  # import tardío: ese módulo importa este
+    return r + blog_justicia_extra.registro_extra()
 
 
 # ---------------------------------------------------------------------------
@@ -695,6 +740,8 @@ def generar():
         articulos += [blog_convocatoria(s), blog_examen(s), blog_plan(s)]
         if s != "gestion-procesal":
             articulos.append(blog_temario(s))
+    import blog_justicia_extra  # import tardío: ese módulo importa este
+    articulos += blog_justicia_extra.generar_articulos()
     for slug, contenido in articulos:
         g._escribir(os.path.join(DESTINO, "blog", slug, "index.html"), contenido)
         escritos.append(f"blog/{slug}")

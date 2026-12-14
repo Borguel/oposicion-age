@@ -1,0 +1,278 @@
+{
+ "fuente": "Calendario histórico de convocatorias (BOE y Ministerio de Justicia, recopilado el 14-12-2026)",
+ "cuerpos": {
+  "gestion": {
+   "tabla": {
+    "cabecera": [
+     "Convocatoria",
+     "BOE convocatoria",
+     "Fin plazo solicitudes",
+     "Primer ejercicio",
+     "Plantilla provisional",
+     "Plantilla definitiva",
+     "Lista de aprobados",
+     "Nombramiento",
+     "Toma de posesión"
+    ],
+    "filas": [
+     [
+      "**PJC/1549/2025**",
+      "30-12-2025 [BOE-A-2025-27053](https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf)",
+      "29-01-2026",
+      "03-10-2026",
+      "06-10-2026",
+      "29-10-2026 (web 03-11-2026)",
+      "NO ENCONTRADO (en curso)",
+      "NO ENCONTRADO",
+      "NO ENCONTRADO"
+     ],
+     [
+      "**PJC/1437/2024**",
+      "19-12-2024 [BOE-A-2024-26507](https://www.boe.es/boe/dias/2024/12/19/pdfs/BOE-A-2024-26507.pdf)",
+      "21-01-2025",
+      "27-09-2025",
+      "01-10-2025",
+      "05-11-2025 (web 07-11-2025)",
+      "08-07-2026 † (relación definitiva TCU; BOE: NO ENCONTRADO)",
+      "NO ENCONTRADO",
+      "NO ENCONTRADO"
+     ],
+     [
+      "**PJC/64/2024**",
+      "01-02-2024 [BOE-A-2024-1882](https://www.boe.es/boe/dias/2024/02/01/pdfs/BOE-A-2024-1882.pdf)",
+      "29-02-2024",
+      "28-09-2024",
+      "01-10-2024 (web 02-10-2024)",
+      "22-10-2024 (web 24-10-2024)",
+      "30-03-2026 [BOE-A-2026-7217](https://www.boe.es/boe/dias/2026/03/30/pdfs/BOE-A-2026-7217.pdf)",
+      "NO ENCONTRADO",
+      "NO ENCONTRADO"
+     ],
+     [
+      "**JUS/1254/2022**",
+      "19-12-2022 [BOE-A-2022-21485](https://www.boe.es/boe/dias/2022/12/19/pdfs/BOE-A-2022-21485.pdf)",
+      "18-01-2023",
+      "21-05-2023",
+      "23-05-2023 (web 24-05-2023)",
+      "19-06-2023 (web 22-06-2023)",
+      "19-07-2024 [BOE-A-2024-14843](https://www.boe.es/boe/dias/2024/07/19/pdfs/BOE-A-2024-14843.pdf)",
+      "14-10-2024 [BOE-A-2024-20912](https://www.boe.es/boe/dias/2024/10/14/pdfs/BOE-A-2024-20912.pdf)",
+      "20 días hábiles desde el BOE de destinos"
+     ],
+     [
+      "**JUS/764/2019**",
+      "15-07-2019 [BOE-A-2019-10410](https://www.boe.es/boe/dias/2019/07/15/pdfs/BOE-A-2019-10410.pdf)",
+      "12-08-2019",
+      "23-11-2019 (E3: 23-02-2020)",
+      "27-11-2019",
+      "12-12-2019",
+      "17-06-2021 [BOE-A-2021-10096](https://www.boe.es/boe/dias/2021/06/17/pdfs/BOE-A-2021-10096.pdf)",
+      "13-09-2021 [BOE-A-2021-14827](https://www.boe.es/boe/dias/2021/09/13/pdfs/BOE-A-2021-14827.pdf)",
+      "20 días hábiles desde el BOE de destinos"
+     ],
+     [
+      "**JUS/1165/2017**",
+      "30-11-2017 [BOE-A-2017-13945](https://www.boe.es/boe/dias/2017/11/30/pdfs/BOE-A-2017-13945.pdf)",
+      "03-01-2018",
+      "24-03-2018 (E3: 05-05-2018)",
+      "27-03-2018",
+      "18-04-2018 (web 19-04-2018)",
+      "25-09-2018 [BOE-A-2018-12956](https://www.boe.es/boe/dias/2018/09/25/pdfs/BOE-A-2018-12956.pdf)",
+      "29-11-2018 [BOE-A-2018-16261](https://www.boe.es/boe/dias/2018/11/29/pdfs/BOE-A-2018-16261.pdf)",
+      "20 días hábiles desde el BOE de destinos"
+     ]
+    ]
+   },
+   "notas": [
+    "PJC/1549/2025: incidencias 19-11-2026 (provisional 23-11-2026; definitiva 03-12-2026, web 04-12-2026). Admitidos provisionales: BOE 12-06-2026 (BOE-A-2026-12731); definitivos y sedes: BOE 07-09-2026 (BOE-A-2026-18721).",
+    "PJC/1437/2024: incidencias 20-11-2025 (provisional 21-11-2025; definitiva 01-12-2025). Notas E1/E2: 16-12-2025; notas E3: 27-02-2026; E3 definitivo: 30-04-2026; superan el proceso: 08-05-2026; llamamiento de vacantes: 22-05-2026; relación definitiva: 08-07-2026; corrección: 21-07-2026. Estado a 14-12-2026: «En proceso», pendiente la relación BOE (base 7.7) y el nombramiento.",
+    "PJC/64/2024: incidencias 12-12-2024 (provisional 17-12-2024; definitiva 26-12-2024). Aptos E1/E2: 29-01-2025; aptos E3: 26-03-2025; listas E3 definitivas: 11-06-2025; superan el proceso: 05-09-2025; prueba adicional: examen 15-11-2025; propuesta de aprobados: 18-02-2026; relación definitiva y oferta de destinos: BOE 17-11-2026 (BOE-A-2026-24020/24021), corrección de la oferta: BOE 26-11-2026 (BOE-A-2026-24836); solicitud de destino hasta 03-12-2026. Relación complementaria, nombramiento y toma de posesión: NO ENCONTRADO.",
+    "JUS/1254/2022: incidencias: examen 06-07-2023 (provisional 10-07-2023; definitiva 18-07-2023). Aptos E1/E2: 25-07-2023; notas E3: 27-02-2024; superan E3: 08-05-2024; lista definitiva: Acuerdo 08-07-2024; BOE 19-07-2024 y modificación 24-07-2024 (BOE-A-2024-15260); destinos: BOE-A-2024-20913. Toma de posesión: plazo de 20 días hábiles (fin calculado con festivos estatales: 12-11-2024; cálculo propio, no fecha oficial).",
+    "JUS/764/2019: incidencias E1/E2: 17-01-2020; E3 incidencias: 27-07-2020. Aprobados E1/E2 provisionales: 15-01-2020 (corrección 16-01-2020); aprobados E3: 02-10-2020 (Cataluña 12-11-2020); relación definitiva de la fase de oposición: 23-12-2020; méritos y aprobados definitivos: acuerdos de 31-05 a 08-06-2021; destinos: BOE-A-2021-14828.",
+    "JUS/1165/2017: incidencias E1/E2: 05-05-2018 (mismo día que el E3). Aprobados E3 y del proceso: Acuerdo 12-07-2018 (ampliación 18-07-2018); propuesta definitiva: 05-09-2018; destinos: BOE-A-2018-16260. Plantilla definitiva de incidencias: NO CONSTA en la página de proceso."
+   ]
+  },
+  "tramitacion": {
+   "tabla": {
+    "cabecera": [
+     "Convocatoria",
+     "BOE convocatoria",
+     "Fin plazo solicitudes",
+     "Primer ejercicio",
+     "Plantilla provisional",
+     "Plantilla definitiva",
+     "Lista de aprobados",
+     "Nombramiento",
+     "Toma de posesión"
+    ],
+    "filas": [
+     [
+      "**PJC/1549/2025**",
+      "30-12-2025 [BOE-A-2025-27053](https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf)",
+      "29-01-2026",
+      "03-10-2026",
+      "05-10-2026",
+      "26-10-2026 (web 27-10-2026)",
+      "NO ENCONTRADO (en curso)",
+      "NO ENCONTRADO",
+      "NO ENCONTRADO"
+     ],
+     [
+      "**PJC/1437/2024**",
+      "19-12-2024 [BOE-A-2024-26507](https://www.boe.es/boe/dias/2024/12/19/pdfs/BOE-A-2024-26507.pdf)",
+      "21-01-2025",
+      "27-09-2025",
+      "29-09-2025",
+      "24-11-2025 (nuevas definitivas «R»: 11-05-2026)",
+      "11-05-2026 † (listas «R» tras recurso; BOE: NO ENCONTRADO)",
+      "NO ENCONTRADO",
+      "NO ENCONTRADO"
+     ],
+     [
+      "**PJC/64/2024**",
+      "01-02-2024 [BOE-A-2024-1882](https://www.boe.es/boe/dias/2024/02/01/pdfs/BOE-A-2024-1882.pdf)",
+      "29-02-2024",
+      "28-09-2024",
+      "30-09-2024",
+      "19-11-2024",
+      "16-09-2025 [BOE-A-2025-18316](https://www.boe.es/boe/dias/2025/09/16/pdfs/BOE-A-2025-18316.pdf)",
+      "NO ENCONTRADO",
+      "NO ENCONTRADO"
+     ],
+     [
+      "**JUS/1254/2022**",
+      "19-12-2022 [BOE-A-2022-21485](https://www.boe.es/boe/dias/2022/12/19/pdfs/BOE-A-2022-21485.pdf)",
+      "18-01-2023",
+      "27-05-2023",
+      "29-05-2023",
+      "13-06-2023 (web 19-06-2023)",
+      "23-01-2024 [BOE-A-2024-1217](https://www.boe.es/boe/dias/2024/01/23/pdfs/BOE-A-2024-1217.pdf)",
+      "15-03-2024 [BOE-A-2024-5066](https://www.boe.es/boe/dias/2024/03/15/pdfs/BOE-A-2024-5066.pdf)",
+      "20 días hábiles desde el BOE de destinos"
+     ],
+     [
+      "**JUS/903/2019**",
+      "31-08-2019 [BOE-A-2019-12574](https://www.boe.es/boe/dias/2019/08/31/pdfs/BOE-A-2019-12574.pdf)",
+      "27-09-2019",
+      "15-12-2019 (E3: 18-07-2020)",
+      "17-12-2019",
+      "24-01-2020",
+      "30-07-2021 [BOE-A-2021-12852](https://www.boe.es/boe/dias/2021/07/30/pdfs/BOE-A-2021-12852.pdf)",
+      "29-10-2021 [BOE-A-2021-17582](https://www.boe.es/boe/dias/2021/10/29/pdfs/BOE-A-2021-17582.pdf)",
+      "20 días hábiles desde el BOE de destinos"
+     ],
+     [
+      "**JUS/1166/2017**",
+      "30-11-2017 [BOE-A-2017-13946](https://www.boe.es/boe/dias/2017/11/30/pdfs/BOE-A-2017-13946.pdf)",
+      "03-01-2018",
+      "12-05-2018 (E2 Word: 30-06-2018)",
+      "16-05-2018",
+      "12-06-2018 (web 13-06-2018)",
+      "18-10-2018 [BOE-A-2018-14250](https://www.boe.es/boe/dias/2018/10/18/pdfs/BOE-A-2018-14250.pdf)",
+      "18-12-2018 [BOE-A-2018-17303](https://www.boe.es/boe/dias/2018/12/18/pdfs/BOE-A-2018-17303.pdf)",
+      "20 días hábiles desde el BOE de destinos"
+     ]
+    ]
+   },
+   "notas": [
+    "PJC/1549/2025: incidencias 19-11-2026 (provisional 24-11-2026, web 25-11-2026; **definitiva: NO ENCONTRADO a 14-12-2026**). Admitidos: BOE-A-2026-12731 (12-06-2026) y BOE-A-2026-18721 (07-09-2026); corrección BOE-A-2026-19134 (14-09-2026).",
+    "PJC/1437/2024: incidencias 20-11-2025 (provisional 28-11-2025; definitiva 19-12-2025). Notas: 24-12-2025 (corrección E3: 26/29-12-2025). Vacantes CRD: 07-01-2026, 14-01-2026 y adjudicación 20-01-2026. Lista de aprobados: 04-02-2026, **anulada** por la ejecución de recurso de 11-05-2026 (listas «R»). Adjudicación CRD: 11-06-2026. Ampliación valenciano: prueba 03-12-2026, resultados NO ENCONTRADO. Estado: «En proceso».",
+    "PJC/64/2024: incidencias 12-12-2024 (provisional 13-12-2024; definitiva 03-01-2025). Notas fase de oposición: 16-01-2025. Relación de aprobados TCU: 24-01-2025; propuesta: 10-04-2025; prueba adicional: examen 25-02-2025. Relación definitiva y oferta de destinos: BOE 17-11-2026 (BOE-A-2026-24022/24023); corrección de la oferta Ministerio: BOE 26-11-2026 (BOE-A-2026-24837); solicitud de destino hasta 03-12-2026. Relación complementaria, nombramiento y toma de posesión: NO ENCONTRADO.",
+    "JUS/1254/2022: incidencias: examen 23-06-2023 (provisionales web 23-06-2023, sin acuerdo fechado — NO ENCONTRADO el acuerdo; definitiva 06-07-2023). Aptos: 27-07-2023; propuesta de aprobados: 22-11-2023; lista BOE 23-01-2024 republicada el 30-01-2024 (BOE-A-2024-1709); nombramiento BOE 15-03-2024 (modificación BOE-A-2024-5616, 21-03-2024); destinos BOE-A-2024-5068. Toma de posesión: 20 días hábiles (fin calculado: 16-04-2024).",
+    "JUS/903/2019: modificación de la convocatoria: Orden JUS/949/2019 (BOE 18-09-2019). Incidencias E1/E2: 03-02-2020; E3 previsto 14-03-2020, aplazado por COVID y celebrado 18-07-2020 (incidencias 10-09-2020). Plantillas E3: provisionales 20-07-2020, definitivas 29-07-2020. Aprobados E1/E2: 21-02-2020 (primera publicación de 18-02-2020 anulada por error); aprobados E3: 28-09-2020; méritos definitivos: 27-05-2021 y 28-07-2021; destinos: BOE-A-2021-17583.",
+    "JUS/1166/2017: incidencias E1: 20-06-2018. Relación de superados del E1: Acuerdo 15-06-2018 (anexo no recuperable). Propuesta definitiva: 01-10-2018; destinos: BOE-A-2018-17302."
+   ]
+  },
+  "auxilio": {
+   "tabla": {
+    "cabecera": [
+     "Convocatoria",
+     "BOE convocatoria",
+     "Fin plazo solicitudes",
+     "Primer ejercicio",
+     "Plantilla provisional",
+     "Plantilla definitiva",
+     "Lista de aprobados",
+     "Nombramiento",
+     "Toma de posesión"
+    ],
+    "filas": [
+     [
+      "**PJC/1549/2025**",
+      "30-12-2025 [BOE-A-2025-27053](https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf)",
+      "29-01-2026",
+      "03-10-2026",
+      "06-10-2026",
+      "29-10-2026",
+      "NO ENCONTRADO (en curso)",
+      "NO ENCONTRADO",
+      "NO ENCONTRADO"
+     ],
+     [
+      "**PJC/1437/2024**",
+      "19-12-2024 [BOE-A-2024-26507](https://www.boe.es/boe/dias/2024/12/19/pdfs/BOE-A-2024-26507.pdf)",
+      "21-01-2025",
+      "27-09-2025",
+      "30-09-2025",
+      "22-10-2025",
+      "19-01-2026 † (TCU; BOE: NO ENCONTRADO)",
+      "NO ENCONTRADO",
+      "NO ENCONTRADO"
+     ],
+     [
+      "**PJC/64/2024**",
+      "01-02-2024 [BOE-A-2024-1882](https://www.boe.es/boe/dias/2024/02/01/pdfs/BOE-A-2024-1882.pdf)",
+      "29-02-2024",
+      "28-09-2024",
+      "01-10-2024",
+      "15-10-2024 (web 16-10-2024)",
+      "16-09-2025 [BOE-A-2025-18315](https://www.boe.es/boe/dias/2025/09/16/pdfs/BOE-A-2025-18315.pdf)",
+      "NO ENCONTRADO",
+      "NO ENCONTRADO"
+     ],
+     [
+      "**JUS/1254/2022**",
+      "19-12-2022 [BOE-A-2022-21485](https://www.boe.es/boe/dias/2022/12/19/pdfs/BOE-A-2022-21485.pdf)",
+      "18-01-2023",
+      "20-05-2023",
+      "22-05-2023 (web 23-05-2023)",
+      "04-07-2023",
+      "16-10-2023 [BOE-A-2023-21313](https://www.boe.es/boe/dias/2023/10/16/pdfs/BOE-A-2023-21313.pdf)",
+      "04-12-2023 [BOE-A-2023-24676](https://www.boe.es/boe/dias/2023/12/04/pdfs/BOE-A-2023-24676.pdf)",
+      "20 días hábiles desde el BOE de destinos"
+     ],
+     [
+      "**JUS/60/2020**",
+      "27-01-2020 [BOE-A-2020-1168](https://www.boe.es/boe/dias/2020/01/27/pdfs/BOE-A-2020-1168.pdf)",
+      "24-02-2020",
+      "17-04-2021",
+      "20-04-2021 (web 21-04-2021)",
+      "26-05-2021 (web 27-05-2021)",
+      "08-04-2022 [BOE-A-2022-5711](https://www.boe.es/boe/dias/2022/04/08/pdfs/BOE-A-2022-5711.pdf)",
+      "09-06-2022 [BOE-A-2022-9442](https://www.boe.es/boe/dias/2022/06/09/pdfs/BOE-A-2022-9442.pdf)",
+      "20 días hábiles desde el BOE de destinos"
+     ],
+     [
+      "**JUS/1164/2017**",
+      "30-11-2017 [BOE-A-2017-13944](https://www.boe.es/boe/dias/2017/11/30/pdfs/BOE-A-2017-13944.pdf)",
+      "03-01-2018",
+      "26-05-2018",
+      "29-05-2018 (web 30-05-2018)",
+      "09-07-2018 (web 11-07-2018)",
+      "07-11-2018 [BOE-A-2018-15248](https://www.boe.es/boe/dias/2018/11/07/pdfs/BOE-A-2018-15248.pdf)",
+      "31-01-2019 [BOE-A-2019-1157](https://www.boe.es/boe/dias/2019/01/31/pdfs/BOE-A-2019-1157.pdf)",
+      "20 días hábiles desde el BOE de destinos"
+     ]
+    ]
+   },
+   "notas": [
+    "PJC/1549/2025: incidencias 19-11-2026 (provisional 24-11-2026; definitiva 11-12-2026).",
+    "PJC/1437/2024: incidencias 20-11-2025 (provisional 21-11-2025; definitiva 03-12-2025). Notas E1/E2: 22-12-2025. Reserva de nota CRD: 15-01-2026. Lista de aprobados: 19-01-2026; adjudicación de vacantes CRD: 28-01-2026. Valoración de lenguas: febrero-mayo de 2026 (último hito 22-05-2026). Estado: «En proceso», pendiente la relación BOE y el nombramiento.",
+    "PJC/64/2024: incidencias 12-12-2024 (provisional 13-12-2024; definitiva 02-01-2025). Listados de aptos/no aptos: 16-01-2025. Relación de aprobados TCU: 24-01-2025; propuesta definitiva: 11-04-2025; prueba adicional: examen 25-02-2025, adjudicación 25-03-2025. Relación definitiva y oferta de destinos: BOE 17-11-2026 (BOE-A-2026-24018/24019); solicitud de destino hasta 24-11-2026. Relación complementaria, nombramiento y toma de posesión: NO ENCONTRADO.",
+    "JUS/1254/2022: incidencias: examen 21-06-2023 (provisional 22-06-2023; definitiva 04-07-2023). Aptos E1/E2: 31-07-2023; propuesta de aprobados: 13-09-2023; destinos: BOE-A-2023-24677. Toma de posesión: 20 días hábiles (fin calculado: 05-01-2024).",
+    "JUS/60/2020: admitidos definitivos y examen: BOE 22-03-2021 (BOE-A-2021-4416). Incidencias: 04-06-2021 (provisionales 07-06-2021; definitiva 23-06-2021). Lista de aprobados de la fase de oposición: 24-06-2021 (corrección 01-07-2021). Relación definitiva: acuerdos de 28-03-2022 y 01-04-2022. Destinos: BOE-A-2022-9444.",
+    "JUS/1164/2017: incidencias: 05-07-2018. Relaciones de aprobados por ejercicio y del proceso: 16-07-2018 (web 18-07-2018). Propuesta definitiva: 08-10-2018. Destinos: BOE-A-2019-1156."
+   ]
+  }
+ }
+}
