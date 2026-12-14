@@ -1,0 +1,1468 @@
+{
+ "cuerpo": "Gestión Procesal y Administrativa (A2)",
+ "convocatoria": "JUS/1165/2017",
+ "examen": "incidencias",
+ "ejercicio": "1",
+ "modelo": "",
+ "notas": "PLANTILLA PROVISIONAL (aún no hay definitiva)",
+ "enunciado_caso": null,
+ "preguntas": [
+  {
+   "numero": 1,
+   "pregunta": "De conformidad con la LEC, ¿cuál de las siguientes afirmaciones respecto al recurso en interés de la Ley no es correcta?",
+   "opciones": {
+    "A": "Procederá contra sentencias que hubiesen sido recurridas en amparo ante el Tribunal Constitucional.",
+    "B": "Podrá interponer el recurso el Defensor del Pueblo.",
+    "C": "Se interpondrá en el plazo de un año desde que se dictó la sentencia más moderna.",
+    "D": "Se interpondrá directamente ante la Sala de lo Civil del Tribunal Supremo."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 2,
+   "pregunta": "De conformidad con lo establecido en el artículo 536 de la Ley Orgánica del Poder Judicial, se considera falta muy grave:",
+   "opciones": {
+    "A": "La negligencia en la custodia de documentos que dé lugar a su difusión o conocimiento indebidos.",
+    "B": "El reiterado incumplimiento del horario de trabajo sin causa justificada.",
+    "C": "La indebida utilización de las claves de acceso a los sistemas informáticos.",
+    "D": "Las acciones u omisiones dirigidas a eludir los sistemas de control de horarios."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 3,
+   "pregunta": "En el procedimiento civil, si la parte frente a la que se haya acordado la adopción de medidas cautelares solicitare la prestación de caución sustitutoria, previo traslado del escrito al solicitante de la medida cautelar por término de cinco días:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia resolverá sin más trámite mediante Decreto.",
+    "B": "El Juez resolverá sin más trámite mediante Auto.",
+    "C": "El Letrado de la Administración de Justicia convocará a las partes a una vista y resolverá mediante Decreto lo que estime procedente.",
+    "D": "El Letrado de la Administración de Justicia convocará a las partes a una vista y el Juez resolverá mediante Auto lo que estime procedente."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 4,
+   "pregunta": "El Archivo Judicial Territorial dependerá del:",
+   "opciones": {
+    "A": "Secretario de Gobierno del Tribunal Superior de Justicia.",
+    "B": "Secretario coordinador provincial.",
+    "C": "Presidente del tribunal superior de justicia.",
+    "D": "Juez decano del partido judicial donde radique."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 5,
+   "pregunta": "El reconocimiento y ejecución de las resoluciones que impongan sanciones pecuniarias transmitidas por las autoridades competentes de otros Estados miembros de la Unión Europea, cuando las mismas deban cumplirse en territorio español corresponden a:",
+   "opciones": {
+    "A": "Los juzgados de instrucción.",
+    "B": "Los juzgados de lo penal.",
+    "C": "Las Audiencias Provinciales.",
+    "D": "Los Tribunales Superiores de Justicia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 6,
+   "pregunta": "¿A quién encomienda el artículo 124 de la Constitución Española la función de la promoción de la justicia en defensa de la legalidad, de los derechos de los ciudadanos y del interés público tutelado por la ley?:",
+   "opciones": {
+    "A": "Al Consejo General del Poder Judicial.",
+    "B": "Al Ministerio Fiscal.",
+    "C": "Al Tribunal Constitucional.",
+    "D": "Al Presidente del Gobierno."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 7,
+   "pregunta": "De conformidad con el artículo 74 de la Ley Orgánica del Poder Judicial, corresponde conocer de los recursos que se deduzcan en relación con la prohibición o la propuesta de modificación de reuniones previstas en la Ley Orgánica reguladora del Derecho de Reunión:",
+   "opciones": {
+    "A": "A los juzgados de lo contencioso-administrativo.",
+    "B": "A los juzgados centrales de lo contencioso-administrativo.",
+    "C": "A los tribunales superiores de justicia.",
+    "D": "A la Audiencia Nacional."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 8,
+   "pregunta": "El art. 35 de la LECrim señala que contra el auto que deniegue el requerimiento de inhibición:",
+   "opciones": {
+    "A": "No cabrá recurso alguno.",
+    "B": "Solo habrá lugar al recurso de apelación.",
+    "C": "Solo habrá lugar al recurso de casación.",
+    "D": "Solo habrá lugar al recurso de queja."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 9,
+   "pregunta": "En el procedimiento civil para la división de la herencia, practicadas las operaciones divisorias, el Letrado de la Administración de Justicia dará traslado de las mismas a las partes, emplazándolas para que formulen oposición en el término de:",
+   "opciones": {
+    "A": "Cinco días.",
+    "B": "Diez días.",
+    "C": "Quince días.",
+    "D": "Veinte días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 10,
+   "pregunta": "Según el artículo 711 de la Ley de Enjuiciamiento Civil, las multas coercitivas mensuales en las condenas de no hacer podrán ascender al:",
+   "opciones": {
+    "A": "10 por ciento del precio o valor.",
+    "B": "20 por ciento del precio o valor.",
+    "C": "30 por ciento del precio o valor.",
+    "D": "50 por ciento del precio o valor"
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 11,
+   "pregunta": "Según la Constitución Española, el derecho a la protección de la salud contemplado en el artículo 43:",
+   "opciones": {
+    "A": "Ha de ser desarrollado mediante Ley Orgánica.",
+    "B": "Sólo podrá ser alegado ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que lo desarrollen.",
+    "C": "Es susceptible de tutela a través del recurso de amparo ante el Tribunal Constitucional.",
+    "D": "Solo puede ser tutelado ante los Tribunales ordinarios por un procedimiento preferente y sumario."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 12,
+   "pregunta": "En el señalamiento de las vistas en el procedimiento abreviado regulado en el artículo 78 LJCA, se atenderá a los criterios establecidos en el:",
+   "opciones": {
+    "A": "Artículo 152 LEC.",
+    "B": "Artículo 162 LEC.",
+    "C": "Artículo 172 LEC.",
+    "D": "Artículo 182 LEC."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 13,
+   "pregunta": "En el procedimiento monitorio, cuando la reclamación de la deuda se fundara en un contrato entre un empresario o profesional y un consumidor o usuario, y el Juez apreciare que alguna cláusula puede ser calificada como abusiva:",
+   "opciones": {
+    "A": "Dará audiencia a las partes por 5 días y resolverá lo procedente mediante auto contra el que no cabe recurso alguno.",
+    "B": "Dará audiencia a las partes por 5 días y resolverá lo procedente mediante auto contra el que cabe interponer recurso de apelación directo.",
+    "C": "Sin previa audiencia de las partes, resolverá lo procedente mediante auto contra el que cabe interponer recurso de apelación directo.",
+    "D": "Sin previa audiencia de las partes, resolverá lo procedente mediante auto contra el que no cabe recurso alguno."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 14,
+   "pregunta": "¿A qué órgano del orden jurisdiccional contencioso-administrativo le corresponde la competencia para autorizar la ejecución de los actos adoptados por la Sección Segunda de la Comisión de Propiedad Intelectual para que se interrumpa la prestación de servicios de la sociedad de la información o para que se retiren contenidos que vulneren la propiedad intelectual, en aplicación de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio electrónico?:",
+   "opciones": {
+    "A": "A los Juzgados de lo Contencioso-Administrativo.",
+    "B": "A los Juzgados Centrales de lo Contencioso-Administrativo.",
+    "C": "A la Sala de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia.",
+    "D": "A la Sala de lo Contencioso-Administrativo de la Audiencia Nacional."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 15,
+   "pregunta": "Según el artículo 818 de la Ley de Enjuiciamiento Civil, en un proceso monitorio en el que se reclama la cantidad de 4.000 Euros, la oposición por el deudor al requerimiento de pago deberá realizarse:",
+   "opciones": {
+    "A": "En el plazo de diez días, por escrito, sin necesidad de intervención de Abogado ni Procurador.",
+    "B": "En el plazo de diez, por escrito firmado por Abogado y Procurador.",
+    "C": "En el plazo de veinte días, por escrito, sin necesidad de intervención de Abogado ni Procurador.",
+    "D": "En el plazo de veinte días, por escrito firmado por Abogado y Procurador."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 16,
+   "pregunta": "¿Cuál de las siguientes afirmaciones es correcta en relación con el juicio cambiario?",
+   "opciones": {
+    "A": "Serán aplicables las normas sobre sumisión expresa o tácita contenidas en la Ley de Enjuiciamiento Civil.",
+    "B": "Si el deudor cambiario atiende el requerimiento de pago, las costas será de cargo del acreedor.",
+    "C": "La oposición se hará en forma de demanda.",
+    "D": "Si el deudor formula oposición, el Letrado de la Administración de Justicia dará traslado al acreedor para impugnación en el el plazo de cinco días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 17,
+   "pregunta": "El artículo 30 de la Ley del Tribunal del Jurado señala que, una vez presentado el escrito de calificación de la defensa:",
+   "opciones": {
+    "A": "El Juez dictará auto por el que decidirá la apertura o no del juicio oral.",
+    "B": "El Juez de Instrucción decidirá la continuación del procedimiento, o el sobreseimiento, si hubiera causa para ello, conforme a lo dispuesto en los artículos 637 ó 641 de la Ley de Enjuiciamiento Criminal.",
+    "C": "El Juez señalará el día más próximo posible para audiencia preliminar de las partes sobre la procedencia de la apertura del juicio oral, aunque estén pendientes de practicarse las diligencias de investigación solicitadas por la defensa del imputado y declaradas pertinentes por el Juez.",
+    "D": "El Juez señalará el día más próximo posible para audiencia preliminar de las partes sobre la procedencia de la apertura del juicio oral, salvo que estén pendientes de practicarse las diligencias de investigación solicitadas por la defensa del imputado y declaradas pertinentes por el Juez."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 18,
+   "pregunta": "¿Cuál de las siguientes afirmaciones es correcta respecto a la competencia territorial en los procedimientos de ejecución forzosa en el ámbito civil?",
+   "opciones": {
+    "A": "Una vez despachada ejecución, el tribunal no podrá, de oficio, revisar su competencia territorial.",
+    "B": "El ejecutado no podrá formular declinatoria.",
+    "C": "Contra el auto declarando la incompetencia para despachar ejecución no cabe interponer recurso alguno.",
+    "D": "El ejecutante podrá formular declinatoria."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 19,
+   "pregunta": "Según el artículo 671 de la Ley de Enjuiciamiento Civil, si en la subasta de un bien inmueble que no fuere la vivienda habitual del deudor no hubiere ningún postor, podrá el acreedor pedir la adjudicación:",
+   "opciones": {
+    "A": "En el plazo de los diez días siguientes al cierre de la subasta, por el 60 por cien del valor por el que hubiera salido a subasta o por la cantidad que se le deba por todos los conceptos.",
+    "B": "En el plazo de los veinte días siguientes al cierre de la subasta, por el 50 por cien del valor por el que hubiera salido a subasta o por la cantidad que se le deba por todos los conceptos.",
+    "C": "En el plazo de los veinte días siguientes al cierre de la subasta, por el 60 por cien del valor por el que hubiera salido a subasta o por la cantidad que se le deba por todos los conceptos.",
+    "D": "En el plazo de los diez días siguientes al cierre de la subasta, por el 70 por cien del valor por el que hubiera salido a subasta o por la cantidad que se le deba por todos los conceptos."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 20,
+   "pregunta": "De los siguientes expedientes de jurisdicción voluntaria, ¿En cuál de ellos no se atribuye la resolución al Letrado de la Administración de Justicia?",
+   "opciones": {
+    "A": "Declaración de ausencia.",
+    "B": "Declaración de fallecimiento.",
+    "C": "Prórroga del plazo del albaceazgo.",
+    "D": "Exhibición de libros, documentos y soportes contables."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 21,
+   "pregunta": "Sólo una de las siguientes afirmaciones respecto a la tercería de mejor derecho es correcta. Indique cuál de ellas:",
+   "opciones": {
+    "A": "La tercería de mejor derecho se sustanciará por los trámites del juicio ordinario.",
+    "B": "La tercería de mejor derecho procederá desde que se haya embargado el bien a que se refiera la preferencia, si ésta fuera general.",
+    "C": "Interpuesta tercería de mejor derecho, se suspenderá la ejecución forzosa.",
+    "D": "Aun cuando no fuere demandado, se notificará en todo caso al ejecutado la admisión a trámite de la demanda."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 22,
+   "pregunta": "Según el artículo 123.1 LJCA, el Juez o Tribunal planteará, mediante Auto, la cuestión de ilegalidad prevista en el artículo 27.1 LJCA dentro del siguiente plazo a que conste en las actuaciones la firmeza de la sentencia:",
+   "opciones": {
+    "A": "Tres días.",
+    "B": "Cinco días.",
+    "C": "Diez días.",
+    "D": "Veinte días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 23,
+   "pregunta": "Según el artículo 101 de la Ley Orgánica del Poder Judicial, cuando la Sala de Gobierno del Tribunal Superior de Justicia proceda a designar al Juez de Paz en los casos en que la persona propuesta por el Ayuntamiento no reúna, a juicio de la misma Sala de Gobierno, las condiciones exigidas por esta ley, será preciso:",
+   "opciones": {
+    "A": "Contar con informe favorable del Ministerio de Justicia.",
+    "B": "Dar audiencia al Ministerio de Justicia.",
+    "C": "Contar con informe favorable del Ministerio de Justicia y del Ministerio Fiscal.",
+    "D": "Dar audiencia al Ministerio Fiscal."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 24,
+   "pregunta": "Respecto a la prestación de caución en las medidas cautelares adoptadas en el proceso civil, se decidirá sobre la idoneidad y suficiencia del importe de la caución:",
+   "opciones": {
+    "A": "Por el Tribunal, mediante providencia.",
+    "B": "Por el Letrado de la Administración de Justicia, mediante diligencia de ordenación.",
+    "C": "Por el Tribunal, mediante auto.",
+    "D": "Por el Letrado de la Administración de Justicia, mediante decreto."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 25,
+   "pregunta": "Una de las siguientes afirmaciones es incorrecta respecto a la acumulación de procesos en la jurisdicción civil. Indique cuál:",
+   "opciones": {
+    "A": "La acumulación de procesos se solicitará siempre al Tribunal que conozca del proceso más antiguo.",
+    "B": "La antigüedad se determinará siempre por la fecha del reparto.",
+    "C": "La acumulación podrá ser acordada de oficio.",
+    "D": "La acumulación podrá ser acordada a instancia de quien sea parte en cualquiera de los procedimientos."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 26,
+   "pregunta": "En el ámbito contencioso-administrativo, en el acto de emisión de la prueba pericial, el juez otorgará, a petición de cualquiera de las partes, un plazo para que aquellas puedan solicitar aclaraciones al dictamen emitido. Ese plazo no será superior a:",
+   "opciones": {
+    "A": "Tres días.",
+    "B": "Cinco días.",
+    "C": "Siete días.",
+    "D": "Diez días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 27,
+   "pregunta": "Contra el auto que acuerde la adopción de medidas cautelares con audiencia del demandado en el proceso civil cabe interponer:",
+   "opciones": {
+    "A": "Recurso de reposición.",
+    "B": "Recurso de apelación sin efectos suspensivos.",
+    "C": "Recurso de apelación con efectos suspensivos.",
+    "D": "No cabe interponer recurso alguno."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 28,
+   "pregunta": "Cuando del sumario resulten indicios de criminalidad contra una persona, se mandará por el Juez que preste fianza bastante para asegurar las responsabilidades pecuniarias que en definitiva puedan declararse procedentes, decretándose en el mismo auto el embargo de bienes suficientes para cubrir dichas responsabilidades si no prestare la fianza. La cantidad de ésta se fijará en el mismo auto y:",
+   "opciones": {
+    "A": "No podrá bajar de la mitad de todo el importe probable de las responsabilidades pecuniarias.",
+    "B": "No podrá bajar de la tercera parte más de todo el importe probable de las responsabilidades pecuniarias.",
+    "C": "No podrá ser superior a la tercera parte del importe probable de las responsabilidades pecuniarias.",
+    "D": "No podrá ser superior a la mitad del importe probable de las responsabilidades pecuniarias."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 29,
+   "pregunta": "Dentro del procedimiento para la protección de los derechos fundamentales de la persona regulado en la LJCA, en el supuesto de posibles motivos de inadmisión y una vez oídas a las partes y al Ministerio Fiscal, el órgano jurisdiccional competente resolverá el incidente:",
+   "opciones": {
+    "A": "El mismo día de la celebración de la vista pública correspondiente.",
+    "B": "En el siguiente día a la celebración de la vista pública correspondiente.",
+    "C": "En los dos días siguientes a la celebración de la vista pública correspondiente.",
+    "D": "En los tres días siguientes a la celebración de la vista pública correspondiente."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 30,
+   "pregunta": "De acuerdo con el art. 479 de la LOPJ, los médicos forenses estarán destinados en:",
+   "opciones": {
+    "A": "Los Juzgados y Tribunales del ámbito territorial de la comunidad autónoma.",
+    "B": "Un Instituto de Medicina Legal o en el Instituto Nacional de Toxicología y Ciencias Forenses.",
+    "C": "Exclusivamente en los Institutos de Medicina Legal.",
+    "D": "En el Instituto Anatómico Forense."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 31,
+   "pregunta": "En la ejecución civil, si se solicitase la determinación de la cantidad que se debe en concepto de frutos o rentas, cuando el acreedor no se conformare con la liquidación presentada por el deudor:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia requerirá al acreedor para que en el plazo que se le señale presente propuesta de liquidación.",
+    "B": "El Letrado de la Administración de Justicia resolverá mediante decreto.",
+    "C": "Se seguirán los trámites establecidos para el juicio verbal.",
+    "D": "Se seguirán los trámites establecidos para el juicio que corresponda a la cuantía."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 32,
+   "pregunta": "En el procedimiento civil, cuando la defunción de un litigante conste al Tribunal que conoce del asunto y no se personare el sucesor en el plazo de los cinco días siguientes:",
+   "opciones": {
+    "A": "El Juez por medio de providencia permitirá a las demás partes pedir que se notifique a los sucesores la existencia del proceso, emplazándoles para comparecer en el plazo de diez días.",
+    "B": "El Juez por medio de auto permitirá a las demás partes pedir que se notifique a los sucesores la existencia del proceso, emplazándoles para comparecer en el plazo de veinte días.",
+    "C": "El Letrado de la Administración de Justicia por medio de diligencia de ordenación permitirá a las demás partes pedir que se notifique a los sucesores la existencia del proceso, emplazándoles para comparecer en el plazo de diez días.",
+    "D": "El Letrado de la Administración de Justicia por medio de decreto permitirá a las demás partes pedir que se notifique a los sucesores la existencia del proceso, emplazándoles para comparecer en el plazo de veinte días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 33,
+   "pregunta": "Si se ejercita una acción de resolución de un contrato de arrendamiento de finca urbana por obras inconsentidas, el juicio a seguir será:",
+   "opciones": {
+    "A": "El juicio verbal.",
+    "B": "El juicio ordinario.",
+    "C": "El señalado en la ley de arrendamientos urbanos.",
+    "D": "El que corresponda en función de la cuantía de la demanda."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 34,
+   "pregunta": "Se entiende por unidad procesal de apoyo directo:",
+   "opciones": {
+    "A": "La unidad de la Oficina Judicial con funciones de registro y reparto, actos de comunicación, auxilio judicial, ejecución de resoluciones judiciales, jurisdicción voluntaria, mediación y ordenación del procedimiento.",
+    "B": "La unidad de la Oficina judicial que presta su apoyo a todos o a alguno de los órganos judiciales de su ámbito territorial, con independencia del orden jurisdiccional al que pertenezcan y la extensión de su jurisdicción.",
+    "C": "La unidad de la Oficina judicial que asume labores centralizadas de gestión y apoyo en actuaciones derivadas de la aplicación de las leyes procesales.",
+    "D": "La unidad de la Oficina judicial que directamente asiste a jueces y magistrados en el ejercicio de las funciones que les son propias."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 35,
+   "pregunta": "En el ámbito contencioso-administrativo, si las partes estimasen que el expediente administrativo no está completo, podrán solicitar, dentro del plazo para formular la demanda o la contestación, que se reclamen los antecedentes para completarlo. El Letrado de la Administración de Justicia resolverá lo pertinente en el plazo de:",
+   "opciones": {
+    "A": "Un día.",
+    "B": "Dos días.",
+    "C": "Tres días.",
+    "D": "Cinco días."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 36,
+   "pregunta": "En el ámbito contencioso-administrativo, los Autos que resuelvan los recursos de aclaración de sentencia:",
+   "opciones": {
+    "A": "Son susceptibles de recurso de reposición.",
+    "B": "Son susceptibles de recurso de apelación.",
+    "C": "Son susceptibles de recurso de casación.",
+    "D": "No son susceptibles de recurso de reposición."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 37,
+   "pregunta": "La sentencia en un proceso sobre impugnación de convenio colectivo ante la jurisdicción social se dictará:",
+   "opciones": {
+    "A": "Dentro de los tres días siguientes al juicio.",
+    "B": "Dentro de los dos días siguientes al juicio.",
+    "C": "\"in voce\" terminado el juicio sin perjuicio de su ulterior documentación en los tres días siguientes al juicio.",
+    "D": "Al día siguiente a la celebración del juicio."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 38,
+   "pregunta": "El artículo 649 de la LECrim determina que cuando se mande abrir el juicio oral, el Letrado de la Administración de Justicia:",
+   "opciones": {
+    "A": "Comunicará la causa al Fiscal, o al acusador privado si versa sobre delito que no pueda ser perseguido de oficio, y a la defensa de los acusados, para que en el término de cinco días califiquen por escrito los hechos..",
+    "B": "Comunicará la causa al Fiscal, o al acusador privado si versa sobre delito que no pueda ser perseguido de oficio, para que en el término de cinco días califiquen por escrito los hechos.",
+    "C": "Dará traslado de copias a las partes para que presenten escritos de acusación y defensa.",
+    "D": "Pasará la causa al Tribunal que examinará las pruebas propuestas e inmediatamente dictará auto, admitiendo las que considere pertinentes y rechazando las demás."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 39,
+   "pregunta": "Según el artículo 465.2 de la Ley de Enjuiciamiento Civil, si no se hubiere celebrado vista, el Tribunal resolverá sobre el recurso de apelación en un plazo, a contar desde el día siguiente a aquél en que se hubieran recibido los autos,:",
+   "opciones": {
+    "A": "De 15 días.",
+    "B": "De 20 días.",
+    "C": "De un mes.",
+    "D": "De dos meses."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 40,
+   "pregunta": "En el orden jurisdiccional contencioso-administrativo habrá lugar a la revisión de una sentencia firme:",
+   "opciones": {
+    "A": "Cuando lo declare una sentencia del Tribunal Constitucional, en los términos previstos en la LJCA.",
+    "B": "Cuando el Tribunal de Justicia de la Unión Europea haya declarado que dicha resolución ha sido dictada en violación de alguno de los derechos reconocidos en el Tratado de la Unión Europea, en los términos previstos en la LJCA.",
+    "C": "Cuando el Tribunal Europeo de Derechos Humanos haya declarado que dicha resolución ha sido dictada en violación de alguno de los derechos reconocidos en el Convenio Europeo para la Protección de los Derechos Humanos y Libertades Fundamentales y sus Protocolos, en los términos previstos en la LJCA.",
+    "D": "Esta opción no está contemplada en la LJCA."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 41,
+   "pregunta": "En el procedimiento concursal, formulada oposición por el deudor a la solicitud de declaración de concurso, el Letrado de la Administración de Justicia:",
+   "opciones": {
+    "A": "Dará traslado al solicitante por término de cinco días para alegaciones.",
+    "B": "Al siguiente día, citará a las partes a la vista, a celebrar en el plazo de tres días.",
+    "C": "En los dos dias siguientes, citará a las partes a la vista, a celebrar en el plazo de cinco días.",
+    "D": "Dará traslado al solicitante por término de diez días para alegaciones."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 42,
+   "pregunta": "Según la Ley de Enjuiciamiento Civil, la abstención de los miembros del Ministerio Fiscal se regirá por las normas establecidas en:",
+   "opciones": {
+    "A": "Esta Ley para Jueces y Magistrados.",
+    "B": "La Ley Orgánica del Poder Judicial.",
+    "C": "El Estatuto Orgánico del Ministerio Fiscal.",
+    "D": "Las Instrucciones de la Fiscalia General del Estado."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 43,
+   "pregunta": "Según la LEC, la cantidad que provisionalmente se fije en la demanda ejecutiva en concepto de los intereses que, en su caso, puedan devengarse durante la ejecución y las costas, ¿podrá excepcionalmente superar el treinta por ciento de la cantidad que se reclama en la demanda ejecutiva?",
+   "opciones": {
+    "A": "Sí, si el ejecutante presta caución suficiente.",
+    "B": "Sí, si se trata de ejecución de vivienda habitual.",
+    "C": "Sí, si el ejecutante lo justifica, atendiendo a la previsible duración de la ejecución y al tipo de interés aplicable.",
+    "D": "No, en ningún caso."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 44,
+   "pregunta": "El órgano colegiado asesor de las Administraciones públicas en la formulación de las políticas de prevención y órgano de participación institucional en materia de seguridad y salud en el trabajo es:",
+   "opciones": {
+    "A": "La Comisión Nacional de Seguridad y Salud en el Trabajo.",
+    "B": "La Conferencia Sectorial de Seguridad y Salud en el Trabajo.",
+    "C": "El Comité de Seguridad y Salud Laboral.",
+    "D": "El Consejo Consultivo de Seguridad y Salud Laboral."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 45,
+   "pregunta": "En el ámbito del Tribunal del Jurado, diga cuál de las sigiuentes afirmaciones no es correcta, respecto de las personas que formarán parte del Jurado:",
+   "opciones": {
+    "A": "Las personas mayores de sesenta y cinco años son incompatibles con el desempeño de la función de jurado.",
+    "B": "Podrán excusarse para actuar como jurado los que sufran grave trastorno por razón de las cargas familiares.",
+    "C": "Los profesores universitarios de disciplinas jurídicas o de medicina legal son incompatibles con el desempeño de la función de jurado.",
+    "D": "Podrán excusarse para actuar como jurado los militares profesionales en activo cuando concurran razones de servicio."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 46,
+   "pregunta": "El artículo 419 de la LECrim señala que si el testigo estuviere físicamente impedido de acudir al llamamiento judicial, el Juez instructor que hubiere de recibirle la declaración:",
+   "opciones": {
+    "A": "Mandará practicar inmediatamente la declaración, asegurando en todo caso la posibilidad de contradicción de las partes.",
+    "B": "Mandará practicar inmediatamente la declaración, aún sin asegurar la posibilidad de contradicción de las partes.",
+    "C": "Se constituirá en su domicilio, siempre que el interrogatorio no haya de poner en peligro la vida del enfermo.",
+    "D": "Le declarará exento de su obligación de comparecer."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 47,
+   "pregunta": "Conforme a lo dispuesto en el artículo 31 de la Ley de Responsabilidad Penal de los Menores, recibido el escrito de alegaciones con el expediente, las piezas de convicción, los efectos y demás elementos relevantes para el proceso remitidos por el Ministerio Fiscal, el Letrado de la Administración de Justicia del Juzgado de Menores los incorporará a las diligencias, y el Juez de Menores:",
+   "opciones": {
+    "A": "Dictará auto acordando sobre la pertinencia de las pruebas propuestas.",
+    "B": "Procederá a abrir el trámite de audiencia.",
+    "C": "Dictará auto de apertura de la audiencia, y el secretario judicial señalará el día y hora para su celebración.",
+    "D": "Dictará auto confirmando o denegando la conclusión del expediente instada por el Ministerio Fiscal."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 48,
+   "pregunta": "En los juicios civiles sobre cuestiones hereditarias, cuando el finado hubiera tenido su último domicilio en el extranjero, será competente el tribunal:",
+   "opciones": {
+    "A": "Del lugar de fallecimiento.",
+    "B": "Del lugar de su último domicilio en España, o donde estuvieren la mayor parte de los bienes, a elección del demandante.",
+    "C": "Del lugar de fallecimiento, o de su último domicilio en España, a elección del demandante.",
+    "D": "Del lugar de residencia habitual en España del finado."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 49,
+   "pregunta": "Según el art. 617.1 de la Ley de Enjuiciamiento Civil, la tercería de mejor derecho:",
+   "opciones": {
+    "A": "Se dirigirá siempre frente al acreedor ejecutante, y se sustanciará por los trámites del juicio verbal.",
+    "B": "Se dirigirá siempre frente al acreedor ejecutante y el deudor ejecutado, y se sustanciará por los trámites del juicio verbal.",
+    "C": "Se dirigirá siempre frente al acreedor ejecutante, y se sustanciará por los trámites del juicio ordinario.",
+    "D": "Se dirigirá siempre frente al acreedor ejecutante y el deudor ejecutado, y se sustanciará por los trámites del juicio ordinario."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 50,
+   "pregunta": "La sentencia que declare la inadmisibilidad o desestimación del recurso contenciosoadministrativo:",
+   "opciones": {
+    "A": "Tendrá efectos generales erga omnes.",
+    "B": "Tendrán efectos sólo para las partes.",
+    "C": "Tendrán efectos sólo para las partes, pero podrán extenderse a terceros en los términos previstos en los artículos 110 y 111 LJCA.",
+    "D": "Sólo tendrá efectos para la Administración demandada."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 51,
+   "pregunta": "De acuerdo con lo dispuesto en el artículo 149.1 de la Constitución Española, el Estado tiene competencia exclusiva sobre:",
+   "opciones": {
+    "A": "Sanidad e higiene.",
+    "B": "Ordenación del territorio, urbanismo y vivienda.",
+    "C": "Legislación sobre pesas y medidas",
+    "D": "Asistencia social."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 52,
+   "pregunta": "Señale la respuesta incorrecta en relación con la oficina judicial:",
+   "opciones": {
+    "A": "El elemento organizativo básico de la estructura de la Oficina judicial será la unidad.",
+    "B": "En ningún caso el ámbito de la Oficina judicial podrá modificar el número y composición de los órganos judiciales que constituyen la planta judicial ni la circunscripción territorial de los mismos establecida por la ley.",
+    "C": "Al frente de cada servicio común procesal habrá un Letrado de la Administración de Justicia.",
+    "D": "Para crear servicios comunes procesales que asuman otras funciones distintas a las de registro y reparto, actos de comunicación, auxilio judicial, ejecución de resoluciones judiciales, jurisdicción voluntaria, mediación y ordenación del procedimiento, será preciso el informe no vinculante del Consejo General del Poder Judicial."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 53,
+   "pregunta": "En el juicio ordinario civil, si el actor se opusiere, entre otras excepciones, a la falta de litisconsorcio aducida por el demandado, el Juez oirá a las partes sobre este punto en la audiencia previa, y si la dificultad o complejidad del asunto lo aconsejare:",
+   "opciones": {
+    "A": "Podrá resolver sobre su admisibilidad mediante auto, que deberá dictar en el plazo de los cinco días siguientes a la audiencia.",
+    "B": "Suspenderá la audiencia para resolver sobre su admisibilidad en el plazo de tres días.",
+    "C": "Deberá resolver oralmente sobre esta cuestión en la audiencia previa.",
+    "D": "Suspenderá la audiencia para resolver sobre su admisibilidad en el plazo de cinco días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 54,
+   "pregunta": "La declaración de caducidad de la instancia en el proceso civil se acordará:",
+   "opciones": {
+    "A": "Por auto contra el que cabe interponer recurso de apelación.",
+    "B": "Por decreto contra el que cabe interponer recurso de revisión.",
+    "C": "Por auto contra el que no cabe interponer recurso alguno.",
+    "D": "Por decreto contra el que cabe interponer recurso de reposición."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 55,
+   "pregunta": "Para recurrir el auto desestimatorio de la solicitud de declaración de concurso:",
+   "opciones": {
+    "A": "Sólo estará legitimada la parte solicitante del concurso.",
+    "B": "Sólo estarán legitimados la parte solicitante del concurso y el deudor.",
+    "C": "Estarán legitimados la parte solicitante del concurso, el deudor, y cualquier persona que acredite interés legítimo, siempre que hubiera comparecido con anterioridad.",
+    "D": "Estarán legitimados la parte solicitante del concurso, el deudor, y cualquier persona que acredite interés legítimo, aunque no hubiera comparecido con anterioridad."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 56,
+   "pregunta": "El artículo 622 de la LECrim señala que practicadas las diligencias decretadas de oficio o a instancia de parte por el Juez instructor, si éste considerase terminado el sumario:",
+   "opciones": {
+    "A": "Lo declarará así, mandando remitir los autos y las piezas de convicción al Tribunal competente para conocer del delito.",
+    "B": "Mandará remitir los autos y las piezas de convicción al Tribunal competente para conocer del delito a fin de que dicte auto de conclusión y proceda a su enjuiciamiento.",
+    "C": "Dará traslado a las partes para instrucción.",
+    "D": "Dará traslado a las partes para que presenten alegaciones a la conclusión del sumario."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 57,
+   "pregunta": "En relación al artículo 26 de la LECrim que dispone que el Ministerio Fiscal y las partes promoverán las competencias por inhibitoria o por declinatoria, señale la respuesta correcta:",
+   "opciones": {
+    "A": "El uso de uno de estos medios excluye absolutamente al otro.",
+    "B": "Las partes pueden usar ambos medios de manera simultánea.",
+    "C": "Únicamente el Ministerio Fiscal puede usar ambos medios.",
+    "D": "Siempre se deberá promover primero la inhibitoria y luego la declinatoria."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 58,
+   "pregunta": "En los supuestos del art. 33.3 de la Ley de Enjuiciamiento Civil, el demandado deberá solicitar el reconocimiento del derecho de asistencia jurídica gratuita o interesar la designación de abogado y procurador de oficio, con suspensión del curso de los autos:",
+   "opciones": {
+    "A": "Dentro de los tres días siguientes al de la notificación de la demanda.",
+    "B": "Dentro de los cinco días siguientes al de la notificación de la demanda.",
+    "C": "Dentro de los tres días siguientes a su personación en el proceso.",
+    "D": "Dentro de los cinco días siguientes a su personación en el proceso."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 59,
+   "pregunta": "Terminada la práctica de la prueba en el juicio oral del Procedimiento Abreviado, cuando todas las acusaciones califiquen los hechos como delitos castigados con pena que exceda de la competencia del Juez de lo Penal:",
+   "opciones": {
+    "A": "El Juez resolverá lo que estime pertinente acerca de la continuación o finalización del juicio.",
+    "B": "El Juez se declarará incompetente para juzgar, dará por terminado el juicio y el Letrado de la Administración de Justicia remitirá las actuaciones a la Audiencia competente.",
+    "C": "El Juez, antes de acordar sobre la incompetencia, suspenderá el juicio y el Letrado de la Adminsitración de Justicia dará traslado a las defensas.",
+    "D": "El juicio quedará suspendido, pendiente de que el Juez dicte resolución respecto de la competencia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 60,
+   "pregunta": "El art 233 de la LECrim dispone que cuando se interpusiere el recurso de queja, el Tribunal ordenará al Juez que informe:",
+   "opciones": {
+    "A": "En el plazo de dos días.",
+    "B": "En el plazo de cinco días.",
+    "C": "En el corto término que al efecto le señale.",
+    "D": "Sin dilación alguna."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 61,
+   "pregunta": "Según el artículo 167 de la Ley de Enjuiciamiento Civil, los gastos que requiera el cumplimiento de oficios y mandamientos habrán de ser satisfechos por:",
+   "opciones": {
+    "A": "Ambas partes por mitad.",
+    "B": "La parte demandada.",
+    "C": "La parte condenada en costas.",
+    "D": "La parte a cuya instancia se libren."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 62,
+   "pregunta": "Se atribuye a la Sala de lo Contencioso-Administrativo de la Audiencia Nacional el conocimiento de los recursos contra determinados actos, resoluciones y disposiciones enumerados en la:",
+   "opciones": {
+    "A": "Disposición Adicional Segunda LJCA.",
+    "B": "Disposición Adicional Tercera LJCA.",
+    "C": "Disposición Adicional Cuarta LJCA.",
+    "D": "Disposición Adicional Quinta LJCA."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 63,
+   "pregunta": "En la ejecución forzosa civil, cuando se embargaren salarios, sueldos, pensiones o retribuciones, conforme a lo establecido en el artículo 607 de la LEC, las cantidades embargadas podrán ser entregadas directamente a la parte ejecutante, si así lo acuerda:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia encargado de la ejecución, y su resolución no es susceptible de recurso alguno.",
+    "B": "El Letrado de la Administración de Justicia encargado de la ejecución, y contra su resolución cabe interponer recurso directo de revisión.",
+    "C": "El Juez que haya despachado ejecución, mediante auto contra el que no cabe recurso alguno.",
+    "D": "El Juez que haya despachado ejecución, mediante auto contra el que cabe recurso de reposición."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 64,
+   "pregunta": "En el procedimiento civil, si el demandado que haya sido emplazado se opusiera al desistimiento del proceso:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia dictará decreto de desistimiento y archivo del procedimiento.",
+    "B": "El Letrado de la Administración de Justicia dictará decreto ordenando la continuación del procedimiento.",
+    "C": "El Juez resolverá lo que estime oportuno.",
+    "D": "El Juez convocará a una vista a las partes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 65,
+   "pregunta": "Cuando la acusación particular manifieste la imposibilidad de formular escrito de acusación por falta de elementos esenciales para la tipificación de los hechos, se podrá instar, con carácter previo, la práctica de aquellas diligencias indispensables para formular acusación, en cuyo caso:",
+   "opciones": {
+    "A": "Acordará el Juez lo que estime procedente.",
+    "B": "Acordará el Juez lo solicitado.",
+    "C": "El Letrado de la Administración de Justicia acordará el traslado de la solicitud al Ministerio Fiscal a fin de que informe sobre la oportunidad de las pruebas propuestas.",
+    "D": "El Letrado de la Administración de Justicia acordará el traslado de la solicitud al Ministerio Fiscal y a las defensas personadas a fin de que informen sobre la oportunidad de las pruebas propuestas."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 66,
+   "pregunta": "¿Cuál de las siguientes actividades exige el previo reconocimiento de compatibilidad a un funcionario del Cuerpo de Gestión Procesal y Administrativa?:",
+   "opciones": {
+    "A": "El dictado de cursos en centros oficiales destinados a la formación de funcionarios, cuando no tengan carácter permanente o habitual ni supongan más de 75 horas al año.",
+    "B": "El desempeño de actividades privadas.",
+    "C": "La administración del patrimonio familiar.",
+    "D": "El desempeño de servicios de gestoría administrativa."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 67,
+   "pregunta": "En la ejecución civil de una sentencia que condena a una obligación de hacer, el tribunal requerirá al deudor para que la haga dentro del plazo de:",
+   "opciones": {
+    "A": "5 días.",
+    "B": "10 días.",
+    "C": "15 días.",
+    "D": "La Ley de Enjuiciamiento Civil no fija un plazo."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 68,
+   "pregunta": "El artículo 386 de la LECrim señala que si el procesado estuviere detenido, se le recibirá la primera declaración dentro del término de veinticuatro horas:",
+   "opciones": {
+    "A": "Este plazo podrá prorrogarse por otras cuarenta y ocho, si mediare causa grave, la cual se expresará en la providencia en que se acordase la prórroga.",
+    "B": "Este plazo podrá prorrogarse por otras cuarenta y ocho, si mediare causa grave, la cual se expresará en el auto en que se acordase la prórroga.",
+    "C": "Este plazo podrá prorrogarse por otras veinticuatro, si mediare causa grave, la cual se expresará en la providencia en que se acordase la prórroga.",
+    "D": "Este plazo podrá prorrogarse por otras veinticuatro, si mediare causa grave, la cual se expresará en el auto en que se acordase la prórroga."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 69,
+   "pregunta": "Si la instrucción es declarada compleja el plazo de duración de la instrucción será de:",
+   "opciones": {
+    "A": "Doce meses, que el instructor de la causa podrá prorrogar por igual plazo o uno inferior a instancia del Ministerio Fiscal y previa audiencia de las partes.",
+    "B": "Dieciocho meses, que el instructor de la causa podrá prorrogar por igual plazo o uno inferior a instancia del Ministerio Fiscal y previa audiencia de las partes.",
+    "C": "Doce meses, que el instructor de la causa podrá prorrogar por igual plazo o uno inferior a instancia del Ministerio Fiscal o de alguna de las partes.",
+    "D": "Dieciocho meses, que el instructor de la causa podrá prorrogar por igual plazo o uno inferior a instancia del Ministerio Fiscal o de alguna de las partes."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 70,
+   "pregunta": "Según el artículo 601 de la Ley Orgánica del Poder Judicial, la Comisión Permanente del Consejo General del Poder Judicial estará compuesta, además de por el Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, que la presidirá, por otros:",
+   "opciones": {
+    "A": "Tres vocales.",
+    "B": "Cinco vocales.",
+    "C": "Siete vocales.",
+    "D": "Doce vocales."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 71,
+   "pregunta": "Tomando como referencia el artículo 91 CE, señale la respuesta correcta:",
+   "opciones": {
+    "A": "El Rey sancionará en el plazo de siete días las leyes aprobadas por las Cortes Generales, y las promulgará y ordenará su inmediata publicación.",
+    "B": "El Rey sancionará en el plazo de diez días las leyes aprobadas por las Cortes Generales, y las promulgará y ordenará su inmediata publicación.",
+    "C": "El Rey sancionará en el plazo de quince días las leyes aprobadas por las Cortes Generales, y las promulgará y ordenará su inmediata publicación.",
+    "D": "El Rey sancionará en el plazo de veinte días las leyes aprobadas por las Cortes Generales, y las promulgará y ordenará su inmediata publicación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 72,
+   "pregunta": "En las causas comprendidas en el Título del Procedimiento Abreviado:",
+   "opciones": {
+    "A": "Ningún Juez de Instrucción podrá promover cuestiones de competencia a las Audiencias respectivas, sino exponerles, oído el Ministerio Fiscal por plazo de un día, las razones que tenga para creer que le corresponde el conocimiento del asunto.",
+    "B": "Los Jueces de Instrucción podrán promover cuestiones de competencia a las Audiencias respectivas, oído el Ministerio Fiscal por plazo de un día, argumentando las razones que tenga para creer que le corresponde el conocimiento del asunto.",
+    "C": "Únicamente el Juzgado Central de Instrucción podrá promover cuestiones de competencia a la Audiencia, oído el Ministerio Fiscal por plazo de un día, las razones que tenga para creer que le corresponde el conocimiento del asunto.",
+    "D": "Únicamente el Juzgado Central de lo Penal podrá promover cuestiones de competencia a la Audiencia, oído el Ministerio Fiscal por plazo de un día, las razones que tenga para creer que le corresponde el conocimiento del asunto."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 73,
+   "pregunta": "En los juicios verbales de desahucio por falta de pago de las rentas o cantidades debidas por el arrendatario, si dentro del plazo conferido en el requerimiento el arrendatario paga al actor el importe de las cantidades reclamadas en la demanda y de las que adeude en el momento de dicho pago:",
+   "opciones": {
+    "A": "Si el demandante se opusiere a la enervación, el Letrado de la Administración de Justicia convocará a las partes a una comparecencia.",
+    "B": "El proceso terminará en virtud de auto declarando enervada la acción.",
+    "C": "No cabe enervar la acción cuando el arrendatario hubiera enervado el desahucio en una ocasión anterior, excepto que el cobro no hubiese tenido lugar por causas imputables al arrendador.",
+    "D": "La resolución que declare enervada la acción declarará siempre que cada parte abone las costas causadas a su instancia y las comunes por mitad."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 74,
+   "pregunta": "Si las partes demandadas, dentro de los primeros cinco días del plazo para contestar a la demanda, formulan alguna de las alegaciones mencionadas en el artículo 58.1 LJCA, de ese escrito se dará traslado por el Letrado de la Administración de Justicia al actor por plazo de:",
+   "opciones": {
+    "A": "Cinco días, el cual podrá subsanar el defecto, si procediera, en el plazo de diez días.",
+    "B": "Tres días, el cual podrá subsanar el defecto, si procediera, en el plazo de siete días.",
+    "C": "Cinco días, el cual podrá subsanar el defecto, si procediera, en el plazo de cinco días.",
+    "D": "Diez días, el cual podrá subsanar el defecto, si procediera, en el plazo de diez días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 75,
+   "pregunta": "Tomando como referencia el artículo 159.1 CE, señale la respuesta correcta: El Tribunal Constitucional se compone de 12 miembros nombrados por el Rey, de ellos:",
+   "opciones": {
+    "A": "Cuatro a propuesta del Congreso por mayoría absoluta de sus miembros; Cuatro a propuesta del Senado, con idéntica mayoría; dos a propuesta del Gobierno y dos a propuesta del Consejo General del Poder Judicial.",
+    "B": "Cuatro a propuesta del Congreso por mayoría de dos tercios de sus miembros; Cuatro a propuesta del Senado, con idéntica mayoría; uno a propuesta del Gobierno y tres a propuesta del Consejo General del Poder Judicial.",
+    "C": "Cuatro a propuesta del Congreso por mayoría de tres quintos de sus miembros; Cuatro a propuesta del Senado, por mayoría simple de sus miembros; dos a propuesta del Gobierno y dos a propuesta del Consejo General del Poder Judicial.",
+    "D": "Cuatro a propuesta del Congreso por mayoría de tres quintos de sus miembros; Cuatro a propuesta del Senado, con idéntica mayoría; dos a propuesta del Gobierno y dos a propuesta del Consejo General del Poder Judicial."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 76,
+   "pregunta": "Cuando se decrete el procesamiento de persona autorizada para conducir vehículos de motor por delito cometido con motivo de su conducción, si el procesado ha de estar en libertad, el Juez:",
+   "opciones": {
+    "A": "Le apercibirá de la prohibición de usar el permiso en tanto se dicta sentencia.",
+    "B": "Lo comunicará al organismo administrativo que lo haya expedido.",
+    "C": "Deberá privarle provisionalmente de usar el permiso, mandando que se recoja e incorpore al proceso el documento en el que conste.",
+    "D": "Podrá privarle provisionalmente de usar el permiso, mandando que se recoja e incorpore al proceso el documento en el que conste."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 77,
+   "pregunta": "Si se hubiere dictado sentencia firme condenatoria y el procesado no compareciere al primer llamamiento o no justificare la imposibilidad de hacerlo:",
+   "opciones": {
+    "A": "Se procederá a hacer efectiva la fianza, declarándose adjudicada al Estado.",
+    "B": "Se procederá a hacer efectiva la fianza, quedando en la cuenta provisional de consignaciones del órgano judicial para hacer frente a las costas del procedimiento.",
+    "C": "Se apercibirá al fiador personal haciéndole saber que si el condenado no comparece en el plazo de cinco días, se adjudicará fianza al estado.",
+    "D": "Se apercibirá al fiador personal haciéndole saber que si el condenado no comparece en el plazo de diez días, se adjudicará fianza al estado."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 78,
+   "pregunta": "En el recurso contencioso-administrativo, una vez dada audiencia a la parte contraria, las medidas cautelares se resolverán por Auto dentro de los:",
+   "opciones": {
+    "A": "Dos días siguientes.",
+    "B": "Tres días siguientes.",
+    "C": "Cinco días siguientes.",
+    "D": "Diez días siguientes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 79,
+   "pregunta": "El Vicepresidente del Tribunal Supremo podrá ser cesado por el Pleno del Consejo General del Poder Judicial por causa justificada, con el voto favorable de al menos:",
+   "opciones": {
+    "A": "La mayoría simple de los miembros del Pleno.",
+    "B": "La mayoría absoluta de los miembros del Pleno.",
+    "C": "Dos tercios de los miembros del Pleno.",
+    "D": "Tres quintos de los miembros del Pleno."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 80,
+   "pregunta": "Según el artículo 794.2ª de la LECrim, en ejecución de sentencia penal, impuesta la pena de privación del permiso de conducir vehículos a motor y ciclomotores:",
+   "opciones": {
+    "A": "El letrado de la Administración de Justicia procederá a la inmediata retirada del permiso y de la licencia habilitante, si tal medida no estuviese ya acordada, remitiendo ambos documentos a la Jefatura Central de Tráfico.",
+    "B": "El letrado de la Administración de Justicia procederá a la inmediata retirada del permiso y de la licencia habilitante, si tal medida no estuviese ya acordada, dejando unido el documento a los autos y remitirá liquidación de condena a la Jefatura Central de Tráfico.",
+    "C": "El letrado de la Administración de Justicia procederá a la inmediata retirada del permiso y de la licencia habilitante, si tal medida no estuviese ya acordada, dejando unido el documento a los autos y remitirá mandamiento a la Jefatura Central de Tráfico.",
+    "D": "El letrado de la Administración de Justicia procederá a la práctica de la liquidación de condena y requerirá al condenado para que entregue el permiso y de la licencia habilitante, si tal medida no estuviese ya acordada, ante la Jefatura Central de Tráfico."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 81,
+   "pregunta": "De las siguientes afirmaciones una es correcta:",
+   "opciones": {
+    "A": "No se pueden crear agrupaciones de municipios diferentes de la provincia.",
+    "B": "La alteración de los límites provinciales será aprobada por Ley de la Comunidad Autónoma a la que correspondan las provincias afectadas.",
+    "C": "Se podrán crear agrupaciones de municipios diferentes de la provincia.",
+    "D": "La administración de los archipiélagos está encomendada a los Cabildos y Consejos."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 82,
+   "pregunta": "Los Secretarios de Estado, como órganos superiores de la Administración General del Estado, son nombrados y separados:",
+   "opciones": {
+    "A": "Por Real Decreto del Consejo de Ministros, aprobado a propuesta del Presidente del Gobierno, en todo caso.",
+    "B": "Por Real Decreto del Consejo de Ministros, aprobado a propuesta del miembro del Gobierno a cuyo Departamento pertenezcan, entre otros supuestos.",
+    "C": "Por Real Decreto el Consejo de Ministros, aprobado a propuesta de la Comisión General de Secretarios de Estado, entre otros supuestos.",
+    "D": "Por orden ministerial, del miembro del Gobierno a cuyo Departamento pertenezcan."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 83,
+   "pregunta": "En el recurso de casación civil, presentado el escrito de interposición, el Letrado de la Administración de Justicia remitirá los autos originales al Tribunal competente para conocer del recurso, con emplazamiento de las partes por término de:",
+   "opciones": {
+    "A": "10 días.",
+    "B": "15 días.",
+    "C": "20 días.",
+    "D": "30 días."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 84,
+   "pregunta": "En el proceso de impugnación de alta médica seguido ante la jurisdicción social:",
+   "opciones": {
+    "A": "El acto de la vista habrá de señalarse dentro de los cinco días siguientes a la admisión de la demanda y la sentencia se dictará en el plazo de tres días, contra la que no cabe recurso.",
+    "B": "El acto de la vista habrá de señalarse dentro de los diez días siguientes a la admisión de la demanda y la sentencia se dictará en el plazo de cinco días, contra la que no cabe recurso.",
+    "C": "El acto de la vista habrá de señalarse dentro de los cinco días siguientes a la admisión de la demanda y la sentencia se dictará en el plazo de cinco días, contra la que se podrá interponer recurso de suplicación que tendrá tramitación preferente.",
+    "D": "El acto de la vista habrá de señalarse dentro de los tres días siguientes a la admisión de la demanda y la sentencia se dictará en el plazo de tres días, contra la que no cabe recurso."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 85,
+   "pregunta": "Tomando como referencia el artículo 81.2 LJCA, señale la respuesta incorrecta: Serán siempre susceptibles de apelación las sentencias siguientes:",
+   "opciones": {
+    "A": "Las dictadas en materia propia del recurso contencioso-disciplinario militar.",
+    "B": "Las dictadas en el procedimiento para la protección de los derechos fundamentales de la persona.",
+    "C": "Las que resuelvan litigios entre Administraciones Públicas.",
+    "D": "Las que resuelvan impugnaciones indirectas de disposiciones generales."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 86,
+   "pregunta": "En cuanto a la reforma constitucional, señale la afirmación correcta:",
+   "opciones": {
+    "A": "No podrá iniciarse durante la vigencia de los estados de alarma, excepción y sitio.",
+    "B": "Puede iniciarse mediante iniciativa legislativa popular, salvo en materias propias de ley orgánica.",
+    "C": "El único caso en que no puede iniciarse es en tiempo de guerra.",
+    "D": "Una vez aprobada, deberá ser ratificada por referéndum en todo caso."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 87,
+   "pregunta": "Cuando por una falta grave se sancione a un funcionario del Cuerpo de Gestión Procesal y Administrativa con traslado forzoso no podrá obtener nuevo destino en el municipio de origen:",
+   "opciones": {
+    "A": "Durante cinco años.",
+    "B": "Durante tres años.",
+    "C": "Durante un año.",
+    "D": "En las faltas graves no cabe sanción de traslado forzoso."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 88,
+   "pregunta": "Señale cuál es el periodo mínimo de permanencia en situación de excedencia voluntaria por interés particular de un funcionario del Cuerpo de Gestión Procesal y Administrativa cuando sea declarada a petición del interesado:",
+   "opciones": {
+    "A": "No hay periodo mínimo.",
+    "B": "Un año.",
+    "C": "Dos años continuados.",
+    "D": "Cinco años continuados."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 89,
+   "pregunta": "Cuando en la sentencia que ponga fin al proceso fuera condenado en costas quien hubiera obtenido el reconocimiento del derecho a la asistencia jurídica gratuita o quien lo tuviera legalmente reconocido:",
+   "opciones": {
+    "A": "No quedará obligado a pagar las costas causadas.",
+    "B": "No quedará obligado a pagar las minutas y cuentas de Abogados y Procuradores, pero sí las cuentas de peritos.",
+    "C": "Quedará obligado a pagar las de la parte contraria, pero no las causadas en su defensa, si dentro de los tres años siguientes a la terminación del proceso viniere a mejor fortuna.",
+    "D": "Quedará obligado a pagar las causadas en su defensa y las de la parte contraria, si dentro de los tres años siguientes a la terminación del proceso viniere a mejor fortuna."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 90,
+   "pregunta": "Según el artículo 183 de la Ley de Enjuiciamiento Civil, cuando el Letrado de la Administración de Justicia, al resolver sobre la solicitud de un nuevo señalamiento de vista por imposibilidad de asistir a la misma, entendiera que el abogado o el litigante que han formulado dicha solicitud han podido proceder con dilación injustificada o sin fundamento alguno:",
+   "opciones": {
+    "A": "Podrá imponerles una multa de hasta mil euros, mediante decreto.",
+    "B": "Dará traslado a la parte contraria por término de tres días para alegaciones, y resolverá mediante decreto, pudiendo imponer al solicitante una multa de hasta seiscientos euros.",
+    "C": "Dictará decreto no accediendo a un nuevo señalamiento, e impondrá al solicitante una multa de hasta mil euros.",
+    "D": "Dará cuenta al Juez o Tribunal, quien podrá imponerles multa de hasta seiscientos euros, y resolverá sobre el nuevo señalamiento."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 91,
+   "pregunta": "El artículo 29.1 de la Ley Orgánica 1/2004, de Medidas de Protección Integral contra la Violencia de Género establece que las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno serán formuladas por:",
+   "opciones": {
+    "A": "El Observatorio estatal de Violencia sobre la Mujer.",
+    "B": "La Delegación Especial del Gobierno contra la Violencia sobre la Mujer.",
+    "C": "El Observatorio español de Violencia sobre la Mujer.",
+    "D": "El Observatorio Especial del Gobierno contra la Violencia sobre la Mujer."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 92,
+   "pregunta": "Según la Ley de Enjuiciamiento Civil, si admitido un recurso, el tribunal al que se haya dirigido entiende que no tiene competencia funcional para conocer del mismo:",
+   "opciones": {
+    "A": "Concederá al recurrente el plazo de tres días para la correcta interposición o anuncio del recurso.",
+    "B": "Dictará auto absteniéndose de conocer, previa audiencia de las partes personadas por plazo común de diez días.",
+    "C": "Remitirá el escrito de interposición del recurso al órgano competente, al día siguiente de su presentación.",
+    "D": "Procederá a la devolución del escrito de interposición al recurrente para su correcta presentación."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 93,
+   "pregunta": "La autoridad judicial competente para ejecutar una orden europea de detención será:",
+   "opciones": {
+    "A": "La Sala de lo Penal de la Audiencia Nacional.",
+    "B": "El Juez Central de Instrucción de la Audiencia Nacional.",
+    "C": "El Juez de Instrucción de la localidad en la que se produzca la detención.",
+    "D": "La Audiencia Provincial de la provincia en la que se produzca la detención."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 94,
+   "pregunta": "Con independencia de la existencia de recursos para litigar, se reconoce el derecho de asistencia jurídica gratuita:",
+   "opciones": {
+    "A": "A las asociaciones que tengan como fin la promoción y defensa de los derechos de las víctimas del terrorismo, señaladas en la Ley 29/2011, de 22 de septiembre, de reconocimiento y protección integral a las víctimas del terrorismo.",
+    "B": "A las asociaciones de utilidad pública, prevista en el artículo 32 de la Ley Orgánica 1/2002, de 22 de marzo, reguladora del derecho de asociación.",
+    "C": "A las fundaciones inscritas en el registro píblico correspondiente.",
+    "D": "A las organizaciones no gubernamentales instritas en registro aprobado por real decreto 193/2015."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 95,
+   "pregunta": "El emplazamiento de los demandados en el recurso de lesividad en el ámbito contenciosoadministrativo se efectuará personalmente por plazo de:",
+   "opciones": {
+    "A": "Ocho días.",
+    "B": "Nueve días.",
+    "C": "Diez días.",
+    "D": "Veinte días."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 96,
+   "pregunta": "En la ejecución civil, contra el decreto dictado por el Letrado de la Administración de Justicia acordando las medidas ejecutivas concretas, de localización y averiguación de bienes del ejecutado y el requerimiento de pago, cabe interponer:",
+   "opciones": {
+    "A": "Recurso de reposición.",
+    "B": "Recurso directo de revisión.",
+    "C": "Recurso de revisión, si bien el deudor puede intentar recurso de reposición previo.",
+    "D": "No cabe recurso alguno."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 97,
+   "pregunta": "Conforme dispone el art. 228 de la LECrim, recibidos los autos en el Tribunal superior, si en el término del emplazamiento no se hubiere personado el apelante:",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia mediante decreto declarará de oficio, desierto el recurso, comunicándolo inmediatamente por certificación al Juez, y devolviendo los autos originales si el recurso se hubiese admitido en ambos efectos.",
+    "B": "El Tribunal mediante auto declarará de oficio, desierto el recurso, comunicándolo inmediatamente por certificación al Juez, y devolviendo los autos originales si el recurso se hubiese admitido en ambos efectos.",
+    "C": "El Letrado de la Administración de Justicia lo hará constar devolviendo los autos originales si el recurso se hubiese admitido en ambos efectos.",
+    "D": "Se señalará, sin más trámite, para deliberación, votación y fallo."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 98,
+   "pregunta": "Cuando la propia Administración autora de algún acto pretenda demandar su anulación ante la Jurisdicción Contencioso-Administrativa, deberá, previamente:",
+   "opciones": {
+    "A": "Declararlo lesivo para los interesados directamente en el mismo.",
+    "B": "Declararlo lesivo a efectos de su utilidad pública.",
+    "C": "Declararlo lesivo para el interés público.",
+    "D": "Declararlo lesivo a efectos del ordenamiento jurídico."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 99,
+   "pregunta": "En la subasta de bienes muebles que se celebre conforme a lo dispuesto en la Ley de Enjuiciamiento Civil, cuando tenga por objeto la venta de lotes de bienes, la formación de los lotes corresponderá:",
+   "opciones": {
+    "A": "Al acreedor, previo traslado al deudor.",
+    "B": "Al deudor, previo traslado al acreedor.",
+    "C": "Al Letrado de la Administración de Justicia, previa audiencia de las partes.",
+    "D": "Al Perito que tase los bienes, previa audiencia de las partes."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 100,
+   "pregunta": "Según la LEC, ¿cuál de las siguientes sentencias es susceptible de ejecución provisional?",
+   "opciones": {
+    "A": "Las que condenen a emitir una declaración de voluntad.",
+    "B": "Las que declaren la nulidad de títulos de propiedad industrial.",
+    "C": "Las dictadas en los procesos de filiación.",
+    "D": "Las dictadas en procesos sobre tutela de derechos fundamentales."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 101,
+   "pregunta": "(Pregunta de reserva nº 1) En los supuestos en los que una controversia jurídica haya finalizado por un acuerdo de mediación del artículo 77 LJCA, si en el mismo no se hubiera fijado un plazo de ejecución de sus obligaciones, la parte perjudicada podrá requerir a la otra su cumplimiento e instar su ejecución forzosa transcurridos:",
+   "opciones": {
+    "A": "Quince días.",
+    "B": "Un mes.",
+    "C": "Dos Meses.",
+    "D": "Tres meses."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 102,
+   "pregunta": "(Pregunta de reserva nº 2) Tendrán legitimación para recurrir ante el orden jurisdiccional contencioso-administrativo las resoluciones del Tribunal Administrativo del Deporte que se dicte en asuntos de disciplina deportiva en materia de dopaje, todas las personas mencionadas en el siguiente precepto de la Ley Orgánica de Protección de la Salud del Deportista y Lucha contra el Dopaje en la Actividad Deportiva:",
+   "opciones": {
+    "A": "Artículo 40.1.",
+    "B": "Artículo 40.2.",
+    "C": "Artículo 40.3.",
+    "D": "Artículo 40.4."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 103,
+   "pregunta": "(Pregunta de reserva nº 3) Establecer el programa político del Gobierno y determinar las directrices de la política interior y exterior y velar por su cumplimiento, es una función que corresponde, en todo caso:",
+   "opciones": {
+    "A": "Al Consejo de Ministros como órgano colegiado del Gobierno.",
+    "B": "Al Presidente del Gobierno.",
+    "C": "A la Comisión Delegada del Gobierno correspondiente, presidida por el Presidente del Gobierno.",
+    "D": "Al Ministro del Departamento correspondiente."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 104,
+   "pregunta": "(Pregunta de reserva nº 4) La prevención de riesgos laborales se regula por:",
+   "opciones": {
+    "A": "Ley 29/1995, de 6 de noviembre, de prevención de Riesgos Laborales.",
+    "B": "Ley 29/1995, de 16 de noviembre, de prevención de Riesgos Laborales.",
+    "C": "Ley 31/1995, de 8 de noviembre, de prevención de Riesgos Laborales.",
+    "D": "Ley 31/1995, de 12 de noviembre, de prevención de Riesgos Laborales."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": []
+}

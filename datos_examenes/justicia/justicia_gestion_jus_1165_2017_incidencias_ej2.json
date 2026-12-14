@@ -1,0 +1,353 @@
+{
+ "cuerpo": "Gestión Procesal y Administrativa (A2)",
+ "convocatoria": "JUS/1165/2017",
+ "examen": "incidencias",
+ "ejercicio": "2",
+ "modelo": "",
+ "notas": "caso práctico; PLANTILLA PROVISIONAL (aún no hay definitiva)",
+ "enunciado_caso": "CASO PRÁCTICO Por la Procuradora Dª Pilar Arcos González, actuando en nombre y representación de D. Carlos García Valle, se presenta demanda solicitando la adopción de medidas paterno-filiales, contra Dª Sandra Salvador de la Cruz, cuyo domicilio no puede aportar pues desconoce el paradero actual de la demandada si bien piensa que puede estar residiendo en Zaragoza, y manifiesta que el domicilio familiar de la pareja durante los años de convivencia se encontraba en Madrid. Ante la imposibilidad de aportar un domicilio, solicita que la demandada sea emplazada por edictos. D. Carlos mantuvo una relación sentimental con la demandada entre los años 2004 y 2017, y de esta unión nació un hijo menor, Diego, el 4 de Octubre de 2005, que en la actualidad reside con el demandante en Burgos. Diego nació con espina bífida, enfermedad por la que recibe tratamientos especiales y precisa de un seguimiento médico continuo y específico. Dª Sandra es una persona de carácter inestable, cuyo comportamiento durante la convivencia afectó al hijo común, pues se marchaba del domicilio durante días sin dar noticias de su paradero, tenía problemas de alcoholismo, así como a la hora de gestionar la economía familiar. D. Carlos es ingeniero, tiene un empleo estable, y el menor, desde que la madre abandonó el domicilio de forma definitiva, convive con el padre y su otra hija de 17 años, fruto de una relación anterior, encontrándose Diego totalmente adaptado a la vida familiar y progresando adecuadamente en su formación académica. Acompaña a su demanda los documentos que considera necesarios para justificar sus pretensiones, y tras alegar los fundamentos de derecho que estima aplicable, suplica que se adopten como medidas las siguientes: atribución de la guarda y custodia del hijo menor común al padre, patria potestad compartida, régimen de visitas a favor de la madre de los sábados de las semanas pares durante tres horas en un Punto de Encuentro y bajo supervisión de profesionales, así como una pensión de alimentos de 400 Euros mensuales a favor del menor que deberá abonar Dª Sandra dentro de los cinco primeros días de cada mes, y la obligación de abonar el 50% de los gastos extraordinarios.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO Por la Procuradora Dª Pilar Arcos González, actuando en nombre y representación de D. Carlos García Valle, se presenta demanda solicitando la adopción de medidas paterno-filiales, contra Dª Sandra Salvador de la Cruz, cuyo domicilio no puede aportar pues desconoce el paradero actual de la demandada si bien piensa que puede estar residiendo en Zaragoza, y manifiesta que el domicilio familiar de la pareja durante los años de convivencia se encontraba en Madrid. Ante la imposibilidad de aportar un domicilio, solicita que la demandada sea emplazada por edictos. D. Carlos mantuvo una relación sentimental con la demandada entre los años 2004 y 2017, y de esta unión nació un hijo menor, Diego, el 4 de Octubre de 2005, que en la actualidad reside con el demandante en Burgos. Diego nació con espina bífida, enfermedad por la que recibe tratamientos especiales y precisa de un seguimiento médico continuo y específico. Dª Sandra es una persona de carácter inestable, cuyo comportamiento durante la convivencia afectó al hijo común, pues se marchaba del domicilio durante días sin dar noticias de su paradero, tenía problemas de alcoholismo, así como a la hora de gestionar la economía familiar. D. Carlos es ingeniero, tiene un empleo estable, y el menor, desde que la madre abandonó el domicilio de forma definitiva, convive con el padre y su otra hija de 17 años, fruto de una relación anterior, encontrándose Diego totalmente adaptado a la vida familiar y progresando adecuadamente en su formación académica. Acompaña a su demanda los documentos que considera necesarios para justificar sus pretensiones, y tras alegar los fundamentos de derecho que estima aplicable, suplica que se adopten como medidas las siguientes: atribución de la guarda y custodia del hijo menor común al padre, patria potestad compartida, régimen de visitas a favor de la madre de los sábados de las semanas pares durante tres horas en un Punto de Encuentro y bajo supervisión de profesionales, así como una pensión de alimentos de 400 Euros mensuales a favor del menor que deberá abonar Dª Sandra dentro de los cinco primeros días de cada mes, y la obligación de abonar el 50% de los gastos extraordinarios."
+  }
+ ],
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "La competencia para conocer de la presente demanda corresponde a los Juzgados de 1ª Instancia (Familia) de:",
+   "opciones": {
+    "A": "Burgos.",
+    "B": "Madrid.",
+    "C": "Burgos o Madrid, a elección del demandante.",
+    "D": "Zaragoza."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 106,
+   "pregunta": "El procedimiento a seguir en el presente caso es el de:",
+   "opciones": {
+    "A": "Juicio verbal.",
+    "B": "Juicio ordinario.",
+    "C": "Juicio verbal con especialidades.",
+    "D": "Juicio ordinario con especialidades."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 107,
+   "pregunta": "Ante la petición que formula inicialmente en su demanda la representación de Carlos García Valle relativa al emplazamiento por edictos de Sandra Salvador de la Cruz, ¿deberá accederse a su petición?:",
+   "opciones": {
+    "A": "Sí, pues el actor manifiesta que no dispone de otros datos donde pueda ser localizada la demandada.",
+    "B": "No, pues el actor deberá acreditar que previamente se ha dirigido a archivos o registros públicos para conocer el domicilio de la demandada.",
+    "C": "Sí, pues el Juzgado, de oficio, no puede realizar gestiones para averiguar el domicilio de la demandada.",
+    "D": "No, pues el Letrado de la Administración de Justicia utilizará los medios oportunos para averiguar el domicilio de la demandada."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 108,
+   "pregunta": "Si el Juzgado acordase el emplazamiento de Sandra Salvador de la Cruz por edictos, el Letrado de la Administración de Justicia mandará que se haga la comunicación fijando la copia de la resolución en:",
+   "opciones": {
+    "A": "En el tablón de anuncios de la oficina judicial.",
+    "B": "En el tablón de anuncios de la oficina judicial, y en el Boletín Oficial del Estado, sin necesidad de que lo solicite la parte actora.",
+    "C": "En el Boletín Oficial de la Comunidad Autónoma y en el Boletín Oficial del Estado, si lo solicita la parte actora, y los gastos que se originen correrán a cargo de Dª Sandra Salvador de la Cruz.",
+    "D": "Un diario de difusión nacional, si lo solicita la parte actora, y los gastos que se originen correrán a cargo de Dª Sandra Salvador de la Cruz."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 109,
+   "pregunta": "Contra la resolución que admite a trámite la demanda formulada por la representación de D. Carlos García Valle cabe interponer:",
+   "opciones": {
+    "A": "Recurso de reposición.",
+    "B": "Recurso de revisión.",
+    "C": "Recurso de apelación en un solo efecto.",
+    "D": "No cabe interponer recurso alguno."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 110,
+   "pregunta": "La representación de D. Carlos García Valle presenta escrito manifestando que ha localizado un domicilio donde puede ser emplazada la demandada, que se encuentra en Nimes (Francia). De conformidad con lo previsto en la Ley 29/2015 de Cooperación Jurídica Internacional en materia civil ¿Cuál de las siguientes afirmaciones es correcta respecto a la comisión rogatoria que se ha de librar para practicar el emplazamiento?:",
+   "opciones": {
+    "A": "Los gastos relativos al trámite y ejecución de la solicitud de cooperación jurídica internacional serán a cargo de la demandada.",
+    "B": "No podrá solicitarse la utilización de medios técnicos y electrónicos de comunicación para la práctica de la diligencia.",
+    "C": "La solicitud de cooperación jurídica internacional contendrá únicamente los datos personales necesarios para su ejecución.",
+    "D": "Se suspenderá el procedimiento mientras no se acredite que el documento ha sido regularmente notificado, y ello impedirá la adopción de medidas provisionales y cautelares."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 111,
+   "pregunta": "Una vez emplazada Dª Sandra Salvador de la Cruz, quiere contestar a la demanda, y solicitar para ella la atribución de la guarda y custodia del hijo menor, con privación de la patria potestad al padre, y una pensión de alimentos de 1.000 euros mensuales. ¿Cómo deberá formular sus pretensiones?:",
+   "opciones": {
+    "A": "En la contestación a la demanda.",
+    "B": "En la reconvención.",
+    "C": "En una nueva demanda, que habrá de acumularse a la formulada por D. Carlos García Valle.",
+    "D": "En una solicitud de medidas provisionales."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 112,
+   "pregunta": "En el presente caso ¿es preceptiva la audiencia del menor Diego García Salvador?:",
+   "opciones": {
+    "A": "Sí.",
+    "B": "Sólo si lo estima necesario el Juez de oficio.",
+    "C": "Sólo si lo solicita el Ministerio Fiscal.",
+    "D": "No."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 113,
+   "pregunta": "Si Dª Sandra Salvador de la Cruz, una vez emplazada, presentara una demanda de impugnación de la filiación paterna, y el Juez dictara auto decretando la suspensión del curso del procedimiento por existir prejudicialidad civil, contra este auto cabe interponer:",
+   "opciones": {
+    "A": "Recurso de reposición.",
+    "B": "Recurso de apelación.",
+    "C": "Recurso de queja.",
+    "D": "No cabe recurso alguno."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 114,
+   "pregunta": "Respecto al procedimiento de impugnación de la filiación paterna promovido por Dª Sandra Salvador de la Cruz, indique cuál de las siguientes afirmaciones es incorrecta:",
+   "opciones": {
+    "A": "Para la adopción de medidas cautelares, podrá no exigirse caución a quien las solicite.",
+    "B": "No se admitirá a trámite la demanda si la filiación hubiera sido declarada por sentencia firme.",
+    "C": "No se admitirá la demanda si con ella no se presenta un principio de prueba de los hechos en que se funde.",
+    "D": "A la muerte de la actora, sus herederos no podrán continuar las acciones ya entabladas."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 115,
+   "pregunta": "Si D. Carlos García Valle hubiera presentado con carácter previo a la interposición de la demanda una solicitud de medidas previas, para la presentación de esta solicitud:",
+   "opciones": {
+    "A": "Se precisa intervención de Abogado y Procurador.",
+    "B": "No se precisa la intervención ni de Abogado ni de Procurador.",
+    "C": "Se precisa sólo la intervención de Abogado.",
+    "D": "Se precisa solo la intervención de Procurador."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 116,
+   "pregunta": "Si las partes fueren convocadas a la vista, y no se pudiera practicar en el acto una pericial psicológica de Dª Sandra Salvador de la Cruz, la misma se practicará en el plazo que el Juez señale, que no puede exceder de:",
+   "opciones": {
+    "A": "10 días.",
+    "B": "15 días.",
+    "C": "20 días.",
+    "D": "30 días."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 117,
+   "pregunta": "En la celebración de la vista del juicio que se convoque para resolver las cuestiones planteadas por D. Carlos García Valle en su demanda:",
+   "opciones": {
+    "A": "Las partes no están obligadas a concurrir por sí mismas, siempre que asista su Procurador.",
+    "B": "El Juez, de oficio, puede acordar que las actuaciones sean reservadas.",
+    "C": "No existe trámite de conclusiones orales por las partes.",
+    "D": "El Juez, a instancia de parte, puede acordar que se celebre a puerta cerrada."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 118,
+   "pregunta": "Respecto a la prueba que se haya de practicar en relación con la demanda formulada por D. Carlos García Valle, ¿Cuál de las siguientes afirmaciones es incorrecta?:",
+   "opciones": {
+    "A": "El Juez puede acordar, de oficio, cuantas pruebas estime pertinentes.",
+    "B": "El Juez no está vinculado a las disposiciones de la Ley de Enjuiciamiento Civil en materia de fuerza probatoria de los documentos públicos.",
+    "C": "La conformidad de las partes sobre los hechos vinculará al Juez.",
+    "D": "Si se acordase la exploración del menor, el Juez podría recabar el auxilio de especialistas, si fuera necesario."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 119,
+   "pregunta": "Dos días antes de la celebración del juicio, se presenta en el Juzgado un escrito suscrito por los Procuradores de D. Carlos García Valle y Dª Sandra Salvador de la Cruz en el que solicitan la suspensión del procedimiento para someterse a mediación. En este caso:",
+   "opciones": {
+    "A": "El Juez no acordará la suspensión, pues la mediación no es admisible en este procedimiento.",
+    "B": "El Juez acordará la suspensión mediante auto siempre que no perjudique al interés general o a tercero y que el plazo de suspensión no supere los sesenta días.",
+    "C": "El Letrado de la Administración de Justicia no acordará la suspensión, pues la mediación no es admisible en este procedimiento.",
+    "D": "El Letrado de la Administración de Justicia acordará la suspensión mediante decreto siempre que no perjudique al interés general o a tercero y que el plazo de suspensión no supere los sesenta días."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 120,
+   "pregunta": "Si dos días antes de la celebración del juicio, el Procurador de D. Carlos García Valle presentase un escrito renunciando a la acción:",
+   "opciones": {
+    "A": "Se dará traslado a Dª Sandra Salvador de la Cruz por plazo de diez días.",
+    "B": "El Juez dictará auto mandando seguir el proceso adelante.",
+    "C": "El Letrado de la Administración de Justicia dictará decreto acordando el sobreseimiento.",
+    "D": "El Juez dictará auto acordando el sobreseimiento."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 121,
+   "pregunta": "Celebrado el juicio y practicadas las pruebas, el Juez dicta sentencia estimando la demanda formulada por D. Carlos Garcia Valle y acordando todas las medidas solicitadas. El Procurador de Dª Sandra Salvador de la Cruz interpone en tiempo y forma recurso de apelación contra la sentencia dictada. En este caso:",
+   "opciones": {
+    "A": "En el plazo de tres días, el Juez tendrá por interpuesto el recurso.",
+    "B": "En el plazo de tres días, el Letrado de la Administración de Justicia tendrá por interpuesto el recurso.",
+    "C": "En el plazo de cinco días, el Juez tendrá por interpuesto el recurso.",
+    "D": "En el plazo de cinco días, el Letrado de la Administración de Justicia tendrá por interpuesto el recurso."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 122,
+   "pregunta": "La representación de Dª Sandra Salvador de la Cruz presenta demanda ejecutiva, porque D. Carlos García Valle impide el cumplimiento del régimen de visitas, y lleva tres meses sin ver al menor pues el padre no acude al punto de encuentro con Diego. ¿Cuál de las siguientes afirmaciones es correcta en relación con esa demanda ejecutiva?:",
+   "opciones": {
+    "A": "No se practicará el requerimiento a D. Carlos García Valle.",
+    "B": "Podrá imponerse a D. Carlos García Valle una multa única que oscilará entre 60 y 60.000 Euros.",
+    "C": "El incumplimiento reiterado por parte de D. Carlos García Valle puede dar lugar a la modificación del régimen de guarda y visitas.",
+    "D": "Dª Sandra Salvador de la Cruz puede solicitar la sustitución del cumplimiento de la obligación por el equivalente pecuniario."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 123,
+   "pregunta": "D. Carlos García Valle quiere que el hijo menor Diego reciba un tratamiento experimental cuyos gastos no se encuentran cubiertos por la Seguridad Social y que ascienden a 30.000 Euros, y pretende que Dª Sandra Salvador de la Cruz abone el 50% del tratamiento. ¿Cómo deberá formular su pretensión?:",
+   "opciones": {
+    "A": "En una demanda ejecutiva.",
+    "B": "En un juicio ordinario.",
+    "C": "En un expediente de jurisdicción voluntaria.",
+    "D": "Presentando un escrito solicitando la declaración de gasto extraordinario."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 124,
+   "pregunta": "Dª Sandra Salvador de la Cruz y D. Carlos García Valle son propietarios al 50% de la vivienda que fue el domicilio familiar, sito en Madrid, y Dª Sandra quiere que se extinga el proindiviso. ¿A cuál de los siguientes procedimientos puede acudir para formular su pretensión?:",
+   "opciones": {
+    "A": "Juicio ordinario.",
+    "B": "Ejecución de título no judicial.",
+    "C": "Liquidación sociedad de gananciales.",
+    "D": "División de la herencia."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 125,
+   "pregunta": "Una vez finalizado el procedimiento seguido en virtud de la demanda interpuesta por",
+   "opciones": {
+    "A": "Carlos García Valle, Dª Sandra Salvador de la Cruz presenta un escrito solicitando como medida cautelar urgente la prohibición de salida del territorio nacional del menor, salvo autorización judicial previa. Admitida a trámite la solicitud, y celebrada la comparecencia, el Juez dicta auto contra el que cabe interponer:",
+    "B": "Recurso de reposición.",
+    "C": "Recurso de apelación.",
+    "D": "Recurso de queja. d) No cabe interponer recurso alguno."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [
+    "d",
+    "a",
+    "b",
+    "c"
+   ],
+   "caso": 1
+  },
+  {
+   "numero": 126,
+   "pregunta": "Dª Sandra Salvador de la Cruz solicitó la concesión del beneficio de justicia gratuita, y la Comisión de Asistencia Jurídica Gratuita dicta resolución denegando su petición. La impugnación de esta resolución habrá de realizarse por escrito y de forma motivada:",
+   "opciones": {
+    "A": "En el plazo de diez días desde la notificación de la resolución o desde que haya sido conocida, ante el secretario de la Comisión de Asistencia Jurídica Gratuita.",
+    "B": "En el plazo de diez días desde la notificación de la resolución o desde que haya sido conocida, ante el Letrado de la Administración de Justicia del Juzgado competente.",
+    "C": "En el plazo de quince días desde la notificación de la resolución o desde que haya sido conocida, ante el secretario de la Comisión de Asistencia Jurídica Gratuita.",
+    "D": "En el plazo de quince días desde la notificación de la resolución o desde que haya sido conocida, ante el Letrado de la Administración de Justicia del Juzgado competente."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 1
+  }
+ ],
+ "avisos": []
+}

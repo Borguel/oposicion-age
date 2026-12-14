@@ -40,13 +40,21 @@ def _init():
     return firestore.client()
 
 
-def _prompt(d, texto_legal):
+def _prompt(d, texto_legal, general=False):
     opciones = "\n".join(f"{k}) {v}" for k, v in d["opciones"].items())
+    cabecera = (
+        "Una pregunta de un examen oficial de 2017-2022 se redactó con la normativa de entonces, antes de reformas "
+        "como la Ley 8/2021 (capacidad jurídica), la LO 8/2021, la Ley 4/2023, el RDL 6/2023 (digitalización), la Ley "
+        "Orgánica 1/2025 (Tribunales de Instancia, que sustituye los juzgados por Secciones) y otras. Con el TEXTO LEGAL "
+        "VIGENTE que sigue, decide si la respuesta oficial SIGUE siendo correcta con la norma actual."
+    ) if general else (
+        "Una pregunta de un examen oficial de 2024-2025 se redactó antes de la Ley Orgánica 1/2025, de medidas en "
+        "materia de eficiencia del Servicio Público de Justicia, que sustituye los juzgados por Secciones de los "
+        "Tribunales de Instancia. Con el TEXTO LEGAL VIGENTE que sigue, decide si la respuesta oficial SIGUE siendo "
+        "correcta con la norma actual."
+    )
     return (
-        "Eres letrado de la Administración de Justicia. Una pregunta de un examen oficial de 2024-2025 se redactó "
-        "antes de la Ley Orgánica 1/2025, de medidas en materia de eficiencia del Servicio Público de Justicia, que "
-        "sustituye los juzgados por Secciones de los Tribunales de Instancia. Con el TEXTO LEGAL VIGENTE que sigue, "
-        "decide si la respuesta oficial SIGUE siendo correcta con la norma actual.\n\n"
+        "Eres letrado de la Administración de Justicia. " + cabecera + "\n\n"
         f"TEXTO LEGAL VIGENTE:\n{texto_legal or '(no disponible: usa solo la pregunta y decide «dudosa» si no puedes afirmarlo)'}\n\n"
         f"PREGUNTA: {d['pregunta']}\n{opciones}\nRespuesta oficial: {d['respuesta_correcta']}\n\n"
         'Responde SOLO con JSON: {"veredicto": "vigente" | "obsoleta" | "dudosa", "motivo": "una frase con el '
@@ -56,9 +64,15 @@ def _prompt(d, texto_legal):
     )
 
 
-def main():
+def main(general=None):
+    """general: expresión regular sobre la convocatoria (p. ej. «^JUS/»): revisa TODAS las preguntas de esas
+    convocatorias antiguas, no solo las afectadas por la LO 1/2025."""
     db = _init()
-    docs = [(c, i, d) for c, i, d in carga.construir_documentos() if d.get("revisar_vigencia")]
+    if general:
+        docs = [(c, i, d) for c, i, d in carga.construir_documentos()
+                if d.get("tipo") == "pregunta" and not d.get("anulada") and re.search(general, d.get("convocatoria", ""))]
+    else:
+        docs = [(c, i, d) for c, i, d in carga.construir_documentos() if d.get("revisar_vigencia")]
     print(f"Preguntas a revisar: {len(docs)}")
 
     def revisar(item):
@@ -66,7 +80,7 @@ def main():
         opos = OPOSICION[col]
         sub = _subbloques_del_tema(db, opos, d.get("tema_id"))
         texto = _texto_legal_para_pregunta(sub, d["pregunta"], d["opciones"]) if sub else None
-        bruto = call_deepseek_api(messages=[{"role": "user", "content": _prompt(d, texto)}], temperature=0.0,
+        bruto = call_deepseek_api(messages=[{"role": "user", "content": _prompt(d, texto, bool(general))}], temperature=0.0,
                                   max_tokens=2500, response_format_json=True, model="deepseek-v4-pro",
                                   contexto=f"vigencia {doc_id}")
         try:
@@ -84,4 +98,7 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--general", help="regex de convocatoria: revisa todas sus preguntas (p. ej. '^JUS/')")
+    sys.exit(main(ap.parse_args().general))

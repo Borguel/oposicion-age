@@ -1,0 +1,320 @@
+{
+ "cuerpo": "Gestión Procesal y Administrativa (A2)",
+ "convocatoria": "JUS/1327/2022 (estabilización)",
+ "examen": "incidencias",
+ "ejercicio": "2",
+ "modelo": "",
+ "notas": "caso práctico",
+ "enunciado_caso": "MINISTERIODELAPRESIDENCIA,JUSTICIAYRELACIONESCONLASCORTES Convocatoria:OrdenJUS/1327/2022,de28dediciembre. PruebasselectivasparaingresoenelCuerpodeGestiónProcesalyAdministrativadela AdministracióndeJusticia.Accesolibre Sistemadeconcursooposición. EXAMENDEINCIDENCIAS SegundoEjercicio Día24deabrilde2024 INSTRUCCIONES: 1. Utiliceexclusivamentebolígrafonegrooazul.Leadetenidamenteantesdecomenzarlasinstruccionesquefiguranal dorsodelahojaderespuestas. 2. NOABRAESTECUESTIONARIOHASTAQUESELEINDIQUE. 3. Todaslaspreguntasdeestecuestionariotienenelmismovaloryunasolarespuestacorrecta. 4. Secalificaráde0a15puntos.Sólosecalificaránlasrespuestasmarcadasenla“Hojaderespuestas”ysiemprequese tenganencuentaestasinstruccionesylascontenidasenlapropiahojaderespuestas. 5. Laspreguntasacertadassevaloraráncon0,75puntosylaspreguntasnoacertadasylasquecontenganrespuestas múltiplesdescontarán0,15puntos.Laspreguntasnocontestadasnoseránpuntuadas. 6. Compruebesiemprequeelnúmeroderespuestaqueseñaleenla“Hojaderespuestas”eselquecorrespondeconel númerodepreguntadeestecuestionario(dela105ala126). 7. Tengaencuentaquelaspreguntas125a126sondereservaysóloseránpuntuadasencasodeanulacionesysiguiendo elordenqueexpresamenteseindicaenelenunciadodecadapregunta. 8. Recuerdequeeltiempoderealizacióndeesteejercicioesde60minutos. 9. Noolvidefirmarenlahojaderespuestasenellugarreservadoalefecto. -Abreviaturasutilizadas:LOPJ(LeyOrgánica6/1985,de1dejulio,delPoderJudicial),LEC:(LeydeEnjuiciamientoCivil), LECrim(LeydeEnjuiciamientoCriminal),LJCA(Ley29/1998,de13dejulio,reguladoradelaJurisdicciónContenciosoadministrativa),LJV(LeydelaJurisdicciónVoluntaria),LJS(LeyreguladoradelaJurisdicciónSocial),CGPJ(ConsejoGeneral delPoderJudicial)yLAJ(LetradodelaAdmón.deJusticia). EstecuestionarioespropiedaddelMinisteriodelaPresidencia,JusticiayRelacionesconlasCortes.Nosepermitela reproduccióntotaloparcialdeestecuestionarioinclusocitandolaprocedencia. El Juzgado de lo Penal 1 de Móstoles ha dictado sentencia condenatoria en el procedimiento abreviado 5500/23 por delito de estafa, siendo condenados DON MIGUEL B.H a la pena de 2 años y 3 días de prisión; DON JOAQUÍN G.S. a la pena de doce meses multa con cuota diaria de 5 euros, y a que ambos indemnicen de manera solidaria a DOÑA ELISA L.M en la cantidad de 100.000 euros por daños y perjuicios.",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "DON MIGUEL B.H. estuvo detenido, interesándose por el Ministerio Fiscal a la vista de su hoja histórico penal, la prisión provisional. Para ello se convocó audiencia al amparo del artículo 505 de la LECrim. ¿Qué plazo prevé la LECrim para su celebración?:",
+   "opciones": {
+    "A": "En el plazo más breve posible dentro de las 48 horas siguientes a la puesta del detenido a disposición judicial.",
+    "B": "En el plazo más breve posible dentro de las 72 horas siguientes a la puesta del detenido a disposición policial.",
+    "C": "En el plazo más breve posible dentro de las 72 horas siguientes a la puesta del detenido a disposición judicial.",
+    "D": "En el plazo más breve posible dentro de las 24 horas siguientes a la puesta del detenido a disposición judicial.."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "Celebrada la audiencia, se decretó prisión provisional para DON MIGUEL B.H, resolución con la que ni él ni su propia defensa están de acuerdo. ¿Qué recurso cabe frente a la misma, según el artículo 507 de la LECrim?:",
+   "opciones": {
+    "A": "Recurso de anulación.",
+    "B": "Recurso de reforma.",
+    "C": "Recurso de apelación.",
+    "D": "Recurso de casación.."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "En su caso, ¿qué plazo prevé la LECrim para resolver tal recurso?:",
+   "opciones": {
+    "A": "No establece plazo alguno.",
+    "B": "Plazo máximo de 10 días.",
+    "C": "Plazo máximo de 5 días.",
+    "D": "Plazo máximo de 30 días."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "En el caso en el que la conducta delictiva estuviera encuadrada en los delitos enjuiciables vía sumario, no procedimiento abreviado, según el artículo 659 de la LECrim, y el magistrado dictara auto que admite la prueba pericial y la documental propuesta por DON JOAQUIN G.S. ¿Qué recurso cabe interponer frente a la parte del auto que admite la misma?:",
+   "opciones": {
+    "A": "Recurso de reforma.",
+    "B": "Recurso de apelación.",
+    "C": "No cabe interponer recurso alguno.",
+    "D": "Recurso de casación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "El magistrado, para el mismo caso en que se enjuiciara por sumario, deniega la prueba testifical que ha propuesto DON MIGUEL B.H. al amparo del artículo 659 de la LECrim. En este caso, ¿qué recurso podría interponer frente a la parte del auto que rechaza tal prueba?:",
+   "opciones": {
+    "A": "Recurso de apelación.",
+    "B": "Recurso de casación, si se prepara oportunamente con la correspondiente protesta.",
+    "C": "Recurso de apelación, si se prepara oportunamente con la correspondiente protesta.",
+    "D": "No cabe interponer recurso alguno."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "Una vez las actuaciones fueron remitidas por el Juzgado de Instrucción al Juzgado de lo Penal 1 de Móstoles y se encontraron a su disposición, el juez examinó las pruebas propuestas y dictó auto admitiendo las pertinentes y rechazando las demás. Los acusados, no estando conformes con dicho auto, según dispone el artículo 785 de la LECrim, podrán:",
+   "opciones": {
+    "A": "Interponer recurso de reforma.",
+    "B": "Interponer recurso de apelación.",
+    "C": "Interponer recurso de reforma, y si es desestimado, pueden reproducir su petición al inicio de las sesiones del juicio oral.",
+    "D": "No podrán interponer recurso alguno, sin perjuicio de reproducir su petición al inicio de las sesiones del juicio oral."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "Llegado el día señalado para la celebración del juicio oral, no comparece un testigo de cargo debidamente citado y cuya declaración se considera necesaria por el Tribunal, ¿qué ocurrirá en este caso?:",
+   "opciones": {
+    "A": "Procederá la suspensión del juicio oral en todo caso.",
+    "B": "El Tribunal acordará según informe del Ministerio Fiscal.",
+    "C": "El Tribunal acordará la continuación del juicio y la práctica de las demás pruebas y después que se hayan hecho, se suspenderá hasta que comparezca el testigo ausente.",
+    "D": "Cuando el testigo no hubiere comparecido por imposibilidad y así lo soliciten todas las partes del juicio, el presidente designará a uno de los individuos del mismo para que, constituyéndose en la residencia del testigo, si la tuviere en el lugar del juicio, puedan las partes hacerle las preguntas que consideren oportunas."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "La sentencia condenatoria dictada por el Juzgado de lo Penal 1 de Móstoles es recurrida por los condenados, ¿con qué plazo cuentan para la interposición del recurso de apelación?:",
+   "opciones": {
+    "A": "Cinco días desde aquel en que se les hubiere notificado la sentencia.",
+    "B": "Diez días desde aquel en que se les hubiere notificado la sentencia.",
+    "C": "Veinte días desde aquel en que se les hubiere notificado la sentencia.",
+    "D": "Treinta días desde aquel en que se les hubiere notificado la sentencia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "La defensa de DON MIGUEL B.H, desea pedir copia de los soportes en los que se hayan grabado las sesiones del juicio. Indique la respuesta correcta:",
+   "opciones": {
+    "A": "Esta solicitud puede efectuarla dentro de todo el plazo otorgado para la interposición del recurso.",
+    "B": "Esta solicitud provocará la suspensión del plazo para la interposición de los recursos de apelación para todas las partes.",
+    "C": "Esta solicitud debe efectuarse dentro de los cinco primeros días del plazo para la interposición del recurso.",
+    "D": "Esta solicitud provocará la suspensión del plazo para la interposición del recurso de apelación para la parte que lo solicite."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "Según el artículo 802 de la LECrim, la sentencia se dictará:",
+   "opciones": {
+    "A": "Dentro de los 10 días siguientes a la terminación de la vista.",
+    "B": "Dentro de los 5 días siguientes a la terminación de la vista.",
+    "C": "Dentro de los 3 días siguientes a la terminación de la vista.",
+    "D": "Dentro de los 5 días siguientes a la firma del acta que documenta la vista."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "La sentencia posee un pronunciamiento de responsabilidad civil de indemnización de 100.000 euros. La LECrim establece que los pronunciamientos sobre responsabilidad civil:",
+   "opciones": {
+    "A": "No podrán ser nunca susceptibles de ejecución provisional.",
+    "B": "Serán susceptibles de ejecución provisional con arreglo a lo dispuesto en la LEC.",
+    "C": "Se ejecutarán tras el cumplimiento de las responsabilidades penales, sin que quepa ejecución provisional durante ese período.",
+    "D": "Serán susceptibles de ejecución con arreglo a lo dispuesto en la LECrim.."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "DON JOAQUÍN G.S tiene reconocido el derecho a la asistencia jurídica gratuita, lo que implica que:",
+   "opciones": {
+    "A": "No podrá ser condenado en costas.",
+    "B": "Deberá ser defendido por abogado y procurador designados del turno de oficio.",
+    "C": "Podrá valerse de abogado y procurador de su elección.",
+    "D": "Después de terminada la causa y siendo condenado, no tendrá la obligación de satisfacer las costas, aunque viniera a mejor fortuna."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 117,
+   "pregunta": "Una vez aprobada la tasación de costas por el LAJ, se procederá a hacer efectivas las costas por la vía de apremio establecida en la LEC con los bienes de los que hubiesen sido condenados a su pago. Obtenida mediante embargo de las cuentas bancarias de DON MIGUEL B.H. cantidad suficiente para abonar las costas aprobadas en la tasación, esta cantidad:",
+   "opciones": {
+    "A": "Será aplicada al pago de las costas, aunque no se haya satisfecho todavía la indemnización de DOÑA ELISA L.M.",
+    "B": "Será aplicada al pago de las costas siempre que, al menos DON MIGUEL B.H haya satisfecho los 50.000 euros que le corresponde abonar de indemnización a DOÑA ELISA L.M.",
+    "C": "Será aplicada al pago de las costas una vez satisfechos los 100.000 euros de responsabilidad civil.",
+    "D": "No podrá aplicarse al pago de las costas puesto que contó con abogado y procurador designados del turno de oficio."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 118,
+   "pregunta": "En el supuesto en que la resolución confirmara la sentencia dictada. ¿a qué órgano le corresponde la ejecución de la misma?:",
+   "opciones": {
+    "A": "Al órgano judicial que hubiere resuelto el recurso interpuesto, en todo caso.",
+    "B": "Al órgano judicial que hubiere dictado la sentencia que sea firme, en todo caso.",
+    "C": "Al órgano superior jerárquico si el recurso confirma íntegramente el fallo de la sentencia.",
+    "D": "Al juzgado de lo penal que por turno corresponda una vez recibidos los autos y pasado por decanato."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 119,
+   "pregunta": "Durante la ejecución de la sentencia, se obtiene el embargo de la cantidad de 63.000 euros de una cuenta bancaria de la titularidad de DON JOAQUÍN G.S, de forma que:",
+   "opciones": {
+    "A": "Toda la cantidad obtenida podrá ser entregada a satisfacer la responsabilidad civil en favor de DOÑA ELISA L.M.",
+    "B": "Solo podrá aplicarse a satisfacer la responsabilidad civil en favor de DOÑA ELISA L.M. la cantidad de 50.000 euros, al haber sido condenado también a su pago DON MIGUEL B.H.",
+    "C": "La cantidad deberá ser retenida por el Juzgado y no podrá ser entregada a DOÑA ELISA L.M. hasta la obtención del total de la cantidad objeto de la condena.",
+    "D": "La cantidad deberá ser satisfecha por ambos condenados en proporción a la capacidad económica de cada uno."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 120,
+   "pregunta": "Previamente a la detención de DON MIGUEL B.H. se practicó en su domicilio una entrada y registro por el juzgado de guardia, con el fin de obtener los documentos en los que se fundamentaba la estafa. Durante el transcurso de la misma, DON MIGUEL B.H. y su esposa que se encontraban en el domicilio, mostraron su oposición y resistencia. En este caso la LECrim prevé en su artículo 569:",
+   "opciones": {
+    "A": "La imposibilidad inmediata de continuar con la diligencia.",
+    "B": "La paralización y nulidad de la diligencia, sin perjuicio de la desobediencia a la autoridad en que puedan incurrir.",
+    "C": "La responsabilidad por desobediencia a la autoridad, sin que por ello se deje de practicar la diligencia.",
+    "D": "La nulidad de la diligencia, previa constancia en el acta."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 121,
+   "pregunta": "Con respecto a DON JOAQUIN G.S., la sentencia fue dictada en ausencia y no fue apelada. A tenor del artículo 793.2 de la LECrim:",
+   "opciones": {
+    "A": "Puede ser recurrida en apelación desde ese momento.",
+    "B": "No puede ser recurrida, al no haberse apelado.",
+    "C": "Puede ser recurrida en anulación.",
+    "D": "Puede ser recurrida sólo en casación, al haber precluido el plazo para apelación."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 122,
+   "pregunta": "Tras un arduo proceso, fallece uno de los condenados, DON MIGUEL B.H., siendo que sus herederos se personan en la causa y en tiempo y forma plantean recurso de casación. ¿Están legitimados?:",
+   "opciones": {
+    "A": "No, al ser el recurso un acto personalísimo.",
+    "B": "Sólo en el caso de que se hubiera satisfecho toda la responsabilidad civil o garantizado la deuda.",
+    "C": "Sí, la LECrim los legitima a ello.",
+    "D": "Sí, pero sólo cuando el condenado hubiere cumplido una tercera parte de la pena."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 123,
+   "pregunta": "La esposa y viuda de DON MIGUEL B.H. decide recurrir en revisión la sentencia ya firme con objeto de rehabilitar la memoria de su difunto marido y de que se castigue al culpable. ¿Estaría legitimada en este caso para ello?:",
+   "opciones": {
+    "A": "No, sin perjuicio de que puedan hacerlo sus ascendientes o descendientes.",
+    "B": "Sí, la LECrim le reconoce legitimación.",
+    "C": "Sí, siempre que ejercite la acción conjuntamente con el resto de herederos.",
+    "D": "No, el Ministerio Fiscal, los ascendientes y descendientes son los únicos legitimados."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 124,
+   "pregunta": "DOÑA ELISA L.M., perjudicada por el delito, decide ejercitar la acción penal una vez iniciado el procedimiento:",
+   "opciones": {
+    "A": "Podrá hacerlo en cualquier momento anterior al inicio del juicio oral mediante la presentación de su escrito de calificación.",
+    "B": "Podrá hacerlo únicamente antes del trámite de calificación del delito, si bien ello no permitirá retrotraer ni reiterar las actuaciones ya practicadas antes de su personación.",
+    "C": "Podrá hacerlo hasta el inicio del juicio oral adhiriéndose al escrito de acusación formulado por el Ministerio Fiscal si se persona una vez transcurrido el término para formular escrito de acusación.",
+    "D": "Podrá hacerlo antes del trámite de calificación del delito, retrotrayéndose las actuaciones ya practicadas antes de su personación.."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 125,
+   "pregunta": "EnelcasodequeDOÑAELISAL.M.,personadaenelprocedimiento,hubieraejercitadolaacciónpenal:",
+   "opciones": {
+    "A": "Se entiende ejercitada también la acción civil en todo caso.",
+    "B": "Podrá reservarse expresamente el ejercicio de la acción civil para ejercitarla después de terminado el juicio criminal.",
+    "C": "Podrá renunciar expresamente al ejercicio de la acción civil sin que tal renuncia pueda ser revocada.",
+    "D": "Para ejercitar la acción civil deberá manifestarlo expresamente."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 126,
+   "pregunta": "¿Qué plazo prevé el artículo 243 de la LECrim para impugnación de la tasación de costas?:",
+   "opciones": {
+    "A": "Tres días al Ministerio Fiscal y la parte condenada al pago.",
+    "B": "Tres días al Ministerio Fiscal y cinco a la parte condenada al pago.",
+    "C": "Cinco días al Ministerio Fiscal y a la parte condenada al pago.",
+    "D": "Tres días a la parte condenada al pago."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": []
+}

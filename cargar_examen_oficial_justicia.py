@@ -140,7 +140,10 @@ def construir_documentos(dir_datos=DIR_DATOS):
                     doc["explicacion"] = explic[k]
                 if k in temas and temas[k].get("tema"):
                     doc["tema_id"] = temas[k]["tema"]
-                if activa and requiere_revision_vigencia(p):
+                # Convocatorias antiguas (JUS/…, 2017-2022): la ley ha cambiado mucho desde entonces, así que SOLO se publica
+                # lo que una revisión de vigencia ha dado por vigente; el resto va a «A revisar».
+                antigua = ex["convocatoria"].startswith("JUS/")
+                if activa and (requiere_revision_vigencia(p) or antigua):
                     decision = vigen.get(k)
                     estado = (decision or {}).get("estado")
                     doc["revisar_vigencia"] = decision is None
@@ -149,11 +152,13 @@ def construir_documentos(dir_datos=DIR_DATOS):
                     if estado == "obsoleta":
                         activa = False
                         doc["estado_revision"] = "descartada"
-                        doc["motivo_revision"] = (decision.get("nota") or "Obsoleta por la LO 1/2025")[:300]
+                        doc["motivo_revision"] = (decision.get("nota") or "Obsoleta por cambios normativos posteriores")[:300]
                     elif estado != "vigente":  # dudosa o aún sin revisar: no se publica, va a «A revisar»
                         activa = False
                         doc["estado_revision"] = "pendiente"
-                        doc["motivo_revision"] = ((decision or {}).get("nota") or "Vigencia sin revisar (LO 1/2025)")[:300]
+                        doc["motivo_revision"] = ((decision or {}).get("nota")
+                                                  or ("Convocatoria antigua: vigencia sin revisar" if antigua
+                                                      else "Vigencia sin revisar (LO 1/2025)"))[:300]
                 if activa and "PROVISIONAL" in (ex.get("notas") or "").upper():
                     # Solo existe la plantilla provisional: las respuestas pueden cambiar al publicarse la definitiva.
                     activa = False

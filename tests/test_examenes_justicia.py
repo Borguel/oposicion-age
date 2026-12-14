@@ -86,7 +86,7 @@ def test_etiquetado_por_norma_y_articulo():
 
 def test_los_datos_cargados_son_consistentes():
     ruta = os.path.join(carga.DIR_DATOS)
-    ficheros = [f for f in os.listdir(ruta) if f.startswith("justicia_gestion_")]
+    ficheros = [f for f in os.listdir(ruta) if f.startswith("justicia_gestion_pjc_")]  # 2024-2025
     assert len(ficheros) == 13
     for f in ficheros:
         with open(os.path.join(ruta, f), encoding="utf-8") as fh:
@@ -99,7 +99,8 @@ def test_los_datos_cargados_son_consistentes():
 
 
 def test_carga_anuladas_y_casos_no_entran_en_el_pool():
-    docs = [x for x in carga.construir_documentos() if x[0] == "examenes_oficiales_GESTION_PROCESAL"]
+    docs = [x for x in carga.construir_documentos()
+            if x[0] == "examenes_oficiales_GESTION_PROCESAL" and x[2]["convocatoria"].startswith("PJC/")]
     preguntas = [d for _c, _i, d in docs if d["tipo"] == "pregunta"]
     casos = [d for _c, _i, d in docs if d["tipo"] == "caso_practico"]
     assert len(casos) == 6 and all(d["activa"] is False for d in casos)
@@ -118,7 +119,8 @@ def test_decision_de_vigencia_reactiva(tmp_path):
     shutil.copytree(carga.DIR_DATOS, dest)
     os.remove(dest / "vigencia_gestion.json")  # sin decisiones, las preguntas marcadas quedan pendientes
     docs = carga.construir_documentos(str(dest))
-    marcada = next((i, d) for _c, i, d in docs if d.get("revisar_vigencia"))
+    marcada = next((i, d) for _c, i, d in docs if d.get("revisar_vigencia") and d["convocatoria"].startswith("PJC/")
+                   and d["examen"].endswith("(ordinario)"))
     numero = marcada[1]["numero"]
     clave = None
     for f in os.listdir(dest):
@@ -135,7 +137,7 @@ def test_decision_de_vigencia_reactiva(tmp_path):
 
 def test_decisiones_de_vigencia_reales_son_coherentes():
     docs = [d for c, _i, d in carga.construir_documentos()
-            if c == "examenes_oficiales_GESTION_PROCESAL" and d["tipo"] == "pregunta"]
+            if c == "examenes_oficiales_GESTION_PROCESAL" and d["tipo"] == "pregunta" and d["convocatoria"].startswith("PJC/")]
     assert not any(d.get("revisar_vigencia") for d in docs)  # todas las marcadas ya tienen decisión
     obsoletas = [d for d in docs if d.get("nota_vigencia") and not d["activa"] and not d["anulada"]]
     assert len(obsoletas) == 6
@@ -188,3 +190,29 @@ def test_la_inicial_de_un_nombre_propio_no_es_una_opcion():
 def test_plantilla_con_nº_en_minuscula_y_celda_anulada():
     r = ex.parsear_plantilla("nº 1\nC\nnº 2\nANULADA\nnº 3\nA\n")
     assert r == {1: "C", 2: None, 3: "A"}
+
+
+def test_plantilla_con_reserva_numerada_desde_uno_no_pisa_las_primeras_respuestas():
+    texto = "\n".join(f"nº {n}\nA" for n in range(1, 101)) + "\nRESERVA\n" + "\n".join(f"nº {n}\nD" for n in (1, 2, 3, 4))
+    r = ex.parsear_plantilla(texto)
+    assert all(r[n] == "A" for n in range(1, 101))
+    assert [r[n] for n in (101, 102, 103, 104)] == ["D"] * 4
+
+
+def test_un_modelo_b_que_no_concuerda_con_el_a_excluye_el_examen(tmp_path):
+    # contraste A/B: más de 3 discrepancias y >5 % => la plantilla no corresponde al cuadernillo
+    pa = [{"numero": n, "pregunta": f"Pregunta {n}", "opciones": {k: f"{k}{n}" for k in "ABCD"}} for n in range(1, 21)]
+    pb = [dict(p, numero=p["numero"] + 100) for p in pa]
+    ra = {p["numero"]: "A" for p in pa}
+    rb = {p["numero"]: "B" for p in pb}
+    ok, disc, sin = ex.comprobar_modelo_b(pa, ra, pb, rb)
+    assert ok == 20 and len(disc) == 20 and not sin
+
+
+def test_convocatorias_antiguas_solo_se_publican_con_decision_de_vigencia(tmp_path):
+    import shutil
+    dest = tmp_path / "j"
+    shutil.copytree(carga.DIR_DATOS, dest)
+    docs = [d for _c, _i, d in carga.construir_documentos(str(dest))
+            if d["tipo"] == "pregunta" and d["convocatoria"].startswith("JUS/") and not d["anulada"]]
+    assert docs and all(not d["activa"] and d.get("estado_revision") == "pendiente" for d in docs)

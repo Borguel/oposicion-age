@@ -25,6 +25,7 @@ import csv
 import json
 import os
 import re
+import subprocess  # nosec B404
 import sys
 import unicodedata
 
@@ -56,6 +57,11 @@ ACUERDOS = {
     ("tramitacion", "PJC/1549/2025", "ordinario", "3"): {"A": {117, 129}, "B": {130, 122}},
 }
 
+# Preguntas de reserva que la plantilla/cuadernillo no marcan de forma legible (se anotan a mano tras leer el PDF).
+RESERVAS_EXTRA = {
+    ("gestion", "JUS/1165/2017", "ordinario", "2"): {125, 126},
+}
+
 # Correcciones de plantilla indicadas en el acuerdo (pregunta A / pregunta B).
 # Solo documentan lo que el acuerdo dice haber corregido; manda la plantilla
 # definitiva.
@@ -81,6 +87,30 @@ def _proporcion_espacios(texto):
     return texto.count(" ") / letras if letras else 0.0
 
 
+def _texto_por_huecos(doc, hueco=0.17):
+    """Reconstruye el texto insertando un espacio donde hay un hueco visible entre dos letras (PDF sin glifos de espacio)."""
+    lineas = []
+    for pagina in doc:
+        for bloque in pagina.get_text("rawdict")["blocks"]:
+            for linea in bloque.get("lines", []):
+                trozo, previo = [], None
+                for span in linea["spans"]:
+                    tam = span["size"] or 1
+                    for ch in span["chars"]:
+                        x0, x1 = ch["bbox"][0], ch["bbox"][2]
+                        if ch["c"] == " ":
+                            if trozo and trozo[-1] != " ":
+                                trozo.append(" ")
+                            previo = x1
+                            continue
+                        if previo is not None and trozo and trozo[-1] != " " and (x0 - previo) > hueco * tam:
+                            trozo.append(" ")
+                        trozo.append(ch["c"])
+                        previo = x1
+                lineas.append("".join(trozo))
+    return "\n".join(lineas)
+
+
 def texto_pdf(ruta, quitar_espacios_falsos=False):
     with fitz.open(ruta) as doc:
         if not quitar_espacios_falsos:
@@ -99,6 +129,8 @@ def texto_pdf(ruta, quitar_espacios_falsos=False):
                             trozo.append(ch["c"])
                     lineas.append("".join(trozo))
         sin_falsos = "\n".join(lineas)
+        if _proporcion_espacios(sin_falsos) < 0.08 and _proporcion_espacios(normal) < 0.08:
+            return _texto_por_huecos(doc)  # el PDF no trae caracteres de espacio: se deducen de los huecos entre letras
         # En algunos cuadernillos (Tramitación 2024-2025) TODOS los espacios son de anchura estrecha: quitarlos
         # dejaría las palabras pegadas. El español normal tiene ~0,16 espacios por letra.
         if _proporcion_espacios(sin_falsos) < 0.10 <= _proporcion_espacios(normal):
@@ -248,6 +280,10 @@ def parsear_cuadernillo(texto):
     salida = []
     for p in preguntas:
         opciones = {k.upper(): unir(v) for k, v in p["opciones_partes"].items()}
+        # «(Pregunta Reserva 1) …»: rótulo de las preguntas de reserva de las convocatorias antiguas
+        if p["enun_partes"] and re.match(r"^\(\s*Pregunta\s+Reserva\s*\d*\s*\)", p["enun_partes"][0], re.IGNORECASE):
+            p["enun_partes"][0] = re.sub(r"^\(\s*Pregunta\s+Reserva\s*\d*\s*\)\s*", "", p["enun_partes"][0], flags=re.IGNORECASE)
+            p["reserva_marcada"] = True
         salida.append({
             "numero": p["numero"],
             "pregunta": unir(p["enun_partes"]),
@@ -299,10 +335,20 @@ def parsear_plantilla(texto):
     fichas = [t for t in (_limpiar(x) for x in texto.splitlines()) if t]
     respuestas = {}
     i = 0
+    tras_reserva = False
+    base_reserva = None
     while i < len(fichas):
+        if re.fullmatch(r"(?:PREGUNTAS\s+DE\s+)?RESERVA\.?:?", fichas[i], re.IGNORECASE):
+            tras_reserva = True
         m = _NUM.match(fichas[i])
         if m:
             numero = int(m.group(1))
+            if tras_reserva and numero in respuestas:
+                # Algunas plantillas (JUS/1254/2022 incidencias) numeran la reserva «Nº 1…Nº 4» tras el rótulo RESERVA:
+                # son las preguntas 101…104; sin esto pisarían las respuestas de las preguntas 1 a 4.
+                if base_reserva is None:
+                    base_reserva = max(respuestas)
+                numero += base_reserva
             sig = fichas[i + 1] if i + 1 < len(fichas) else ""
             if re.fullmatch(r"[A-D]", sig):
                 respuestas[numero] = sig
@@ -321,7 +367,7 @@ def reservas_de_plantilla(texto):
     vistos, marcador = [], False
     reservas = set()
     for ficha in fichas:
-        if re.fullmatch(r"RESERVA\.?:?", ficha, re.IGNORECASE):
+        if re.fullmatch(r"(?:PREGUNTAS\s+DE\s+)?RESERVA\.?:?", ficha, re.IGNORECASE):
             marcador = True
             maximo = max(vistos) if vistos else 0
             continue
@@ -377,6 +423,47 @@ def cuerpo_de_fila(fila):
     return "".join(ch for ch in primera if not unicodedata.combining(ch))
 
 
+def texto_cuadernillo(raiz, campo):
+    """Texto del cuadernillo de una fila del índice. Varias rutas separadas por « | »: se ignoran las «descartado»
+    (versiones anuladas por el Ministerio) y el resto se concatena (p. ej. planteamiento del caso + preguntas)."""
+    rutas = [r.strip() for r in campo.split(" | ") if r.strip() and "descartado" not in r]
+    return "\n".join(texto_pdf(os.path.join(raiz, r), True) for r in rutas)
+
+
+def texto_poppler(ruta):
+    """Texto con `pdftotext` (poppler): sigue mejor el orden de lectura cuando el número de pregunta va en otra columna."""
+    r = subprocess.run(["pdftotext", ruta, "-"], capture_output=True, text=True, check=True)  # nosec B603 B607
+    return r.stdout.replace("\x0c", "\n")
+
+
+def _calidad(cuaderno):
+    """Nº de preguntas bien formadas (enunciado y 4 opciones no vacías)."""
+    return sum(1 for p in cuaderno["preguntas"]
+               if p["pregunta"] and len(p["opciones"]) == 4 and all(p["opciones"].values()))
+
+
+def parsear_cuadernillo_robusto(raiz, campo):
+    """Parsea con PyMuPDF y, si alguna pregunta queda mal formada (números en otra columna, etc.), reintenta con
+    poppler y se queda con el resultado de más preguntas bien formadas."""
+    mejor = None
+    for lector in ("fitz", "poppler"):
+        try:
+            if lector == "fitz":
+                cuaderno = parsear_cuadernillo(texto_cuadernillo(raiz, campo))
+            else:
+                rutas = [r.strip() for r in campo.split(" | ") if r.strip() and "descartado" not in r]
+                cuaderno = parsear_cuadernillo("\n".join(texto_poppler(os.path.join(raiz, r)) for r in rutas))
+        except (ValueError, subprocess.SubprocessError, OSError):
+            continue
+        if mejor is None or _calidad(cuaderno) > _calidad(mejor):
+            mejor = cuaderno
+        if mejor and _calidad(mejor) == len(mejor["preguntas"]):
+            break
+    if mejor is None:
+        raise ValueError("No se encontró la primera pregunta en el cuadernillo")
+    return mejor
+
+
 def unir_plantillas(filas):
     """Índices de Tramitación: la plantilla va en una fila aparte (ejercicio «T») y cubre los tres ejercicios del
     modelo (numeración continua 1-104, 105-116, 117-140…). Copia esa plantilla en las filas de cada ejercicio.
@@ -406,9 +493,14 @@ def unir_plantillas(filas):
 
 def procesar_fila(raiz, fila):
     """Devuelve el dict del examen (modelo A) o None si la fila no es test."""
-    if not fila["plantilla_definitiva"] or not fila["cuadernillo"] or " | " in fila["cuadernillo"]:
+    if not fila["plantilla_definitiva"] and fila["cuadernillo"] and fila.get("plantilla_provisional"):
+        # sin definitiva publicada (p. ej. incidencias de 2017): se usa la provisional y las preguntas irán a «A revisar»
+        fila = dict(fila)
+        fila["plantilla_definitiva"] = fila["plantilla_provisional"].split(" | ")[-1].strip()
+        fila["notas"] = (fila["notas"] + "; " if fila["notas"] else "") + "PLANTILLA PROVISIONAL (aún no hay definitiva)"
+    if not fila["plantilla_definitiva"] or not fila["cuadernillo"]:
         return None  # tercer ejercicio (desarrollo), plantilla aún no publicada o cuadernillo no publicado
-    cuaderno = parsear_cuadernillo(texto_pdf(os.path.join(raiz, fila["cuadernillo"]), True))
+    cuaderno = parsear_cuadernillo_robusto(raiz, fila["cuadernillo"])
     texto_plantilla = texto_pdf(os.path.join(raiz, fila["plantilla_definitiva"]))
     resp = parsear_plantilla(texto_plantilla)
     reservas_pl = reservas_de_plantilla(texto_plantilla)
@@ -435,7 +527,8 @@ def procesar_fila(raiz, fila):
             "opciones": p["opciones"],
             "respuesta_correcta": letra,
             "anulada": anulada,
-            "reserva": bool(p["reserva_marcada"]) or n in reservas_pl or (n > 100 and fila["ejercicio"] == "1"),
+            "reserva": (bool(p["reserva_marcada"]) or n in reservas_pl or (n > 100 and fila["ejercicio"] == "1")
+                        or n in RESERVAS_EXTRA.get(clave, set())),
             "rotulos_raros": p["rotulos_raros"],
             **({"caso": p["caso"]} if p.get("caso") else {}),
         })
@@ -476,7 +569,11 @@ def extraer(raiz, salida=None, resumen=True, solo=None):
         if fila["modelo"] == "B":
             modelos_b[(fila["convocatoria"], fila["examen"], fila["ejercicio"])] = fila
             continue
-        r = procesar_fila(raiz, fila)
+        try:
+            r = procesar_fila(raiz, fila)
+        except ValueError as e:  # p. ej. cuadernillo escaneado (sin texto): requiere OCR
+            print(f"OMITIDO {fila['convocatoria']} {fila['examen']} ej{fila['ejercicio']} modelo {fila['modelo']}: {e}")
+            continue
         if r is None:
             continue
         resultados.append((fila, r))
@@ -485,11 +582,28 @@ def extraer(raiz, salida=None, resumen=True, solo=None):
         fb = modelos_b.get((fila["convocatoria"], fila["examen"], fila["ejercicio"]))
         if not fb:
             continue
-        cb = parsear_cuadernillo(texto_pdf(os.path.join(raiz, fb["cuadernillo"]), True))
+        if not fb["cuadernillo"]:  # el Ministerio no publicó el cuadernillo del modelo B: sin contraste A/B
+            r["avisos"].append("sin cuadernillo del modelo B: no se ha podido contrastar A/B (se confía en la plantilla definitiva)")
+            r["sin_contraste_b"] = True
+            continue
+        cb = parsear_cuadernillo_robusto(raiz, fb["cuadernillo"])
         rb = parsear_plantilla(texto_pdf(os.path.join(raiz, fb["plantilla_definitiva"])))
         ra = {p["numero"]: p["respuesta_correcta"] for p in r["preguntas"]}
         ok, disc, sin = comprobar_modelo_b(r["preguntas"], ra, cb["preguntas"], rb)
         r["comprobacion_modelo_b"] = {"emparejadas": ok, "discrepancias": disc, "sin_pareja": sin}
+
+    # Control de integridad: si el modelo B no concuerda con el A (más de 3 discrepancias y >5 %), la plantilla y el
+    # cuadernillo no son del mismo examen (p. ej. JUS/1327/2022: la carpeta trae el cuadernillo de PJC/64/2024).
+    # Ese examen NO se guarda: cargar respuestas que no corresponden a las preguntas sería inaceptable.
+    fiables = []
+    for fila, r in resultados:
+        cb = r.get("comprobacion_modelo_b")
+        if cb and len(cb["discrepancias"]) > max(3, 0.05 * len(r["preguntas"])):
+            print(f"EXCLUIDO {r['convocatoria']} {r['examen']} ej{r['ejercicio']}: {len(cb['discrepancias'])} discrepancias A/B "
+                  "(la plantilla no corresponde al cuadernillo)")
+            continue
+        fiables.append((fila, r))
+    resultados = fiables
 
     if resumen:
         for _fila, r in resultados:
