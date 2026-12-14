@@ -1,0 +1,704 @@
+"""Blog de Justicia en BORRADOR (noindex, sin enlaces, fuera del sitemap): un blog POR OPOSICIÓN (Gestión Procesal,
+Tramitación Procesal, Auxilio Judicial) más artículos generales de Justicia, y el selector de blog
+«Administración del Estado / Justicia».
+
+Todo sale de fuentes verificables:
+  * Orden PJC/1549/2025, de 22 de diciembre (BOE de 30-12-2025, BOE-A-2025-27053): plazas, distribución territorial,
+    tasas, requisitos, ejercicios, lenguas cooficiales, nombramiento (ver docs/bases-oposiciones-justicia.md).
+  * Exámenes oficiales del Ministerio de Justicia ya cargados (datos_examenes/justicia/): preguntas, plantillas,
+    reparto por temas y decisiones de vigencia.
+Nada de sueldos, notas de corte ni calendarios históricos hasta tener el documento oficial (ver docs/pendientes-justicia.md).
+
+Salida (todo bajo frontend/borrador-oposiciones/):
+  blog/index.html                          selector (Estado / Justicia)
+  blog/administracion-del-estado/          listado actual del blog, con filtro por oposición
+  blog/justicia/                           listado de Justicia, con filtro por oposición
+  blog/<slug>/index.html                   artículos (los de este módulo y los de generar_contenido_justicia)
+
+Al LIBERAR Justicia: sustituir /blog/index.html por el selector, mover el listado actual a
+/blog/administracion-del-estado/, mover las carpetas de artículos a /blog/<slug>/, quitar el noindex y el aviso de
+borrador, y enlazar desde el menú, el sitemap y las guías (ver docs/pendientes-justicia.md).
+"""
+import json
+import math
+import os
+import re
+
+import generar_contenido_justicia as g
+from generar_contenido_justicia import (BASES, CITA_BASES, CONVOCATORIAS, CUERPOS, DESTINO, GRUPOS, RAIZ, SITIO,
+                                        _n, aviso, breadcrumb, cabecera, e, estadisticas, h2, min_aciertos, tabla,
+                                        temas_de)
+
+CLAVES = {"gestion-procesal": "GESTION", "tramitacion-procesal": "TRAMITACION", "auxilio-judicial": "AUXILIO"}
+SLUGS = list(CUERPOS)
+
+# ---------------------------------------------------------------------------
+# Datos de la convocatoria (Orden PJC/1549/2025): anexo II (distribución territorial) y base 5.4 (tasas)
+# ---------------------------------------------------------------------------
+# (ámbito, (general, reserva) Gestión, Tramitación, Auxilio)
+AMBITOS = [
+    ("Andalucía", (84, 10), (117, 13), (47, 5)),
+    ("Aragón", (20, 2), (32, 4), (28, 3)),
+    ("Asturias", (23, 3), (34, 4), (8, 1)),
+    ("Canarias", (39, 4), (65, 7), (26, 3)),
+    ("Cantabria", (4, 0), (15, 2), (1, 0)),
+    ("Cataluña", (112, 12), (163, 18), (10, 2)),
+    ("Comunidad Valenciana", (74, 8), (91, 10), (27, 3)),
+    ("Galicia", (0, 0), (31, 3), (23, 3)),
+    ("La Rioja", (9, 1), (11, 1), (8, 0)),
+    ("Madrid", (142, 17), (221, 25), (88, 10)),
+    ("Navarra", (26, 3), (28, 3), (22, 3)),
+    ("País Vasco", (20, 2), (42, 5), (13, 1)),
+    ("Ministerio de la Presidencia, Justicia y Relaciones con las Cortes", (99, 11), (189, 21), (81, 9)),
+]
+INDICE = {"gestion-procesal": 0, "tramitacion-procesal": 1, "auxilio-judicial": 2}
+TASAS = {"gestion-procesal": ("23,33", "11,67"), "tramitacion-procesal": ("15,57", "7,79"), "auxilio-judicial": ("11,66", "5,83")}
+TITULACION = {
+    "gestion-procesal": "Grado, Licenciatura, Diplomatura universitaria, Ingeniería Técnica, Arquitectura Técnica o equivalente (o estar en condiciones de obtenerlo)",
+    "tramitacion-procesal": "Bachillerato o equivalente (o estar en condiciones de obtenerlo)",
+    "auxilio-judicial": "Graduado en Educación Secundaria Obligatoria o equivalente (o estar en condiciones de obtenerlo)",
+}
+TEMAS_EJ1 = {"gestion-procesal": "los 68 temas del programa", "tramitacion-procesal": "los temas 1 a 31", "auxilio-judicial": "los 26 temas del programa"}
+
+
+def plazas(slug):
+    i = INDICE[slug]
+    gen = sum(a[1 + i][0] for a in AMBITOS)
+    res = sum(a[1 + i][1] for a in AMBITOS)
+    return gen + res, gen, res
+
+
+def filas_ambitos(slug):
+    i = INDICE[slug]
+    return [(a[0], a[1 + i][0], a[1 + i][1], a[1 + i][0] + a[1 + i][1]) for a in AMBITOS]
+
+
+# ---------------------------------------------------------------------------
+# Plantilla de artículo con FAQ
+# ---------------------------------------------------------------------------
+def articulo_faq(slug, titulo, descripcion, etiqueta, intro, cuerpo_html, faqs=(), cta_href="/borrador-oposiciones/"):
+    ld = breadcrumb([("Inicio", f"{SITIO}/"), ("Blog", f"{SITIO}/blog/"), (titulo, f"{SITIO}/borrador-oposiciones/blog/{slug}/")])
+    if faqs:
+        entidades = ",\n".join(
+            '    {\n      "@type": "Question",\n      "name": %s,\n      "acceptedAnswer": {\n        "@type": "Answer",\n        "text": %s\n      }\n    }'
+            % (json.dumps(q, ensure_ascii=False), json.dumps(re.sub(r"<[^>]+>", "", a), ensure_ascii=False)) for q, a in faqs)
+        ld += ('  <script type="application/ld+json">\n{\n  "@context": "https://schema.org",\n  "@type": "FAQPage",\n  "mainEntity": [\n'
+               f'{entidades}\n  ]\n}}\n  </script>\n')
+    h = cabecera(titulo, descripcion, f"blog/{slug}", ld)
+    h += f'''    <p class="guia-migas"><a href="/">Inicio</a> / <a href="/blog/">Blog</a> / {e(titulo)}</p>
+    <span class="guia-hero-etiqueta">{e(etiqueta)}</span>
+    <h1>{e(titulo)}</h1>
+    <p class="guia-intro">{intro}</p>
+'''
+    h += g.AVISO_BORRADOR + cuerpo_html
+    if faqs:
+        h += h2("informacion", "Preguntas frecuentes")
+        for q, a in faqs:
+            h += f"    <h3>{e(q)}</h3>\n    <p>{a}</p>\n"
+    h += (f'    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/">Empezar gratis</a> '
+          f'<a class="age-btn age-btn-outline" href="{cta_href}">Ver las oposiciones</a></div>\n')
+    return h + g.PIE
+
+
+def esencial(items):
+    return h2("trofeo", "Lo esencial en 30 segundos") + "    <ul>\n" + "".join(f"      <li>{x}</li>\n" for x in items) + "    </ul>\n"
+
+
+def enlaces_cuerpo(slug, excepto=None):
+    """Lista de enlaces a los demás artículos del mismo cuerpo (dentro del blog del cuerpo)."""
+    filas = [a for a in registro() if CLAVES[slug] in a["cuerpos"] and a["slug"] != excepto]
+    if not filas:
+        return ""
+    h = h2("libros", f"Más sobre {CUERPOS[slug]['corto']}")
+    h += "    <ul>\n" + "".join(f'      <li><a href="/borrador-oposiciones/blog/{a["slug"]}/">{e(a["titulo"])}</a></li>\n' for a in filas) + "    </ul>\n"
+    return h
+
+
+# ---------------------------------------------------------------------------
+# 1) Convocatoria de cada cuerpo
+# ---------------------------------------------------------------------------
+def slug_convocatoria(slug):
+    return f"convocatoria-{slug}-orden-pjc-1549-2025"
+
+
+def blog_convocatoria(slug):
+    cu = CUERPOS[slug]
+    total, gen, res = plazas(slug)
+    tasa, tasa_fn = TASAS[slug]
+    ejercicios = BASES[slug]["ejercicios"]
+    n_ej = len(cu["ejercicios"])
+    assert total == BASES[slug]["plazas"] and res == BASES[slug]["reserva"]
+    corto = cu["corto"]
+    h = esencial([
+        f"<strong>Plazas:</strong> {total} de turno libre ({gen} de cupo general y {res} reservadas a personas con discapacidad igual o superior al 33 %), "
+        "repartidas entre el Ministerio de Justicia y 12 comunidades autónomas (Real Decreto 651/2025, OEP 2025).",
+        f"<strong>Tasa:</strong> {tasa} € ({tasa_fn} € para familias numerosas de categoría general). Exentas las personas con discapacidad ≥ 33 %, los demandantes de empleo en las condiciones de las bases y las familias numerosas de categoría especial.",
+        f"<strong>Título:</strong> {e(TITULACION[slug])}.",
+        "<strong>Solicitud:</strong> solo electrónica (modelo 790 en el servicio IPS, con certificado digital), en 20 días hábiles desde el día siguiente a la publicación en el BOE (30-12-2025).",
+        f"<strong>Examen:</strong> {n_ej} ejercicios eliminatorios el mismo día; el primero es un test de 100 preguntas en 100 minutos.",
+        "<strong>Importante:</strong> solo puedes concurrir por <strong>un ámbito territorial</strong> y no se puede cambiar después de presentar la solicitud.",
+    ])
+    h += h2("calendario", "Qué es esta convocatoria")
+    h += (f'    <p>La <strong>{CITA_BASES}</strong>, convoca conjuntamente los procesos selectivos de acceso libre a los cuerpos de Gestión Procesal y Administrativa ({BASES["gestion-procesal"]["plazas"]} plazas), '
+          f'Tramitación Procesal y Administrativa ({BASES["tramitacion-procesal"]["plazas"]}) y Auxilio Judicial ({BASES["auxilio-judicial"]["plazas"]}). '
+          f'Este artículo recoge lo que afecta al cuerpo de <strong>{e(cu["nombre"])}</strong> (grupo {cu["grupo"]}). '
+          'Los tres procesos se celebran el mismo día y a la misma hora, y el primer ejercicio se realiza dentro de los tres meses siguientes a la publicación (base 7.1).</p>\n')
+    h += aviso("Esta es la última convocatoria de turno libre de Justicia que tenemos publicada en el BOE y su plazo de solicitudes ya terminó. "
+               "Cuando se publique la siguiente actualizaremos este artículo y te avisaremos.")
+    h += h2("lista", "Requisitos para presentarte")
+    h += ('    <p>Hay que cumplirlos el último día del plazo de solicitudes y mantenerlos hasta la toma de posesión (bases 4.1 a 4.6):</p>\n'
+          '    <ul>\n'
+          '      <li><strong>Nacionalidad española.</strong></li>\n'
+          '      <li><strong>Edad:</strong> 16 años cumplidos y no haber alcanzado la edad legal de jubilación forzosa.</li>\n'
+          f'      <li><strong>Titulación:</strong> {e(TITULACION[slug])}. Si es extranjera, credencial de homologación o certificado de equivalencia.</li>\n'
+          '      <li><strong>Capacidad funcional</strong> para las funciones del cuerpo.</li>\n'
+          '      <li><strong>Habilitación:</strong> no haber sido condenado por delito doloso a pena privativa de libertad (salvo cancelación de antecedentes o rehabilitación), no estar separado del servicio de ninguna Administración ni inhabilitado, y no ser ya funcionario de carrera del mismo cuerpo.</li>\n'
+          '    </ul>\n')
+    h += h2("reloj", "El examen: ejercicios, tiempos y puntuación")
+    h += tabla(["Ejercicio", "Preguntas", "Tiempo", "Acierto / fallo", "Máximo", "Mínimo"],
+               [(n, f"{p} (+{r} reserva)", f"{m} min", f"+{_n(v)} / −{_n(pe)}", f"{_n(mx)} pts", f"{_n(mi)} pts") for n, p, r, m, v, pe, mx, mi in ejercicios])
+    h += "    <ul>\n"
+    for nombre, texto in cu["ejercicios"]:
+        h += f"      <li><strong>{e(nombre)}:</strong> {e(texto)}</li>\n"
+    h += "    </ul>\n"
+    h += ('    <p>Las preguntas en blanco no puntúan y las de respuesta múltiple cuentan como fallo. Si el Tribunal anula preguntas ordinarias, las sustituye por las de reserva por su orden. '
+          f'La nota final es la suma de {"los tres ejercicios" if n_ej == 3 else "los dos ejercicios"}.</p>\n')
+    h += '    <p><a href="/borrador-oposiciones/blog/como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima/">Cuántos aciertos necesitas para aprobar →</a></p>\n'
+    h += h2("mapa", "Plazas por ámbito territorial")
+    filas = filas_ambitos(slug)
+    h += tabla(["Ámbito", "Cupo general", "Reserva discapacidad", "Total"], filas + [("Total", gen, res, total)])
+    h += aviso("Anexo II de la Orden PJC/1549/2025. «Ámbito» es el territorio por el que concurres: el Ministerio de Justicia (territorio sin competencias transferidas) o una comunidad autónoma con competencias en medios personales. "
+               + ("Galicia no ofertaba plazas de Gestión Procesal en esta convocatoria. " if slug == "gestion-procesal" else "")
+               + "Las plazas desiertas de un ámbito no se acumulan a otro.")
+    h += h2("informacion", "Cómo elegir ámbito territorial")
+    h += ('    <ul>\n'
+          '      <li><strong>Solo puedes elegir uno</strong> y, si apruebas, el destino será <strong>obligatoriamente una vacante de ese ámbito</strong> (bases 1.1 y 1.3).</li>\n'
+          '      <li><strong>No se puede modificar</strong> una vez presentada la solicitud inicial (base 1.4).</li>\n'
+          '      <li>Puedes examinarte en una sede distinta a la de tu ámbito: el Ministerio puede agrupar territorios solo a efectos de organizar el examen.</li>\n'
+          '      <li>Si en un ámbito quedan plazas sin cubrir, el Ministerio puede hacer un <strong>llamamiento</strong> a quienes sacaron al menos el 50 % de la nota máxima del último ejercicio y no aprobaron, ordenados por su nota (base 1.3).</li>\n'
+          '      <li>En ámbitos con lengua cooficial o derecho civil propio se puede puntuar el conocimiento de la lengua, solo para ordenar a los aprobados de ese ámbito: <a href="/borrador-oposiciones/blog/lenguas-cooficiales-derecho-civil-foral-oposiciones-justicia/">cómo funciona</a>.</li>\n'
+          '    </ul>\n')
+    h += h2("lista", "Cómo inscribirte paso a paso")
+    h += ('    <ol>\n'
+          '      <li>Ten a mano un <strong>certificado digital</strong> de persona física (la solicitud es solo electrónica).</li>\n'
+          '      <li>Entra en el servicio de <strong>Inscripción en Pruebas Selectivas (IPS)</strong> del Punto de Acceso General y abre el modelo 790 de esta convocatoria.</li>\n'
+          f'      <li>Elige el <strong>cuerpo ({e(corto)})</strong>, el <strong>ámbito territorial</strong> y, si procede, el <strong>cupo de discapacidad</strong> (quien se presenta por el cupo de reserva solo puede presentarse por él).</li>\n'
+          '      <li>Adjunta, si procede, la documentación de exención o reducción de tasa y el dictamen técnico para adaptaciones por discapacidad.</li>\n'
+          f'      <li><strong>Paga la tasa</strong> en el mismo trámite ({tasa} €). Pagarla no sustituye a presentar la solicitud: sin solicitud en plazo quedas excluido.</li>\n'
+          '      <li>Guarda el justificante. Si hay una incidencia técnica, 060 o el formulario de incidencias del servicio IPS.</li>\n'
+          '    </ol>\n')
+    h += '    <p><a href="/borrador-oposiciones/blog/como-inscribirse-oposicion-justicia-ips-ambito-y-tasas/">Guía completa de inscripción en Justicia →</a></p>\n'
+    h += h2("graduacion", "Temario")
+    cu_bloques = ", ".join(f"{t} ({fin - ini + 1})" for t, ini, fin in cu["bloques"])
+    h += (f'    <p>El examen se basa en el programa oficial de la convocatoria: {len(cu["lista"])} temas en {len(cu["bloques"])} bloques — {e(cu_bloques)}. '
+          f'El primer ejercicio cubre {TEMAS_EJ1[slug]}. <a href="/borrador-oposiciones/{slug}/">Ver el temario completo →</a></p>\n')
+    h += h2("calendario", "Desempate y nombramiento")
+    h += ('    <p>Si hay empate en la nota total, se resuelve por la nota del primer ejercicio, luego del segundo'
+          + (", luego del tercero" if n_ej == 3 else "") +
+          ' y, por último, por la letra «U» del primer apellido (Resolución de 28 de julio de 2025 de la Secretaría de Estado de Función Pública). '
+          'Aprobar todos los ejercicios no basta: hay que quedar dentro del número de plazas de tu ámbito (base 7.4). '
+          'Los aprobados presentan documentación en 10 días hábiles y son nombrados funcionarios de carrera por orden del Ministerio, sin curso selectivo previsto en las bases.</p>\n')
+    h += '    <p><a href="/borrador-oposiciones/blog/que-pasa-despues-de-aprobar-oposicion-justicia/">Qué pasa después de aprobar →</a></p>\n'
+    h += enlaces_cuerpo(slug, slug_convocatoria(slug))
+    faqs = [
+        (f"¿Cuántas plazas tenía la convocatoria de {corto}?", f"{total} plazas de turno libre: {gen} de cupo general y {res} reservadas a personas con discapacidad igual o superior al 33 %, según la Orden PJC/1549/2025 (BOE de 30-12-2025)."),
+        (f"¿Cuánto cuesta presentarse a {corto}?", f"La tasa es de {tasa} euros ({tasa_fn} euros para familias numerosas de categoría general). Están exentas las personas con discapacidad igual o superior al 33 %, los demandantes de empleo que cumplan las condiciones de las bases y las familias numerosas de categoría especial."),
+        (f"¿Qué título hace falta para {corto}?", f"{TITULACION[slug][0].upper() + TITULACION[slug][1:]}."),
+        ("¿Puedo cambiar de ámbito territorial después de inscribirme?", "No. Las bases (1.4) establecen que no se admite modificar el ámbito territorial elegido una vez presentada la solicitud inicial, y que el destino será siempre dentro de ese ámbito."),
+        ("¿Hay curso selectivo?", "Las bases de la Orden PJC/1549/2025 no prevén curso selectivo: tras aprobar y presentar la documentación, los aspirantes son nombrados funcionarios de carrera mediante orden del Ministerio."),
+    ]
+    return slug_convocatoria(slug), articulo_faq(
+        slug_convocatoria(slug), f"Convocatoria {corto} (Orden PJC/1549/2025): plazas, tasa, requisitos y examen",
+        f"Todo sobre la última convocatoria de turno libre de {cu['nombre']}: {total} plazas por ámbito, tasa de {tasa} €, requisitos, ejercicios, cómo inscribirte y cómo elegir ámbito.",
+        "Convocatoria",
+        f"Resumen completo de la última convocatoria de turno libre de {e(cu['nombre'])}, leída directamente del BOE: plazas por comunidad, tasa, requisitos, ejercicios, inscripción y elección de ámbito.",
+        h, faqs)
+
+
+# ---------------------------------------------------------------------------
+# 2) Examen resuelto: 15 preguntas del primer ejercicio de PJC/1549/2025
+# ---------------------------------------------------------------------------
+def slug_examen(slug):
+    return f"examen-{slug}-pjc-1549-2025-preguntas-y-solucionario"
+
+
+def _preguntas_muestra(slug, conv="pjc_1549_2025", cuantas=15):
+    clave = g.CLAVE_ARCHIVO[slug]
+    base = os.path.join(RAIZ, "datos_examenes", "justicia")
+    ex = json.load(open(os.path.join(base, f"justicia_{clave}_{conv}_ordinario_ej1.json"), encoding="utf-8"))
+    temas = json.load(open(os.path.join(base, f"temas_{clave}.json"), encoding="utf-8"))
+    vig = json.load(open(os.path.join(base, f"vigencia_{clave}.json"), encoding="utf-8"))
+    cu = CUERPOS[slug]
+    validas = []
+    for p in ex["preguntas"]:
+        n = p["numero"]
+        k = f"{conv}|ordinario|1|{n}"
+        if n > 100 or p["anulada"] or p["reserva"] or k not in temas:
+            continue
+        if k in vig and vig[k]["estado"] != "vigente":
+            continue
+        m = re.match(r"bloque_(\d+)-tema_(\d+)", temas[k]["tema"])
+        t = cu["bloques"][int(m[1]) - 1][1] + int(m[2]) - 1
+        validas.append((n, p, t))
+    paso = len(validas) / cuantas
+    return [validas[int(i * paso)] for i in range(cuantas)], len(validas)
+
+
+def blog_examen(slug):
+    cu = CUERPOS[slug]
+    muestra, validas = _preguntas_muestra(slug)
+    corto = cu["corto"]
+    h = esencial([
+        "Examen oficial del <strong>primer ejercicio</strong> de la Orden PJC/1549/2025 (modelo A del Ministerio de Justicia): 100 preguntas más 4 de reserva.",
+        f"Aquí tienes <strong>{len(muestra)} preguntas reales</strong>, repartidas a lo largo del examen, con la respuesta de la plantilla definitiva y el tema del programa al que pertenecen.",
+        "Hemos dejado fuera las preguntas anuladas y las que dependen de normas ya modificadas, para que no estudies algo que hoy no es correcto.",
+        "Puedes practicar el examen completo, con corrección automática y por temas, en Test Oficial.",
+    ])
+    h += h2("libros", f"{len(muestra)} preguntas del examen de {corto}")
+    for i, (n, p, t) in enumerate(muestra, 1):
+        h += f'    <div class="guia-bloque-resumen" style="display:block;margin:14px 0;padding:14px 16px">\n'
+        h += f'      <p><strong>Pregunta {n}.</strong> {e(p["pregunta"])}</p>\n      <ol type="A" style="margin:6px 0 8px 20px">\n'
+        h += "".join(f"        <li>{e(txt)}</li>\n" for txt in (p["opciones"][k] if isinstance(p["opciones"], dict) else p["opciones"][j] for j, k in enumerate("ABCD")))
+        h += (f'      </ol>\n      <p><strong>Respuesta correcta: {p["respuesta_correcta"]}.</strong> '
+              f'<span class="guia-seccion-sub">Tema {t}: {e(cu["cortos"][t - 1])}.</span></p>\n    </div>\n')
+    h += h2("informacion", "Cómo sacarle partido")
+    h += ('    <ul>\n'
+          '      <li><strong>Hazlo cronometrado:</strong> 100 preguntas en 100 minutos, como el real. En la web, el botón «Simulacro oficial» lo prepara con un clic.</li>\n'
+          f'      <li><strong>Apunta el tema</strong> de cada fallo y vuelve al temario de {e(corto)}: casi todas las preguntas citan un artículo concreto.</li>\n'
+          '      <li><strong>Revisa las anuladas</strong> y la plantilla definitiva: la provisional puede cambiar.</li>\n'
+          '    </ul>\n')
+    h += aviso(f"Preguntas extraídas del cuadernillo oficial (modelo A) y de la plantilla definitiva publicados por el Ministerio de Justicia. Se muestran {len(muestra)} de las {validas} preguntas vigentes y evaluables del examen.")
+    h += f'    <p><a href="/borrador-oposiciones/blog/examenes-{slug}-2024-2026-que-temas-caen/">Qué temas caen en {e(corto)} →</a></p>\n'
+    h += enlaces_cuerpo(slug, slug_examen(slug))
+    faqs = [
+        (f"¿Dónde puedo ver el examen oficial de {corto}?", "El Ministerio de Justicia publica en su web los cuadernillos y las plantillas de cada ejercicio. En Domina tu Opo tienes las preguntas cargadas para practicarlas con corrección automática."),
+        ("¿Cuántas preguntas tiene el primer ejercicio?", "100 preguntas evaluables con cuatro respuestas, más 4 de reserva que solo puntúan si el Tribunal anula alguna ordinaria. Dura 100 minutos."),
+        ("¿Cuánto resta un fallo?", "0,15 puntos, una cuarta parte de lo que vale un acierto (0,60). Las preguntas en blanco no restan."),
+    ]
+    return slug_examen(slug), articulo_faq(
+        slug_examen(slug), f"Examen {corto} (PJC/1549/2025): preguntas y solucionario",
+        f"{len(muestra)} preguntas reales del primer ejercicio de {cu['nombre']} con la respuesta de la plantilla oficial y el tema al que corresponde.",
+        "Examen resuelto",
+        f"Las preguntas reales del último examen de {e(cu['nombre'])}, con la respuesta correcta y el tema del programa, para que veas cómo pregunta el Tribunal.", h, faqs)
+
+
+# ---------------------------------------------------------------------------
+# 3) Plan de estudio por cuerpo (con el peso real de cada materia en los exámenes cargados)
+# ---------------------------------------------------------------------------
+def slug_plan(slug):
+    return f"plan-de-estudio-{slug}"
+
+
+def _grupos_para_plan(slug):
+    """[(materia, nº de temas, preguntas en 3 exámenes)] — Gestión usa sus grupos propios."""
+    if slug == "gestion-procesal":
+        por_grupo, _ = g.estadisticas_gestion()
+        grupos = g.GRUPOS_GESTION
+    else:
+        por_grupo, _, _ = estadisticas(slug)
+        grupos = GRUPOS[slug]
+    return [(n, fin - ini + 1, sum(por_grupo[k][n] for k, _ in CONVOCATORIAS)) for n, ini, fin in grupos]
+
+
+def blog_plan(slug):
+    cu = CUERPOS[slug]
+    grupos = _grupos_para_plan(slug)
+    total_preg = sum(x[2] for x in grupos)
+    total_temas = sum(x[1] for x in grupos)
+    corto = cu["corto"]
+    filas = [(n, t, f"{pr / total_preg * 100:.0f} %", f"{pr / total_preg * 100 / t:.1f} %") for n, t, pr in grupos]
+    ritmos = [(r, math.ceil(total_temas / r)) for r in (2, 3, 4)]
+    h = esencial([
+        f"El temario de {corto} tiene <strong>{len(cu['lista'])} temas</strong>; el primer ejercicio cubre {TEMAS_EJ1[slug]}.",
+        "Estudia en <strong>cuatro fases</strong>: primera vuelta con tests por tema, segunda vuelta con los fallos, repaso espaciado y simulacros cronometrados.",
+        "Reparte el tiempo según el <strong>peso real</strong> de cada materia en los últimos exámenes oficiales, sin dejar ninguna a cero.",
+        "El plan es orientativo: lo que cuenta es la constancia y medir tu nota con simulacros.",
+    ])
+    h += h2("grafico", "Qué pesa cada materia en el examen")
+    h += tabla(["Materia", "Temas", "Peso en 3 exámenes", "Peso medio por tema"], filas)
+    h += aviso("Peso calculado con las preguntas del primer ejercicio de PJC/64/2024, PJC/1437/2024 y PJC/1549/2025 ya clasificadas por tema. Es una estimación propia, no una cifra oficial: úsala para priorizar, no para descartar temas.")
+    h += h2("calendario", "Las cuatro fases")
+    h += ('    <ol>\n'
+          '      <li><strong>Primera vuelta (lectura + test por tema).</strong> Lee el tema en el temario oficial, subraya los artículos clave y haz un test de ese tema el mismo día. Empieza por las materias de mayor peso.</li>\n'
+          '      <li><strong>Segunda vuelta (fallos).</strong> Repasa solo lo que has fallado: preguntas falladas, tarjetas de memoria y resúmenes propios.</li>\n'
+          '      <li><strong>Repaso espaciado.</strong> Cada semana, un test mixto de los temas ya vistos para que no se olviden los primeros.</li>\n'
+          '      <li><strong>Simulacros.</strong> Los últimos meses, un simulacro oficial por semana: 100 preguntas en 100 minutos, con la nota calculada como en el examen real.</li>\n'
+          '    </ol>\n')
+    h += h2("reloj", "¿Cuánto dura la primera vuelta?")
+    h += (f'    <p>Depende de cuántos temas completes por semana. Con {total_temas} temas en la primera vuelta:</p>\n')
+    h += tabla(["Ritmo", "Duración de la primera vuelta"], [(f"{r} temas por semana", f"{s} semanas") for r, s in ritmos])
+    h += ('    <p>Súmale el tiempo de segunda vuelta, repaso y simulacros: la primera vuelta es solo el principio. '
+          'Si estudias a la vez que trabajas, el ritmo realista es el que puedas mantener durante meses.</p>\n')
+    h += h2("informacion", "Pautas para cada tipo de materia")
+    if slug == "tramitacion-procesal":
+        h += ('    <ul>\n      <li><strong>Organización del Estado y de la Administración de Justicia (temas 1-15):</strong> memoria y precisión: órganos, competencias y cuerpos.</li>\n'
+              '      <li><strong>Derecho procesal (16-31):</strong> la parte más extensa: procedimientos, plazos y resoluciones.</li>\n'
+              '      <li><strong>Ofimática (32-37):</strong> es el tercer ejercicio; practica en Windows 10/11 y Microsoft 365 de escritorio, no solo teoría.</li>\n    </ul>\n')
+    elif slug == "gestion-procesal":
+        h += ('    <ul>\n      <li><strong>Organización del Estado y de la Administración de Justicia:</strong> memoria y precisión.</li>\n'
+              '      <li><strong>Derecho procesal (civil, penal, contencioso, laboral):</strong> es lo que más pesa. Estudia cada procedimiento por fases y con sus plazos.</li>\n'
+              '      <li><strong>Tercer ejercicio (desarrollo):</strong> practica escribir a mano, con límite de tiempo (45 minutos para 5 preguntas de los temas 17-39 y 43-67).</li>\n    </ul>\n')
+    else:
+        h += ('    <ul>\n      <li><strong>Organización del Estado y de la Administración de Justicia (1-15):</strong> concentra la mayor parte del primer ejercicio.</li>\n'
+              '      <li><strong>Derecho procesal (16-26):</strong> menos temas, pero base del segundo ejercicio.</li>\n'
+              '      <li><strong>Segundo ejercicio (casos prácticos):</strong> 40 preguntas sobre 2 casos de diligencia judicial en 60 minutos; practica con casos reales.</li>\n    </ul>\n')
+    h += f'    <p><a href="/borrador-oposiciones/{slug}/">Guía y temario de {e(corto)} →</a></p>\n'
+    h += enlaces_cuerpo(slug, slug_plan(slug))
+    faqs = [
+        (f"¿Cuánto se tarda en preparar {corto}?", "Depende de tu punto de partida y de las horas semanales. Con el plan de cuatro fases y un ritmo constante, la primera vuelta del temario se calcula dividiendo los temas entre los que completes por semana; después faltan segunda vuelta, repaso y simulacros."),
+        ("¿Qué temas son más importantes?", "Los que más pesan en los exámenes oficiales de las últimas convocatorias. En la tabla de este artículo tienes el peso por materia calculado con las preguntas reales."),
+        ("¿Conviene hacer simulacros?", "Sí: el simulacro oficial reproduce el primer ejercicio (100 preguntas en 100 minutos) y te permite medir tu nota con la penalización real."),
+    ]
+    return slug_plan(slug), articulo_faq(
+        slug_plan(slug), f"Plan de estudio de {corto}: cómo organizar el temario",
+        f"Plan de estudio para {cu['nombre']}: peso de cada materia en los exámenes oficiales, cuatro fases de estudio y cuánto dura la primera vuelta según tu ritmo.",
+        "Plan de estudio",
+        f"Cómo repartir el tiempo entre los {len(cu['lista'])} temas de {e(cu['nombre'])} según lo que realmente pesa en el examen.", h, faqs)
+
+
+# ---------------------------------------------------------------------------
+# 4) Temario de Tramitación y Auxilio (el de Gestión ya existe en generar_contenido_justicia)
+# ---------------------------------------------------------------------------
+def slug_temario(slug):
+    return {"gestion-procesal": "temario-gestion-procesal-68-temas", "tramitacion-procesal": "temario-tramitacion-procesal-37-temas",
+            "auxilio-judicial": "temario-auxilio-judicial-26-temas"}[slug]
+
+
+def blog_temario(slug):
+    cu = CUERPOS[slug]
+    corto = cu["corto"]
+    bloques = temas_de(slug)
+    h = esencial([
+        f"{len(cu['lista'])} temas en {len(cu['bloques'])} bloques: " + "; ".join(f"<strong>{e(t)}</strong> ({fin - ini + 1})" for t, ini, fin in cu["bloques"]) + ".",
+        "Programa oficial de la Orden PJC/1549/2025 (BOE de 30 de diciembre de 2025).",
+        f"El primer ejercicio cubre {TEMAS_EJ1[slug]}.",
+    ])
+    h += h2("libros", f"Los {len(cu['lista'])} temas, uno a uno")
+    for num, titulo, temas in bloques:
+        h += f'    <h3>Bloque {g.ROMANOS[num - 1]}. {e(titulo)}</h3>\n    <ol start="{temas[0][0]}">\n'
+        h += "".join(f"      <li>{e(corto_t)}</li>\n" for _n_, _t, corto_t in temas)
+        h += "    </ol>\n"
+    h += aviso(f"Etiquetas cortas de los temas; el enunciado literal está en la <a href=\"/borrador-oposiciones/{slug}/\">guía de {e(corto)}</a>.")
+    h += enlaces_cuerpo(slug, slug_temario(slug))
+    return slug_temario(slug), g.articulo(
+        slug_temario(slug), f"Temario de {corto} 2026: los {len(cu['lista'])} temas por bloques",
+        f"Los {len(cu['lista'])} temas del programa oficial de {cu['nombre']} (Orden PJC/1549/2025), agrupados por bloques.",
+        "Temario", f"El programa oficial de {e(cu['nombre'])} tiene {len(cu['lista'])} temas. Aquí los tienes agrupados por bloques, con etiquetas cortas.", h)
+
+
+# ---------------------------------------------------------------------------
+# 5) Artículos generales de Justicia
+# ---------------------------------------------------------------------------
+def blog_inscribirse():
+    slug = "como-inscribirse-oposicion-justicia-ips-ambito-y-tasas"
+    h = esencial([
+        "La solicitud es <strong>solo electrónica</strong>: modelo 790 en el servicio IPS del Punto de Acceso General, con certificado digital de persona física.",
+        "Plazo: <strong>20 días hábiles</strong> desde el día siguiente a la publicación de la convocatoria en el BOE. Fuera de plazo, exclusión.",
+        "Eliges <strong>cuerpo</strong>, <strong>ámbito territorial</strong> (no se puede cambiar) y, si procede, <strong>cupo de discapacidad</strong> (si lo eliges, solo puedes presentarte por él).",
+        "Tasas (convocatoria de 2025): Gestión 23,33 €, Tramitación 15,57 € y Auxilio 11,66 €; con reducción del 50 % para familias numerosas de categoría general.",
+    ])
+    h += h2("lista", "Paso a paso")
+    h += ('    <ol>\n'
+          '      <li><strong>Lee las bases.</strong> Cada convocatoria concreta plazos, tasas y ámbitos: la de 2025 es la Orden PJC/1549/2025 (BOE-A-2025-27053).</li>\n'
+          '      <li><strong>Consigue el certificado digital</strong> (o DNI electrónico con lector). Los sistemas de firma admitidos son los que determine el servicio IPS en cada momento.</li>\n'
+          '      <li><strong>Rellena el modelo 790</strong> en IPS: datos personales, cuerpo, ámbito, cupo y, si quieres puntuar la lengua cooficial, márcalo en la instancia.</li>\n'
+          '      <li><strong>Adjunta documentación</strong> solo si la necesitas: exención o reducción de tasa y dictamen técnico facultativo si pides adaptaciones por discapacidad.</li>\n'
+          '      <li><strong>Paga la tasa</strong> en el mismo trámite. No sustituye a la solicitud: si no la presentas en plazo, quedas fuera.</li>\n'
+          '      <li><strong>Guarda el justificante</strong> y revisa las listas de admitidos y excluidos cuando se publiquen.</li>\n'
+          '    </ol>\n')
+    h += h2("informacion", "Tasas, exenciones y reducciones")
+    h += tabla(["Cuerpo", "Tasa", "Familia numerosa (categoría general)"],
+               [(CUERPOS[s]["corto"], f"{TASAS[s][0]} €", f"{TASAS[s][1]} €") for s in SLUGS])
+    h += ('    <p>Estás <strong>exento</strong> de la tasa si:</p>\n    <ul>\n'
+          '      <li>tienes una discapacidad igual o superior al 33 % (con certificado, que no hace falta si se reconoció en alguna comunidad autónoma adherida a la verificación de datos);</li>\n'
+          '      <li>eres demandante de empleo al menos un mes antes de la convocatoria, no has rechazado oferta adecuada ni acciones de formación y no superas el salario mínimo interprofesional en rentas;</li>\n'
+          '      <li>perteneces a una familia numerosa de categoría especial (100 %); con categoría general, reducción del 50 %;</li>\n'
+          '      <li>eres víctima del terrorismo, o cónyuge o hijo en los términos de las bases.</li>\n'
+          '    </ul>\n')
+    h += h2("mapa", "Elegir ámbito territorial: lo que dicen las bases")
+    h += ('    <ul>\n'
+          '      <li>Solo un ámbito por cuerpo y no se puede modificar después.</li>\n'
+          '      <li>El destino, si apruebas, será una vacante de ese ámbito.</li>\n'
+          '      <li>Las plazas desiertas no se acumulan a otro ámbito, salvo el llamamiento extraordinario que puede hacer el Ministerio entre quienes sacaron al menos el 50 % de la nota máxima del último ejercicio.</li>\n'
+          '      <li>Puedes examinarte en una sede distinta a la de tu ámbito.</li>\n'
+          '    </ul>\n')
+    h += h2("graduacion", "Discapacidad: cupo de reserva y adaptaciones")
+    h += ('    <ul>\n'
+          '      <li>Quien se presenta por el cupo de reserva <strong>solo puede presentarse por ese cupo</strong>; y quien elige el cupo general no puede pasarse después al de reserva (con una excepción para quien obtenga el reconocimiento legal con efectos anteriores al fin del plazo).</li>\n'
+          '      <li>Las plazas de reserva que queden desiertas <strong>no se acumulan</strong> al cupo general.</li>\n'
+          '      <li>Si apruebas por el cupo de reserva sin plaza, pero con nota superior a la de quienes sí la obtienen por el cupo general, entras en ese cupo por orden de puntuación.</li>\n'
+          '      <li>Conservas la nota de los ejercicios para la convocatoria inmediata siguiente si superaste el 50 % de la calificación máxima del ejercicio y el temario y la forma de corrección son análogos.</li>\n'
+          '      <li>Para adaptaciones de tiempo y medios, adjunta el dictamen técnico facultativo con el tipo de adaptación (criterios de la Orden PJC/804/2025). Sin dictamen, no se concede.</li>\n'
+          '    </ul>\n')
+    h += aviso(f"Datos de la {CITA_BASES}, bases 1, 4, 5 y 7.6. Cada convocatoria puede variar plazos, tasas o instrucciones: la de referencia siempre es la última publicada en el BOE.")
+    faqs = [
+        ("¿Necesito certificado digital para presentarme?", "Sí. Las bases exigen presentar la solicitud por vía electrónica y disponer de un certificado digital válido de persona física."),
+        ("¿Cuántos días tengo para inscribirme?", "20 días hábiles contados desde el día siguiente a la publicación de la convocatoria en el BOE."),
+        ("¿Puedo presentarme a dos cuerpos a la vez?", "Los tres procesos se celebran el mismo día y a la misma hora, así que en la práctica solo puedes examinarte de uno."),
+        ("¿Se devuelve la tasa si no me presento?", "No procede la devolución de los derechos de examen en los supuestos que fijan las bases, como la exclusión por causa imputable al aspirante o la inasistencia al ejercicio."),
+    ]
+    return slug, articulo_faq(
+        slug, "Cómo inscribirte a una oposición de Justicia: IPS, ámbito territorial y tasas",
+        "Paso a paso para inscribirte en Auxilio Judicial, Tramitación o Gestión Procesal: certificado digital, modelo 790, tasas y exenciones, cómo elegir ámbito y cupo de discapacidad.",
+        "Guía paso a paso",
+        "Todo lo que hay que saber antes de pulsar «enviar»: certificado digital, plazo, tasa, ámbito territorial y cupo de discapacidad, según las bases de la última convocatoria.", h, faqs)
+
+
+def blog_lenguas():
+    slug = "lenguas-cooficiales-derecho-civil-foral-oposiciones-justicia"
+    h = esencial([
+        "En los ámbitos con <strong>lengua cooficial</strong> (Navarra, País Vasco, Comunidad Valenciana, Cataluña y Galicia) se puede puntuar el conocimiento de la lengua, <strong>hasta 18 puntos</strong>.",
+        "Esa puntuación <strong>solo sirve para ordenar a los aprobados de ese ámbito</strong> y para elegir destino allí: no cuenta para aprobar.",
+        "Se puede acreditar con certificados, con una prueba optativa y no eliminatoria, o con ambos sistemas (cuenta la puntuación más alta, sin sumar).",
+        "En el País Vasco también se valora el Derecho Civil Vasco.",
+    ])
+    h += h2("mapa", "Baremo por ámbito (hasta 18 puntos)")
+    h += tabla(["Ámbito", "6 puntos", "12 puntos", "18 puntos"], [
+        ("Navarra (zonas vascófona y mixta): euskera", "Nivel B1", "Nivel B2", "Nivel C1"),
+        ("País Vasco: euskera", "B2 o perfil lingüístico 2", "C1 o perfil lingüístico 3", "C2 o perfil lingüístico 4"),
+        ("Comunidad Valenciana: valenciano", "Grado elemental o B1", "Grado medio o C1", "Grado superior o C2"),
+        ("Cataluña: catalán", "B2", "C1", "C2 o nivel J (lenguaje jurídico)"),
+        ("Galicia: gallego", "Celga 4 o similar", "Curso de Lenguaje Jurídico Medio", "Curso de Lenguaje Jurídico Superior"),
+    ])
+    h += h2("informacion", "Cómo funciona")
+    h += ('    <ul>\n'
+          '      <li>Hay que <strong>solicitarlo en la instancia</strong>. Quien no lo marque, no puntúa la lengua.</li>\n'
+          '      <li>Se evalúa <strong>después de la fase de oposición</strong>, a quienes ya están en la relación de aprobados de ese ámbito, en un plazo máximo de un mes desde que se publica esa relación.</li>\n'
+          '      <li>Puedes <strong>acreditarlo con certificados</strong> expedidos u homologados por el organismo competente de la comunidad, hacer la <strong>prueba</strong> o acogerte a ambos sistemas.</li>\n'
+          '      <li>Si ya lo acreditaste en una convocatoria anterior, puedes hacerlo valer sin repetir la prueba.</li>\n'
+          '      <li>La nota total y la de la lengua se publican por separado y <strong>su suma ordena</strong> a los aprobados en ese ámbito.</li>\n'
+          '    </ul>\n')
+    h += aviso(f"Datos de las bases 7.5 y 7.9 y de los anexos III.b), IV.b) y V.b) de la {CITA_BASES}. Los organismos que expiden los certificados y sus equivalencias los fija cada comunidad: consulta siempre el anexo de la convocatoria vigente.")
+    faqs = [
+        ("¿Es obligatorio saber la lengua cooficial para aprobar?", "No. Su valoración es optativa, no eliminatoria, y solo afecta al orden de los aprobados dentro del ámbito de esa comunidad."),
+        ("¿Cuánto puede sumar la lengua?", "Hasta 18 puntos, según el nivel acreditado y el ámbito: 6, 12 o 18 puntos."),
+        ("¿Sirve para otra comunidad?", "No: la puntuación de la lengua solo surte efecto en el ámbito de la comunidad autónoma correspondiente."),
+    ]
+    return slug, articulo_faq(
+        slug, "Lenguas cooficiales y Derecho civil foral en las oposiciones de Justicia",
+        "Cómo puntúa el conocimiento de euskera, catalán, valenciano o gallego (hasta 18 puntos) en Auxilio Judicial, Tramitación y Gestión Procesal y qué ámbitos lo valoran.",
+        "Normativa",
+        "En algunos territorios el conocimiento de la lengua propia suma puntos para elegir destino. Esto es lo que establecen las bases.", h, faqs)
+
+
+def blog_tras_aprobar():
+    slug = "que-pasa-despues-de-aprobar-oposicion-justicia"
+    h = esencial([
+        "Aprobar todos los ejercicios <strong>no basta</strong>: hay que quedar dentro del número de plazas de tu ámbito territorial.",
+        "El Tribunal publica en el BOE la relación de aprobados de cada ámbito con la nota de cada ejercicio y la total.",
+        "Los aprobados tienen <strong>10 días hábiles</strong> para presentar la documentación y solicitar destino.",
+        "El nombramiento como <strong>funcionario de carrera</strong> es por orden del Ministerio, publicada en el BOE; las bases no prevén curso selectivo.",
+    ])
+    h += h2("lista", "Los pasos, en orden")
+    h += ('    <ol>\n'
+          '      <li><strong>Lista de aprobados</strong> (base 7.7): una por ámbito, con número de orden, DNI, nota de cada ejercicio y nota total. Su número no puede superar el de plazas convocadas.</li>\n'
+          '      <li><strong>Lengua cooficial</strong>, si procede (base 7.5): se valora a los aprobados de los ámbitos que la puntúan y se publica una nueva nota que determina el orden final.</li>\n'
+          '      <li><strong>Documentación</strong> (base 8.1), en 10 días hábiles desde la publicación: solicitud de destino, certificado médico oficial de capacidad funcional y, si procede, certificado de discapacidad, copia de DNI y título.</li>\n'
+          '      <li><strong>Plazas no cubiertas</strong> (bases 7.8 y 1.3): si un ámbito queda con vacantes, el Ministerio puede llamar a quienes sacaron al menos el 50 % de la nota máxima del último ejercicio y no aprobaron.</li>\n'
+          '      <li><strong>Nombramiento</strong> (base 9): orden del Ministerio publicada en el BOE y en los diarios oficiales de las comunidades; se hacen dos listas por ámbito (fases comunes y lengua propia).</li>\n'
+          '    </ol>\n')
+    h += h2("informacion", "Qué pasa si renuncias o falta documentación")
+    h += ('    <p>Quien no presente la documentación en plazo, salvo fuerza mayor, o no cumpla un requisito, no puede ser nombrado y se anulan sus actuaciones. '
+          'En ese caso, o si alguien renuncia antes del nombramiento, el Ministerio pide al Tribunal una <strong>relación complementaria</strong> con los siguientes aspirantes que aprobaron todos los ejercicios, que tienen 5 días hábiles para presentar la documentación (base 8.3).</p>\n')
+    h += aviso(f"Datos de las bases 7 a 9 de la {CITA_BASES}. Los plazos de toma de posesión y la adjudicación de destinos concretos dependen de la orden de nombramiento y de la oferta de vacantes de cada convocatoria; los detallaremos cuando tengamos el documento oficial de una convocatoria ya resuelta.")
+    faqs = [
+        ("¿Hay curso selectivo en Justicia?", "Las bases de la Orden PJC/1549/2025 no lo prevén: los aprobados son nombrados funcionarios de carrera mediante orden del Ministerio."),
+        ("¿Puedo elegir destino?", "Dentro del ámbito territorial por el que concursaste, a partir de la oferta de vacantes publicada por el Ministerio y las comunidades, por orden de puntuación."),
+        ("¿Cuánto tiempo tengo para presentar la documentación?", "Diez días hábiles desde la publicación de la relación definitiva de aprobados; cinco si entras por relación complementaria."),
+    ]
+    return slug, articulo_faq(
+        slug, "Qué pasa después de aprobar una oposición de Justicia: lista, documentación y nombramiento",
+        "Los pasos tras superar el examen en Auxilio Judicial, Tramitación o Gestión Procesal: relación de aprobados, documentación en 10 días hábiles, plazas sin cubrir y nombramiento como funcionario de carrera.",
+        "Guía paso a paso", "Qué ocurre desde que termina el último ejercicio hasta el nombramiento, según las bases de la última convocatoria.", h, faqs)
+
+
+def blog_plazas():
+    slug = "plazas-oposiciones-justicia-por-comunidad-2025"
+    filas = []
+    for a in AMBITOS:
+        t = [a[1 + i][0] + a[1 + i][1] for i in range(3)]
+        filas.append((a[0], *t))
+    tot = [plazas(s)[0] for s in SLUGS]
+    h = esencial([
+        f"<strong>{sum(tot)} plazas</strong> de turno libre en la Orden PJC/1549/2025: {tot[0]} de Gestión Procesal, {tot[1]} de Tramitación Procesal y {tot[2]} de Auxilio Judicial.",
+        "<strong>Madrid</strong> es el ámbito con más plazas de los tres cuerpos entre las comunidades autónomas, y el <strong>Ministerio de Justicia</strong> gestiona las de los territorios sin competencias transferidas.",
+        "Cada aspirante concurre por <strong>un solo ámbito</strong> y no puede cambiarlo.",
+        "Fuente: anexos I y II de la Orden PJC/1549/2025 (Real Decreto 651/2025, OEP 2025).",
+    ])
+    h += h2("mapa", "Plazas por ámbito y cuerpo (cupo general + reserva de discapacidad)")
+    h += tabla(["Ámbito", "Gestión Procesal", "Tramitación Procesal", "Auxilio Judicial"], filas + [("Total", *tot)])
+    h += h2("informacion", "Cupo general y reserva por cuerpo")
+    h += tabla(["Cuerpo", "Cupo general", "Reserva discapacidad", "Total"], [(CUERPOS[s]["corto"], plazas(s)[1], plazas(s)[2], plazas(s)[0]) for s in SLUGS])
+    h += aviso("«Ámbito territorial» es el territorio por el que concurres: el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes o una comunidad autónoma con competencias en medios personales de la Administración de Justicia. Galicia no ofertó plazas de Gestión Procesal en esta convocatoria. "
+               "Las cifras corresponden a la convocatoria de 2025; las de la siguiente oferta de empleo público pueden ser distintas.")
+    h += ('    <p>Por cuerpo, el detalle con cupo general y reserva: ' + ", ".join(
+        f'<a href="/borrador-oposiciones/blog/{slug_convocatoria(s)}/">{e(CUERPOS[s]["corto"])}</a>' for s in SLUGS) + '.</p>\n')
+    faqs = [
+        ("¿Cuántas plazas de Justicia se convocaron en 2025?", f"{sum(tot)} plazas de turno libre: {tot[0]} de Gestión Procesal y Administrativa, {tot[1]} de Tramitación Procesal y Administrativa y {tot[2]} de Auxilio Judicial."),
+        ("¿En qué comunidad hay más plazas?", "En Madrid, en los tres cuerpos, entre las comunidades autónomas; además, el Ministerio de Justicia convoca las plazas de los territorios sin competencias transferidas."),
+        ("¿Puedo presentarme por varias comunidades?", "No: solo se puede participar por un único ámbito territorial y no se puede modificar después de presentar la solicitud."),
+    ]
+    return slug, articulo_faq(
+        slug, "Plazas de Justicia por comunidad autónoma: Auxilio, Tramitación y Gestión (2025)",
+        "Tabla de plazas por ámbito territorial de las oposiciones de Auxilio Judicial, Tramitación Procesal y Gestión Procesal según la Orden PJC/1549/2025, con cupo general y reserva de discapacidad.",
+        "Plazas", "Cuántas plazas hay en cada comunidad autónoma y en el Ministerio para cada cuerpo de Justicia, según el anexo II de la última convocatoria.", h, faqs)
+
+
+# ---------------------------------------------------------------------------
+# Registro de artículos de Justicia (para el listado del blog y los enlaces entre artículos)
+# ---------------------------------------------------------------------------
+def registro():
+    """Todos los artículos del blog de Justicia: slug, cuerpos (claves), etiqueta, tipo, título, descripción."""
+    r = []
+
+    def add(slug, cuerpos, tipo, titulo, desc):
+        r.append({"slug": slug, "cuerpos": cuerpos, "tipo": tipo, "titulo": titulo, "desc": desc})
+
+    for s in SLUGS:
+        cu, k = CUERPOS[s], CLAVES[s]
+        total = plazas(s)[0]
+        add(slug_convocatoria(s), k, "Convocatoria", f"Convocatoria {cu['corto']} (Orden PJC/1549/2025): plazas, tasa, requisitos y examen",
+            f"{total} plazas por ámbito, tasa de {TASAS[s][0]} €, requisitos, ejercicios, inscripción y elección de ámbito territorial.")
+        add(slug_examen(s), k, "Examen resuelto", f"Examen {cu['corto']} (PJC/1549/2025): preguntas y solucionario",
+            "Preguntas reales del primer ejercicio con la respuesta de la plantilla oficial y el tema al que corresponde.")
+        add(f"examenes-{s}-2024-2026-que-temas-caen", k, "Estadísticas", f"{cu['corto']}: cómo son los exámenes y qué temas caen (2024-2026)",
+            "Estructura de los ejercicios y reparto por temas de las preguntas del primer ejercicio de las tres últimas convocatorias.")
+        add(slug_plan(s), k, "Plan de estudio", f"Plan de estudio de {cu['corto']}: cómo organizar el temario",
+            "Peso de cada materia en los exámenes oficiales, cuatro fases de estudio y duración de la primera vuelta según tu ritmo.")
+        add(slug_temario(s), k, "Temario", f"Temario de {cu['corto']} 2026: los {len(cu['lista'])} temas por bloques",
+            f"Los {len(cu['lista'])} temas del programa oficial agrupados por bloques.")
+    add("como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima", "GESTION TRAMITACION AUXILIO", "Examen",
+        "Cómo se puntúa el examen de Justicia: penalización y nota mínima", "Valor del acierto, penalización por fallo y nota mínima de cada ejercicio, y cuántos aciertos necesitas.")
+    add("auxilio-tramitacion-gestion-procesal-diferencias", "GESTION TRAMITACION AUXILIO", "Comparativa",
+        "Auxilio, Tramitación y Gestión Procesal: diferencias y cuál elegir", "Grupo, número de temas, ejercicios y a quién le encaja cada uno.")
+    add("ley-organica-1-2025-tribunales-de-instancia-oposiciones-justicia", "GESTION TRAMITACION AUXILIO", "Normativa",
+        "Ley Orgánica 1/2025 y los Tribunales de Instancia: qué cambia para opositar a Justicia", "Qué son los Tribunales de Instancia y qué hacer con las preguntas anteriores a la reforma.")
+    add("plazas-oposiciones-justicia-por-comunidad-2025", "GESTION TRAMITACION AUXILIO", "Plazas",
+        "Plazas de Justicia por comunidad autónoma: Auxilio, Tramitación y Gestión (2025)", "Tabla de plazas por ámbito territorial con cupo general y reserva de discapacidad.")
+    add("como-inscribirse-oposicion-justicia-ips-ambito-y-tasas", "GESTION TRAMITACION AUXILIO", "Guía paso a paso",
+        "Cómo inscribirte a una oposición de Justicia: IPS, ámbito territorial y tasas", "Certificado digital, modelo 790, tasas y exenciones, ámbito y cupo de discapacidad.")
+    add("que-pasa-despues-de-aprobar-oposicion-justicia", "GESTION TRAMITACION AUXILIO", "Guía paso a paso",
+        "Qué pasa después de aprobar una oposición de Justicia: lista, documentación y nombramiento", "Relación de aprobados, documentación en 10 días hábiles, plazas sin cubrir y nombramiento.")
+    add("lenguas-cooficiales-derecho-civil-foral-oposiciones-justicia", "GESTION TRAMITACION AUXILIO", "Normativa",
+        "Lenguas cooficiales y Derecho civil foral en las oposiciones de Justicia", "Cómo puntúa el conocimiento de la lengua propia (hasta 18 puntos) y qué ámbitos lo valoran.")
+    return r
+
+
+# ---------------------------------------------------------------------------
+# Selector y listados
+# ---------------------------------------------------------------------------
+ETIQUETA = {"GESTION": "Gestión Procesal", "TRAMITACION": "Tramitación", "AUXILIO": "Auxilio Judicial"}
+
+
+def tarjeta(href, oposiciones, badge, tipo, titulo, desc, badge_general=False):
+    clase = "blog-card-badge blog-card-badge--general" if badge_general else "blog-card-badge"
+    return (f'      <a class="age-option-card blog-card" href="{href}" data-oposiciones="{oposiciones}">\n'
+            f'        <div class="blog-card-meta">\n          <span class="{clase}">{e(badge)}</span>\n          <span class="blog-card-tipo">{e(tipo)}</span>\n        </div>\n'
+            f'        <span class="age-option-title">{e(titulo)}</span>\n        <span class="age-option-desc">{e(desc)}</span>\n      </a>\n')
+
+
+def _guia_tarjetas():
+    out = ""
+    for s in SLUGS:
+        cu = CUERPOS[s]
+        out += tarjeta(f"/borrador-oposiciones/{s}/", CLAVES[s], cu["corto"], "Guía completa", f"Oposición {cu['nombre']} ({cu['grupo']})", cu["descripcion"])
+    return out
+
+
+def listado_justicia():
+    tarjetas = _guia_tarjetas()
+    for a in registro():
+        ops = a["cuerpos"]
+        general = len(ops.split()) > 1
+        badge = "General" if general else ETIQUETA[ops]
+        tarjetas += tarjeta(f"/borrador-oposiciones/blog/{a['slug']}/", ops + (" GENERAL" if general else ""), badge, a["tipo"], a["titulo"], a["desc"], general)
+    botones = '      <button type="button" class="guia-avisos-filtro-btn is-activo" data-filtro-oposicion="">Todos</button>\n'
+    for k, nombre in ETIQUETA.items():
+        botones += f'      <button type="button" class="guia-avisos-filtro-btn" data-filtro-oposicion="{k}">{nombre}</button>\n'
+    botones += '      <button type="button" class="guia-avisos-filtro-btn" data-filtro-oposicion="GENERAL">General Justicia</button>\n'
+    titulo = "Blog de Justicia: Auxilio Judicial, Tramitación y Gestión Procesal"
+    desc = "Guías, convocatoria, exámenes resueltos, planes de estudio, plazas y novedades de las oposiciones de Justicia. Un blog por cada oposición."
+    ld = breadcrumb([("Inicio", f"{SITIO}/"), ("Blog", f"{SITIO}/blog/"), ("Justicia", f"{SITIO}/blog/justicia/")])
+    h = cabecera(titulo, desc, "blog/justicia", ld).replace('<link rel="stylesheet" href="/assets/guias.css" />', '<link rel="stylesheet" href="/assets/guias.css" />\n  <link rel="stylesheet" href="/assets/blog.css" />')
+    h += f'''    <p class="guia-migas"><a href="/">Inicio</a> / <a href="/blog/">Blog</a> / Justicia</p>
+    <span class="guia-hero-etiqueta">Blog · Administración de Justicia</span>
+    <h1>{e(titulo)}</h1>
+    <p class="guia-intro">Un blog por cada oposición de Justicia, con la información oficial de las bases: convocatoria, plazas, examen, plan de estudio y novedades. Elige tu oposición para ver solo lo tuyo.</p>
+'''
+    h += g.AVISO_BORRADOR
+    h += f'    <div class="guia-avisos-filtro" role="group" aria-label="Filtrar por oposición">\n{botones}    </div>\n'
+    h += f'    <div class="blog-grid" id="blog-lista">\n{tarjetas}    </div>\n'
+    h += '    <p class="blog-vacio" id="blog-filtro-vacio" hidden>Todavía no hay artículos publicados para esta oposición.</p>\n'
+    h += '    <p class="guia-seccion-sub"><a href="/borrador-oposiciones/blog/">← Cambiar de sección (Administración del Estado / Justicia)</a></p>\n'
+    h += '  </div>\n  <script type="module" src="/assets/auth.js"></script>\n  <script type="module" src="/assets/iconos-pagina.js"></script>\n  <script src="/blog/inicio.js"></script>\n</body>\n</html>\n'
+    return h
+
+
+def listado_estado():
+    """Listado actual de /blog/ (AGE, GACE, Auxiliar) reutilizado tal cual como segmento «Administración del Estado»."""
+    ruta = os.path.join(RAIZ, "frontend", "blog", "index.html")
+    h = open(ruta, encoding="utf-8").read()
+    h = h.replace('<link rel="canonical" href="https://www.dominatuopo.com/blog/" />',
+                  '<link rel="canonical" href="https://www.dominatuopo.com/borrador-oposiciones/blog/administracion-del-estado/" />\n  <meta name="robots" content="noindex, nofollow" />')
+    h = h.replace("<title>Blog de oposiciones del Estado: AGE, GACE y Auxiliar</title>", "<title>BORRADOR · Blog de oposiciones del Estado: AGE, GACE y Auxiliar</title>")
+    h = h.replace('<p class="guia-migas"><a href="/">Inicio</a> / Blog</p>',
+                  '<p class="guia-migas"><a href="/">Inicio</a> / <a href="/blog/">Blog</a> / Administración del Estado</p>')
+    h = h.replace('<span class="guia-hero-etiqueta">Blog</span>', '<span class="guia-hero-etiqueta">Blog · Administración del Estado</span>')
+    h = h.replace('<h1>Blog de Domina tu Opo</h1>', '<h1>Blog de Administración del Estado</h1>')
+    h = h.replace('<div class="guia-avisos-filtro"', g.AVISO_BORRADOR + '    <p class="guia-seccion-sub"><a href="/borrador-oposiciones/blog/">← Cambiar de sección (Administración del Estado / Justicia)</a></p>\n    <div class="guia-avisos-filtro"', 1)
+    return h
+
+
+def selector():
+    titulo = "Blog de Domina tu Opo: elige tu área de oposición"
+    desc = "Elige entre Administración del Estado (AGE, GACE, Auxiliar) y Justicia (Gestión Procesal, Tramitación, Auxilio Judicial) y entra al blog de tu oposición."
+    ld = breadcrumb([("Inicio", f"{SITIO}/"), ("Blog", f"{SITIO}/blog/")])
+    h = cabecera(titulo, desc, "blog", ld).replace('<link rel="stylesheet" href="/assets/guias.css" />', '<link rel="stylesheet" href="/assets/guias.css" />\n  <link rel="stylesheet" href="/assets/blog.css" />')
+    h += f'''    <p class="guia-migas"><a href="/">Inicio</a> / Blog</p>
+    <span class="guia-hero-etiqueta">Blog</span>
+    <h1>Blog de Domina tu Opo</h1>
+    <p class="guia-intro">Cada oposición tiene su propio blog. Elige primero tu área y después tu oposición: guías, convocatorias, exámenes resueltos, planes de estudio y novedades oficiales.</p>
+'''
+    h += g.AVISO_BORRADOR
+    h += '    <div class="blog-grid">\n'
+    h += ('      <div class="age-option-card blog-card" style="cursor:default">\n'
+          '        <div class="blog-card-meta"><span class="blog-card-badge">Administración del Estado</span><span class="blog-card-tipo">3 oposiciones</span></div>\n'
+          '        <span class="age-option-title">Administración General del Estado</span>\n'
+          '        <span class="age-option-desc">Auxiliar Administrativo (C2), Administrativo (C1) y Gestión de la Administración Civil del Estado (A2).</span>\n'
+          '        <span class="guia-avisos-filtro" style="margin-top:8px">\n'
+          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/administracion-del-estado/#AUXILIAR">Auxiliar</a>\n'
+          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/administracion-del-estado/#AGE">Administrativo</a>\n'
+          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/administracion-del-estado/#GACE">GACE</a>\n'
+          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/administracion-del-estado/">Ver todo</a>\n'
+          '        </span>\n      </div>\n')
+    h += ('      <div class="age-option-card blog-card" style="cursor:default">\n'
+          '        <div class="blog-card-meta"><span class="blog-card-badge">Justicia</span><span class="blog-card-tipo">3 oposiciones</span></div>\n'
+          '        <span class="age-option-title">Administración de Justicia</span>\n'
+          '        <span class="age-option-desc">Auxilio Judicial (C2), Tramitación Procesal (C1) y Gestión Procesal (A2): los tres cuerpos generales de Justicia.</span>\n'
+          '        <span class="guia-avisos-filtro" style="margin-top:8px">\n'
+          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/justicia/#AUXILIO">Auxilio Judicial</a>\n'
+          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/justicia/#TRAMITACION">Tramitación</a>\n'
+          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/justicia/#GESTION">Gestión</a>\n'
+          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/justicia/">Ver todo</a>\n'
+          '        </span>\n      </div>\n')
+    h += '    </div>\n  </div>\n  <script type="module" src="/assets/auth.js"></script>\n  <script type="module" src="/assets/iconos-pagina.js"></script>\n</body>\n</html>\n'
+    return h
+
+
+# ---------------------------------------------------------------------------
+def generar():
+    """Escribe todo el blog de Justicia (excepto los artículos que ya genera generar_contenido_justicia)."""
+    escritos = []
+    articulos = [blog_inscribirse(), blog_lenguas(), blog_tras_aprobar(), blog_plazas()]
+    for s in SLUGS:
+        articulos += [blog_convocatoria(s), blog_examen(s), blog_plan(s)]
+        if s != "gestion-procesal":
+            articulos.append(blog_temario(s))
+    for slug, contenido in articulos:
+        g._escribir(os.path.join(DESTINO, "blog", slug, "index.html"), contenido)
+        escritos.append(f"blog/{slug}")
+    for ruta, contenido in (("blog/index.html", selector()), ("blog/justicia/index.html", listado_justicia()),
+                            ("blog/administracion-del-estado/index.html", listado_estado())):
+        g._escribir(os.path.join(DESTINO, *ruta.split("/")), contenido)
+        escritos.append(ruta.rsplit("/", 1)[0])
+    return escritos

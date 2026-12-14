@@ -343,6 +343,8 @@ def guia(slug):
     h += ('    <p>Hemos cargado los exámenes oficiales de las tres últimas convocatorias (PJC/64/2024, PJC/1437/2024 y PJC/1549/2025), con las preguntas anuladas '
           'por el Tribunal ya descartadas y cada pregunta clasificada por tema. Puedes practicarlos en Test Oficial y filtrar por tema.</p>\n'
           f'    <p><a href="/borrador-oposiciones/blog/examenes-{slug}-2024-2026-que-temas-caen/">Qué temas caen en el examen de {e(cu["corto"])} →</a></p>\n')
+    import blog_justicia  # import tardío: blog_justicia importa este módulo
+    h += blog_justicia.enlaces_cuerpo(slug)
     h += h2("graduacion", "Cómo prepararla con Domina tu Opo")
     h += ('    <ul>\n      <li><strong>Temario oficial con texto del BOE</strong>, por tema, sin resúmenes de terceros.</li>\n'
           '      <li><strong>Tests por tema</strong> generados a partir de la propia ley, con explicación de cada opción.</li>\n'
@@ -511,11 +513,11 @@ def blog_puntuacion():
           'es decir, <strong>+0,0375 puntos por pregunta</strong>. Es una ventaja pequeña, pero positiva. '
           'Si puedes descartar al menos una opción, contestar compensa claramente (con dos opciones posibles, la media sube a +0,225 puntos por pregunta: 0,5 × 0,60 − 0,5 × 0,15).</p>\n'
           '    <p>Cuidado: las preguntas con <strong>respuesta múltiple</strong> (marcar más de una opción) cuentan como fallo, igual que las no acertadas.</p>\n')
-    h += h2("graduacion", "Qué diferencia hay con la puntuación de la web")
-    h += ('    <p>En Domina tu Opo la nota de cada test se calcula con un criterio común para todas las oposiciones (aciertos menos un tercio de los fallos, sobre 10). '
-          'En los exámenes de Justicia el fallo resta una cuarta parte y se aprueba con 30 de 60, que equivale a un 5 sobre 10. '
-          'Por eso, el resultado de un test en la web puede salirte algo más bajo que en un examen real de Justicia con los mismos aciertos y fallos: '
-          'tómalo como un margen de seguridad.</p>\n')
+    h += h2("graduacion", "Cómo lo calcula Domina tu Opo")
+    h += ('    <p>En los tests de Justicia, la nota de la web usa la misma regla que el examen real: cada fallo resta una cuarta parte de un acierto '
+          '(en las oposiciones de la Administración del Estado, AGE, GACE y Auxiliar, resta un tercio, como en sus convocatorias). '
+          'Así, 60 aciertos y 40 fallos en 100 preguntas dan un 5 sobre 10, que equivale a los 30 puntos de 60 que exige el examen. '
+          'Las respuestas en blanco no restan.</p>\n')
     return articulo(
         "como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima",
         "Cómo se puntúa el examen de Justicia: penalización y nota mínima",
@@ -639,7 +641,8 @@ def generar():
         _escribir(os.path.join(DESTINO, slug, "index.html"), contenido)
     for slug, contenido in articulos.items():
         _escribir(os.path.join(DESTINO, "blog", slug, "index.html"), contenido)
-    return list(paginas) + [f"blog/{s}" for s in articulos]
+    import blog_justicia  # import tardío: blog_justicia importa este módulo
+    return list(paginas) + [f"blog/{s}" for s in articulos] + blog_justicia.generar()
 
 
 def _escribir(ruta, contenido):

@@ -1,4 +1,5 @@
 """Borrador de guías y blog de Justicia: noindex, fuera del sitemap y con datos verificados."""
+import json
 import os
 import re
 
@@ -8,16 +9,15 @@ FRONT = os.path.join(g.RAIZ, "frontend", "borrador-oposiciones")
 
 
 def _paginas():
-    for slug in g.CUERPOS:
-        yield os.path.join(FRONT, slug, "index.html")
-    base = os.path.join(FRONT, "blog")
-    for d in sorted(os.listdir(base)):
-        yield os.path.join(base, d, "index.html")
+    """Todas las páginas HTML del borrador (guías, artículos, selector y listados), salvo el hub estático."""
+    for raiz, _dirs, ficheros in sorted(os.walk(FRONT)):
+        if "index.html" in ficheros and os.path.abspath(raiz) != os.path.abspath(FRONT):
+            yield os.path.join(raiz, "index.html")
 
 
 def test_todas_las_paginas_de_justicia_son_borrador_noindex():
     rutas = list(_paginas())
-    assert len(rutas) == 10
+    assert len(rutas) == 28
     for r in rutas:
         t = open(r, encoding="utf-8").read()
         assert re.search(r'<meta name="robots" content="noindex', t), r
@@ -42,8 +42,10 @@ def test_el_blog_de_examenes_suma_las_294_preguntas_y_no_inventa_cifras():
     t = open(os.path.join(FRONT, "blog", "examenes-gestion-procesal-2024-2026-que-temas-caen", "index.html"), encoding="utf-8").read()
     assert "294" in t
     # ninguna página de borrador afirma sueldos; solo las plazas verificadas en las bases (BOE-A-2025-27053)
-    verificadas = {"725", "1155", "425", "73", "116", "43"}
+    verificadas = {"725", "1155", "425", "73", "116", "43", "2305"}  # 2305 = 725 + 1155 + 425
     for r in _paginas():
+        if "administracion-del-estado" in r:  # copia del listado público del Estado (sus tarjetas hablan de sueldos de AGE)
+            continue
         txt = open(r, encoding="utf-8").read()
         assert not re.search(r"sueldo de|cobra|retribucion", txt), r
         for cifra in re.findall(r"(\d[\d.]*) plazas", txt):
@@ -91,3 +93,41 @@ def test_datos_de_convocatoria_para_tu_tutor_coinciden_con_las_bases():
         for _n, p, r, m, v, pe, mx, mi in g.BASES[slug]["ejercicios"]:
             assert f"{m} minutos" in t or f"{m} minutos" in t.replace("máxima: ", "")
             assert g._n(mi) in t and g._n(pe) in t
+
+
+def test_el_registro_del_blog_coincide_con_las_paginas_y_cada_cuerpo_tiene_su_blog():
+    import blog_justicia as b
+
+    for a in b.registro():
+        t = open(os.path.join(FRONT, "blog", a["slug"], "index.html"), encoding="utf-8").read()
+        assert f"<h1>{g.e(a['titulo'])}</h1>" in t, a["slug"]
+    # un blog por oposición: cada cuerpo tiene convocatoria, examen resuelto, qué cae, plan y temario propios
+    for s, k in b.CLAVES.items():
+        propios = [a for a in b.registro() if a["cuerpos"] == k]
+        assert len(propios) >= 5, (s, [a["slug"] for a in propios])
+        assert {a["tipo"] for a in propios} >= {"Convocatoria", "Examen resuelto", "Estadísticas", "Plan de estudio", "Temario"}
+
+
+def test_plazas_y_tasas_del_blog_coinciden_con_las_bases_y_con_tu_tutor():
+    import blog_justicia as b
+
+    datos = {"gestion-procesal": "GESTION_PROCESAL", "tramitacion-procesal": "TRAMITACION_PROCESAL", "auxilio-judicial": "AUXILIO_JUDICIAL"}
+    for s, clave in datos.items():
+        total, gen, res = b.plazas(s)
+        assert (total, res) == (g.BASES[s]["plazas"], g.BASES[s]["reserva"])
+        texto = json.load(open(os.path.join(g.RAIZ, "datos_examenes", f"datos_convocatoria_{clave}.json"), encoding="utf-8"))["texto"]
+        assert f"{b.TASAS[s][0]} euros" in texto and f"{b.TASAS[s][1]} euros" in texto
+        # el reparto por ámbitos que cuenta Tu Tutor es el mismo que el del blog
+        for nombre, _g, _r, t in b.filas_ambitos(s):
+            if not nombre.startswith("Ministerio"):
+                assert f"{nombre} {t}" in texto, (s, nombre, t)
+
+
+def test_el_selector_del_blog_ofrece_estado_y_justicia_y_no_esta_en_el_sitemap():
+    t = open(os.path.join(FRONT, "blog", "index.html"), encoding="utf-8").read()
+    assert "blog/administracion-del-estado/" in t and "blog/justicia/" in t
+    for etiqueta in ("Auxilio Judicial", "Tramitación", "Gestión", "Auxiliar", "GACE"):
+        assert etiqueta in t
+    j = open(os.path.join(FRONT, "blog", "justicia", "index.html"), encoding="utf-8").read()
+    for k in ("GESTION", "TRAMITACION", "AUXILIO", "GENERAL"):
+        assert f'data-filtro-oposicion="{k}"' in j

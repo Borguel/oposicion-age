@@ -20,4 +20,11 @@
       if (vacio) vacio.hidden = !(tarjetas.length && visibles === 0);
     });
   });
+
+  // Enlace directo a una oposición: /blog/justicia/#AUXILIO abre el listado ya filtrado.
+  const deseada = decodeURIComponent((window.location.hash || "").replace(/^#/, ""));
+  if (deseada) {
+    const boton = Array.from(botones).find((b) => b.dataset.filtroOposicion === deseada);
+    if (boton) boton.click();
+  }
 })();
