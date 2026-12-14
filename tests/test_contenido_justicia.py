@@ -17,7 +17,7 @@ def _paginas():
 
 def test_todas_las_paginas_de_justicia_son_borrador_noindex():
     rutas = list(_paginas())
-    assert len(rutas) == 7
+    assert len(rutas) == 10
     for r in rutas:
         t = open(r, encoding="utf-8").read()
         assert re.search(r'<meta name="robots" content="noindex', t), r
@@ -41,12 +41,37 @@ def test_el_blog_de_examenes_suma_las_294_preguntas_y_no_inventa_cifras():
     assert sum(sum(c.values()) for c in por_grupo.values()) == 294
     t = open(os.path.join(FRONT, "blog", "examenes-gestion-procesal-2024-2026-que-temas-caen", "index.html"), encoding="utf-8").read()
     assert "294" in t
-    # ninguna página de borrador afirma plazas ni sueldos sin verificar
+    # ninguna página de borrador afirma sueldos; solo las plazas verificadas en las bases (BOE-A-2025-27053)
+    verificadas = {"725", "1155", "425", "73", "116", "43"}
     for r in _paginas():
         txt = open(r, encoding="utf-8").read()
-        assert not re.search(r"\b\d{1,3}\.\d{3} plazas|sueldo de|cobra", txt), r
+        assert not re.search(r"sueldo de|cobra|retribucion", txt), r
+        for cifra in re.findall(r"(\d[\d.]*) plazas", txt):
+            assert cifra.replace(".", "") in verificadas, (r, cifra)
 
 
 def test_ninguna_pagina_de_justicia_esta_en_el_sitemap():
     xml = open(os.path.join(g.RAIZ, "frontend", "sitemap.xml"), encoding="utf-8").read()
     assert "borrador-oposiciones" not in xml
+
+
+def test_las_cifras_de_las_bases_son_coherentes():
+    """Valor del acierto × nº de preguntas = máximo; el mínimo de cada ejercicio es la mitad del máximo
+    (Orden PJC/1549/2025, anexos III-V)."""
+    for slug, b in g.BASES.items():
+        for _n, p, _r, _m, v, _pe, mx, mi in b["ejercicios"]:
+            assert round(p * v, 2) == mx
+            assert mi == mx / 2
+    # 1.er ejercicio: 60 aciertos contestando las 100; 50 sin fallar
+    _n, p, _r, _m, v, pe, _mx, mi = g.BASES["gestion-procesal"]["ejercicios"][0]
+    assert g.min_aciertos(p, v, pe, mi, True) == 60
+    assert g.min_aciertos(p, v, pe, mi, False) == 50
+
+
+def test_los_articulos_que_cae_suman_las_preguntas_clasificadas():
+    for slug in ("auxilio-judicial", "tramitacion-procesal"):
+        por_grupo, por_tema, anuladas = g.estadisticas(slug)
+        total = sum(sum(c.values()) for c in por_grupo.values())
+        assert total == sum(por_tema.values())
+        assert 290 <= total <= 300  # 3 exámenes × 100 preguntas (alguna sin clasificar)
+        assert all(1 <= t <= len(g.c.PROGRAMA[g.CUERPOS[slug]["clave"]]) for t in por_tema)

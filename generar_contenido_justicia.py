@@ -7,8 +7,9 @@ tres oposiciones de Justicia: Auxilio Judicial, Tramitación Procesal y Gestión
 Fuentes (todas verificables): programa oficial de la Orden PJC/1549/2025 (BOE-A-2025-27053; en
 especificaciones_temario/programa_justicia.json), estructura de los ejercicios y plantillas de los exámenes oficiales
 del Ministerio de Justicia (PJC/64/2024, PJC/1437/2024, PJC/1549/2025) y el reparto por temas de sus preguntas
-(datos_examenes/justicia/temas_gestion.json). No se publica ninguna cifra de plazas, sueldos ni tiempos que no
-esté verificada: cuando falta, el texto remite a las bases de la convocatoria.
+(datos_examenes/justicia/temas_<cuerpo>.json). Estructura de los ejercicios, tiempos, puntuaciones y plazas: texto de
+las bases de la Orden PJC/1549/2025 (anexos II a V; ver docs/bases-oposiciones-justicia.md). No se publica ninguna cifra
+de sueldos ni plazas que no esté verificada en el BOE.
 
 Al LIBERAR Justicia: mover cada carpeta a su ruta definitiva (/oposicion-<slug>/ y /blog/<slug>/), quitar el
 `noindex` y el aviso de borrador, añadir canonical definitivo y enlazar desde el hub, el blog y el sitemap.
@@ -30,6 +31,49 @@ SITIO = "https://www.dominatuopo.com"
 ROMANOS = ["I", "II", "III", "IV", "V", "VI"]
 
 
+# ---------------------------------------------------------------------------
+# Bases oficiales (Orden PJC/1549/2025, BOE-A-2025-27053, anexos II-V) -- ver docs/bases-oposiciones-justicia.md
+# ---------------------------------------------------------------------------
+BASES = {
+    "gestion-procesal": {"plazas": 725, "reserva": 73, "ejercicios": [
+        # (nombre, preguntas, reservas, minutos, valor acierto, penalización, máximo, mínimo)
+        ("Primer ejercicio (test)", 100, 4, 100, 0.60, 0.15, 60, 30),
+        ("Segundo ejercicio (caso práctico)", 10, 2, 30, 1.5, 0.30, 15, 7.5),
+    ]},
+    "tramitacion-procesal": {"plazas": 1155, "reserva": 116, "ejercicios": [
+        ("Primer ejercicio (test)", 100, 4, 100, 0.60, 0.15, 60, 30),
+        ("Segundo ejercicio (caso práctico)", 10, 2, 30, 2.0, 0.50, 20, 10),
+        ("Tercer ejercicio (ofimática)", 20, 4, 40, 1.0, 0.25, 20, 10),
+    ]},
+    "auxilio-judicial": {"plazas": 425, "reserva": 43, "ejercicios": [
+        ("Primer ejercicio (test)", 100, 4, 100, 0.60, 0.15, 60, 30),
+        ("Segundo ejercicio (2 casos prácticos)", 40, 2, 60, 1.0, 0.25, 40, 20),
+    ]},
+}
+ANEXOS = {"gestion-procesal": "III", "tramitacion-procesal": "IV", "auxilio-judicial": "V"}
+CITA_BASES = "Orden PJC/1549/2025, de 22 de diciembre (BOE de 30-12-2025, BOE-A-2025-27053)"
+
+
+def _n(x):
+    """Número a la española como en las bases: 0,60 · 0,15 · 1,5 · 7,5 · 60."""
+    if x == int(x):
+        return str(int(x))
+    t = f"{x:.2f}"
+    if x >= 1:
+        t = t.rstrip("0")
+    return t.replace(".", ",")
+
+
+def min_aciertos(n, valor, pen, minimo, contestando_todo=True):
+    """Aciertos mínimos para llegar a la nota mínima: sin fallos (dejando el resto en blanco) o contestando las n."""
+    a = 0
+    while True:
+        puntos = valor * a - (pen * (n - a) if contestando_todo else 0)
+        if puntos >= minimo - 1e-9:
+            return a
+        a += 1
+
+
 def e(t):
     return html.escape(t, quote=True)
 
@@ -43,9 +87,9 @@ CUERPOS = {
         "lista": c.GESTION, "bloques": c.BLOQUES_GESTION, "cortos": tc.GESTION_PROCESAL,
         "titulo_req": "un título universitario de Grado (o equivalente)",
         "ejercicios": [
-            ("Primer ejercicio", "Test de 100 preguntas más 4 de reserva, con respuestas A-D. Se reparten dos modelos de examen (A y B) con las mismas preguntas en distinto orden."),
-            ("Segundo ejercicio", "Un caso práctico con 10 preguntas tipo test (más 2 de reserva) que se contestan con el enunciado delante."),
-            ("Tercer ejercicio", "Cinco preguntas a desarrollar por escrito sobre el temario. El Tribunal publica los criterios de valoración (conocimientos y claridad de expresión)."),
+            ("Primer ejercicio", "Test de 100 preguntas (más 4 de reserva) con cuatro respuestas, una correcta, sobre el programa. En los exámenes publicados se reparten dos modelos (A y B) con las mismas preguntas en distinto orden."),
+            ("Segundo ejercicio", "Caso práctico con 10 preguntas tipo test (más 2 de reserva) que se contestan con el enunciado delante."),
+            ("Tercer ejercicio", "Cinco preguntas de contenido procesal a desarrollar por escrito (temas 17 a 39 y 43 a 67), sin ayuda de texto. El Tribunal valora capacidad de análisis, sistemática y expresión escrita."),
         ],
         "resumen_ej": "3: test, caso práctico y desarrollo",
         "cuerpo_texto": "Es el cuerpo de gestión de la Administración de Justicia: tramita y colabora con los Letrados de la Administración de Justicia en procedimientos de mayor complejidad y asume tareas de gestión en las oficinas judiciales y fiscales.",
@@ -56,9 +100,9 @@ CUERPOS = {
         "lista": c.TRAMITACION, "bloques": c.BLOQUES_TRAMITACION, "cortos": tc.TRAMITACION_PROCESAL,
         "titulo_req": "el título de Bachiller o Técnico (o equivalente)",
         "ejercicios": [
-            ("Primer ejercicio", "Test sobre el temario de Organización del Estado y Derecho procesal, con preguntas de reserva."),
-            ("Segundo ejercicio", "Caso práctico con 10 preguntas tipo test sobre un único enunciado."),
-            ("Tercer ejercicio", "Test de ofimática (Windows y Microsoft 365). Cada convocatoria se refiere a la versión de los programas vigente entonces."),
+            ("Primer ejercicio", "Test de 100 preguntas (más 4 de reserva) con cuatro respuestas sobre los temas 1 a 31 (Organización del Estado, de la Administración de Justicia y Derecho procesal)."),
+            ("Segundo ejercicio", "Caso práctico con 10 preguntas tipo test (más 2 de reserva) sobre un único enunciado, referido a los temas 1 a 31."),
+            ("Tercer ejercicio", "Cuestionario de 20 preguntas tipo test (más 4 de reserva) sobre Windows 10 y 11 y Microsoft 365 de escritorio (temas 32 a 37)."),
         ],
         "resumen_ej": "3: test, caso práctico y ofimática",
         "cuerpo_texto": "Es el cuerpo que tramita los procedimientos en juzgados, tribunales y fiscalías: el trabajo diario de la oficina judicial, entre el Letrado de la Administración de Justicia y el Auxilio Judicial.",
@@ -69,8 +113,8 @@ CUERPOS = {
         "lista": c.AUXILIO, "bloques": c.BLOQUES_AUXILIO, "cortos": tc.AUXILIO_JUDICIAL,
         "titulo_req": "el título de Graduado en Educación Secundaria Obligatoria (o equivalente)",
         "ejercicios": [
-            ("Primer ejercicio", "Test sobre el temario, con preguntas de reserva."),
-            ("Segundo ejercicio", "Ejercicio práctico: 40 preguntas tipo test sobre 2 casos de diligencia judicial."),
+            ("Primer ejercicio", "Test de 100 preguntas (más 4 de reserva) con cuatro respuestas sobre el programa."),
+            ("Segundo ejercicio", "Ejercicio práctico: 40 preguntas tipo test (más 2 de reserva) referidas a 2 casos prácticos de diligencia judicial."),
         ],
         "resumen_ej": "2: test y ejercicio práctico",
         "cuerpo_texto": "Es el cuerpo de apoyo de la oficina judicial: realiza actos de comunicación, ejecución y auxilio, y colabora en las actuaciones del juzgado, de la sala y del servicio común.",
@@ -211,6 +255,48 @@ def estadisticas_gestion():
 
 
 # ---------------------------------------------------------------------------
+# Estadísticas por cuerpo (Auxilio y Tramitación; Gestión conserva su versión por compatibilidad)
+# ---------------------------------------------------------------------------
+GRUPOS = {
+    "auxilio-judicial": [("Organización del Estado", 1, 5), ("Poder Judicial y organización de la Administración de Justicia", 6, 15),
+                         ("Proceso civil", 16, 17), ("Proceso penal", 18, 18), ("Contencioso-administrativo", 19, 19),
+                         ("Proceso laboral", 20, 20), ("Actos y comunicaciones procesales", 21, 24),
+                         ("Registro Civil y archivos judiciales", 25, 26)],
+    "tramitacion-procesal": [("Organización del Estado", 1, 5), ("Poder Judicial y organización de la Administración de Justicia", 6, 15),
+                             ("Proceso civil", 16, 19), ("Proceso penal", 20, 21), ("Contencioso-administrativo", 22, 22),
+                             ("Proceso laboral", 23, 23), ("Recursos", 24, 24), ("Actos y comunicaciones procesales", 25, 28),
+                             ("Registro Civil y archivos judiciales", 29, 31)],
+}
+CLAVE_ARCHIVO = {"gestion-procesal": "gestion", "tramitacion-procesal": "tramitacion", "auxilio-judicial": "auxilio"}
+
+
+def estadisticas(slug):
+    """(por_grupo {conv: Counter}, por_tema Counter, anuladas {conv: [números]}) del 1.er ejercicio ordinario
+    (preguntas 1-100, modelo A) de las tres convocatorias PJC ya cargadas."""
+    cu = CUERPOS[slug]
+    clave = CLAVE_ARCHIVO[slug]
+    with open(os.path.join(RAIZ, "datos_examenes", "justicia", f"temas_{clave}.json"), encoding="utf-8") as f:
+        temas = json.load(f)
+    por_grupo = {k: collections.Counter() for k, _ in CONVOCATORIAS}
+    por_tema = collections.Counter()
+    for k, v in temas.items():
+        conv, examen, ej, n = k.split("|")
+        if examen != "ordinario" or ej != "1" or int(n) > 100 or conv not in por_grupo:
+            continue
+        m = re.match(r"bloque_(\d+)-tema_(\d+)", v["tema"])
+        t = cu["bloques"][int(m[1]) - 1][1] + int(m[2]) - 1
+        por_tema[t] += 1
+        for nombre, ini, fin in GRUPOS[slug]:
+            if ini <= t <= fin:
+                por_grupo[conv][nombre] += 1
+    anuladas = {}
+    for conv, _n in CONVOCATORIAS:
+        with open(os.path.join(RAIZ, "datos_examenes", "justicia", f"justicia_{clave}_{conv}_ordinario_ej1.json"), encoding="utf-8") as f:
+            anuladas[conv] = [p["numero"] for p in json.load(f)["preguntas"] if p["anulada"] and p["numero"] <= 100]
+    return por_grupo, por_tema, anuladas
+
+
+# ---------------------------------------------------------------------------
 # Guías
 # ---------------------------------------------------------------------------
 def guia(slug):
@@ -237,22 +323,26 @@ def guia(slug):
     </div>
 '''
     h += aviso("Las bases de cada convocatoria pueden añadir requisitos o concretar titulaciones: revísalas siempre en el BOE antes de inscribirte. "
-               "Todavía no hay una convocatoria vigente confirmada para esta oposición en nuestra web: te avisaremos cuando se publique.")
+               "La última convocatoria de turno libre es la Orden PJC/1549/2025; cuando se publique la siguiente la actualizaremos y te avisaremos.")
     h += h2("reloj", "Cómo es el examen")
     h += f"    <p>La oposición consta de <strong>{len(cu['ejercicios'])} ejercicios</strong>. Esta es la estructura según los exámenes oficiales publicados por el Ministerio de Justicia:</p>\n"
     h += tabla(["Ejercicio", "En qué consiste"], cu["ejercicios"])
-    h += aviso("Tiempos, penalización por error y notas mínimas se fijan en las bases de cada convocatoria. No los damos como cifra hasta confirmarlos con la convocatoria vigente.")
+    h += h2("reloj", "Tiempos, puntuación y nota mínima")
+    h += tabla(["Ejercicio", "Preguntas", "Tiempo", "Acierto / fallo", "Máximo", "Mínimo para aprobar"],
+               [(n, f"{p} (+{r} reserva)", f"{m} min", f"+{_n(v)} / −{_n(pe)}", f"{_n(mx)} pts", f"{_n(mi)} pts")
+                for n, p, r, m, v, pe, mx, mi in BASES[slug]["ejercicios"]])
+    h += aviso(f"Datos de las bases de la {CITA_BASES}, anexo {ANEXOS[slug]}. Las preguntas en blanco no puntúan y las de respuesta múltiple cuentan como fallo. "
+               f"Esta convocatoria ofertaba {BASES[slug]['plazas']} plazas de turno libre, {BASES[slug]['reserva']} de ellas reservadas a personas con discapacidad. "
+               "Cada convocatoria nueva puede variar estas cifras: compruébalas en sus bases.")
+    h += f'    <p><a href="/borrador-oposiciones/blog/como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima/">Cuántos aciertos necesitas para aprobar →</a></p>\n'
     h += h2("libros", "Cómo se organiza el temario")
     nb = len(cu["bloques"])
     h += f'    <p class="guia-seccion-sub">{nb} bloques, {total} temas en total, con el enunciado literal del programa oficial (Orden PJC/1549/2025, BOE de 30 de diciembre de 2025). Despliega cada bloque para ver sus temas.</p>\n'
     h += bloques_html(slug)
     h += h2("trofeo", "Exámenes oficiales anteriores")
-    if slug == "gestion-procesal":
-        h += ('    <p>Hemos cargado los exámenes oficiales de las tres últimas convocatorias (PJC/64/2024, PJC/1437/2024 y PJC/1549/2025), con las preguntas anuladas '
-              'por el Tribunal ya descartadas y cada pregunta clasificada por tema. Puedes practicarlos en Test Oficial y filtrar por tema.</p>\n'
-              '    <p><a href="/borrador-oposiciones/blog/examenes-gestion-procesal-2024-2026-que-temas-caen/">Qué temas caen en el examen de Gestión Procesal →</a></p>\n')
-    else:
-        h += "    <p>Estamos preparando los exámenes oficiales anteriores de este cuerpo para practicarlos en Test Oficial, con las anuladas descartadas y cada pregunta clasificada por tema.</p>\n"
+    h += ('    <p>Hemos cargado los exámenes oficiales de las tres últimas convocatorias (PJC/64/2024, PJC/1437/2024 y PJC/1549/2025), con las preguntas anuladas '
+          'por el Tribunal ya descartadas y cada pregunta clasificada por tema. Puedes practicarlos en Test Oficial y filtrar por tema.</p>\n'
+          f'    <p><a href="/borrador-oposiciones/blog/examenes-{slug}-2024-2026-que-temas-caen/">Qué temas caen en el examen de {e(cu["corto"])} →</a></p>\n')
     h += h2("graduacion", "Cómo prepararla con Domina tu Opo")
     h += ('    <ul>\n      <li><strong>Temario oficial con texto del BOE</strong>, por tema, sin resúmenes de terceros.</li>\n'
           '      <li><strong>Tests por tema</strong> generados a partir de la propia ley, con explicación de cada opción.</li>\n'
@@ -295,10 +385,11 @@ def blog_examenes_gestion():
     h += h2("lista", "Cómo es cada ejercicio")
     h += ('    <p>Los tres últimos procesos de Gestión Procesal (Órdenes PJC/64/2024, PJC/1437/2024 y PJC/1549/2025) han mantenido la misma estructura:</p>\n'
           '    <ul>\n'
-          '      <li><strong>Primer ejercicio:</strong> test de 100 preguntas y 4 de reserva. Se reparten dos modelos (A y B) con las mismas preguntas en distinto orden.</li>\n'
-          '      <li><strong>Segundo ejercicio:</strong> caso práctico con 10 preguntas tipo test (y 2 de reserva).</li>\n'
-          '      <li><strong>Tercer ejercicio:</strong> 5 preguntas a desarrollar por escrito.</li>\n'
+          '      <li><strong>Primer ejercicio:</strong> test de 100 preguntas y 4 de reserva, 100 minutos, de 0 a 60 puntos (acierto +0,60, fallo −0,15; mínimo 30). Se reparten dos modelos (A y B) con las mismas preguntas en distinto orden.</li>\n'
+          '      <li><strong>Segundo ejercicio:</strong> caso práctico con 10 preguntas tipo test (y 2 de reserva), 30 minutos, de 0 a 15 puntos (acierto +1,5, fallo −0,30; mínimo 7,5).</li>\n'
+          '      <li><strong>Tercer ejercicio:</strong> 5 preguntas de contenido procesal a desarrollar por escrito, 45 minutos, de 0 a 25 puntos (mínimo 12,5).</li>\n'
           '    </ul>\n'
+          f'    <p class="guia-seccion-sub">Datos de las bases de la {CITA_BASES}, anexo III. <a href="/borrador-oposiciones/blog/como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima/">Cuántos aciertos necesitas →</a></p>\n'
           '    <p>Además del examen ordinario hay un examen de incidencias para quien no pudo presentarse por causa justificada (en 2024 hubo también una prueba adicional), con preguntas distintas.</p>\n')
     h += h2("grafico", "Dónde caen las preguntas del primer ejercicio")
     h += (f'    <p>Hemos clasificado por tema las {suma} preguntas del primer ejercicio ordinario de las tres convocatorias (las de reserva no cuentan). '
@@ -333,6 +424,105 @@ def blog_examenes_gestion():
         "Exámenes oficiales",
         "Hemos analizado los exámenes oficiales de las tres últimas convocatorias de Gestión Procesal y Administrativa: cómo son los ejercicios, "
         "qué se anuló y, sobre todo, <strong>de qué materias salen las preguntas</strong>.", h)
+
+
+def blog_que_cae(slug):
+    cu = CUERPOS[slug]
+    por_grupo, por_tema, anuladas = estadisticas(slug)
+    total = {n: sum(por_grupo[k][n] for k, _ in CONVOCATORIAS) for n, _a, _b in GRUPOS[slug]}
+    suma = sum(total.values())
+    filas = [(n, *[por_grupo[k][n] for k, _ in CONVOCATORIAS], total[n], f"{total[n] / suma * 100:.0f} %") for n, _a, _b in GRUPOS[slug]]
+    cortos = cu["cortos"]
+    filas_top = [(f"Tema {t}", cortos[t - 1], n) for t, n in por_tema.most_common(8)]
+    comun = total["Organización del Estado"] + total["Poder Judicial y organización de la Administración de Justicia"]
+    proc = suma - comun
+    corto, grupo, ej1 = cu["corto"], cu["grupo"], BASES[slug]["ejercicios"][0]
+    temas_ej1 = "los temas 1 a 31" if slug == "tramitacion-procesal" else f"los {len(cu['lista'])} temas"
+    anul_filas = []
+    for k, nombre in CONVOCATORIAS:
+        a = anuladas[k]
+        anul_filas.append((nombre, ", ".join(str(x) for x in a) if a else "ninguna", f"{len(a)}"))
+    h = h2("trofeo", "Lo esencial en 30 segundos")
+    h += (f'    <ul>\n'
+          f'      <li><strong>Unas {comun / suma * 100:.0f} de cada 100 preguntas</strong> de {corto} ({grupo}) son de organización del Estado y de la Administración de Justicia '
+          f'(temas 1 a 15); el resto, de Derecho procesal.</li>\n'
+          f'      <li>Dentro de ese bloque común, <strong>la organización de la Administración de Justicia pesa más que el resto</strong> '
+          f'({total["Poder Judicial y organización de la Administración de Justicia"]} de {suma} preguntas): Poder Judicial, tribunales, oficina judicial, Letrados de la Administración de Justicia y cuerpos de funcionarios.</li>\n'
+          f'      <li>El examen tiene <strong>{ej1[1]} preguntas más {ej1[2]} de reserva y dura {ej1[3]} minutos</strong>; se aprueba con {_n(ej1[7])} de {_n(ej1[6])} puntos.</li>\n'
+          f'    </ul>\n')
+    h += h2("lista", "Cómo es el examen")
+    h += f"    <p>Estructura según las bases de la {CITA_BASES}:</p>\n    <ul>\n"
+    for nombre, texto in cu["ejercicios"]:
+        h += f"      <li><strong>{e(nombre)}:</strong> {e(texto)}</li>\n"
+    h += "    </ul>\n"
+    h += '    <p><a href="/borrador-oposiciones/blog/como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima/">Cómo se puntúa y cuántos aciertos necesitas →</a></p>\n'
+    h += h2("grafico", "Dónde caen las preguntas del primer ejercicio")
+    h += (f'    <p>Hemos clasificado por tema las {suma} preguntas del primer ejercicio ordinario de las tres últimas convocatorias '
+          f'(las de reserva no cuentan). El examen cubre {temas_ej1} del programa. Distribución por materias:</p>\n')
+    h += tabla(["Materia", "2024 (PJC/64)", "2025 (PJC/1437)", "2026 (PJC/1549)", "Total", "Peso"], filas)
+    h += aviso("Clasificación propia de cada pregunta según la norma y el artículo que cita (y, si no cita ninguno, según su materia), revisada a mano. "
+               "Algunas preguntas pueden encajar en dos temas parecidos y unas pocas no se han podido clasificar: toma las cifras como orientación, no como una estadística oficial.")
+    h += h2("libros", "Los temas que más se repiten")
+    h += tabla(["Tema", "Materia", "Preguntas en 3 exámenes"], filas_top)
+    h += (f'    <p>De las {suma} preguntas clasificadas, {proc} son de Derecho procesal repartidas entre muchos temas, así que cada uno da pocas. '
+          f'El peso de cada materia puede variar varias preguntas de un examen a otro: lo prudente es llevar todo el temario con un nivel mínimo y reforzar los temas que más pesan.</p>\n')
+    h += h2("informacion", "Preguntas anuladas y reserva")
+    h += ('    <p>El Tribunal publica una plantilla provisional, recibe alegaciones y publica la definitiva con un acuerdo que lista las preguntas anuladas. '
+          'Las anuladas se sustituyen por las de reserva por su orden (así lo fijan las bases), de modo que las de reserva son tan válidas como las demás. '
+          'Anuladas del primer ejercicio (numeración del modelo A):</p>\n')
+    h += tabla(["Convocatoria", "Preguntas anuladas", "Nº"], anul_filas)
+    h += h2("calendario", "Cómo usar estos datos para estudiar")
+    h += ('    <ul>\n'
+          '      <li><strong>Reparte tu tiempo según el peso</strong>, sin dejar temas a cero: cada tema puede dar preguntas.</li>\n'
+          '      <li><strong>Practica con exámenes reales</strong> y fíjate en cómo se redactan: casi todas las preguntas citan un artículo concreto.</li>\n'
+          '      <li><strong>Cuidado con las preguntas anteriores a la Ley Orgánica 1/2025</strong>: usan nombres de juzgados que hoy son secciones de los Tribunales de Instancia.</li>\n'
+          '    </ul>\n')
+    h += f'    <p><a href="/borrador-oposiciones/{slug}/">Guía completa de {e(corto)} →</a></p>\n'
+    slug_art = f"examenes-{slug}-2024-2026-que-temas-caen"
+    return slug_art, articulo(
+        slug_art,
+        f"{corto}: cómo son los exámenes y qué temas caen (2024-2026)",
+        f"Estructura de los ejercicios de {cu['nombre']} y reparto por temas de las {suma} preguntas clasificadas del primer ejercicio en PJC/64/2024, PJC/1437/2024 y PJC/1549/2025.",
+        "Exámenes oficiales",
+        f"Hemos analizado los exámenes oficiales de las tres últimas convocatorias de {cu['nombre']}: cómo son los ejercicios, "
+        "qué se anuló y, sobre todo, <strong>de qué materias salen las preguntas</strong>.", h)
+
+
+def blog_puntuacion():
+    h = h2("trofeo", "Lo esencial en 30 segundos")
+    h += ('    <ul>\n'
+          '      <li>El <strong>primer ejercicio</strong> de los tres cuerpos puntúa de 0 a 60: cada acierto suma 0,60, cada fallo resta 0,15 y las preguntas en blanco no cuentan. <strong>Se aprueba con 30 puntos</strong>.</li>\n'
+          '      <li>Contestando las 100 preguntas necesitas <strong>60 aciertos</strong>; dejando en blanco las que no sabes y sin fallar ninguna, bastan <strong>50 aciertos</strong>.</li>\n'
+          '      <li>Un fallo resta <strong>una cuarta parte</strong> de lo que suma un acierto: contestar al azar sale ligeramente a favor y, si descartas una opción, claramente a favor.</li>\n'
+          '      <li>Cada ejercicio es <strong>eliminatorio</strong>: hay que superar la nota mínima de todos para aprobar.</li>\n'
+          '    </ul>\n')
+    h += h2("lista", "Puntuación de cada ejercicio, cuerpo a cuerpo")
+    filas = []
+    for slug, cu in CUERPOS.items():
+        for n, p, r, m, v, pe, mx, mi in BASES[slug]["ejercicios"]:
+            filas.append((cu["corto"], n, f"{p} (+{r})", f"{m} min", f"+{_n(v)} / −{_n(pe)}", f"{_n(mi)} de {_n(mx)}",
+                          f"{min_aciertos(p, v, pe, mi, False)} / {min_aciertos(p, v, pe, mi, True)}"))
+    h += tabla(["Cuerpo", "Ejercicio", "Preguntas", "Tiempo", "Acierto / fallo", "Mínimo", "Aciertos mínimos"], filas)
+    h += aviso(f"Datos de las bases de la {CITA_BASES}, anexos III, IV y V. «Contestando todo» supone responder todas las preguntas del ejercicio con los fallos que resulten; "
+               "«sin fallar» supone dejar en blanco el resto. En la última columna, el primer número es «sin fallar» y el segundo «contestando todo». El tercer ejercicio de Gestión Procesal es de desarrollo (0 a 25, mínimo 12,5) y no entra en la tabla.")
+    h += h2("informacion", "¿Compensa contestar todas?")
+    h += ('    <p>En el test de 100 preguntas, un acierto vale 0,60 y un fallo cuesta 0,15: el fallo pesa una cuarta parte del acierto. '
+          'Con cuatro opciones, quien contesta completamente al azar acierta una de cada cuatro: en media gana 0,25 × 0,60 = 0,15 puntos y pierde 0,75 × 0,15 = 0,1125, '
+          'es decir, <strong>+0,0375 puntos por pregunta</strong>. Es una ventaja pequeña, pero positiva. '
+          'Si puedes descartar al menos una opción, contestar compensa claramente (con dos opciones posibles, la media sube a +0,225 puntos por pregunta: 0,5 × 0,60 − 0,5 × 0,15).</p>\n'
+          '    <p>Cuidado: las preguntas con <strong>respuesta múltiple</strong> (marcar más de una opción) cuentan como fallo, igual que las no acertadas.</p>\n')
+    h += h2("graduacion", "Qué diferencia hay con la puntuación de la web")
+    h += ('    <p>En Domina tu Opo la nota de cada test se calcula con un criterio común para todas las oposiciones (aciertos menos un tercio de los fallos, sobre 10). '
+          'En los exámenes de Justicia el fallo resta una cuarta parte y se aprueba con 30 de 60, que equivale a un 5 sobre 10. '
+          'Por eso, el resultado de un test en la web puede salirte algo más bajo que en un examen real de Justicia con los mismos aciertos y fallos: '
+          'tómalo como un margen de seguridad.</p>\n')
+    return articulo(
+        "como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima",
+        "Cómo se puntúa el examen de Justicia: penalización y nota mínima",
+        "Valor del acierto, penalización por fallo y nota mínima de cada ejercicio de Auxilio Judicial, Tramitación Procesal y Gestión Procesal, y cuántos aciertos necesitas.",
+        "Examen",
+        "Saber cuánto resta un fallo y cuántos aciertos hacen falta cambia cómo se contesta un test. "
+        "Estas son las reglas de puntuación de las bases de la última convocatoria, con las cuentas hechas.", h)
 
 
 def blog_diferencias():
@@ -434,7 +624,12 @@ def blog_temario_gestion():
 
 def generar():
     paginas = {slug: guia(slug) for slug in CUERPOS}
+    slug_aux, art_aux = blog_que_cae("auxilio-judicial")
+    slug_tra, art_tra = blog_que_cae("tramitacion-procesal")
     articulos = {
+        slug_aux: art_aux,
+        slug_tra: art_tra,
+        "como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima": blog_puntuacion(),
         "examenes-gestion-procesal-2024-2026-que-temas-caen": blog_examenes_gestion(),
         "auxilio-tramitacion-gestion-procesal-diferencias": blog_diferencias(),
         "ley-organica-1-2025-tribunales-de-instancia-oposiciones-justicia": blog_lo_1_2025(),
