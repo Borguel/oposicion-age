@@ -35,9 +35,11 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
    formatos distintos (varias «pruebas» por ejercicio, algunas sin cuadernillo). Hay que adaptar el extractor. Tampoco se pudo
    cargar la prueba adicional de Tramitación 2024 (solo hay plantilla, no el cuadernillo con las preguntas).
    Cada lote: extraer → etiquetar → vigencia → cargar → explicaciones.
-3. **Explicaciones «por revisar»** (admin → Preguntas → filtro): las de Gestión (incl. 2017/2022) y 175 entre Tramitación y Auxilio no pasaron la
-   segunda comprobación de la IA y llevan una explicación mínima («según la plantilla definitiva… la respuesta correcta es…»).
-   Hay que releerlas y mejorarlas una a una.
+3. **Explicaciones «por revisar»**: HECHO en su mayor parte (14-12-2026). 205 explicaciones se redactaron a mano (A/B/C/D, sin IA;
+   `datos_examenes/justicia/explicaciones_manuales_<cuerpo>.json`, se aplican con el workflow «Aplicar explicaciones redactadas a mano»).
+   Quedan **20 sin redactar** porque no pude respaldarlas con seguridad (admin → filtro «explicación por revisar»; `volcar_pendientes` las lista)
+   y **2 enviadas a «A revisar»**: Tramitación PJC/1437/2024 incid. nº 7 (posible doble respuesta correcta; RD 1044/2018) y Gestión PJC/64/2024 ord. nº 19
+   (la LO 2/2024 de paridad puede haber cambiado la respuesta).
 4. **Revisar las preguntas de «A revisar»** (panel admin → Preguntas): obsoletas por la Ley Orgánica 1/2025 dudosas, preguntas
    sobre normas que el temario aún no incluye (p. ej. Plan de Transparencia Judicial, Instrucción 2/2003 del CGPJ) y
    preguntas con explicación mínima («explicación por revisar»).
