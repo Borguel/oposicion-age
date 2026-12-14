@@ -82,7 +82,7 @@ def main(general=None, cuerpo=None):
         sub = _subbloques_del_tema(db, opos, d.get("tema_id"))
         texto = _texto_legal_para_pregunta(sub, d["pregunta"], d["opciones"]) if sub else None
         bruto = call_deepseek_api(messages=[{"role": "user", "content": _prompt(d, texto, bool(general))}], temperature=0.0,
-                                  max_tokens=2500, response_format_json=True, model="deepseek-v4-pro",
+                                  max_tokens=1200, response_format_json=True, model="deepseek-v4-pro", thinking_enabled=False,
                                   contexto=f"vigencia {doc_id}")
         try:
             limpio = re.sub(r"^```(?:json)?|```$", "", (bruto or "").strip(), flags=re.MULTILINE).strip()
