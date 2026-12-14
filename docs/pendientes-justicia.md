@@ -19,30 +19,34 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
 - Zona **«A revisar»** en el panel admin (Preguntas → desplegable de estado): preguntas sin publicar que necesitan decisión.
 
 ## Pendiente (en orden aproximado)
-1. **Convocatorias anteriores** (JUS/1166/2017, JUS/903/2019, JUS/1254/2022, estabilización JUS/1327/2022) de los tres cuerpos:
+1. **Gestión 2017 y 2022 (cargado el 14-12-2026)**: solo se publican las preguntas que una revisión asistida con el texto vigente dio por
+   vigentes; el resto está en «A revisar». **No cargados**: JUS/1254/2022 ordinario (1.º y 2.º ejercicio: PDF escaneado; el OCR falla
+   en varias páginas, hay que transcribirlo con revisión visual), JUS/1327/2022 ordinario (la carpeta trae el cuadernillo de
+   PJC/64/2024, no corresponde a su plantilla), JUS/764/2019 y JUS/2293/2015 (sin cuadernillos publicados).
+2. **Convocatorias anteriores** (JUS/1166/2017, JUS/903/2019, JUS/1254/2022, estabilización JUS/1327/2022) de los tres cuerpos:
    formatos distintos (varias «pruebas» por ejercicio, algunas sin cuadernillo). Hay que adaptar el extractor. Tampoco se pudo
    cargar la prueba adicional de Tramitación 2024 (solo hay plantilla, no el cuadernillo con las preguntas).
    Cada lote: extraer → etiquetar → vigencia → cargar → explicaciones.
-2. **Explicaciones «por revisar»** (admin → Preguntas → filtro): 59 de Gestión y 175 entre Tramitación y Auxilio no pasaron la
+3. **Explicaciones «por revisar»** (admin → Preguntas → filtro): 59 de Gestión y 175 entre Tramitación y Auxilio no pasaron la
    segunda comprobación de la IA y llevan una explicación mínima («según la plantilla definitiva… la respuesta correcta es…»).
    Hay que releerlas y mejorarlas una a una.
-3. **Revisar las preguntas de «A revisar»** (panel admin → Preguntas): obsoletas por la Ley Orgánica 1/2025 dudosas, preguntas
+4. **Revisar las preguntas de «A revisar»** (panel admin → Preguntas): obsoletas por la Ley Orgánica 1/2025 dudosas, preguntas
    sobre normas que el temario aún no incluye (p. ej. Plan de Transparencia Judicial, Instrucción 2/2003 del CGPJ) y
    preguntas con explicación mínima («explicación por revisar»).
-4. **Lote 2 de documentos: HECHO (13-12-2026)**: Plan de Transparencia Judicial (cargado como texto propio, no tiene artículos), jornada y horarios, RDL 17/1977, Reglamento del
+5. **Lote 2 de documentos: HECHO (13-12-2026)**: Plan de Transparencia Judicial (cargado como texto propio, no tiene artículos), jornada y horarios, RDL 17/1977, Reglamento del
    Registro Civil 1958, 7 instrucciones de la DGSJFP, Instrucciones 2/2003 y 1/2018 del CGPJ y los reglamentos UE 1896/2006,
    805/2004 y 1215/2012 ya están cargados en los tres temarios y las explicaciones se han regenerado y verificado.
    Ley 52/1997 (asistencia jurídica al Estado, Gestión T18) añadida (BOE-A-1997-25338). RD 1184/2006 (Estadística Judicial) no figura en el programa oficial: no se añade.
-5. **Rellenar `simulacro_oficial`** de cada cuerpo (nº de preguntas, tiempo y penalización) con las bases de la convocatoria.
+6. **Rellenar `simulacro_oficial`** de cada cuerpo (nº de preguntas, tiempo y penalización) con las bases de la convocatoria.
    Dato verificado de la prueba adicional de Auxilio 2025: 50 preguntas + 3 de reserva, 45 minutos, error resta 0,25.
-6. **Temario**: revisar Justicia de Paz (fino), el texto del Reglamento 3/1995 (transcrito a mano de un escaneo: debe leerlo una
+7. **Temario**: revisar Justicia de Paz (fino), el texto del Reglamento 3/1995 (transcrito a mano de un escaneo: debe leerlo una
    persona) y los temas de Tramitación/Auxilio que dependen de los rangos recién ampliados.
-7. **Blog y web**: más artículos verificados (cada cuerpo, cuando haya exámenes), páginas `temario-*` y PDF de Justicia,
+8. **Blog y web**: más artículos verificados (cada cuerpo, cuando haya exámenes), páginas `temario-*` y PDF de Justicia,
    hub definitivo en `/oposiciones/` y comparativa. Sin cifras de plazas, sueldos ni tiempos sin verificar.
-8. **Vigilancia del BOE** de las normas de Justicia y avisos.
-9. **Lanzamiento** (solo con el visto bueno del dueño): quitar `oculta`, planes y precios en Stripe, quitar `noindex`,
+9. **Vigilancia del BOE** de las normas de Justicia y avisos.
+10. **Lanzamiento** (solo con el visto bueno del dueño): quitar `oculta`, planes y precios en Stripe, quitar `noindex`,
    sitemap, enlaces desde el menú y el blog, y pedir indexación. Es reversible.
-10. Mejora opcional: modo «caso práctico» para estudiar los casos con su enunciado (hoy guardados sin servir).
+11. Mejora opcional: modo «caso práctico» para estudiar los casos con su enunciado (hoy guardados sin servir).
 
 ## Cómo se cargan los exámenes (resumen técnico)
 `extraer_examenes_justicia.py` (PDF → JSON en `datos_examenes/justicia/`) → workflow «Cargar exámenes oficiales de Justicia»

@@ -213,6 +213,7 @@ def test_convocatorias_antiguas_solo_se_publican_con_decision_de_vigencia(tmp_pa
     import shutil
     dest = tmp_path / "j"
     shutil.copytree(carga.DIR_DATOS, dest)
+    os.remove(dest / "vigencia_gestion.json")  # sin decisiones de vigencia no se publica nada de las convocatorias antiguas
     docs = [d for _c, _i, d in carga.construir_documentos(str(dest))
             if d["tipo"] == "pregunta" and d["convocatoria"].startswith("JUS/") and not d["anulada"]]
     assert docs and all(not d["activa"] and d.get("estado_revision") == "pendiente" for d in docs)
