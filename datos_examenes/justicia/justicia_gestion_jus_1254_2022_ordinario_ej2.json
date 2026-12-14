@@ -1,0 +1,188 @@
+{
+ "cuerpo": "Gestión Procesal y Administrativa (A2)",
+ "convocatoria": "JUS/1254/2022",
+ "examen": "ordinario",
+ "ejercicio": "2",
+ "modelo": "A",
+ "notas": "caso práctico",
+ "enunciado_caso": "CASO PRÁCTICO Por el procurador D. Pedro S.C., en nombre y representación de la Comunidad de Propietarios Las Tablas, sita en la Calle Mayor nº 50 de Plasencia (Cáceres), se ha presentado demanda de juicio monitorio en reclamación de las cuotas debidas a la comunidad contra el propietario del piso 1º B, D. Daniel T.S. Se le reclaman 10 cuotas a razón de 150 euros mensuales (1.500 euros en total). D. Daniel T.S. tiene su domicilio en Talavera de la Reina, desplazándose a trabajar a las oficinas centrales de la Empresa MLL S.L. en Madrid. Está casado en régimen de sociedad de gananciales con Dña. Lucía A.P. D. Daniel T.S. tiene diversas opciones: Opción A: Una vez requerido de pago, D. Daniel paga la cantidad requerida en el plazo concedido. Opción B: No atiende requerimiento de pago ni se opone en el plazo concedido.",
+ "preguntas": [
+  {
+   "numero": 105,
+   "pregunta": "En la opción A, si D. Daniel T.S. hubiera abonado la cantidad debida en el plazo concedido en el requerimiento de pago:",
+   "opciones": {
+    "A": "No deberá abonar las costas en ningún caso.",
+    "B": "No deberá abonar las costas en el presente caso, porque la cuantía de lo reclamado no supera la cantidad de 2.000 euros.",
+    "C": "Deberá abonar las costas.",
+    "D": "Únicamente se abonarán las costas en este tipo de monitorios en el caso que no atendiere el requerimiento de pago, con independencia de la cuantía reclamada."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 106,
+   "pregunta": "En la opción B, dictado decreto dando por terminado el proceso monitorio, ¿qué trámite debe seguirse para reclamar la cantidad adeudada en la fase de ejecución?",
+   "opciones": {
+    "A": "El Letrado de la Administración de Justicia dará traslado para que inste el despacho de ejecución mediante demanda ejecutiva siendo necesario que transcurra el plazo de veinte días previsto en el artículo 548 de la Ley de Enjuiciamiento Civil.",
+    "B": "El Letrado de la Administración de Justicia dará traslado para que inste el despacho de ejecución, bastando para ello con la mera solicitud, siendo necesario que transcurra el plazo de veinte días previsto en el artículo 548 de la Ley de Enjuiciamiento Civil.",
+    "C": "El Letrado ordenará el inmediato embargo preventivo de los bienes del deudor por la cantidad que figure en el título ejecutivo, más otra para intereses de demora, gastos y costas.",
+    "D": "El Letrado de la Administración de Justicia dará traslado para que inste el despacho de ejecución, bastando para ello con la mera solicitud, sin necesidad de que transcurra el plazo de veinte días previsto en el artículo 548 de la Ley de Enjuiciamiento Civil."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 107,
+   "pregunta": "En el caso de que D. Daniel T.S. hubiera optado por la opción B, indique cuándo la deuda devengará el interés a que se refiere el artículo 576 de la Ley de Enjuiciamiento Civil.",
+   "opciones": {
+    "A": "Desde que se presente demanda de ejecución.",
+    "B": "Desde que se requiera de pago.",
+    "C": "Desde que se dicte decreto de fin del proceso monitorio.",
+    "D": "Desde que se dicte el auto despachando ejecución."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 108,
+   "pregunta": "En el caso de que D. Daniel T.S. hubiera elegido la opción B, en la ejecución que derive del procedimiento monitorio, ¿dónde se efectuará el requerimiento de pago?",
+   "opciones": {
+    "A": "En Plasencia, lugar donde está sito el inmueble, cuyas cuotas fueron objeto de reclamación en el monitorio del que deriva esta ejecución.",
+    "B": "En cualquier lugar en el que, incluso de forma accidental, el ejecutado pudiera ser hallado, esto es, tanto en Talavera de la Reina como en Madrid, a petición del ejecutante.",
+    "C": "En el domicilio del ejecutado, sito en Talavera de la Reina.",
+    "D": "No es necesario el requerimiento de pago."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 109,
+   "pregunta": "El embargo de la cuenta del ejecutado en la que habitualmente la empresa MLL S.L. efectúe el abono del salario que percibe D. Daniel T.S. deberá respetar las limitaciones establecidas en la Ley de Enjuiciamiento Civil. A estos efectos, ¿qué se considerará sueldo de conformidad con el artículo 588.4 de la Ley de Enjuiciamiento Civil?",
+   "opciones": {
+    "A": "El importe ingresado en dicha cuenta por ese concepto en el mes en el que se presente la demanda ejecutiva.",
+    "B": "El importe ingresado en dicha cuenta por ese concepto en el mes en el que se practique el embargo o, en su defecto, en el mes anterior.",
+    "C": "El importe ingresado en dicha cuenta por ese concepto en el mes en el que se realice el requerimiento de pago o, en su defecto, en el mes anterior.",
+    "D": "El importe ingresado en dicha cuenta por ese concepto en el mes en el que se presente la solicitud de monitorio."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 110,
+   "pregunta": "En caso de que D. Daniel T.S. no respondiese debidamente al requerimiento para que señale bienes susceptibles de embargo:",
+   "opciones": {
+    "A": "El Tribunal acordará mediante auto la imposición de multas coercitivas periódicas, siendo dicho auto susceptible de recurso directo de apelación.",
+    "B": "El Letrado de la Administración de Justicia podrá mediante decreto imponer multas coercitivas periódicas al ejecutado. Contra dicho decreto cabrá recurso directo de revisión, sin efecto suspensivo.",
+    "C": "El Tribunal podrá, previa audiencia de los interesados y en pieza separada, acordar la imposición de multas coercitivas periódicas, siendo dicha resolución judicial susceptible de recurso directo de apelación.",
+    "D": "El Letrado de la Administración de Justicia, mediante decreto, acordará la imposición de multas coercitivas periódicas al ejecutado, contra el que cabrá recurso directo de revisión con efecto suspensivo."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 111,
+   "pregunta": "D. Daniel T.S. ha señalado como bienes de su propiedad susceptibles de embargo los siguientes: reloj Rolex “Oyster Perpetual”, Toyota Yaris Hybrid, y el salario que percibe de la empresa MLL S.L. Señale el orden de embargo de los mismos de conformidad con el artículo 592.2 de la Ley de Enjuiciamiento Civil.",
+   "opciones": {
+    "A": "El salario, el reloj y el vehículo.",
+    "B": "El reloj, el salario y en el último lugar el vehículo.",
+    "C": "El reloj, el vehículo y el salario.",
+    "D": "El salario, el vehículo y el reloj."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 112,
+   "pregunta": "Acordada la subasta del vehículo Toyota Yaris Hybrid, las pujas se enviarán telemáticamente a través de sistemas seguros de comunicaciones al Portal de Subastas, ¿qué importe será admisible de conformidad con el artículo 648 de la Ley de Enjuiciamiento Civil?",
+   "opciones": {
+    "A": "Serán admisibles posturas solamente por importe superior a la más alta ya realizada.",
+    "B": "Serán admisibles posturas únicamente por importe superior o igual a la más alta ya realizada.",
+    "C": "Sólo serán admisibles posturas por importe superior, igual o inferior a la más alta ya realizada.",
+    "D": "Sólo serán admisibles posturas por importe superior en al menos un euro a la más alta ya realizada."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 113,
+   "pregunta": "El Letrado de la Administración de Justicia ha dictado decreto suspendiendo la subasta del vehículo, ¿qué efecto tendrá la suspensión de la subasta en el procedimiento de ejecución?",
+   "opciones": {
+    "A": "La suspensión de la subasta por un periodo superior a diez días llevará consigo la devolución de las consignaciones, retrotrayendo la situación al momento inmediatamente anterior a la publicación del anuncio.",
+    "B": "La suspensión de la subasta por un periodo superior a quince días llevará consigo la devolución de las consignaciones, retrotrayendo la situación al momento inmediatamente anterior a la publicación del anuncio.",
+    "C": "La suspensión de la subasta por un periodo superior a veinte días llevará consigo la devolución de las consignaciones, retrotrayendo la situación al momento inmediatamente anterior al decreto de embargo del bien objeto de subasta. Tal circunstancia se comunicará inmediatamente al Portal de Subastas.",
+    "D": "La suspensión de la subasta por un periodo superior a un mes días llevará consigo la devolución de las consignaciones, retrotrayendo la situación al momento inmediatamente anterior al decreto de embargo del bien objeto de subasta. Tal circunstancia se comunicará inmediatamente al Portal de Subastas."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 114,
+   "pregunta": "Si en la ejecución del monitorio no son suficientes los bienes privativos de D. Daniel T.S. ¿pueden embargarse bienes comunes de D. Daniel T.S. y Dña. Lucía A.P.?",
+   "opciones": {
+    "A": "Sí, a falta o por insuficiencia de los privativos y el embargo habrá de notificarse al cónyuge no deudor.",
+    "B": "Sí, a falta o por insuficiencia de los privativos, siempre que el acreedor optase por la disolución de la sociedad de gananciales, y se notificase dicha opción al cónyuge no deudor.",
+    "C": "Sí, a falta o por insuficiencia de los privativos y el embargo habrá de notificarse al cónyuge no deudor que podrá oponerse en el plazo de veinte días.",
+    "D": "No, en ningún caso."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 115,
+   "pregunta": "El salario de D. Daniel T.S. en la empresa MLL S.L. es superior al equivalente hasta un cuarto del salario mínimo interprofesional. Conforme a la escala del artículo 607 de la Ley de Enjuiciamiento Civil se embargarán para la cuantía adicional:",
+   "opciones": {
+    "A": "El 60 por 100.",
+    "B": "El 20 por 100.",
+    "C": "El 70 por 100.",
+    "D": "El 90 por 100."
+   },
+   "respuesta_correcta": null,
+   "anulada": true,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 116,
+   "pregunta": "Si se hubiera subastado el piso 1ºB de Calle Mayor nº 50 de Plasencia (Cáceres), finalizada la subasta de la misma, y existiendo remanente, el Letrado de la Administración de Justicia encargado de la ejecución requerirá a los titulares de créditos posteriores para que acrediten la subsistencia y exigibilidad de sus créditos y presenten liquidación de los mismos, de conformidad con el artículo 672 de la Ley de Enjuiciamiento Civil:",
+   "opciones": {
+    "A": "En el plazo de treinta días.",
+    "B": "En el plazo de veinte días.",
+    "C": "En el plazo de diez días.",
+    "D": "En el plazo de quince días."
+   },
+   "respuesta_correcta": "A",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  }
+ ],
+ "avisos": [
+  "transcrito de un PDF escaneado: lectura visual de las páginas y contraste con la plantilla definitiva"
+ ],
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "CASO PRÁCTICO Por el procurador D. Pedro S.C., en nombre y representación de la Comunidad de Propietarios Las Tablas, sita en la Calle Mayor nº 50 de Plasencia (Cáceres), se ha presentado demanda de juicio monitorio en reclamación de las cuotas debidas a la comunidad contra el propietario del piso 1º B, D. Daniel T.S. Se le reclaman 10 cuotas a razón de 150 euros mensuales (1.500 euros en total). D. Daniel T.S. tiene su domicilio en Talavera de la Reina, desplazándose a trabajar a las oficinas centrales de la Empresa MLL S.L. en Madrid. Está casado en régimen de sociedad de gananciales con Dña. Lucía A.P. D. Daniel T.S. tiene diversas opciones: Opción A: Una vez requerido de pago, D. Daniel paga la cantidad requerida en el plazo concedido. Opción B: No atiende requerimiento de pago ni se opone en el plazo concedido."
+  }
+ ]
+}
