@@ -433,11 +433,11 @@
  },
  "jus_1165_2017|ordinario|1|102": {
   "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El texto vigente establece que fue aprobada por el Pleno del Congreso de los Diputados como Proposición no de Ley el 22 de abril de 2002, no el 16 de abril de 2002, por lo que la opción A ya no es correcta."
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|103": {
   "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El artículo 454 bis.1 LEC vigente establece que cabe recurso de revisión ante el tribunal contra el decreto resolutivo de la reposición."
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|104": {
   "estado": "vigente",
@@ -465,15 +465,15 @@
  },
  "jus_1165_2017|ordinario|1|16": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|17": {
   "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El artículo 3.1 vigente se refiere a un Plan Estatal de Sensibilización y Prevención de la Violencia de Género, no a un Plan Nacional."
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|18": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "obsoleta",
+  "nota": "La incapacitación de menores desapareció con la Ley 8/2021 (apoyos a personas con discapacidad): la pregunta ya no refleja la norma."
  },
  "jus_1165_2017|ordinario|1|19": {
   "estado": "vigente",
@@ -492,8 +492,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|22": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1165_2017|ordinario|1|23": {
   "estado": "vigente",
@@ -545,7 +545,7 @@
  },
  "jus_1165_2017|ordinario|1|34": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|35": {
   "estado": "vigente",
@@ -585,7 +585,7 @@
  },
  "jus_1165_2017|ordinario|1|43": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|44": {
   "estado": "vigente",
@@ -637,7 +637,7 @@
  },
  "jus_1165_2017|ordinario|1|55": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|56": {
   "estado": "vigente",
@@ -645,7 +645,7 @@
  },
  "jus_1165_2017|ordinario|1|57": {
   "estado": "dudosa",
-  "nota": "Posible cambio normativo, a comprobar: El artículo 438.4 de la LEC vigente regula los apercibimientos en los casos del artículo 250.1.7, sin referencia a pronunciarse sobre la vista, por lo que la respuesta B carece de base legal actual."
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|58": {
   "estado": "vigente",
@@ -656,16 +656,16 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|6": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1165_2017|ordinario|1|60": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|61": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1165_2017|ordinario|1|62": {
   "estado": "vigente",
@@ -677,15 +677,15 @@
  },
  "jus_1165_2017|ordinario|1|64": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente: El artículo 504 LOPJ solo menciona licencias por enfermedad sin fijar porcentajes; ninguno de los textos aportados regula la retribución en incapacidad temporal."
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|65": {
   "estado": "vigente",
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|66": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1165_2017|ordinario|1|67": {
   "estado": "vigente",
@@ -709,7 +709,7 @@
  },
  "jus_1165_2017|ordinario|1|71": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|72": {
   "estado": "vigente",
@@ -768,8 +768,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1165_2017|ordinario|1|85": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "obsoleta",
+  "nota": "El recurso extraordinario por infracción procesal se suprimió (RDL 6/2023): la pregunta ya no refleja la norma."
  },
  "jus_1165_2017|ordinario|1|86": {
   "estado": "vigente",
@@ -789,7 +789,7 @@
  },
  "jus_1165_2017|ordinario|1|9": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|90": {
   "estado": "vigente",
@@ -797,7 +797,7 @@
  },
  "jus_1165_2017|ordinario|1|91": {
   "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1165_2017|ordinario|1|92": {
   "estado": "vigente",
@@ -832,12 +832,12 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|1": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|10": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|100": {
   "estado": "vigente",
@@ -845,11 +845,11 @@
  },
  "jus_1254_2022|incidencias|1|11": {
   "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1254_2022|incidencias|1|12": {
   "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1254_2022|incidencias|1|13": {
   "estado": "vigente",
@@ -880,8 +880,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|2": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|20": {
   "estado": "vigente",
@@ -936,16 +936,16 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|32": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|33": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|34": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1254_2022|incidencias|1|35": {
   "estado": "vigente",
@@ -956,8 +956,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|37": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|38": {
   "estado": "vigente",
@@ -965,7 +965,7 @@
  },
  "jus_1254_2022|incidencias|1|39": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1254_2022|incidencias|1|4": {
   "estado": "vigente",
@@ -1012,8 +1012,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|5": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|50": {
   "estado": "vigente",
@@ -1056,8 +1056,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|6": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|60": {
   "estado": "vigente",
@@ -1100,8 +1100,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|7": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|70": {
   "estado": "vigente",
@@ -1117,7 +1117,7 @@
  },
  "jus_1254_2022|incidencias|1|73": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1254_2022|incidencias|1|74": {
   "estado": "vigente",
@@ -1125,7 +1125,7 @@
  },
  "jus_1254_2022|incidencias|1|75": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1254_2022|incidencias|1|76": {
   "estado": "vigente",
@@ -1140,12 +1140,12 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|79": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|8": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|80": {
   "estado": "vigente",
@@ -1164,8 +1164,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|84": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|85": {
   "estado": "vigente",
@@ -1188,8 +1188,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1254_2022|incidencias|1|9": {
-  "estado": "dudosa",
-  "nota": "No hay texto del temario con el que comprobarla: pendiente de revisión."
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1254_2022|incidencias|1|90": {
   "estado": "vigente",
@@ -1261,7 +1261,7 @@
  },
  "jus_1327_2022_estabilizacion|incidencias|1|11": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|12": {
   "estado": "vigente",
@@ -1272,8 +1272,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|14": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|15": {
   "estado": "vigente",
@@ -1320,12 +1320,12 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|25": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|26": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|27": {
   "estado": "vigente",
@@ -1384,8 +1384,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|4": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|40": {
   "estado": "vigente",
@@ -1469,7 +1469,7 @@
  },
  "jus_1327_2022_estabilizacion|incidencias|1|59": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|6": {
   "estado": "vigente",
@@ -1561,7 +1561,7 @@
  },
  "jus_1327_2022_estabilizacion|incidencias|1|8": {
   "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "nota": "Revisión manual: puede verse afectada por reformas recientes (LO 1/2025, RDL 6/2023, Ley 8/2021…); pendiente de confirmar."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|80": {
   "estado": "vigente",
@@ -1628,8 +1628,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|95": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|96": {
   "estado": "vigente",
@@ -1640,8 +1640,8 @@
   "nota": "Revisada con el texto vigente del temario (revisión asistida): la respuesta oficial sigue siendo válida."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|98": {
-  "estado": "dudosa",
-  "nota": "No se pudo verificar automáticamente (vuelve a revisarse)"
+  "estado": "vigente",
+  "nota": "Revisión manual: la respuesta oficial sigue siendo válida con la norma actual (no afectada por las reformas recientes)."
  },
  "jus_1327_2022_estabilizacion|incidencias|1|99": {
   "estado": "vigente",

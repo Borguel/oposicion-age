@@ -142,7 +142,15 @@ def texto_pdf(ruta, quitar_espacios_falsos=False):
 _PIE_PAGINA = re.compile(r"P\s*á\s*g\s*i\s*n\s*a\s*\d+\s*\|\s*\d+\s*EJERCICIO\s*\d[^\n]*?TRAMITACI[OÓ]N\s*LIBRE", re.IGNORECASE)
 
 
+# Cabecera de página de los cuadernillos de la estabilización 2022 («MINISTERIO DE LA PRESIDENCIA… / Pruebas selectivas… /
+# Convocatoria… / Examen de incidencias…»): si no se descarta acaba pegada a la última opción de la página anterior.
+_CABECERA = re.compile(r"^\s*(MINISTERIO DE LA PRESIDENCIA|Pruebas\s*selectivas|Convocatoria\s*:|Examen\s*de\s*incidencias|"
+                       r"D[ií]a\s*\d+\s*de\s*abril)", re.IGNORECASE)
+
+
 def _limpiar(texto):
+    if _CABECERA.match(texto):
+        return ""
     texto = _PIE_PAGINA.sub(" ", texto)
     texto = unicodedata.normalize("NFC", texto)
     texto = texto.replace(" ", " ").replace("​", "")
@@ -234,6 +242,8 @@ def parsear_cuadernillo(texto):
         raise ValueError("No se encontró la primera pregunta en el cuadernillo")
     previas = lineas[:inicio]
     enunciado = unir(previas) or None
+    if enunciado:
+        enunciado = re.sub(r"^MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES\s*", "", enunciado).strip() or None
 
     # Cuadernillos con varios casos prácticos (p. ej. Auxilio: «CASO PRÁCTICO 1/2»): cada caso lleva su
     # enunciado y sus preguntas. Sin marcadores, todo el texto previo es el enunciado del único caso.
