@@ -19,7 +19,7 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
 - Zona **«A revisar»** en el panel admin (Preguntas → desplegable de estado): preguntas sin publicar que necesitan decisión.
 
 ## Pendiente (en orden aproximado)
-0. **DeepSeek sin saldo (14-12-2026)**: la API devuelve «402 Insufficient Balance» desde la revisión de vigencia de Auxilio 2022. Hay que
+0. **(Resuelto 14-12-2026, tras recargar)** DeepSeek sin saldo: la API devuelve «402 Insufficient Balance» desde la revisión de vigencia de Auxilio 2022. Hay que
    recargar. Bloqueado hasta entonces: revisión de vigencia de **Auxilio JUS/1327/2022** (208 preguntas, aún sin cargar en Firestore; el
    `subir` + `vigencia_general` cuerpo=auxilio + explicaciones se lanzan al recargar) y repetir la vigencia de las ~55 preguntas de Gestión
    2017/2022 que quedaron «no interpretable» (probablemente por falta de saldo). Comprobar también que la web (tests con IA, Tu Tutor)
@@ -27,7 +27,7 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
 1. **Auxilio parte 1 (recibido 14-12-2026)**: extraído y etiquetado JUS/1327/2022 (estabilización). Escaneados sin texto (hay que
    transcribirlos): JUS/1164/2017 ordinario y JUS/60/2020 incidencias. Sin cuadernillo publicado: JUS/2681/2015, JUS/1254/2022 y
    JUS/60/2020 ordinario.
-1b. **Gestión 2017 y 2022 (cargado el 14-12-2026)**: solo se publican las preguntas que una revisión asistida con el texto vigente dio por
+1b. **Gestión 2017 y 2022 y Auxilio JUS/1327/2022 (cargados el 14-12-2026; vigencia revisada en parte por IA y en parte a mano; 34 preguntas dudosas por reformas recientes quedan en «A revisar»)**: solo se publican las preguntas que una revisión asistida con el texto vigente dio por
    vigentes; el resto está en «A revisar». **No cargados**: JUS/1254/2022 ordinario (1.º y 2.º ejercicio: PDF escaneado; el OCR falla
    en varias páginas, hay que transcribirlo con revisión visual), JUS/1327/2022 ordinario (la carpeta trae el cuadernillo de
    PJC/64/2024, no corresponde a su plantilla), JUS/764/2019 y JUS/2293/2015 (sin cuadernillos publicados).
