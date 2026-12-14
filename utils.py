@@ -6,7 +6,7 @@ import tiktoken
 from typing import List, Dict, Tuple
 from google.cloud import firestore
 
-from oposiciones import coleccion_examenes_oficiales, coleccion_psicotecnico
+from oposiciones import coleccion_examenes_oficiales, coleccion_psicotecnico, penalizacion_fallo
 from banco_preguntas_ia import coleccion_banco_preguntas
 
 logger = logging.getLogger(__name__)
@@ -370,14 +370,17 @@ def obtener_subbloques_individuales(db, temas: List[str], coleccion="Temario AGE
     return subbloques_utilizados
 
 
-def calcular_resultado_test(aciertos, fallos, blancos):
+def calcular_resultado_test(aciertos, fallos, blancos, oposicion=None):
     """Único criterio de "aprobado/suspendido" de toda la web, replicando
-    la tipología oficial de corrección de los exámenes (aciertos menos
-    fallos/3, sobre el total de preguntas -- las respuestas en blanco no
-    penalizan, pero sí cuentan en el total). Antes existían 3 versiones
-    distintas de este cálculo (guardar_resultado.py, resultados-test.js y
+    la tipología oficial de corrección de los exámenes de CADA oposición
+    (aciertos menos fallos×penalización, sobre el total de preguntas -- las
+    respuestas en blanco no penalizan, pero sí cuentan en el total). La
+    penalización sale del catálogo (oposiciones.penalizacion_fallo): un
+    tercio en AGE/GACE/Auxiliar y un cuarto en los cuerpos de Justicia; sin
+    oposición, un tercio. Antes existían 3 versiones distintas de este
+    cálculo (guardar_resultado.py, resultados-test.js y
     registro_progreso_usuario.py) que no siempre coincidían entre sí."""
-    puntuacion = round(aciertos - (fallos / 3), 2)
+    puntuacion = round(aciertos - (fallos * penalizacion_fallo(oposicion)), 2)
     total = aciertos + fallos + blancos
     nota_sobre_10 = round((puntuacion / total) * 10, 2) if total else 0.0
     resultado = "aprobado" if nota_sobre_10 >= 5 else "suspendido"

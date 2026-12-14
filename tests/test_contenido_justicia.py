@@ -75,3 +75,19 @@ def test_los_articulos_que_cae_suman_las_preguntas_clasificadas():
         assert total == sum(por_tema.values())
         assert 290 <= total <= 300  # 3 exámenes × 100 preguntas (alguna sin clasificar)
         assert all(1 <= t <= len(g.c.PROGRAMA[g.CUERPOS[slug]["clave"]]) for t in por_tema)
+
+
+def test_datos_de_convocatoria_para_tu_tutor_coinciden_con_las_bases():
+    """datos_convocatoria_<CUERPO>.json (lo que lee Tu Tutor) debe reflejar las mismas cifras que BASES."""
+    import json
+
+    claves = {"gestion-procesal": "GESTION_PROCESAL", "tramitacion-procesal": "TRAMITACION_PROCESAL",
+              "auxilio-judicial": "AUXILIO_JUDICIAL"}
+    for slug, clave in claves.items():
+        d = json.load(open(os.path.join(g.RAIZ, "datos_examenes", f"datos_convocatoria_{clave}.json"), encoding="utf-8"))
+        t = d["texto"]
+        assert d["oposicion"] == clave and "BOE-A-2025-27053" in d["fuente"]
+        assert f"{g.BASES[slug]['plazas']} plazas" in t
+        for _n, p, r, m, v, pe, mx, mi in g.BASES[slug]["ejercicios"]:
+            assert f"{m} minutos" in t or f"{m} minutos" in t.replace("máxima: ", "")
+            assert g._n(mi) in t and g._n(pe) in t

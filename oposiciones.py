@@ -66,6 +66,7 @@ OPOSICIONES = {
         # 1.er ejercicio (test) de la Orden PJC/1549/2025, anexo V.a) 1.1: 100 preguntas ordinarias (+4 de
         # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
         "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
+        "penalizacion_fallo": 0.25,
         "oculta": True,
     },
     "TRAMITACION_PROCESAL": {
@@ -74,6 +75,7 @@ OPOSICIONES = {
         # 1.er ejercicio (test) de la Orden PJC/1549/2025, anexo IV 1.1: 100 preguntas ordinarias (+4 de
         # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
         "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
+        "penalizacion_fallo": 0.25,
         "oculta": True,
     },
     "GESTION_PROCESAL": {
@@ -82,11 +84,24 @@ OPOSICIONES = {
         # 1.er ejercicio (test) de la Orden PJC/1549/2025, anexo III 1.1: 100 preguntas ordinarias (+4 de
         # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
         "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
+        "penalizacion_fallo": 0.25,
         "oculta": True,
     },
 }
 
 OPOSICION_POR_DEFECTO = "AGE"
+
+# Fracción del valor de un acierto que descuenta cada fallo en el examen real. AGE, GACE y Auxiliar: un
+# tercio (datos_examenes/datos_convocatoria_*.json). Cuerpos de Justicia: 0,15 puntos sobre 0,60 por acierto
+# = un cuarto (Orden PJC/1549/2025, anexos III-V). Con ambas fracciones, aprobar en el primer ejercicio
+# equivale a sacar un 5 sobre 10 (30 de 60 puntos en Justicia).
+PENALIZACION_FALLO_POR_DEFECTO = 1 / 3
+
+
+def penalizacion_fallo(oposicion):
+    """Fracción de acierto que resta cada fallo en la oposición (por defecto, un tercio)."""
+    datos = OPOSICIONES.get(oposicion) or {}
+    return datos.get("penalizacion_fallo", PENALIZACION_FALLO_POR_DEFECTO)
 
 
 def oposicion_valida(oposicion):

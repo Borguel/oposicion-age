@@ -327,3 +327,41 @@ def test_actualizar_estadisticas_esquema_no_duplica_temas_repetidos(db):
     stats = db.leer(("usuarios", "u1"))["estadisticas"]["AGE"]
     assert stats["esquemas_realizados"] == 2
     assert sorted(stats["temas_esquemas"]) == ["tema_01", "tema_02"]
+
+
+# ---------------------------------------------------------------------------
+# Cada oposición puntúa a su manera (14/12/2026): AGE/GACE/Auxiliar restan un tercio por fallo; los cuerpos de
+# Justicia, un cuarto (0,15 sobre 0,60 por acierto, Orden PJC/1549/2025). En ambos casos 5 sobre 10 = aprobado.
+# ---------------------------------------------------------------------------
+def test_justicia_resta_un_cuarto_y_estado_un_tercio():
+    from utils import calcular_resultado_test
+
+    # 60 aciertos y 40 fallos de 100: Justicia = 60 - 10 = 50 -> nota 5 (aprobado, equivale a 30/60);
+    # AGE = 60 - 13,33 = 46,67 -> nota 4,67 (suspendido).
+    for cuerpo in ("GESTION_PROCESAL", "TRAMITACION_PROCESAL", "AUXILIO_JUDICIAL"):
+        puntuacion, nota, resultado = calcular_resultado_test(60, 40, 0, cuerpo)
+        assert (puntuacion, nota, resultado) == (50.0, 5.0, "aprobado")
+    for oposicion in ("AGE", "GACE", "AUXILIAR", None):
+        _p, nota, resultado = calcular_resultado_test(60, 40, 0, oposicion)
+        assert nota == 4.67 and resultado == "suspendido"
+
+
+def test_el_catalogo_del_frontend_coincide_con_las_penalizaciones_del_backend():
+    import re
+    from oposiciones import OPOSICIONES, penalizacion_fallo
+
+    js = open("frontend/assets/oposicion.js", encoding="utf-8").read()
+    bloque = re.search(r"const PENALIZACION_FALLO = \{(.*?)\};", js, re.S).group(1)
+    en_js = {k: float(v) for k, v in re.findall(r"(\w+):\s*([\d.]+)", bloque)}
+    en_py = {o: penalizacion_fallo(o) for o in OPOSICIONES if penalizacion_fallo(o) != 1 / 3}
+    assert en_js == en_py and set(en_py) == {"AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"}
+
+
+def test_las_estadisticas_de_justicia_usan_su_penalizacion(db):
+    from registro_progreso_usuario import actualizar_estadisticas_test
+
+    db.sembrar(("usuarios", "u1"), {})
+    actualizar_estadisticas_test(db, "u1", "GESTION_PROCESAL", aciertos=60, fallos=40, temas=[], tiempo_en_segundos=0, blancos=0)
+    stats = db.leer(("usuarios", "u1"))["estadisticas"]["GESTION_PROCESAL"]
+    assert stats["tests_aprobados"] == 1
+    assert stats["puntuacion_media_test"] == 5.0

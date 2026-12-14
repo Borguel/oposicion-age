@@ -637,16 +637,16 @@ _NOMBRE_TIPO_TEST = {
 }
 
 
-def _nota_sobre_10_de(entrada):
+def _nota_sobre_10_de(entrada, oposicion=None):
     """Nota sobre 10 de un test guardado, con el mismo criterio oficial que
-    el resto de la web (aciertos - fallos/3, sobre el total). Devuelve None
+    el resto de la web (aciertos - fallos×penalización de la oposición, sobre el total). Devuelve None
     si el registro no trae datos suficientes."""
     aciertos = entrada.get("aciertos", 0)
     fallos = entrada.get("fallos", 0)
     blancos = entrada.get("blancos", 0)
     if aciertos + fallos + blancos == 0:
         return None
-    _puntuacion, nota, _resultado = calcular_resultado_test(aciertos, fallos, blancos)
+    _puntuacion, nota, _resultado = calcular_resultado_test(aciertos, fallos, blancos, oposicion)
     return nota
 
 
@@ -674,7 +674,7 @@ def _hace_cuanto(fecha_iso):
     return "hace un mes" if meses == 1 else f"hace {meses} meses"
 
 
-def _lineas_rendimiento_tests(stats):
+def _lineas_rendimiento_tests(stats, oposicion=None):
     """Frases sobre el rendimiento REAL en tests (última nota, tendencia,
     nota media sobre 10) a partir del historial guardado -- para que Tu Tutor
     pueda responder con datos concretos a "¿qué nota saqué?" en vez de decir
@@ -686,7 +686,7 @@ def _lineas_rendimiento_tests(stats):
 
     lineas = []
     ultimo = historial[-1]
-    nota_ultimo = _nota_sobre_10_de(ultimo)
+    nota_ultimo = _nota_sobre_10_de(ultimo, oposicion)
     if nota_ultimo is not None:
         total_preg = ultimo.get("aciertos", 0) + ultimo.get("fallos", 0) + ultimo.get("blancos", 0)
         resultado = ultimo.get("resultado") or ("aprobado" if nota_ultimo >= 5 else "suspendido")
@@ -706,7 +706,7 @@ def _lineas_rendimiento_tests(stats):
     # Nota media real sobre 10 (no confundir con puntuacion_media_test, que es
     # la media de aciertos por test, no una nota) y mejor nota, calculadas
     # sobre todo el historial disponible.
-    notas = [n for n in (_nota_sobre_10_de(e) for e in historial) if n is not None]
+    notas = [n for n in (_nota_sobre_10_de(e, oposicion) for e in historial) if n is not None]
     if len(notas) >= 2:
         media = round(sum(notas) / len(notas), 2)
         mejor = max(notas)
@@ -758,7 +758,7 @@ def _contexto_personal_usuario(db, usuario_id, oposicion, catalogo):
         # Última nota, nota media real sobre 10 y tendencia -- para que pueda
         # responder con datos concretos a "¿qué nota saqué?" en vez de decir
         # que no tiene acceso al historial.
-        lineas.extend(_lineas_rendimiento_tests(stats))
+        lineas.extend(_lineas_rendimiento_tests(stats, oposicion))
 
     if temas_flojos:
         detalle = ", ".join(f"{titulo} ({pct}% de acierto)" for _tema_id, titulo, pct in temas_flojos)

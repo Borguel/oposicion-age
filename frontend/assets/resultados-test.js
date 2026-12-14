@@ -7,6 +7,7 @@
 // Requiere que la página ya tenga cargado jsPDF (para la descarga) via
 // <script> normal antes de este módulo.
 import { icono } from "/assets/icons.js";
+import { obtenerOposicionActual, penalizacionFallo } from "/assets/oposicion.js";
 import anime from "/assets/vendor/anime.esm.js";
 import { mostrarPrompt } from "/assets/dialogo.js";
 
@@ -18,7 +19,8 @@ function calcularEstadisticas(preguntas, respuestasUsuario) {
   const sinResponder = respuestasUsuario.filter((r) => r === null || r === undefined).length;
   const fallos = preguntas.length - aciertos - sinResponder;
   const porcentaje = preguntas.length ? ((aciertos / preguntas.length) * 100).toFixed(1) : "0.0";
-  const nota = (aciertos * 1 - fallos / 3).toFixed(2);
+  // Cada oposición penaliza el fallo a su manera (oposicion.js, penalizacionFallo).
+  const nota = (aciertos * 1 - fallos * penalizacionFallo(obtenerOposicionActual())).toFixed(2);
   const notaOficial100 = preguntas.length ? Math.max(0, (nota / preguntas.length) * 100).toFixed(1) : "0.0";
   const apto = parseFloat(notaOficial100) >= 50;
   return { aciertos, fallos, sinResponder, porcentaje, nota, notaOficial100, apto };

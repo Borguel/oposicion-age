@@ -1,6 +1,7 @@
 import { icono } from "/assets/icons.js";
 import { marcarContenidoListo } from "/assets/auth.js";
 import { activarPopover } from "/assets/popover.js";
+import { obtenerOposicionActual, penalizacionFallo } from "/assets/oposicion.js";
 
 function inyectarIconosEstaticos() {
   document.querySelectorAll("[data-icon]").forEach((el) => {
@@ -110,7 +111,7 @@ function notaSobre10(t) {
   const blancos = t.blancos || 0;
   const total = aciertos + fallos + blancos;
   if (!total) return 0;
-  const puntuacion = aciertos - fallos / 3;
+  const puntuacion = aciertos - fallos * penalizacionFallo(obtenerOposicionActual());
   return Math.round((puntuacion / total) * 1000) / 100;
 }
 

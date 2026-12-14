@@ -193,7 +193,7 @@ def guardar_resultado_en_firestore(db, tipo, contenido, usuario_id="usuario_prue
 
         _actualizar_contadores_preguntas(db, oposicion, contenido, respuestas, excluir_dudas, es_duda)
 
-        puntuacion, _nota_sobre_10, resultado = calcular_resultado_test(aciertos, fallos, blancos)
+        puntuacion, _nota_sobre_10, resultado = calcular_resultado_test(aciertos, fallos, blancos, oposicion)
 
         total_preguntas = aciertos + fallos
         porcentaje_acierto = round((aciertos / total_preguntas) * 100, 1) if total_preguntas else 0.0

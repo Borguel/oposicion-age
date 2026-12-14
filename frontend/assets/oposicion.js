@@ -27,6 +27,21 @@ const OPOSICIONES_OCULTAS = [
 
 const CATALOGO_COMPLETO = [...OPOSICIONES, ...OPOSICIONES_OCULTAS];
 
+// Fracción del valor de un acierto que resta cada fallo en el examen real
+// (debe reflejar oposiciones.penalizacion_fallo del backend; hay un test que
+// lo comprueba). Un tercio en AGE/GACE/Auxiliar/Metro; un cuarto en los
+// cuerpos de Justicia (0,15 sobre 0,60 por acierto, Orden PJC/1549/2025).
+const PENALIZACION_POR_DEFECTO = 1 / 3;
+const PENALIZACION_FALLO = {
+  AUXILIO_JUDICIAL: 0.25,
+  TRAMITACION_PROCESAL: 0.25,
+  GESTION_PROCESAL: 0.25
+};
+
+export function penalizacionFallo(oposicionId) {
+  return PENALIZACION_FALLO[oposicionId] ?? PENALIZACION_POR_DEFECTO;
+}
+
 function _porId(id) {
   return CATALOGO_COMPLETO.find((o) => o.id === id);
 }

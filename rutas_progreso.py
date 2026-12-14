@@ -333,7 +333,7 @@ def registrar_rutas_progreso(app, db):
                     # guardados antes de corregir la fórmula oficial pueden
                     # tenerlo mal, y aciertos/fallos/blancos sí son de fiar.
                     _, _, resumen["resultado"] = calcular_resultado_test(
-                        d.get("aciertos", 0) or 0, d.get("fallos", 0) or 0, d.get("blancos", 0) or 0
+                        d.get("aciertos", 0) or 0, d.get("fallos", 0) or 0, d.get("blancos", 0) or 0, oposicion
                     )
                 resultado.append(resumen)
             resultado.sort(key=lambda t: t.get("fecha") or "", reverse=True)

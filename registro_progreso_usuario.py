@@ -314,7 +314,7 @@ def actualizar_estadisticas_test(db, usuario_id, oposicion, aciertos, fallos, te
                 "blancos": acumulado.get("blancos", 0) + datos.get("blancos", 0),
             }
 
-        puntuacion_calculada, _nota_sobre_10, resultado = calcular_resultado_test(aciertos, fallos, blancos)
+        puntuacion_calculada, _nota_sobre_10, resultado = calcular_resultado_test(aciertos, fallos, blancos, oposicion)
         puntuacion = puntuacion_final if puntuacion_final is not None else puntuacion_calculada
 
         aprobados = stats.get("tests_aprobados", 0)
@@ -351,7 +351,7 @@ def actualizar_estadisticas_test(db, usuario_id, oposicion, aciertos, fallos, te
         # siguiente test de cada usuario, sin necesitar migrar los datos ya
         # guardados con la fórmula antigua.
         notas_historial = [
-            calcular_resultado_test(h.get("aciertos", 0), h.get("fallos", 0), h.get("blancos", 0))[1]
+            calcular_resultado_test(h.get("aciertos", 0), h.get("fallos", 0), h.get("blancos", 0), oposicion)[1]
             for h in historial
         ]
         puntuacion_media = round(sum(notas_historial) / len(notas_historial), 2) if notas_historial else 0
@@ -463,7 +463,7 @@ def revertir_estadisticas_test(db, usuario_id, oposicion, test):
         # toca.
         historial = stats.get("historial_tests", []) or []
         notas_historial = [
-            calcular_resultado_test(h.get("aciertos", 0), h.get("fallos", 0), h.get("blancos", 0))[1]
+            calcular_resultado_test(h.get("aciertos", 0), h.get("fallos", 0), h.get("blancos", 0), oposicion)[1]
             for h in historial
         ]
         puntuacion_media = round(sum(notas_historial) / len(notas_historial), 2) if notas_historial else 0
