@@ -81,17 +81,20 @@ def main(general=None, cuerpo=None):
         opos = OPOSICION[col]
         sub = _subbloques_del_tema(db, opos, d.get("tema_id"))
         texto = _texto_legal_para_pregunta(sub, d["pregunta"], d["opciones"]) if sub else None
-        bruto = call_deepseek_api(messages=[{"role": "user", "content": _prompt(d, texto, bool(general))}], temperature=0.0,
-                                  max_tokens=1200, response_format_json=True, model="deepseek-v4-pro", thinking_enabled=False,
-                                  contexto=f"vigencia {doc_id}")
-        try:
-            limpio = re.sub(r"^```(?:json)?|```$", "", (bruto or "").strip(), flags=re.MULTILINE).strip()
-            r = json.loads(limpio)
-        except (TypeError, ValueError):
-            r = {"veredicto": "dudosa", "motivo": f"respuesta no interpretable: {(bruto or '')[:120]!r}"}
+        r = None
+        for intento in range(3):  # el modelo de razonamiento a veces agota los tokens pensando y devuelve vacío
+            bruto = call_deepseek_api(messages=[{"role": "user", "content": _prompt(d, texto, bool(general))}], temperature=0.0,
+                                      max_tokens=6000, response_format_json=True, model="deepseek-v4-pro",
+                                      thinking_enabled=True, contexto=f"vigencia {doc_id}")
+            try:
+                limpio = re.sub(r"^```(?:json)?|```$", "", (bruto or "").strip(), flags=re.MULTILINE).strip()
+                r = json.loads(limpio)
+                break
+            except (TypeError, ValueError):
+                r = {"veredicto": "dudosa", "motivo": f"respuesta no interpretable: {(bruto or '')[:120]!r}"}
         return doc_id, d, bool(texto), r
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=3) as pool:
         for doc_id, d, con_texto, r in pool.map(revisar, docs):
             motivo = re.sub(r"\s+", " ", str(r.get("motivo", "")))[:230]
             print(f"{doc_id} | {r.get('veredicto')} | texto={'sí' if con_texto else 'no'} | {motivo}")
