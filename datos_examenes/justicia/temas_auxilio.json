@@ -1,4 +1,408 @@
 {
+ "jus_1164_2017|ordinario|1|1": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_05"
+ },
+ "jus_1164_2017|ordinario|1|10": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_11"
+ },
+ "jus_1164_2017|ordinario|1|100": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_06"
+ },
+ "jus_1164_2017|ordinario|1|101": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_11"
+ },
+ "jus_1164_2017|ordinario|1|102": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_1164_2017|ordinario|1|103": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|104": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_09"
+ },
+ "jus_1164_2017|ordinario|1|11": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_1164_2017|ordinario|1|12": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_14"
+ },
+ "jus_1164_2017|ordinario|1|13": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_08"
+ },
+ "jus_1164_2017|ordinario|1|14": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_02"
+ },
+ "jus_1164_2017|ordinario|1|15": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|16": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_08"
+ },
+ "jus_1164_2017|ordinario|1|17": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_04"
+ },
+ "jus_1164_2017|ordinario|1|18": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_1164_2017|ordinario|1|19": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_05"
+ },
+ "jus_1164_2017|ordinario|1|2": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_10"
+ },
+ "jus_1164_2017|ordinario|1|20": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_05"
+ },
+ "jus_1164_2017|ordinario|1|21": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_07"
+ },
+ "jus_1164_2017|ordinario|1|22": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_08"
+ },
+ "jus_1164_2017|ordinario|1|23": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_10"
+ },
+ "jus_1164_2017|ordinario|1|24": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_1164_2017|ordinario|1|25": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_07"
+ },
+ "jus_1164_2017|ordinario|1|26": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_09"
+ },
+ "jus_1164_2017|ordinario|1|27": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_06"
+ },
+ "jus_1164_2017|ordinario|1|28": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_05"
+ },
+ "jus_1164_2017|ordinario|1|29": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_04"
+ },
+ "jus_1164_2017|ordinario|1|3": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_08"
+ },
+ "jus_1164_2017|ordinario|1|30": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|31": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_14"
+ },
+ "jus_1164_2017|ordinario|1|32": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|33": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_02"
+ },
+ "jus_1164_2017|ordinario|1|34": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_01"
+ },
+ "jus_1164_2017|ordinario|1|35": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_15"
+ },
+ "jus_1164_2017|ordinario|1|36": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_14"
+ },
+ "jus_1164_2017|ordinario|1|37": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_13"
+ },
+ "jus_1164_2017|ordinario|1|38": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_11"
+ },
+ "jus_1164_2017|ordinario|1|39": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_10"
+ },
+ "jus_1164_2017|ordinario|1|4": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_1164_2017|ordinario|1|40": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_08"
+ },
+ "jus_1164_2017|ordinario|1|41": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_06"
+ },
+ "jus_1164_2017|ordinario|1|42": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|43": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_1164_2017|ordinario|1|44": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_1164_2017|ordinario|1|45": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|46": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_04"
+ },
+ "jus_1164_2017|ordinario|1|47": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_06"
+ },
+ "jus_1164_2017|ordinario|1|48": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_06"
+ },
+ "jus_1164_2017|ordinario|1|49": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|5": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_1164_2017|ordinario|1|50": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_10"
+ },
+ "jus_1164_2017|ordinario|1|51": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_11"
+ },
+ "jus_1164_2017|ordinario|1|52": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_1164_2017|ordinario|1|53": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_13"
+ },
+ "jus_1164_2017|ordinario|1|55": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_02"
+ },
+ "jus_1164_2017|ordinario|1|57": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_02"
+ },
+ "jus_1164_2017|ordinario|1|58": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|59": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|6": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_02"
+ },
+ "jus_1164_2017|ordinario|1|60": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|61": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|62": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_04"
+ },
+ "jus_1164_2017|ordinario|1|63": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_06"
+ },
+ "jus_1164_2017|ordinario|1|64": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_11"
+ },
+ "jus_1164_2017|ordinario|1|65": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_10"
+ },
+ "jus_1164_2017|ordinario|1|66": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_1164_2017|ordinario|1|67": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_1164_2017|ordinario|1|68": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_08"
+ },
+ "jus_1164_2017|ordinario|1|69": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_08"
+ },
+ "jus_1164_2017|ordinario|1|7": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_05"
+ },
+ "jus_1164_2017|ordinario|1|70": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_07"
+ },
+ "jus_1164_2017|ordinario|1|71": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_05"
+ },
+ "jus_1164_2017|ordinario|1|72": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|73": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|74": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|75": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|76": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_02"
+ },
+ "jus_1164_2017|ordinario|1|77": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|78": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_02"
+ },
+ "jus_1164_2017|ordinario|1|79": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_02"
+ },
+ "jus_1164_2017|ordinario|1|8": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_07"
+ },
+ "jus_1164_2017|ordinario|1|80": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_01"
+ },
+ "jus_1164_2017|ordinario|1|81": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_15"
+ },
+ "jus_1164_2017|ordinario|1|82": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_1164_2017|ordinario|1|83": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_04"
+ },
+ "jus_1164_2017|ordinario|1|84": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_02"
+ },
+ "jus_1164_2017|ordinario|1|86": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_1164_2017|ordinario|1|87": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_08"
+ },
+ "jus_1164_2017|ordinario|1|88": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_06"
+ },
+ "jus_1164_2017|ordinario|1|89": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_02"
+ },
+ "jus_1164_2017|ordinario|1|9": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_09"
+ },
+ "jus_1164_2017|ordinario|1|90": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_05"
+ },
+ "jus_1164_2017|ordinario|1|91": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_1164_2017|ordinario|1|92": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_13"
+ },
+ "jus_1164_2017|ordinario|1|93": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_14"
+ },
+ "jus_1164_2017|ordinario|1|94": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_08"
+ },
+ "jus_1164_2017|ordinario|1|95": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_10"
+ },
+ "jus_1164_2017|ordinario|1|96": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_14"
+ },
+ "jus_1164_2017|ordinario|1|97": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_06"
+ },
+ "jus_1164_2017|ordinario|1|98": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_1164_2017|ordinario|1|99": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_04"
+ },
  "jus_1327_2022_estabilizacion|incidencias|1|1": {
   "origen": "ia",
   "tema": "bloque_01-tema_09"
@@ -830,6 +1234,422 @@
  "jus_1327_2022_estabilizacion|ordinario|1|99": {
   "origen": "cita",
   "tema": "bloque_02-tema_02"
+ },
+ "jus_60_2020|incidencias|1|1": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_60_2020|incidencias|1|10": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_08"
+ },
+ "jus_60_2020|incidencias|1|100": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_09"
+ },
+ "jus_60_2020|incidencias|1|101": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_60_2020|incidencias|1|102": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_04"
+ },
+ "jus_60_2020|incidencias|1|103": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_05"
+ },
+ "jus_60_2020|incidencias|1|104": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_08"
+ },
+ "jus_60_2020|incidencias|1|11": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_60_2020|incidencias|1|12": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_60_2020|incidencias|1|13": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_14"
+ },
+ "jus_60_2020|incidencias|1|14": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_15"
+ },
+ "jus_60_2020|incidencias|1|15": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_01"
+ },
+ "jus_60_2020|incidencias|1|16": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_01"
+ },
+ "jus_60_2020|incidencias|1|17": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_04"
+ },
+ "jus_60_2020|incidencias|1|18": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_05"
+ },
+ "jus_60_2020|incidencias|1|19": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_11"
+ },
+ "jus_60_2020|incidencias|1|2": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_04"
+ },
+ "jus_60_2020|incidencias|1|20": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_06"
+ },
+ "jus_60_2020|incidencias|1|21": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_10"
+ },
+ "jus_60_2020|incidencias|1|22": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_60_2020|incidencias|1|23": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_60_2020|incidencias|1|24": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_02"
+ },
+ "jus_60_2020|incidencias|1|25": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_03"
+ },
+ "jus_60_2020|incidencias|1|26": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_60_2020|incidencias|1|27": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_04"
+ },
+ "jus_60_2020|incidencias|1|28": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_05"
+ },
+ "jus_60_2020|incidencias|1|29": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_05"
+ },
+ "jus_60_2020|incidencias|1|3": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_02"
+ },
+ "jus_60_2020|incidencias|1|30": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_07"
+ },
+ "jus_60_2020|incidencias|1|31": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_07"
+ },
+ "jus_60_2020|incidencias|1|32": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_09"
+ },
+ "jus_60_2020|incidencias|1|33": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_09"
+ },
+ "jus_60_2020|incidencias|1|34": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_60_2020|incidencias|1|35": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_11"
+ },
+ "jus_60_2020|incidencias|1|36": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_14"
+ },
+ "jus_60_2020|incidencias|1|37": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_14"
+ },
+ "jus_60_2020|incidencias|1|38": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_15"
+ },
+ "jus_60_2020|incidencias|1|39": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_07"
+ },
+ "jus_60_2020|incidencias|1|4": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_03"
+ },
+ "jus_60_2020|incidencias|1|40": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_01"
+ },
+ "jus_60_2020|incidencias|1|41": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_02"
+ },
+ "jus_60_2020|incidencias|1|42": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_60_2020|incidencias|1|43": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_04"
+ },
+ "jus_60_2020|incidencias|1|44": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_09"
+ },
+ "jus_60_2020|incidencias|1|45": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_06"
+ },
+ "jus_60_2020|incidencias|1|46": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_06"
+ },
+ "jus_60_2020|incidencias|1|47": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_09"
+ },
+ "jus_60_2020|incidencias|1|48": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_09"
+ },
+ "jus_60_2020|incidencias|1|49": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_10"
+ },
+ "jus_60_2020|incidencias|1|5": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_60_2020|incidencias|1|50": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_60_2020|incidencias|1|51": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_01"
+ },
+ "jus_60_2020|incidencias|1|52": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_02"
+ },
+ "jus_60_2020|incidencias|1|53": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_02"
+ },
+ "jus_60_2020|incidencias|1|54": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_03"
+ },
+ "jus_60_2020|incidencias|1|55": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_04"
+ },
+ "jus_60_2020|incidencias|1|56": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_04"
+ },
+ "jus_60_2020|incidencias|1|57": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_05"
+ },
+ "jus_60_2020|incidencias|1|58": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_05"
+ },
+ "jus_60_2020|incidencias|1|59": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_05"
+ },
+ "jus_60_2020|incidencias|1|6": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_05"
+ },
+ "jus_60_2020|incidencias|1|60": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_06"
+ },
+ "jus_60_2020|incidencias|1|61": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_07"
+ },
+ "jus_60_2020|incidencias|1|62": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_10"
+ },
+ "jus_60_2020|incidencias|1|63": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_09"
+ },
+ "jus_60_2020|incidencias|1|64": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_60_2020|incidencias|1|65": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_60_2020|incidencias|1|66": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_60_2020|incidencias|1|67": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_01"
+ },
+ "jus_60_2020|incidencias|1|68": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_01"
+ },
+ "jus_60_2020|incidencias|1|69": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_01"
+ },
+ "jus_60_2020|incidencias|1|7": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_05"
+ },
+ "jus_60_2020|incidencias|1|70": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_02"
+ },
+ "jus_60_2020|incidencias|1|71": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_60_2020|incidencias|1|72": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_04"
+ },
+ "jus_60_2020|incidencias|1|73": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_05"
+ },
+ "jus_60_2020|incidencias|1|74": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_09"
+ },
+ "jus_60_2020|incidencias|1|75": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_09"
+ },
+ "jus_60_2020|incidencias|1|76": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_09"
+ },
+ "jus_60_2020|incidencias|1|77": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_10"
+ },
+ "jus_60_2020|incidencias|1|78": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_60_2020|incidencias|1|79": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_11"
+ },
+ "jus_60_2020|incidencias|1|8": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_06"
+ },
+ "jus_60_2020|incidencias|1|80": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_02"
+ },
+ "jus_60_2020|incidencias|1|81": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_03"
+ },
+ "jus_60_2020|incidencias|1|82": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_03"
+ },
+ "jus_60_2020|incidencias|1|83": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_07"
+ },
+ "jus_60_2020|incidencias|1|84": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_08"
+ },
+ "jus_60_2020|incidencias|1|85": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_11"
+ },
+ "jus_60_2020|incidencias|1|86": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_11"
+ },
+ "jus_60_2020|incidencias|1|87": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_60_2020|incidencias|1|88": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_60_2020|incidencias|1|89": {
+  "origen": "cita",
+  "tema": "bloque_01-tema_12"
+ },
+ "jus_60_2020|incidencias|1|9": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_07"
+ },
+ "jus_60_2020|incidencias|1|90": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_02"
+ },
+ "jus_60_2020|incidencias|1|91": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_01"
+ },
+ "jus_60_2020|incidencias|1|92": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_01"
+ },
+ "jus_60_2020|incidencias|1|93": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_03"
+ },
+ "jus_60_2020|incidencias|1|94": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_04"
+ },
+ "jus_60_2020|incidencias|1|95": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_04"
+ },
+ "jus_60_2020|incidencias|1|96": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_06"
+ },
+ "jus_60_2020|incidencias|1|97": {
+  "origen": "ia",
+  "tema": "bloque_02-tema_09"
+ },
+ "jus_60_2020|incidencias|1|98": {
+  "origen": "cita",
+  "tema": "bloque_02-tema_09"
+ },
+ "jus_60_2020|incidencias|1|99": {
+  "origen": "ia",
+  "tema": "bloque_01-tema_06"
  },
  "pjc_1437_2024|incidencias|1|1": {
   "origen": "cita",
