@@ -15,7 +15,8 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
     El 2.º ejercicio (caso práctico) queda guardado aparte. Las incidencias de 2025 están en «A revisar» hasta que el Tribunal
     publique la plantilla definitiva (hoy solo hay provisional).
 - Cada pregunta con su tema, la respuesta de la plantilla DEFINITIVA, las anuladas fuera y explicación de las 4 opciones.
-- Borrador web (noindex, sin enlazar): guías de los tres cuerpos y cuatro artículos de blog.
+- Borrador web (noindex, sin enlazar): guías de los tres cuerpos y siete artículos de blog (estructura real del examen según las bases, «qué temas caen» de Gestión, Auxilio y Tramitación con datos de los exámenes cargados, cómo se puntúa y cuántos aciertos hacen falta, LO 1/2025, diferencias entre cuerpos, temario de Gestión).
+- **Bases oficiales** leídas del BOE (Orden PJC/1549/2025): `docs/bases-oposiciones-justicia.md`. **Simulacro oficial** activo en los tres cuerpos: 100 preguntas en 100 minutos (1.er ejercicio).
 - Zona **«A revisar»** en el panel admin (Preguntas → desplegable de estado): preguntas sin publicar que necesitan decisión.
 
 ## Pendiente (en orden aproximado)
@@ -51,12 +52,13 @@ el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público h
    Registro Civil 1958, 7 instrucciones de la DGSJFP, Instrucciones 2/2003 y 1/2018 del CGPJ y los reglamentos UE 1896/2006,
    805/2004 y 1215/2012 ya están cargados en los tres temarios y las explicaciones se han regenerado y verificado.
    Ley 52/1997 (asistencia jurídica al Estado, Gestión T18) añadida (BOE-A-1997-25338). RD 1184/2006 (Estadística Judicial) no figura en el programa oficial: no se añade.
-6. **Rellenar `simulacro_oficial`** de cada cuerpo (nº de preguntas, tiempo y penalización) con las bases de la convocatoria.
-   Dato verificado de la prueba adicional de Auxilio 2025: 50 preguntas + 3 de reserva, 45 minutos, error resta 0,25.
+6. **`simulacro_oficial`: HECHO (14-12-2026)** con las bases (100 preguntas, 100 min). Pendiente opcional: puntuación por oposición
+   (el examen de Justicia resta 0,15 sobre 0,60 = un cuarto del acierto; la web usa un tercio para todas) y modo caso práctico.
+   Dato de la prueba adicional de Auxilio 2025: 50 preguntas + 3 de reserva, 45 minutos, error resta 0,25.
 7. **Temario**: revisar Justicia de Paz (fino), el texto del Reglamento 3/1995 (transcrito a mano de un escaneo: debe leerlo una
    persona) y los temas de Tramitación/Auxilio que dependen de los rangos recién ampliados.
-8. **Blog y web**: más artículos verificados (cada cuerpo, cuando haya exámenes), páginas `temario-*` y PDF de Justicia,
-   hub definitivo en `/oposiciones/` y comparativa. Sin cifras de plazas, sueldos ni tiempos sin verificar.
+8. **Blog y web**: hecho el borrador de «qué cae» por cuerpo y de puntuación. Pendiente: páginas `temario-*` y PDF de Justicia,
+   glosario y orden de estudio, hub definitivo en `/oposiciones/` y comparativa. Sin cifras de sueldos; plazas solo las de las bases.
 9. **Vigilancia del BOE** de las normas de Justicia y avisos.
 10. **Lanzamiento** (solo con el visto bueno del dueño): quitar `oculta`, planes y precios en Stripe, quitar `noindex`,
    sitemap, enlaces desde el menú y el blog, y pedir indexación. Es reversible.
