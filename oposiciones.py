@@ -63,19 +63,25 @@ OPOSICIONES = {
     "AUXILIO_JUDICIAL": {
         "nombre": "Cuerpo de Auxilio Judicial de la Administración de Justicia (C2)",
         "coleccion_temario": "Temario Auxilio Judicial",
-        "simulacro_oficial": None,
+        # 1.er ejercicio (test) de la Orden PJC/1549/2025, anexo V.a) 1.1: 100 preguntas ordinarias (+4 de
+        # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
+        "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
         "oculta": True,
     },
     "TRAMITACION_PROCESAL": {
         "nombre": "Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia (C1)",
         "coleccion_temario": "Temario Tramitación Procesal",
-        "simulacro_oficial": None,
+        # 1.er ejercicio (test) de la Orden PJC/1549/2025, anexo IV 1.1: 100 preguntas ordinarias (+4 de
+        # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
+        "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
         "oculta": True,
     },
     "GESTION_PROCESAL": {
         "nombre": "Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia (A2)",
         "coleccion_temario": "Temario Gestión Procesal",
-        "simulacro_oficial": None,
+        # 1.er ejercicio (test) de la Orden PJC/1549/2025, anexo III 1.1: 100 preguntas ordinarias (+4 de
+        # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
+        "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
         "oculta": True,
     },
 }

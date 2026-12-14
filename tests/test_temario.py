@@ -241,3 +241,14 @@ def test_las_oposiciones_de_justicia_estan_ocultas_para_quien_no_tiene_acceso(cl
     from oposiciones import OPOSICIONES
     for oid in ("AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"):
         assert OPOSICIONES[oid]["oculta"] is True
+
+
+def test_simulacro_oficial_de_justicia_sigue_el_primer_ejercicio_de_las_bases():
+    """Orden PJC/1549/2025 (BOE-A-2025-27053), anexos III, IV y V: el 1.er ejercicio de los tres
+    cuerpos es un test de 100 preguntas ordinarias (+4 de reserva) en 100 minutos."""
+    from oposiciones import OPOSICIONES
+
+    for cuerpo in ("AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"):
+        assert OPOSICIONES[cuerpo]["simulacro_oficial"] == {"num_preguntas": 100, "minutos": 100}
+        # Siguen ocultas hasta que el dueño apruebe la publicación.
+        assert OPOSICIONES[cuerpo]["oculta"] is True
