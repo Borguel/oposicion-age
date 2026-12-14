@@ -27,6 +27,9 @@ LISTAS_OPOSICION = {
     "AGE": "Opositores · AGE (C1)",
     "GACE": "Opositores · GACE (A2)",
     "AUXILIAR": "Opositores · Auxiliar (C2)",
+    "AUXILIO_JUDICIAL": "Opositores · Auxilio Judicial (C2)",
+    "TRAMITACION_PROCESAL": "Opositores · Tramitación Procesal (C1)",
+    "GESTION_PROCESAL": "Opositores · Gestión Procesal (A2)",
 }
 
 # Fases del embudo de suscripción. Un contacto pertenece como mucho a una de
@@ -148,6 +151,9 @@ LISTAS_AVISOS_OPOSICION = {
     "AGE": "Avisos · AGE (C1)",
     "GACE": "Avisos · GACE (A2)",
     "AUXILIAR": "Avisos · Auxiliar (C2)",
+    "AUXILIO_JUDICIAL": "Avisos · Auxilio Judicial (C2)",
+    "TRAMITACION_PROCESAL": "Avisos · Tramitación Procesal (C1)",
+    "GESTION_PROCESAL": "Avisos · Gestión Procesal (A2)",
 }
 
 

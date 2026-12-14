@@ -11,6 +11,9 @@ Allow: /blog/
 Allow: /oposicion-administrativo-estado-c1/
 Allow: /oposicion-gace/
 Allow: /oposicion-auxiliar-administrativo-estado/
+Allow: /oposicion-gestion-procesal/
+Allow: /oposicion-tramitacion-procesal/
+Allow: /oposicion-auxilio-judicial/
 Allow: /como-funciona/
 Disallow: /zona-opositor/
 Disallow: /avisos/

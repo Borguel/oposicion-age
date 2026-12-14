@@ -12,6 +12,9 @@ const OPOSICIONES = [
   ["AGE", "Administrativo del Estado (C1)"],
   ["GACE", "Gestión de la Administración Civil del Estado (GACE, A2)"],
   ["AUXILIAR", "Auxiliar Administrativo del Estado (C2)"],
+  ["GESTION_PROCESAL", "Gestión Procesal y Administrativa (Justicia, A2)"],
+  ["TRAMITACION_PROCESAL", "Tramitación Procesal y Administrativa (Justicia, C1)"],
+  ["AUXILIO_JUDICIAL", "Auxilio Judicial (Justicia, C2)"],
 ];
 
 const TEXTO_CONSENTIMIENTO =

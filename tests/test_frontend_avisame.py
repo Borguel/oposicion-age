@@ -28,7 +28,7 @@ def test_el_formulario_informa_de_responsable_finalidad_base_destinatarios_y_der
 
 
 def test_las_oposiciones_del_formulario_coinciden_con_las_del_backend():
-    claves = set(re.findall(r'\["([A-Z]+)", "', JS))
+    claves = set(re.findall(r'\["([A-Z_]+)", "', JS))
     assert claves == set(sa.OPOSICIONES_AVISOS)
 
 

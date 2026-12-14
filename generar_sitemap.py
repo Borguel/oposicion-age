@@ -69,6 +69,19 @@ PRIORIDADES = {
     "/cookies/": ("0.3", "yearly"),
     "/terminos/": ("0.3", "yearly"),
 }
+# Justicia (público desde el 14-12-2026): guías y listados del blog como los del Estado; la convocatoria de cada
+# cuerpo, con la prioridad de las convocatorias del Estado; el resto de artículos, con la de los demás artículos.
+PRIORIDADES.update({
+    "/oposicion-gestion-procesal/": ("0.8", "monthly"),
+    "/oposicion-tramitacion-procesal/": ("0.8", "monthly"),
+    "/oposicion-auxilio-judicial/": ("0.8", "monthly"),
+    "/blog/justicia/": ("0.7", "weekly"),
+    "/blog/administracion-del-estado/": ("0.7", "weekly"),
+    "/blog/oferta-empleo-publico-2026-justicia-plazas-y-convocatoria/": ("0.8", "weekly"),
+    "/blog/convocatoria-gestion-procesal-orden-pjc-1549-2025/": ("0.8", "weekly"),
+    "/blog/convocatoria-tramitacion-procesal-orden-pjc-1549-2025/": ("0.8", "weekly"),
+    "/blog/convocatoria-auxilio-judicial-orden-pjc-1549-2025/": ("0.8", "weekly"),
+})
 PRIORIDAD_POR_DEFECTO = ("0.5", "monthly")
 # Subpáginas de /como-funciona/*: mismo valor que ya tenían todas.
 PRIORIDAD_COMO_FUNCIONA_SUB = ("0.6", "monthly")
@@ -132,7 +145,7 @@ def generar():
             continue
         contenido = archivo.read_text(encoding="utf-8")
         if re.search(r'<meta[^>]+name="robots"[^>]+noindex', contenido):
-            continue  # páginas en borrador (p. ej. /borrador-*/): nunca van al sitemap
+            continue  # páginas en borrador (noindex): nunca van al sitemap
         canonical = _canonical(contenido)
         if not canonical:
             print(f"AVISO: {archivo} no tiene <link rel=\"canonical\">, se omite.")

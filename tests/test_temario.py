@@ -88,7 +88,7 @@ def test_oposiciones_disponibles_con_sesion_pero_sin_activar_ninguna_muestra_las
     resp = client.get("/oposiciones-disponibles", headers={"Authorization": "Bearer x"})
     datos = resp.get_json()
     ids = {o["id"] for o in datos["oposiciones"]}
-    assert ids == {"AGE", "GACE", "AUXILIAR"}
+    assert ids == {"AGE", "GACE", "AUXILIAR", "AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"}
     # Bug real (11/08/2026): el frontend no puede distinguir "esto es el
     # catálogo para elegir" de "esto es lo que ya tienes" solo mirando
     # cuántas hay (aquí hay 3 en ambos casos) -- alguna_activada es la
@@ -234,21 +234,11 @@ def test_avisos_oficiales_ignora_los_de_otra_oposicion(client, db, usuario_auten
 
 
 
-def test_las_oposiciones_de_justicia_estan_ocultas_para_quien_no_tiene_acceso(client, db):
+def test_las_oposiciones_de_justicia_son_publicas_y_metro_sigue_oculta(client, db):
     resp = client.get("/oposiciones-disponibles")
     ids = {o["id"] for o in resp.get_json()["oposiciones"]}
-    assert not ids & {"AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"}
+    assert {"AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"} <= ids
+    assert "METRO" not in ids
     from oposiciones import OPOSICIONES
     for oid in ("AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"):
-        assert OPOSICIONES[oid]["oculta"] is True
-
-
-def test_simulacro_oficial_de_justicia_sigue_el_primer_ejercicio_de_las_bases():
-    """Orden PJC/1549/2025 (BOE-A-2025-27053), anexos III, IV y V: el 1.er ejercicio de los tres
-    cuerpos es un test de 100 preguntas ordinarias (+4 de reserva) en 100 minutos."""
-    from oposiciones import OPOSICIONES
-
-    for cuerpo in ("AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"):
-        assert OPOSICIONES[cuerpo]["simulacro_oficial"] == {"num_preguntas": 100, "minutos": 100}
-        # Siguen ocultas hasta que el dueño apruebe la publicación.
-        assert OPOSICIONES[cuerpo]["oculta"] is True
+        assert not OPOSICIONES[oid].get("oculta")

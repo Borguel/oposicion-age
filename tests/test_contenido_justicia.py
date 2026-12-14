@@ -1,37 +1,63 @@
-"""Borrador de guías y blog de Justicia: noindex, fuera del sitemap y con datos verificados."""
+"""Guías y blog de Justicia (públicos desde el 14-12-2026): indexables, en el sitemap, sin restos de borrador y con datos verificados."""
 import json
 import os
 import re
 
 import generar_contenido_justicia as g
 
-FRONT = os.path.join(g.RAIZ, "frontend", "borrador-oposiciones")
+FRONT = os.path.join(g.RAIZ, "frontend")
+
+
+def _ruta(p):
+    """Ruta de la página que genera generar() para cada elemento de su lista."""
+    if p in g.CUERPOS:
+        return os.path.join(FRONT, f"oposicion-{p}", "index.html")
+    return os.path.join(FRONT, *p.split("/"), "index.html")
 
 
 def _paginas():
-    """Todas las páginas HTML del borrador (guías, artículos, selector y listados), salvo el hub estático."""
-    for raiz, _dirs, ficheros in sorted(os.walk(FRONT)):
-        if "index.html" in ficheros and os.path.abspath(raiz) != os.path.abspath(FRONT):
-            yield os.path.join(raiz, "index.html")
+    """Todas las páginas que genera el módulo (guías, artículos, selector y listado de Justicia)."""
+    for p in g.generar():
+        yield _ruta(p)
 
 
-def test_todas_las_paginas_de_justicia_son_borrador_noindex():
+def test_todas_las_paginas_de_justicia_son_publicas_e_indexables():
     rutas = list(_paginas())
-    assert len(rutas) == 45
+    assert len(rutas) == 44
     for r in rutas:
         t = open(r, encoding="utf-8").read()
-        assert re.search(r'<meta name="robots" content="noindex', t), r
-        assert "<title>BORRADOR" in t, r
+        assert "noindex" not in t, r
+        assert "BORRADOR" not in t and "borrador-oposiciones" not in t, r
+        assert re.search(r'<link rel="canonical" href="https://www\.dominatuopo\.com/[^"]+/" />', t), r
 
 
 def test_las_paginas_generadas_estan_al_dia():
-    esperado = {os.path.join(FRONT, *p.split("/"), "index.html") for p in g.generar()}
-    assert esperado == set(_paginas())  # generar() reescribe: si el contenido cambió, git lo mostraría
+    antes = {r: open(r, encoding="utf-8").read() for r in _paginas()}
+    for r in g.generar():
+        pass
+    despues = {r: open(r, encoding="utf-8").read() for r in _paginas()}
+    assert antes == despues  # generar() reescribe: si el contenido cambió, git lo mostraría
+
+
+def test_las_paginas_de_justicia_estan_en_el_sitemap_y_el_borrador_ya_no_existe():
+    xml = open(os.path.join(FRONT, "sitemap.xml"), encoding="utf-8").read()
+    assert "borrador-oposiciones" not in xml
+    for r in _paginas():
+        t = open(r, encoding="utf-8").read()
+        canonica = re.search(r'<link rel="canonical" href="([^"]+)"', t).group(1)
+        assert f"<loc>{canonica}</loc>" in xml, canonica
+    assert not os.path.exists(os.path.join(FRONT, "borrador-oposiciones"))
+
+
+def test_el_blog_tiene_selector_y_el_segmento_del_estado_conserva_sus_articulos():
+    estado = open(os.path.join(FRONT, "blog", "administracion-del-estado", "index.html"), encoding="utf-8").read()
+    assert "noindex" not in estado and "/blog/convocatoria-gace-oep-2026/" in estado
+    assert 'href="https://www.dominatuopo.com/blog/administracion-del-estado/"' in estado
 
 
 def test_las_guias_listan_todos_los_temas_oficiales():
     for slug, cu in g.CUERPOS.items():
-        t = open(os.path.join(FRONT, slug, "index.html"), encoding="utf-8").read()
+        t = open(os.path.join(FRONT, f"oposicion-{slug}", "index.html"), encoding="utf-8").read()
         assert t.count("<li>") >= len(g.c.PROGRAMA[cu["clave"]])
         assert g.c.PROGRAMA[cu["clave"]][0][:60].split(":")[0] in t.replace("&amp;", "&")
 
@@ -68,11 +94,6 @@ def test_el_blog_de_examenes_suma_las_294_preguntas_y_no_inventa_cifras():
         txt = open(r, encoding="utf-8").read()
         for cifra in re.findall(r"(\d[\d.]*) plazas", txt):
             assert cifra.replace(".", "") in verificadas, (r, cifra)
-
-
-def test_ninguna_pagina_de_justicia_esta_en_el_sitemap():
-    xml = open(os.path.join(g.RAIZ, "frontend", "sitemap.xml"), encoding="utf-8").read()
-    assert "borrador-oposiciones" not in xml
 
 
 def test_las_cifras_de_las_bases_son_coherentes():

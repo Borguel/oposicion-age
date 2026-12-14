@@ -9,7 +9,10 @@ import { BACKEND_URL } from "/assets/firebase-config.js";
 export const OPOSICIONES = [
   { id: "AGE", nombre: "Cuerpo General Administrativo (AGE)", siglas: "AGE" },
   { id: "GACE", nombre: "Cuerpo de Gestión (GACE)", siglas: "GACE" },
-  { id: "AUXILIAR", nombre: "Auxiliar Administrativo", siglas: "Auxiliar" }
+  { id: "AUXILIAR", nombre: "Auxiliar Administrativo", siglas: "Auxiliar" },
+  { id: "GESTION_PROCESAL", nombre: "Gestión Procesal (Justicia, A2)", siglas: "Gestión Procesal" },
+  { id: "TRAMITACION_PROCESAL", nombre: "Tramitación Procesal (Justicia, C1)", siglas: "Tramitación" },
+  { id: "AUXILIO_JUDICIAL", nombre: "Auxilio Judicial (Justicia, C2)", siglas: "Auxilio Judicial" }
 ];
 
 // Oposiciones dadas de alta pero NO ofrecidas a todo el mundo (grupo
@@ -19,10 +22,7 @@ export const OPOSICIONES = [
 // selector de quien ya tenga acceso concedido, ver
 // obtenerOposicionesVisiblesDelUsuario más abajo.
 const OPOSICIONES_OCULTAS = [
-  { id: "METRO", nombre: "Agente de Movilidad (Metro de Madrid)", siglas: "Metro" },
-  { id: "AUXILIO_JUDICIAL", nombre: "Auxilio Judicial (Justicia, C2)", siglas: "Auxilio Judicial" },
-  { id: "TRAMITACION_PROCESAL", nombre: "Tramitación Procesal (Justicia, C1)", siglas: "Tramitación" },
-  { id: "GESTION_PROCESAL", nombre: "Gestión Procesal (Justicia, A2)", siglas: "Gestión Procesal" }
+  { id: "METRO", nombre: "Agente de Movilidad (Metro de Madrid)", siglas: "Metro" }
 ];
 
 const CATALOGO_COMPLETO = [...OPOSICIONES, ...OPOSICIONES_OCULTAS];

@@ -45,7 +45,8 @@ NOMBRE_PLAN = {"basico": "Básico", "premium": "Premium"}
 # (frontend/assets/oposicion.js) -- se usan aquí para que el nombre del
 # producto que ve el usuario en el Checkout/portal de Stripe distinga de
 # qué oposición es cada suscripción (ver /crear-sesion-checkout).
-SIGLAS_OPOSICION = {"AGE": "AGE", "GACE": "GACE", "AUXILIAR": "Auxiliar"}
+SIGLAS_OPOSICION = {"AGE": "AGE", "GACE": "GACE", "AUXILIAR": "Auxiliar", "AUXILIO_JUDICIAL": "Auxilio Judicial",
+                    "TRAMITACION_PROCESAL": "Tramitación", "GESTION_PROCESAL": "Gestión Procesal"}
 
 
 def _invalidar_cache_admin_tras_cambio_suscripcion():

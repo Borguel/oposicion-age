@@ -67,7 +67,7 @@ def test_articulo_ia_cumple_lo_basico():
         assert ld in html
     assert "/assets/caducidad.js" in html and 'data-visible-hasta="2026-12-29"' in html
     assert "<script>" not in html  # CSP: sin scripts en línea
-    assert slug in (RAIZ / "frontend" / "blog" / "index.html").read_text(encoding="utf-8")
+    assert slug in (RAIZ / "frontend" / "blog" / "administracion-del-estado" / "index.html").read_text(encoding="utf-8")
     assert slug in (RAIZ / "generar_sitemap.py").read_text(encoding="utf-8")
 
 
@@ -98,7 +98,7 @@ def test_articulo_novedades_del_temario():
     assert "Pág. 161001" in html and "Pág. 161011" in html and "Pág. 161031" in html
     # Tabla de GACE con los 13 temas del bloque IV y el 12 nuevo.
     assert html.count("<td><strong>12</strong></td>") == 1
-    assert slug in (RAIZ / "frontend" / "blog" / "index.html").read_text(encoding="utf-8")
+    assert slug in (RAIZ / "frontend" / "blog" / "administracion-del-estado" / "index.html").read_text(encoding="utf-8")
     assert slug in (RAIZ / "generar_sitemap.py").read_text(encoding="utf-8")
     ia = (RAIZ / "frontend" / "blog" / "inteligencia-artificial-temario-auxiliar-administrativo-gace-2026" / "index.html").read_text(encoding="utf-8")
     assert slug in ia

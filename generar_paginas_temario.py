@@ -57,6 +57,36 @@ OPOSICIONES = {
     },
 }
 
+# Cuerpos Generales de Justicia (públicos desde el 14-12-2026). No hay «código electrónico» del BOE para ellos: se enlaza
+# la Orden PJC/1549/2025, que contiene el programa oficial (anexo VI) y las bases.
+_BOE_JUSTICIA = "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf"
+_AVISO_JUSTICIA = ('<strong>Última convocatoria:</strong> la Orden PJC/1549/2025 (BOE de 30-12-2025) convocó {plazas} plazas de turno libre; '
+                   'la Oferta de Empleo Público 2026 ya está aprobada y su convocatoria debe publicarse antes del 31-12-2026. '
+                   '<a href="{url}">Requisitos, examen y cómo inscribirte</a>.')
+OPOSICIONES.update({
+    "temario-gestion-procesal": {
+        "guia": "oposicion-gestion-procesal", "clave": "GESTION_PROCESAL", "corto": "Gestión Procesal", "nombre": "Cuerpo de Gestión Procesal y Administrativa",
+        "subgrupo": "A2", "boe": _BOE_JUSTICIA, "boe_texto": "Programa y bases en el BOE ↗", "boe_normativa": "Orden PJC/1549/2025 (programa oficial y bases)",
+        "titulo": "Temario Gestión Procesal 2026 en PDF: {n} temas",
+        "descripcion": "Temario oficial de Gestión Procesal y Administrativa (Justicia, A2) en PDF gratis: los {n} temas por bloques, enlace al BOE y tests por tema.",
+        "convocatoria": ("725", "/blog/convocatoria-gestion-procesal-orden-pjc-1549-2025/"), "aviso_justicia": True,
+    },
+    "temario-tramitacion-procesal": {
+        "guia": "oposicion-tramitacion-procesal", "clave": "TRAMITACION_PROCESAL", "corto": "Tramitación Procesal", "nombre": "Cuerpo de Tramitación Procesal y Administrativa",
+        "subgrupo": "C1", "boe": _BOE_JUSTICIA, "boe_texto": "Programa y bases en el BOE ↗", "boe_normativa": "Orden PJC/1549/2025 (programa oficial y bases)",
+        "titulo": "Temario Tramitación Procesal 2026 en PDF: {n} temas",
+        "descripcion": "Temario oficial de Tramitación Procesal y Administrativa (Justicia, C1) en PDF gratis: los {n} temas con ofimática, enlace al BOE y tests por tema.",
+        "convocatoria": ("1.155", "/blog/convocatoria-tramitacion-procesal-orden-pjc-1549-2025/"), "aviso_justicia": True,
+    },
+    "temario-auxilio-judicial": {
+        "guia": "oposicion-auxilio-judicial", "clave": "AUXILIO_JUDICIAL", "corto": "Auxilio Judicial", "nombre": "Cuerpo de Auxilio Judicial",
+        "subgrupo": "C2", "boe": _BOE_JUSTICIA, "boe_texto": "Programa y bases en el BOE ↗", "boe_normativa": "Orden PJC/1549/2025 (programa oficial y bases)",
+        "titulo": "Temario Auxilio Judicial 2026 en PDF: {n} temas",
+        "descripcion": "Temario oficial de Auxilio Judicial (Justicia, C2) en PDF gratis: los {n} temas por bloques, enlace al BOE y tests por tema.",
+        "convocatoria": ("425", "/blog/convocatoria-auxilio-judicial-orden-pjc-1549-2025/"), "aviso_justicia": True,
+    },
+})
+
 
 def fecha_larga(d):
     return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
@@ -115,7 +145,7 @@ def _faq(cfg, n, slug, bloques=()):
     return [
         (f"¿Dónde descargo el temario de {c} en PDF?",
          f"En esta página: el botón «Descargar el índice del temario (PDF)» te da el programa oficial por bloques con enlaces al BOE. "
-         f"El texto legal completo de las normas está en el Código electrónico oficial del BOE, gratuito y siempre actualizado."),
+         f"El texto legal completo de las normas está en " + ("la legislación consolidada del BOE" if cfg.get("aviso_justicia") else "el Código electrónico oficial del BOE") + ", gratuito y siempre actualizado."),
         (f"¿Cuántos temas tiene el temario de {c}?",
          f"El programa oficial de {c} ({cfg['subgrupo']}) tiene {n} temas, organizados en bloques." + nota_bloques),
         ("¿Es gratis y está actualizado?",
@@ -126,6 +156,16 @@ def _faq(cfg, n, slug, bloques=()):
         (f"¿Cómo estudio el temario de {c} después de descargarlo?",
          f"En Domina tu Opo tienes el temario de {c} dividido en temas, con tests ilimitados por tema o por bloque, simulacros con preguntas de exámenes oficiales y seguimiento de tus fallos."),
     ]
+
+
+def _aviso_convocatoria(cfg):
+    """Aviso de convocatoria de la página de temario: abierto (Estado, caduca) o última convocatoria (Justicia)."""
+    if cfg.get("aviso_justicia"):
+        texto = _AVISO_JUSTICIA.format(plazas=cfg["convocatoria"][0], url=cfg["convocatoria"][1])
+        return f'<div class="guia-aviso-fuente">\n      <span data-icon="informacion" data-icon-size="16"></span>\n      <span>{texto}</span>\n    </div>'
+    return (f'<div class="guia-aviso-fuente" data-visible-hasta="2026-12-29">\n      <span data-icon="informacion" data-icon-size="16"></span>\n'
+            f'      <span><strong>Convocatoria abierta:</strong> el BOE del 26 de noviembre de 2026 publicó {cfg["convocatoria"][0]} y el plazo de inscripción sigue abierto hasta finales de diciembre. '
+            f'<a href="{cfg["convocatoria"][1]}">Requisitos, examen y cómo inscribirte</a>.</span>\n    </div>')
 
 
 def html_pagina(slug, cfg, bloques, hoy):
@@ -196,15 +236,12 @@ def html_pagina(slug, cfg, bloques, hoy):
     <p class="guia-intro">
       El programa oficial del <strong>{_e(cfg['nombre'])}</strong> ({cfg['subgrupo']}) por turno libre, con sus {n} temas
       organizados por bloques. Descarga gratis el índice del temario en PDF, con enlaces al BOE, o entra
-      al Código electrónico oficial para tener el texto legal completo y siempre actualizado.
+      {"a la legislación consolidada del BOE" if cfg.get("aviso_justicia") else "al Código electrónico oficial"} para tener el texto legal completo y siempre actualizado.
     </p>
-    <div class="guia-aviso-fuente" data-visible-hasta="2026-12-29">
-      <span data-icon="informacion" data-icon-size="16"></span>
-      <span><strong>Convocatoria abierta:</strong> el BOE del 26 de noviembre de 2026 publicó {cfg['convocatoria'][0]} y el plazo de inscripción sigue abierto hasta finales de diciembre. <a href="{cfg['convocatoria'][1]}">Requisitos, examen y cómo inscribirte</a>.</span>
-    </div>
+    {_aviso_convocatoria(cfg)}
     <div class="guia-cta-fila">
       <a class="age-btn age-btn-primary" href="{pdf}" download>Descargar el índice del temario (PDF)</a>
-      <a class="age-btn age-btn-outline" href="{_e(cfg['boe'])}" target="_blank" rel="noopener">Código oficial del BOE ↗</a>
+      <a class="age-btn age-btn-outline" href="{_e(cfg['boe'])}" target="_blank" rel="noopener">{_e(cfg.get('boe_texto', 'Código oficial del BOE ↗'))}</a>
     </div>
 
     <div class="guia-aviso-fuente">
@@ -219,7 +256,7 @@ def html_pagina(slug, cfg, bloques, hoy):
     <p>
       Los temas se estudian sobre normas (Constitución, leyes, reales decretos…). El BOE las reúne,
       consolidadas, en un código electrónico gratuito para este cuerpo:
-      <a href="{_e(cfg['boe'])}" target="_blank" rel="noopener">Normativa para ingreso en el {_e(cfg['nombre'])}</a>.
+      <a href="{_e(cfg['boe'])}" target="_blank" rel="noopener">{_e(cfg.get("boe_normativa") or "Normativa para ingreso en el " + cfg["nombre"])}</a>.
       Más recursos y los códigos de las otras dos oposiciones en
       <a href="/blog/descarga-temario-oficial-gratis/">Descarga el temario oficial gratis</a>.
     </p>
@@ -294,7 +331,7 @@ def html_pdf(slug, cfg, bloques, hoy):
 <div class="sub">{_e(cfg['nombre'])} ({cfg['subgrupo']}) · {n} temas · Actualizado el {fecha_larga(hoy)}</div></div>
 {''.join(cuerpo)}
 <div class="nota"><strong>Texto legal completo (gratis, siempre actualizado):</strong>
-<a href="{_e(cfg['boe'])}">Código electrónico oficial del BOE para este cuerpo</a>.<br>
+<a href="{_e(cfg['boe'])}">{_e(cfg.get("boe_normativa") or "Código electrónico oficial del BOE para este cuerpo")}</a>.<br>
 Este documento es un índice del programa oficial con enlaces al BOE; no sustituye al texto de las normas.<br>
 Tests por tema, simulacros con preguntas de exámenes oficiales y seguimiento de tus fallos: <a href="{BASE_URL}/{slug}/">{BASE_URL}/{slug}/</a></div>
 </body></html>"""

@@ -56,10 +56,9 @@ OPOSICIONES = {
         "oculta": True,
     },
     # --- Cuerpos Generales de la Administración de Justicia (turno libre) ---------------------
-    # Programa oficial: Orden PJC/1549/2025 (BOE 30-12-2025), Anexo VI. Dadas de alta OCULTAS
-    # (como METRO) mientras se prepara el contenido: solo las ve quien tenga acceso concedido
-    # desde el panel admin. Para publicarlas: quitar "oculta" y mover la entrada de
-    # OPOSICIONES_OCULTAS a OPOSICIONES en frontend/assets/oposicion.js.
+    # Programa oficial: Orden PJC/1549/2025 (BOE 30-12-2025), Anexo VI. PÚBLICAS desde el 14-12-2026
+    # (antes ocultas, como METRO). Para volver a ocultarlas: añadir "oculta": True y mover la entrada de
+    # OPOSICIONES a OPOSICIONES_OCULTAS en frontend/assets/oposicion.js.
     "AUXILIO_JUDICIAL": {
         "nombre": "Cuerpo de Auxilio Judicial de la Administración de Justicia (C2)",
         "coleccion_temario": "Temario Auxilio Judicial",
@@ -67,7 +66,6 @@ OPOSICIONES = {
         # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
         "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
         "penalizacion_fallo": 0.25,
-        "oculta": True,
     },
     "TRAMITACION_PROCESAL": {
         "nombre": "Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia (C1)",
@@ -76,7 +74,6 @@ OPOSICIONES = {
         # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
         "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
         "penalizacion_fallo": 0.25,
-        "oculta": True,
     },
     "GESTION_PROCESAL": {
         "nombre": "Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia (A2)",
@@ -85,7 +82,6 @@ OPOSICIONES = {
         # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
         "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
         "penalizacion_fallo": 0.25,
-        "oculta": True,
     },
 }
 

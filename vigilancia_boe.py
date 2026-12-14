@@ -758,6 +758,36 @@ LEYES_VIGILADAS = {
     },
 }
 
+
+def _ampliar_leyes_vigiladas_con_justicia(leyes):
+    """Añade a LEYES_VIGILADAS las normas del temario de los tres cuerpos de Justicia (públicos desde el 14-12-2026).
+
+    Se derivan de las propias especificaciones del temario (especificaciones_temario/justicia_*.py): cada norma
+    del BOE que alimenta un tema vigila ese tema. Así la lista no puede quedarse desfasada respecto al temario
+    cargado. Las normas que ya vigilaba otra oposición (Constitución, LOPJ, TREBEP...) solo ganan los temas de
+    Justicia; las nuevas empiezan a vigilarse desde la fecha de salida a producción."""
+    try:
+        from especificaciones_temario import justicia_auxilio, justicia_gestion, justicia_tramitacion
+    except Exception:  # pragma: no cover - un fallo aquí no debe tumbar la vigilancia de las demás oposiciones
+        logger.exception("No se pudieron cargar las especificaciones de Justicia para la vigilancia del BOE")
+        return leyes
+    for oposicion, modulo in (("GESTION_PROCESAL", justicia_gestion), ("TRAMITACION_PROCESAL", justicia_tramitacion),
+                              ("AUXILIO_JUDICIAL", justicia_auxilio)):
+        for clave, tema in modulo.TEMAS.items():
+            bloque_id, tema_id = clave.split("/")
+            for fuente in tema.get("fuentes", []):
+                boe_id = fuente.get("boe_id")
+                if not boe_id:
+                    continue
+                config = leyes.setdefault(boe_id, {"nombre": fuente.get("norma") or boe_id, "vigilar_desde": "2026-12-14", "bloque_tema": []})
+                entrada = (oposicion, bloque_id, tema_id)
+                if entrada not in config["bloque_tema"]:
+                    config["bloque_tema"].append(entrada)
+    return leyes
+
+
+_ampliar_leyes_vigiladas_con_justicia(LEYES_VIGILADAS)
+
 # Nombres oficiales de los 3 cuerpos (ya usados en oposiciones.py), para
 # filtrar el sumario diario del BOE y quedarnos solo con lo relevante para
 # esta web.
@@ -765,6 +795,12 @@ PALABRAS_CLAVE_OPOSICION = {
     "AGE": "Cuerpo General Administrativo del Estado",
     "GACE": "Cuerpo de Gestión de la Administración Civil del Estado",
     "AUXILIAR": "Cuerpo General Auxiliar de la Administración del Estado",
+    # Cuerpos Generales de la Administración de Justicia (públicos desde el 14-12-2026). Los títulos del BOE suelen
+    # agruparlos («a los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y
+    # Auxilio Judicial»), así que se busca el nombre sin el «Cuerpo de» delante.
+    "GESTION_PROCESAL": "Gestión Procesal y Administrativa",
+    "TRAMITACION_PROCESAL": "Tramitación Procesal y Administrativa",
+    "AUXILIO_JUDICIAL": "Auxilio Judicial",
 }
 
 # Palabras que, junto al nombre de un cuerpo, indican que una entrada del
@@ -774,7 +810,8 @@ _PALABRAS_TIPO_AVISO = (
     "convocatoria", "lista de admitidos", "lista provisional", "lista definitiva",
     "admitidos y excluidos", "tribunal calificador", "fecha del ejercicio",
     "fecha de examen", "relación de aprobados", "listas de aprobados",
-    "llamamiento extraordinario",
+    "llamamiento extraordinario", "relación de personas aprobadas",
+    "se convoca",  # Justicia: «por la que se convocan procesos selectivos» (no dice «convocatoria»)
 )
 
 _TIPO_POR_PALABRA_CLAVE = {
@@ -788,6 +825,8 @@ _TIPO_POR_PALABRA_CLAVE = {
     "fecha de examen": "fecha_examen",
     "relación de aprobados": "aprobados",
     "listas de aprobados": "aprobados",
+    "se convoca": "convocatoria",
+    "relación de personas aprobadas": "aprobados",  # Justicia: «por la que se publica la relación de personas aprobadas»
     # Visto en la práctica en una resolución de la Comisión Permanente de
     # Selección (llamamiento a un grupo reducido de aspirantes a un
     # examen de repesca) -- esa concreta se publica solo en el portal de

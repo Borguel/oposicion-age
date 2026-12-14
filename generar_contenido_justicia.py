@@ -1,8 +1,8 @@
-"""Genera en BORRADOR (noindex, sin enlaces, fuera del sitemap) las guías y los artículos de blog de las
+"""Genera las guías y los artículos de blog PÚBLICOS de las
 tres oposiciones de Justicia: Auxilio Judicial, Tramitación Procesal y Gestión Procesal.
 
-  frontend/borrador-oposiciones/<slug>/index.html           guía de cada cuerpo (temario oficial, examen)
-  frontend/borrador-oposiciones/blog/<slug>/index.html      artículos del blog
+  frontend/oposicion-<slug>/index.html           guía de cada cuerpo (temario oficial, examen)
+  frontend/blog/<slug>/index.html                artículos del blog
 
 Fuentes (todas verificables): programa oficial de la Orden PJC/1549/2025 (BOE-A-2025-27053; en
 especificaciones_temario/programa_justicia.json), estructura de los ejercicios y plantillas de los exámenes oficiales
@@ -26,7 +26,7 @@ from especificaciones_temario import justicia_comun as c
 from especificaciones_temario import titulos_cortos as tc
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
-DESTINO = os.path.join(RAIZ, "frontend", "borrador-oposiciones")
+DESTINO = os.path.join(RAIZ, "frontend")
 SITIO = "https://www.dominatuopo.com"
 ROMANOS = ["I", "II", "III", "IV", "V", "VI"]
 
@@ -136,24 +136,59 @@ def temas_de(slug):
 # ---------------------------------------------------------------------------
 # Piezas HTML
 # ---------------------------------------------------------------------------
+FECHA_PUBLICACION = "2026-12-14"
+
+
+def titulo_seo(titulo, maximo=60):
+    """Título de <title> de como mucho `maximo` caracteres (Google recorta el resto): se queda con lo anterior a «: »
+    si es lo bastante largo y, si no, corta en una palabra."""
+    if len(titulo) <= maximo:
+        return titulo
+    cabeza = titulo.split(": ")[0]
+    if 25 <= len(cabeza) <= maximo:
+        return cabeza
+    corte = titulo[: maximo - 1].rsplit(" ", 1)[0].rstrip(" ,:;(")
+    return corte + "…"
+
+
+def descripcion_seo(texto, maximo=160):
+    """Meta descripción de como mucho `maximo` caracteres, cortada en una palabra."""
+    if len(texto) <= maximo:
+        return texto
+    corte = texto[: maximo - 1].rsplit(" ", 1)[0].rstrip(" ,:;(")
+    return corte + "…"
+
+
+def article_ld(slug, titulo, descripcion):
+    """Marcado schema.org Article (con fecha de modificación) de un artículo del blog."""
+    url = f"{SITIO}/blog/{slug}/"
+    return ('  <script type="application/ld+json">\n{\n  "@context": "https://schema.org",\n  "@type": "Article",\n'
+            f'  "headline": {json.dumps(titulo, ensure_ascii=False)},\n  "description": {json.dumps(descripcion, ensure_ascii=False)},\n'
+            f'  "datePublished": "{FECHA_PUBLICACION}",\n  "dateModified": "{FECHA_PUBLICACION}",\n  "inLanguage": "es",\n'
+            f'  "mainEntityOfPage": "{url}",\n  "image": "{SITIO}/assets/og-image.png",\n'
+            f'  "author": {{\n    "@type": "Organization",\n    "name": "Domina tu Opo",\n    "url": "{SITIO}/"\n  }},\n'
+            f'  "publisher": {{\n    "@type": "Organization",\n    "name": "Domina tu Opo",\n    "url": "{SITIO}/"\n  }}\n}}\n  </script>\n')
+
+
 def cabecera(titulo, descripcion, ruta, extra_ld=""):
-    url = f"{SITIO}/borrador-oposiciones/{ruta}/"
+    url = f"{SITIO}/{ruta}/" if ruta.startswith("blog") else f"{SITIO}/oposicion-{ruta}/"
+    titulo_largo, desc_larga = titulo, descripcion
+    titulo, descripcion = titulo_seo(titulo), descripcion_seo(descripcion)
     return f"""<!DOCTYPE html>
 <html lang="es">
 <head>
   <script src="/assets/arranque.js"></script>
   <meta charset="UTF-8" />
-  <meta name="robots" content="noindex, nofollow" />
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffa633" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BORRADOR · {e(titulo)}</title>
+  <title>{e(titulo)}</title>
   <meta name="description" content="{e(descripcion)}" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="{e(titulo)}" />
-  <meta property="og:description" content="{e(descripcion)}" />
+  <meta property="og:title" content="{e(titulo_largo)}" />
+  <meta property="og:description" content="{e(desc_larga)}" />
   <meta property="og:image" content="{SITIO}/assets/og-image.png" />
   <meta property="og:url" content="{url}" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -177,9 +212,7 @@ def breadcrumb(items):
             f'  "itemListElement": [\n{elementos}\n  ]\n}}\n  </script>\n')
 
 
-AVISO_BORRADOR = ('    <div class="guia-aviso-fuente"><span data-icon="informacion" data-icon-size="16"></span>'
-                  '<span><strong>BORRADOR sin publicar.</strong> Esta página no está enlazada, no sale en el sitemap y lleva '
-                  '<code>noindex</code>. La oposición sigue oculta hasta que se apruebe su lanzamiento.</span></div>\n')
+AVISO_BORRADOR = ""  # las páginas ya son públicas (14-12-2026); se mantiene el nombre por compatibilidad
 
 PIE = """  </div>
 </body>
@@ -339,6 +372,7 @@ def guia(slug):
     nb = len(cu["bloques"])
     h += f'    <p class="guia-seccion-sub">{nb} bloques, {total} temas en total, con el enunciado literal del programa oficial (Orden PJC/1549/2025, BOE de 30 de diciembre de 2025). Despliega cada bloque para ver sus temas.</p>\n'
     h += bloques_html(slug)
+    h += f'    <p><a href="/temario-{slug}/">Descargar el temario de {e(cu["corto"])} en PDF (gratis) →</a></p>\n'
     h += h2("trofeo", "Exámenes oficiales anteriores")
     h += ('    <p>Hemos cargado los exámenes oficiales de las tres últimas convocatorias (PJC/64/2024, PJC/1437/2024 y PJC/1549/2025), con las preguntas anuladas '
           'por el Tribunal ya descartadas y cada pregunta clasificada por tema. Puedes practicarlos en Test Oficial y filtrar por tema.</p>\n'
@@ -359,6 +393,7 @@ def guia(slug):
 # ---------------------------------------------------------------------------
 def articulo(slug, titulo, descripcion, etiqueta, intro, cuerpo_html):
     ld = breadcrumb([("Inicio", f"{SITIO}/"), ("Blog", f"{SITIO}/blog/"), (titulo, f"{SITIO}/borrador-oposiciones/blog/{slug}/")])
+    ld += article_ld(slug, titulo, descripcion)
     h = cabecera(titulo, descripcion, f"blog/{slug}", ld)
     h += f'''    <p class="guia-migas"><a href="/">Inicio</a> / <a href="/blog/">Blog</a> / {e(titulo)}</p>
     <span class="guia-hero-etiqueta">{e(etiqueta)}</span>
@@ -638,14 +673,24 @@ def generar():
         "temario-gestion-procesal-68-temas": blog_temario_gestion(),
     }
     for slug, contenido in paginas.items():
-        _escribir(os.path.join(DESTINO, slug, "index.html"), contenido)
+        _escribir(os.path.join(DESTINO, f"oposicion-{slug}", "index.html"), contenido)
     for slug, contenido in articulos.items():
         _escribir(os.path.join(DESTINO, "blog", slug, "index.html"), contenido)
     import blog_justicia  # import tardío: blog_justicia importa este módulo
     return list(paginas) + [f"blog/{s}" for s in articulos] + blog_justicia.generar()
 
 
+def publicar_urls(contenido):
+    """Los generadores enlazan con rutas «de borrador» (/borrador-oposiciones/...); aquí se pasan a las definitivas:
+    artículos /blog/<slug>/, guías /oposicion-<slug>/ y hub /oposiciones/."""
+    contenido = contenido.replace("/borrador-oposiciones/blog/", "/blog/")
+    for slug in CUERPOS:
+        contenido = contenido.replace(f"/borrador-oposiciones/{slug}/", f"/oposicion-{slug}/")
+    return contenido.replace("/borrador-oposiciones/", "/oposiciones/")
+
+
 def _escribir(ruta, contenido):
+    contenido = publicar_urls(contenido)
     os.makedirs(os.path.dirname(ruta), exist_ok=True)
     with open(ruta, "w", encoding="utf-8") as f:
         f.write(contenido)

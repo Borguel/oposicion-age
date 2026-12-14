@@ -148,7 +148,7 @@ def test_leyes_vigiladas_bloque_tema_bien_formado():
     # entrada debe apuntar a una de las 3 oposiciones reales, sin ids
     # repetidos dentro de la misma ley (repetir (oposicion, bloque, tema)
     # generaría la misma propuesta dos veces).
-    oposiciones_validas = {"AGE", "GACE", "AUXILIAR"}
+    oposiciones_validas = {"AGE", "GACE", "AUXILIAR", "GESTION_PROCESAL", "TRAMITACION_PROCESAL", "AUXILIO_JUDICIAL"}
     for boe_id, config_ley in vigilancia_boe.LEYES_VIGILADAS.items():
         assert config_ley["nombre"]
         vistos = set()
@@ -317,7 +317,9 @@ def test_las_leyes_ampliadas_no_se_aplican_solas_y_solo_miran_cambios_nuevos():
             continue
         assert boe_id not in con_auto
         assert not config.get("auto_aplicar"), boe_id
-        assert config["vigilar_desde"] == "2026-12-01", boe_id
+        # Las normas que solo alimentan Justicia se empezaron a vigilar con su salida a producción (14-12-2026).
+        solo_justicia = all(o in {"GESTION_PROCESAL", "TRAMITACION_PROCESAL", "AUXILIO_JUDICIAL"} for o, _b, _t in config["bloque_tema"])
+        assert config["vigilar_desde"] == ("2026-12-14" if solo_justicia else "2026-12-01"), boe_id
     # Algunas ampliaciones concretas, comprobadas contra el contenido real del temario.
     leyes = vigilancia_boe.LEYES_VIGILADAS
     assert ("AUXILIAR", "bloque_01", "tema_15") in leyes["BOE-A-2003-21614"]["bloque_tema"]  # Ley 47/2003
@@ -1127,3 +1129,25 @@ def test_ficha_coincide_con_ley_por_numero_o_por_palabras_distintivas():
     assert f("Ley 1/2005, derechos de emisión", "Ley 42/2007, del Patrimonio Natural") is False
     assert f("", et) is None and f(None, et) is None                           # sin título: no se puede juzgar
     assert f("1. SELECCIÓN DE PERSONAL", et) is None                           # epígrafe, no nombre de norma
+
+
+def test_las_normas_del_temario_de_justicia_estan_vigiladas():
+    """Cada norma del BOE que alimenta un tema de Justicia vigila ese tema (derivado de las especificaciones)."""
+    from especificaciones_temario import justicia_auxilio, justicia_gestion, justicia_tramitacion
+
+    for oposicion, modulo in (("GESTION_PROCESAL", justicia_gestion), ("TRAMITACION_PROCESAL", justicia_tramitacion),
+                              ("AUXILIO_JUDICIAL", justicia_auxilio)):
+        for clave, tema in modulo.TEMAS.items():
+            bloque_id, tema_id = clave.split("/")
+            for fuente in tema["fuentes"]:
+                assert (oposicion, bloque_id, tema_id) in vigilancia_boe.LEYES_VIGILADAS[fuente["boe_id"]]["bloque_tema"], (clave, fuente["boe_id"])
+
+
+def test_el_sumario_del_boe_reconoce_los_cuerpos_de_justicia(db):
+    titulo = ("Orden PJC/1/2026, por la que se convocan procesos selectivos para ingreso, por el sistema general de acceso libre, "
+              "a los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial")
+    with patch("vigilancia_boe.requests.get", return_value=_fake_response(_sumario_con_item("BOE-A-2026-9999", titulo))):
+        creados = vigilancia_boe.detectar_avisos_oficiales(db)
+    assert creados == 1
+    aviso = [d.to_dict() for d in db.collection("avisos_oficiales").stream()][0]
+    assert set(aviso["oposiciones"]) == {"GESTION_PROCESAL", "TRAMITACION_PROCESAL", "AUXILIO_JUDICIAL"}

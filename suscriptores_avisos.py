@@ -31,7 +31,7 @@ COLECCION = "suscriptores_avisos"
 # del formulario (frontend/assets/avisame.js) hay que cambiar también esto,
 # para saber siempre QUÉ aceptó cada suscriptor.
 VERSION_TEXTO_CONSENTIMIENTO = "2026-12-02"
-OPOSICIONES_AVISOS = ("AGE", "GACE", "AUXILIAR")
+OPOSICIONES_AVISOS = ("AGE", "GACE", "AUXILIAR", "AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL")
 
 _CADUCIDAD_CONFIRMACION_S = 48 * 3600
 _ESPERA_REENVIO_CONFIRMACION_S = 10 * 60

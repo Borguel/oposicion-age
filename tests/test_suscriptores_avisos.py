@@ -303,7 +303,7 @@ def test_el_panel_lista_confirmados_y_pendientes_y_solo_cuenta_las_bajas(client,
     with _como_admin():
         d = client.get("/admin/api/suscriptores-avisos", headers=_admin_headers()).get_json()
     assert d["contadores"] == {"confirmado": 1, "pendiente": 1, "baja": 1}
-    assert d["por_oposicion"] == {"AGE": 1, "GACE": 1, "AUXILIAR": 0}
+    assert d["por_oposicion"] == {"AGE": 1, "GACE": 1, "AUXILIAR": 0, "AUXILIO_JUDICIAL": 0, "TRAMITACION_PROCESAL": 0, "GESTION_PROCESAL": 0}
     assert [f["email"] for f in d["suscriptores"]] == ["c1@x.com", "p1@x.com"]
     assert "b1" not in str(d["suscriptores"])
 

@@ -65,6 +65,8 @@ def test_los_enlaces_target_blank_llevan_noopener():
 def test_todos_los_posts_del_blog_tienen_marcado_article_con_fecha_de_modificacion():
     mal = []
     for p in sorted((FRONTEND / "blog").glob("*/index.html")):
+        if p.parent.name in {"justicia", "administracion-del-estado"}:
+            continue  # listados por segmento, no artículos
         t = p.read_text(encoding="utf-8")
         if '"@type": "Article"' not in t or '"dateModified"' not in t:
             mal.append(p.parent.name)

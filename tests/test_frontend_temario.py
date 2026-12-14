@@ -84,7 +84,7 @@ def test_las_paginas_con_mas_trafico_llevan_el_aviso_de_convocatoria_que_caduca_
         "blog/nota-de-corte-gace-administrativo-2026", "blog/descarga-temario-oficial-gratis",
         "blog/lista-definitiva-aprobados-administrativo-estado-2026", "blog/examen-administrativo-estado-2025",
         "blog/cuanto-tarda-aprobar-oposicion-estado", "blog/como-inscribirse-oposicion-estado",
-        *g.OPOSICIONES,
+        *[s for s, c in g.OPOSICIONES.items() if not c.get("aviso_justicia")],  # Justicia: sin convocatoria abierta, no caduca
     ]
     for slug in paginas:
         html = (FRONTEND / slug / "index.html").read_text(encoding="utf-8")

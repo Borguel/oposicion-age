@@ -1,4 +1,4 @@
-"""Blog de Justicia en BORRADOR (noindex, sin enlaces, fuera del sitemap): un blog POR OPOSICIÓN (Gestión Procesal,
+"""Blog de Justicia (público desde el 14-12-2026): un blog POR OPOSICIÓN (Gestión Procesal,
 Tramitación Procesal, Auxilio Judicial) más artículos generales de Justicia, y el selector de blog
 «Administración del Estado / Justicia».
 
@@ -9,15 +9,11 @@ Todo sale de fuentes verificables:
     reparto por temas y decisiones de vigencia.
 Nada de sueldos, notas de corte ni calendarios históricos hasta tener el documento oficial (ver docs/pendientes-justicia.md).
 
-Salida (todo bajo frontend/borrador-oposiciones/):
+Salida (bajo frontend/):
   blog/index.html                          selector (Estado / Justicia)
-  blog/administracion-del-estado/          listado actual del blog, con filtro por oposición
   blog/justicia/                           listado de Justicia, con filtro por oposición
   blog/<slug>/index.html                   artículos (los de este módulo y los de generar_contenido_justicia)
-
-Al LIBERAR Justicia: sustituir /blog/index.html por el selector, mover el listado actual a
-/blog/administracion-del-estado/, mover las carpetas de artículos a /blog/<slug>/, quitar el noindex y el aviso de
-borrador, y enlazar desde el menú, el sitemap y las guías (ver docs/pendientes-justicia.md).
+El listado del Estado (blog/administracion-del-estado/) es un fichero propio que se mantiene a mano.
 """
 import json
 import math
@@ -78,6 +74,7 @@ def filas_ambitos(slug):
 # ---------------------------------------------------------------------------
 def articulo_faq(slug, titulo, descripcion, etiqueta, intro, cuerpo_html, faqs=(), cta_href="/borrador-oposiciones/"):
     ld = breadcrumb([("Inicio", f"{SITIO}/"), ("Blog", f"{SITIO}/blog/"), (titulo, f"{SITIO}/borrador-oposiciones/blog/{slug}/")])
+    ld += g.article_ld(slug, titulo, descripcion)
     if faqs:
         entidades = ",\n".join(
             '    {\n      "@type": "Question",\n      "name": %s,\n      "acceptedAnswer": {\n        "@type": "Answer",\n        "text": %s\n      }\n    }'
@@ -681,17 +678,19 @@ def listado_justicia():
 
 
 def listado_estado():
-    """Listado actual de /blog/ (AGE, GACE, Auxiliar) reutilizado tal cual como segmento «Administración del Estado»."""
+    """Listado de /blog/ (AGE, GACE, Auxiliar) tal como estaba antes del selector, para crear UNA VEZ el segmento
+    /blog/administracion-del-estado/. Después ese fichero se mantiene a mano (las tarjetas de los artículos del
+    Estado se añaden ahí) y este generador no vuelve a escribirlo."""
     ruta = os.path.join(RAIZ, "frontend", "blog", "index.html")
     h = open(ruta, encoding="utf-8").read()
     h = h.replace('<link rel="canonical" href="https://www.dominatuopo.com/blog/" />',
-                  '<link rel="canonical" href="https://www.dominatuopo.com/borrador-oposiciones/blog/administracion-del-estado/" />\n  <meta name="robots" content="noindex, nofollow" />')
-    h = h.replace("<title>Blog de oposiciones del Estado: AGE, GACE y Auxiliar</title>", "<title>BORRADOR · Blog de oposiciones del Estado: AGE, GACE y Auxiliar</title>")
+                  '<link rel="canonical" href="https://www.dominatuopo.com/blog/administracion-del-estado/" />')
+    h = h.replace("<title>Blog de oposiciones del Estado: AGE, GACE y Auxiliar</title>", "<title>Blog de Administración del Estado: AGE, GACE y Auxiliar</title>")
     h = h.replace('<p class="guia-migas"><a href="/">Inicio</a> / Blog</p>',
                   '<p class="guia-migas"><a href="/">Inicio</a> / <a href="/blog/">Blog</a> / Administración del Estado</p>')
     h = h.replace('<span class="guia-hero-etiqueta">Blog</span>', '<span class="guia-hero-etiqueta">Blog · Administración del Estado</span>')
     h = h.replace('<h1>Blog de Domina tu Opo</h1>', '<h1>Blog de Administración del Estado</h1>')
-    h = h.replace('<div class="guia-avisos-filtro"', g.AVISO_BORRADOR + '    <p class="guia-seccion-sub"><a href="/borrador-oposiciones/blog/">← Cambiar de sección (Administración del Estado / Justicia)</a></p>\n    <div class="guia-avisos-filtro"', 1)
+    h = h.replace('<div class="guia-avisos-filtro"', '    <p class="guia-seccion-sub"><a href="/blog/">← Cambiar de sección (Administración del Estado / Justicia)</a></p>\n    <div class="guia-avisos-filtro"', 1)
     return h
 
 
@@ -745,8 +744,7 @@ def generar():
     for slug, contenido in articulos:
         g._escribir(os.path.join(DESTINO, "blog", slug, "index.html"), contenido)
         escritos.append(f"blog/{slug}")
-    for ruta, contenido in (("blog/index.html", selector()), ("blog/justicia/index.html", listado_justicia()),
-                            ("blog/administracion-del-estado/index.html", listado_estado())):
+    for ruta, contenido in (("blog/index.html", selector()), ("blog/justicia/index.html", listado_justicia())):
         g._escribir(os.path.join(DESTINO, *ruta.split("/")), contenido)
         escritos.append(ruta.rsplit("/", 1)[0])
     return escritos
