@@ -155,11 +155,41 @@
     "A": "Sí, siempre que se trate de delitos que no requieran la preceptiva intervención del Ministerio Fiscal.",
     "B": "No, siempre que conste habérsele citado con las formalidades prescritas en la Ley de Enjuiciamiento Criminal, a no ser que el Juez, de oficio o a instancia de parte, crea necesaria la declaración de aquél.",
     "C": "Sí, en todo caso.",
-    "D": "No, siempre que se trate de alguno de los delitos leves de enjuiciamiento inmediato previstos en el artículo 962 de la Ley de Enjuiciamiento Criminal. RESERVA 115. Una vez realizadas las operaciones divisorias con arreglo a lo dispuesto en la ley aplicable a la sucesión del causante, el Letrado de la Administración de Justicia dará traslado de éstas a las partes, emplazándolas por diez días para que formulen oposición. Señale la proposición correcta: a) Pasado dicho término y presentado escrito de oposición, el Letrado de la Administración de Justicia resolverá mediante decreto aprobando las operaciones divisorias, mandando protocolizarlas. b) Pasado dicho término sin hacerse oposición, el Letrado de la Administración de Justicia dictará decreto aprobando las operaciones divisorias, mandando protocolizarlas. c) Formalizada la oposición a las operaciones divisorias, el Letrado de la Administración de Justicia convocará al contador y a las partes a una comparecencia ante el Tribunal, en la cual no podrá alcanzarse ningún acuerdo. d) Formalizada la oposición a las operaciones divisorias, el Letrado de la Administración de Justicia convocará al contador y a las partes a una comparecencia ante el Tribunal, en la cual podrá alcanzarse acuerdo de los interesados, que será aprobado por el Juez mediante sentencia. RESERVA 116. De conformidad con lo dispuesto en el artículo 789 de la LEC sobre la terminación del procedimiento de división de la herencia, señale la propuesta correcta: a) Rosa y Pablo podrán alcanzar un acuerdo, caso en que el Letrado de la Administración de Justicia deberá sobreseer el juicio y poner los bienes a disposición de los herederos. b) Rosa, Pablo, María y Mateo podrán alcanzar un acuerdo que deberá ser homologado mediante auto por el Juez. c) Rosa, Pablo, María y Mateo podrán, en cualquier estado del juicio, separarse de su seguimiento y adoptar los acuerdos que estimen convenientes. d) No serán válidos los acuerdos que alcancen de común acuerdo los interesados."
+    "D": "No, siempre que se trate de alguno de los delitos leves de enjuiciamiento inmediato previstos en el artículo 962 de la Ley de Enjuiciamiento Criminal."
    },
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 115,
+   "pregunta": "Una vez realizadas las operaciones divisorias con arreglo a lo dispuesto en la ley aplicable a la sucesión del causante, el Letrado de la Administración de Justicia dará traslado de éstas a las partes, emplazándolas por diez días para que formulen oposición. Señale la proposición correcta:",
+   "opciones": {
+    "A": "Pasado dicho término y presentado escrito de oposición, el Letrado de la Administración de Justicia resolverá mediante decreto aprobando las operaciones divisorias, mandando protocolizarlas.",
+    "B": "Pasado dicho término sin hacerse oposición, el Letrado de la Administración de Justicia dictará decreto aprobando las operaciones divisorias, mandando protocolizarlas.",
+    "C": "Formalizada la oposición a las operaciones divisorias, el Letrado de la Administración de Justicia convocará al contador y a las partes a una comparecencia ante el Tribunal, en la cual no podrá alcanzarse ningún acuerdo.",
+    "D": "Formalizada la oposición a las operaciones divisorias, el Letrado de la Administración de Justicia convocará al contador y a las partes a una comparecencia ante el Tribunal, en la cual podrá alcanzarse acuerdo de los interesados, que será aprobado por el Juez mediante sentencia."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": [],
+   "caso": 1
+  },
+  {
+   "numero": 116,
+   "pregunta": "De conformidad con lo dispuesto en el artículo 789 de la LEC sobre la terminación del procedimiento de división de la herencia, señale la propuesta correcta:",
+   "opciones": {
+    "A": "Rosa y Pablo podrán alcanzar un acuerdo, caso en que el Letrado de la Administración de Justicia deberá sobreseer el juicio y poner los bienes a disposición de los herederos.",
+    "B": "Rosa, Pablo, María y Mateo podrán alcanzar un acuerdo que deberá ser homologado mediante auto por el Juez.",
+    "C": "Rosa, Pablo, María y Mateo podrán, en cualquier estado del juicio, separarse de su seguimiento y adoptar los acuerdos que estimen convenientes.",
+    "D": "No serán válidos los acuerdos que alcancen de común acuerdo los interesados."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
    "rotulos_raros": [],
    "caso": 1
   }

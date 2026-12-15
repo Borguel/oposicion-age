@@ -73,7 +73,12 @@ _PAGINA = re.compile(r"^\s*P[aá]gina\s*\d+\s*de\s*\d+.*$", re.IGNORECASE)
 _OPCION = re.compile(r"^([a-hA-H])(?:\)\s*|\.\s+)(.*)$")
 _INICIO_PREGUNTA = re.compile(r"^(\d{1,3})(?:\s*(?:\.-|\.|-|\)|,)\s*|\s+|(?=[^\d\s.,\-)]))(.*)$|^(\d{1,3})\s*[.,\-)]*$")
 _RESERVA = re.compile(r"^RESERVA\s*[.:]?$", re.IGNORECASE)
-_CASO = re.compile(r"^(?:CASO|SUPUESTO)\s+PR[AÁ]CTICO\s*(\d+)?", re.IGNORECASE)
+# «RESERVA 1. De acuerdo con…»: la reserva viene numerada y con el enunciado en la misma línea (Gestión JUS/1254/2022
+# incidencias). Sin esto se pegaban las 4 preguntas de reserva a la opción d) de la última pregunta.
+_RESERVA_EN_LINEA = re.compile(r"^RESERVA\s*(\d+)\s*[.:)\-]+\s*(\S.*)$")
+_MARCA_RESERVA = "\x00RES "
+# «CASO PRÁCTICO 1», «SUPUESTO PRÁCTICO» y «EJERCICIO PRÁCTICO Nº 2» (Auxilio estabilización 2022)
+_CASO = re.compile(r"^(?:CASO|SUPUESTO|EJERCICIO)\s+PR[AÁ]CTICO\s*(?:N[º°o]\.?\s*)?(\d+)?", re.IGNORECASE)
 
 
 # Los cuadernillos oficiales llevan espacios "falsos" dentro de algunas
@@ -152,9 +157,18 @@ _CABECERA = re.compile(r"^\s*(MINISTERIO DE LA PRESIDENCIA|Pruebas\s*selectivas|
                        r"D[ií]a\s*\d+\s*de\s*abril)", re.IGNORECASE)
 
 
+# Cabecera «MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES» (en MAYÚSCULAS, a menudo partida en
+# varias líneas): se quita del texto entero ANTES de separar en líneas. Solo en mayúsculas: en el cuerpo de las
+# preguntas el nombre del Ministerio aparece como «Ministerio de la Presidencia, Justicia…».
+_CABECERA_MINISTERIO = re.compile(r"MINISTERIO\s+DE\s+LA\s+PRESIDENCIA\s*,\s*JUSTICIA\s+Y\s+RELACIONES\s+CON\s+LAS\s+CORTES")
+# Pie «Ejercicio 1 examen incidencias 19-11-2026 - Página 4 de 18» (Tramitación PJC/1549/2025 incidencias)
+_PIE_PAGINA_4 = re.compile(r"Ejercicio\s*\d+\s*examen[^\n]*?-\s*P[áa]gina\s*\d+\s*de\s*\d+", re.IGNORECASE)
+
+
 def _limpiar(texto):
     if _CABECERA.match(texto):
         return ""
+    texto = _PIE_PAGINA_4.sub(" ", texto)
     texto = _PIE_PAGINA.sub(" ", texto)
     texto = _PIE_PAGINA_2.sub(" ", texto)
     texto = _PIE_PAGINA_3.sub(" ", texto)
@@ -175,10 +189,16 @@ _RESERVA_FINAL = re.compile(r"(?<=[.\w;:)])\s*RESERVA\s*[:.]?\s*$")
 
 def _lineas_cuadernillo(texto):
     lineas = []
+    texto = _CABECERA_MINISTERIO.sub(" ", texto)
     for linea in texto.splitlines():
         if _PAGINA.match(linea):
             continue
         linea = _PIE_TEST.sub("", _PIE.sub("", _limpiar(linea)))
+        m_res = _RESERVA_EN_LINEA.match(linea)
+        if m_res:
+            lineas.append("RESERVA.")
+            lineas.append(_MARCA_RESERVA + m_res.group(2))
+            continue
         if _RESERVA_FINAL.search(linea) and not _RESERVA.match(linea):
             linea = _RESERVA_FINAL.sub("", linea)
             if linea:
@@ -274,6 +294,16 @@ def parsear_cuadernillo(texto):
             continue
         if _RESERVA.match(linea):
             en_reserva = True
+            continue
+        if linea.startswith(_MARCA_RESERVA):
+            # «RESERVA N. enunciado…»: abre siempre una pregunta nueva, con el número que toca
+            if actual:
+                preguntas.append(actual)
+            en_reserva = True
+            actual = {"numero": esperado, "enun_partes": [], "opciones_partes": {}, "_ultima": None,
+                      "reserva_marcada": True, "caso": casos[-1]["num"] if casos else None}
+            esperado += 1
+            _consumir(actual, linea[len(_MARCA_RESERVA):])
             continue
         numero, resto = _num_y_resto(linea)
         if numero == esperado and (actual is None or len(actual["opciones_partes"]) >= 4):
@@ -533,6 +563,28 @@ def unir_plantillas(filas):
     return nuevas
 
 
+_CONTAMINACION = re.compile(
+    r"RESERVA\s*\d|P[áa]gina\s*\d+\s*de\s*\d+|MINISTERIO\s+DE\s+LA\s+PRESIDENCIA,\s*JUSTICIA\s+Y\s+RELACIONES|"
+    r"EJERCICIO\s+PR[AÁ]CTICO|Ejercicio\s*\d+\s*examen|MINISTERIO\s+DE\s+JUSTICIA\s+MINISTERIO")
+LONGITUD_MAXIMA_TEXTO = 600  # opciones; los enunciados de casos prácticos pueden llegar a LONGITUD_MAXIMA_ENUNCIADO
+LONGITUD_MAXIMA_ENUNCIADO = 1000
+
+
+def validar_limpieza(examen):
+    """Falla si algún enunciado u opción arrastra texto que no es suyo (cabeceras, pies de página, rótulos de reserva,
+    enunciados de otro caso, basura de OCR) o es sospechosamente largo. Antes de este control, una opción D con
+    cuatro preguntas de reserva pegadas llegó a publicarse."""
+    problemas = []
+    for p in examen["preguntas"]:
+        textos = [("enunciado", p["pregunta"] or "")] + [(f"opción {k}", v or "") for k, v in p["opciones"].items()]
+        for donde, t in textos:
+            limite = LONGITUD_MAXIMA_ENUNCIADO if donde == "enunciado" else LONGITUD_MAXIMA_TEXTO
+            if _CONTAMINACION.search(t) or len(t) > limite:
+                problemas.append(f"pregunta {p['numero']} {donde}: {t[:60]!r}… ({len(t)} car.)")
+    if problemas:
+        raise ValueError("texto contaminado (cabecera/pie/reserva/ruido): " + "; ".join(problemas[:8]))
+
+
 def procesar_fila(raiz, fila):
     """Devuelve el dict del examen (modelo A) o None si la fila no es test."""
     if not fila["plantilla_definitiva"] and fila["cuadernillo"] and fila.get("plantilla_provisional"):
@@ -580,7 +632,7 @@ def procesar_fila(raiz, fila):
     if sobran:
         avisos.append(f"plantilla con números sin pregunta: {sobran}")
 
-    return {
+    resultado = {
         "cuerpo": fila["cuerpo"],
         "convocatoria": fila["convocatoria"].replace("Orden ", ""),
         "examen": fila["examen"],
@@ -593,6 +645,8 @@ def procesar_fila(raiz, fila):
         "avisos": avisos,
         "_clave": clave,
     }
+    validar_limpieza(resultado)
+    return resultado
 
 
 def extraer(raiz, salida=None, resumen=True, solo=None):

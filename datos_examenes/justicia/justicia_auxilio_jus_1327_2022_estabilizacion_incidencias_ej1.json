@@ -84,7 +84,7 @@
     "A": "Durante los dos primeros meses se tendrá derecho a percibir las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo.",
     "B": "Durante los tres primeros meses se tendrá derecho a percibir las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo.",
     "C": "Se reservará el puesto durante los seis primeros meses, pudiendo prorrogarse este periodo por otros seis meses más, con un máximo de doce meses.",
-    "D": "El puesto desempeñado se reservará los tres primeros meses. Transcurrido este periodo, dicha reserva lo será a un puesto en la misma localidad y de igual retribución. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "El puesto desempeñado se reservará los tres primeros meses. Transcurrido este periodo, dicha reserva lo será a un puesto en la misma localidad y de igual retribución."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -196,7 +196,7 @@
     "A": "No constituyen prueba plena salvo que se acrediten simultáneamente otros medios de prueba.",
     "B": "Conforme al Código Civil los hechos inscribibles no serán oponibles.",
     "C": "Solo tendrán eficacia constitutiva en los casos previstos en la ley.",
-    "D": "Constituirán prueba válida en los casos en los que no fuera posible certificar el asiento conforme a lo establecido en el artículo 385 del Código Civil. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "Constituirán prueba válida en los casos en los que no fuera posible certificar el asiento conforme a lo establecido en el artículo 385 del Código Civil."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -308,7 +308,7 @@
     "A": "Dentro de los dos días siguientes.",
     "B": "Dentro de los tres días siguientes.",
     "C": "Dentro de los cinco días siguientes.",
-    "D": "En cualquier momento. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "En cualquier momento."
    },
    "respuesta_correcta": "D",
    "anulada": false,
@@ -406,7 +406,7 @@
     "A": "No puede efectuarse a persona que manifieste conocerle y si existiere dependencia encargada de recibir documentos u objetos, a quien estuviere a cargo de ella, ya que debe ser personal.",
     "B": "La entrega se efectuará a persona que manifieste conocerle con la advertencia que la copia de la resolución queda a su disposición en la oficina judicial, dejando constancia en la diligencia que el acto de comunicación es negativo.",
     "C": "La entrega se efectuará a persona que manifieste conocerle con la advertencia que la copia de la resolución queda a su disposición en la oficina judicial, produciéndose los efectos de la comunicación, de todo lo cual quedará constancia en la diligencia.",
-    "D": "La entrega se efectuará al superior jerárquico del destinatario con la advertencia que la copia de la resolución queda a su disposición en la oficina judicial, dejando constancia en la diligencia que el acto de comunicación es negativo. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "La entrega se efectuará al superior jerárquico del destinatario con la advertencia que la copia de la resolución queda a su disposición en la oficina judicial, dejando constancia en la diligencia que el acto de comunicación es negativo."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -518,7 +518,7 @@
     "A": "18/2011 de 5 de julio.",
     "B": "59/2003, de 19 de diciembre.",
     "C": "6/2020, de 11 de noviembre.",
-    "D": "6/2023, de 19 de diciembre. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "6/2023, de 19 de diciembre."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -630,7 +630,7 @@
     "A": "De dos meses a contar desde el día siguiente a la fecha de la declaración de lesividad.",
     "B": "De dos meses a contar desde la fecha de la declaración de lesividad.",
     "C": "De diez días a contar desde el día siguiente a la fecha de la declaración de lesividad.",
-    "D": "De diez días a contar desde la fecha de la declaración de lesividad. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "De diez días a contar desde la fecha de la declaración de lesividad."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -756,7 +756,7 @@
     "A": "Asistir al Ministro en el control de eficacia del Ministerio y sus Organismos públicos.",
     "B": "Dirigir y coordinar las Secretarías y las Direcciones Generales situadas bajo su dependencia.",
     "C": "Nombrar y separar a los Subdirectores Generales de la Secretaría de Estado.",
-    "D": "Ejercer las facultades de dirección, impulso y supervisión de la Subsecretaría General Técnica. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "Ejercer las facultades de dirección, impulso y supervisión de la Subsecretaría General Técnica."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -868,7 +868,7 @@
     "A": "La Comisión.",
     "B": "El Consejo.",
     "C": "El Parlamento Europeo.",
-    "D": "El Consejo Europeo. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "El Consejo Europeo."
    },
    "respuesta_correcta": "A",
    "anulada": false,
@@ -980,7 +980,7 @@
     "A": "Teniente Fiscal del Tribunal Superior de Justicia de cada Comunidad Autónoma.",
     "B": "Fiscal de Sala.",
     "C": "Fiscal General del Estado.",
-    "D": "Fiscal Inspector. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "Fiscal Inspector."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -1106,7 +1106,7 @@
     "A": "Dentro de los diez días siguientes a la terminación de la vista.",
     "B": "Dentro de los cinco días siguientes a la toma de declaración del inculpado.",
     "C": "Oralmente, en el momento de la vista, y sin documentarse en el acta, brevemente motivada.",
-    "D": "Dentro de los tres días siguientes a la terminación de la vista. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "Dentro de los tres días siguientes a la terminación de la vista."
    },
    "respuesta_correcta": "D",
    "anulada": false,
@@ -1218,7 +1218,7 @@
     "A": "Publicar el nombramiento en el B.O.E.",
     "B": "Superar el l proceso selectivo para la incorporación en cada cuerpo.",
     "C": "Tomar posesión en el destino adjudicado.",
-    "D": "Adjudicar el puesto de trabajo. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "Adjudicar el puesto de trabajo."
    },
    "respuesta_correcta": "C",
    "anulada": false,
@@ -1344,7 +1344,7 @@
     "A": "El Juez dictará sentencia directamente en el plazo de diez días.",
     "B": "Los cónyuges deberán ratificarse conjuntamente en su solicitud.",
     "C": "El Letrado/a de la Administración de Justicia citará a los cónyuges para que se ratifiquen en su solicitud ante el Ministerio Fiscal.",
-    "D": "Se citará a los cónyuges, dentro de los tres días siguientes para que se ratifiquen por separado en su petición. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "Se citará a los cónyuges, dentro de los tres días siguientes para que se ratifiquen por separado en su petición."
    },
    "respuesta_correcta": "D",
    "anulada": false,

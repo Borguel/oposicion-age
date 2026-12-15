@@ -1400,11 +1400,67 @@
     "A": "En el plazo de diez días desde la celebración del acto del juicio publicándose, en su caso, y notificándose a las partes o sus representantes.",
     "B": "En el plazo de cinco días desde la celebración del acto del juicio publicándose, en su caso, y notificándose a las partes o sus representantes.",
     "C": "En el plazo de tres días desde la celebración del acto del juicio publicándose, en su caso, y notificándose en el plazo de tres días a las partes y sus representantes.",
-    "D": "En el plazo de tres días desde la celebración del acto del juicio publicándose y notificándose inmediatamente a las partes o sus representantes. RESERVA 1. De acuerdo con el artículo 560 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, ¿cuál de las siguientes atribuciones no corresponde al Consejo General del Poder Judicial? a) Proponer el nombramiento de Jueces, Magistrados y Magistrados del Tribunal Supremo. b) Nombrar al Fiscal General del Estado. c) Regular la estructura y funcionamiento de la Escuela Judicial, así como nombrar a su Director y a sus profesores. d) Cuidar de la publicación oficial de las sentencias y demás resoluciones que se determinen del Tribunal Supremo y del resto de órganos judiciales. RESERVA 2. ¿En qué Libro de la Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social, se regula el proceso laboral ordinario? a) Libro Primero. b) Libro Segundo. c) Libro Tercero. d) Libro Cuarto. RESERVA 3. Conforme al artículo 171 de la LEC, el exhorto judicial contendrá: a) La fecha del juicio o vista. b) La designación de los testigos y peritos del proceso. c) La indicación del asunto que motiva la expedición del exhorto. d) Copia de las resoluciones firmes dictadas en el asunto que motiva la expedición del exhorto. RESERVA 4. En el caso de que se trate de algunos de los delitos cuya instrucción o conocimiento corresponda al Juez de Violencia sobre la Mujer, la competencia territorial vendrá determinada por: a) El lugar de comisión de los hechos. b) El lugar del domicilio de la víctima, en todo caso. c) El lugar del domicilio de investigado. d) El lugar del domicilio de la víctima sin perjuicio de la adopción de la orden de protección, o de medidas urgentes que pudiera adoptar el Juez del lugar de comisión de los hechos."
+    "D": "En el plazo de tres días desde la celebración del acto del juicio publicándose y notificándose inmediatamente a las partes o sus representantes."
    },
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 101,
+   "pregunta": "De acuerdo con el artículo 560 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, ¿cuál de las siguientes atribuciones no corresponde al Consejo General del Poder Judicial?",
+   "opciones": {
+    "A": "Proponer el nombramiento de Jueces, Magistrados y Magistrados del Tribunal Supremo.",
+    "B": "Nombrar al Fiscal General del Estado.",
+    "C": "Regular la estructura y funcionamiento de la Escuela Judicial, así como nombrar a su Director y a sus profesores.",
+    "D": "Cuidar de la publicación oficial de las sentencias y demás resoluciones que se determinen del Tribunal Supremo y del resto de órganos judiciales."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 102,
+   "pregunta": "¿En qué Libro de la Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social, se regula el proceso laboral ordinario?",
+   "opciones": {
+    "A": "Libro Primero.",
+    "B": "Libro Segundo.",
+    "C": "Libro Tercero.",
+    "D": "Libro Cuarto."
+   },
+   "respuesta_correcta": "B",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 103,
+   "pregunta": "Conforme al artículo 171 de la LEC, el exhorto judicial contendrá:",
+   "opciones": {
+    "A": "La fecha del juicio o vista.",
+    "B": "La designación de los testigos y peritos del proceso.",
+    "C": "La indicación del asunto que motiva la expedición del exhorto.",
+    "D": "Copia de las resoluciones firmes dictadas en el asunto que motiva la expedición del exhorto."
+   },
+   "respuesta_correcta": "C",
+   "anulada": false,
+   "reserva": true,
+   "rotulos_raros": []
+  },
+  {
+   "numero": 104,
+   "pregunta": "En el caso de que se trate de algunos de los delitos cuya instrucción o conocimiento corresponda al Juez de Violencia sobre la Mujer, la competencia territorial vendrá determinada por:",
+   "opciones": {
+    "A": "El lugar de comisión de los hechos.",
+    "B": "El lugar del domicilio de la víctima, en todo caso.",
+    "C": "El lugar del domicilio de investigado.",
+    "D": "El lugar del domicilio de la víctima sin perjuicio de la adopción de la orden de protección, o de medidas urgentes que pudiera adoptar el Juez del lugar de comisión de los hechos."
+   },
+   "respuesta_correcta": "D",
+   "anulada": false,
+   "reserva": true,
    "rotulos_raros": []
   }
  ],

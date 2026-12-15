@@ -7,6 +7,10 @@
 Última actualización: 14-12-2026. Las tres oposiciones siguen **ocultas**: solo las ve quien tenga un plan concedido desde
 el panel admin (Usuarios → «Planes del cliente»). Nada de esto es público hasta que el dueño dé el visto bueno.
 
+## Incidente 15-12-2026: texto ajeno pegado a opciones de examen (corregido)
+Un opositor vio la pregunta 181 LJS de Gestión JUS/1254/2022 (incidencias) con las 4 preguntas de reserva pegadas a la opción D. Causa: el extractor no reconocía «RESERVA N.» en línea. Revisado todo el banco: además había cabeceras/pies de página pegados a 39 opciones (Auxilio JUS/1327/2022 estabilización, Tramitación PJC/1549/2025 incidencias) y ruido de OCR en 2 reservas escaneadas. Corregido en `extraer_examenes_justicia.py` (reservas en línea, cabecera del Ministerio partida, pie «Ejercicio N examen…», cierre `validar_limpieza`), regenerados los 6 JSON afectados (Gestión 1254 incidencias ej1/ej2 recuperan sus reservas 101-104 y 115-116) y limpiadas a mano 2 opciones. `tests/test_examenes_justicia_limpios.py` falla si vuelve a pasar. Opciones B/D idénticas en 3 preguntas oficiales (no ambiguas: la correcta es otra).
+Pendiente conocido del extractor: Tramitación JUS/1166/2017 ordinario ej1 (#104 D) y JUS/1327/2022 ordinario ej3 (ofimática) siguen sin poder cargarse limpios (el validador los rechaza); hay que mirarlos al adaptar los exámenes antiguos de Tramitación.
+
 ## Hecho
 - Alta de las tres oposiciones (ocultas) y temario oficial del BOE cargado (Auxilio 26 temas, Tramitación 37, Gestión 68),
   con Carta de Derechos, Reglamento 3/1995 de Jueces de Paz, Reglamento 1/2005, RD 1065/2015 (LexNET) y RD 937/2003.

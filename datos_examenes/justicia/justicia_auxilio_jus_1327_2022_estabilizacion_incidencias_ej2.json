@@ -6,6 +6,16 @@
  "modelo": "",
  "notas": "casos prácticos de diligencia judicial",
  "enunciado_caso": "EJERCICIO PRÁCTICO Nº 1 Doña Irene García domiciliada en la ciudad de Madrid, tiene una relación comercial con Don Adrián Muñoz domiciliado en la ciudad de Toledo, por la que este último contrajo una deuda de 20.000 euros con ella. Para pagar dicha cantidad, Adrián Muñoz emitió una letra de cambio intervenida en la Notaría de Cuenca, fijando su vencimiento en el plazo de un mes. Llegado el día de cobro, Irene intentó cobrar la misma sin éxito. Para reclamar dicha cantidad Irene decide acudir a los Tribunales e interponer procedimiento cambiario dirigido frente a Adrián. En un trámite del procedimiento, se señala para que tenga lugar diligencia de embargo de los bienes que pudieran existir en el domicilio de Adrián. Por el Juzgado se procede a practicar dicha diligencia, embargando los siguientes bienes titularidad del demandado: • 3000 euros en efectivo. • Joyas del demandado por un valor aproximado de 4.000 euros. En dicha diligencia de embargo se plantea la duda del embargo de varios muebles antiguos que el demandado manifiesta que han sido adquiridos en una tienda de antigüedades, sin querer facilitar información sobre el precio pagado por dichos muebles, pero que pueden tener un elevado valor en el mercado.",
+ "casos": [
+  {
+   "num": 1,
+   "enunciado": "EJERCICIO PRÁCTICO Nº 1 Doña Irene García domiciliada en la ciudad de Madrid, tiene una relación comercial con Don Adrián Muñoz domiciliado en la ciudad de Toledo, por la que este último contrajo una deuda de 20.000 euros con ella. Para pagar dicha cantidad, Adrián Muñoz emitió una letra de cambio intervenida en la Notaría de Cuenca, fijando su vencimiento en el plazo de un mes. Llegado el día de cobro, Irene intentó cobrar la misma sin éxito. Para reclamar dicha cantidad Irene decide acudir a los Tribunales e interponer procedimiento cambiario dirigido frente a Adrián. En un trámite del procedimiento, se señala para que tenga lugar diligencia de embargo de los bienes que pudieran existir en el domicilio de Adrián. Por el Juzgado se procede a practicar dicha diligencia, embargando los siguientes bienes titularidad del demandado: • 3000 euros en efectivo. • Joyas del demandado por un valor aproximado de 4.000 euros. En dicha diligencia de embargo se plantea la duda del embargo de varios muebles antiguos que el demandado manifiesta que han sido adquiridos en una tienda de antigüedades, sin querer facilitar información sobre el precio pagado por dichos muebles, pero que pueden tener un elevado valor en el mercado."
+  },
+  {
+   "num": 2,
+   "enunciado": "EJERCICIO PRÁCTICO Nº 2 Don Francisco Martínez, procurador de los tribunales y de Don Manuel García, mayor de edad con domicilio en la calle Bailén, 8 de Madrid, bajo la dirección letrada de Doña María Jiménez, ha formulado demanda relativa a la tutela judicial civil del derecho al honor de su representado, contra Don Luis González, mayor de edad con domicilio en la calle Atarazana, 10, de Bormujos, perteneciente al partido judicial de Sevilla. La demanda se fundamenta en las declaraciones realizadas por el Sr. González en un periódico de tirada nacional, en el que afirmaba que el Sr. García había dilapidado la fortuna familiar en el juego, alcohol y otras sustancias. La cuantía de la demanda se ha fijado en seis mil euros, en concepto de compensación económica y del coste de la rectificación que se pretende. Actor y demandado ostentan capacidad para ser parte conforme al artículo 6 de la Ley de Enjuiciamiento Civil, al tratarse ambos de personas físicas en pleno uso y disfrute de sus derechos civiles."
+  }
+ ],
  "preguntas": [
   {
    "numero": 105,
@@ -19,7 +29,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 106,
@@ -33,7 +44,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 107,
@@ -47,7 +59,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 108,
@@ -61,7 +74,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 109,
@@ -75,7 +89,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 110,
@@ -84,12 +99,13 @@
     "A": "Recurso de apelación.",
     "B": "Recurso de revisión.",
     "C": "No cabrá recurso, pudiendo oponerse a la resolución.",
-    "D": "Solo se podrá interponer recurso de reposición. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "Solo se podrá interponer recurso de reposición."
    },
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 111,
@@ -103,7 +119,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 112,
@@ -117,7 +134,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 113,
@@ -131,7 +149,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 114,
@@ -145,7 +164,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 115,
@@ -159,7 +179,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 116,
@@ -168,12 +189,13 @@
     "A": "Al Juez.",
     "B": "Al Letrado de la Administración de Justicia.",
     "C": "Al funcionario de Auxilio Judicial.",
-    "D": "Al personal de seguridad adscrito al Juzgado. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "Al personal de seguridad adscrito al Juzgado."
    },
    "respuesta_correcta": null,
    "anulada": true,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 117,
@@ -187,7 +209,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 118,
@@ -201,7 +224,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 119,
@@ -215,7 +239,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 120,
@@ -229,7 +254,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 121,
@@ -243,7 +269,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 122,
@@ -257,7 +284,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 123,
@@ -271,7 +299,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 124,
@@ -280,12 +309,13 @@
     "A": "Por auto en el plazo de cinco días.",
     "B": "Por sentencia en el plazo de diez días.",
     "C": "Por auto en el plazo de diez días.",
-    "D": "Por sentencia en el plazo de cinco días. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES EJERCICIO PRÁCTICO Nº 2 Don Francisco Martínez, procurador de los tribunales y de Don Manuel García, mayor de edad con domicilio en la calle Bailén, 8 de Madrid, bajo la dirección letrada de Doña María Jiménez, ha formulado demanda relativa a la tutela judicial civil del derecho al honor de su representado, contra Don Luis González, mayor de edad con domicilio en la calle Atarazana, 10, de Bormujos, perteneciente al partido judicial de Sevilla. La demanda se fundamenta en las declaraciones realizadas por el Sr. González en un periódico de tirada nacional, en el que afirmaba que el Sr. García había dilapidado la fortuna familiar en el juego, alcohol y otras sustancias. La cuantía de la demanda se ha fijado en seis mil euros, en concepto de compensación económica y del coste de la rectificación que se pretende. Actor y demandado ostentan capacidad para ser parte conforme al artículo 6 de la Ley de Enjuiciamiento Civil, al tratarse ambos de personas físicas en pleno uso y disfrute de sus derechos civiles."
+    "D": "Por sentencia en el plazo de cinco días."
    },
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 1
   },
   {
    "numero": 125,
@@ -299,7 +329,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 126,
@@ -313,7 +344,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 127,
@@ -327,7 +359,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 128,
@@ -341,7 +374,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 129,
@@ -355,7 +389,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 130,
@@ -369,7 +404,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 131,
@@ -378,12 +414,13 @@
     "A": "El día siguiente hábil a la fecha de recepción que conste en la diligencia o en el resguardo acreditativo de su recepción.",
     "B": "A los tres días de la fecha de recepción que conste en la diligencia o en el resguardo acreditativo de su recepción.",
     "C": "El día siguiente hábil a la fecha de remisión de la notificación.",
-    "D": "A los tres días de la fecha de remisión de la notificación. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "A los tres días de la fecha de remisión de la notificación."
    },
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 132,
@@ -397,7 +434,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 133,
@@ -411,7 +449,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 134,
@@ -425,7 +464,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 135,
@@ -439,7 +479,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 136,
@@ -453,7 +494,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 137,
@@ -467,7 +509,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 138,
@@ -481,7 +524,8 @@
    "respuesta_correcta": "B",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 139,
@@ -495,7 +539,8 @@
    "respuesta_correcta": "D",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 140,
@@ -504,12 +549,13 @@
     "A": "En la vista, practicándose seguidamente las que resulten admitidas.",
     "B": "En la demanda y, en su caso, en la contestación a la demanda.",
     "C": "En la audiencia previa, de forma verbal, sin perjuicio de aportar en el acto escrito detallado de la misma.",
-    "D": "En la audiencia previa de forma escrita, no pudiendo completarlo durante la audiencia. MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES"
+    "D": "En la audiencia previa de forma escrita, no pudiendo completarlo durante la audiencia."
    },
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 141,
@@ -523,7 +569,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 142,
@@ -537,7 +584,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 143,
@@ -551,7 +599,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 144,
@@ -565,7 +614,8 @@
    "respuesta_correcta": "C",
    "anulada": false,
    "reserva": false,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 145,
@@ -579,7 +629,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   },
   {
    "numero": 146,
@@ -593,7 +644,8 @@
    "respuesta_correcta": "A",
    "anulada": false,
    "reserva": true,
-   "rotulos_raros": []
+   "rotulos_raros": [],
+   "caso": 2
   }
  ],
  "avisos": []
