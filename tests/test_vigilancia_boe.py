@@ -1114,10 +1114,41 @@ def test_el_sumario_de_un_dia_pasado_sin_boe_404_no_es_un_fallo():
         assert vigilancia_boe.obtener_sumario_dia("20200105") == []
 
 
-def test_el_sumario_de_hoy_con_404_sigue_siendo_fallo_para_reintentar():
+def test_el_sumario_de_hoy_con_404_es_aun_no_publicado_no_un_fallo():
     hoy = vigilancia_boe.datetime.utcnow().strftime("%Y%m%d")
     with patch("vigilancia_boe.requests.get", return_value=_respuesta_http_error(404)):
+        assert vigilancia_boe.obtener_sumario_dia(hoy) is vigilancia_boe.SUMARIO_AUN_NO_PUBLICADO
+
+
+def test_el_sumario_de_hoy_con_503_sigue_siendo_fallo():
+    hoy = vigilancia_boe.datetime.utcnow().strftime("%Y%m%d")
+    with patch("vigilancia_boe.requests.get", return_value=_respuesta_http_error(503)), \
+            patch("vigilancia_boe.time.sleep"):
         assert vigilancia_boe.obtener_sumario_dia(hoy) is None
+
+
+def test_404_de_hoy_no_registra_problema_ni_avanza_la_fecha(db):
+    db.sembrar(("config", "vigilancia_boe"), {"avisos_ultima_fecha_revisada": _fecha_hace(2)})
+    vigilancia_boe.PROBLEMAS_EJECUCION.clear()
+
+    def _sumario(fecha):
+        if fecha == _fecha_hace(0):
+            return vigilancia_boe.SUMARIO_AUN_NO_PUBLICADO
+        return []
+
+    with patch("vigilancia_boe.obtener_sumario_dia", side_effect=_sumario):
+        vigilancia_boe.detectar_avisos_oficiales(db)
+
+    assert vigilancia_boe.PROBLEMAS_EJECUCION == []
+    assert db.leer(("config", "vigilancia_boe"))["avisos_ultima_fecha_revisada"] == _fecha_hace(1)
+
+
+def test_fallo_real_de_hoy_si_registra_problema(db):
+    vigilancia_boe.PROBLEMAS_EJECUCION.clear()
+    with patch("vigilancia_boe.obtener_sumario_dia", return_value=None):
+        vigilancia_boe.detectar_avisos_oficiales(db)
+    assert any("No se pudo consultar el sumario" in p for p in vigilancia_boe.PROBLEMAS_EJECUCION)
+    vigilancia_boe.PROBLEMAS_EJECUCION.clear()
 
 
 def test_ficha_coincide_con_ley_por_numero_o_por_palabras_distintivas():

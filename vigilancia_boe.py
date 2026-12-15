@@ -1375,6 +1375,11 @@ def obtener_bloque_texto_ley(boe_id, id_bloque):
     return sorted(versiones, key=lambda v: _buscar_clave(v, "fecha_publicacion") or "", reverse=True)
 
 
+# Valor que devuelve obtener_sumario_dia cuando el sumario de HOY da 404
+# (aún sin publicar o sin edición ese día): ni "fallo" (None) ni "sin items".
+SUMARIO_AUN_NO_PUBLICADO = object()
+
+
 def obtener_sumario_dia(fecha_aaaammdd):
     """A diferencia de las demás funciones obtener_*, distingue "la consulta
     falló" (None) de "la consulta fue bien pero no hay items" ([]) -- lo
@@ -1389,9 +1394,16 @@ def obtener_sumario_dia(fecha_aaaammdd):
     # significar "aún no publicado", así que ahí se mantiene como fallo y se
     # reintenta.
     es_dia_pasado = fecha_aaaammdd < datetime.utcnow().strftime("%Y%m%d")
-    dato = _get_json(f"{_BASE_URL}/boe/sumario/{fecha_aaaammdd}", vacio_si_404=es_dia_pasado)
+    dato = _get_json(f"{_BASE_URL}/boe/sumario/{fecha_aaaammdd}", vacio_si_404=True)
     if dato is None:
         return None
+    if dato == {} and not es_dia_pasado:
+        # 404 de HOY: domingo (no hay BOE) o ejecución antes de que se
+        # publique (~06:00 UTC). NO es una caída: se reintenta en la
+        # siguiente ejecución sin contarlo como problema (ver
+        # SUMARIO_AUN_NO_PUBLICADO). Las caídas reales (5xx, timeouts)
+        # siguen devolviendo None.
+        return SUMARIO_AUN_NO_PUBLICADO
     return _buscar_lista(dato, "item")
 
 
@@ -1469,6 +1481,11 @@ def detectar_avisos_oficiales(db):
 
     for fecha in fechas:
         items_dia = obtener_sumario_dia(fecha)
+        if items_dia is SUMARIO_AUN_NO_PUBLICADO:
+            # Sin problema registrado y sin avanzar la fecha revisada: la
+            # siguiente ejecución vuelve a intentar este día.
+            logger.info("Vigilancia BOE: el sumario de %s aún no está publicado (o no hay BOE ese día), se reintentará", fecha)
+            break
         if items_dia is None:
             # La consulta de este día falló (incluso tras los reintentos de
             # _get_json) -- se corta aquí SIN avanzar avisos_ultima_fecha_revisada
