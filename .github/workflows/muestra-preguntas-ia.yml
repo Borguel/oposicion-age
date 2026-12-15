@@ -6,6 +6,14 @@ name: Muestra de preguntas de IA en el puesto de trabajo (solo lectura de fichas
 on:
   workflow_dispatch:
     inputs:
+      forzar_hora_cara:
+        description: "Lanzar aunque sea hora cara de DeepSeek (el doble de precio). Déjalo en false salvo urgencia."
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
       por_cuerpo:
         description: "Preguntas a pedir por cuerpo"
         required: true
@@ -16,6 +24,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+
+      - name: Comprobar que es hora barata de DeepSeek
+        run: python3 tarifa_deepseek.py --exigir-barata ${{ github.event.inputs.forzar_hora_cara == 'true' && '--forzar' || '' }}
 
       - uses: actions/setup-python@v7
         with:

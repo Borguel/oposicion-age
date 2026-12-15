@@ -2,10 +2,12 @@ name: Vigilar BOE (avisos oficiales y cambios de temario)
 
 on:
   schedule:
-    # 07:30 UTC todos los días: el BOE se publica a primera hora de la mañana
+    # 10:30 UTC todos los días: el BOE se publica a primera hora de la mañana
     # (~06:00 UTC) y GitHub a veces retrasa los cron; así el sumario del día
-    # ya existe. (Un 404 del sumario de hoy no cuenta como problema.)
-    - cron: "30 7 * * *"
+    # ya existe. Además, desde las 10:00 UTC la IA de DeepSeek (usada para
+    # clasificar títulos) está en hora barata. Un 404 del sumario de hoy no
+    # cuenta como problema.
+    - cron: "30 10 * * *"
   workflow_dispatch:
 
 jobs:

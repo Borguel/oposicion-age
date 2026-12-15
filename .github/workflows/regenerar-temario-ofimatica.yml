@@ -20,6 +20,14 @@ name: Regenerar temario ofimática (AGE bloque_06 + Auxiliar bloque_02)
 on:
   workflow_dispatch:
     inputs:
+      forzar_hora_cara:
+        description: "Lanzar aunque sea hora cara de DeepSeek (el doble de precio). Déjalo en false salvo urgencia."
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
       paso:
         description: "paso1 (borrar Persevera de Auxiliar), generar (generar/subir con DeepSeek) o mostrar (ver el contenido ya cacheado, sin llamar a DeepSeek)"
         required: true
@@ -42,6 +50,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+
+      - name: Comprobar que es hora barata de DeepSeek
+        if: ${{ github.event.inputs.paso == 'generar' }}
+        run: python3 tarifa_deepseek.py --exigir-barata ${{ github.event.inputs.forzar_hora_cara == 'true' && '--forzar' || '' }}
 
       - uses: actions/setup-python@v7
         with:
