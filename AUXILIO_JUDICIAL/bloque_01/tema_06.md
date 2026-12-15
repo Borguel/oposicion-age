@@ -1,10 +1,10 @@
 # El Poder Judicial. El Consejo General del Poder Judicial: composición y funciones. La jurisdicción: Jueces y Magistrados. La independencia judicial. El Ministerio Fiscal: Organización y funciones.
 
 - Oposición: **AUXILIO_JUDICIAL** · bloque: `bloque_01` (Organización del Estado y de la Administración de Justicia) · tema: `tema_06`
-- Publicado: sí · fichas: 40
+- Publicado: sí · fichas: 64
 
 ## Ficha `sub_div_001` — Constitución Española.
-<!-- hash:d6c27f9e759a · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:57.292862 -->
+<!-- hash:d6c27f9e759a · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 117
 1. La justicia emana del pueblo y se administra en nombre del Rey por Jueces y Magistrados integrantes del poder judicial, independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley.
@@ -54,7 +54,7 @@ Artículo 127
 2. La ley establecerá el régimen de incompatibilidades de los miembros del poder judicial, que deberá asegurar la total independencia de los mismos.
 
 ## Ficha `sub_div_002` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:46e1b935b9d2 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+<!-- hash:46e1b935b9d2 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 1.
 La justicia emana del pueblo y se administra en nombre del Rey por Jueces y Magistrados integrantes del Poder Judicial, independientes, inamovibles, responsables y sometidos únicamente a la Constitución y al imperio de la ley.
@@ -102,7 +102,7 @@ Artículo 8.
 Los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa, así como el sometimiento de ésta a los fines que la justifican.
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:1b1afaedce72 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+<!-- hash:1b1afaedce72 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 9.
 1. Los jueces y juezas, así como los Tribunales ejercerán su jurisdicción exclusivamente en aquellos casos en que les venga atribuida por esta u otra ley.
@@ -128,7 +128,7 @@ Artículo 11.
 Se modifican los apartados 2 y 3 por el art. 1.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 ## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:60be3b531e7b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+<!-- hash:77b276f1698f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 12.
 1. En el ejercicio de la potestad jurisdiccional, los Jueces y Magistrados son independientes respecto a todos los órganos judiciales y de gobierno del Poder Judicial.
@@ -174,13 +174,762 @@ Artículo 20.
 2. Se regulará por ley un sistema de justicia gratuita que de efectividad al derecho declarado en los artículos 24 y 119 de la Constitución, en los casos de insuficiencia de recursos para litigar.
 3. No podrán exigirse fianzas que por su inadecuación impidan el ejercicio de la acción popular, que será siempre gratuita.
 
+Artículo 104.
+1. El Poder Judicial se organiza y ejerce sus funciones con arreglo a los principios de unidad e independencia.
+2. El gobierno del Poder Judicial corresponde al Consejo General del Poder Judicial, que ejerce sus competencias en todo el territorio nacional, de acuerdo con la Constitución y lo previsto en la presente ley. Con subordinación a él, las Salas de Gobierno del Tribunal Supremo, de la Audiencia Nacional y de los Tribunales Superiores de Justicia ejercerán las funciones que esta ley les atribuye, sin perjuicio de las que correspondan a los Presidentes de dichos Tribunales y a los titulares de los restantes órganos jurisdiccionales.
+
+Artículo 105.
+El Presidente del Tribunal Supremo y del Consejo General del Poder Judicial es la primera autoridad judicial de la nación y ostenta la representación del Poder Judicial y del órgano de gobierno del mismo. Su categoría y honores serán los correspondientes al titular de uno de los tres poderes del Estado.
+
+## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:02914d66e9b2 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 106.
+1. Las Salas de Gobierno del Tribunal Supremo y de la Audiencia Nacional ejercen sus atribuciones en dichos Tribunales. La de la Audiencia Nacional las ejerce, además, sobre el Tribunal Central de Instancia.
+2. Las Salas de Gobierno de los Tribunales Superiores de Justicia ejercen sus competencias en el propio Tribunal con respecto a los órganos judiciales radicados en la respectiva comunidad autónoma. La Sala de Gobierno del Tribunal Superior de Justicia de Andalucía ejercerá estas mismas competencias en relación con los órganos judiciales radicados en las Ciudades de Ceuta y Melilla.
+3. El resto de los órganos jurisdiccionales ejercen sus atribuciones gubernativas con respecto a su propio ámbito orgánico.
+Se modifican los apartados 1 y 2 por el art. 1.41 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
+
+Artículo 107.
+El Consejo General del Poder Judicial tendrá competencias en las siguientes materias:
+1. Propuesta por mayoría de tres quintos para el nombramiento del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial.
+2. Propuesta por mayoría de tres quintos para el nombramiento de miembros del Tribunal Constitucional cuando así proceda.
+3. Inspección de juzgados y tribunales.
+4. Selección, formación y perfeccionamiento, provisión de destinos, ascensos, situaciones administrativas y régimen disciplinario de jueces y magistrados.
+5. Nombramiento mediante orden de los jueces y presentación a real decreto, refrendado por el Ministro de Justicia, de los nombramientos de magistrados del Tribunal Supremo, Presidentes y magistrados.
+6. Nombramiento de Secretario General y miembros de los gabinetes o servicios dependientes del mismo.
+7. Ejercicio de las competencias relativas a la Escuela Judicial que la ley le atribuye.
+8. Elaborar, dirigir la ejecución y controlar el cumplimiento del presupuesto del Consejo.
+9. Potestad reglamentaria en los términos previstos en el artículo 110 de esta ley.
+10. Publicación oficial de las sentencias y otras resoluciones que se determinen del Tribunal Supremo y del resto de órganos judiciales.
+A tal efecto el Consejo General del Poder Judicial, previo informe de las Administraciones competentes, establecerá reglamentariamente el modo en que habrán de elaborarse los libros electrónicos de sentencias, la recopilación de las mismas, su tratamiento, difusión y certificación, para velar por su integridad, autenticidad y acceso, así como para asegurar el cumplimiento de la legislación en materia de protección de datos personales.
+11. Aquellas otras que le atribuyan las leyes.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por el art. único.14 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifican los apartados 4, 7 y 8 por el art. 1.1 y 11.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 108.
+1. El Consejo General del Poder Judicial deberá informar los anteproyectos de leyes y disposiciones generales del Estado y de las Comunidades Autónomas que afecten total o parcialmente a alguna de las siguientes materias:
+a) Determinación y modificación de demarcaciones judiciales y de su capitalidad en los términos del artículo 35 de esta Ley.
+b) Fijación y modificación de la plantilla orgánica de Jueces, Magistrados, Secretarios y personal que preste servicios en la Administración de Justicia.
+c) Estatuto orgánico de Jueces y Magistrados.
+d) Estatuto orgánico de los Secretarios y del resto del personal al servicio de la Administración de Justicia.
+e) Normas procesales o que afecten a aspectos jurídico-constitucionales de la tutela ante los Tribunales ordinarios del ejercicio de derechos fundamentales y cualesquiera otras que afecten a la constitución, organización, funcionamiento y gobierno de los Juzgados y Tribunales.
+f) Leyes penales y normas sobre régimen penitenciario.
+g) Aquellas otras que le atribuyan las leyes.
+2. El Consejo General del Poder Judicial emitirá el informe en el plazo de treinta días. Cuando en la orden de remisión se haga constar la urgencia del informe, el plazo será de quince días.
+3. El Gobierno remitirá dicho informe a las Cortes Generales en el caso de tratarse de anteproyectos de leyes.
+4. El Consejo General será oído con carácter previo al nombramiento del Fiscal General del Estado.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica el apartado 1 por el art. 9.2 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:2e3ad1696404 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 109.
+1. El Consejo General del Poder Judicial elevará anualmente a las Cortes Generales una Memoria sobre el estado, funcionamiento y actividades del propio Consejo y de los Juzgados y Tribunales de Justicia. Asimismo, incluirá las necesidades que, a su juicio, existan en materia de personal, instalaciones y de recursos, en general, para el correcto desempeño de las funciones que la Constitución y las leyes asignan al Poder Judicial. Incluirá también un capítulo sobre el impacto de género en el ámbito judicial.
+2. Las Cortes Generales, de acuerdo con los Reglamentos de las Cámaras, pondrán debatir el contenido de dicha memoria y reclamar, en su caso, la comparecencia del Presidente del Consejo General del Poder Judicial o del miembro del mismo en quien aquél delegue. El contenido de dicha memoria, de acuerdo siempre con los Reglamentos de las Cámaras, podrá dar lugar a la presentación de mociones, preguntas de obligada contestación por parte del Consejo y, en general, a la adopción de cuantas medidas prevean aquellos Reglamentos.
+3. Las Cortes Generales, cuando así lo dispongan los Reglamentos de las Cámaras, podrán solicitar informe al Consejo General del Poder Judicial sobre Proposiciones de Ley o enmiendas que versen sobre materias comprendidas en el apartado primero del artículo anterior. Esta misma regla será de aplicación, en el mismo supuesto, a las Asambleas legislativas de las Comunidades Autónomas.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica el apartado 1 por la disposición adicional 3.1 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115. Se añade el apartado 3 por el art. 9.3 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:b77ed7b9bcd9 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 110.
+1. El Consejo General del Poder Judicial podrá dictar reglamentos sobre su personal, organización y funcionamiento en el marco de la legislación sobre la función pública.
+2. El Consejo General del Poder Judicial, en el ámbito de su competencia y con subordinación a las leyes, podrá dictar reglamentos de desarrollo de esta ley para establecer regulaciones de carácter secundario y auxiliar.
+Estos reglamentos podrán regular condiciones accesorias para el ejercicio de los derechos y deberes que conforman el estatuto judicial sin innovar aquellos ni alterar éste en su conjunto. Podrán aprobarse en los casos en que sean necesarios para la ejecución o aplicación de esta ley, en aquellos en que así se prevea en esta u otra ley y, especialmente, en las siguientes materias:
+a) Sistema de ingreso, promoción y especialización en la Carrera Judicial, régimen de los funcionarios judiciales en prácticas y de los jueces adjuntos y cursos teóricos y prácticos en la Escuela Judicial, así como organización y funciones de ésta.
+A este efecto, en el desarrollo reglamentario de la organización y funciones de la Escuela Judicial, deberá determinarse la composición de su Consejo Rector, en el que necesariamente habrán de estar representados el Ministerio de Justicia, las comunidades autónomas con competencias en materia de Justicia y las asociaciones profesionales de jueces y magistrados.
+b) Forma de distribución entre turnos y de provisión de plazas vacantes y desiertas de jueces y magistrados.
+c) Tiempo mínimo de permanencia en el destino de los jueces y magistrados.
+d) Procedimiento de los concursos reglados y forma de solicitud de provisión de plazas y de cargos de nombramiento discrecional.
+e) Actividades de formación de los jueces y magistrados y forma de obtención de títulos de especialización.
+f) Situaciones administrativas de jueces y magistrados.
+g) Régimen de licencias y permisos de jueces y magistrados.
+h) Valoración como mérito preferente del conocimiento de la lengua y derecho propios de las comunidades autónomas en la provisión de plazas judiciales en el territorio de la comunidad respectiva.
+i) Régimen de incompatibilidades y tramitación de expedientes sobre cuestiones que afecten al estatuto de jueces y magistrados.
+j) Contenido del Escalafón judicial, en los términos previstos en esta ley.
+k) Régimen de sustituciones, de los magistrados suplentes, de los jueces sustitutos, y de los Jueces de Paz.
+l) Funcionamiento y facultades de las Salas de Gobierno, de las Juntas de Jueces y demás órganos gubernativos y elecciones, nombramiento y cese de miembros de las Salas de Gobierno y de Jueces Decanos.
+m) Inspección de juzgados y tribunales y tramitación de quejas y denuncias.
+n) Publicidad de las actuaciones judiciales, habilitación de días y horas, fijación de las horas de audiencia pública y constitución de los órganos judiciales fuera de su sede.
+ñ) Especialización de órganos judiciales, reparto de asuntos y ponencias y normas generales sobre prestación y desarrollo del servicio de guardia, sin perjuicio de las competencias del Ministerio de Justicia o, en su caso, de las comunidades autónomas con competencias en materia de personal.
+o) Forma de cese y posesión en los órganos judiciales y confección de alardes.
+p) Cooperación jurisdiccional.
+q) Honores y tratamiento de jueces y magistrados y reglas sobre protocolo en actos judiciales.
+r) Sistemas de racionalización, organización y medición del trabajo que se estimen convenientes con los que determinar la carga de trabajo que puede soportar un órgano jurisdiccional, así como establecer criterios mínimos homogéneos para la elaboración de normas de reparto.
+3. Los proyectos de reglamentos de desarrollo se someterán a informe de las asociaciones profesionales de jueces y magistrados y de las corporaciones profesionales o asociaciones de otra naturaleza que tengan reconocida legalmente representación de intereses a los que puedan afectar. Se dará intervención a la Administración del Estado, por medio del Ministerio de Justicia, y a las de las comunidades autónomas siempre que una y otras tengan competencias relacionadas con el contenido del reglamento o sea necesario coordinar éstas con las del Consejo General. Se recabarán las consultas y los estudios previos que se consideren pertinentes y un dictamen de legalidad sobre el proyecto.
+En todo caso, se elaborará un informe previo de impacto de género.
+El Ministerio Fiscal será oído cuando le afecte la materia sobre la que verse el proyecto y especialmente en los supuestos contemplados en los párrafos n), ñ) y q) del apartado 2 de este artículo.
+4. Los reglamentos que deberán ser aprobados por el Pleno del Consejo General del Poder Judicial por mayoría de tres quintos de sus miembros autorizados por su Presidente, se publicarán en el "Boletín Oficial del Estado".
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se añade el párrafo segundo del apartado 3 por la disposición adicional 3.2 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115. Se modifica por el art. único.15 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 10.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:57147dfdcfe5 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 111.
+El Consejo General del Poder Judicial estará integrado por el Presidente del Tribunal Supremo, que lo presidirá, y por veinte miembros nombrados por un período de cinco años por el Rey, mediante Real Decreto refrendado por el Ministro de Justicia, previa propuesta formulada conforme a lo dispuesto en el presente capítulo.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por el art. único de la Ley Orgánica 2/2001, de 28 de junio. Ref. BOE-A-2001-12535
+
+Artículo 112.
+Los doce miembros que conforme a lo dispuesto en el artículo 122 de la Constitución han de integrar el Consejo entre Jueces y Magistrados de todas las categorías judiciales serán propuestos para su nombramiento por el Rey de acuerdo con el siguiente procedimiento:
+1. Podrán ser propuestos los Jueces y Magistrados de todas las categorías judiciales que se hallen en servicio activo y no sean miembros del Consejo saliente o presten servicios en los órganos técnicos del mismo.
+2. La propuesta será formulada al Rey por el Congreso de los Diputados y el Senado, correspondiendo a cada Cámara proponer seis Vocales, por mayoría de tres quintos de sus respectivos miembros, entre los presentados a las Cámaras por los Jueces y Magistrados conforme a lo previsto en el número siguiente.
+3. Los candidatos serán presentados, hasta un máximo del triple de los doce puestos a proponer, por las asociaciones profesionales de Jueces y Magistrados o por un número de Jueces y Magistrados que represente, al menos, el 2 por 100 de todos los que se encuentren en servicio activo. La determinación del número máximo de candidatos que corresponde presentar a cada asociación y del número máximo de candidatos que pueden presentarse con las firmas de Jueces y Magistrados se ajustará a criterios estrictos de proporcionalidad, de acuerdo con las siguientes reglas:
+a) Los treinta y seis candidatos se distribuirán en proporción al número de afiliados de cada asociación y al número de no afiliados a asociación alguna, determinando este último el número máximo de candidatos que pueden ser presentados mediante firmas de otros Jueces y Magistrados no asociados ; todo ello, de acuerdo con los datos obrantes en el Registro constituido en el Consejo General del Poder Judicial conforme a lo previsto en el artículo 401 de la presente Ley Orgánica y sin que ningún Juez o Magistrado pueda avalar con su firma más de un candidato.
+b) En el caso de que el número de Jueces y Magistrados presentados con el aval de firmas suficientes supere el máximo al que se refiere la letra a), sólo tendrán la consideración de candidatos los que, hasta dicho número máximo, vengan avalados por el mayor número de firmas. En el supuesto contrario de que el número de candidatos avalados mediante firmas no baste para cubrir el número total de treinta y seis, los restantes se proveerán por las asociaciones, en proporción al número de afiliados ; a tal efecto y para evitar dilaciones, las asociaciones incluirán en su propuesta inicial, de forma diferenciada, una lista complementaria de candidatos.
+c) Cada asociación determinará, de acuerdo con lo que dispongan sus Estatutos, el sistema de elección de los candidatos que le corresponda presentar.
+4. Entre los treinta y seis candidatos presentados, conforme a lo dispuesto en el número anterior, se elegirán en primer lugar seis Vocales por el Pleno del Congreso de los Diputados, y una vez elegidos estos seis Vocales, el Senado elegirá los otros seis entre los treinta candidatos restantes. Todo ello sin perjuicio de lo dispuesto en el número 2 del artículo siguiente.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se suspende la vigencia, hasta la fecha en la que se produzca la expiración del mandato del actual Consejo General del Poder Judicial, por el art. único.1 y 3 de la Ley Orgánica 1/2013, de 11 de abril. Ref. BOE-A-2013-3860. Téngase en cuenta que se deroga la Ley Orgánica 1/2013, de 11 de abril, por la que se suspende la vigencia de este artículo, por la disposición derogatoria.3 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Se modifica por el art. único de la Ley Orgánica 2/2001, de 28 de junio. Ref. BOE-A-2001-12535
+
+Artículo 113.
+1. Los restantes ocho miembros que igualmente han de integrar el Consejo, elegidos por el Congreso de los Diputados y por el Senado, serán propuestos para su nombramiento por el Rey entre abogados y otros juristas de reconocida competencia con más de quince años de ejercicio en su profesión, que no sean miembros del Consejo saliente ni presten servicios en los órganos técnicos del mismo.
+2. El Pleno de cada Cámara elegirá cuatro Vocales, por mayoría de tres quintos de sus miembros, en la misma sesión en que se proceda a la elección de los seis Vocales a los que se refiere el artículo anterior e inmediatamente a continuación de ésta.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por el art. único de la Ley Orgánica 2/2001, de 28 de junio. Ref. BOE-A-2001-12535
+
+## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:a6952358202d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 114.
+El Consejo General del Poder Judicial se renovará en su totalidad cada cinco años, computados desde la fecha de su constitución. A tal efecto, y con seis meses de antelación a la expiración del mandato del Consejo, su Presidente se dirigirá a los de las Cámaras, interesando que por éstas se proceda a la elección de los nuevos Vocales y poniendo en su conocimiento los datos del escalafón y del Registro de asociaciones profesionales de Jueces y Magistrados obrantes en dicha fecha en el Consejo, que serán los determinantes para la presentación de candidaturas conforme a lo dispuesto en el artículo 112.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se suspende la vigencia del inciso "interesando que por éstas se proceda a la elección de los nuevos Vocales y", hasta la fecha en la que se produzca la expiración del mandato del actual Consejo General del Poder Judicial, por el art. único.2 y 3 de la Ley Orgánica 1/2013, de 11 de abril. Ref. BOE-A-2013-3860. Téngase en cuenta que se deroga la Ley Orgánica 1/2013, de 11 de abril, por la que se suspende parcialmente la vigencia de este artículo, por la disposición derogatoria.3 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Se modifica por el art. único de la Ley Orgánica 2/2001, de 28 de junio. Ref. BOE-A-2001-12535
+
+Artículo 115.
+1. La sesión constitutiva del Consejo General del Poder Judicial será presidida por el Vocal de mayor edad, y se celebrará una vez nombrados los veinte Vocales del mismo, que tomarán posesión de su cargo prestando juramento o promesa ante el Rey.
+2. El Consejo saliente continuará en funciones hasta la toma de posesión del nuevo Consejo.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por el art. único de la Ley Orgánica 2/2001, de 28 de junio. Ref. BOE-A-2001-12535
+
+Artículo 116.
+1. El cese anticipado de un Vocal del Consejo General del Poder Judicial dará lugar a su sustitución. A tal efecto, el Presidente del Consejo pondrá esta circunstancia en conocimiento de la Cámara que hubiera elegido al Vocal cesante, al objeto de que proceda a efectuar nueva propuesta por idéntica mayoría que la requerida para la elección inicial.
+2. El que fuese propuesto para sustituir al Vocal cesante deberá reunir los requisitos exigidos para su elección, según el caso, en los artículos 112 y 113 de la presente Ley Orgánica.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por el art. único de la Ley Orgánica 2/2001, de 28 de junio. Ref. BOE-A-2001-12535
+
+Artículo 117.
+1. Los miembros del Consejo General del Poder Judicial desarrollarán su actividad con dedicación absoluta, siendo su cargo incompatible con cualquier otro puesto, profesión o actividad, públicos o privados, por cuenta propia o ajena, retribuidos o no, a excepción de la mera administración del patrimonio personal o familiar. Les serán de aplicación, además, las incompatibilidades específicas de los Jueces y Magistrados enunciadas expresamente en el artículo 389, apartado 2.º, de la presente Ley Orgánica.
+2. La situación administrativa para los que sean funcionarios públicos, tanto judiciales como no judiciales, será la de servicios especiales.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:c80fa212978d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 118.
+1. Los destinos cuyos titulares se encuentren en situación que lleve consigo el derecho de reserva de plaza por ocupar un cargo de duración determinada y dotado de inamovilidad se podrán cubrir, incluso con las promociones pertinentes, para el tiempo que permanezcan los titulares en la referida situación, a través de los mecanismos ordinarios de provisión.
+2. Quienes ocupen los referidos destinos quedarán, cuando se reintegre a la plaza su titular, adscritos al Tribunal colegiado en que se hubiera producido la reserva o, si se tratase de un Juzgado, a disposición del Presidente del Tribunal Superior de Justicia correspondiente y sin merma de las retribuciones que vinieren percibiendo. Mientras permanezcan en esta situación prestarán sus servicios en los puestos que determinen las respectivas Salas de Gobierno, devengando las indemnizaciones correspondientes por razón del servicio cuando éstos se prestaren en lugar distinto del de su residencia, que permanecerá en el de la plaza reservada que hubiere ocupado.
+3. Mientras desempeñen la plaza reservada, una vez transcurrido un año desde que accedieran a la misma, o en cualquier momento cuando se encuentren en situación de adscripción, podrán acceder en propiedad a cualesquiera destinos por los mecanismos ordinarios de provisión y promoción. Ocuparán definitivamente la plaza reservada que sirvieren cuando vaque por cualquier causa. Cuando queden en situación de adscritos, serán destinados a la primera vacante que se produzca en el Tribunal colegiado de que se trate o en los Juzgados del mismo orden jurisdiccional del lugar de la plaza reservada, a no ser que se trate de las plazas de Presidente o legalmente reservadas a Magistrados procedentes de pruebas selectivas, si no reunieren esta condición.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 119.
+1. La responsabilidad civil y penal de los miembros del Consejo General del Poder Judicial se exigirá por los tramites establecidos para la de los Magistrados del Tribunal Supremo.
+2. Los Vocales del Consejo General del Poder Judicial no estarán ligados por mandato imperativo alguno, y no podrán ser removidos de sus cargos sino por agotamiento de su mandato, renuncia, incapacidad, incompatibilidades o incumplimiento grave de los deberes del cargo. La aceptación de la renuncia competerá al Presidente, y la apreciación de las restantes causas del cese deberá ser acordada por el Pleno del Consejo General por mayoría de tres quintos de sus miembros.
+3. Los Vocales elegidos de acuerdo con lo dispuesto en el apartado 3 del artículo 112 cesarán cuando, por jubilación u otras razones, dejen de pertenecer a la Carrera Judicial. En tal caso, se procederá según lo dispuesto en el artículo 116.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 120.
+Los Vocales del Consejo General no podrán ser promovidos durante la duración de su mandato a la categoría de Magistrado del Tribunal Supremo, ni nombrados para cualquier cargo de la Carrera Judicial de libre designación o en cuya provisión concurra apreciación de méritos.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 121.
+1. Los miembros del Consejo General del Poder Judicial percibirán, por toda la duración de su mandato, la retribución que se fije como única y exclusiva en atención a la importancia de su función. Será igual para todos e incompatible con cualquier otra retribución.
+2. Los Vocales que al tiempo de su elección no perteneciesen a Cuerpos del Estado o de las Administraciones Públicas o, aun perteneciendo, no se hallasen en situación de servicio activo y al cesar no se reintegrasen al mismo, siempre que hubieran desempeñado el cargo durante un mínimo de tres años, tendrán derecho a una remuneración de transición por un año, equivalente a la que percibieran en el momento del cese. Esta remuneración de transición estará sujeta al mismo régimen de concurrencia o incompatibilidad, en su caso, que se prevea para los haberes pasivos del Estado.
+3. Cuando el Vocal del Consejo General del Poder Judicial tenga derecho a la percepción de haberes pasivos, por pertenecer a cualquier Cuerpo o Escala de funcionarios públicos, o a pensión del sistema de Seguridad Social, se le computará, a los efectos de determinación del haber correspondiente, el tiempo de desempeño de aquellas funciones.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:f29ad9c44115 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 122.
+1. El Consejo General del Poder Judicial se articula en los siguientes órganos:
+– Presidente.
+– Vicepresidente.
+– Pleno.
+– Comisión Permanente.
+– Comisión Disciplinaria.
+– Comisión de Calificación.
+– Comisión de Igualdad.
+2. Reglamentariamente se podrán establecer las Comisiones y Delegaciones que se estimen oportunas.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se añade el último inciso del apartado 1 por la disposición adicional 3.3 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115.
+
+Artículo 123.
+1. El Presidente del Tribunal Supremo y del Consejo General del Poder Judicial será nombrado por el Rey a propuesta del Consejo General del Poder Judicial entre miembros de la Carrera Judicial o juristas de reconocida competencia, con más, de quince años de antigüedad en su carrera o en el ejercicio de su profesión. Podrá ser reelegido y nombrado, por una sola vez, para un nuevo mandato.
+2. La propuesta del Consejo General del Poder Judicial se adoptará por mayoría de tres quintos de sus miembros en la propia sesión constitutiva del mismo.
+3. El nombramiento del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial se llevará a cabo en Real Decreto refrendado por el Presidente del Gobierno.
+4. El Presidente del Tribunal Supremo y del Consejo General del Poder Judicial prestará juramento o promesa ante el Rey y tomará posesión de su cargo ante los Plenos del Consejo General del Poder Judicial y de dicho Alto Tribunal en sesión conjunta.
+5. El Presidente del Consejo General del Poder Judicial será sustituido por el Vicepresidente en los supuestos de vacante, ausencia, enfermedad u otro motivo legítimo.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 124.
+1. El Vicepresidente del Consejo General del Poder Judicial será propuesto por el Pleno de éste entre sus Vocales, por mayoría de tres quintos de sus componentes, y nombrado por el Rey.
+2. El Vicepresidente sustituye al Presidente en los supuestos previstos en el apartado 5 del artículo anterior, y desempeña las demás funciones que le atribuyen las Leyes.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 125.
+El Presidente del Consejo General del Poder Judicial tendrá las siguientes funciones:
+1. Ostentar la representación del Consejo General del Poder Judicial.
+2. Convocar y presidir las sesiones del Pleno y de la Comisión Permanente, decidiendo los empates con voto de calidad.
+3. Fijar el orden del día de las sesiones del Pleno y de la Comisión Permanente.
+4. Someter cuantas propuestas considere oportunas en materias de la competencia del Pleno o de la Comisión Permanente.
+5. Someter al Pleno las propuestas de nombramiento de los Magistrados del Tribunal Supremo a que se refiere el artículo 127.4) de esta Ley.
+6. Proponer el nombramiento de Ponencias para preparar la resolución o despacho de un asunto.
+7. Autorizar con su firma los acuerdos del Pleno y de la Comisión Permanente.
+8. Ejercer la superior dirección de las actividades de los órganos técnicos del Consejo.
+9. Las demás previstas en la Ley.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por la disposición adicional única.1 de la Ley Orgánica 2/2002, de 6 de mayo. Ref. BOE-A-2002-8627
+
+Artículo 126.
+1. El Presidente del Tribunal Supremo y del Consejo General del Poder Judicial cesara:
+a) Por haber expirado el término de su mandato, que se entenderá agotado en la misma fecha en que concluya el del Consejo General por el que hubiere sido propuesto.
+b) Por renuncia.
+c) A propuesta del Pleno del Consejo, por causa de notoria incapacidad, o incumplimiento grave de los deberes del cargo, apreciada por tres quintos de sus miembros.
+2. Los casos a que se refieren las letras b) y c) de este artículo se comunicarán al Gobierno por mediación del Ministerio de Justicia. En tales casos se procederá al nuevo nombramiento de Presidente del Tribunal Supremo y del Consejo General del Poder Judicial.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:470064ea21c7 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 127.
+Será de la competencia del Pleno del Consejo General del Poder Judicial:
+1. La propuesta de nombramiento por mayoría de tres quintos de sus miembros de:
+a) El Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y el Vicepresidente de este último.
+b) Los miembros del Tribunal Constitucional cuya designación le corresponde.
+c) Los Presidentes de Sala y Magistrados del Tribunal Supremo, así como los Presidentes de los Tribunales Superiores de Justicia de las Comunidades Autónomas.
+d) El Magistrado de la Sala Segunda de lo Penal o Tercera de lo Contencioso-Administrativo, del Tribunal Supremo, competente para conocer de la autorización de las actividades del Centro Nacional de Inteligencia que afecten a los derechos fundamentales reconocidos en el artículo 18.2 y 3 de la Constitución, así como la del Magistrado de dichas Salas del Tribunal Supremo que lo sustituya en caso de vacancia, ausencia o imposibilidad.
+Para el cómputo de la mayoría cualificada exigida en este apartado se tomará siempre como base la totalidad de los veintiún miembros integrantes del Consejo General del Poder Judicial, conforme a lo previsto en el artículo 111 de esta Ley.
+Para efectuar dichas propuestas de nombramiento previstas en este apartado, el Pleno del Consejo General del Poder Judicial velará, en todo caso, por el cumplimiento de los principios de mérito y capacidad.
+2. La propuesta de nombramiento de los demás cargos de designación discrecional.
+3. Evacuar la audiencia prevista en el artículo 124.4 de la Constitución sobre nombramiento del Fiscal General del Estado.
+4. Resolver los recursos de alzada interpuestos contra los acuerdos de la Comisión Permanente, de la Comisión Disciplinaria y de las Salas de Gobierno de los Tribunales Superiores de Justicia y de los órganos de gobierno de los Tribunales y Juzgados.
+5. Resolver los expedientes de rehabilitación instruidos por la Comisión Disciplinaria.
+6. Evacuar los informes previstos en la Ley y ejercer la potestad reglamentaria atribuida por la Ley al Consejo General del Poder Judicial.
+7. Acordar, en los casos legalmente establecidos, la separación y jubilación de los Jueces y Magistrados en los supuestos no previstos en el artículo 131.3.
+8. Elegir y nombrar los Vocales componentes de las Comisiones y Delegaciones.
+9. Aprobar la memoria anual que con motivo de la apertura del año judicial leerá su Presidente sobre el estado de la Administración de Justicia.
+10. Elaborar el Presupuesto del Consejo General del Poder Judicial, que se integrará en los Generales del Estado, en una sección independiente.
+11. Dirigir la ejecución del presupuesto del Consejo y controlar su cumplimiento.
+12. Cualesquiera otras funciones que correspondan al Consejo General del Poder Judicial y no se hallen expresamente atribuidas a otros órganos del mismo.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por el art. único.1 de la Ley Orgánica 2/2004, de 28 de diciembre. Ref. BOE-A-2004-21761. Téngase en cuenta la disposición final única.2 en cuanto a la aplicación del apartado 1. Se modifica por la disposición adicional única.2 de la Ley Orgánica 2/2002, de 6 de mayo. Ref. BOE-A-2002-8627 Se renumera el apartado 13 como 14, se añade un nuevo apartado 13 y se modifican los apartados 8 y 12 por los arts. 9.4, 11.2 y 3 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 128.
+El Pleno se reunirá, previa convocatoria del Presidente, o en su caso, del Vicepresidente, en sesiones ordinarias y extraordinarias con arreglo a lo que se determine en el Reglamento de Organización aprobado por el propio Consejo. En todo caso, deberá celebrarse sesión extraordinaria, cuando lo soliciten cinco de sus miembros, incluyendo en el orden del día los asuntos que estos hayan propuesto.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 129.
+El Pleno quedara válidamente constituido cuando se hallaren presentes un mínimo de catorce de sus miembros, con asistencia del Presidente o de quien legalmente le sustituya.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:0962d0510d1d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 130.
+1. Anualmente el Pleno del Consejo General del Poder Judicial procederá a designar la Comisión Permanente, que estará compuesta por el Presidente del Consejo, que la presidirá, y cuatro Vocales elegidos por mayoría de tres quintos, por acuerdo del Pleno del Consejo General: dos pertenecientes a la Carrera Judicial y otros dos que no formen parte de la misma.
+2. Las reuniones de la Comisión Permanente sólo serán válidas con asistencia de tres, al menos, de sus componentes, entre los que deberá encontrarse el Presidente o quien legalmente le sustituya.
+3. El Presidente podrá delegar en el Vicepresidente, o en quien legalmente le sustituya, la presidencia de la Comisión Permanente para la resolución de los asuntos de su competencia.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 131.
+Compete a la Comisión Permanente:
+1. Preparar las sesiones del Pleno.
+2. Velar por la exacta ejecución de los acuerdos del Pleno del Consejo.
+3. Decidir aquellos nombramientos de Jueces y Magistrados que, por tener carácter íntegramente reglado, no sean de la competencia del Pleno, acordar la jubilación forzosa por edad de los mismos, resolver sobre su situación administrativa y disponer el cese de los Magistrados suplentes y de los Jueces sustitutos por el transcurso del plazo para el que fueron nombrados o por alcanzar la edad de setenta y dos años.
+4. Resolver sobre la concesión de licencias a los Jueces y Magistrados, en los casos previstos por la ley.
+5. Autorizar el escalafón de la Carrera Judicial.
+6. Ejercer cuantas competencias le sean delegadas por el Pleno o atribuidas por la ley.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica el apartado 3 por el art. 4.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 132.
+1. El Pleno del Consejo General elegirá, anualmente, por mayoría de tres quintos, de entre sus Vocales, a los componentes de la Comisión Disciplinaria, que estará integrada por cinco miembros. Tres de ellos, elegidos entre los Vocales que pertenezcan a la Carrera Judicial, y los dos restantes, ajenos a ésta.
+2. La Comisión Disciplinaria deberá actuar, en todo caso, con la asistencia de todos sus componentes y bajo la presidencia del miembro de la misma que sea elegido por mayoría. En caso de transitoria imposibilidad o ausencia justificada de alguno de los miembros, se procederá a su sustitución por otro vocal del Consejo de idéntica procedencia, que será designado por la Comisión Permanente.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 133.
+A la Comisión Disciplinaria corresponde la competencia para la instrucción de expedientes e imposición de sanciones a Jueces y Magistrados.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 134.
+1. Anualmente, el Pleno del Consejo General procederá a designar los componentes de la Comisión de Calificación, que estará integrada por cinco miembros, elegidos en la misma forma establecida para la Comisión Disciplinaria.
+2. Será presidida y quedará válidamente constituida en los mismos términos previstos para la referida Comisión.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 135.
+Corresponderá a la Comisión de calificación informar, en todo caso, sobre los nombramientos de la competencia del Pleno, excepto el nombramiento del Magistrado del Tribunal Supremo previsto en el artículo 127.4) de esta Ley.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por la disposición adicional única.3 de la Ley Orgánica 2/2002, de 6 de mayo. Ref. BOE-A-2002-8627
+
+## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:65b9d54590cf · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 136.
+Para la adecuada formación de los criterios de calificación de los Jueces y Magistrados, la Comisión podrá recabar información de los distintos órganos del Poder Judicial y, en todo caso, recibirá un informe anual elaborado por las correspondientes Salas de Gobierno de los órganos jurisdiccionales a que aquéllos estuviesen adscritos, que deberá fundarse en criterios objetivos y suficientemente valorados y detallados.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 136 bis.
+1. El Pleno del Consejo General del Poder Judicial elegirá anualmente, de entre sus Vocales, por mayoría de tres quintos y atendiendo al principio de presencia equilibrada entre mujeres y hombres, a los componentes de la Comisión de Igualdad, que estará integrada por cinco miembros.
+2. La Comisión de Igualdad deberá actuar con la asistencia de todos sus componentes y bajo la presidencia del miembro de la misma que sea elegido por mayoría. En caso de transitoria imposibilidad o ausencia justificada de alguno de los miembros, se procederá a su sustitución por otro Vocal del Consejo, preferentemente del mismo sexo, que será designado por la Comisión Permanente.
+3. Corresponderá a la Comisión de Igualdad asesorar al Pleno sobre las medidas necesarias o convenientes para integrar activamente el principio de igualdad entre mujeres y hombres en el ejercicio de las atribuciones del Consejo General del Poder Judicial y, en particular, le corresponderá elaborar los informes previos sobre impacto de género de los reglamentos y mejorar los parámetros de igualdad en la Carrera Judicial.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se añade por la disposición adicional 3.4 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115.
+
+Artículo 137.
+1. Los acuerdos de los órganos colegiados del Consejo serán adoptados por mayoría de los miembros presentes, salvo cuando la ley disponga otra cosa. Quien presida tendrá voto de calidad en caso de empate.
+Sin perjuicio de lo dispuesto en el artículo 129 y concordantes de esta ley, en caso de no poder adoptarse acuerdos por falta del número de miembros para constituir el órgano, podrá efectuarse una segunda convocatoria en la que bastará la mayoría necesaria para la constitución de los órganos colegiados en la legislación común de régimen jurídico de las Administraciones públicas.
+2. Las deliberaciones de los órganos del Consejo tendrán carácter reservado, debiendo sus componentes guardar secreto de las mismas.
+3. El vocal que disintiere de la mayoría podrá pedir que conste su voto en el acta. Si lo desea, podrá formular voto particular, escrito y fundado, que se insertará en el acta, siempre que lo presente dentro del día siguiente a aquel en que se tomó el acuerdo.
+4. Cuando el Pleno haga uso de sus facultades de informe, se incorporarán al texto del acuerdo adoptado los votos particulares razonados, que se unirán a la documentación que se remita al órgano destinatario.
+5. Los acuerdos de los órganos del Consejo siempre serán motivados.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica el apartado 1 por el art. único.16 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade el apartado 5 por el art. 14 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 138.
+Los acuerdos de los órganos del Consejo General serán documentados por el Secretario general y suscritos por quien haya presidido.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:47e8513511ed · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 139.
+1. Adoptarán la forma de Real Decreto, firmado por el Rey y que deberá refrendar el Ministro de Justicia, los acuerdos del Consejo General sobre el nombramiento de Presidentes y Magistrados. Los nombramientos de Jueces se efectuarán por el Consejo mediante Orden. Todos ellos se publicarán en el «Boletín Oficial del Estado».
+2. Los Reglamentos aprobados por el Consejo General del Poder Judicial se publicarán en la forma prevista en el artículo 110.4 de la Ley.
+3. Los restantes acuerdos, debidamente documentados e incorporados los votos particulares, si los hubiere, serán comunicados a las personas y órganos que deban cumplirlos o conocerlos. Estos acuerdos se publicarán en los casos y con las modalidades establecidas por las normas generales que les sean aplicables.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se renumera el apartado 2 como 3 y se añade un nuevo apartado 2 por el art. 10.2 y 3 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 140.
+1. Los actos de los distintos órganos del Consejo General del Poder Judicial serán inmediatamente ejecutivos, sin perjuicio del régimen de impugnación previsto en esta Ley.
+2. No obstante, cuando se interponga recurso contra los mismos, la Autoridad competente para resolverlo podrá acordar, de oficio o a instancia de parte, la suspensión de la ejecución, cuando la misma pudiera causar perjuicios de imposible o difícil reparación, o cuando esté así establecido por la ley.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 141.
+Corresponderá al Consejo General la ejecución de sus propios actos, que llevarán a cabo los órganos técnicos a su servicio con la colaboración, si fuere necesaria, de la Administración del Estado y de las Comunidades Autónomas.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 142.
+1. En todo cuanto no se hallare previsto en esta Ley, se observarán, en materia de procedimiento, recursos y forma de los actos del Consejo General, en cuanto sean aplicables, las disposiciones de la Ley de Procedimiento Administrativo, sin que, en ningún caso, sea necesaria la intervención del Consejo de Estado.
+2. Tratándose de actos declarativos de derechos, la revisión de oficio y, en su caso, la previa declaración de lesividad, se adoptarán por el Pleno del Consejo por mayoría absoluta de sus miembros.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+Artículo 143.
+1. Los actos de trámite que determinen la imposibilidad de continuar un procedimiento o produzcan indefensión y las resoluciones definitivas de la Comisión Permanente y de la Comisión Disciplinaria, serán impugnables en alzada ante el Pleno del Consejo General.
+2. Los actos, resoluciones y disposiciones emanados del Pleno serán recurribles en vía contencioso-administrativa ante la Sala correspondiente del Tribunal Supremo.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 144.
+El Reglamento de organización y funcionamiento del Consejo General del Poder Judicial determinará la estructura, funciones y competencias de sus órganos técnicos.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:f00d6cec3ef6 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 145.
+1. En los órganos técnicos del Consejo General del Poder Judicial, podrán prestar servicios miembros de las Carreras Judicial y Fiscal, del Cuerpo de Secretarios Judiciales, del Cuerpo de Gestión Procesal y Administrativa, de Tramitación Procesal y Administrativa y del Cuerpo de Auxilio Judicial al servicio de la Administración de Justicia así como funcionarios de las Administraciones públicas, en el número que fijen las correspondientes relaciones de puestos de trabajo.
+2. Los miembros de los órganos técnicos de nivel superior para cuya designación se haya exigido el título de licenciado en Derecho, actuarán con la denominación de Letrados al servicio del Consejo General del Poder Judicial.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por el art. único.17 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 5.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 146.
+1. La provisión de los puestos de los órganos técnicos del Consejo General del Poder Judicial, se realizará mediante concurso de méritos.
+2. Aquellos que hayan obtenido puestos de nivel superior, serán nombrados por el Pleno del Consejo General del Poder Judicial, previo concurso de méritos, por un periodo de dos años, prorrogable por periodos anuales con un máximo de prestación de servicios de 10 años y serán declarados en situación de servicios especiales en su Administración de origen.
+3. Cuando se trate de la prestación de servicios en los restantes puestos de los órganos técnicos del Consejo General del Poder Judicial, los funcionarios que los desempeñen se considerarán en servicio activo en sus cuerpos de origen.
+4. Durante el tiempo que permanezcan ocupando un puesto de trabajo en el Consejo General del Poder Judicial, estarán sometidos al Reglamento de Personal del Consejo.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por el art. único.18 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifican los apartados 1 y 3 por el art. 5.2 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 147.
+El Secretario general, que será nombrado y removido libremente por el Pleno del Consejo, asistirá a las sesiones de sus órganos, con voz y sin voto, y ejercerá las funciones de gestión, tramitación y documentación de los actos del Consejo, así como las de dirección y coordinación de los restantes órganos técnicos.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 148.
+El Servicio de Inspección llevará a cabo, bajo la dependencia del Consejo General, funciones de comprobación y control del funcionamiento de los servicios de la Administración de Justicia, mediante la realización de las actuaciones y visitas que sean acordadas por el Consejo General, todo ello sin perjuicio de la competencia de los órganos de gobierno de los Tribunales.
+Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
+
+Artículo 298.
+1. Las funciones jurisdiccionales en los órganos judiciales de todo orden regulados en esta ley se ejercerán únicamente por jueces, juezas, magistrados y magistradas profesionales, que forman la Carrera Judicial.
+2. También ejercen funciones jurisdiccionales sin pertenecer a la Carrera Judicial, con sujeción al régimen establecido en esta ley y con inamovilidad temporal, los magistrados y las magistradas suplentes, quienes sirven plazas como jueces sustitutos y juezas sustitutas, así como los jueces de paz y sus sustitutos.
+Se modifica por el art. 1.66 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.65 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+Artículo 299.
+1. La Carrera Judicial consta de tres categorías:
+– Magistrado del Tribunal Supremo.
+– Magistrado.
+– Juez.
+2. Los Magistrados del Tribunal Supremo, sin perjuicio de su pertenencia a la Carrera Judicial, tendrá el estatuto especial regulado en la presente Ley Orgánica.
+3. Sólo adquirirán la categoría de Magistrado del Tribunal Supremo quienes efectivamente pasen a ejercer funciones jurisdiccionales como miembros de este Tribunal.
+Se añaden los apartados 2 y 3 y se numera el contenido existente como apartado 1 por el art. 5.2 de la Ley Orgánica 5/1997, de 4 de diciembre. Ref. BOE-A-1997-26034
+
+## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:762be6a7eb63 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 300.
+El Consejo General del Poder Judicial aprobará cada tres años, como máximo, y por períodos menores cuando fuere necesario, el escalafón de la Carrera Judicial, que será publicado en el «Boletín Oficial del Estado», y comprenderá los datos personales y profesionales que se establezcan reglamentariamente.
+
+Artículo 301.
+1. El ingreso en la carrera judicial estará basado en los principios de mérito y capacidad para el ejercicio de la función jurisdiccional.
+2. El proceso de selección para el ingreso en la carrera judicial garantizará, con objetividad y transparencia, la igualdad en el acceso a la misma de todos los ciudadanos que reúnan las condiciones y aptitudes necesarias, así como la idoneidad y suficiencia profesional de las personas seleccionadas para el ejercicio de la función jurisdiccional.
+3. El ingreso en la Carrera Judicial por la categoría de juez se producirá mediante la superación de oposición libre y de un curso teórico y práctico de selección realizado en la Escuela Judicial.
+4. La convocatoria para el ingreso en la Carrera Judicial, que se realizará conjuntamente con la de ingreso en la Carrera Fiscal, comprenderá todas las plazas vacantes existentes en el momento de la misma y un número adicional que permita cubrir las que previsiblemente puedan producirse hasta la siguiente convocatoria.
+Los candidatos aprobados, de acuerdo con las plazas convocadas, optarán, según el orden de la puntuación obtenida, por una u otra Carrera en el plazo que se fije por la Comisión de Selección.
+5. También ingresarán en la Carrera Judicial por la categoría de magistrado del Tribunal Supremo, o de magistrado, juristas de reconocida competencia en los casos, forma y proporción respectivamente establecidos en la ley. Quienes pretendan el ingreso en la carrera judicial en la categoría de magistrado precisarán también superar un curso de formación en la Escuela Judicial.
+6. En todos los casos se exigirá no estar incurso en ninguna de las causas de incapacidad e incompatibilidad que establece esta ley y no tener la edad de jubilación en la Carrera Judicial ni alcanzarla durante el tiempo máximo previsto legal y reglamentariamente para la duración del proceso selectivo, hasta la toma de posesión incluido, si es el caso, el curso de selección en la Escuela Judicial.
+7. El Ministerio de Justicia, en colaboración, en su caso, con las comunidades autónomas competentes, podrá instar del Consejo General del Poder Judicial la convocatoria de las oposiciones, concursos y pruebas selectivas de promoción y de especialización necesarios para la cobertura de las vacantes existentes en la plantilla de la Carrera Judicial.
+Iguales facultades que el Ministerio de Justicia, ostentarán las comunidades autónomas con competencias en la materia.
+8. También se reservará en la convocatoria un cupo no inferior al cinco por ciento de las vacantes para ser cubiertas entre personas con discapacidad en grado igual o superior al 33 por ciento, siempre que superen las pruebas selectivas y que acrediten el grado de discapacidad y la compatibilidad para el desempeño de las funciones y tareas correspondientes en la forma que se determine reglamentariamente. El ingreso de las personas con discapacidad en las Carreras judicial y fiscal se inspirará en los principios de igualdad de oportunidades, no discriminación y compensación de desventajas, procediéndose, en su caso, a la adaptación de los procesos selectivos a las necesidades especiales y singularidades de estas personas, mediante las adaptaciones y ajustes razonables de tiempos y medios en los procesos selectivos.
+Asimismo, una vez superados dichos procesos, se procederá a las adaptaciones y ajustes razonables para las necesidades de las personas con discapacidad de cualquier tipo en los puestos de trabajo y en el entorno laboral del centro o dependencia pública donde desarrollen su actividad.
+Se modifica el apartado 8 por el art. único.44 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.66 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifican los apartados 2 y 3 por el art. 1.1 de la Ley Orgánica 9/2000, de 22 de diciembre. Ref. BOE-A-2000-23661 Se modifica por el art. 1.2 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Téngase en cuenta respecto a la aplicación del apartado 5, la disposición transitoria 4.
+
+Artículo 302.
+Para concurrir a la oposición libre de acceso a la Escuela Judicial se requiere ser español, mayor de edad y licenciado en Derecho, así como no estar incurso en alguna de las causas de incapacidad que establece la ley.
+Se modifica por el art. único.67 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 1.3 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 303.
+Están incapacitados para el ingreso en la Carrera Judicial los impedidos física o psíquicamente para la función judicial; los condenados por delito doloso mientras no hayan obtenido la rehabilitación; los procesados o inculpados por delito doloso en tanto no sean absueltos o se dicte auto de sobreseimiento, y los que no estén en el pleno ejercicio de sus derechos civiles.
+
+## Ficha `sub_div_018` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:940461433a56 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 304.
+1. El tribunal que evaluará las pruebas de ingreso en las Carreras Judicial y Fiscal, por las categorías de juez y de abogado fiscal respectivamente, estará presidido por un magistrado del Tribunal Supremo o de un Tribunal Superior de Justicia o un fiscal de Sala o fiscal del Tribunal Supremo o de una Fiscalía de Tribunal Superior de Justicia, y serán vocales dos magistrados, dos fiscales, un catedrático de universidad de disciplina jurídica en que consistan las pruebas de acceso, un abogado del Estado, un abogado con más de diez años de ejercicio profesional y un letrado de la Administración de Justicia de la categoría primera o segunda, que actuará como secretario.
+2. Los miembros del tribunal a que se refiere el apartado anterior serán designados de la siguiente manera: el Presidente, de forma conjunta por el Presidente del Consejo General del Poder Judicial y el Fiscal General del Estado; los dos magistrados, por el Consejo General del Poder Judicial; los dos fiscales, por el Fiscal General del Estado; el catedrático, a propuesta del Consejo de Universidades; el abogado del Estado y el letrado de la Administración de Justicia, por el Ministerio de Justicia; y el abogado, a propuesta del Consejo General de la Abogacía. El Consejo de Universidades y el Consejo General de la Abogacía elaborarán ternas, que remitirán a la Comisión de Selección para la designación por esta de los respectivos integrantes del tribunal, salvo que existan causas que justifiquen proponer solo a una o dos personas.
+Se modifica por el art. único.9 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifican las referencias a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.68 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 1.2 de la Ley Orgánica 9/2000, de 22 de diciembre. Ref. BOE-A-2000-23661 Se modifica por el art. 6.1 de la Ley Orgánica 5/1997, de 4 de diciembre. Ref. BOE-A-1997-26034 Se modifica por el art. 1.4 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 305.
+1. La Comisión de Selección, a la que se refiere el artículo anterior, estará compuesta por un vocal del Consejo General del Poder Judicial y un Fiscal de Sala, que la presidirán anualmente con carácter alternativo, por un Magistrado, un Fiscal, el Director de la Escuela Judicial, el Director del Centro de Estudios Jurídicos de la Administración de Justicia y un miembro de los órganos técnicos del Consejo General del Poder Judicial, así como un funcionario del Ministerio de Justicia con nivel mínimo de Subdirector general, ambos licenciados en Derecho, que actuarán alternativamente como secretarios de la Comisión.
+2. La composición de la Comisión de Selección se publicará en el "Boletín Oficial del Estado", mediante Orden del Ministro de Justicia. Los miembros de la misma serán designados por un período de cuatro años, de acuerdo con las siguientes reglas:
+a) El vocal del Consejo General del Poder Judicial, el Magistrado y el miembro de los órganos técnicos del Consejo General del Poder Judicial, por el Pleno del Consejo General del Poder Judicial.
+b) Los Fiscales, por el Fiscal General del Estado.
+c) El funcionario del Ministerio de Justicia, por el Ministro de Justicia.
+3. Los acuerdos de la Comisión de Selección serán adoptados por mayoría de sus miembros. En caso de empate, decidirá el voto de su Presidente.
+4. La Comisión de Selección, además de lo dispuesto en el artículo anterior, será competente para:
+a) Proponer el temario, el contenido de los ejercicios y las normas complementarias que han de regir la oposición para el acceso a las Carreras Judicial y Fiscal, sometiéndolos a la aprobación del Ministerio de Justicia y del Pleno del Consejo General del Poder Judicial.
+b) Realizar los trámites administrativos precisos para la distribución de los aprobados a las respectivas Escuelas según la opción que hayan realizado, conforme se dispone en el artículo 301.2.
+5. Las resoluciones previstas en el presente artículo y en el apartado 2 del artículo anterior agotarán la vía administrativa y serán susceptibles de recurso contencioso-administrativo ante la Sala de lo Contencioso-administrativo del Tribunal Supremo.
+Se modifica por el art. 1.3 de la Ley Orgánica 9/2000, de 22 de diciembre. Ref. BOE-A-2000-23661 Se modifica por el art. 1.5 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 306.
+1. La oposición para el ingreso en las Carreras Judicial y Fiscal por la categoría de juez y de abogado fiscal se convocará al menos cada dos años, realizándose la convocatoria por la Comisión de Selección prevista en el apartado 1 del artículo 305, previa propuesta del Consejo General del Poder Judicial y del Ministerio de Justicia, atendiendo al número máximo de plazas que corresponda ofrecer de acuerdo con lo dispuesto en el apartado 4 del artículo 301 y en atención a las disponibilidades presupuestarias.
+2. En ningún caso podrá el tribunal seleccionar en las pruebas previstas en el artículo 301 a un número de candidatos superior al de las plazas que hubieran sido convocadas según lo dispuesto en dicho artículo.
+3. Los que hubiesen superado la oposición como aspirantes al ingreso en la Carrera Judicial, tendrán la consideración de funcionarios en prácticas.
+Se modifica por el art. único.69 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifican los apartados 1 y 2 por el art. 1.4 de la Ley Orgánica 9/2000, de 22 de diciembre. Ref. BOE-A-2000-23661 Se modifica por el art. 1.6 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+## Ficha `sub_div_019` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:e45cd8cf2367 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 307.
+1. La Escuela Judicial, configurada como centro de selección y formación de jueces y magistrados dependiente del Consejo General del Poder Judicial, tendrá como objeto proporcionar una preparación integral, especializada y de alta calidad a los miembros de la Carrera Judicial, así como a los aspirantes a ingresar en ella.
+La Escuela Judicial llevará a cabo la coordinación e impartición de la enseñanza inicial, así como de la formación continua, en los términos establecidos en el artículo 433 bis.
+2. El curso de selección incluirá necesariamente: un programa teórico de formación multidisciplinar, un período de prácticas tuteladas en diferentes órganos de todos los órdenes jurisdiccionales y un período en el que los jueces y juezas en prácticas desempeñarán funciones de sustitución y refuerzo. Solamente la superación de cada uno de ellos posibilitará el acceso al siguiente.
+En la fase teórica de formación multidisciplinar se incluirá el estudio en profundidad de las materias que integran el principio de no discriminación y la igualdad entre hombres y mujeres, y en particular de la legislación especial para la lucha contra la violencia sobre la mujer en todas sus formas. Asimismo, incluirá el estudio en profundidad de la legislación nacional e internacional sobre los derechos de la infancia y la adolescencia, con especial atención a la Convención sobre los Derechos del Niño y sus observaciones generales.
+3. Superada la fase teórica de formación multidisciplinar, se iniciará el período de prácticas. En su primera fase, los jueces en prácticas tuteladas, que se denominarán jueces adjuntos, ejercerán funciones de auxilio y colaboración con sus titulares. En este período sus funciones no podrán exceder de la redacción de borradores o proyectos de resolución que el juez o ponente podrá, en su caso, asumir con las modificaciones que estime pertinentes. También podrán dirigir vistas o actuaciones bajo la supervisión y dirección del juez titular.
+4. Superada asimismo esta fase de prácticas tuteladas, existirá un periodo obligatorio en el que los jueces en prácticas desempeñarán labores de sustitución y refuerzo conforme a lo previsto en los artículos 210 y 216 bis, teniendo preferencia sobre los jueces sustitutos en cualquier llamamiento para el ejercicio de tales funciones.
+En esta última fase ejercerán la jurisdicción con idéntica amplitud a la de los titulares del órgano judicial y quedarán a disposición del Presidente del Tribunal Superior de Justicia correspondiente, quien deberá elaborar un informe sobre la dedicación y rendimiento en el desempeño de sus funciones, para su valoración por la Escuela Judicial.
+El Consejo General del Poder Judicial y los Presidentes de los Tribunales Superiores de Justicia velarán porque el desempeño de tales labores tenga lugar, preferentemente, en órganos judiciales de similares características a los que los jueces en prácticas puedan luego ser destinados.
+5. La duración del período de prácticas, sus circunstancias, el destino y las funciones de los jueces en prácticas serán regulados por el Consejo General del Poder Judicial a la vista del programa elaborado por la Escuela Judicial.
+En ningún caso la duración del curso teórico de formación será inferior a nueve meses. Las prácticas tuteladas tendrán una duración mínima de cuatro meses; idéntica duración mínima tendrá la destinada a realizar funciones de sustitución o apoyo.
+6. Los que superen el curso teórico y práctico serán nombrados jueces por el orden de la propuesta hecha por la Escuela Judicial.
+7. El nombramiento se extenderá por el Consejo General del Poder Judicial, mediante orden, y con la toma de posesión quedarán investidos de la condición de juez.
+Se modifica el apartado 2 por la disposición final 4.1 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-4 Se añade un párrafo segundo al apartado 2 por el art. único.4 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifica por el art. único.15 de la Ley Orgánica 8/2012, de 27 de diciembre. Ref. BOE-A-2012-15648. Téngase en cuenta para su aplicación lo dispuesto en la disposición transitoria 4. Se modifica por el art. único.70 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 1.7 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Téngase en cuenta respecto a la duración del curso teórico y práctico de selección, la disposición transitoria 3.3.
+
+Artículo 308.
+1. La Escuela Judicial elaborará una relación con los aspirantes que aprueben el curso teórico y práctico, según su orden de calificación, que se elevará al Consejo General del Poder Judicial.
+2. Sin perjuicio de lo establecido en el artículo 301.4, aquellos aspirantes aprobados que no pudieran ser nombrados jueces titulares de órganos judiciales ingresarán en la Carrera Judicial en calidad de jueces en expectativa de destino, tomando posesión ante el Presidente del Consejo General del Poder Judicial, al que quedarán adscritos a los efectos previstos en los artículos 210.1, 216, 216 bis, 216 bis 2, 216 bis 3 y 216 bis 4.
+Los jueces en expectativa de destino tendrán preferencia sobre los jueces sustitutos en cualquier llamamiento para el ejercicio de las funciones a las que se refieren los artículos indicados en el párrafo anterior y cesarán en su cometido en el momento en el que sean nombrados jueces titulares y destinados a las vacantes que se vayan produciendo, según el orden numérico que ocupen en la lista de aspirantes aprobados.
+Se modifica el apartado 2 por el art. único.16 de la Ley Orgánica 8/2012, de 27 de diciembre. Ref. BOE-A-2012-15648. Se modifica por el art. único.71 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por la disposición adicional 1 de la Ley Orgánica 9/2002, de 10 de diciembre. Ref. BOE-A-2002-24044 Se modifica por el art. 1.8 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 309.
+1. Los que no superen el curso podrán repetirlo en el siguiente, al que se incorporarán con la nueva promoción.
+2. Si tampoco superaren este curso, quedarán definitivamente excluidos y decaídos en la expectativa de ingreso en la Carrera Judicial derivada de las pruebas de acceso que hubiesen aprobado.
+
+## Ficha `sub_div_020` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:91c5dd074fbc · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 310.
+Todas las pruebas selectivas para el ingreso y la promoción en las Carreras Judicial y Fiscal contemplarán el estudio del principio de igualdad entre mujeres y hombres, incluyendo las medidas contra la violencia de género, y su aplicación con carácter transversal en el ámbito de la función jurisdiccional.
+El temario deberá garantizar la adquisición de conocimientos sobre el principio de no discriminación y especialmente de igualdad entre mujeres y hombres y, en particular, de la normativa específica dictada para combatir la violencia sobre la mujer, incluyendo la de la Unión Europea y la de tratados e instrumentos internacionales en materia de igualdad, discriminación y violencia contra las mujeres ratificados por España.
+Asimismo, las pruebas selectivas contemplarán el estudio de la tutela judicial de los derechos de la infancia y la adolescencia, su protección y la aplicación del principio del interés superior de la persona menor de edad. El temario deberá garantizar la adquisición de conocimientos sobre normativa interna, europea e internacional, con especial atención a la Convención sobre los Derechos del Niño y sus observaciones generales.
+Se modifica por la disposición final 4.2 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-4 Se modifica por el art. único.5 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifica por la disposición adicional 3.5 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115. Se deroga por la disposición derogatoria única.a) de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 1.9 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+## Ficha `sub_div_021` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:9788ea321db9 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 311.
+1. De cada cuatro vacantes que se produzcan en la categoría de Magistrado, dos darán lugar al ascenso de los Jueces que ocupen el primer lugar en el escalafón dentro de esta categoría.
+El Magistrado así ascendido podrá optar por continuar en la plaza que venía ocupando o por ocupar la vacante que en el momento del ascenso le sea ofertada, comunicándolo al Consejo General del Poder Judicial en la forma y plazo que éste determine. En el primer supuesto no podrá participar en los concursos ordinarios de traslado durante tres años si la plaza que venía ocupando es de categoría de Juez y un año si es de categoría de Magistrado.
+La tercera vacante se proveerá, entre jueces, por medio de pruebas selectivas en los órdenes jurisdiccionales civil y penal, y de especialización en los órdenes contencioso-administrativo y social, y en materia mercantil y de violencia sobre la mujer.
+La cuarta vacante se proveerá por concurso entre juristas de reconocida competencia y con más de diez años de ejercicio profesional que superen el curso de formación al que se refiere el apartado 5 del artículo 301. A su vez, una tercera parte de estas vacantes se reservará a miembros del Cuerpo de Letrados de la Administración de Justicia de primera o segunda categoría.
+Por este procedimiento sólo podrá convocarse un número de plazas que no supere el total de las efectivamente vacantes más las previsibles que vayan a producirse durante el tiempo en que se prolongue la resolución del concurso.
+En las Comunidades Autónomas en las que exista más de una lengua oficial o tengan Derecho Civil propio se aplicarán, para la provisión de estas plazas, las previsiones establecidas a tal efecto en la presente Ley.
+2. Para el ascenso por escalafón será necesario que hayan prestado tres años de servicios efectivos como jueces. Para presentarse a las pruebas selectivas o de especialización bastará, sin embargo, con dos años de servicios efectivos, cualquiera que fuere la situación administrativa del candidato. Podrán presentarse también a las pruebas selectivas o de especialización en los órdenes contencioso-administrativo, social, civil y penal y en las materias mercantil y de violencia sobre la mujer, los miembros de la Carrera Judicial con categoría de magistrado y, como forma de acceso a la Carrera Judicial, los de la Carrera Fiscal; en ambos casos, será necesario haber prestado al menos dos años de servicios efectivos en sus respectivas carreras. Igual exigencia se requerirá a quienes se presenten a las pruebas selectivas a las que se refiere el apartado 4 del artículo 329.
+3. El Consejo General del Poder Judicial podrá realizar por especialidades todas o algunas de las convocatorias de concurso para el acceso a la Carrera Judicial por la categoría de magistrado de juristas de reconocida competencia, limitando aquéllas a la valoración de méritos relativos a la materia correspondiente y reservando al efecto plazas de características adecuadas dentro de la proporción general establecida en el apartado 1.
+4. Quienes accedieran a la categoría de magistrado sin pertenecer con anterioridad a la Carrera Judicial se incorporarán al escalafón inmediatamente a continuación del último magistrado que hubiese accedido a la categoría. No podrán obtener la situación de excedencia voluntaria, salvo en los casos previstos en el artículo 356 d) y e), hasta haber completado el tiempo de servicios efectivos en la Carrera Judicial que establece el párrafo c) del citado artículo.
+5. A quienes superen las pruebas de especialización en los órdenes contencioso-administrativo y social perteneciendo con anterioridad a la carrera fiscal, se les computará en la carrera judicial el tiempo de servicios prestados en aquélla cuando participen en concursos que tengan por objeto la provisión de plazas y cargos de nombramiento discrecional.
+6. Quienes, de acuerdo con las previsiones del apartado 4, en lo sucesivo ingresen en la carrera judicial en concurso limitado conforme al apartado 3, no podrán ocupar plazas correspondientes a un orden jurisdiccional o una especialidad distinta, salvo que superen las pruebas selectivas o de especialización previstas en esta Ley en materia contencioso-administrativa, social, civil, mercantil, penal y de violencia sobre la mujer.
+7. Las vacantes que no resultaren cubiertas por este procedimiento acrecerán al turno de pruebas selectivas y de especialización, si estuvieren convocadas, o, en otro caso, al de antigüedad.
+8. En los órdenes contencioso-administrativo y social, el número de plazas de magistrado especialista que se convoquen no podrá ser superior al del número de vacantes a la fecha de la convocatoria.
+Se modifica el tercer párrafo del apartado 1 y los apartados 2 y 6 por el art. único.6 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifica la referencia a los "Secretarios judiciales" en el apartado 1 por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 1.6 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se modifica por el art. único.72 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 1.10 y 11 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Téngase en cuenta respecto a la aplicación de los apartados 3 y 4, la disposición transitoria 2.7 y 4.
+
+## Ficha `sub_div_022` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:c94efa98fa49 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 312.
+1. Las pruebas selectivas para la promoción de la categoría de juez a la de magistrado en los órdenes jurisdiccionales civil y penal se celebrarán en la Escuela Judicial, y tenderán a apreciar el grado de capacidad y la formación jurídica de los candidatos, así como sus conocimientos en las distintas ramas del derecho. Podrán consistir en la realización de estudios, superación de cursos, elaboración de dictámenes o resoluciones y su defensa ante el Tribunal, exposición de temas y contestación a las observaciones que el Tribunal formule o en otros ejercicios similares.
+2. Las pruebas de especialización en los órdenes contencioso–administrativo y de lo social y en materia mercantil y de violencia sobre la mujer tenderán además a apreciar, en particular, aquellos conocimientos que sean propios de cada especialidad.
+3. Sin perjuicio de lo establecido en el artículo 310, para acceder a las pruebas selectivas o de especialización será preciso acreditar haber participado en actividades de formación continua con perspectiva de género.
+4. Las normas por las que han de regirse estas pruebas, los ejercicios y, en su caso, los programas se aprobarán por el Consejo General del Poder Judicial.
+Se modifican los apartados 2 y 3 y se añade el 4 por el art. único.7 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifica el apartado 1 por el art. único.73 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifican los apartados 1 y 3 por el art. 1.12 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+## Ficha `sub_div_023` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:f9b4256e22fc · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 313.
+1. El Consejo General del Poder Judicial, al tiempo de convocar los concursos de méritos a que se refiere el artículo 311, aprobará las bases a que deba sujetarse la celebración de los mismos, en las que graduará la puntuación máxima con arreglo al baremo que se establece en el siguiente apartado.
+2. El baremo establecerá la valoración de los siguientes méritos:
+a) Título de Licenciado en Derecho con calificación superior a aprobado, incluido el expediente académico.
+b) Título de Doctor en Derecho y calificación alcanzada en su obtención, incluido el expediente académico.
+c) Años de ejercicio efectivo de la abogacía ante los juzgados y tribunales, dictámenes emitidos y asesoramientos prestados.
+d) Años de servicio efectivo como catedráticos o como profesores titulares de disciplinas jurídicas en universidades públicas o en categorías similares en universidades privadas, con dedicación a tiempo completo.
+e) Años de servicio como funcionario de carrera en cualesquiera otros cuerpos de las Administraciones públicas para cuyo ingreso se exija expresamente estar en posesión del título de Doctor o Licenciado en Derecho e impliquen intervención ante los Tribunales de Justicia, en la Carrera Fiscal o en el Cuerpo de Letrados de la Administración de Justicia, destinos servidos y funciones desempeñadas en los mismos.
+f) Años de ejercicio efectivo de funciones judiciales sin pertenecer a la Carrera Judicial y número de resoluciones dictadas, valorándose además la calidad de las mismas.
+g) Publicaciones científico-jurídicas.
+h) Ponencias y comunicaciones en congresos y cursos de relevante interés jurídico.
+i) Realización de cursos de especialización jurídica de duración no inferior a trescientas horas, así como la obtención de la suficiencia investigadora acreditada por la Agencia Nacional de la Calidad y Acreditación.
+j) Haber aprobado alguno de los ejercicios que integren las pruebas de acceso por el turno libre a la Carrera Judicial.
+3. También se incluirán en las bases la realización de pruebas prácticas relativas a la elaboración de un dictamen que permita al tribunal valorar la aptitud del candidato.
+4. El Consejo General del Poder Judicial, al tiempo de convocarse el concurso, determinará la puntuación máxima de los méritos comprendidos en cada una de las letras del apartado 2 anterior, de modo que no supere la máxima que se atribuya a la suma de otros dos. La puntuación de los méritos comprendidos en los párrafos c), d), e) y f) de dicho apartado, no podrá ser inferior a la máxima que se atribuya a cualesquiera otros méritos de las restantes letras del mismo.
+5. Sólo podrán apreciarse por el tribunal calificador los méritos que, estando comprendidos en el baremo, guarden relación con las materias propias del orden jurisdiccional a que se refiere la convocatoria del concurso, siempre que hubieran sido debidamente acreditados por el interesado.
+6. En las bases se establecerán las previsiones necesarias para que el tribunal calificador pueda tener conocimiento de cuantas incidencias hayan podido afectar a los concursantes durante su vida profesional y que pudieran tener importancia para valorar su aptitud en el desempeño de la función judicial.
+7. Para valorar los méritos a que se refiere el apartado 2 de este artículo, que hubiesen sido aducidos por los solicitantes, las bases de las convocatorias establecerán la facultad del tribunal de convocar a los candidatos o a aquellos que alcancen inicialmente una determinada puntuación a una entrevista, de una duración máxima de una hora, en la que se debatirán los méritos aducidos por el candidato y su "currículum" profesional. La entrevista tendrá como exclusivo objeto el acreditar la realidad de la formación jurídica y capacidad para ingresar en la Carrera Judicial, aducida a través de los méritos alegados, y no podrá convertirse en un examen general de conocimientos jurídicos.
+8. En las bases se fijará la forma de valoración de los méritos profesionales que se pongan de manifiesto con ocasión de la entrevista.
+Dicha valoración tendrá como límite el aumento o disminución de la puntuación inicial de aquéllos en la proporción máxima que se fije, sin perjuicio de lo dispuesto en el apartado 10 de este artículo.
+9. El tribunal levantará acta suficientemente expresiva del contenido y del resultado de la entrevista, en la que se expresarán los criterios aplicados para la calificación definitiva del candidato.
+10. En las bases se establecerá el procedimiento a que se ajustará el tribunal para excluir a un candidato por no concurrir en él la cualidad de jurista de reconocida competencia, ya por insuficiencia o falta de aptitud deducible de los datos objetivos del expediente, ya por existir circunstancias que supongan un demérito incompatible con aquella condición, aun cuando hubiese superado, a tenor del baremo fijado, la puntuación mínima exigida. En este caso, el acuerdo del tribunal se motivará por separado de la propuesta, a la que se acompañará, y se notificará al interesado por el Consejo General del Poder Judicial.
+11. El Consejo podrá de forma motivada rechazar a un candidato, previa audiencia, pese a la propuesta favorable del tribunal calificador, siempre que, con posterioridad a la misma, se haya tenido conocimiento de alguna circunstancia que suponga un demérito insuperable.
+Se modifica la referencia a los "Secretarios judiciales" en el apartado 2.e) por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.74 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 1.13 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Téngase en cuenta respecto a la aplicación del apartado 11, la disposición transitoria 2.4.
+
+## Ficha `sub_div_024` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:a854b6a7a318 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 314.
+El Tribunal de las pruebas selectivas previstas en el artículo 312 de esta Ley será nombrado por el Consejo General del Poder Judicial, estará presidido por el Presidente del Tribunal Supremo o Magistrado del Tribunal Supremo o del Tribunal Superior de Justicia en quien delegue, y serán vocales: dos Magistrados, un Fiscal, dos catedráticos de universidad designados por razón de la materia, un abogado con más de diez años de ejercicio profesional, un Abogado del Estado, un Letrado de la Administración de Justicia de primera categoría y un miembro de los órganos técnicos del Consejo General del Poder Judicial, licenciado en Derecho, que actuará como Secretario. Cuando no sea posible designar los catedráticos de universidad, podrán nombrarse, excepcionalmente, profesores titulares.
+Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 1.5 de la Ley Orgánica 9/2000, de 22 de diciembre. Ref. BOE-A-2000-23661 Se modifica por el art. 1.14 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 315.
+Las oposiciones y concursos para cubrir las vacantes de la Carrera Judicial del Secretariado y del resto del personal al servicio de la Administración de Justicia serán convocadas, a instancia de la Comunidad Autónoma en cuyo ámbito territorial se produzcan las vacantes, por el órgano competente y de acuerdo con lo dispuesto en esta Ley.
+
+Artículo 316.
+1. Los Jueces serán nombrados, mediante Orden, por el Consejo General del Poder Judicial.
+2. Los Magistrados y los Presidentes serán nombrados por Real Decreto, a propuesta de dicho Consejo.
+3. La presentación a Real Decreto se hará por el Ministro de Justicia, que refrendará el nombramiento.
+
+Artículo 317.
+1. Los nombramientos se remitirán al Presidente del Tribunal o Audiencia a quien corresponda dar o mandar dar posesión a los nombrados.
+2. También se comunicará a éstos y a los Presidentes del Tribunal o Audiencia de su destino anterior.
+3. Cuando los Presidentes de la Sala y Sección o Jueces cesen en su destino, por ser nombrados para otro cargo, elaborarán un alarde o relación de los asuntos que queden pendientes en el respectivo órgano, consignando la fecha de su iniciación y el estado en que se hallen, remitiendo copia al Presidente del Tribunal o de la Audiencia.
+4. Al tomar posesión, el nuevo titular del órgano, examinará el alarde elaborado por el anterior, suscribiéndolo en caso de conformidad.
+
+Artículo 318.
+1. Los miembros de la Carrera Judicial prestarán, antes de posesionarse del primer destino, el siguiente juramento o promesa:
+«Juro (o prometo) guardar y hacer guardar fielmente y en todo tiempo la Constitución y el resto del ordenamiento jurídico, lealtad a la Corona, administrar recta e imparcial justicia y cumplir mis deberes judiciales frente a todos.»
+2. El mismo juramento o promesa se prestará cuando se ascienda de categoría en la carrera.
+Se modifica el apartado 2 por el art. 1.7 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492.
+
+Artículo 319.
+1. Los Presidentes, Magistrados y Jueces se presentaran a tomar posesión de sus respectivos cargos dentro de los veinte días naturales siguientes al de la fecha de la publicación de su nombramiento en el «Boletín Oficial del Estado». Para los destinados a la misma población en que hubieran servido el cargo, el plazo será de ocho días. Los que hayan de jurar o prometer el cargo tomaran posesión dentro de los tres días siguientes al del juramento o promesa.
+2. El Consejo General del Poder Judicial podrá prorrogar tales plazos, mediando justa causa.
+
+Artículo 320.
+1. La toma de posesión del Presidente, Presidentes de Sala y Magistrados de los Tribunales y Audiencias se hará en audiencia pública ante la Sala de Gobierno del Tribunal al que fueren destinados o ante la del Tribunal Superior de Justicia en la Comunidad Autónoma correspondiente.
+2. Los Magistrados del Tribunal Supremo y de los Tribunales Superiores de Justicia que fuesen nombrados sin haber pertenecido con anterioridad a la Carrera Judicial, en el mismo acto de su toma de posesión ante las Salas de Gobierno respectivas, prestarán el juramento o promesa en los términos previstos en el artículo 318.
+
+Artículo 321.
+1. Los jueces y las juezas prestarán el juramento o promesa, cuando proceda, ante la Sala de Gobierno del Tribunal o Audiencia a que pertenezca el órgano judicial para el que hayan sido nombrados o nombradas y, asimismo, en audiencia pública.
+2. La posesión será en el órgano judicial al que fueren destinados o destinadas, en audiencia pública y con asistencia del personal de aquél. Dará la posesión el juez o la jueza que estuviere ejerciendo la jurisdicción.
+Se modifica por el art. 1.67 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
+
+Artículo 322.
+1. El que se negare a prestar juramento o promesa o sin justa causa dejare de tomar posesión se entenderá que renuncia al cargo y a la Carrera Judicial.
+2. El Presidente del Tribunal o Audiencia dará cuenta al Consejo General del juramento o promesa y posesión o, en su caso, del transcurso del tiempo sin hacerlo.
+
+Artículo 323.
+1. Si concurriese justo impedimento en la falta de presentación, podrá ser rehabilitado el renunciante. La rehabilitación se acordará por el Consejo General, a solicitud del interesado.
+2. En tal caso, el rehabilitado deberá presentarse a prestar juramento o promesa y posesionarse de su cargo en el plazo que se le señale, que no podrá ser superior a la mitad del plazo normal.
+3. Si la plaza a la que fuere destinado hubiere sido cubierta, será destinado a la que elija, de las correspondientes a su categoría y para la que reúna las condiciones legales que hubiere quedado desierta en concurso. En otro caso, será destinado forzoso.
+
+Artículo 378.
+1. Gozarán de inamovilidad los Jueces y Magistrados que desempeñen cargos judiciales.
+2. Los que hayan sido nombrados por plazo determinado gozarán de inamovilidad sólo por ese tiempo.
+3. Los casos de renuncia, excedencia, traslado y promoción se regirán por sus normas específicas establecidas en esta ley.
+
+## Ficha `sub_div_025` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:1f3e47ff1b17 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 379.
+1. La condición de Jueces o Magistrados se perderá por las siguientes causas:
+a) Por renuncia a la Carrera Judicial. Se entenderán incursos en este supuesto los previstos en los 322 y 357-3.
+b) Por pérdida de la nacionalidad española.
+c) En virtud de sanción disciplinaria de separación de la Carrera Judicial.
+d) Por la condena a pena privativa de libertad por razón de delito doloso. En los casos en que la pena no fuera superior a seis meses, el Consejo General del Poder Judicial, de forma motivada y atendiendo a la entidad del delito cometido, podrá sustituir la pérdida de la condición de Magistrado o Juez por la sanción prevista en el artículo 420.1, d).
+e) Por haber incurrido en alguna de las causas de incapacidad, salvo que proceda su jubilación.
+f) Por jubilación.
+2. La separación en los casos previstos en las letras b), c), d) y e) del apartado anterior se acordará previo expediente, con intervención del Ministerio Fiscal.
+Se modifica la letra d) del apartado 1 por el art. 6.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 380.
+Quienes hubieren perdido la condición de Juez o Magistrado por cualquiera de las causas previstas en los apartados a), b), c) y d) del artículo anterior, podrán solicitar del Consejo General del Poder Judicial su rehabilitación, una vez obtenida la establecida en el Código Penal, si procediere.
+Se modifica por el art. 6.2 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 381.
+1. La rehabilitación se concederá por el Consejo General del Poder Judicial cuando se acredite el cese definitivo o la inexistencia, en su caso, de la causa que dio lugar a la separación, valorando las circunstancias de todo orden.
+2. Si la rehabilitación se denegare, no podrá iniciarse nuevo procedimiento para obtenerla en los tres años siguientes, plazo que se computará a partir de la resolución denegatoria inicial del Consejo General del Poder Judicial.
+Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+Artículo 382.
+El Juez o Magistrado que hubiere sido rehabilitado será destinado con arreglo a lo dispuesto en esta ley.
+
+Artículo 383.
+La suspensión de los Jueces y Magistrados sólo tendrá lugar en los casos siguientes:
+1.º Cuando se hubiere declarado haber lugar a proceder contra ellos por delitos cometidos en el ejercicio de sus funciones.
+2.º Cuando por cualquier otro delito doloso se hubiere dictado contra ellos auto de prisión, de libertad bajo fianza o de procesamiento.
+3.º Cuando se decretare en expediente disciplinario o de incapacidad, ya con carácter provisional, ya definitivo.
+4.º Por sentencia firme condenatoria en que se imponga como pena principal o accesoria la de suspensión, cuando no procediere la separación.
+
+Artículo 384.
+1. En los supuestos de los dos primeros apartados del artículo anterior, el Juez o Tribunal que conociera de la causa lo comunicará al Consejo General del Poder Judicial, quien hará efectiva la suspensión, previa audiencia del Ministerio Fiscal.
+2. En el caso del apartado 4, el Tribunal remitirá testimonio de la sentencia al Consejo General del Poder Judicial.
+3. La suspensión durará, en los casos de los apartados 1 y 2 del artículo anterior, hasta que recaiga en la causa sentencia absolutoria o auto de sobreseimiento. En los demás casos, por todo el tiempo a que se extienda la pena, sanción o medida cautelar.
+
+Artículo 385.
+Los Jueces y Magistrados sólo podrán ser jubilados:
+1.º Por edad.
+2.º Por incapacidad permanente para el ejercicio de sus funciones.
+
+Artículo 386.
+1. La jubilación por edad de los Jueces y Magistrados es forzosa y se decretará con la antelación suficiente para que el cese en la función se produzca efectivamente al cumplir la edad de setenta años.
+No obstante, podrán solicitar con dos meses de antelación a dicho momento la prolongación de la permanencia en el servicio activo hasta que cumplan como máximo setenta y dos años de edad. Dicha solicitud vinculará al Consejo General del Poder Judicial quien solo podrá denegarla cuando el solicitante no cumpla el requisito de edad o cuando presentase la solicitud fuera del plazo indicado.
+2. También podrán jubilarse a partir de los sesenta y cinco años siempre que así lo hubieren manifestado al Consejo y General del Poder Judicial con seis meses de antelación, todo ello sin perjuicio de los demás supuestos de jubilación voluntaria legalmente previstos.
+3. Los Jueces y Magistrados conservarán los honores y tratamientos correspondientes a la categoría alcanzada en el momento de la jubilación.
+Se modifica el apartado 1 y se añade el 3 por el art. único.50 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Téngase en cuenta la disposición adicional 6 de la citada Ley orgánica en cuanto a la prórroga de servicio activo de Fiscales y Letrados de la Administración de Justicia y la disposición transitoria 9 en cuanto al plazo de solicitud para la prolongación de la permanencia en el servicio activo. Se modifica por el art. 2.2 de la Ley Orgánica 7/1992, de 20 de noviembre. Ref. BOE-A-1992-25817
+
+Artículo 387.
+1. Cuando en un Juez o Magistrado se apreciare incapacidad permanente, la Sala de Gobierno respectiva, por sí, a instancia del Ministerio Fiscal o del interesado, formulará propuesta de jubilación al Consejo General del Poder Judicial.
+2. El expediente de jubilación por incapacidad permanente podrá ser iniciado, asimismo, por el Consejo General de oficio o a instancia del Ministerio Fiscal.
+3. Los jubilados por incapacidad permanente podrán ser rehabilitados y volver al servicio activo si acreditaren haber desaparecido la causa que hubiere motivado la jubilación.
+
+Artículo 388.
+Los procedimientos de separación, traslado, jubilación por incapacidad permanente y rehabilitación se formarán con audiencia del interesado e informe del Ministerio Fiscal y de la Sala de Gobierno respectiva, sin perjuicio de las demás justificaciones que procedan, y se resolverán por el Consejo General del Poder Judicial.
+
+## Ficha `sub_div_026` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:045f438eed95 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 389.
+El cargo de Juez o Magistrado es incompatible:
+1.º Con el ejercicio de cualquier otra jurisdicción ajena a la del Poder Judicial.
+2.º Con cualquier cargo de elección popular o designación política del Estado, Comunidades Autónomas, Provincias y demás entidades locales y organismos dependientes de cualquiera de ellos.
+3.º Con los empleos o cargos dotados o retribuidos por la Administración del Estado, las Cortes Generales, la Casa Real, Comunidades Autónomas, Provincias, Municipios y cualesquiera entidades, organismo o empresas dependientes de unos u otras.
+4.º Con los empleos de todas clases en los Tribunales y Juzgados de cualquier orden jurisdiccional.
+5.º Con todo empleo, cargo o profesión retribuida, salvo la docencia o investigación jurídica, así como la producción y creación literaria, artística, científica y técnica, y las publicaciones derivadas de aquélla, de conformidad con lo dispuesto en la legislación sobre incompatibilidades del personal al servicio de las Administraciones Públicas.
+6.º Con el ejercicio de la Abogacía y de la Procuraduría.
+7.º Con todo tipo de asesoramiento jurídico, sea o no retribuido.
+8.º Con el ejercicio de toda actividad mercantil, por sí o por otro.
+9.º Con las funciones de Director, Gerente, Administrador, Consejero, socio colectivo o cualquier otra que implique intervención directa, administrativa o económica en sociedades o empresas mercantiles, públicas o privadas, de cualquier género.
+
+Artículo 390.
+1. Los que ejerciendo cualquier empleo, cargo o profesión de los expresados en el artículo anterior fueren nombrados Jueces o Magistrados, deberán optar, en el plazo de ocho días, por uno u otro cargo, o cesar en el ejercicio de la actividad incompatible.
+2. Quienes no hicieren uso de dicha opción en el indicado plazo se entenderá que renuncian al nombramiento judicial.
+
+Artículo 391
+No podrán pertenecer a una misma Sala de Justicia o Audiencia Provincial, Magistrados que estuvieren unidos por vínculo matrimonial o situación de hecho equivalente, o tuvieren parentesco entre sí dentro del segundo grado de consanguinidad o afinidad, salvo que, por previsión legal o por aplicación de lo dispuesto en los artículos 155 y 198.1 de esta Ley existieren varias secciones, en cuyo caso podrán integrarse en secciones diversas, pero no formar Sala juntos.
+Tampoco podrán pertenecer a una misma Sala de Gobierno Jueces o Magistrados unidos entre sí por cualquiera de los vínculos a que se refiere el párrafo anterior. Esta disposición es aplicable a los Presidentes.
+Se modifica por el art. 12 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Se modifica el apartado 3 por el art. 3.7 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
+
+Artículo 392
+1. Los Jueces o Magistrados no podrán intervenir en la resolución de recursos relativos a resoluciones dictadas por quienes tengan con ellos alguna de las relaciones a que hace referencia el artículo anterior, ni en fases ulteriores del procedimiento que, por su propia naturaleza, impliquen una valoración de lo actuado anteriormente por ellas.
+En virtud de este principio, además de la obligación de abstención, siempre que concurra cualquiera de los vínculos a que se refiere el artículo anterior, son incompatibles:
+a) Los Jueces de Instrucción con los Jueces unipersonales de lo Penal que hubieran de conocer en juicio oral de lo instruido por ellos y con los Magistrados de la Sección que se hallen en el mismo caso.
+b) Los Magistrados de cualquier Sala de Justicia, constituya o no sección orgánica, a la que se halle atribuido el conocimiento de los recursos respecto de las resoluciones de un órgano jurisdiccional, cualquiera que sea el orden a que pertenezca, con los Jueces o Magistrados de dicho órgano. Se exceptúan de esta incompatibilidad las Salas y Secciones del Tribunal Supremo.
+2. Serán incompatibles cuando concurra entre ellas cualquiera de las relaciones a que se refiere el artículo anterior:
+a) Los Presidentes y Magistrados de la Sala de lo Penal de la Audiencia Nacional y los de las Audiencias Provinciales, respecto de los miembros del Ministerio Fiscal de la correspondiente Fiscalía, salvo cuando en la Audiencia Provincial hubiere más de tres secciones.
+b) Los Presidentes y Magistrados de la Sala de lo Civil y Penal respecto del Fiscal Jefe y Teniente Fiscal de dicho órgano.
+c) Los Jueces de Instrucción y los Jueces unipersonales de lo Penal, respecto de los Fiscales destinados en Fiscalías en cuyo ámbito territorial ejerzan su jurisdicción, con excepción de los Partidos donde existan más de cinco órganos de la clase que se trate.
+d) Los Presidentes, Magistrados y Jueces respecto de los Secretarios y demás personal al servicio de la Administración de Justicia que dependan de ellos directamente.
+Se modifica por el art. 12 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 393.
+No podrán los jueces, juezas, magistrados y magistradas desempeñar su cargo:
+1. En los Tribunales donde ejerzan habitualmente, como abogado, abogada, procurador o procuradora, su cónyuge o un pariente dentro del segundo grado de consanguinidad o afinidad. Esta incompatibilidad no será aplicable en las poblaciones donde las Secciones Civiles y de Instrucción de los Tribunales de Instancia que constituyan Secciones Únicas cuenten con diez o más plazas judiciales o donde existan Salas con tres o más Secciones.
+2. En una Audiencia Provincial o Tribunal de Instancia que comprenda dentro de su circunscripción territorial una población en la que, por poseer el mismo, su cónyuge o parientes de segundo grado de consanguinidad intereses económicos, tengan arraigo que pueda obstaculizarles el imparcial ejercicio de la función jurisdiccional. Se exceptúan las poblaciones superiores a cien mil habitantes en las que radique la sede del órgano jurisdiccional.
+3. En una Audiencia o en la plaza concreta de la Sección del Tribunal de Instancia donde hayan ejercido la abogacía o el cargo de procurador o procuradora en los dos años anteriores a su nombramiento.
+Se modifica por el art. 1.75 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Redactado el apartado 3 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+## Ficha `sub_div_027` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:462ef76371bc · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 394.
+1. Cuando un nombramiento dé lugar a una situación de incompatibilidad de las previstas en los artículos anteriores quedará el mismo sin efecto y se destinará con carácter forzoso al Juez o Magistrado, sin perjuicio de la responsabilidad disciplinaria en que hubiera podido incurrirse.
+2. Cuando la situación de incompatibilidad apareciere en virtud de circunstancias sobrevenidas, el Consejo General del Poder Judicial procederá al traslado forzoso del Juez o Magistrado, en el caso del número 1 del artículo anterior, o del último nombrado en los restantes. En su caso podrá proponer al Gobierno el traslado del miembro del Ministerio Fiscal incompatible, si fuera de menor antigüedad en el cargo. El destino forzoso será a cargo que no implique cambio de residencia si existiera vacante, y en tal caso ésta no será anunciada a concurso de provisión.
+Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+Artículo 395.
+No podrán los Jueces o Magistrados pertenecer a partidos políticos o sindicatos o tener empleo al servicio de los mismos, y les estará prohibido:
+1.º Dirigir a los poderes, autoridades y funcionarios públicos o Corporaciones oficiales felicitaciones o censuras por sus actos, ni concurrir, en su calidad de miembros del Poder Judicial, a cualesquiera actos o reuniones públicos que no tengan carácter judicial, excepto aquéllas que tengan por objeto cumplimentar al Rey o para las que hubieran sido convocados o autorizados a asistir por el Consejo General del Poder Judicial.
+2.º Tomar en las elecciones legislativas o locales más parte que la de emitir su voto personal. Esto no obstante, ejercerán las funciones y cumplimentarán los deberes inherentes a sus cargos.
+Redactado el punto 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+Artículo 396.
+Los Jueces y Magistrados no podrán revelar los hechos o noticias referentes a personas físicas o jurídicas de los que hayan tenido conocimiento en el ejercicio de sus funciones.
+
+Artículo 397.
+La competencia para la autorización, reconocimiento o denegación de compatibilidades, con arreglo a lo dispuesto en este capítulo, corresponde al Consejo General del Poder Judicial, previo informe del Presidente del Tribunal o Audiencia respectiva.
+
+Artículo 398.
+1. Los Jueces y Magistrados en servicio activo sólo podrán ser detenidos por orden de Juez competente o en caso de flagrante delito. En este último caso se tomarán las medidas de aseguramiento indispensables y se entregará inmediatamente el detenido al Juez de Instrucción más próximo.
+2. De toda detención se dará cuenta, por el medio mas rápido, al Presidente del Tribunal o de la Audiencia de quien dependa el Juez o Magistrado. Se tomarán por la autoridad judicial que corresponda las prevenciones que procedan para atender a la sustitución del detenido.
+
+Artículo 399.
+1. Las autoridades civiles y militares se abstendrán de intimar a los Jueces y Magistrados y de citarlos para que comparezcan a su presencia.
+Cuando una Autoridad civil o militar precise de datos o declaraciones que pueda facilitar un Juez o Magistrado, y que no se refieran a su cargo o función, se solicitarán por escrito o se recibirán en el despacho oficial de aquél, previo aviso.
+2. Cuando se trate de auxilio o cooperación por razón del cargo o de la función jurisdiccional, se prestará sin tardanza, salvo que el acto a ejecutar no esté legalmente permitido o se perjudique la competencia propia del Juez o Tribunal. La denegación se comunicará a la autoridad peticionaria con expresión suficiente de la razón que la justifique.
+
+Artículo 400.
+Cuando en la instrucción de una causa penal fuere necesaria la declaración de un Juez o Magistrado, y esta pudiera prestarse legalmente, no podrá excusarse aquél de hacerlo. Si la autoridad judicial que hubiera de recibir la declaración fuere de categoría inferior, acudirá al despacho oficial del Juez o Magistrado, previo aviso, señalándose día y hora.
+
+Artículo 401.
+De acuerdo con lo establecido en el artículo 127 de la Constitución, se reconoce el derecho de libre asociación profesional de jueces y magistrados integrantes de la Carrera Judicial, que se ejercerá de acuerdo con las reglas siguientes:
+1.ª Las asociaciones de jueces y magistrados tendrán personalidad jurídica y plena capacidad para el cumplimiento de sus fines.
+2.ª Podrán tener como fines lícitos la defensa de los intereses profesionales de sus miembros en todos los aspectos y la realización de actividades encaminadas al servicio de la Justicia en general. No podrán llevar a cabo actividades políticas ni tener vinculaciones con partidos políticos o sindicatos.
+3.ª Las asociaciones de jueces y magistrados deberán tener ámbito nacional, sin perjuicio de la existencia de secciones cuyo ámbito coincida con el de un Tribunal Superior de Justicia.
+4.ª Los jueces y magistrados podrán libremente asociarse o no a asociaciones profesionales.
+5.ª Sólo podrán formar parte de las mismas quienes ostenten la condición de jueces y magistrados en servicio activo. Ningún juez o magistrado podrá estar afiliado a más de una asociación profesional.
+6.ª Las asociaciones profesionales de jueces y magistrados integrantes de la Carrera Judicial quedarán válidamente constituidas desde que se inscriban en el registro que será llevado al efecto por el Consejo General del Poder Judicial. La inscripción se practicará a solicitud de cualquiera de los promotores, a la que se acompañará el texto de los estatutos y una relación de afiliados.
+Sólo podrá denegarse la inscripción cuando la asociación o sus estatutos no se ajustaren a los requisitos legalmente exigidos.
+7.ª Los estatutos deberán expresar, como mínimo, las siguientes menciones:
+a) Nombre de la asociación.
+b) Fines específicos.
+c) Organización y representación de la asociación. Su estructura interna y funcionamiento deberán ser democráticos.
+d) Régimen de afiliación.
+e) Medios económicos y régimen de cuotas.
+f) Formas de elegirse los cargos directivos de la asociación.
+8.ª La suspensión o disolución de las asociaciones profesionales quedará sometida al régimen establecido para el derecho de asociación en general.
+9.ª Serán de aplicación supletoria las normas reguladoras del derecho de asociación en general.
+Se modifica por el art. único.109 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactados los puntos 7 y 8 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+## Ficha `sub_div_028` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:a0b942f54845 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
+Artículo 402.
+1. El Estado garantiza la independencia económica de los Jueces y Magistrados mediante una retribución adecuada a la dignidad de la función jurisdiccional.
+2. También garantizará un régimen de Seguridad Social que proteja a los Jueces y Magistrados y a sus familiares durante el servicio activo y la jubilación.
+
+Artículo 403.
+1. El régimen de retribuciones de los jueces y magistrados se inspirará en los principios de objetividad, equidad, transparencia y estabilidad, atendiendo para su fijación a la dedicación a la función jurisdiccional, a la categoría y al tiempo de prestación de servicios. Se retribuirá, además, la responsabilidad del cargo y el puesto de trabajo.
+2. En todo caso, las retribuciones de los jueces y magistrados estarán integradas, con carácter general, por un componente fijo y otro variable por objetivos, que valore específicamente su rendimiento individual.
+3. Las retribuciones fijas, que se descompondrán en básicas y complementarias, remunerarán la categoría y antigüedad en la carrera judicial de cada uno de sus miembros, así como las características objetivas de las plazas que ocupen.
+Son retribuciones básicas el sueldo y la antigüedad. Son retribuciones complementarias el complemento de destino, el complemento específico y el complemento de carrera profesional.
+4. Las retribuciones variables por objetivos estarán vinculadas al rendimiento individual acreditado por cada juez o magistrado en el desempeño de sus funciones jurisdiccionales y profesionales.
+5. Asimismo, los jueces y magistrados podrán percibir retribuciones especiales por servicios de guardia, servicios extraordinarios sin relevación de funciones y sustituciones.
+6. Una ley desarrollará, conforme a lo previsto en los apartados anteriores, las retribuciones de los miembros de la carrera judicial.
+Se modifica el apartado 3 por el art. único.22 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica por el art. único.110 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+Artículo 404.
+Junto a las demás partidas correspondientes a retribuciones de jueces, juezas, magistrados y magistradas los Presupuestos Generales del Estado contendrán una consignación anual para la dotación de los jueces y juezas de paz, otras atenciones de personal judicial a que den lugar los preceptos de esta ley y demás exigencias de la Administración de Justicia.
+Se modifica por el art. 1.76 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.111 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+Artículo 404 bis.
+De conformidad con el principio de supremacía jurisdiccional que se recoge en el artículo 123 de la Constitución y de acuerdo con el carácter de magistratura de ejercicio contemplado en la presente Ley, las remuneraciones de los Magistrados del Tribunal Supremo se establecerán en cuantía similar a las de los titulares de otros altos Órganos Constitucionales, atendiendo a la naturaleza de sus funciones.
+Se añade por el art. 5.8 de la Ley Orgánica 5/1997, de 4 de diciembre. Ref. BOE-A-1997-26034
+
 Artículo 541.
 1. Sin perjuicio de las funciones encomendadas a otros órganos, el Ministerio Fiscal tiene por misión promover la acción de la Justicia en defensa de la legalidad, de los derechos de los ciudadanos y del interés público tutelado por la ley, de oficio o a petición de los interesados, así como velar por la independencia de los tribunales y procurar ante éstos la satisfacción del interés social.
 2. El Ministerio Fiscal se regirá por lo que disponga su Estatuto Orgánico.
 Se añade por el art. único.125 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
-
-## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:67f8d7673d4c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
 
 Artículo 541 bis.
 La Fiscalía Europea será responsable de investigar y ejercer la acción penal ante el órgano de enjuiciamiento competente en primera instancia y vía de recurso contra los autores y demás partícipes en los delitos que perjudiquen los intereses financieros de la Unión Europea en los que, con arreglo al Reglamento (UE) 2017/1939 del Consejo, de 12 de octubre de 2017, ejerza de forma efectiva su competencia.
@@ -191,6 +940,9 @@ Artículo 542.
 2. En su actuación ante los juzgados y tribunales, los abogados son libres e independientes, se sujetarán al principio de buena fe, gozarán de los derechos inherentes a la dignidad de su función y serán amparados por aquéllos en su libertad de expresión y defensa.
 3. Los abogados deberán guardar secreto de todos los hechos o noticias de que conozcan por razón de cualquiera de las modalidades de su actuación profesional, no pudiendo ser obligados a declarar sobre los mismos.
 Se añade por el art. único.125 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+## Ficha `sub_div_029` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:600249bbf030 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 543.
 1. Corresponde exclusivamente a los procuradores la representación de las partes en todo tipo de procesos, salvo cuando la ley autorice otra cosa.
@@ -220,9 +972,6 @@ Artículo 547.
 La función de la Policía Judicial comprende el auxilio a los juzgados y tribunales y al Ministerio Fiscal en la averiguación de los delitos y en el descubrimiento y aseguramiento de los delincuentes. Esta función competerá, cuando fueren requeridos para prestarla, a todos los miembros de las Fuerzas y Cuerpos de Seguridad, tanto si dependen del Gobierno central como de las comunidades autónomas o de los entes locales, dentro del ámbito de sus respectivas competencias.
 Se añade por el art. único.125 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e384dbe83967 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
-
 Artículo 548.
 1. Se establecerán unidades de Policía Judicial que dependerán funcionalmente de las autoridades judiciales y del Ministerio Fiscal en el desempeño de todas las actuaciones que aquéllas les encomienden.
 2. Por ley se fijará la organización de estas unidades y los medios de selección y régimen jurídico de sus miembros.
@@ -238,6 +987,9 @@ e) Cualesquiera otras de la misma naturaleza en que sea necesaria su cooperació
 2. En ningún caso podrán encomendarse a los miembros de dichas unidades la práctica de actuaciones que no sean las propias de la Policía Judicial o las derivadas de las mismas.
 Se añade por el art. único.125 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
+## Ficha `sub_div_030` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:4fba1154b47a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+
 Artículo 550.
 1. En las funciones de investigación penal, la Policía Judicial actuará bajo la dirección de los juzgados y tribunales y del Ministerio Fiscal.
 2. Los funcionarios de Policía Judicial a quienes se hubiera encomendado una actuación o investigación concreta dentro de las competencias a que se refiere el artículo 547 de esta ley, no podrán ser removidos o apartados hasta que finalice la misma o, en todo caso, la fase del procedimiento judicial que la originó, si no es por decisión o con la autorización del juez o fiscal competente.
@@ -252,8 +1004,8 @@ Artículo 559.
 Los Presidentes y demás órganos de gobierno de Juzgados y Tribunales, en el ejercicio de sus funciones gubernativas, están subordinados al Consejo General del Poder Judicial.
 Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
-## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:feb0e603e9f6 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_031` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:feb0e603e9f6 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 560.
 
@@ -353,15 +1105,15 @@ El Ministerio Fiscal será oído cuando le afecte la materia sobre la que verse 
 
 3. (Suprimido)
 
-## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2782ea5a2a5b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_032` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:2782ea5a2a5b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 4. Cuando en el ejercicio de las atribuciones legalmente previstas en este artículo el Consejo General del Poder Judicial adopte medidas que comporten un incremento de gasto, será preciso informe favorable de la Administración competente que deba soportar dicho gasto.
 
 Se modifica el apartado 1.19ª por la disposición final 3.14 de la Ley Orgánica 7/2021, de 26 de mayo. Ref. BOE-A-2021-8806#df-3 Se modifica el apartado 1 y se suprime el 3 por el art. único.44 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
-## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:cd3846ce61ea · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_033` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:cd3846ce61ea · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 561.
 1. Se someterán a informe del Consejo General del Poder Judicial los anteproyectos de ley y disposiciones generales que versen sobre las siguientes materias:
@@ -398,8 +1150,8 @@ Artículo 564.
 Fuera de los supuestos previstos en el artículo anterior, sobre el Presidente del Tribunal Supremo y los Vocales del Consejo General del Poder Judicial no recaerá deber alguno de comparecer ante las Cámaras por razón de sus funciones.
 Se modifica por el art. único.47 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Véase la Sentencia del TC 191/2016, de 15 de noviembre, según la cual hay que entender que el artículo 564 es constitucional interpretado de conformidad con lo razonado en su fundamento jurídico 6. Ref. BOE-A-2016-12361. Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
-## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:3eebb6eebefd · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_034` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:3eebb6eebefd · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 565.
 1. Para el ejercicio de las atribuciones que tiene encomendadas, el Consejo General del Poder Judicial, en ejercicio de su autonomía como órgano constitucional, elaborará su presupuesto.
@@ -432,8 +1184,8 @@ b) la apertura del plazo de presentación de candidaturas para la designación d
 El Presidente del Tribunal Supremo dará cuenta al Pleno del Consejo General del Poder Judicial de los referidos actos en la primera sesión ordinaria que se celebre tras su realización.
 Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
-## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:6a8bb3d2986f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_035` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:6a8bb3d2986f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 569.
 1. Los Vocales del Consejo General del Poder Judicial serán nombrados por el Rey mediante Real Decreto, tomarán posesión de su cargo prestando juramento o promesa ante el Rey y celebrarán a continuación su sesión constitutiva.
@@ -476,8 +1228,8 @@ g) Condiciones accesorias para el ejercicio de los derechos y deberes que confor
 2. Sin perjuicio de lo dispuesto en el apartado anterior, el Consejo en funciones podrá realizar aquellas otras actuaciones que sean indispensables para garantizar el funcionamiento ordinario del órgano.
 Se modifica el apartado 1 por el art. único.1 de la Ley Orgánica 8/2022, de 27 de julio. Ref. BOE-A-2022-12579#au Se añade por el art. único.1 de la Ley Orgánica 4/2021, de 29 de marzo. Ref. BOE-A-2021-4907#au
 
-## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:0b5c1ac7aa4a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_036` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:0b5c1ac7aa4a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 571.
 1. El cese anticipado de los Vocales del Consejo General del Poder Judicial dará lugar a su sustitución, procediendo el Presidente del Tribunal Supremo y del Consejo General del Poder Judicial a ponerlo en conocimiento de la Cámara competente para que proceda a la propuesta de nombramiento de un nuevo Vocal conforme a lo establecido en el artículo 567.4 de la presente Ley Orgánica.
@@ -520,8 +1272,8 @@ Artículo 577.
 2. El conocimiento del recurso contencioso-administrativo corresponderá a la Sala de lo Contencioso-Administrativo del Tribunal Supremo, que deberá resolver en el plazo de tres días desde su interposición.
 Se modifica el apartado 1 por el art. único.111 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
-## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e95dabbbfd17 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_037` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:e95dabbbfd17 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 578.
 1. Transcurridos, en su caso, los plazos señalados en el artículo anterior, el Presidente del Tribunal Supremo y del Consejo General del Poder Judicial remitirá las candidaturas definitivamente admitidas a los Presidentes del Congreso y del Senado, a fin de que ambas Cámaras procedan a la designación de los Vocales del turno judicial conforme a lo previsto en el artículo 567 de la presente Ley Orgánica.
@@ -557,8 +1309,8 @@ Artículo 583.
 La responsabilidad civil y penal de los miembros del Consejo General del Poder Judicial se exigirá por los trámites establecidos para los Magistrados del Tribunal Supremo.
 Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
-## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e1688a1781b1 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_038` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:e1688a1781b1 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 584.
 Los Vocales del Consejo General del Poder Judicial no podrán ser promovidos mientras dure su mandato a la categoría de Magistrado del Tribunal Supremo o a Magistrado del Tribunal Constitucional, ni nombrados para cualquier cargo de la carrera judicial de libre designación o en cuya provisión concurra apreciación de méritos.
@@ -568,8 +1320,8 @@ Artículo 584 bis.
 Los miembros del Consejo General del Poder Judicial percibirán la retribución que se fije como única y exclusiva en atención a la importancia de su función en la Ley de Presupuestos Generales del Estado.
 Se modifica por el art. único.51 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se añade por el art. único.6 de la Ley Orgánica 4/2014, de 11 de julio. Ref. BOE-A-2014-7368.
 
-## Ficha `sub_div_015` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:c90c9403c116 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_039` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:c90c9403c116 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo primero
 El Ministerio Fiscal tiene por misión promover la acción de la justicia en defensa de la legalidad, de los derechos de los ciudadanos y del interés público tutelado por la ley, de oficio o a petición de los interesados, así como velar por la independencia de los Tribunales, y procurar ante éstos la satisfacción del interés social.
@@ -600,8 +1352,8 @@ Para el cumplimiento de las misiones establecidas en el artículo 1, corresponde
 Con carácter general, la intervención del fiscal en los procesos podrá producirse mediante escrito o comparecencia. También podrá producirse a través de medios tecnológicos, siempre que aseguren el adecuado ejercicio de sus funciones y ofrezcan las garantías precisas para la validez del acto de que se trate. La intervención del fiscal en los procesos no penales, salvo que la ley disponga otra cosa o actúe como demandante, se producirá en último lugar.
 Se modifica el apartado 4 por la disposición final 1.1 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df Se modifican los apartados 5, 10 y 11 por el art. único.2 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica por el art. único.1 de la Ley 14/2003, de 26 de mayo. Ref. BOE-A-2003-10523 Se modifica el apartado 5 por el art. único.1 de la Ley 12/2000, de 28 de diciembre. Ref. BOE-A-2000-24264
 
-## Ficha `sub_div_016` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:610d8a6007ee · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_040` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:610d8a6007ee · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo cuarto
 El Ministerio Fiscal, para el ejercicio de sus funciones, podrá:
@@ -637,8 +1389,8 @@ Uno. El Gobierno podrá interesar del Fiscal General del Estado que promueva ant
 Dos. La comunicación del Gobierno con el Ministerio Fiscal se hará por conducto del Ministro de Justicia a través del Fiscal General del Estado. Cuando el Presidente del Gobierno lo estimo necesario podrá dirigirse directamente al mismo.
 El Fiscal General del Estado, oída la Junta de Fiscales de Sala del Tribunal Supremo, resolverá sobre la viabilidad o procedencia de las actuaciones interesadas y expondrá su resolución al Gobierno de forma razonada. En todo caso, el acuerdo adoptado se notificará a quien haya formulado la solicitud.
 
-## Ficha `sub_div_017` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:46ae8e529b44 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_041` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:46ae8e529b44 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo noveno
 1. El Fiscal General del Estado elevará al Gobierno una memoria anual sobre su actividad, la evolución de la criminalidad, la prevención del delito y las reformas convenientes para una mayor eficacia de la Justicia. En ella se recogerán las observaciones de las memorias que, a su vez, habrán de elevarle los fiscales de los distintos órganos, en la forma y tiempo que reglamentariamente se establezca. De esta memoria se remitirá copia a las Cortes Generales y al Consejo General del Poder Judicial. En todo caso, la citada memoria será presentada por el Fiscal General del Estado a las Cortes Generales en el período ordinario de sesiones más próximo a su presentación pública.
@@ -674,8 +1426,8 @@ n) La Unidad de Protección de Datos del Ministerio Fiscal
 Téngase en cuenta que esta letra n), modificada por la disposición final 5.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-5, entra en vigor el 3 de abril de 2025 según determina su disposición final 38.1. Redacción anterior: "n) La Unidad de Supervisión y Control de Protección de Datos."
 Se modifica la letra n), con efectos de 3 de abril de 2025, por la disposición final 5.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-5 Se añade la letra n) por la disposición final 2.1 de la Ley Orgánica 7/2021, de 26 de mayo. Ref. BOE-A-2021-8806#df-2 Se modifica por el art. único.6 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica el apartado 1 por el art. único.1 de la Ley 10/1995, de 24 de abril. Ref. BOE-A-1995-10066 Se modifica el apartado 1 por el art. 1 de la Ley 5/1988, de 24 de marzo. Ref. BOE-A-1988-8175
 
-## Ficha `sub_div_018` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:aed4300a976c · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_042` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:aed4300a976c · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo trece
 Uno. El Fiscal General del Estado dirige la Fiscalía General del Estado, integrada por la Inspección Fiscal, la Secretaría Técnica, la Unidad de Apoyo, y por los Fiscales de Sala que se determinen en plantilla.
@@ -695,8 +1447,8 @@ El régimen de designación y cese de estos Fiscales de Sala será el previsto e
 El régimen de designación y cese de los fiscales adscritos a los Fiscales de Sala será el previsto en el apartado tres del artículo treinta y seis.
 Se modifica por el art. único.7 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica por el art. único.5 de la Ley 14/2003, de 26 de mayo. Ref. BOE-A-2003-10523
 
-## Ficha `sub_div_019` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:f8371c54f03f · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_043` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:f8371c54f03f · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo catorce
 Uno. El Consejo Fiscal se constituirá, bajo la Presidencia de la persona titular de la Fiscalía General del Estado, por el o la Teniente Fiscal del Tribunal Supremo, el Fiscal Jefe Inspector o la Fiscal Jefa Inspectora y nueve Fiscales pertenecientes a cualquiera de las categorías. Todos los miembros del Consejo Fiscal, excepto la persona titular de la Fiscalía General del Estado, el o la Teniente Fiscal del Tribunal Supremo y el Fiscal Inspector, se elegirán, por un período de cuatro años, atendiendo al principio de presencia equilibrada de mujeres y hombres, de forma que cada uno de los sexos suponga como mínimo el cuarenta por ciento de los Vocales electos, por los miembros del Ministerio Fiscal en servicio activo, constituidos en un único colegio electoral en la forma que reglamentariamente se determine.
@@ -729,8 +1481,8 @@ La Junta de Fiscales Superiores de las Comunidades Autónomas, presidida por el 
 En atención a los asuntos a tratar, podrá ser convocado a la Junta cualquier miembro del Ministerio Fiscal.
 Se modifica por el art. único.10 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica por el art. único.7 de la Ley 14/2003, de 26 de mayo. Ref. BOE-A-2003-10523
 
-## Ficha `sub_div_020` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:725f10fd3826 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_044` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:725f10fd3826 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo diecisiete
 La Fiscalía del Tribunal Supremo, bajo la jefatura del Fiscal General del Estado se integrará, además, con un Teniente Fiscal, los Fiscales de Sala y los Fiscales del Tribunal Supremo que se determinen en la plantilla, los cuales deberán pertenecer a la categoría segunda.
@@ -740,8 +1492,8 @@ b) Dirigirá y coordinará por delegación del Fiscal General del Estado la acti
 Los Fiscales del Tribunal Supremo desempeñarán sus funciones en el ámbito de dicho Tribunal, y en consecuencia disfrutarán de la consideración, tratamiento y régimen retributivo acordes a la relevancia de su cometido y al rango y naturaleza de dicho órgano.
 Se modifica por el art. único.11 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769
 
-## Ficha `sub_div_021` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:2ae7486e93e7 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_045` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:2ae7486e93e7 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo dieciocho
 Las Fiscalías se constituirán y organizarán de acuerdo con las siguientes reglas:
@@ -757,8 +1509,8 @@ También existirá una Sección de Medio Ambiente especializada en delitos relat
 En las Fiscalías Provinciales existirá una Sección contra los delitos de odio, que coordinará o en su caso asumirá directamente la intervención del Ministerio Fiscal en los procedimientos penales relacionados con los delitos de odio y discriminación. En la Sección contra los delitos de odio deberá llevarse un registro de los procedimientos que se sigan relacionados con estos hechos, que permitirá la consulta de los Fiscales cuando conozcan de un procedimiento de los que tienen atribuida la competencia al efecto en cada caso procedente. Estas Secciones podrán constituirse en las Fiscalías de las comunidades autónomas cuando sus competencias, el volumen de trabajo o la mejor organización y prestación del servicio así lo aconsejen.
 Cuatro. Cuando el volumen de asuntos, el número de órganos judiciales dentro de una provincia o la creación de una sección de la Audiencia Provincial en sede distinta de la capital de la misma lo aconsejen, el Fiscal General del Estado, oído el Consejo Fiscal y el Fiscal Superior de la respectiva Comunidad, podrá proponer al Ministro de Justicia la constitución de Fiscalías de Área, que serán dirigidas por un Fiscal Jefe y estarán integradas por los Fiscales que determine la plantilla. Se creará una Fiscalía de Área en todas aquellas localidades en las que exista una Sección desplazada de la Audiencia Provincial, tomando su nombre del lugar de su sede. Las Fiscalías de Área asumirán el despacho de los asuntos correspondientes al ámbito territorial que prevea la norma que las establezca, que pod
 
-## Ficha `sub_div_022` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:a7b1c60932bb · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_046` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:a7b1c60932bb · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 rá comprender uno o varios partidos judiciales.
 Cuando no se den las circunstancias señaladas en el párrafo anterior, pero la dispersión geográfica de los órganos judiciales o la mejor prestación del servicio lo hagan necesario, el Fiscal General del Estado, oído el Consejo Fiscal y el Fiscal Superior de la respectiva Comunidad, podrá proponer al Ministro de Justicia la constitución de Secciones Territoriales de la Fiscalía Provincial que atenderán los órganos judiciales de uno o más partidos de la misma provincia. Dichas Secciones se constituirán por los Fiscales que se determinen en plantilla y estarán dirigidas por un Fiscal Decano que será designado y ejercerá sus funciones en los términos previstos en este Estatuto.
@@ -768,8 +1520,8 @@ La referida plantilla orgánica tendrá en todo caso, las limitaciones que se de
 Seis. Las decisiones referidas a las materias previstas en los apartados números tres, cuatro y Cinco de este precepto deberán contar con el informe previo del órgano competente de la Comunidad Autónoma en materia de medios personales y materiales de la Administración de Justicia.
 Se añade un párrafo al apartado 3 por la disposición final 5.1 de la Ley 15/2022, de 12 de julio. Ref. BOE-A-2022-11589#df-5 Se modifica por el art. único.12 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica el párrafo segundo del apartado 1 por la disposición final 1.1 de la Ley 10/2006, de 28 de abril. Ref. BOE-A-2006-7678 Se modifican los párrafos segundo y tercero del apartado 1 por el art. 71 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760 Se modifica el primer párrafo del apartado 1 por el art. único.8 de la Ley 14/2003, de 26 de mayo. Ref. BOE-A-2003-10523 Se modifica el apartado 1 por el art. único.3 de la Ley 12/2000, de 28 de diciembre. Ref. BOE-A-2000-24264 Se modifica el apartado 1 por el art. único.2 de la Ley 10/1995, de 24 de abril. Ref. BOE-A-1995-10066 Se modifica el párrafo primero del apartado 1 por el art. 2 de la Ley 5/1988, de 24 de marzo. Ref. BOE-A-1988-8175
 
-## Ficha `sub_div_023` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:f66e84a3014e · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_047` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:f66e84a3014e · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo diecinueve
 Uno. La Fiscalía de la Audiencia Nacional es competente para conocer de los asuntos que correspondan a dicho órgano judicial, con excepción de los que resulten atribuidos a otra Fiscalía Especial de acuerdo con las disposiciones de este Estatuto.
@@ -803,8 +1555,8 @@ El Fiscal Jefe de la Fiscalía Especial tendrá, con respecto a los Fiscales as�
 Seis. Para su adecuado funcionamiento, se podrán adscribir a las Fiscalías Especiales unidades de Policía Judicial y cuantos profesionales y expertos sean necesarios para auxiliarlas de manera permanente u ocasional.
 Se modifica por el art. único.14 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica por el art. único.4 de la Ley 10/1995, de 24 de abril. Ref. BOE-A-1995-10066 Se modifica por el art. 4 de la Ley 5/1988, de 24 de marzo. Ref. BOE-A-1988-8175
 
-## Ficha `sub_div_024` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:2be20267e995 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_048` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:2be20267e995 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo veinte
 Uno. En la Fiscalía General del Estado existirá un Fiscal contra la Violencia sobre la Mujer, con categoría de Fiscal de Sala, que ejercerá las siguientes funciones:
@@ -830,8 +1582,8 @@ d) Elaborar semestralmente, y presentar al Fiscal General del Estado, para su re
 Para su adecuada actuación se le adscribirán los profesionales y expertos que sean necesarios para auxiliarlo de manera permanente u ocasional y actuará en coordinación con las entidades, asociaciones y organizaciones legalmente constituidas que tengan entre sus finalidades la defensa y promoción de los derechos humanos y la erradicación de la discriminación.
 Dos ter. En la Fiscalía General del Estado existirá un Fiscal en materia de derechos humanos y memoria democrática, con la categoría de Fiscal de Sala, que ejercerá las siguientes funcion
 
-## Ficha `sub_div_025` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:a29439c00179 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_049` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:a29439c00179 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 es:
 a) Supervisar y coordinar la acción del Ministerio Fiscal en todos los procedimientos y actuaciones a que se refiere la Ley 20/2022, de 19 de octubre, de Memoria Democrática, dando conocimiento al Fiscal Jefe de las fiscalías correspondientes.
@@ -846,13 +1598,13 @@ Cuatro. En la Fiscalía General del Estado, de igual modo, existirá la Unidad d
 Téngase en cuenta que este apartado 4, modificado por la disposición final 5.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-5, entra en vigor el 3 de abril de 2025 según determina su disposición final 38.1 Redacción anterior: "Cuatro. En la Fiscalía General del Estado, de igual modo, existirá la Unidad de Supervisión y Control de Protección de Datos que ejercerá las competencias que corresponden a la autoridad de protección de datos con fines jurisdiccionales sobre el tratamiento de los mismos realizado por el Ministerio Fiscal, de acuerdo con lo establecido en el artículo 236 octies de la Ley Orgánica del Poder Judicial en el ámbito de sus competencias y facultades. Su regulación se remitirá a los términos previstos en la Ley Orgánica del Poder Judicial en cuanto le sea de aplicación. Al frente de la Unidad de Supervisión y Control de Protección de Datos se nombrará por mayoría absoluta del Pleno del Consejo Fiscal una persona titular de la Unidad, de entre juristas de reconocida competencia con al menos quince años de ejercicio profesional y con conocimientos y experiencia acreditados en materia de protección de datos. La duración del mandato de la persona titular de la Unidad de Supervisión y Control de Protección de Datos será de cinco años, no renovable. Durante su mandato permanecerá, en su caso, en situación de servicios especiales y ejercerá exclusivamente las funciones inherentes a su cargo. Sólo podrá ser cesada por incapacidad o incumplimiento grave de sus deberes, apreciados por el Pleno mediante mayoría absoluta. El régimen de incompatibilidades de la persona titular de la Unidad de Supervisión y Control de Protección de Datos será el mismo que el establecido para los Fiscales al servicio de los órganos técnicos de la Fiscalía General del Estado. La persona titular de la Unidad de Supervisión y Control de Protección de Datos deberá ejercer sus funciones con absoluta independencia y neutralidad. La persona titular y el resto de personal adscrito a la Unidad de Supervisión y Control de Protección de Datos estarán sujetos al deber de secreto profesional, tanto durante su mandato como después del mismo, con relación a las informaciones confidenciales de las que hayan tenido conocimiento en el cumplimiento de sus funciones o el ejercicio de sus atribuciones. Este deber de secreto profesional se aplicará en particular a la información que faciliten las personas físicas a la Unidad de Supervisión y Control de Protección de Datos en materia de infracciones de la presente normativa. La composición, organización y funcionamiento de la Unidad de Supervisión y Control de Protección de Datos será regulada reglamentariamente. Se deberá velar porque la Unidad cuente, en todo caso, con todos los medios personales y materiales necesarios para el adecuado ejercicio de sus funciones."
 Se modifica, con efectos de 3 de octubre de 2025, las letras a), d) y e) del apartado 1 y, con efectos de 3 de abril de 2025, el apartado 4, por la disposición final 5.3 de la Ley Orgánica 1/2025, de 2 d
 
-## Ficha `sub_div_026` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:da265f64983f · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_050` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:da265f64983f · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 e enero. Ref. BOE-A-2025-76#df-5 Se añade el apartado Dos ter por la disposición final 1 de la Ley 20/2022, de 19 de octubre. Ref. BOE-A-2022-17099#df Redactado conforme a la corrección de errores publicada en el BOE núm. 32, de 7 de febrero de 2023. Ref. BOE-A-2023-3123 Se añade el apartado Dos bis por la disposición final 5.2 de la Ley 15/2022, de 12 de julio. Ref. BOE-A-2022-11589#df-5 Se añade el apartado 4 por la disposición final 2.2 de la Ley Orgánica 7/2021, de 26 de mayo. Ref. BOE-A-2021-8806#df-2 Se modifica por el art. único.15 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769
 
-## Ficha `sub_div_027` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:f8afdc5f1ec8 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_051` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:f8afdc5f1ec8 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo veintiuno
 Uno. Las Fiscalías del Tribunal Supremo, ante el Tribunal Constitucional, del Tribunal de Cuentas, la Fiscalía Togada, la Fiscalía de la Audiencia Nacional y las Fiscalías Especiales tienen su sede en Madrid y extienden sus funciones a todo el territorio del Estado para los asuntos de su competencia. La Fiscalía del Tribunal Militar Central también tendrá su sede en la capital de España y ejercerá sus funciones ante dicho Tribunal y ante los Juzgados Togados Militares Centrales. Las Fiscalías de los Tribunales Militares Territoriales tendrán su sede donde resida el Tribunal Militar Territorial respectivo y ejercerán las funciones en el ámbito competencial del mismo.
@@ -870,8 +1622,8 @@ Artículo veintiuno bis
 En caso de discrepancias entre la Fiscalía Europea y la Fiscalía española sobre las atribuciones a las que se refiere el artículo 25.6 del Reglamento (UE) 2017/1939 del Consejo, de 12 de octubre de 2017, decidirá definitivamente la persona titular de la Fiscalía General del Estado tras oír a la Junta de Fiscales de Sala, en los términos previstos en el artículo quince de la presente Ley.
 Se añade por la disposición final 1.3 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df
 
-## Ficha `sub_div_028` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:a459686d944d · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_052` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:a459686d944d · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo veintidós
 Uno. El Ministerio Fiscal es único para todo el Estado.
@@ -894,8 +1646,8 @@ Nueve. Los Fiscales Decanos ejercerán la dirección y coordinación de las Secc
 Diez. El Teniente Fiscal de la Fiscalía Provincial, los Fiscales Jefes de Área y los Fiscales Decanos integran la Junta de Coordinación de la Fiscalía Provincial, que será convocada periódicamente y dirigida por el Fiscal Jefe Provincial, con el fin de coordinar la dirección del Ministerio Fiscal en su ámbito territorial.
 Se modifica la letra a) del apartado 5, con efectos de 3 de abril de 2025, por la disposición final 5.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-5 Se modifican los apartados 3 a 5 y se añaden los apartados 6 a 10 por el art. único.17 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica el apartado 5 por el art. 72 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760 Redactado conforme a la corrección de errores publicada en BOE núm. 87, de 12 de abril de 2005. Ref. BOE-A-2005-5835 Se modifica por el art. único.9 de la Ley 14/2003, de 26 de mayo. Ref. BOE-A-2003-10523
 
-## Ficha `sub_div_029` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:944edb489f31 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_053` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:944edb489f31 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo veintitrés
 Los miembros del Ministerio Fiscal son autoridad a todos los efectos y actuarán siempre en representación de la Institución. En cualquier momento de la actividad que un Fiscal esté realizando en cumplimiento de sus funciones o antes de iniciar la que le estuviese asignada en virtud del sistema de distribución de asuntos entre los miembros de la Fiscalía, podrá su superior jerárquico inmediato, mediante resolución motivada, avocar para sí el asunto o designar a otro Fiscal para que lo despache. Si existe discrepancia resolverá el superior jerárquico común a ambos. La sustitución será comunicada en todo caso al Consejo Fiscal, que podrá expresar su parecer.
@@ -921,8 +1673,8 @@ Análogas facultades tendrán los Fiscales Superiores de las Comunidades Autóno
 El Fiscal que reciba una orden o instrucción concerniente al servicio y al ejercicio de sus funciones, referida a asuntos específicos, deberá atenerse a las mismas en sus dictámenes pero podrá desenvolver libremente sus intervenciones orales en lo que crea conveniente al bien de la justicia.
 Se modifica por el art. único.20 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769
 
-## Ficha `sub_div_030` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:3e0bc238d791 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_054` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:3e0bc238d791 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo veintiséis
 El Fiscal General del Estado podrá llamar a su presencia a cualquier miembro del Ministerio Fiscal para recibir directamente sus informes y darle las instrucciones que estime oportunas, trasladando, en este caso, dichas instrucciones al Fiscal Jefe respectivo. El Fiscal General del Estado podrá designar a cualquiera de los miembros del Ministerio Fiscal para que actúe en un asunto determinado, ante cualquiera de los órganos jurisdiccionales en que el Ministerio Fiscal está legitimado para intervenir, oído el Consejo Fiscal.
@@ -969,8 +1721,8 @@ Uno. Los miembros de la Carrera Fiscal están equiparados en honores, categoría
 Dos. En los actos oficiales a que asisten los representantes del Ministerio Fiscal ocuparán el lugar inmediato siguiente al de la autoridad judicial.
 Cuando deban asistir a las reuniones de gobierno de los Tribunales y Juzgados ocuparán el mismo lugar respecto de quien las presida.
 
-## Ficha `sub_div_031` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:ccfb80ba7c8c · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_055` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:ccfb80ba7c8c · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo treinta y cuatro
 Las categorías de la carrera fiscal serán las siguientes:
@@ -997,8 +1749,8 @@ Tres. Será preciso pertenecer a la categoría segunda para servir los restantes
 Cuatro. La plantilla orgánica fijará la categoría necesaria para servir los restantes destinos fiscales dentro de la segunda y de la tercera categoría.
 Se modifica por el art. único.27 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica por el art. único.12 de la Ley 14/2003, de 26 de mayo. Ref. BOE-A-2003-10523 Se añade la letra h) al apartado 1 y se modifica el apartado 3 por el art. único.5 y 6 de la Ley 10/1995, de 24 de abril. Ref. BOE-A-1995-10066 Se añade la letra G) al apartado 1 y se modifican los apartados 2 y 3 por el art. 5 y la disposición adicional 2.3 y 4 de la Ley 5/1988, de 24 de marzo. Ref. BOE-A-1988-8175
 
-## Ficha `sub_div_032` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:e1214aa68681 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_056` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:e1214aa68681 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo treinta y seis
 Sin perjuicio de lo dispuesto en el apartado tres de este artículo, los destinos correspondientes a la categoría primera, el de Fiscal responsable de la Unidad de Protección de Datos, los de Fiscales del Tribunal Supremo, los de Fiscales Superiores de comunidades autónomas y los de Fiscales Jefes se proveerán por el Gobierno, a propuesta del Fiscal General del Estado, de acuerdo con lo previsto en el artículo 13 de este Estatuto. De igual modo serán designados los Tenientes Fiscales de las Fiscalías de las comunidades autónomas y los Fiscales que integren la plantilla de todos aquellos órganos cuyo jefe pertenezca a la categoría primera. Cuando los Estatutos de Autonomía prevean la existencia del Consejo de Justicia de la comunidad autónoma, éste será oído necesariamente con carácter previo al nombramiento del Fiscal Superior de la comunidad autónoma.
@@ -1019,13 +1771,13 @@ Se valorará, como mérito preferente, con arreglo a los criterios que reglament
 Siete. La provisión de destinos de la Fiscalía Jurídico Militar se llevará a cabo con arreglo a lo dispuesto en la Ley Orgánica reguladora de la Competencia y Organización de la Jurisdicción Militar.
 Se modifica el párrafo 1 del apartado 1, con efectos de 3 de abril de 2025, por la disposición final 5.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-5 Se modifica por el art. único.28 de la Le
 
-## Ficha `sub_div_033` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:fda455b1e4f0 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_057` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:fda455b1e4f0 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 y 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica por el art. único.13 de la Ley 14/2003, de 26 de mayo. Ref. BOE-A-2003-10523 Se modifica el apartado 1 por el art. único.7 de la Ley 10/1995, de 24 de abril. Ref. BOE-A-1995-10066 Se modifican los apartados 1 y 2 por el art. 6 y la disposición adicional 2.5 de la Ley 5/1988, de 24 de marzo. Ref. BOE-A-1988-8175
 
-## Ficha `sub_div_034` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:364d9eecddbf · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_058` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:364d9eecddbf · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo treinta y siete
 1. Las vacantes que se produzcan en la categoría primera se cubrirán por ascenso entre fiscales que cuenten, al menos, con 20 años de servicio en la carrera y pertenezcan a la categoría segunda.
@@ -1049,8 +1801,8 @@ Uno. Por disidencias graves con el Fiscal Jefe respectivo por causas a aquéllos
 Dos. Cuando asimismo por causas imputables a ellos tuvieran enfrentamientos graves con el Tribunal.
 El traslado forzoso se dispondrá por el órgano que hubiese acordado su nombramiento en expediente contradictorio, previo informe favorable del Consejo Fiscal.
 
-## Ficha `sub_div_035` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:f14701decf11 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_059` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:f14701decf11 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo cuarenta y uno
 Uno. El Teniente fiscal del Tribunal Supremo, los Fiscales de Sala a que se refieren los artículos Veinte y Treinta y Cinco. Uno k) de este Estatuto y los demás Fiscales Jefes pertenecientes a la primera categoría serán nombrados por un período de cinco años, transcurridos los cuales cesarán en sus cargos, salvo que sean nombrados de nuevo para esa jefatura por sucesivos periodos de idéntica duración. A la expiración del plazo legal, si no fueran confirmados o nombrados para otra jefatura, quedarán adscritos a la Fiscalía del Tribunal Supremo o a cualquiera de las Fiscalías cuyo Jefe pertenezca a la primera categoría, conservando en todo caso su categoría.
@@ -1070,8 +1822,8 @@ Se modifica por la disposición adicional 1 de la Ley Orgánica 9/2000, de 22 de
 Artículo cuarenta y tres
 Para ser nombrado miembro del Ministerio Fiscal se requerirá ser español, mayor de dieciocho años, doctor o licenciado en Derecho y no hallarse comprendido en ninguna da las incapacidades establecidas en la presente ley.
 
-## Ficha `sub_div_036` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:5a415cf7d52f · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_060` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:5a415cf7d52f · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo cuarenta y cuatro
 Están incapacitados para el ejercicio de funciones fiscales:
@@ -1123,8 +1875,8 @@ Los miembros del Ministerio Fiscal gozarán de los permisos y licencias, y del r
 Artículo cincuenta y tres
 El régimen retributivo de los miembros del Ministerio Fiscal se regirá por ley y estarán equiparados en retribuciones a los miembros de la Carrera Judicial. Asimismo gozarán, en los términos legales, de la adecuada asistencia y Seguridad Social.
 
-## Ficha `sub_div_037` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:cd411a36f943 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_061` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:cd411a36f943 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo cincuenta y cuatro
 De acuerdo con lo establecido en el artículo ciento veintisiete de la Constitución se reconoce el derecho de asociación profesional de los Fiscales, que se ejercerá libremente en el ámbito del artículo veintidós de la Constitución y que se ajustará a las reglas siguientes:
@@ -1163,8 +1915,8 @@ La incompatibilidad con el ejercicio de la abogacía se extenderá en todo caso 
 8. Con las funciones de director, gerente, administrador, consejero, socio colectivo o cualquier otra que implique intervención directa, administrativa o económica en sociedades o empresas mercantiles, públicas o privadas de cualquier género.
 Se modifica el apartado 6 por el art. único.32 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica por el art. único.17 de la Ley 14/2003, de 26 de mayo. Ref. BOE-A-2003-10523
 
-## Ficha `sub_div_038` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:5adc1f80eee9 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_062` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:5adc1f80eee9 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo cincuenta y ocho
 Los miembros del Ministerio Fiscal no podrán ejercer sus cargos:
@@ -1208,8 +1960,8 @@ Quince. La ignorancia inexcusable en el cumplimiento de sus deberes.
 Dieciséis. La absoluta y manifiesta falta de motivación en los informes y dictámenes que la precisen de conformidad con las Instrucciones de la Fiscalía General del Estado.
 Se modifica por el art. único.35 de la Ley 24/2007, de 9 de octubre. Ref. BOE-A-2007-17769 Se modifica por el art. único.19 de la Ley 14/2003, de 26 de mayo. Ref. BOE-A-2003-10523
 
-## Ficha `sub_div_039` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:8ca5399789f1 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_063` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:8ca5399789f1 · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo sesenta y tres
 Se consideran faltas graves:
@@ -1245,8 +1997,8 @@ El plazo de prescripción comenzará a contarse desde que la falta se hubiera co
 El plazo de prescripción vuelve a correr si las diligencias o el procedimiento permanecen paralizados durante seis meses por causa no imputable al fiscal sujeto al expediente disciplinario.
 Se modifica por el art. único.22 de la Ley 14/2003, de 26 de mayo. Ref. BOE-A-2003-10523
 
-## Ficha `sub_div_040` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
-<!-- hash:52286a64503a · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T13:45:57.292862 -->
+## Ficha `sub_div_064` — Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.
+<!-- hash:52286a64503a · fuente: BOE legislación consolidada BOE-A-1982-837 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo sesenta y seis
 1. Las sanciones que se pueden imponer a los fiscales por faltas cometidas en el ejercicio de sus cargos son:

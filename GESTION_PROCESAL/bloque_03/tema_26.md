@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 11
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:df2b52f405b5 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:df2b52f405b5 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 795.
 1. Sin perjuicio de lo establecido para los demás procesos especiales, el procedimiento regulado en este Título se aplicará a la instrucción y al enjuiciamiento de delitos castigados con pena privativa de libertad que no exceda de cinco años, o con cualesquiera otras penas, bien sean únicas, conjuntas o alternativas, cuya duración no exceda de diez años, cualquiera que sea su cuantía, siempre que el proceso penal se incoe en virtud de un atestado policial y que la Policía Judicial haya detenido a una persona y la haya puesto a disposición del Juzgado de guardia o que, aun sin detenerla, la haya citado para comparecer ante el Juzgado de guardia por tener la calidad de denunciado en el atestado policial y, además, concurra cualquiera de las circunstancias siguientes:
@@ -28,7 +28,7 @@ Téngase en cuenta que esta actualización, que añade las letras i) y j), estab
 Se añaden las letras i) y j) al apartado 1.2ª, con efectos de 3 de abril de 2025, por el art. 20.15 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se modifica la regla 2ª del apartado 1 por la disposición final 1.2.l) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se modifica por el art. 2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:190a8f7b0319 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:190a8f7b0319 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 796.
 1. Sin perjuicio de cuanto se establece en el Título III del Libro II y de las previsiones del capítulo II del Título II de este Libro, la Policía Judicial deberá practicar en el tiempo imprescindible y, en todo caso, durante el tiempo de la detención, las siguientes diligencias:
@@ -50,7 +50,7 @@ Lo dispuesto en este apartado se entiende sin perjuicio de dar conocimiento inme
 Se modifica el apartado 1.7 por la disposición final 1.4 de la Ley Orgánica 5/2010, de 22 de junio. Ref. BOE-A-2010-9953. Se modifica la regla 4ª del apartado 1 y se añade el apartado 4 por la disposición final 1.2.m) y .n) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se modifica por el art. 2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:80387ba606ba · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:80387ba606ba · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 797.
 1. El juzgado de guardia, tras recibir el atestado policial, junto con los objetos, instrumentos y pruebas que, en su caso, lo acompañen, incoará, si procede, diligencias urgentes. Contra este auto no cabrá recurso alguno. Sin perjuicio de las demás funciones que tiene encomendadas, practicará, cuando resulten pertinentes, las siguientes diligencias, en el orden que considere más conveniente o aconsejen las circunstancias, con la participación activa del Ministerio Fiscal:
@@ -81,7 +81,7 @@ No obstante el detenido, si lo hubiere, habrá de ser puesto a disposición del 
 Se añade por el art. 54 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Redactado conforme a la corrección de errores publicada en BOE núm. 87, de 12 de abril de 2005. Ref. BOE-A-2005-5835.
 
 ## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:3aa622b64aa9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:3aa622b64aa9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 798.
 1. A continuación, el Juez oirá a las partes personadas y al Ministerio Fiscal sobre cuál de las resoluciones previstas en el apartado siguiente procede adoptar. Además, las partes acusadoras y el Ministerio Fiscal podrán solicitar cualesquiera medidas cautelares frente al investigado o, en su caso, frente al responsable civil, sin perjuicio de las que se hayan podido adoptar anteriormente.
@@ -98,7 +98,7 @@ Artículo 799.
 Se modifica por el art. 2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:a219884dc42b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:a219884dc42b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 800.
 1. Cuando el Juez de guardia hubiere acordado continuar este procedimiento, en el mismo acto oirá al Ministerio Fiscal y a las partes personadas para que se pronuncien sobre si procede la apertura del juicio oral o el sobreseimiento y para que, en su caso, soliciten o se ratifiquen en lo solicitado respecto de la adopción de medidas cautelares. En todo caso, si el Ministerio Fiscal y el acusador particular, si lo hubiera, solicitaren el sobreseimiento, el Juez procederá conforme a lo previsto en el artículo 782. Cuando el Ministerio Fiscal o la acusación particular soliciten la apertura del juicio oral, el Juez de guardia procederá conforme a lo previsto en el apartado 1 del artículo 783, resolviendo mediante auto lo que proceda. Cuando se acuerde la apertura del juicio oral, dictará en forma oral auto motivado, que deberá documentarse y no será susceptible de recurso alguno.
@@ -113,7 +113,7 @@ También se acordará la práctica de las citaciones propuestas por el Ministeri
 Se modifican los apartados 2 y 3 por el art. 2.114 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica por el art. 2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621.
 
 ## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:bc506bf951cc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:bc506bf951cc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 801.
 1. Sin perjuicio de la aplicación en este procedimiento del artículo 787, el acusado podrá prestar su conformidad ante el juzgado de guardia y dictar éste sentencia de conformidad, cuando concurran los siguientes requisitos:
@@ -134,7 +134,7 @@ Téngase en cuenta que esta actualización, establecida por el art. 20.16 de la 
 Se modifica, con efectos de 3 de abril de 2025, por el art. 20.16 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se modifica el apartado 2 por el art. 2.116 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica por el art. 2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621.
 
 ## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:2376ae5d16dc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:2376ae5d16dc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 803.
 1. Frente a la sentencia dictada por el Juzgado de lo Penal podrá interponerse recurso de apelación, que se sustanciará conforme a lo previsto en los artículos 790 a 792, con las siguientes especialidades:
@@ -188,7 +188,7 @@ Para que la comparecencia pueda celebrarse, la solicitud de designación de abog
 Se añade por el art. único.9 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
 ## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:09a8b88eb0ca · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:09a8b88eb0ca · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 803 bis h. Comparecencia.
 1. Para la aceptación de la propuesta de sanción el encausado habrá de comparecer en el juzgado de instrucción asistido de letrado.
@@ -230,7 +230,7 @@ La sentencia en la que se acuerde el decomiso será notificada a la persona afec
 Se añade por el art. único.10 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
 ## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:329622fba59d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:329622fba59d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 803 ter d. Incomparecencia del tercero afectado por el decomiso.
 1. La incomparecencia del tercero afectado por el decomiso que fue citado de conformidad con lo dispuesto en esta ley tendrá como efecto su declaración en rebeldía. La rebeldía del tercero afectado se regirá por las normas establecidas por la Ley de Enjuiciamiento Civil respecto al demandado rebelde, incluidas las previstas para las notificaciones, los recursos frente a la sentencia y la rescisión de la sentencia firme a instancia del rebelde, si bien, en caso de rescisión de la sentencia, la misma se limitará a los pronunciamientos que afecten directamente al tercero en sus bienes, derechos o situación jurídica. En tal caso, se remitirá certificación al tribunal que hubiera dictado sentencia en primera instancia, si es distinto al que hubiera dictado la sentencia rescindente y, a continuación, se seguirán las reglas siguientes:
@@ -280,7 +280,7 @@ Artículo 803 ter k. Comparecencia del encausado rebelde o con la capacidad modi
 Se añade por el art. único.10 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
 ## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:9c32f55316b1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:9c32f55316b1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 803 ter l. Demanda de solicitud de decomiso autónomo.
 1. La demanda de decomiso autónomo se presentará por escrito que expresará en apartados separados y numerados:
@@ -333,7 +333,7 @@ Las autoridades y funcionarios de quienes el Ministerio Fiscal recabase su colab
 Se añade por el art. único.10 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
 ## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:673904896d66 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:21.943262 -->
+<!-- hash:673904896d66 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:15.632758 -->
 
 Artículo 803 ter r. Recursos y revisión de la sentencia firme.
 1. Son aplicables en el procedimiento de decomiso autónomo las normas reguladoras de los recursos aplicables al proceso penal abreviado.

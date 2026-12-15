@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 5
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:aab7245000c9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:51.052568 -->
+<!-- hash:aab7245000c9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:45.368777 -->
 
 Artículo 43.
 Cuando la propia Administración autora de algún acto pretenda demandar su anulación ante la Jurisdicción Contencioso-administrativa deberá, previamente, declararlo lesivo para el interés público.
@@ -32,7 +32,7 @@ Téngase en cuenta que la letra e), añadida al apartado 2 por el art. 21.3 de l
 Se añade la letra e) al apartado 2, con efectos desde el 3 de abril de 2025, por el art. 21.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3 Se modifica el apartado 3 por el art. 14.8 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:cc2d810e22bc · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:51.052568 -->
+<!-- hash:cc2d810e22bc · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:45.368777 -->
 
 Artículo 46.
 1. El plazo para interponer el recurso contencioso-administrativo será de dos meses contados desde el día siguiente al de la publicación de la disposición impugnada o al de la notificación o publicación del acto que ponga fin a la vía administrativa, si fuera expreso. Si no lo fuera, el plazo será de seis meses y se contará, para el solicitante y otros posibles interesados, a partir del día siguiente a aquél en que, de acuerdo con su normativa específica, se produzca el acto presunto.
@@ -49,7 +49,7 @@ Téngase en cuenta que la modificación de este apartado 1, establecida por el a
 Se modifica el apartado 1 por el art. 102.6 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 14.9 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_003` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:a5e3e5bd94e2 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:51.052568 -->
+<!-- hash:a5e3e5bd94e2 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:45.368777 -->
 
 Artículo 48.
 1. El letrado o letrada de la Administración de Justicia, al acordar lo previsto en el apartado 1 del artículo anterior, o mediante diligencia si la publicación no fuere necesaria, requerirá a la Administración que le remita el expediente administrativo, ordenándole que practique los emplazamientos previstos en el artículo 49. El expediente se reclamará al órgano autor de la disposición o acto impugnado o a aquél al que se impute la inactividad o vía de hecho.
@@ -68,13 +68,13 @@ De darse la causa de imposibilidad de determinación individualizada de la autor
 Téngase en cuenta que la modificación de estos apartados 1, 4, 5, 7, 8 y el nuevo apartado 11, añadido por el art. 102.7 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "
 
 ## Ficha `sub_div_004` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:d070f4453d97 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:51.052568 -->
+<!-- hash:d070f4453d97 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:45.368777 -->
 
 Artículo 48. 1. El Secretario judicial, al acordar lo previsto en el apartado 1 del artículo anterior, o mediante diligencia si la publicación no fuere necesaria, requerirá a la Administración que le remita el expediente administrativo, ordenándole que practique los emplazamientos previstos en el artículo 49. El expediente se reclamará al órgano autor de la disposición o acto impugnado o a aquél al que se impute la inactividad o vía de hecho. Se hará siempre una copia autentificada de los expedientes tramitados en grados o fases anteriores, antes de devolverlos a su oficina de procedencia. 2... 3... 4. El expediente, original o copiado, se enviará completo, foliado y, en su caso, autentificado, acompañado de un índice, asimismo autentificado, de los documentos que contenga. La Administración conservará siempre el original o una copia autentificada de los expedientes que envíe. Si el expediente fuera reclamado por diversos Juzgados o Tribunales, la Administración enviará copias autentificadas del original o de la copia que conserve. 5. Cuando el recurso contra la disposición se hubiere iniciado por demanda, el Tribunal podrá recabar de oficio o a petición del actor el expediente de elaboración. Recibido el expediente, el Secretario judicial lo pondrá de manifiesto a las partes por cinco días para que formulen alegaciones. 6... 7. Transcurrido el plazo de remisión del expediente sin haberse recibido completo, se reiterará la reclamación y, si no se enviara en el término de diez días contados como dispone el apartado 3, tras constatarse su responsabilidad, previo apercibimiento del Secretario judicial notificado personalmente para formulación de alegaciones, el Juez o Tribunal impondrá una multa coercitiva de trescientos a mil doscientos euros a la autoridad o empleado responsable. La multa será reiterada cada veinte días, hasta el cumplimiento de lo requerido. De darse la causa de imposibilidad de determinación individualizada de la autoridad o empleado responsable, la Administración será la responsable del pago de la multa sin perjuicio de que se repercuta contra el responsable. 8. Contra los autos en los que se acuerde la imposición de multas a las que se refiere el apartado anterior podrá interponerse recurso de súplica(*) en los términos previstos en el artículo 79. 9... 10..."
 Se modifican los apartados 1, 4, 5, 7, 8 y se añade el 11 por el art. 102.7 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican los apartados 1, 5 y 7 por el art. 14.10 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifican los apartados 7 y 8 por el art. 86.1 de la Ley 62/2003, de 30 de diciembre. Ref. BOE-A-2003-23936.
 
 ## Ficha `sub_div_005` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:c1e642cff832 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:51.052568 -->
+<!-- hash:c1e642cff832 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:45.368777 -->
 
 Artículo 49.
 1. La resolución por la que se acuerde remitir el expediente se notificará en los cinco días siguientes a su adopción, a cuantos aparezcan como interesados en él, emplazándoles para que puedan personarse como demandados en el plazo de nueve días. La notificación se practicará con arreglo a lo dispuesto en la Ley que regule el procedimiento administrativo común.

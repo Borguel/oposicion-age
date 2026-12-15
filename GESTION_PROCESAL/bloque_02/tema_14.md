@@ -1,10 +1,10 @@
 # Jurisdicción y competencia. Acumulación de acciones y de procedimientos, concepto. La tramitación de las cuestiones de jurisdicción y competencia. La competencia de los Tribunales Civiles: Objetiva, funcional y territorial, los fueros legales disponibles e indisponibles. Concepto y tramitación.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_02` (Organización y funcionamiento de la Administración de Justicia) · tema: `tema_14`
-- Publicado: sí · fichas: 14
+- Publicado: sí · fichas: 19
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:42068a0f00f8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:42068a0f00f8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 36. Extensión y límites del orden jurisdiccional civil. Falta de competencia internacional.
 1. La extensión y límites de la jurisdicción de los tribunales civiles españoles se determinará por lo dispuesto en la Ley Orgánica del Poder Judicial y en los tratados y convenios internacionales en los que España sea parte.
@@ -38,7 +38,7 @@ Artículo 40. Prejudicialidad penal.
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 5 y 6 por el art. 15.19 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:05f98dc1951c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:05f98dc1951c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 41. Recursos contra la resolución sobre suspensión de las actuaciones por prejudicialidad penal.
 1. Contra la resolución que deniegue la suspensión del asunto civil se podrá interponer recurso de reposición. La solicitud de suspensión podrá, no obstante, reproducirse durante la segunda instancia y, en su caso, durante la tramitación de los recursos extraordinarios por infracción procesal o de casación.
@@ -68,7 +68,7 @@ Artículo 46. Especialización de algunos Juzgados de Primera Instancia.
 Los Juzgados de Primera Instancia a los que, de acuerdo con lo establecido en el artículo 98 de la Ley Orgánica del Poder Judicial, se les haya atribuido el conocimiento específico de determinados asuntos, extenderán su competencia, exclusivamente, a los procesos en que se ventilen aquéllos, debiendo inhibirse a favor de los demás tribunales competentes, cuando el proceso verse sobre materias diferentes. Si se planteara cuestión por esta causa, se sustanciará como las cuestiones de competencia.
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a1f2748e912f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:a1f2748e912f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 47. Competencia de los jueces y juezas de paz.
 1. A los jueces y juezas de paz corresponde el conocimiento, en primera instancia, de los asuntos civiles de cuantía no superior a 150 euros que no estén comprendidos en ninguno de los casos a que, por razón de la materia, se refiere el apartado 1 del artículo 250.
@@ -88,7 +88,7 @@ Artículo 49. Apreciación de la falta de competencia objetiva a instancia de pa
 El demandado podrá denunciar la falta de competencia objetiva mediante la declinatoria.
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:7cc704c25bd9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:7cc704c25bd9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 49 bis. Pérdida de la competencia cuando se produzcan actos de violencia sobre la mujer.
 1. Cuando un juzgado, que esté conociendo en primera instancia de un procedimiento civil, tuviese noticia de la comisión de un acto de violencia de los definidos en el artículo 1 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, que haya dado lugar a la iniciación de un proceso penal o a una orden de protección, tras verificar la concurrencia de los requisitos previstos en el apartado 7 del artículo 89 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, deberá inhibirse, remitiendo los autos en el estado en que se hallen al juez de violencia sobre la mujer que resulte competente, salvo que se haya iniciado materialmente la vista o comparecencia del procedimiento civil contencioso o de jurisdicción voluntaria.
@@ -110,7 +110,7 @@ Artículo 51. Fuero general de las personas jurídicas y de los entes sin person
 2. Los entes sin personalidad podrán ser demandados en el domicilio de sus gestores o en cualquier lugar en que desarrollen su actividad.
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a8c1856e7ef9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:a8c1856e7ef9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 52. Competencia territorial en casos especiales.
 
@@ -157,12 +157,12 @@ Artículo 52. Competencia territorial en casos especiales.
 3. Cuando las normas de los apartados anteriores no fueren de aplicación a los litigios derivados del ejercicio de acciones individuales de consumidores o usuarios será competente, a elección del consumidor o usuario, el tribunal de su domicilio o el tribunal correspondiente conforme a los artículos 50 y 51.
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:cb28f4efcb07 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:cb28f4efcb07 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Se modifica el apartado 1.13º y se añade el 1.13 bis, por la disposición final 1.2 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#df Se modifica el apartado 1.5º, con efectos desde el 3 de septiembre de 2021, por el art. 4.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifica el apartado 2 y se añade el 3 por el art. único.8 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta que el punto 17 del apartado 1 entra en vigor el 30 de junio de 2020. Se añade el punto 17 al apartado 1 por la disposición final 4.1 de la Ley 20/2011, de 21 de julio. Ref. BOE-A-2011-12628#dfcuaa. Se añade el punto 16 al apartado 1 por el art. 1.4 de la Ley 39/2002, de 28 de octubre. Ref. BOE-A-2002-20855
 
 ## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:01871e1f4c20 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:01871e1f4c20 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 53. Competencia territorial en caso de acumulación de acciones y en caso de pluralidad de demandados.
 1. Cuando se ejerciten conjuntamente varias acciones frente a una o varias personas será tribunal competente el del lugar correspondiente a la acción que sea fundamento de las demás; en su defecto, aquel que deba conocer del mayor número de las acciones acumuladas y, en último término, el del lugar que corresponda a la acción más importante cuantitativamente.
@@ -205,7 +205,7 @@ Artículo 62. Apreciación de oficio de la competencia para conocer de los recur
 2. Notificado el auto a que se refiere el apartado anterior, los litigantes dispondrán de un plazo de cinco días para la correcta interposición o anuncio del recurso, que se añadirán al plazo legalmente previsto para dichos trámites. Si sobrepasaren el tiempo resultante sin recurrir en forma, quedará firme la resolución de que se trate.
 
 ## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8444a85bc89d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:8444a85bc89d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 63. Contenido de la declinatoria, legitimación para proponerla y tribunal competente para conocer de ella.
 1. Mediante la declinatoria, el demandado y los que puedan ser parte legítima en el juicio promovido podrán denunciar la falta de jurisdicción del tribunal ante el que se ha interpuesto la demanda, por corresponder el conocimiento de ésta a tribunales extranjeros, a órganos de otro orden jurisdiccional, a árbitros o a mediadores, excepto en los supuestos en que exista un pacto previo entre un consumidor y un empresario de someterse a un procedimiento de resolución alternativa de litigios de consumo y el consumidor sea el demandante.
@@ -230,7 +230,7 @@ Del mismo modo procederá el tribunal si estimase la declinatoria fundada en hab
 Se modifica el párrafo segundo del apartado 2 por la disposición final 3.4 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifica el párrafo segundo del apartado 2 por la disposición final 2.4 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152.
 
 ## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:e45622c9086a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:e45622c9086a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 66. Recursos en materia de competencia internacional, jurisdicción, sumisión a arbitraje o mediación y competencia objetiva.
 1. Contra el auto absteniéndose de conocer por falta de competencia internacional, por pertenecer el asunto a tribunal de otro orden jurisdiccional, por haberse sometido el asunto a arbitraje o a mediación o por falta de competencia objetiva, cabrá recurso de apelación.
@@ -266,7 +266,7 @@ Artículo 71. Efecto principal de la acumulación. Acumulación objetiva de acci
 4. Sin embargo, de lo establecido en el apartado anterior, el actor podrá acumular eventualmente acciones entre sí incompatibles, con expresión de la acción principal y de aquella otra u otras que ejercita para el solo evento de que la principal no se estime fundada.
 
 ## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:4928a9611b1e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:4928a9611b1e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 72. Acumulación subjetiva de acciones.
 Podrán acumularse, ejercitándose simultáneamente, las acciones que uno tenga contra varios sujetos o varios contra uno, siempre que entre esas acciones exista un nexo por razón del título o causa de pedir.
@@ -292,7 +292,7 @@ La acumulación podrá ser solicitada por quien sea parte en cualquiera de los p
 Se modifica por el art. 15.29 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:b7d4aa6c20e2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:b7d4aa6c20e2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 76. Casos en los que procede la acumulación de procesos.
 1. La acumulación de procesos habrá de ser acordada siempre que:
@@ -317,7 +317,7 @@ Téngase en cuenta que esta actualización por la que se renumera el apartado 4 
 Se renumera el apartado 4 como 5 y se añade un apartado 4 por el art. 103.13 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 2 por la disposición final 1.4 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#df Se modifica el apartado 1 por el art. único.10 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica el apartado 1 por el art. 15.31 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_012` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:4e4ad0940603 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:4e4ad0940603 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 78. Improcedencia de la acumulación de procesos. Excepciones.
 1. No procederá la acumulación de procesos cuando el riesgo de sentencias con pronunciamientos o fundamentos contradictorios, incompatibles o mutuamente excluyentes pueda evitarse mediante la excepción de litispendencia.
@@ -355,7 +355,7 @@ Artículo 83. Sustanciación y decisión del incidente de acumulación de proces
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.36 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_013` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:0f0a50a57b82 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:0f0a50a57b82 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 84. Efectos del auto que otorga la acumulación.
 1. Aceptada la acumulación, el tribunal ordenará que los procesos más modernos se unan a los más antiguos, para que continúen sustanciándose en el mismo procedimiento o por los mismos trámites y se decidan en una misma sentencia.
@@ -395,7 +395,7 @@ Artículo 91. Resolución sobre el requerimiento de acumulación.
 2. Si ninguna de las partes personadas ante el tribunal requerido se opusiere a la acumulación o si no alegaren datos o argumentos distintos de los alegados ante el tribunal requirente, el tribunal requerido se abstendrá de impugnar los fundamentos del auto requiriendo la acumulación relativos a la concurrencia de los requisitos establecidos en los artículos 76 y 77, y sólo podrá fundar su negativa al requerimiento en que la acumulación debe hacerse a los procesos pendientes ante el tribunal requerido.
 
 ## Ficha `sub_div_014` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2cb230c2a511 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:59.573571 -->
+<!-- hash:2cb230c2a511 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
 
 Artículo 92. Efectos de la aceptación de la acumulación por el Tribunal requerido.
 1. Aceptado el requerimiento de acumulación, el Letrado de la Administración de Justicia lo notificará de inmediato a quienes fueren partes en el proceso seguido ante el Tribunal requerido, para que en el plazo de diez días puedan personarse ante el Tribunal requirente, al que remitirá los autos, para que, en su caso, sigan su curso ante él.
@@ -433,3 +433,183 @@ Se exceptúan de la acumulación a que se refiere este número los procesos de e
 2. En los casos previstos en el apartado anterior, la acumulación debe solicitarse ante el tribunal que conozca del proceso universal, y hacerse siempre, con independencia de cuáles sean más antiguos, al proceso universal.
 3. La acumulación de procesos, cuando proceda, se regirá, en este caso, por las normas de este capítulo, con las especialidades establecidas en la legislación especial sobre procesos concursales y sucesorios.
 Se modifica el párrafo segundo del apartado 1.2 por la disposición final 3.3 de la Ley 22/2003, de 9 de julio. Ref. BOE-A-2003-13813
+
+## Ficha `sub_div_015` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:2bba475b97be · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
+
+Artículo 99. Ámbito de aplicación de la Ley y principio de legalidad.
+1. En el proceso civil, la abstención y la recusación de Jueces, Magistrados, así como la de los miembros del Ministerio Fiscal, los Letrados de la Administración de Justicia, los peritos y el personal al servicio de la Administración de Justicia, se regirán por lo dispuesto en este Título.
+2. La abstención y, en su caso, la recusación de los indicados en el apartado anterior sólo procederán cuando concurra alguna de las causas señaladas en la Ley Orgánica del Poder Judicial para la abstención y recusación de Jueces y Magistrados.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera
+
+Artículo 100. Deber de abstención.
+1. El Juez o Magistrado en quien concurra alguna de las causas establecidas legalmente se abstendrá del conocimiento del asunto sin esperar a que se le recuse.
+2. El mismo deber tendrán el Letrado de la Administración de Justicia y los funcionarios del Cuerpo de Gestión Procesal y Administrativa, del Cuerpo de Tramitación Procesal y Administrativa o del Cuerpo de Auxilio Judicial, el miembro del Ministerio Fiscal o el perito designado por el Tribunal en quienes concurra alguna de las causas que señala la ley.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.44 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 101. Legitimación activa para recusar.
+En los asuntos civiles únicamente podrán recusar las partes. El Ministerio Fiscal también podrá recusar, siempre que se trate de un proceso en el que, por la naturaleza de los derechos en conflicto, pueda o deba intervenir.
+Téngase en cuenta, para su aplicación, la disposición final 17.
+
+Artículo 102. Abstención de Jueces y Magistrados.
+1. La abstención del Magistrado o Juez se comunicará, respectivamente, a la Sección o Sala de la que forme parte o al tribunal al que corresponda la competencia funcional para conocer de recursos contra las sentencias, que resolverá en el plazo de diez días. La comunicación de la abstención se hará por escrito razonado tan pronto como sea advertida la causa que la motive.
+2. La abstención del Juez o Magistrado suspenderá el curso del proceso en tanto no se resuelva sobre ella, suspensión que será acordada por el Letrado de la Administración de Justicia.
+3. Si el Tribunal a que se refiere el apartado 1 de este artículo no estimare justificada la abstención, ordenará al Juez o Magistrado que continúe el conocimiento del asunto, sin perjuicio del derecho de las partes a hacer valer la recusación. Recibida la orden, el Letrado de la Administración de Justicia dictará diligencia de ordenación poniendo fin a la suspensión del proceso.
+4. Si se estimare justificada la abstención por el tribunal competente según el apartado 1, el abstenido dictará auto apartándose definitivamente del asunto y ordenando remitir las actuaciones al que deba sustituirle. Cuando el que se abstenga forme parte de un tribunal colegiado, el auto, que no será susceptible de recurso alguno, lo dictará la Sala o Sección a que pertenezca el que se abstenga.
+En ambos casos, la suspensión del proceso terminará, respectivamente, cuando el sustituto reciba las actuaciones o se integre en la Sala o Sección a que pertenecía el abstenido.
+5. La abstención y la sustitución del Juez o Magistrado que se ha abstenido serán comunicadas a las partes, incluyendo el nombre del sustituto.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y 3 por el art. 15.45 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 103. Abstención de los Letrados de la Administración de Justicia.
+La abstención de los Letrados de la Administración de Justicia se regirá por las normas establecidas en la Ley Orgánica del Poder Judicial.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.46 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 104. Abstención de los funcionarios pertenecientes a los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial.
+1. La abstención de los funcionarios pertenecientes a los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa, y Auxilio Judicial se comunicará por escrito motivado a quien sea competente para dictar la resolución que ponga término al pleito o causa en la respectiva instancia, que decidirá sobre su procedencia.
+2. En caso de ser estimada la abstención, el funcionario en quien concurra causa legal será reemplazado en el proceso por quien legalmente deba sustituirle. De ser desestimada, habrá de continuar actuando en el asunto.
+Se modifica por el art. 15.47 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+## Ficha `sub_div_016` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:ca0654a8db04 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
+
+Artículo 105. Abstención de los peritos.
+1. El perito designado por el Juez, Sección o Sala que conozca del asunto o, en su caso, por el Letrado de la Administración de Justicia, deberá abstenerse si concurre alguna de las causas legalmente previstas. La abstención podrá ser oral o escrita, siempre que esté debidamente justificada.
+2. Si la causa de abstención existe al tiempo de ser designado, el perito no aceptará el cargo, y será sustituido en el acto por el perito suplente, cuando éste hubiere sido designado. Si el perito suplente también se negare a aceptar el cargo, por concurrir en él la misma u otra causa de abstención, se aplicará lo dispuesto en el apartado 2 del artículo 342 de esta ley. Si la causa es conocida o se produce después de la aceptación del cargo de perito, la abstención se decidirá, previa audiencia de las partes, por quien haya realizado la designación. Contra la resolución que se dicte no se dará recurso alguno.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.48 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 106. Abstención de los miembros del Ministerio Fiscal.
+La abstención de los miembros del Ministerio Fiscal se regirá por las normas establecidas en su Estatuto Orgánico.
+Téngase en cuenta, para su aplicación, la disposición final 17.
+
+Artículo 107. Tiempo y forma de proponer la recusación.
+1. La recusación deberá proponerse tan pronto como se tenga conocimiento de la causa en que se funde, pues, en otro caso, no se admitirá a trámite. Concretamente, se inadmitirán las recusaciones:
+1.º Cuando no se propongan en el plazo de diez días desde la notificación de la primera resolución por la que se conozca la identidad del Juez o Magistrado a recusar, si el conocimiento de la concurrencia de la causa de recusación fuese anterior a aquél.
+2.º Cuando se propusieren, pendiente ya un proceso, si la causa de recusación se conociese con anterioridad al momento procesal en que la recusación se proponga.
+2. La recusación se propondrá por escrito que deberá expresar concreta y claramente la causa legal y los motivos en que se funde, acompañando un principio de prueba sobre los mismos. Este escrito estará firmado por el abogado y por procurador si intervinieran en el pleito, y por el recusante, o por alguien a su ruego, si no supiera firmar. En todo caso, el procurador deberá acompañar poder especial para la recusación de que se trate. Si no intervinieren procurador y abogado, el recusante habrá de ratificar la recusación ante el Secretario del tribunal de que se trate.
+3. Formulada la recusación, se dará traslado a las demás partes del proceso para que, en el plazo común de tres días, manifiesten si se adhieren o se oponen a la causa de recusación propuesta o si, en aquel momento, conocen alguna otra causa de recusación. La parte que no proponga recusación en dicho plazo, no podrá hacerlo con posterioridad, salvo que acredite cumplidamente que, en aquel momento, no conocía la nueva causa de recusación.
+4. En el día hábil siguiente a la finalización del plazo previsto en el apartado anterior, el recusado habrá de pronunciarse sobre si admite o no la causa o causas de recusación formuladas.
+Se modifica el apartado 1 y se añade el apartado 4 por el art. 15.49 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 108. Competencia para instruir los incidentes de recusación.
+1. Instruirán los incidentes de recusación:
+1.º Cuando el recusado sea el Presidente o un Magistrado del Tribunal Supremo o de un Tribunal Superior de Justicia, un Magistrado de la Sala a la que pertenezca el recusado, designado en virtud de un turno establecido por orden de antigüedad.
+2.º Cuando el recusado sea un Presidente de Audiencia Provincial, un Magistrado de la Sala de lo Civil y Penal del Tribunal Superior de Justicia correspondiente, designado en virtud de un turno establecido por orden de antigüedad.
+3.º Cuando el recusado sea un Magistrado de una Audiencia, un Magistrado de esa misma Audiencia, designado en virtud de un turno establecido por orden de antigüedad, siempre que no pertenezca a la misma Sección que el recusado.
+4.º Cuando se recusare a todos los Magistrados de una Sala de Justicia, un Magistrado de los que integren el Tribunal correspondiente, designado en virtud de un turno establecido por orden de antigüedad, siempre que no estuviere afectado por la recusación.
+5.º Cuando el recusado sea un Juez o Magistrado titular de un órgano unipersonal, un Magistrado de la Audiencia Provincial, designado en virtud de un turno establecido por orden de antigüedad.
+6.º Cuando el recusado fuere un Juez de Paz, el Juez de Primera Instancia del partido correspondiente o, si hubiere varios Juzgados de Primera Instancia, el designado en virtud de un turno establecido por orden de antigüedad.
+La antigüedad se regirá por el orden de escalafón en la carrera judicial.
+2. En los casos en que no fuere posible cumplir lo prevenido en el apartado anterior, la Sala de Gobierno del Tribunal correspondiente designará al instructor, procurando que sea de mayor categoría o, al menos, de mayor antigüedad que el recusado o recusados.
+Se modifica el apartado 1 por el art. 15.50 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+## Ficha `sub_div_017` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:5bea4c9313af · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
+
+Artículo 109. Sustanciación del incidente de recusación y efectos de éste en el asunto principal.
+1. Dentro del mismo día en que finalice el plazo a que se refiere el apartado 3 del artículo 107, o en el siguiente día hábil, el Letrado de la Administración de Justicia pasará el pleito o causa al conocimiento del sustituto, debiendo remitirse al Tribunal al que corresponda instruir el incidente el escrito y los documentos de la recusación.
+También deberá acompañarse un informe del recusado relativo a si admite o no la causa de recusación.
+2. No se admitirán a trámite las recusaciones en las que no se expresaren los motivos en que se funden, o a las que no se acompañen los documentos a que se refiere el apartado 2 del artículo 107.
+3. Si el recusado aceptare como cierta la causa de recusación, se resolverá el incidente sin más trámites. En caso contrario, el instructor, si admitiere a trámite la recusación propuesta, ordenará la práctica, en el plazo de diez días, de la prueba solicitada que sea pertinente y la que estime necesaria y, acto seguido, remitirá lo actuado al tribunal competente para decidir el incidente.
+Recibidas las actuaciones por el Tribunal competente para decidir la recusación, el Letrado de la Administración de Justicia dará traslado de las mismas al Ministerio Fiscal para informe por plazo de tres días. Transcurrido ese plazo, con o sin informe del Ministerio Fiscal, se decidirá el incidente dentro de los cinco días siguientes. Contra dicha resolución no cabrá recurso alguno.
+4. La recusación suspenderá el curso del pleito hasta que se decida el incidente de recusación.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican el apartado 1, el párrafo segundo del apartado 3 y el apartado 4 por el art. 15.51 de la Ley 13/2009, de 3 de noviembre.Ref. BOE-A-2009-17493
+
+Artículo 110. Competencia para decidir el incidente de recusación.
+Decidirán los incidentes de recusación:
+1.º La Sala prevista en el artículo 61 de la Ley Orgánica del Poder Judicial, cuando el recusado sea el Presidente del Tribunal Supremo, el Presidente de la Sala de lo Civil o dos o más Magistrados de dicha Sala.
+2.º La Sala de lo Civil del Tribunal Supremo, cuando se recuse a uno de los Magistrados que la integran.
+3.º La Sala a que se refiere el artículo 77 de la Ley Orgánica del Poder Judicial, cuando se hubiera recusado al Presidente del Tribunal Superior de Justicia, al Presidente de la Sala de lo Civil y Penal de dicho Tribunal Superior, al Presidente de Audiencia Provincial con sede en la Comunidad Autónoma correspondiente o a dos o más Magistrados de la Sala Civil y Penal de los Tribunales Superiores de Justicia o a dos o más Magistrados de una Sección o de una Audiencia Provincial.
+4.º La Sala de lo Civil y Penal de los Tribunales Superiores de Justicia, cuando se recusara a uno o a varios Magistrados de estos Tribunales.
+A los efectos señalados en los apartados que anteceden, el recusado no formará parte de la Sala.
+5.º Cuando el recusado sea Magistrado de una Audiencia Provincial, la Audiencia Provincial, sin que forme parte de ella el recusado, o, si ésta se compusiere de dos o más Secciones, la Sección en la que no se encuentre integrado el recusado o la Sección que siga en orden numérico a aquélla de la que el recusado forme parte.
+6.º Cuando el recusado sea un Juez de Primera Instancia o Juez de lo Mercantil, la Sección de la Audiencia Provincial que conozca de los recursos contra sus resoluciones, y, si fueren varias, se establecerá un turno comenzando por la Sección Primera.
+7.º Cuando el recusado sea un Juez de Paz, resolverá el mismo Juez instructor del incidente de recusación.
+Se modifica por el art. 15.52 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 111. Especialidades del incidente de recusación en juicios verbales. Otros casos especiales.
+1. En los procesos que se sustancien por los cauces del juicio verbal, si el Juez recusado no aceptare en el acto como cierta la causa de recusación, pasarán las actuaciones al que corresponda instruir el incidente, quedando entretanto en suspenso el asunto principal. El Letrado de la Administración de Justicia convocará a las partes a presencia del instructor, dentro de los cinco días siguientes, y, oídas las partes y practicada la prueba declarada pertinente, el instructor resolverá mediante providencia en el mismo acto sobre si ha o no lugar a la recusación.
+2. Para la recusación de Jueces o Magistrados posterior al señalamiento de vistas, se estará a lo dispuesto en los artículos 190 a 192 de esta Ley.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.53 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 112. Decisión del incidente, costas y multa.
+1. El auto que desestime la recusación acordará devolver al recusado el conocimiento del pleito o causa, en el estado en que se hallare y condenará en las costas al recusante, salvo que concurrieren circunstancias excepcionales que justifiquen otro pronunciamiento. Cuando la resolución que decida el incidente declare expresamente la existencia de mala fe en el recusante, se podrá imponer a éste una multa de 180 a 6.000 euros.
+2. El auto que estime la recusación apartará definitivamente al recusado del conocimiento del pleito o causa. Continuará conociendo de él, hasta su terminación, aquel a quien corresponda sustituirle.
+Se convierten a euros las cuantías contempladas en el apartado 1 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
+
+Artículo 113. Notificación del auto y recursos.
+Contra la decisión del incidente de recusación no se dará recurso alguno, sin perjuicio de hacer valer, al recurrir contra la resolución que decida el pleito o causa, la posible nulidad de ésta por concurrir en el Juez o Magistrado que dictó la resolución recurrida, o que integró la Sala o Sección correspondiente, la causa de recusación alegada.
+Téngase en cuenta, para su aplicación, la disposición final 17.
+
+## Ficha `sub_div_018` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:eac39cc12431 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
+
+Artículo 115. Recusación. Competencia para instruir y resolver los incidentes de recusación.
+1. Serán aplicables a la recusación de los Secretarios las prescripciones que establece la Ley Orgánica del Poder Judicial para Jueces y Magistrados, con las siguientes especialidades:
+a) Los Letrados de la Administración de Justicia no podrán ser recusados durante la práctica de cualquier diligencia o actuación de que estuvieren encargados.
+b) La pieza de recusación se resolverá por el Secretario de Gobierno respectivo, previa instrucción del incidente por el Secretario Coordinador correspondiente, o en su caso, Letrado de la Administración de Justicia que aquél designe.
+Se modifica por la disposición final 4.2 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dfcuaa. Se modifica por el art. 15.56 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 116. Informe del recusado.
+Presentado el escrito de recusación, el Letrado de la Administración de Justicia recusado informará detalladamente por escrito si reconoce o no como cierta y legítima la causa alegada, dando traslado de dicho escrito al Secretario Coordinador correspondiente para que éste dé cuenta al Secretario de Gobierno, o, en su caso, directamente al Secretario de Gobierno que deba conocer de la recusación.
+Se modifica por la disposición final 4.3 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dfcuaa. Se modifica por el art. 15.57 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 117. Aceptación de la recusación por el recusado.
+1. Cuando el recusado reconozca como cierta la causa de la recusación, el Secretario de Gobierno dictará decreto, sin más trámites y sin ulterior recurso, teniéndolo por recusado, si estima que la causa es legal.
+2. Si estima que la causa no es de las tipificadas en la Ley, declarará no haber lugar a la recusación. Contra este decreto no se dará recurso alguno.
+Téngase en cuenta que esta última actualización establecida por la disposición final 4.4 de la Ley Orgánica 7/2015, de 21 de julio Ref. BOE-A-2015-8167#dfcuaa. entra en vigor el 1 de octubre de 2015, según determina su disposición final 10. Redacción anterior: "1. Cuando el recusado reconozca como cierta la causa de la recusación, el tribunal dictará auto, sin más trámites y sin ulterior recurso, teniéndolo por recusado, si estima que la causa es legal. 2. Si estima que la causa no es de las tipificadas en la Ley, declarará no haber lugar a la recusación. Contra este auto no se dará recurso alguno."
+Se modifica por la disposición final 4.4 por Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dfcuaa.
+
+Artículo 118. Oposición del recusado y sustanciación de la recusación.
+Cuando el recusado niegue la certeza de la causa alegada como fundamento de la recusación, si el instructor admitiere a trámite la recusación propuesta, el Secretario Coordinador ordenará la práctica, en el plazo de diez días, de la prueba solicitada que estime pertinente y útil, dándose traslado al Ministerio Fiscal por plazo de tres días. Transcurrido este plazo, con o sin informe del Ministerio Fiscal, lo remitirá al Secretario de Gobierno quien decidirá el incidente dentro de los cinco días siguientes. Contra dicha resolución no cabrá recurso alguno.
+Téngase en cuenta que esta última actualización establecida por la disposición final 4.5 de la Ley Orgánica 7/2015, de 21 de julio Ref. BOE-A-2015-8167#dfcuaa. entra en vigor el 1 de octubre de 2015, según determina su disposición final 10. Redacción anterior: "Cuando el recusado niegue la certeza de la causa alegada como fundamento de la recusación, si el instructor admitiere a trámite la recusación propuesta, ordenará la práctica, en el plazo de diez días, de la prueba solicitada que estime pertinente y útil, dándose traslado al Ministerio Fiscal por plazo de tres días. Transcurrido este plazo, con o sin informe del Ministerio Fiscal, decidirá el incidente dentro de los cinco días siguientes. Contra dicha resolución no cabrá recurso alguno."
+Se modifica por la disposición final 4.5 por Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dfcuaa. Se modifica por el art. 15.58 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 119. Sustitución del Letrado de la Administración de Justicia recusado.
+El Letrado de la Administración de Justicia recusado, desde el momento en que sea presentado el escrito de recusación, será reemplazado por su sustituto legal.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera
+
+Artículo 121. Recusación. Competencia para instruir y resolver el incidente de recusación.
+1. La recusación de los funcionarios pertenecientes a los Cuerpos de Gestión Procesal y Administrativa, de Tramitación Procesal y Administrativa, y de Auxilio Judicial, sólo será posible por las causas legalmente previstas.
+2. Será competente para instruir el incidente de recusación el Secretario del que jerárquicamente dependan, y lo decidirá quien sea competente para dictar la resolución que ponga término al pleito o causa en la respectiva instancia. Contra la resolución que resuelva el incidente no se dará recurso alguno.
+Se modifica por el art. 15.61 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+## Ficha `sub_div_019` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:1ef0c9402790 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
+
+Artículo 122. Inadmisión del escrito de recusación.
+Si, a la vista del escrito de recusación, el Letrado de la Administración de Justicia estimare que la causa no es de las tipificadas en la ley, inadmitirá en el acto la petición expresando las razones en que se funde tal inadmisión. Contra esta resolución no se dará recurso alguno.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.62 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 123. Sustanciación del incidente; aceptación o negativa de la recusación por el recusado.
+1. Admitido a trámite el escrito de recusación, y en el día siguiente a su recepción, el recusado manifestará al Letrado de la Administración de Justicia si se da o no la causa alegada. Cuando reconozca como cierta la causa de recusación, el Letrado de la Administración de Justicia acordará reemplazar al recusado por quien legalmente le deba sustituir. Contra esta resolución no cabrá recurso alguno.
+2. Si el recusado niega la certeza de la causa alegada como fundamento de la recusación, el Letrado de la Administración de Justicia, oído lo que el recusado alegue, dentro del quinto día y practicadas las comprobaciones que el recusado proponga y sean pertinentes o las que él mismo considere necesarias, remitirá lo actuado a quien haya de resolver para que decida el incidente.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera
+
+Artículo 124. Ámbito de la recusación de los peritos.
+1. Sólo los peritos designados por el tribunal mediante sorteo podrán ser recusados, en los términos previstos en este capítulo. Esta disposición es aplicable tanto a los peritos titulares como a los suplentes.
+2. Los peritos autores de dictámenes presentados por las partes sólo podrán ser objeto de tacha por las causas y en la forma prevista en los artículos 343 y 344 de esta Ley, pero no recusados por las partes.
+3. Además de las causas de recusación previstas en la Ley Orgánica del Poder Judicial, son causas de recusación de los peritos:
+1.ª Haber dado anteriormente sobre el mismo asunto dictamen contrario a la parte recusante, ya sea dentro o fuera del proceso.
+2.ª Haber prestado servicios como tal perito al litigante contrario o ser dependiente o socio del mismo.
+3.ª Tener participación en sociedad, establecimiento o empresa que sea parte del proceso.
+
+Artículo 125. Forma de proponer la recusación de los peritos.
+1. La recusación se hará en escrito firmado por el abogado y el procurador de la parte, si intervinieran en la causa, y dirigido al titular del Juzgado o al Magistrado ponente, si se tratase de tribunal colegiado. En dicho escrito se expresará concretamente la causa de la recusación y los medios de probarla, y se acompañarán copias para el recusado y para las demás partes del proceso.
+2. Si la causa de la recusación fuera anterior a la designación del perito, el escrito deberá presentarse dentro de los dos días siguientes al de la notificación del nombramiento.
+Si la causa fuere posterior a la designación, pero anterior a la emisión del dictamen, el escrito de recusación podrá presentarse antes del día señalado para el juicio o vista o al comienzo de los mismos.
+3. Después del juicio o vista no podrá recusarse al perito, sin perjuicio de que aquellas causas de recusación existentes al tiempo de emitir el dictamen pero conocidas después de aquélla podrán ser puestas de manifiesto al tribunal antes de que dicte sentencia y, si esto no fuese posible, al tribunal competente para la segunda instancia.
+
+Artículo 126. Admisión del escrito de recusación.
+Propuesta en tiempo y forma la recusación, se dará traslado de copia del escrito al perito recusado y a las partes. El recusado deberá manifestar ante el Letrado de la Administración de Justicia si es o no cierta la causa en que la recusación se funda. Si la reconoce como cierta y el Secretario considera fundado el reconocimiento le tendrá por recusado sin más trámites y será reemplazado, en su caso, por el suplente. Si el recusado fuera el suplente, y reconociere la certeza de la causa, se estará a lo dispuesto en el artículo 342 de esta ley.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.63 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 127. Sustanciación y decisión del incidente de recusación.
+1. Cuando el perito niegue la certeza de la causa de recusación o no se aceptare el reconocimiento realizado por el perito de la concurrencia de dicha causa, el Letrado de la Administración de Justicia ordenará a las partes que comparezcan a presencia del Tribunal el día y hora que señale, con las pruebas de que intenten valerse y asistidas de sus abogados y procuradores, si su intervención fuera preceptiva en el proceso.
+2. Si no compareciere el recusante, el Letrado de la Administración de Justicia le tendrá por desistido de la recusación.
+3. Si compareciere el recusante e insistiere en la recusación, el tribunal admitirá las pruebas pertinentes y útiles y, acto seguido, resolverá mediante auto lo que estime procedente.
+En caso de estimar la recusación, el perito recusado será sustituido por el suplente. Si, por ser el suplente el recusado, no hubiere más peritos, se procederá conforme a lo dispuesto en el artículo 342 de la presente Ley.
+4. Contra la resolución que resuelva sobre la recusación del perito no cabrá recurso alguno, sin perjuicio del derecho de las partes a plantear la cuestión en la instancia superior.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.64 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 128. Costas.
+El régimen de condena en costas aplicable a la recusación de los peritos será el mismo previsto para el incidente de recusación de Jueces y Magistrados.

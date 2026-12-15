@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 9
 
 ## Ficha `sub_div_001` — Epígrafe 1
-<!-- hash:8e7abb34f33f · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_001 · ingesta: 2026-12-13T13:49:00.236461 -->
+<!-- hash:8e7abb34f33f · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_001 · ingesta: 2026-12-13T22:55:03.297446 -->
 
 Epígrafe 1 — El Explorador de Windows
 
@@ -40,7 +40,7 @@ Navegación con pestañas
 A partir de Windows 11 (versión 22H2), el Explorador de Windows incorpora la funcionalidad de pestañas, similar a la de los navegadores web. Esto permite tener múltiples ubicaciones abiertas en una misma ventana, facilitando la organización y la transferencia de archivos entre carpetas. Para abrir una nueva pestaña, se puede hacer clic en el botón "+" situado en la barra de pestañas, justo encima del área de contenido, o usar el atajo de teclado Ctrl + T. Para cerrar una pestaña, se usa Ctrl + W o se hace clic en la "X" de la pestaña. También se puede arrastrar una pestaña fuera de la ventana para crear una nueva ventana independiente, o arrastrarla entre ventanas para moverla. Las pestañas se muestran con el nombre de la carpeta actual y un icono. Matiz: Antes de Windows 11 22H2, el Explorador no soportaba pestañas de forma nativa; los usuarios debían usar aplicaciones de terceros o abrir múltiples ventanas. Recuerda: El atajo Ctrl + T abre una nueva pestaña, y Ctrl + W cierra la pestaña activa, igual que en los navegadores.
 
 ## Ficha `sub_div_002` — Epígrafe 1
-<!-- hash:db4ae0b46cb9 · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_002 · ingesta: 2026-12-13T13:49:00.236461 -->
+<!-- hash:db4ae0b46cb9 · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_002 · ingesta: 2026-12-13T22:55:03.297446 -->
 
 Bibliotecas
 Las Bibliotecas son contenedores virtuales que agrupan carpetas de diferentes ubicaciones físicas en una sola vista unificada. En Windows 11, las bibliotecas están ocultas por defecto en el panel de navegación, pero se pueden habilitar desde "Opciones de carpeta" > "Ver" > "Mostrar bibliotecas". Las bibliotecas predeterminadas son: Documentos, Imágenes, Música y Vídeos. Cada biblioteca puede incluir varias carpetas de origen; por ejemplo, la biblioteca "Documentos" puede incluir la carpeta "Mis documentos" local y una carpeta de OneDrive. El usuario puede crear nuevas bibliotecas o modificar las existentes añadiendo o quitando carpetas. Las bibliotecas facilitan la organización de archivos sin moverlos de su ubicación original, y son especialmente útiles para búsquedas, ya que el índice de búsqueda puede incluir todas las carpetas de una biblioteca. Matiz: Las bibliotecas no son carpetas reales; son vistas virtuales. Si se elimina un archivo desde una biblioteca, se elimina de su ubicación física original. Recuerda: Para mostrar las bibliotecas en el panel de navegación, ve a "Opciones de carpeta" > "Ver" > "Mostrar bibliotecas".
@@ -52,7 +52,7 @@ Las opciones de carpeta (también llamadas "Opciones del Explorador de archivos"
 - Buscar: Configura el comportamiento de la búsqueda, como "Buscar en subcarpetas siempre", "Buscar nombres de archivo y contenido", "No usar índice" o "Usar índice al buscar en archivos del sistema". Matiz: La opción "Ocultar extensiones de archivo para tipos de archivo conocidos" está activada por defecto, lo que puede ser un riesgo de seguridad al ocultar la verdadera extensión de un archivo malicioso. Recuerda: Para ver las extensiones de todos los archivos, desmarca la opción "Ocultar extensiones de archivo para tipos de archivo conocidos" en la pestaña "Ver".
 
 ## Ficha `sub_div_003` — Epígrafe 2
-<!-- hash:6b512e59cbd1 · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_003 · ingesta: 2026-12-13T13:49:00.236461 -->
+<!-- hash:6b512e59cbd1 · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_003 · ingesta: 2026-12-13T22:55:03.297446 -->
 
 Epígrafe 2 — Gestión de carpetas y archivos. Operaciones de búsqueda
 
@@ -95,7 +95,7 @@ Las propiedades de un archivo o carpeta proporcionan información detallada y op
 - Detalles: Para archivos, muestra metadatos como autor, título, etiquetas, fecha de toma (para fotos), duración (para audio/vídeo), etc. Matiz: Los atributos "Solo lectura" y "Oculto" se pueden modificar desde la pestaña General; un archivo oculto no se muestra en el Explorador a menos que se active "Mostrar archivos ocultos" en Opciones de carpeta. Recuerda: Alt + Enter abre las propiedades del elemento seleccionado de forma rápida.
 
 ## Ficha `sub_div_004` — Epígrafe 2
-<!-- hash:c617ff52826d · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_004 · ingesta: 2026-12-13T13:49:00.236461 -->
+<!-- hash:c617ff52826d · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_004 · ingesta: 2026-12-13T22:55:03.297446 -->
 
 Indexación en Windows 11
 La indexación es un proceso en segundo plano que analiza el contenido y las propiedades de los archivos en ubicaciones específicas para crear un índice de búsqueda, acelerando las búsquedas en el Explorador y en el cuadro de búsqueda de la barra de tareas. En Windows 11, el índice se gestiona desde el Panel de control > "Opciones de indexación". Por defecto, Windows indexa las bibliotecas (Documentos, Imágenes, Música, Vídeos), el correo electrónico de Outlook, el menú Inicio y las carpetas de usuario. Se pueden añadir o eliminar ubicaciones indexadas desde el botón "Modificar". El indexador se ejecuta como un servicio del sistema (SearchIndexer.exe) y consume recursos del sistema, especialmente durante la indexación inicial o después de añadir muchas carpetas. Para pausar o reanudar la indexación, se usa el panel de "Opciones de indexación". Matiz: La indexación no incluye por defecto las unidades de red ni las carpetas del sistema; se deben añadir manualmente si se desea. Recuerda: Para que la búsqueda sea rápida, el índice debe estar actualizado; si la búsqueda es lenta, verifica que la indexación esté activa y completa.
@@ -111,7 +111,7 @@ La búsqueda en el Explorador de Windows permite localizar archivos y carpetas p
 También se pueden combinar operadores, por ejemplo, "informe type:.pdf date:este mes". La búsqueda utiliza el índice de búsqueda si está activo para la ubicación; si no, realiza una búsqueda en vivo, que es más lenta. Matiz: La búsqueda en el Explorador no busca en el contenido de archivos a menos que se especifique explícitamente o que el índice incluya el contenido; para buscar contenido, se puede usar el operador content: "texto". Recuerda: El operador type: permite filtrar por extensión sin escribir el punto, por ejemplo, type:pdf busca archivos .pdf.
 
 ## Ficha `sub_div_005` — Epígrafe 3-3
-<!-- hash:a801cc5cec12 · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_005 · ingesta: 2026-12-13T13:49:00.236461 -->
+<!-- hash:a801cc5cec12 · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_005 · ingesta: 2026-12-13T22:55:03.297446 -->
 
 Epígrafe 3 — Herramientas «Este equipo» y «Acceso rápido»
 
@@ -128,7 +128,7 @@ Modo Dios (God Mode)
 El "Modo Dios" (God Mode) no es una herramienta oficial del sistema, sino un truco que crea una carpeta especial que contiene accesos directos a todas las herramientas de administración y configuración de Windows en una sola vista. Para crearlo, se debe crear una nueva carpeta en cualquier ubicación (por ejemplo, en el escritorio) y renombrarla con el siguiente texto exacto: "GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}". El nombre antes del punto puede ser cualquier texto (por ejemplo, "Panel de control.GodMode.{...}"), pero el GUID (el código entre llaves) debe ser exactamente ese. Al abrir la carpeta, se muestra una lista de más de 200 herramientas, incluyendo opciones de administración de dispositivos, cuentas de usuario, seguridad, red, sonido, etc. Matiz: El Modo Dios no añade ninguna funcionalidad nueva; simplemente organiza los accesos directos existentes en un solo lugar. Recuerda: El GUID del Modo Dios es {ED7BA470-8E54-465E-825C-99712043E01C}; cualquier error al escribirlo hará que no funcione.
 
 ## Ficha `sub_div_006` — Epígrafe 4
-<!-- hash:d48ca639965b · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_006 · ingesta: 2026-12-13T13:49:00.236461 -->
+<!-- hash:d48ca639965b · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_006 · ingesta: 2026-12-13T22:55:03.297446 -->
 
 Epígrafe 4 — Accesorios
 
@@ -160,7 +160,7 @@ Grabación de acciones de usuario (Steps Recorder)
 Steps Recorder (anteriormente llamado "Problem Steps Recorder" o PSR) es una herramienta que graba las acciones del usuario en el equipo, capturando capturas de pantalla y descripciones de cada clic y pulsación de tecla. Se utiliza para documentar problemas o crear tutoriales paso a paso. Se abre desde el menú Inicio escribiendo "Steps Recorder" o ejecutando "psr" en Ejecutar. Al hacer clic en "Iniciar grabación", la herramienta captura cada acción hasta que se detiene la grabación. Al finalizar, genera un archivo ZIP que contiene un informe en formato MHTML (página web) con las capturas y los pasos detallados. Matiz: Steps Recorder no graba vídeo, solo capturas de pantalla estáticas y texto descriptivo. Recuerda: El comando "psr" abre Steps Recorder desde Ejecutar.
 
 ## Ficha `sub_div_007` — Epígrafe 4
-<!-- hash:8f32fa4a356c · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_007 · ingesta: 2026-12-13T13:49:00.236461 -->
+<!-- hash:8f32fa4a356c · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_007 · ingesta: 2026-12-13T22:55:03.297446 -->
 
 Mapa de caracteres
 Mapa de caracteres (charmap.exe) es una herramienta que muestra todos los caracteres disponibles en las fuentes instaladas en el sistema, incluyendo letras, números, símbolos y caracteres especiales (como ©, ®, ™, €, etc.). Permite seleccionar un carácter, copiarlo al portapapeles y pegarlo en cualquier aplicación. Es útil para insertar símbolos que no están en el teclado. Se abre desde el menú Inicio escribiendo "Mapa de caracteres" o ejecutando "charmap" en Ejecutar. Matiz: El Mapa de caracteres muestra caracteres Unicode de todas las fuentes; se puede seleccionar la fuente en la lista desplegable. Recuerda: El atajo Win + R, luego "charmap", abre el Mapa de caracteres.
@@ -203,7 +203,7 @@ Windows 11 incluye un conjunto de herramientas de accesibilidad para facilitar e
 Matiz: El Narrador requiere una voz instalada; se puede descargar voces adicionales desde Configuración. Recuerda: Win + Ctrl + Enter activa o desactiva el Narrador rápidamente.
 
 ## Ficha `sub_div_008` — Epígrafe 5
-<!-- hash:5ed61205227b · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_008 · ingesta: 2026-12-13T13:49:00.236461 -->
+<!-- hash:5ed61205227b · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_008 · ingesta: 2026-12-13T22:55:03.297446 -->
 
 Epígrafe 5 — Herramientas del sistema
 
@@ -278,7 +278,7 @@ Administración de equipos (compmgmt.msc) es una consola unificada que agrupa va
 Es una herramienta centralizada para tareas de administración del sistema. Matiz: La sección "Usuarios y grupos locales" solo está disponible en ediciones Pro, Enterprise y Education de Windows; en Home no aparece. Recuerda: El comando "compmgmt.msc" abre la consola de Administración de equipos.
 
 ## Ficha `sub_div_009` — Epígrafe 5
-<!-- hash:ba1ecaf33d3f · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_009 · ingesta: 2026-12-13T13:49:00.236461 -->
+<!-- hash:ba1ecaf33d3f · fuente: Copia de Temario AGE/bloque_06/tema_03/sub_div_009 · ingesta: 2026-12-13T22:55:03.297446 -->
 
 Configuración del sistema (msconfig)
 Configuración del sistema (msconfig.exe) es una herramienta que permite configurar las opciones de arranque del sistema, los servicios y las aplicaciones de inicio. Se abre ejecutando "msconfig" en Ejecutar. Tiene varias pestañas:

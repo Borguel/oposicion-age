@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 6
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d1c65368b55e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:39.467167 -->
+<!-- hash:d1c65368b55e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 721. Necesaria instancia de parte.
 1. Bajo su responsabilidad, todo actor, principal o reconvencional, podrá solicitar del tribunal, conforme a lo dispuesto en este Título, la adopción de las medidas cautelares que considere necesarias para asegurar la efectividad de la tutela judicial que pudiera otorgarse en la sentencia estimatoria que se dictare.
@@ -33,7 +33,7 @@ Artículo 725. Examen de oficio de la competencia. Medidas cautelares en prevenc
 2. En los casos a que se refiere el apartado anterior, si el tribunal se considerara territorialmente incompetente, podrá, no obstante, cuando las circunstancias del caso lo aconsejaren, ordenar en prevención aquellas medidas cautelares que resulten más urgentes, remitiendo posteriormente los autos al tribunal que resulte competente.
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:66c289867e24 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:39.467167 -->
+<!-- hash:66c289867e24 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 726. Características de las medidas cautelares.
 1. El tribunal podrá acordar como medida cautelar, respecto de los bienes y derechos del demandado, cualquier actuación, directa o indirecta, que reúna las siguientes características:
@@ -58,7 +58,7 @@ Fuera de los casos del párrafo anterior, también será procedente el embargo p
 Se modifica la medida 5ª, con efectos de 3 de abril de 2025, por el art. 22.78 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:ec976cfb4501 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:39.467167 -->
+<!-- hash:ec976cfb4501 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 728. Peligro por la mora procesal. Apariencia de buen derecho. Caución.
 1. Sólo podrán acordarse medidas cautelares si quien las solicita justifica, que, en el caso de que se trate, podrían producirse durante la pendencia del proceso, de no adoptarse las medidas solicitadas, situaciones que impidieren o dificultaren la efectividad de la tutela que pudiere otorgarse en una eventual sentencia estimatoria.
@@ -77,7 +77,7 @@ En el embargo preventivo, podrá interponerse tercería de dominio, pero no se a
 La competencia para conocer de las tercerías a que se refiere el párrafo anterior corresponderá al tribunal que hubiese acordado el embargo preventivo.
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:12eef870f0bf · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:39.467167 -->
+<!-- hash:12eef870f0bf · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 730. Momentos para solicitar las medidas cautelares.
 1. Las medidas cautelares se solicitarán, de ordinario, junto con la demanda principal.
@@ -109,7 +109,7 @@ Contra el auto que acuerde medidas cautelares sin previa audiencia del demandado
 Se modifica el apartado 2 por el art. 1.9 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:9a0a753efde3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:39.467167 -->
+<!-- hash:9a0a753efde3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 734. Vista para la audiencia de las partes.
 1. Recibida la solicitud, el Letrado de la Administración de Justicia, mediante diligencia, salvo los casos del párrafo segundo del artículo anterior, en el plazo de cinco días, contados desde la notificación de aquélla al demandado convocará a las partes a una vista, que se celebrará dentro de los diez días siguientes sin necesidad de seguir el orden de los asuntos pendientes cuando así lo exija la efectividad de la medida cautelar.
@@ -155,7 +155,7 @@ Si alzare las medidas cautelares, condenará al actor a las costas y al pago de 
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.334 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a400ceab1cf6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:39.467167 -->
+<!-- hash:a400ceab1cf6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 742. Exacción de daños y perjuicios.
 Una vez firme el auto que estime la oposición, se procederá, a petición del demandado y por los trámites previstos en los artículos 712 y siguientes, a la determinación de los daños y perjuicios que, en su caso, hubiera producido la medida cautelar revocada; y, una vez determinados, se requerirá de pago al solicitante de la medida, procediéndose de inmediato, si no los pagare, a su exacción forzosa.

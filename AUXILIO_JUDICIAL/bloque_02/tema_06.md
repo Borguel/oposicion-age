@@ -1,10 +1,10 @@
 # Los actos procesales. Requisitos de los actos procesales: a) lugar; b) tiempo: Términos y plazos: Cómputo de los plazos; c) forma (consideración de la lengua oficial). Defectos de los actos: Nulidad, anulabilidad, irregularidad; subsanación de defectos.
 
 - Oposición: **AUXILIO_JUDICIAL** · bloque: `bloque_02` (Derecho procesal) · tema: `tema_06`
-- Publicado: sí · fichas: 31
+- Publicado: sí · fichas: 33
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:9bc0c2896406 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:49:41.043322 -->
+<!-- hash:9bc0c2896406 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 129. Lugar de las actuaciones judiciales.
 1. Las actuaciones judiciales se realizarán en la sede de la Oficina judicial, salvo aquellas que por su naturaleza se deban practicar en otro lugar.
@@ -36,7 +36,7 @@ Para los actos de comunicación y ejecución también se considerarán horas há
 Se modifica el apartado 2 por la disposición final 2 de la Ley Orgánica 14/2022, de 22 de diciembre. Ref. BOE-A-2022-21800#df-2 Téngase en cuenta que esta modificación entra en vigor el día de su publicación, según establece la disposición final sexta de la citada Ley Orgánica. Se añade el apartado 4 por el art. único.12 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica el apartado 2 por el art. 15.66 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:e5af255551bf · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:49:41.043322 -->
+<!-- hash:e5af255551bf · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 131. Habilitación de días y horas inhábiles.
 1. De oficio o a instancia de parte, los Tribunales podrán habilitar los días y horas inhábiles, cuando hubiere causa urgente que lo exija. Esta habilitación se realizará por los Letrados de la Administración de Justicia cuando tuviera por objeto la realización de actuaciones procesales que deban practicarse en materias de su exclusiva competencia, cuando se tratara de actuaciones por ellos ordenadas o cuando fueran tendentes a dar cumplimiento a las resoluciones dictadas por los Tribunales.
@@ -69,7 +69,7 @@ Téngase en cuenta que el apartado 3, añadido por el art. 225.1 del Real Decret
 Se añade el apartado 3 por el art. 225.1 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-37 Esta modificación entra en vigor el 29 de julio de 2023, según establece la disposición final 9 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.70 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:b364a966720c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:49:41.043322 -->
+<!-- hash:b364a966720c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 135. Presentación de escritos, a efectos del requisito de tiempo de los actos procesales.
 
@@ -100,12 +100,12 @@ En las actuaciones ante los tribunales civiles, no se admitirá la presentación
 Téngase en cuenta que esta actualización de los apartados 2 y 5, establecida por el art. 103.18 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. Cuando la presentación de escritos perentorios dentro de plazo por los medios telemáticos o electrónicos a que se refiere el apartado anterior no sea posible por interrupción no planificada del servicio de comunicaciones telemáticas o electrónicas, siempre que sea posible se dispondrán las medidas para que el usuario resulte informado de esta circunstancia, así como de los efectos de la suspensión, con indicación expresa, en su caso, de la prórroga de los plazos de inminente vencimiento. El remitente podrá proceder, en este caso, a su presentación en la oficina judicial el primer día hábil siguiente acompañando el justificante de dicha interrupción. En los casos de interrupción planificada deberá anunciarse con la antelación suficiente, informando de los medios alternativos de presentación que en tal caso procedan. 5. La presentación de escritos y documentos, cualquiera que fuera la forma, si estuviere sujeta a plazo, podrá efectuarse hasta las quince horas del día hábil siguiente al del vencimiento del plazo. En las actuaciones ante los tribunales civiles, no se admitirá la presentación de escritos en el juzgado que preste el servicio de guardia."
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:58a31f58250f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:49:41.043322 -->
+<!-- hash:58a31f58250f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Se modifican los apartados 2 y 5 por el art. 103.18 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.13 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifica por la disposición final 6.1.1 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:eeaf40a2cd76 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:49:41.043322 -->
+<!-- hash:eeaf40a2cd76 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 136. Preclusión.
 Transcurrido el plazo o pasado el término señalado para la realización de un acto procesal de parte se producirá la preclusión y se perderá la oportunidad de realizar el acto de que se trate. El Letrado de la Administración de Justicia dejará constancia del transcurso del plazo por medio de diligencia y acordará lo que proceda o dará cuenta al tribunal a fin de que dicte la resolución que corresponda.
@@ -130,7 +130,7 @@ Téngase en cuenta que este artículo, añadido por el art. 103.19 del Real Decr
 Se añade por el art. 103.19 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Este artículo entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a7de8f52cfbc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:49:41.043322 -->
+<!-- hash:a7de8f52cfbc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 138. Publicidad de las actuaciones orales.
 1. Las actuaciones de prueba, las vistas y las comparecencias cuyo objeto sea oír a las partes antes de dictar una resolución se practicarán en audiencia pública.
@@ -159,7 +159,7 @@ En los casos previstos en los dos artículos anteriores, en las copias simples, 
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade por la disposición final 2.1 de la Ley 54/2007, de 28 de diciembre. Ref. BOE-A-2007-22438
 
 ## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:f65dc1a1db85 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:49:41.043322 -->
+<!-- hash:f65dc1a1db85 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 142. Lengua oficial.
 1. En todas las actuaciones judiciales, los Jueces, Magistrados, Fiscales, Letrados de la Administración de Justicia y demás funcionarios de Juzgados y Tribunales usarán el castellano, lengua oficial del Estado.
@@ -194,7 +194,7 @@ Concretamente, el Letrado de la Administración de Justicia:
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.75 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:015d30b83dd4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:49:41.043322 -->
+<!-- hash:015d30b83dd4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 146. Documentación de las actuaciones.
 1. Las actuaciones procesales que no consistan en escritos y documentos se documentarán por medio de actas y diligencias.
@@ -208,7 +208,7 @@ Téngase en cuenta que esta actualización de los apartados 1 y 2, establecida p
 Se modifican los apartados 1 y 2 por el art. 103.20 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 3 por el art. único.14 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.76 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:86c74c2d09c3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:49:41.043322 -->
+<!-- hash:86c74c2d09c3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 147. Documentación de las actuaciones mediante sistemas de grabación y reproducción de la imagen y el sonido.
 Las actuaciones orales en vistas, audiencias y comparecencias celebradas ante los jueces o magistrados o, en su caso, ante los letrados de la Administración de Justicia, se registrarán en soporte apto para la grabación y reproducción del sonido y la imagen.
@@ -226,8 +226,81 @@ En los casos en que el órgano judicial cuente con expediente judicial electrón
 Téngase en cuenta que esta actualización, establecida por el art. 103.22 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "Los Letrados de la Administración de Justicia responderán de la debida formación de los autos dejando constancia de las resoluciones que dicten los Tribunales, o ellos mismos cuando así lo autorice la ley. Igualmente responderán de la conservación y custodia de los mismos, salvo el tiempo en que estuvieren en poder del Juez o Magistrado ponente u otros Magistrados integrantes del Tribunal."
 Se modifica por el art. 103.22 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.78 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
-## Ficha `sub_div_010` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:f6968de05563 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:681641cc85a7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
+
+Artículo 225. Nulidad de pleno derecho.
+Los actos procesales serán nulos de pleno derecho en los casos siguientes:
+1.º Cuando se produzcan por o ante Tribunal con falta de jurisdicción o de competencia objetiva o funcional.
+2.º Cuando se realicen bajo violencia o intimidación.
+3.º Cuando se prescinda de normas esenciales del procedimiento, siempre que, por esa causa, haya podido producirse indefensión.
+4.º Cuando se realicen sin intervención de abogado, en los casos en que la ley la establezca como obligatoria.
+5.º Cuando se celebren vistas sin la preceptiva intervención del Letrado de la Administración de Justicia.
+6.º Cuando se resolvieran mediante diligencias de ordenación o decreto cuestiones que, conforme a la ley, hayan de ser resueltas por medio de providencia, auto o sentencia.
+7.º En los demás casos en que esta ley así lo establezca.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.127 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 226. Modo de proceder en caso de intimidación o violencia.
+1. Los tribunales cuya actuación se hubiere producido con intimidación o violencia, tan luego como se vean libres de ella, declararán nulo todo lo practicado y promoverán la formación de causa contra los culpables, poniendo los hechos en conocimiento del Ministerio Fiscal.
+2. También se declararán nulos los actos de las partes o de personas que intervengan en el proceso si se acredita que se produjeron bajo intimidación o violencia. La nulidad de estos actos entrañará la de todos los demás relacionados con él o que pudieren haberse visto condicionados o influidos sustancialmente por el acto nulo.
+Téngase en cuenta, para su aplicación, la disposición final 17.
+
+Artículo 227. Declaración de nulidad y pretensiones de anulación de actuaciones procesales.
+1. La nulidad de pleno derecho, en todo caso, y los defectos de forma en los actos procesales que impliquen ausencia de los requisitos indispensables para alcanzar su fin o determinen efectiva indefensión, se harán valer por medio de los recursos establecidos en la ley contra la resolución de que se trate.
+2. Sin perjuicio de ello, el tribunal podrá, de oficio o a instancia de parte, antes de que hubiere recaído resolución que ponga fin al proceso, y siempre que no proceda la subsanación, declarar, previa audiencia de las partes, la nulidad de todas las actuaciones o de alguna en particular.
+En ningún caso podrá el tribunal, con ocasión de un recurso, decretar de oficio una nulidad de las actuaciones que no haya sido solicitada en dicho recurso, salvo que apreciare falta de jurisdicción o de competencia objetiva o funcional o se hubiese producido violencia o intimidación que afectare a ese tribunal.
+Téngase en cuenta, para su aplicación, la disposición final 17.
+
+Artículo 228. Incidente excepcional de nulidad de actuaciones.
+1. No se admitirán con carácter general incidentes de nulidad de actuaciones. Sin embargo, excepcionalmente, quienes sean parte legítima o hubieran debido serlo podrán pedir por escrito que se declare la nulidad de actuaciones fundada en cualquier vulneración de un derecho fundamental de los referidos en el artículo 53.2 de la Constitución, siempre que no haya podido denunciarse antes de recaer resolución que ponga fin al proceso y siempre que dicha resolución no sea susceptible de recurso ordinario ni extraordinario.
+Será competente para conocer de este incidente el mismo Tribunal que dictó la resolución que hubiere adquirido firmeza. El plazo para pedir la nulidad será de veinte días, desde la notificación de la resolución o, en todo caso, desde que se tuvo conocimiento del defecto causante de indefensión, sin que, en este último caso, pueda solicitarse la nulidad de actuaciones después de transcurridos cinco años desde la notificación de la resolución.
+El Tribunal inadmitirá a trámite, mediante providencia sucintamente motivada, cualquier incidente en el que se pretenda suscitar otras cuestiones. Contra la resolución por la que se inadmita a trámite el incidente no cabrá recurso alguno.
+2. Admitido a trámite el escrito en que se pida la nulidad fundada en los vicios a que se refiere el apartado anterior de este artículo, no quedará en suspenso la ejecución y eficacia de la sentencia o resolución irrecurribles, salvo que se acuerde de forma expresa la suspensión para evitar que el incidente pudiera perder su finalidad, por el Letrado de la Administración de Justicia se dará traslado de dicho escrito, junto con copia de los documentos que se acompañasen, en su caso, para acreditar el vicio o defecto en que la petición se funde, a las demás partes, que en el plazo común de cinco días podrán formular por escrito sus alegaciones, a las que acompañarán los documentos que se estimen pertinentes.
+Si se estimara la nulidad, se repondrán las actuaciones al estado inmediatamente anterior al defecto que la haya originado y se seguirá el procedimiento legalmente establecido. Si se desestimara la solicitud de nulidad, se condenará, por medio de auto, al solicitante en todas las costas del incidente y, en caso de que el Tribunal entienda que se promovió con temeridad, le impondrá, además, una multa de noventa a seiscientos euros.
+Contra la resolución que resuelva el incidente no cabrá recurso alguno.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.128 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se convierten a euros las cuantías contempladas en el apartado 2 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
+
+Artículo 229. Actuaciones judiciales realizadas fuera del tiempo establecido.
+Las actuaciones judiciales realizadas fuera del tiempo establecido sólo podrán anularse si lo impusiere la naturaleza del término o plazo.
+Téngase en cuenta, para su aplicación, la disposición final 17.
+
+Artículo 230. Conservación de los actos.
+La nulidad de un acto no implicará la de los sucesivos que fueren independientes de aquél ni la de aquéllos cuyo contenido hubiese permanecido invariado aún sin haberse cometido la infracción que dio lugar a la nulidad.
+Se modifica por el art. 15.129 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:66ca3501c96c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:12:24.804444 -->
+
+Artículo 231. Subsanación.
+El Tribunal y el Letrado de la Administración de Justicia cuidarán de que puedan ser subsanados los defectos en que incurran los actos procesales de las partes.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.130 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 236. Impulso del procedimiento por las partes y caducidad.
+La falta de impulso del procedimiento por las partes o interesados no originará la caducidad de la instancia o del recurso.
+
+Artículo 237. Caducidad de la instancia.
+1. Se tendrán por abandonadas las instancias y recursos en toda clase de pleitos si, pese al impulso de oficio de las actuaciones, no se produce actividad procesal alguna en el plazo de dos años, cuando el pleito se hallare en primera instancia; y de uno, si estuviere en segunda instancia o pendiente de recurso de casación.
+Estos plazos se contarán desde la última notificación a las partes.
+2. Contra el decreto que declare la caducidad solo cabrá recurso de revisión.
+Téngase en cuenta que esta actualización, establecida por el art. 103.41 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Se tendrán por abandonadas las instancias y recursos en toda clase de pleitos si, pese al impulso de oficio de las actuaciones, no se produce actividad procesal alguna en el plazo de dos años, cuando el pleito se hallare en primera instancia; y de uno, si estuviere en segunda instancia o pendiente de recurso extraordinario por infracción procesal o de recurso de casación. Estos plazos se contarán desde la última notificación a las partes. 2. Contra el decreto que declare la caducidad sólo cabrá recurso de revisión."
+Se modifica por el art. 103.41 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 2 por el art. 15.136 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 238. Exclusión de la caducidad por fuerza mayor o contra la voluntad de las partes.
+No se producirá caducidad de la instancia o del recurso si el procedimiento hubiere quedado paralizado por fuerza mayor o por cualquiera otra causa contraria o no imputable a la voluntad de las partes o interesados.
+
+Artículo 239. Exclusión de la caducidad de la instancia en la ejecución.
+Las disposiciones de los artículos que preceden no serán aplicables en las actuaciones para la ejecución forzosa.
+Estas actuaciones se podrán proseguir hasta obtener el cumplimiento de lo juzgado, aunque hayan quedado sin curso durante los plazos señalados en este Título.
+
+Artículo 240. Efectos de la caducidad de la instancia.
+1. Si la caducidad se produjere en la segunda instancia o en el recurso de casación, se tendrá por desistida la apelación o el recurso de casación y por firme la resolución recurrida y se devolverán las actuaciones al tribunal del que procedieren.
+Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 103.42 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Si la caducidad se produjere en la segunda instancia o en los recursos extraordinarios mencionados en el artículo 237, se tendrá por desistida la apelación o dichos recursos y por firme la resolución recurrida y se devolverán las actuaciones al tribunal del que procedieren."
+2. Si la caducidad se produjere en la primera instancia, se entenderá producido el desistimiento en dicha instancia, por lo que podrá interponerse nueva demanda, sin perjuicio de la caducidad de la acción.
+3. La declaración de caducidad no contendrá imposición de costas, debiendo pagar cada parte las causadas a su instancia y las comunes por mitad.
+Se modifica el apartado 1 por el art. 103.42 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
+
+## Ficha `sub_div_012` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:f6968de05563 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 1.
 La publicidad de las actuaciones judiciales de carácter procesal se ajustará a lo previsto en el artículo 232 de la Ley Orgánica del Poder Judicial y en las correspondientes leyes de procedimiento.
@@ -256,8 +329,8 @@ Los funcionarios del Cuerpo de Gestión Procesal y Administrativa expedirán, co
 Artículo 6.
 Se permitirá, con carácter general, el acceso de los medios de comunicación acreditados a los actos procesales celebrados en audiencia pública, excepto en los supuestos en que pueda verse afectados valores y derechos constitucionales, en los que el Juez o Presidente del Tribunal podrá denegar dicho acceso mediante resolución motivada.
 
-## Ficha `sub_div_011` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:21ff65aad942 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_013` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:21ff65aad942 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 7.
 Con el objeto de asegurar el cumplimiento de lo dispuesto en el art. 107.10 de la LOPJ, en lo que se refiere a la publicación oficial de las sentencias y otras resoluciones del Tribunal Supremo y del resto de órganos judiciales, para velar por su integridad, autenticidad y acceso, así como para asegurar el cumplimiento de la legislación en materia de protección de datos personales, todos los Juzgados y Tribunales, bajo la supervisión de sus titulares o Presidentes, o de alguno de los Magistrados en quienes aquellos deleguen a estos efectos, procederán a remitir al Consejo General del Poder Judicial, a través del Centro de Documentación Judicial y con la periodicidad que se establezca, copia de todas las sentencias, así como de otras resoluciones que puedan resultar de interés, que hayan sido dictadas por el respectivo órgano judicial.
@@ -295,8 +368,8 @@ Artículo 12.
 3. Unos y otros deberán justificar la causa de su inasistencia al Presidente del Tribunal o Audiencia.
 4. Además, los Jueces y Magistrados deberán asistir a su despacho oficial cuando las necesidades del servicio lo requieran.
 
-## Ficha `sub_div_012` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:8b60ad726cb0 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_014` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:8b60ad726cb0 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 13.
 1. Los Jueces y Tribunales al señalar las comparecencias, audiencias y vistas se atendrán, salvo para actuaciones urgentes, a las fechas y horas que le sean asignadas al correspondiente órgano judicial en el calendario de señalamientos de actuaciones judiciales que elaboren las Salas de Gobierno y los Decanatos, procurando concentrar aquellas en que intervengan las mismas partes o representantes de Instituciones Publicas, a fin de evitar llamamientos reiterados en distintas fechas.
@@ -344,8 +417,8 @@ Artículo 23.
 2. El cese de la especialización se sujetará a los mismos trámites y requisitos previstos para su constitución.
 3. Revocado el acuerdo de especialización, el Juzgado afectado conservará, sin embargo, el conocimiento de los asuntos que le hubiesen sido turnados con anterioridad, hasta su conclusión por resolución definitiva.
 
-## Ficha `sub_div_013` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:464a8c3cb82b · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_015` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:464a8c3cb82b · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 24.
 1. La adscripción de una o varias Secciones de las que integren una determinada Audiencia Provincial al orden jurisdiccional civil o al penal en régimen de exclusividad se sujetará a lo previsto en el capítulo anterior para la especialización de los Juzgados. En todo caso, el acuerdo de especialización no afectará a los asuntos que estuvieran ya repartidos a cada Sección, que permanecerán sometidos a su conocimiento hasta su conclusión por resolución definitiva.
@@ -392,8 +465,8 @@ La liberación total o parcial de asuntos a una Sección determinada se ajustar�
 Artículo 33.
 Las medidas mencionadas en los artículos anteriores serán objeto de la publicidad prevista en el artículo 26.1.d) del presente Reglamento y en el 12.6 del Reglamento número 1/2000, de los Órganos de Gobierno de Tribunales.
 
-## Ficha `sub_div_014` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:0a746e39147d · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_016` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:0a746e39147d · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 34.
 1. De conformidad con lo dispuesto en el artículo 204 de la Ley Orgánica del Poder Judicial, en el reparto de ponencias turnarán todos los Magistrados de la Sala o Sección, incluidos los Presidentes.
@@ -424,8 +497,8 @@ Artículo 41.
 1. En la prestación del servicio de guardia turnarán de modo sucesivo todos los Juzgados de Instrucción o de Primera Instancia e Instrucción existentes en cada localidad.
 2. Excepcionalmente, cuando las necesidades del servicio así lo exigieren, la Sala de Gobierno correspondiente, previo informe de la Junta de Jueces, o a su propuesta y oyendo también al propio Juez afectado, podrá, mediante resolución motivada, eximir temporalmente de la participación en el turno de guardia a un Juzgado determinado.
 
-## Ficha `sub_div_015` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:f11440439c9e · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_017` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:f11440439c9e · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 42.
 
@@ -457,8 +530,8 @@ En todo caso, quien inste la intervención del Juez de Guardia en los supuestos 
 
 7. Del mismo modo, las Juntas de Jueces podrán encomendar al Juzgado en funciones de guardia la atención de aquellos servicios comunes de carácter gubernativo que exijan una prestación continuada.
 
-## Ficha `sub_div_016` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:cd39eb531256 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_018` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:cd39eb531256 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 8. El juez, jueza, magistrado o magistrada que en cada circunscripción judicial desempeñe el servicio de guardia conocerá también, en sustitución, de la ratificación o no ratificación de medidas de internamiento urgente no voluntario o de la autorización o denegación del ingreso urgente de menores con problemas de conducta, en los casos en los que no se haya establecido un servicio de guardia especial de los órganos de la jurisdicción civil o de turnos entre ellos para atender a estas actuaciones urgentes en periodo inhábil, siempre que el periodo de inhabilidad se extienda a las veinticuatro horas siguientes o más a contar desde que es comunicado el internamiento o el ingreso. Igualmente, el juez, jueza, magistrado o magistrada que en cada circunscripción desempeñe el servicio de guardia, conocerá, en sustitución, de la entrada en domicilios y restantes lugares para la ejecución forzosa de las medidas de protección de menores cuando concurran razones de urgencia, en los casos en los que no se haya establecido un servicio de guardia especial de los órganos de la jurisdicción civil o de turnos entre ellos para atender a estas actuaciones urgentes en periodo inhábil, siempre que la solicitud de la Entidad Pública competente se reciba fuera de las horas de audiencia o en días inhábiles. En todo caso, adoptada la decisión que proceda, el juez, jueza, magistrado o magistrada de instrucción en funciones de guardia remitirá lo actuado al órgano competente.
 
@@ -466,8 +539,8 @@ En todo caso, quien inste la intervención del Juez de Guardia en los supuestos 
 
 Se añaden los apartados 8 y 9 por el art. único.1 del Acuerdo de 12 de febrero de 2025. Ref. BOE-A-2025-3298 Se modifica el apartado 4 por el art. único.2 del Acuerdo de 29 de julio de 2008. Ref. BOE-A-2008-12907. Se modifica el apartado 5 por el art. único del Acuerdo de 28 de noviembre de 2007. Ref. BOE-A-2007-21321.
 
-## Ficha `sub_div_017` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:0aa3b5e6b6fb · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_019` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:0aa3b5e6b6fb · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 43.
 Los Juzgados de Instrucción en funciones de guardia, cuando en cumplimiento de lo dispuesto en el artículo 135.2 de la Ley de Enjuiciamiento Civil no admitan la presentación de un escrito, vendrán obligados a entregar al presentador del mismo, a solicitud de éste, una certificación acreditativa del intento de presentación, con mención del escrito, del órgano y del procedimiento a que se refiere y de la no admisión del mismo en el Juzgado de guardia en aplicación del citado precepto legal.
@@ -490,8 +563,8 @@ Artículo 47.
 1. En el caso de que durante cualquier guardia se produjera algún suceso extraordinario que, por su especial magnitud o importancia, o por la necesidad de practicar de modo inmediato múltiples diligencias, supere las posibilidades razonables de actuación del Juzgado o de los Juzgados en turno, el Presidente del Tribunal Superior de Justicia correspondiente dispondrá la incorporación sin demora de otro u otros órganos de la misma clase y población que coadyuven a las actividades de la guardia. A tal fin, las Juntas de Jueces elaborarán para cada anualidad un turno especial que se publicará, junto con el calendario ordinario de guardia o sus eventuales modificaciones.
 2. El Juzgado coadyuvante prestará el servicio asistido de aquellos funcionarios y profesionales previstos para su actuación en turno normal.
 
-## Ficha `sub_div_018` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:8719ee970817 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_020` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:8719ee970817 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 48.
 1. El sistema organizativo de guardias establecido en el presente Reglamento y, en su caso, el número de Juzgados que deban prestarlo será revisado y, en su caso, modificado por el Consejo General del Poder Judicial con una periodicidad máxima de dos años.
@@ -499,8 +572,8 @@ Artículo 48.
 Asimismo, el Consejo General del Poder Judicial podrá acordar adaptaciones o modificaciones singulares en el régimen de los servicios de guardia de un partido o una agrupación de partidos judiciales cuando por razón de la particular afluencia turística se produzca un destacado aumento en el volumen de asuntos penales en determinados periodos. La modificación singular en estos casos se limitará al periodo de tiempo en que se produzca la coyuntura estacional que la justifica.
 3. Para la introducción de tales modificaciones será necesario contar con la propuesta o informe tanto de la Sala de Gobierno del Tribunal Superior de Justicia correspondiente como de la Junta de Jueces de la población afectada. Igualmente, se dará audiencia previa a los secretarios y restantes funcionarios de los órganos judiciales sobre los que hayan de repercutir las alteraciones proyectadas. El Consejo General del Poder Judicial, antes de adoptar decisión alguna sobre la propuesta de que se trate, recabará el parecer del Ministerio de Justicia y el de la Comunidad Autónoma con atribuciones al respecto, si la modificación en curso afectare a materias de su competencia, y el de la Fiscalía General del Estado. A los efectos de la organización del turno de oficio serán oídos los Colegios Profesionales de Abogados. En todo caso la efectividad de cualquier innovación que requiera el aumento de dotaciones presupuestarias se supeditará a que el Ministerio de Justicia y la Comunidad Autónoma con competencia en la materia pueda habilitar los fondos precisos para ello.
 
-## Ficha `sub_div_019` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:7e3aba45bb66 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_021` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:7e3aba45bb66 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 49.
 
@@ -538,8 +611,8 @@ c) En aquellas demarcaciones con un único Juzgado de lo Penal, éste reservará
 
 En aquellos partidos judiciales con más de un Juzgado de Instrucción, las Salas de Gobierno de los Tribunales Superiores de Justicia, a propuesta de las Juntas de Jueces, adaptarán las normas de reparto de estos Juzgados con la finalidad de atribuir al Juzgado de guardia la competencia para el conocimiento de todas las faltas cuyo atestado o denuncia haya ingresado durante el servicio de guardia ordinaria.
 
-## Ficha `sub_div_020` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:680782f011cd · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_022` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:680782f011cd · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 En los casos en que, de conformidad con lo dispuesto en el artículo 965.2 de la Ley de Enjuiciamiento Criminal, los Juzgados de Instrucción en servicio de guardia ordinaria deban realizar directamente los señalamientos para la celebración de juicio de faltas ante otros Juzgados de Instrucción del mismo partido judicial, por no corresponderles su enjuiciamiento, dicho señalamiento se realizará para días laborables y horas de audiencia, en la fecha más próxima posible dentro de las predeterminadas por los Juzgados de Instrucción.
 
@@ -561,8 +634,8 @@ Las Salas de Gobierno y las Juntas de Jueces en el ejercicio de sus normales atr
 
 Se modifican los apartados 1 y 2 por el art. único.3 del Acuerdo de 17 de julio de 2008. Ref. BOE-A-2008-12907.
 
-## Ficha `sub_div_021` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:ab40572d22c8 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_023` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:ab40572d22c8 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 50.
 1. En los partidos judiciales con cuarenta y cinco o más Juzgados de Instrucción, el servicio de guardia se prestará con periodicidad diaria, y estará atendido por al menos cinco Juzgados de Instrucción en servicio de guardia ordinaria de veinticuatro horas, con las funciones que establezcan las normas de reparto, y por al menos un Juzgado de Instrucción constituido en servicio de guardia de enjuiciamiento inmediato de delitos leves, en horario de 9 a 21 horas, de lunes a viernes, exclusivamente para el enjuiciamiento inmediato de delitos leves. Las Salas de Gobierno, a propuesta de las Juntas de Jueces y Juezas, aprobarán las normas que permitan la recuperación de los señalamientos que corresponderían a los sábados y domingos.
@@ -589,8 +662,8 @@ Artículo 54.
 4. La prestación del servicio de guardia no producirá ninguna repercusión en la jornada ordinaria de trabajo de los Juzgados de Instrucción llamados a desarrollarlo.
 Se modifica por el art. único del Acuerdo de 15 de octubre de 2013. Ref. BOE-A-2013-11250.
 
-## Ficha `sub_div_022` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:119cf1ab472b · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_024` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:119cf1ab472b · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 55.
 1. En los partidos judiciales con trece o más Juzgados de Instrucción, el servicio de guardia estará atendido por dos Juzgados de Instrucción en funciones de guardia ordinaria, con periodicidad de 48 horas, y por un Juzgado de Instrucción constituido en servicio de guardia de enjuiciamiento de faltas, con periodicidad diaria, exclusivamente para el enjuiciamiento inmediato de faltas, en horario de 9 a 19 horas, de lunes a viernes.
@@ -616,8 +689,8 @@ Artículo 58.
 2. Al término del servicio de guardia ordinaria, el Juez que lo haya prestado podrá dejar de asistir al despacho el propio día de conclusión de la guardia, o, dentro de los tres días laborables siguientes, según las necesidades del servicio, siempre que no haya actuaciones pendientes derivadas de laguardia, ni señalamientos, participándolo al Juez Decano para que pueda proveerse su ordinaria sustitución, conforme a lo establecido en el número tres del artículo 54.
 Se modifica por el art. único del Acuerdo de 15 de octubre de 2013. Ref. BOE-A-2013-11250.
 
-## Ficha `sub_div_023` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:a519bf9d7222 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_025` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:a519bf9d7222 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 59.
 1. En los partidos judiciales con ocho o más Juzgados de Instrucción, el servicio de guardia se prestará por un Juzgado de Instrucción, con periodicidad semanal, para la atención de la guardia ordinaria, la tramitación de los procedimientos de juicios rápidos y el pronunciamiento de las sentencias de conformidad a que hace referencia el art. 801 de la Ley de Enjuiciamiento Criminal, y por un Juzgado de Instrucción constituido en servicio de guardia de enjuiciamiento de faltas, con periodicidad diaria, de lunes a viernes, en horario de 9 a 19 horas, para el enjuiciamiento inmediato de faltas y, en su caso, para aquellas funciones que se le atribuyan en las normas de reparto.
@@ -629,8 +702,8 @@ En todo caso, dicha determinación evitará que coincidan en el día de relevo l
 6. Al término del servicio de guardia ordinaria, el Juez que lo haya prestado podrá dejar de asistir al despacho el propio día de conclusión de la guardia, o, dentro de los tres días laborables siguientes, según las necesidades del servicio, siempre que no haya actuaciones pendientes derivadas de la guardia, ni señalamientos, participándolo al Juez Decano para que pueda proveerse su ordinaria sustitución, conforme a lo establecido en el número tres del artículo 54.
 Se modifica por el art. único del Acuerdo de 15 de octubre de 2013. Ref. BOE-A-2013-11250.
 
-## Ficha `sub_div_024` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:fb5899adf00c · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_026` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:fb5899adf00c · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 60.
 1. En los partidos judiciales con Juzgados de Instrucción, distintos de los mencionados en las secciones anteriores, y en los partidos judiciales con jurisdicción mixta que cuenten con dos o más Juzgados de Primera Instancia e Instrucción, el servicio de guardia se prestará por un Juzgado en servicio de guardia durante ocho días. Durante los primeros siete días este Juzgado atenderá la guardia ordinaria, tramitará los procedimientos de enjuiciamiento urgente con puesta a disposición de detenido que se incoen durante la guardia ordinaria y dictará las sentencias de conformidad a que hace referencia el art. 801 de la Ley de Enjuiciamiento Criminal. El octavo día se dedicará al enjuiciamiento inmediato de las faltas y a la realización de las audiencias de las partes previstas en los arts. 798 y 800 de la Ley de Enjuiciamiento Criminal en causas sin detenido seguidas por las normas del procedimiento de enjuiciamiento rápido, a cuyo efecto la Policía Judicial realizará las citaciones que la Ley le atribuye en estos supuestos para esta fecha. Ese mismo día entrará en servicio de guardia ordinaria el siguiente Juzgado de Instrucción al que corresponda, con idéntico régimen al descrito respecto de los ocho días siguientes.
@@ -646,8 +719,8 @@ c) En el resto de órganos judiciales que prestan servicios de guardia, incluido
 6. El Consejo General del Poder Judicial podrá acordar, en atención al volumen de asuntos penales tramitados, a la población correspondiente al territorio del partido judicial y a las características de su organización judicial, a propuesta de la Junta de Jueces y de la Sala de Gobierno del Tribunal Superior de Justicia correspondientes, previo informe del Ministerio de Justicia y, en su caso, de la Comunidad Autónoma con competencia en la materia, la extensión del régimen de guardias establecido en el art. 59 de este Reglamento a uno o varios partidos judiciales con siete Juzgados de Instrucción.
 Se modifica por el art. único del Acuerdo de 15 de octubre de 2013. Ref. BOE-A-2013-11250.
 
-## Ficha `sub_div_025` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:9144fa1fb424 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_027` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:9144fa1fb424 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 61.
 1. En aquellos partidos judiciales en que exista un único Juzgado de Primera Instancia e Instrucción, el servicio de guardia será permanente y se prestará durante la jornada ordinaria de trabajo, sin que la misma experimente alteración alguna. Si bien, fuera de dicha jornada, el Juez y el Secretario del Juzgado, así como el funcionario o funcionarios a los que por turno corresponda, permanecerán en situación de disponibilidad y en condiciones de continua localización para atender puntualmente a cualesquiera incidencias propias del servicio de guardia que pudieren suscitarse, en cuyo caso se incorporarán al mismo de forma inmediata.
@@ -683,8 +756,8 @@ De conformidad con lo que dispone el artículo 273 de la Ley Orgánica del Poder
 Artículo 65.
 Las peticiones de cooperación jurisdiccional se recabarán en los casos previstos y con sujeción a las formalidades establecidas en las leyes procesales y en el presente Reglamento.
 
-## Ficha `sub_div_026` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:714e764ca9e3 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_028` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:714e764ca9e3 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 66.
 1. Deberá recabarse la cooperación jurisdiccional cuando haya de practicarse una diligencia fuera de la circunscripción del Juzgado o Tribunal que la hubiere ordenado o cuando ésta fuere de la específica competencia de otro Juzgado o Tribunal.
@@ -719,8 +792,8 @@ Artículo 73.
 2. Del mismo modo, las autoridades expresadas en el apartado anterior cuidarán de corregir los abusos e irregularidades que adviertan en la expedición de los despachos de auxilio judicial que no se ajusten a las prevenciones de la Ley y del presente Reglamento, promoviendo, cuando así proceda, el ejercicio de las potestades disciplinarias.
 3. Igualmente, los cuestionarios o boletines de estadística judicial reflejarán el número y clase de despachos de auxilio judicial recibidos y pendientes en todas las categorías de órganos jurisdiccionales.
 
-## Ficha `sub_div_027` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:c97d5036ead0 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_029` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:c97d5036ead0 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 74.
 1. La práctica de actuaciones judiciales que hayan de llevarse a cabo en el extranjero por los Juzgados y Tribunales españoles se efectuará de acuerdo con lo previsto en la Ley Orgánica del Poder Judicial, en las leyes procesales, en las normas de la Unión Europea y en los Tratados y Convenios Internacionales de los que España sea parte, así como en el presente Reglamento.
@@ -748,8 +821,8 @@ e) Funcionario o funcionarios que acompañarán al Juez o Magistrado.
 6. La misma autorización prevista en este artículo será necesaria para la participación en una reunión para la coordinación de la instrucción competencia del Juez o Magistrado que lo solicita con otras investigaciones relacionadas llevadas en otros países.
 7. Una vez finalizada la actuación, el Juez o Magistrado elevará al Consejo General del Poder Judicial informe sobre las condiciones en que se ha desarrollado su actuación, que, en ningún caso, podrá referirse al contenido del concreto proceso judicial en cuyo seno se decretó el desplazamiento. El informe, que será elaborado según el modelo que sea aprobado por la Comisión de Relaciones Internacionales, se remitirá al Servicio de Relaciones Internacionales.
 
-## Ficha `sub_div_028` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:820f4cf62006 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_030` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:820f4cf62006 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 78.
 1. Los Jueces y Tribunales españoles darán cumplimiento a las solicitudes de auxilio judicial provenientes de otros Estados en la forma prevista en la Ley Orgánica del Poder Judicial, en las leyes procesales y en el presente Reglamento, así como en los Tratados y Convenios Internacionales de los que España sea parte y en las normas de la Unión Europea que resulten aplicables.
@@ -787,8 +860,8 @@ Artículo 83.
 Asimismo, cuando un miembro de la Red obtenga destino en el territorio de otro Tribunal Superior de Justicia o cambie de orden jurisdiccional, perderá aquella condición, salvo que la Comisión Permanente del Consejo General del Poder Judicial acuerde lo contrario, atendidas las circunstancias concurrentes.
 2. No perderán su condición de miembros de la Red aquellos Magistrados que, aunque pasen a la situación de servicios especiales prevista en los artículos 351.b) y d) de la Ley Orgánica del Poder Judicial, continúen desempeñando en el marco de su nueva actividad funciones directamente relacionadas con las propias de la Red.
 
-## Ficha `sub_div_029` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:867f91cd8dac · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_031` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:867f91cd8dac · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 84.
 1. Los miembros de la Red prestarán apoyo a los puntos de contacto integrados en las Redes Judiciales Europeas e Iberoamericanas, y actuarán como intermediarios activos para facilitar la cooperación judicial internacional.
@@ -833,8 +906,8 @@ De los ficheros automatizados de los órganos judiciales unipersonales será res
 Artículo 92.
 Las Administraciones Públicas sólo podrán hacer uso de los productos extraídos del fichero, no de éste, en virtud de decisión previa y escrita que sus órganos adopten en cumplimiento de las competencias que les sean atribuidas por el ordenamiento jurídico. La decisión habrá de ser motivada y expresará, en todo caso, el fin o los fines para los que se necesita hacer uso de los productos que pretenden extraerse del fichero.
 
-## Ficha `sub_div_030` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:c65fe3aedfc8 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_032` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:c65fe3aedfc8 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 93.
 1. Los derechos de acceso, rectificación y cancelación podrán ejercerse por el afectado en la sede del órgano judicial o gubernativo titular del fichero y ante el responsable del mismo.
@@ -880,8 +953,8 @@ Artículo 101.
 3. La Comisión de Informática Judicial podrá instar al proponente para que realice las modificaciones que la Comisión considere necesarias para satisfacer los requisitos exigidos por la Ley.
 4. Una vez instruida al efecto, la Comisión de Informática Judicial propondrá al Pleno del Consejo la adopción del acuerdo que considere procedente.
 
-## Ficha `sub_div_031` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
-<!-- hash:64b1f458da58 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T13:49:41.043322 -->
+## Ficha `sub_div_033` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
+<!-- hash:64b1f458da58 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T23:12:24.804444 -->
 
 Artículo 102.
 1. Los sistemas informáticos puestos al servicio de la Administración de Justicia deberán observar el grado de compatibilidad necesario para su recíproca comunicación e integración. Corresponde al Pleno del Consejo General del Poder Judicial, a propuesta de la Comisión de Informática Judicial, y previo informe de las Administraciones Públicas encargadas de la gestión y mantenimiento de los sistemas, determinar los elementos que han de reunir para cumplir las exigencias de compatibilidad.

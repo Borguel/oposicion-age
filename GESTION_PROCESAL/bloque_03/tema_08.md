@@ -1,10 +1,10 @@
 # Los recursos. Concepto. Clases de recursos. Efectos de los recursos y de su desistimiento. El depósito para recurrir. Los recursos de reposición y de revisión. El recurso de queja. El recurso de apelación. Apelación y segunda instancia; el derecho a la segunda instancia. Resoluciones contra las que procede apelación. Sustanciación del recurso. Oposición a la apelación e impugnación de la sentencia. La prueba en la apelación.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_08`
-- Publicado: sí · fichas: 8
+- Publicado: sí · fichas: 10
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:74c6b44c3292 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:12.108028 -->
+<!-- hash:74c6b44c3292 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:55.201170 -->
 
 Artículo 448. Del derecho a recurrir.
 1. Contra las resoluciones de los Tribunales y Letrados de la Administración de Justicia que les afecten desfavorablemente, las partes podrán interponer los recursos previstos en la ley.
@@ -22,7 +22,7 @@ Téngase en cuenta que esta actualización, establecida por el art. 103.81 del R
 Se modifica por el art. 103.81 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 4.8 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 6 por el art. 15.183 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:04c5741bffd5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:12.108028 -->
+<!-- hash:04c5741bffd5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:55.201170 -->
 
 Artículo 450. Del desistimiento de los recursos.
 1. Todo recurrente podrá desistir del recurso antes de que sobre él recaiga resolución, excepto del recurso de casación una vez señalado día para su deliberación, votación y fallo.
@@ -51,7 +51,7 @@ Salvo los casos en que proceda el recurso de queja, contra el auto que resuelva 
 Se modifica la rúbrica por el art. 15.188 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:1ac8d303a815 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:12.108028 -->
+<!-- hash:1ac8d303a815 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:55.201170 -->
 
 Artículo 454 bis. Recurso de revisión.
 1. Cabrá recurso de revisión ante el tribunal contra el decreto resolutivo de la reposición y recurso directo de revisión contra los decretos por los que se ponga fin al procedimiento o impidan su continuación. Dichos recursos carecerán de efectos suspensivos sin que, en ningún caso, proceda actuar en sentido contrario a lo que se hubiese resuelto.
@@ -80,7 +80,7 @@ Artículo 456. Ámbito y efectos del recurso de apelación.
 3. Las sentencias estimatorias de la demanda, contra las que se interponga el recurso de apelación, tendrán, según la naturaleza y contenido de sus pronunciamientos, la eficacia que establece el Título II del Libro III de esta Ley.
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:c49f246f34ce · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:12.108028 -->
+<!-- hash:c49f246f34ce · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:55.201170 -->
 
 Artículo 458. Interposición del recurso.
 1. El recurso de apelación se interpondrá, cumpliendo en su caso con lo dispuesto en el artículo 276, ante el tribunal que sea competente para conocer del mismo, en el plazo de veinte días desde la notificación de la resolución impugnada, debiendo acompañarse copia de dicha resolución.
@@ -105,7 +105,7 @@ Artículo 460. Documentos que pueden acompañarse al escrito de interposición. 
 3. El demandado declarado en rebeldía que, por cualquier causa que no le sea imputable, se hubiere personado en los autos después del momento establecido para proponer la prueba en la primera instancia podrá pedir en la segunda que se practique toda la que convenga a su derecho.
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:5c5236288a7f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:12.108028 -->
+<!-- hash:5c5236288a7f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:55.201170 -->
 
 Artículo 461. Traslado del escrito de interposición a la parte apelada. Oposición al recurso e impugnación de la sentencia.
 1. Del escrito de interposición del recurso de apelación, el letrado o letrada de la Administración de Justicia dará traslado a las demás partes, emplazándolas por diez días para que presenten escrito de oposición al recurso o, en su caso, de impugnación de la resolución apelada en lo que le resulte desfavorable.
@@ -128,7 +128,7 @@ Artículo 463. Remisión de los autos. 1. Interpuestos los recursos de apelació
 Se modifica por el art. 103.87 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 4.13 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica por el art. 15.193 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el apartado 1 por la disposición final 3.4 de la Ley 22/2003, de 9 de julio. Ref. BOE-A-2003-13813
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:9742e162b0eb · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:12.108028 -->
+<!-- hash:9742e162b0eb · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:55.201170 -->
 
 Artículo 464. Admisión de pruebas y señalamiento de vista.
 1. El tribunal que haya de resolver sobre la apelación, si se hubiesen aportado nuevos documentos o propuesta prueba, acordará lo que proceda sobre su admisión en el plazo de diez días. Si hubiere de practicarse prueba, el letrado o letrada de la Administración de Justicia señalará día para la vista, que se celebrará, dentro del mes siguiente, con arreglo a lo previsto para el juicio verbal.
@@ -151,7 +151,7 @@ Téngase en cuenta que esta actualización del apartado 2 y la adición del apar
 Se modifica el apartado 2 y se añade el 7 por el art. 103.89 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 15.195 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el apartado 5 por la disposición adicional 2.7 de la Ley 15/2007, de 3 de julio. Ref. BOE-A-2007-12946
 
 ## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a6ce92c3b16c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:12.108028 -->
+<!-- hash:0c12724d7be4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:55.201170 -->
 
 Artículo 466. Recursos contra la sentencia de segunda instancia.
 Contra las sentencias dictadas por las Audiencias Provinciales en la segunda instancia de cualquier tipo de proceso civil podrán las partes legitimadas interponer el recurso de casación.
@@ -168,6 +168,55 @@ Artículo 468. Órgano competente y resoluciones recurribles.
 Téngase en cuenta que este artículo se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, con efectos de 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "Las Salas de lo Civil y Penal de los Tribunales Superiores de Justicia conocerán, como Salas de lo Civil, de los recursos por infracción procesal contra sentencias y autos dictados por las Audiencias Provinciales que pongan fin a la segunda instancia y contra las sentencias dictadas en los recursos contra las resoluciones que agotan la vía administrativa dictadas en materia de propiedad industrial por la Oficina Española de Patentes y Marcas."
 Se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por la disposición final 1.9 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#df Téngase en cuenta, para su aplicación, la disposición final 16.2.
 
+Artículo 469. Motivos. Denuncia previa en la instancia.
+(Sin contenido)
+Téngase en cuenta que este artículo se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, con efectos de 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. El recurso extraordinario por infracción procesal sólo podrá fundarse en los siguientes motivos: 1.º Infracción de las normas sobre jurisdicción y competencia objetiva o funcional. 2.º Infracción de las normas procesales reguladoras de la sentencia. 3.º Infracción de las normas legales que rigen los actos y garantías del proceso cuando la infracción determinare la nulidad conforme a la ley o hubiere podido producir indefensión. 4.º Vulneración, en el proceso civil, de derechos fundamentales reconocidos en el artículo 24 de la Constitución. 2. Sólo procederá el recurso extraordinario por infracción procesal cuando, de ser posible, ésta o la vulneración del artículo 24 de la Constitución se hayan denunciado en la instancia y cuando, de haberse producido en la primera, la denuncia se haya reproducido en la segunda instancia. Además, si la violación de derecho fundamental hubiere producido falta o defecto subsanable, deberá haberse pedido la subsanación en la instancia o instancias oportunas."
+Se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
+
+## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:08a5c51ce1ff · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:55.201170 -->
+
+Artículo 470. Interposición del recurso.
+(Sin contenido)
+Téngase en cuenta que este artículo se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, con efectos de 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. El recurso extraordinario por infracción procesal se interpondrá ante el tribunal que haya dictado la resolución que se impugne dentro del plazo de veinte días contados desde el día siguiente a la notificación de aquélla. 2. Presentado el escrito de interposición del recurso y transcurridos los plazos de que dispongan todas las partes para interponer el recurso, el Letrado de la Administración de Justicia, en el plazo de tres días, lo tendrá por interpuesto siempre que la resolución sea recurrible, se alegue alguno de los motivos previstos en el artículo 469 y, en su caso, se hubiese procedido con arreglo a lo dispuesto en el apartado 2 de dicho artículo. En caso contrario lo pondrá en conocimiento del tribunal para que se pronuncie sobre la admisión del recurso. Si el tribunal entendiera que se cumplen los requisitos de admisión, dictará providencia teniendo por interpuesto el recurso; en caso contrario, dictará auto declarando la inadmisión. Contra este auto sólo podrá interponerse recurso de queja. Contra la resolución por la que se tenga por interpuesto el recurso no cabrá recurso alguno, pero la parte recurrida podrá alegar la inadmisibilidad en el trámite de oposición."
+Se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 4.14 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifican los apartados 2, 3 y 4 por el art. 15.196 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 471. Contenido del escrito de interposición del recurso.
+(Sin contenido)
+Téngase en cuenta que este artículo se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, con efectos de 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "En el escrito de interposición se expondrá razonadamente la infracción o vulneración cometida, expresando, en su caso, de qué manera influyeron en el proceso. También se podrá solicitar la práctica de alguna prueba que se considere imprescindible para acreditar la infracción o vulneración producida, así como la celebración de vista."
+Se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 4.15 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el párrafo tercero por el art. 15.197 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 472. Remisión de los autos.
+(Sin contenido)
+Téngase en cuenta que este artículo se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, con efectos de 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "Presentado el escrito de interposición, dentro de los cinco días siguientes se remitirán todos los autos originales a la sala citada en el artículo 468, con emplazamiento de las partes ante ella por término de 30 días, sin perjuicio de que, cuando un litigante o litigantes distintos de los recurrentes por infracción procesal hubiesen preparado recurso de casación contra la misma sentencia, se deban enviar a la sala competente para el recurso de casación testimonio de la sentencia y de los particulares que el recurrente en casación interese, poniéndose nota expresiva de haberse preparado recurso extraordinario por infracción procesal, a los efectos de lo que dispone el artículo 488 de esta ley. Si el recurrente no compareciere dentro del plazo señalado, el Letrado de la Administración de Justicia declarará desierto el recurso y quedará firme la resolución recurrida."
+Se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade el segundo párrafo por el art. 15.198 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica por la disposición final 3.5 de la Ley 22/2003, de 9 de julio. Ref. BOE-A-2003-13813
+
+## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:d1b9ff136495 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:55.201170 -->
+
+Artículo 473. Admisión.
+(Sin contenido)
+Téngase en cuenta que este artículo se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, con efectos de 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Recibidos los autos en el tribunal, se pasarán las actuaciones al Magistrado ponente para que se instruya y someta a la deliberación de la Sala lo que haya de resolverse sobre la admisión o inadmisión del recurso extraordinario por infracción procesal. 2. El recurso extraordinario por infracción procesal se inadmitirá en los siguientes casos: 1.º Si se apreciare en este trámite la falta de los requisitos establecidos en los artículos 467, 468 y 469. 2.º Si el recurso careciere manifiestamente de fundamento. La Sala, antes de resolver, pondrá de manifiesto la posible causa de inadmisión del recurso a las partes personadas para que, en el plazo de diez días, formulen las alegaciones que estimen procedentes. Si la Sala entendiere que concurre alguna de las causas de inadmisión, dictará auto declarando la inadmisión del recurso y la firmeza de la resolución recurrida. Si la causa de inadmisión no afectara más que a alguna de las infracciones alegadas, resolverá también mediante auto la admisión del recurso respecto de las demás que el recurso denuncie. 3. No se dará recurso alguno contra el auto que resuelva sobre la admisión del recurso extraordinario por infracción procesal."
+Se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 4.16 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937.
+
+Artículo 474. Oposición de las partes recurridas.
+(Sin contenido)
+Téngase en cuenta que este artículo se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, con efectos de 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "Admitido, total o parcialmente, el recurso extraordinario por infracción procesal, se entregará copia del escrito de interposición a la parte o partes recurridas y personadas para que formalicen por escrito su oposición en el plazo de veinte días. Durante dicho plazo estarán de manifiesto las actuaciones en la Secretaría. En el escrito de oposición se podrán alegar también las causas de inadmisibilidad del recurso que se consideren existentes y que no hayan sido ya rechazadas por el tribunal, solicitar las pruebas que se estimen imprescindibles y pedir la celebración de vista."
+Se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
+
+Artículo 475. Vista y prueba.
+(Sin contenido)
+Téngase en cuenta que este artículo se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, con efectos de 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Transcurrido el plazo a que se refiere el artículo anterior, se hayan presentado o no los escritos de oposición, la Sala señalará, mediante providencia, dentro de los treinta días siguientes, día y hora para la celebración de vista o, en su caso, para la votación y fallo del recurso extraordinario por infracción procesal. 2. Si se hubiere pedido y admitido la práctica de alguna prueba o si la Sala, de oficio o a instancia de parte, lo considerare oportuno para la mejor impartición de la justicia, en el recurso extraordinario, se acordará que se celebre vista, que comenzará con el informe de la parte recurrente, para después proceder al de la parte recurrida. Si fueren varias las partes recurrentes, se estará al orden de interposición de los recursos, y siendo varias las partes recurridas, al orden de las comparecencias. 3. La práctica de las pruebas se regirá por lo dispuesto en la ley para la vista de los juicios verbales."
+Se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
+
+## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:f8e01af28d2c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:55.201170 -->
+
+Artículo 476. Sentencia. Efectos.
+(Sin contenido)
+Téngase en cuenta que este artículo se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, con efectos de 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. La Sala dictará sentencia dentro de los veinte días siguientes al de finalización de la vista, o al señalado para la votación y fallo. 2. Si el recurso se hubiese fundado en la infracción de las normas sobre jurisdicción o competencia objetiva o funcional, se examinará y decidirá sobre este motivo en primer lugar. Si se hubiera denunciado la falta de jurisdicción o de competencia objetiva y se estimare el recurso, la Sala casará la resolución impugnada, quedando a salvo el derecho de las partes a ejercitar las pretensiones ante quien correspondiere. Si el recurso se hubiese interpuesto contra sentencia que confirmaba o declaraba la falta de jurisdicción o de competencia, y la Sala lo estimare, tras casar la sentencia, ordenará al tribunal de que se trate que inicie o prosiga el conocimiento del asunto, salvo que la falta de jurisdicción se hubiera estimado erróneamente una vez contestada la demanda y practicadas las pruebas, en cuyo caso se ordenará al tribunal de que se trate que resuelva sobre el fondo del asunto. En los demás casos, de estimarse el recurso por todas o alguna de las infracciones o vulneraciones alegadas, la Sala anulará la resolución recurrida y ordenará que se repongan las actuaciones al estado y momento en que se hubiere incurrido en la infracción o vulneración. 3. Si la Sala no considerare procedente ninguno de los motivos alegados, desestimará el recurso y se devolverán las actuaciones al tribunal del que procedan. 4. Contra la sentencia que resuelva el recurso extraordinario por infracción procesal no cabrá recurso alguno, salvo lo previsto sobre el recurso en interés de la ley ante la Sala de lo Civil del Tribunal Supremo."
+Se deja sin contenido por el art. 103.92 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
+
 Artículo 494. Resoluciones recurribles en queja.
 Contra los autos en que el tribunal que haya dictado la resolución denegare la tramitación de un recurso de casación, se podrá interponer recurso de queja ante el órgano al que corresponda resolver del recurso no tramitado. Los recursos de queja se tramitarán y resolverán con carácter preferente.
 No procederá el recurso de queja en los procesos de desahucios de finca urbana y rústica, cuando la sentencia que procediera dictar en su caso no tuviese la consideración de cosa juzgada.
@@ -175,9 +224,6 @@ Téngase en cuenta que esta actualización, establecida por el art. 103.94 del R
 
 Artículo 494. Resoluciones recurribles en queja. Contra los autos en que el tribunal que haya dictado la resolución denegare la tramitación de un recurso de apelación, extraordinario por infracción procesal o de casación, se podrá interponer recurso de queja ante el órgano al que corresponda resolver del recurso no tramitado. Los recursos de queja se tramitarán y resolverán con carácter preferente. No procederá el recurso de queja en los procesos de desahucios de finca urbana y rústica, cuando la sentencia que procediera dictar en su caso no tuviese la consideración de cosa juzgada."
 Se modifica por el art. 103.94 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade un párrafo por el art. 2.15 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733
-
-## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:468271f942e6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:12.108028 -->
 
 Artículo 495. Sustanciación y decisión.
 1. El recurso de queja se interpondrá ante el órgano al que corresponda resolver el recurso no tramitado, en el plazo de diez días desde la notificación de la resolución que deniega la tramitación del recurso de casación. Con el recurso deberá acompañarse copia de la resolución recurrida.

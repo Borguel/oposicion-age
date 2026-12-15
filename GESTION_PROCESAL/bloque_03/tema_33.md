@@ -1,10 +1,10 @@
 # Breve referencia del recurso contencioso-administrativo. Organización de la jurisdicción contenciosa-administrativa.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_33`
-- Publicado: sí · fichas: 7
+- Publicado: sí · fichas: 8
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:631ad78170f9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:46.158812 -->
+<!-- hash:631ad78170f9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 1.
 1. Los Juzgados y Tribunales del orden contencioso-administrativo conocerán de las pretensiones que se deduzcan en relación con la actuación de las Administraciones públicas sujeta al Derecho Administrativo, con las disposiciones generales de rango inferior a la Ley y con los Decretos legislativos cuando excedan los límites de la delegación.
@@ -48,7 +48,7 @@ Téngase en cuenta que la modificación de este apartado 3, establecida por el a
 Se modifica el apartado 3 por el art. 102.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:151c197dbb0d · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:46.158812 -->
+<!-- hash:151c197dbb0d · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 6.
 El orden jurisdiccional contencioso-administrativo se halla integrado por los siguientes órganos:
@@ -66,7 +66,7 @@ Téngase en cuenta que la modificación de este apartado 3, establecida por el a
 Se modifica el apartado 3 por el art. 102.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_003` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:d33f3dffe606 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:46.158812 -->
+<!-- hash:d33f3dffe606 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 8.
 1. Los Juzgados de lo Contencioso-administrativo conocerán, en única o primera instancia según lo dispuesto en esta ley, de los recursos que se deduzcan frente a los actos de las entidades locales o de las entidades y corporaciones dependientes o vinculadas a las mismas, excluidas las impugnaciones de cualquier clase de instrumentos de planeamiento urbanístico.
@@ -85,7 +85,7 @@ Los Juzgados de lo Contencioso-administrativo conocerán también de las autoriz
 Se modifica el apartado 6 por el art. 12 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-2 Se modifica el apartado 6 por la disposición final 2.1 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-2 Se modifica el apartado 6 por la disposición final 1 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470. Se modifica el apartado 4 por el art. 3.1 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 6 por la disposición adicional 7.1 de la Ley 15/2007, de 3 de julio. Ref. BOE-A-2007-12946. Se modifica por la disposición adicional 14.2 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644. Se añade un segundo párrafo al apartado 5 por la disposición final 14.1 de la Ley 1/2000, de 7 de enero. Ref. BOE-A-2000-323.
 
 ## Ficha `sub_div_004` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:275a5a20bde6 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:46.158812 -->
+<!-- hash:275a5a20bde6 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 9.
 1. Los Juzgados Centrales de lo Contencioso-administrativo conocerán de los recursos que se deduzcan frente a los actos administrativos que tengan por objeto:
@@ -101,7 +101,7 @@ Téngase en cuenta que el Comité de Disciplina Deportiva queda suprimido y que 
 Se añade el apartado 3 por la disposición final 2.1 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441. Se añade el apartado 2 y se numera el anterior como 1 por la disposición final 43.5 de la Ley 2/2011, de 4 de marzo. Ref. BOE-A-2011-4117. Se añade la letra f) por la disposición final 2.1 de la Ley Orgánica 7/2006, de 21 de noviembre. Ref. BOE-A-2006-20263. Se modifica por la disposición adicional 14.3 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644.
 
 ## Ficha `sub_div_005` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:4f0f93a2655a · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:46.158812 -->
+<!-- hash:4f0f93a2655a · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 10. Competencias de las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia.
 1. Las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia conocerán en única instancia de los recursos que se deduzcan en relación con:
@@ -129,7 +129,7 @@ n) Cualesquiera otras actuaciones administrativas no atribuidas expresamente a l
 Se modifica la letra m) del apartado 1 y se añade la n) por la disposición final 2.1 de la Ley 2/2023, de 20 de febrero. Ref. BOE-A-2023-4513#df-2 Se declara la inconstitucionalidad y nulidad del apartado 8, en la redacción dada por la disposición final 2.2 de la Ley 3/2020, de 18 de septiembre, por la Sentencia del TC 70/2022, de 2 de junio. Ref. BOE-A-2022-11086 Se modifica por la disposición final 2.2 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-2 Se añade el apartado 7 por la disposición final 6.1 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-6 Se renumera la letra K) como m) y se añaden las nuevas letras k) y l) al apartado 1 por el art. 3.1 de la Ley 34/2010, de 5 de agosto. Ref. BOE-A-2010-12765. Se modifica el apartado 1 por la disposición adicional 7.2 de la Ley 15/2007, de 3 de julio. Ref. BOE-A-2007-12946.
 
 ## Ficha `sub_div_006` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:b67a9f1030a9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:46.158812 -->
+<!-- hash:b67a9f1030a9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 11.
 1. La Sala de lo Contencioso-administrativo de la Audiencia Nacional conocerá en única instancia:
@@ -150,7 +150,7 @@ i) (Anulado)
 Se modifica la letra a) del apartado 1, con efectos desde el 3 de abril de 2025, por el art. 21.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3 Téngase en cuenta, respecto de la aplicación del apartado 1.a), la disposición transitoria 9.5 de la citada Ley Orgánica. Se declara la inconstitucionalidad y nulidad del apartado 1.i), en la redacción dada por la disposición final 2.3 de la Ley 3/2020, de 18 de septiembre, por la Sentencia del TC 70/2022, de 2 de junio. Ref. BOE-A-2022-11086 Se modifica el apartado 1 por la disposición final 2.3 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-2 Se añade el apartado 5 por la disposición final 6.2 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-6 Se modifica la letra g) del apartado 1 por la disposición final 3 de la Ley 11/2015, de 18 de junio. Ref. BOE-A-2015-6789#dftercera. Se añade la letra h) al apartado 1 por la disposición final 1.1 de la Ley 20/2013, de 9 de diciembre. Ref. BOE-A-2013-12888. Se añade la letra g) al apartado 1 por la disposición final 5 de la Ley 9/2012, de 14 de noviembre. Ref. BOE-A-2012-14062. Téngase en cuenta que la letra g) ya había sido añadida por el Real Decreto-ley 24/2012, de 31 de agosto. Se añade la letra g) al apartado 1 por la disposición final 5 del Real Decreto-ley 24/2012, de 31 de agosto. Ref. BOE-A-2012-11247. Redactado conforme a la corrección de errores publicada en BOE núm. 221, de 13 de septiembre de 2012. Ref. BOE-A-2012-11523. Se añade la letra f) al apartado 1 por el art.3.2 de la Ley 34/2010, de 5 de agosto. Ref. BOE-A-2010-12765. Se añade la letra e) al apartado 1 por el art. 2 de la Ley Orgánica 4/2003, de 21 de mayo. Ref. BOE-A-2003-10287.
 
 ## Ficha `sub_div_007` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:e65f07217bd2 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:46.158812 -->
+<!-- hash:a0bf20885c94 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 12.
 1. La Sala de lo Contencioso-administrativo del Tribunal Supremo conocerá en única instancia de los recursos que se deduzcan en relación con:
@@ -181,3 +181,26 @@ Cuando el recurso tenga por objeto actos de las Administraciones de las Comunida
 Tercera. La competencia corresponderá al órgano jurisdiccional en cuya circunscripción radiquen los inmuebles afectados cuando se impugnen planes de ordenación urbana y actuaciones urbanísticas, expropiatorias y, en general, las que comporten intervención administrativa en la propiedad privada.
 2. Cuando el acto originario impugnado afectase a una pluralidad de destinatarios y fueran diversos los Juzgados o Tribunales competentes según las reglas anteriores, la competencia vendrá atribuida al órgano jurisdiccional en cuya circunscripción tenga su sede el órgano que hubiere dictado el acto originario impugnado.
 Se modifica el apartado 1, segunda regla por el art. 3.2 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se añade el párrafo segundo a la regla segunda del apartado 1 por el art. 14.1 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 15.
+1. La Sala de lo Contencioso-administrativo del Tribunal Supremo actuará dividida en Secciones, cuyo Presidente será el que lo fuere de la Sala o el Magistrado más antiguo de los que integren la Sección, salvo en el supuesto previsto en el artículo 96.6 en el que la Sección a que se refiere será presidida por el Presidente del Tribunal Supremo.
+2. Para la vista o deliberación y fallo será necesaria la concurrencia del que presida y de los Magistrados siguientes:
+a) Todos los que componen la Sección para decidir los recursos de casación y revisión.
+b) Cuatro en los demás casos.
+3. Para el despacho ordinario será suficiente la concurrencia del que presida y dos Magistrados.
+
+## Ficha `sub_div_008` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
+<!-- hash:8a177a22381b · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
+
+Artículo 16.
+1. La Sala de lo Contencioso-administrativo de la Audiencia Nacional se compondrá de las Secciones que aconseje el número de asuntos, cuyo Presidente será el que lo fuere de la Sala o el Magistrado más antiguo de los integrantes de la Sección.
+2. Las Salas de lo Contencioso-administrativo de los Tribunales Superiores de Justicia, cuando el número de sus miembros exceda de cinco, actuarán divididas en Secciones, cuyo Presidente será el que lo fuere de la Sala o el Magistrado más antiguo de los que integren la Sección.
+3. Para la vista o deliberación y fallo, y despacho ordinario, será suficiente la concurrencia del que presida y dos Magistrados.
+4. La resolución de los recursos de casación en interés de la ley, de casación para la unificación de doctrina y de revisión se encomendará a una Sección de la Sala de lo Contencioso-administrativo que tenga su sede en el Tribunal Superior de Justicia compuesta por el Presidente de dicha Sala que la presidirá, por el Presidente o Presidentes de las demás Salas de lo Contencioso administrativo y, en su caso, de las Secciones de las mismas, en número no superior a dos; y por los Magistrados de la referida Sala o Salas que fueran necesarios para completar un total de cinco miembros.
+Si la Sala o Salas de lo Contencioso-administrativo tuviesen más de una Sección, la Sala de Gobierno del Tribunal Superior de Justicia establecerá para cada año judicial el turno con arreglo al cual los Presidentes de Sección ocuparán los puestos de la regulada en este apartado. También lo establecerá entre todos los Magistrados que presten servicio en la Sala o Salas.
+
+Artículo 17.
+1. La distribución de asuntos entre las diversas Salas de un mismo Tribunal, o entre las diversas Secciones de una misma Sala, será acordada por la Sala de Gobierno del respectivo Tribunal, teniendo en cuenta la naturaleza y homogeneidad de la materia a que se refieren los recursos.
+2. Idéntico criterio se tendrá en cuenta para la distribución de asuntos entre los diversos Juzgados de lo Contencioso-administrativo de una misma población. La aprobación corresponderá a la Sala de Gobierno del Tribunal Superior de Justicia, a propuesta de la Junta de Jueces de este orden jurisdiccional.
+3. Los acuerdos sobre distribución de asuntos se adoptarán cada dos años y se comunicarán al Consejo General del Poder Judicial al solo efecto de su publicación, antes de la apertura de Tribunales, en el «Boletín Oficial del Estado» o en el de la Comunidad Autónoma, según corresponda.
+En caso de resultar alterada la competencia de los distintos Juzgados con sede en un mismo partido judicial, de las diversas Salas de un mismo Tribunal o de las diversas Secciones de una Sala por razón de una nueva distribución de asuntos, de los procesos en tramitación continuará conociendo y fallará el órgano jurisdiccional que resultare competente al tiempo de la interposición del recurso, según los acuerdos entonces vigentes.

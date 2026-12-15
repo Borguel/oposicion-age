@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 9
 
 ## Ficha `sub_div_001` — Epígrafe 1
-<!-- hash:cdefe70f2f2f · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_001 · ingesta: 2026-12-13T13:49:09.805737 -->
+<!-- hash:cdefe70f2f2f · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_001 · ingesta: 2026-12-13T22:55:10.415197 -->
 
 Epígrafe 1 — La Red Internet: origen, evolución y estado actual
 
@@ -59,7 +59,7 @@ Recuerda: TCP/IP = 4 capas. TCP = fiable, orientado a conexión. UDP = rápido, 
 Direcciones IP: IPv4 e IPv6
 
 ## Ficha `sub_div_002` — Epígrafe 1
-<!-- hash:894ee9cca349 · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_002 · ingesta: 2026-12-13T13:49:09.805737 -->
+<!-- hash:894ee9cca349 · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_002 · ingesta: 2026-12-13T22:55:10.415197 -->
 
 Una dirección IP es un identificador numérico único que se asigna a cada dispositivo conectado a una red IP. IPv4 utiliza direcciones de 32 bits, representadas como cuatro números decimales separados por puntos (ej: 192.168.1.1). Teóricamente permite 2^32 direcciones (aproximadamente 4.294.967.296), pero muchas están reservadas (redes privadas, multidifusión, etc.). Debido al agotamiento de direcciones IPv4 (el último bloque se asignó en 2011), se desarrolló IPv6, con direcciones de 128 bits, representadas como ocho grupos de cuatro dígitos hexadecimales separados por dos puntos (ej: 2001:0db8:85a3:0000:0000:8a2e:0370:7334). IPv6 ofrece 2^128 direcciones (340 sextillones), además de mejoras en seguridad (IPsec integrado), autoconfiguración (SLAAC) y eliminación de NAT. La transición a IPv6 es gradual y coexiste con IPv4 mediante técnicas como doble pila (dual stack) o túneles. En España, los principales ISP ya ofrecen IPv6 a sus clientes.
 
@@ -102,7 +102,7 @@ Matiz: No debe confundirse el puerto de envío de correo (SMTP, puerto 25 o 587)
 Recuerda: FTP (transferencia de archivos, puertos 20/21), SMTP (envío de correo, puerto 25), POP3 (recepción, puerto 110), IMAP (recepción, puerto 143), SSH (acceso remoto seguro, puerto 22), DHCP (asignación IP, puertos 67/68).
 
 ## Ficha `sub_div_003` — Epígrafe 2
-<!-- hash:0fc3af0b881d · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_003 · ingesta: 2026-12-13T13:49:09.805737 -->
+<!-- hash:0fc3af0b881d · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_003 · ingesta: 2026-12-13T22:55:10.415197 -->
 
 Epígrafe 2 — Conceptos elementales sobre protocolos y servicios en Internet
 
@@ -151,7 +151,7 @@ Internet, Intranet y Extranet
 Internet es la red pública global que interconecta redes de todo el mundo, accesible por cualquier persona con conexión. Una Intranet es una red privada que utiliza tecnologías de Internet (TCP/IP, HTTP, navegadores) pero está restringida al ámbito interno de una organización (empresa, administración pública). Solo los empleados o miembros autorizados pueden acceder, generalmente mediante autenticación. La Intranet se usa para compartir documentos, aplicaciones internas, comunicaciones y recursos corporativos. Una Extranet es una extensión de la Intranet que permite el acceso controlado a usuarios externos autorizados, como proveedores, clientes o socios comerciales. Se utiliza para colaboración interempresarial, gestión de pedidos o acceso a bases de datos compartidas. La diferencia clave es el nivel de acceso: Internet es pública, Intranet es privada interna, Extranet es privada con acceso externo limitado. Todas ellas pueden usar las mismas tecnologías subyacentes (web, correo, FTP), pero difieren en el control de acceso y el ámbito de uso.
 
 ## Ficha `sub_div_004` — Epígrafe 2
-<!-- hash:95fc6e0c54a4 · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_004 · ingesta: 2026-12-13T13:49:09.805737 -->
+<!-- hash:95fc6e0c54a4 · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_004 · ingesta: 2026-12-13T22:55:10.415197 -->
 
 Matiz: Una Intranet no es lo mismo que una página web interna. La Intranet puede incluir múltiples servicios (correo, bases de datos, aplicaciones), no solo una web. Una Extranet no es una red separada, sino un acceso controlado a recursos de la Intranet desde fuera.
 
@@ -198,7 +198,7 @@ Matiz: El modelo OSI no se implementa directamente en la práctica, pero es fund
 Recuerda: OSI = 7 capas (teórico). TCP/IP = 4 capas (práctico). Encapsulación = cada capa añade su cabecera.
 
 ## Ficha `sub_div_005` — Epígrafe 3
-<!-- hash:eaf30fc8f95f · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_005 · ingesta: 2026-12-13T13:49:09.805737 -->
+<!-- hash:eaf30fc8f95f · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_005 · ingesta: 2026-12-13T22:55:10.415197 -->
 
 Epígrafe 3 — Funcionalidades básicas de los navegadores web
 
@@ -249,7 +249,7 @@ El historial de navegación es un registro cronológico de todas las páginas we
 Matiz: El historial de navegación no incluye las páginas visitadas en modo incógnito o privado. Tampoco incluye las visitas realizadas mediante redirecciones automáticas o scripts. El historial puede ser utilizado por el navegador para sugerir URLs al escribir en la barra de direcciones.
 
 ## Ficha `sub_div_006` — Epígrafe 3
-<!-- hash:64318a7e7bae · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_006 · ingesta: 2026-12-13T13:49:09.805737 -->
+<!-- hash:64318a7e7bae · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_006 · ingesta: 2026-12-13T22:55:10.415197 -->
 
 Recuerda: Historial = registro de páginas visitadas. Ctrl+H para acceder. Se puede borrar total o parcialmente.
 
@@ -296,7 +296,7 @@ Recuerda: Hipervínculo = enlace a otro recurso. Imagen = elemento gráfico. Atr
 Caché del navegador
 
 ## Ficha `sub_div_007` — Epígrafe 3
-<!-- hash:2cc949f0fd8b · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_007 · ingesta: 2026-12-13T13:49:09.805737 -->
+<!-- hash:2cc949f0fd8b · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_007 · ingesta: 2026-12-13T22:55:10.415197 -->
 
 La caché del navegador es un almacenamiento temporal en el disco duro del usuario donde se guardan copias de los recursos web descargados (HTML, CSS, JavaScript, imágenes, fuentes) para acelerar la carga de páginas visitadas anteriormente. Cuando el usuario visita una página, el navegador primero comprueba si los recursos están en la caché. Si es así y no han expirado, los carga desde el disco local en lugar de descargarlos de nuevo, reduciendo el tiempo de carga y el consumo de ancho de banda. La caché se gestiona mediante cabeceras HTTP como Cache-Control (define políticas de almacenamiento en caché), Expires (fecha de caducidad), ETag (identificador de versión del recurso) y Last-Modified (fecha de última modificación). El usuario puede vaciar la caché manualmente desde la configuración del navegador (generalmente en "Borrar datos de navegación" o "Borrar caché"). También es posible deshabilitar la caché temporalmente desde las herramientas de desarrollador (F12, pestaña Network, opción "Disable cache"). Una caché demasiado grande puede ocupar espacio en disco, y una caché obsoleta puede mostrar contenido desactualizado. Los navegadores también tienen una caché de DNS que almacena las resoluciones de nombres de dominio.
 
@@ -339,7 +339,7 @@ Recuerda: Extensiones = programas que añaden funciones al navegador. Se instala
 Códigos de estado HTTP
 
 ## Ficha `sub_div_008` — Epígrafe 3
-<!-- hash:333f58bad6ce · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_008 · ingesta: 2026-12-13T13:49:09.805737 -->
+<!-- hash:333f58bad6ce · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_div_008 · ingesta: 2026-12-13T22:55:10.415197 -->
 
 Los códigos de estado HTTP son números de tres dígitos que el servidor web envía en la respuesta a una petición del navegador, indicando el resultado de la solicitud. Se clasifican en cinco categorías. Códigos 1xx (Informativos): 100 Continue, 101 Switching Protocols. Códigos 2xx (Éxito): 200 OK (petición exitosa), 201 Created (recurso creado), 204 No Content (petición exitosa sin contenido). Códigos 3xx (Redirección): 301 Moved Permanently (la URL ha cambiado permanentemente), 302 Found (redirección temporal), 304 Not Modified (el recurso no ha cambiado, usar caché). Códigos 4xx (Errores del cliente): 400 Bad Request (solicitud mal formada), 401 Unauthorized (requiere autenticación), 403 Forbidden (acceso denegado), 404 Not Found (recurso no encontrado), 405 Method Not Allowed, 408 Request Timeout, 429 Too Many Requests. Códigos 5xx (Errores del servidor): 500 Internal Server Error (error genérico del servidor), 502 Bad Gateway (el servidor actuando como proxy recibió una respuesta inválida), 503 Service Unavailable (servidor temporalmente sobrecargado o en mantenimiento), 504 Gateway Timeout (el proxy no recibió respuesta a tiempo). El código 404 es el más conocido y aparece cuando una página no existe.
 
@@ -356,7 +356,7 @@ Matiz: El phishing puede ser muy sofisticado, con URLs que imitan perfectamente 
 Recuerda: Amenazas: phishing, malware, ransomware, XSS, clickjacking, MITM. Protección: actualizaciones, precaución, antivirus.
 
 ## Ficha `sub_div_009` — Marco normativo de la IA: Reglamento europeo de IA y normativa relacionada
-<!-- hash:d6c466a9db3d · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_ia_004 · ingesta: 2026-12-13T13:49:09.805737 -->
+<!-- hash:d6c466a9db3d · fuente: Copia de Temario AGE/bloque_06/tema_08/sub_ia_004 · ingesta: 2026-12-13T22:55:10.415197 -->
 
 Marco normativo de la inteligencia artificial
 

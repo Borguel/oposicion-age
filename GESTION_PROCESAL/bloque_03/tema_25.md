@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 20
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:64826428e7c6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:64826428e7c6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 757.
 Sin perjuicio de lo establecido para los procesos especiales, el procedimiento regulado en este Título se aplicará al enjuiciamiento de los delitos castigados con pena privativa de libertad no superior a nueve años, o bien con cualesquiera otras penas de distinta naturaleza bien sean únicas, conjuntas o alternativas, cualquiera que sea su cuantía o duración.
@@ -30,7 +30,7 @@ Acordado por el Juez o Tribunal el procedimiento que deba seguirse, el Secretari
 Se sustituye el término "imputado" por "investigado" por el art. único.21.1 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica el párrafo tercero por el art. 2.99 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095.
 
 ## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:bfd063bd5dac · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:bfd063bd5dac · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 761.
 1. El ejercicio por particulares, sean o no ofendidos por el delito, de la acción penal o de la civil derivada del mismo habrá de efectuarse en la forma y con los requisitos señalados en el Título II del Libro II, expresando la acción que se ejercite.
@@ -58,7 +58,7 @@ El Juez o Tribunal podrá acordar la detención o cualesquiera medidas privativa
 Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095.
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:06a7958d7455 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:06a7958d7455 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 764.
 1. Asimismo, el Juez o Tribunal podrá adoptar medidas cautelares para el aseguramiento de las responsabilidades pecuniarias, incluidas las costas. Tales medidas se acordarán mediante auto y se formalizarán en pieza separada.
@@ -76,7 +76,7 @@ Artículo 765.
 Se sustituye el sustantivo "imputado" por "investigado o encausado" por el art. único.21.2 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095.
 
 ## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:8c9eebef617b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:8c9eebef617b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 766.
 1. Contra los autos del Juez de Instrucción y del Juez de lo Penal que no estén exceptuados de recurso podrán ejercitarse el de reforma y el de apelación. Salvo que la Ley disponga otra cosa, los recursos de reforma y apelación no suspenderán el curso del procedimiento.
@@ -99,7 +99,7 @@ Sin perjuicio de lo establecido en el Título III del Libro II de esta Ley, tan 
 Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095.
 
 ## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:667558bf17d3 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:667558bf17d3 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 770.
 La Policía Judicial acudirá de inmediato al lugar de los hechos y realizará las siguientes diligencias:
@@ -126,7 +126,7 @@ Artículo 772.
 Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095.
 
 ## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:44a263c85337 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:44a263c85337 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 773.
 1. El Fiscal se constituirá en las actuaciones para el ejercicio de las acciones penal y civil conforme a la Ley. Velará por el respeto de las garantías procesales del investigado o encausado y por la protección de los derechos de la víctima y de los perjudicados por el delito.
@@ -150,7 +150,7 @@ Esta información podrá ser facilitada mediante una exposición sucinta que res
 Se sustituye el término "imputado" por "investigado" por el art. único.21.1 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica por el art. 2.5 de la Ley Orgánica 5/2015, de 27 de abril. Ref. BOE-A-2015-4605. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095.
 
 ## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:4b67fbfe1461 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:4b67fbfe1461 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 776.
 1. El letrado o la letrada de la Administración de Justicia informarán al ofendido y al perjudicado de sus derechos, en los términos previstos en los artículos 109 y 110, cuando previamente no lo hubiera hecho la Policía Judicial. En particular, se instruirá de las medidas de asistencia a las víctimas que prevé la legislación vigente y de los derechos mencionados en la regla 1.ª del artículo 771.
@@ -170,7 +170,7 @@ A efectos de su valoración como prueba en sentencia, la parte a quien interese 
 Se añade el apartado 3 por la disposición final 1.13 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095.
 
 ## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e1873e567e0b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:e1873e567e0b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 778.
 1. El informe pericial podrá ser prestado sólo por un perito cuando el Juez lo considere suficiente.
@@ -197,7 +197,7 @@ Las víctimas podrán recurrir el auto de sobreseimiento dentro del plazo de vei
 Se sustituye el término "imputado" por "investigado" por el art. único.21.1 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica la regla 1ª del apartado 1 por la disposición final 1.23 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:f33bf9931d32 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:f33bf9931d32 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 780.
 1. Si el Juez de Instrucción acordare que debe seguirse el trámite establecido en este capítulo, en la misma resolución ordenará que se dé traslado de las diligencias previas, originales o mediante fotocopia, al Ministerio Fiscal y a las acusaciones personadas, para que, en el plazo común de diez días, soliciten la apertura del juicio oral formulando escrito de acusación o el sobreseimiento de la causa o, excepcionalmente, la práctica de diligencias complementarias, en el caso del apartado siguiente.
@@ -223,7 +223,7 @@ b) Podrá remitir la causa al superior jerárquico del Fiscal para que resuelva 
 Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:0b0b4335cb77 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:0b0b4335cb77 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 783.
 1. Solicitada la apertura del juicio oral por el Ministerio Fiscal o la acusación particular, el Juez de Instrucción la acordará, salvo que estimare que concurre el supuesto del número 2 del artículo 637 o que no existen indicios racionales de criminalidad contra el acusado, en cuyo caso acordará el sobreseimiento que corresponda conforme a los artículos 637 y 641.
@@ -246,7 +246,7 @@ Dicha conformidad podrá ser también prestada con el nuevo escrito de calificac
 Se sustituye el sustantivo "imputado" por "encausado" por el art. único.21.4 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifican el párrafo primero del apartado 1 y los apartados 4 y 5 por el art. 2.104 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5439f15fb95d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:5439f15fb95d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 785.
 
@@ -287,14 +287,14 @@ El letrado o la letrada facilitará por escrito a la persona a quien defiende la
 12. La comparecencia se registrará en el modo previsto en el artículo 743.
 
 ## Ficha `sub_div_012` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:cbe64cf979f8 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:cbe64cf979f8 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Téngase en cuenta que esta actualización, establecida por el art. 20.10 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "1. En cuanto las actuaciones se encontraren a disposición del órgano competente para el enjuiciamiento, el Juez o Tribunal examinará las pruebas propuestas e inmediatamente dictará auto admitiendo las que considere pertinentes y rechazando las demás, y prevendrá lo necesario para la práctica de la prueba anticipada. Contra los autos de admisión o inadmisión de pruebas no cabrá recurso alguno, sin perjuicio de que la parte a la que fue denegada pueda reproducir su petición al inicio de las sesiones del juicio oral, momento hasta el cual podrán incorporarse a la causa los informes, certificaciones y demás documentos que el Ministerio Fiscal y las partes estimen oportuno y el Juez o Tribunal admitan. 2. A la vista de este auto, el Secretario judicial establecerá el día y hora en que deban comenzar las sesiones del juicio oral con sujeción a lo establecido al artículo 182 de la Ley de Enjuiciamiento Civil. Los criterios generales y las concretas y específicas instrucciones que fijen los Presidentes de Sala o Sección, con arreglo a los cuales se realizará el señalamiento, tendrán asimismo en cuenta: 1.º La prisión del acusado; 2.º El aseguramiento de su presencia a disposición judicial; 3.º Las demás medidas cautelares personales adoptadas; 4.º La prioridad de otras causas; 5.º La complejidad de la prueba propuesta o cualquier circunstancia modificativa, según hayan podido determinar una vez estudiado el asunto o pleito de que se trate. 3. Cuando la víctima lo haya solicitado, aunque no sea parte en el proceso ni deba intervenir, el Secretario judicial deberá informarle, por escrito y sin retrasos innecesarios, de la fecha, hora y lugar del juicio, así como del contenido de la acusación dirigida contra el infractor."
 
 Se modifica, con efectos de 3 de abril de 2025, por el art. 20.10 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se modifica el apartado 3 por la disposición final 1.24 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera. Se modifica por el art. 2.105 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_013` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:9c2cef68ccdb · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:9c2cef68ccdb · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 785 bis.
 1. Cuando el Ministerio Fiscal tenga noticia de un hecho aparentemente delictivo, bien directamente o por serle presentada una denuncia o atestado practicará él mismo u ordenará a la Policía judicial que practique las diligencias que estime pertinentes para la comprobación del hecho o de la responsabilidad de los partícipes en el mismo. El Fiscal decretará el archivo de las actuaciones cuando el hecho no revista los caracteres de delito, comunicándolo con expresión de esta circunstancia a quien hubiere alegado ser perjudicado u ofendido, a fin de que pueda reiterar su denuncia ante el Juez de instrucción. En otro caso instará del Juez de instrucción la incoación de las correspondientes diligencias previas con remisión de lo actuado, poniendo a su disposición al detenido, si lo hubiere, y los efectos del delito.
@@ -316,7 +316,7 @@ Téngase en cuenta que esta actualización, establecida por el art. 20.11 de la 
 Se modifica, con efectos de 3 de abril de 2025, por el art. 20.11 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se modifica el apartado 2 por el art. 2.106 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_014` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:7b18b6fe564d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:7b18b6fe564d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 786 bis.
 1. Cuando el acusado sea una persona jurídica, ésta podrá estar representada para un mejor ejercicio del derecho de defensa por una persona que especialmente designe, debiendo ocupar en la Sala el lugar reservado a los acusados. Dicha persona podrá declarar en nombre de la persona jurídica si se hubiera propuesto y admitido esa prueba, sin perjuicio del derecho a guardar silencio, a no declarar contra sí mismo y a no confesarse culpable, así como ejercer el derecho a la última palabra al finalizar el acto del juicio.
@@ -325,7 +325,7 @@ No se podrá designar a estos efectos a quien haya de declarar en el juicio como
 Se añade por el art. 1.8 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937.
 
 ## Ficha `sub_div_015` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:f9471ae31d38 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:f9471ae31d38 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 787.
 1. La celebración del juicio oral requiere preceptivamente la asistencia de la persona acusada y del abogado o abogada defensor. No obstante, si hubiere varias personas acusadas y alguna de ellas deja de comparecer sin motivo legítimo, apreciado por el juez, la jueza o el tribunal, podrá este acordar, oídas las partes, la continuación del juicio para los restantes.
@@ -340,7 +340,7 @@ Téngase en cuenta que esta actualización, establecida por el art. 20.12 de la 
 Se modifica, con efectos de 3 de abril de 2025, por el art. 20.12 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se añade el apartado 8 por el art. 1.9 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 4 por el art. 2.107 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se añade el apartado 7 y se modifica el apartado 6 por la disposición final 1.2.k) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_016` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:181e33c03734 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:181e33c03734 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 787 bis.
 1. Cuando el acusado sea una persona jurídica, ésta podrá estar representada para un mejor ejercicio del derecho de defensa por una persona que especialmente designe, debiendo ocupar en la Sala el lugar reservado a los acusados. Dicha persona podrá declarar en nombre de la persona jurídica si se hubiera propuesto y admitido esa prueba, sin perjuicio del derecho a guardar silencio, a no declarar contra sí mismo y a no confesarse culpable, así como ejercer el derecho a la última palabra al finalizar el acto del juicio.
@@ -364,7 +364,7 @@ Téngase en cuenta que este artículo, añadido por el art. 20.14 de la Ley Org�
 Se añade, con efectos de 3 de abril de 2025, por el art. 20.14 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2
 
 ## Ficha `sub_div_017` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:c7d9cd2116bf · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:c7d9cd2116bf · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 788.
 1. La práctica de la prueba se realizará concentradamente, en las sesiones consecutivas que sean necesarias.
@@ -383,7 +383,7 @@ El requerimiento podrá extenderse a solicitar del Ministerio Fiscal y de los le
 Se renumeran los apartados 2 a 6 como 3 a 7 y se añade el apartado 2 por la disposición final 1.14 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df Se modifican los apartados 1, 5 y 6 por el art. 2.108 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se añade un párrafo segundo al apartado 2 por la disposición adicional 3 de la Ley Orgánica 9/2002, de 10 de diciembre. Ref. BOE-A-2002-24044. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se derogan los apartados 2, 4 y 5 por la Ley 1/1996, de 10 de enero. Ref. BOE-A-1996-750.
 
 ## Ficha `sub_div_018` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:645c2ea57338 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:645c2ea57338 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 789.
 1. La sentencia se dictará dentro de los cinco días siguientes a la finalización del juicio oral.
@@ -394,7 +394,7 @@ Artículo 789.
 Se modifican los apartados 2, 4 y 5 por el art. 2.109 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se añade el apartado 5 por el art. 55 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_019` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e2d39c110ba8 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:e2d39c110ba8 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 790.
 1. La sentencia dictada por el Juez de lo Penal es apelable ante la Audiencia Provincial correspondiente, y la del Juez Central de lo penal, ante la Sala de lo Penal de la Audiencia Nacional. El recurso podrá ser interpuesto por cualquiera de las partes, dentro de los diez días siguientes a aquel en que se les hubiere notificado la sentencia. Durante este período se hallarán las actuaciones en la Oficina judicial a disposición de las partes, las cuales en el plazo de los tres días siguientes a la notificación de la sentencia podrán solicitar copia de los soportes en los que se hayan grabado las sesiones, con suspensión del plazo para la interposición del recurso. El cómputo del plazo se reanudará una vez hayan sido entregadas las copias solicitadas.
@@ -418,7 +418,7 @@ La vista se celebrará empezando, en su caso, por la práctica de la prueba y po
 Se modifica el apartado 2 por la disposición final 1.25 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera. Se modifica por el art. 2.111 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica por el art. 1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 ## Ficha `sub_div_020` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:7a58020090a9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:16.607587 -->
+<!-- hash:7a58020090a9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:10.534824 -->
 
 Artículo 792.
 1. La sentencia de apelación se dictará dentro de los cinco días siguientes a la vista oral, o dentro de los diez días siguientes a la recepción de las actuaciones por la Audiencia cuando no hubiere resultado procedente su celebración.

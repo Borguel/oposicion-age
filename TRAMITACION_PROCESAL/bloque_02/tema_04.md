@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 40
 
 ## Ficha `sub_div_001` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:97766aebf6f9 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:97766aebf6f9 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 1. Objeto y ámbito de aplicación.
 1. La presente Ley tiene por objeto la regulación de los expedientes de jurisdicción voluntaria que se tramitan ante los órganos jurisdiccionales.
@@ -34,7 +34,7 @@ Téngase en cuenta que la sustitución de la expresión "personas con capacidad 
 Se sustituye la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica", con efectos desde el 3 de septiembre de 2021, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_002` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:2e1d59f6d2c6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:2e1d59f6d2c6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 6. Tramitación simultánea o posterior de expedientes o procesos.
 1. Cuando se tramiten simultáneamente dos o más expedientes con idéntico objeto, proseguirá la tramitación del que primero se hubiera iniciado y se acordará el archivo de los expedientes posteriormente incoados.
@@ -76,7 +76,7 @@ b) Por el Encargado del registro correspondiente, siempre que verifique la concu
 3. El régimen jurídico contemplado en el presente artículo para las resoluciones dictadas por los órganos judiciales extranjeros será aplicable a las resoluciones pronunciadas por autoridades no pertenecientes a órganos judiciales extranjeros en materia de jurisdicción voluntaria cuya competencia corresponda, según esta Ley, al conocimiento de órganos judiciales.
 
 ## Ficha `sub_div_003` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:3e997d23bd28 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:3e997d23bd28 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 12. Efectos en España de los expedientes y actos de jurisdicción voluntaria acordados por autoridades extranjeras.
 1. Los actos de jurisdicción voluntaria acordados por las autoridades extranjeras que sean firmes surtirán efectos en España y accederán a los registros públicos españoles previa superación de su reconocimiento conforme a lo dispuesto en la legislación vigente.
@@ -110,7 +110,7 @@ b) Si los expedientes estuvieran pendientes ante distintos órganos judiciales, 
 3. Los expedientes de jurisdicción voluntaria no serán acumulables a ningún proceso jurisdiccional contencioso.
 
 ## Ficha `sub_div_004` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e069129badb2 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:e069129badb2 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 16. Apreciación de oficio de la falta de competencia y otros defectos u omisiones.
 1. Presentada la solicitud de iniciación del expediente, el Secretario judicial examinará de oficio si se cumplen las normas en materia de competencia objetiva y territorial.
@@ -130,7 +130,7 @@ Si sólo hubiera que oír al Ministerio Fiscal y no fuera necesaria la realizaci
 Si alguno de los interesados fuera a formular oposición, deberá hacerlo en los 5 días siguientes a su citación, y no se hará contencioso el expediente, ni impedirá que continúe su tramitación hasta que sea resuelto, salvo que la ley expresamente lo prevea. Del escrito de oposición se dará traslado a la parte solicitante inmediatamente.
 
 ## Ficha `sub_div_005` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:6d37c4be84cc · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:6d37c4be84cc · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 18. Celebración de la comparecencia.
 1. La comparecencia se celebrará ante el Juez o el propio Secretario judicial, según quien tenga competencia para conocer del expediente, dentro de los treinta días siguientes a la admisión de la solicitud.
@@ -157,7 +157,7 @@ Esto será de aplicación también respecto a los expedientes tramitados por Not
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_006` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:49966b116971 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:49966b116971 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 20. Recursos.
 1. Contra las resoluciones interlocutorias dictadas en los expedientes de jurisdicción voluntaria cabrá recurso de reposición, en los términos previstos en la Ley de Enjuiciamiento Civil. Si la resolución impugnada se hubiera acordado durante la celebración de la comparecencia, el recurso se tramitará y resolverá oralmente en ese mismo momento.
@@ -194,7 +194,7 @@ Artículo 25. Tramitación.
 Admitida a trámite la solicitud por el Secretario judicial, éste citará a comparecencia al solicitante y, según proceda, al progenitor conocido, al representante legal o curador del reconocido y a éste si tuviera suficiente madurez, y en todo caso si fuera mayor de 12 años, así como a sus descendientes si hubiere fallecido y los hubiere, y a las personas que se estime oportuno, así como al Ministerio Fiscal.
 
 ## Ficha `sub_div_007` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:5e9f96b5293f · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:5e9f96b5293f · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 26. Resolución.
 1. El Juez resolverá lo que proceda sobre el reconocimiento de que se trate, atendiendo para ello al discernimiento del progenitor, la veracidad o autenticidad de su acto, la verosimilitud de la relación de procreación, sin necesidad de una prueba plena de la misma, y el interés del reconocido cuando sea menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica
@@ -208,7 +208,7 @@ Se aplicarán las disposiciones de este Capítulo para recabar aprobación judic
 Se añade por la disposición final 13.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 ## Ficha `sub_div_008` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e96492607740 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:e96492607740 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 26 ter. Competencia, legitimación y postulación.
 1. Será competente para conocer de este expediente el Juzgado de Primera Instancia del domicilio de la persona cuya mención registral pretenda rectificarse o, si no lo tuviera en territorio nacional, el de su residencia en dicho territorio.
@@ -249,7 +249,7 @@ Artículo 26 octies. Tramitación.
 Se añade por la disposición final 13.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 ## Ficha `sub_div_009` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:3e0ee5e12fd3 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:3e0ee5e12fd3 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 26 nonies. Resolución.
 1. El Juez resolverá sobre la concesión o denegación de la aprobación judicial, considerando en todo caso, si el solicitante fuera persona menor de edad, el interés superior del menor.
@@ -257,7 +257,7 @@ Artículo 26 nonies. Resolución.
 Se añade por la disposición final 13.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 ## Ficha `sub_div_010` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:ab07411f9f75 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:ab07411f9f75 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 27. Ámbito de aplicación.
 1. Se aplicarán las disposiciones de este capítulo en los casos en que proceda conforme a la ley el nombramiento de un defensor judicial de menores o personas con discapacidad.
@@ -279,7 +279,7 @@ Téngase en cuenta que la sustitución de la expresión "persona con capacidad m
 Se sustituye la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del apartado 1, con efectos desde el desde el 3 de septiembre de 2021, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_011` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:8ff4a2a2c890 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:8ff4a2a2c890 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 29. Efectos de la solicitud.
 Desde que se solicite la habilitación y hasta que acepte su cargo el defensor judicial o se archive el expediente por resolución firme, quedará suspendido el transcurso de los plazos de prescripción o de caducidad que afecten a la acción de cuyo ejercicio se trate.
@@ -321,7 +321,7 @@ Artículo 36. Consentimiento.
 En el expediente, el Secretario judicial citará, para manifestar su consentimiento en presencia del Juez, al adoptante o adoptantes y al adoptando si fuere mayor de 12 años.
 
 ## Ficha `sub_div_012` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:86bcc2435552 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:86bcc2435552 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 37. Asentimiento y audiencia.
 1. También deberán ser citados, para prestar el asentimiento a la adopción ante el Juez, las personas indicadas en el apartado 2 del artículo 177 del Código Civil.
@@ -354,7 +354,7 @@ Artículo 41. Adopción internacional.
 En los casos de adopción internacional se estará a lo previsto en el artículo 9.5 del Código Civil y en la Ley 54/2007, de 28 de diciembre, de Adopción Internacional, así como a lo establecido al respecto en los Tratados y Convenios internacionales en que España sea parte y, en especial, en el Convenio de La Haya de 29 de mayo de 1993, relativo a la protección del niño y a la cooperación en materia de adopción internacional.
 
 ## Ficha `sub_div_013` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e6ab435e1f99 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:e6ab435e1f99 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 42. Conversión de adopción simple o no plena en plena.
 1. El adoptante de adopción simple o no plena constituida por autoridad extranjera competente podrá instar ante los Tribunales españoles su conversión en una adopción regulada por el derecho español cuando concurra uno de los siguientes supuestos:
@@ -379,7 +379,7 @@ Téngase en cuenta que este artículo añadido por el art. 7.3 de la Ley 8/2021,
 Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_014` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:c99decc4e55d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:c99decc4e55d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 42 bis b). Procedimiento.
 1. A la solicitud se acompañarán los documentos que acrediten la necesidad de la adopción de medidas de apoyo, así como un dictamen pericial de los profesionales especializados de los ámbitos social y sanitario, que aconsejen las medidas de apoyo que resulten idóneas en cada caso. Asimismo, se propondrán aquellas pruebas que se considere necesario practicar en la comparecencia.
@@ -404,7 +404,7 @@ Téngase en cuenta que este artículo añadido por el art. 7.3 de la Ley 8/2021,
 Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_015` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:f84c2ff1f01e · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:f84c2ff1f01e · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 43. Competencia y postulación.
 1. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con discapacidad.
@@ -424,7 +424,7 @@ Artículo 44. Ámbito de aplicación. Se aplicará lo dispuesto en esta Sección
 Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.5 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_016` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:f668df0e7816 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:f668df0e7816 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 45. Tramitación, resolución y recurso.
 
@@ -451,12 +451,12 @@ Durante la sustanciación del recurso, e incluso si se instara un proceso ordina
 Téngase en cuenta que esta última actualización de los apartados 1, 2, 4, 5 y 6 establecida por el art. 7.6 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. El expediente se iniciará mediante solicitud en la que deberá expresarse el hecho que dé lugar a la tutela o curatela, acompañando los documentos acreditativos de la legitimación para promover el expediente e indicando los parientes más próximos de la persona respecto a la que deba constituirse la tutela o curatela y sus domicilios. Igualmente deberá acompañarse certificado de nacimiento de éste y, en su caso, el certificado de últimas voluntades de los progenitores, el testamento o documento público notarial otorgado por éstos en los que se disponga sobre la tutela o curatela de sus hijos menores o con la capacidad modificada judicialmente, o el documento público notarial otorgado por el propio afectado en el que se hubiera dispuesto en previsión sobre su propia tutela o curatela. 2. (...) Tanto el Juez como el Ministerio Fiscal actuarán de oficio en interés del menor o persona con capacidad modificada judicialmente, adoptando y proponiendo las medidas, diligencias, informes periciales y pruebas que estimen oportunas. 4. (...) En defecto de previsiones o cuando las mismas no fueran establecidas en interés del afectado, de oficio o a instancia del Ministerio Fiscal o del solicitante, en la resolución por la que se constituya la tutela o curatela u otra posterior, el Juez podrá acordar las medidas de vigilancia y control oportunas, en interés del constituido en tutela o curatela, así como exigir al tutor o curador informe sobre la situación personal del menor o persona con capacidad modificada judicialmente y el estado de la administración de sus bienes. Si se adoptaren en resolución posterior, se oirá previamente al tutor o curador, a la persona afectada si tuviere suficiente madurez y, en todo caso, al menor si tuviere más de 12 años y al Ministerio Fiscal. 5. El Juez, en la resolución por la que constituya la tutela o curatela o en otra posterior, podrá exigir al tutor o curador la constitución de fianza que asegure el cumplimiento de sus obligaciones, debiendo determinar, en tal caso, la modalidad y cuantía de la misma. También podrá con posterioridad, de oficio o a instancia de parte interesada, dejar sin efecto o modificar en todo o en parte la fianza que se hubiera prestado, tras haber oído al tutor o curador, a la persona afectada si tuviera suficiente madurez y, en todo caso, al menor si tuviere más de 12 años y al Ministerio Fiscal. 6. (...) Durante la sustanciación del recurso, quedará a cargo del tutor o curador electo, en su caso, el cuidado del menor o persona con capacidad modificada judicialmente y la administración de su caudal, según proceda, bajo las garantías que parecieren suficientes al Juez."
 
 ## Ficha `sub_div_017` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:b262ced8bd50 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:b262ced8bd50 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Se modifican los apartados 1, 2, 4, 5 y 6, con efectos desde el 3 de septiembre de 2021, por el art. 7.6 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_018` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:44507935a70d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:44507935a70d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 46. Prestación de fianza, aceptación y posesión del cargo.
 1. Una vez firme la resolución por la que se constituya la tutela o curatela, se citará al designado para que comparezca en el plazo de quince días a fin de prestar la fianza establecida para garantizar el caudal del afectado, en su caso, y acepte el cargo o formule excusa.
@@ -474,7 +474,7 @@ La sentencia que se pronuncie sobre la inclusión o exclusión de bienes en el i
 3. Si no hubiera oposición o resuelta ésta, el Secretario judicial aprobará el inventario, debiendo la persona designada proceder a su administración en los términos establecidos en la resolución judicial.
 
 ## Ficha `sub_div_019` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:29d7b8fd9a3b · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:29d7b8fd9a3b · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 48. Retribución del cargo.
 1. Una vez firme la resolución por la que se constituya la tutela o se haya dictado sentencia en el procedimiento de provisión de apoyos, si el tutor o curador solicitare la retribución a que tienen derecho, el Juez la acordará, fijando su importe y el modo de percibirla tomando en consideración la complejidad y la extensión de las funciones encomendadas y el valor y la rentabilidad de los bienes del interesado. La decisión se adoptará después de oír al solicitante, a la persona con discapacidad, al menor si tuviera suficiente madurez y, en todo caso, si fuera mayor de doce años, al Ministerio Fiscal y a cuantas personas considere oportuno. Tanto el Juez como los interesados o el Ministerio Fiscal podrán proponer las diligencias, informes periciales y pruebas que estimen oportunas.
@@ -498,7 +498,7 @@ Artículo 50. Excusa.
 4. Admitida la excusa se procederá al nombramiento de nuevo tutor o curador, debiendo remitir, en su caso, la correspondiente comunicación al Registro Civil.
 
 ## Ficha `sub_div_020` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e4e3069c7c10 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:e4e3069c7c10 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 51. Rendición de cuentas.
 1. De acuerdo con la legislación civil aplicable o con la resolución judicial correspondiente, el tutor o curador presentará, en su caso, informes sobre la situación personal del menor o persona con discapacidad, o de rendiciones de cuentas.
@@ -517,7 +517,7 @@ Téngase en cuenta que este artículo añadido por el art. 7.11 de la Ley 8/2021
 Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.11 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_021` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:a15ee2cf7219 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:a15ee2cf7219 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 52. Requerimiento y medidas de control.
 1. A instancia del Ministerio Fiscal, de la persona que precise medidas de apoyo o de cualquiera que tenga un interés legítimo, la autoridad judicial que tenga conocimiento de la existencia de un guardador de hecho podrá requerirle para que informe de la situación de la persona y bienes del menor o de la persona con discapacidad y de su actuación en relación con los mismos.
@@ -556,7 +556,7 @@ Artículo 57. Competencia, legitimación y postulación.
 3. Los interesados no precisarán de Abogado ni Procurador para intervenir en el expediente.
 
 ## Ficha `sub_div_022` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:146a4043b220 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:146a4043b220 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 58. Solicitud, tramitación y resolución del expediente.
 1. El expediente se iniciará mediante solicitud por escrito del Ministerio Fiscal en la que se consignarán los datos y circunstancias de identificación de la persona con discapacidad, de sus representantes o su curador, según proceda y de los demás interesados en el asunto, así como el domicilio o los domicilios en que pueden ser citados, y los hechos y demás alegaciones que procedan.
@@ -584,7 +584,7 @@ Téngase en cuenta que la sustitución de las expresiones "persona con capacidad
 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" y "persona con la capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 2, 3 y 5, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_023` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:f0af01f2da72 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:f0af01f2da72 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 61. Ámbito de aplicación.
 Se aplicarán las disposiciones de este Capítulo en todos los casos en que el representante legal del menor o la persona que preste apoyo a la persona con discapacidad o el administrador de un patrimonio protegido necesite autorización o aprobación judicial para la validez de actos de disposición, gravamen u otros que se refieran a sus bienes o derechos o al patrimonio protegido, salvo que hubiera establecida una tramitación específica.
@@ -611,7 +611,7 @@ Con la petición que se deduzca se presentarán los documentos y antecedentes ne
 3. Si la solicitud fuera para la realización de un acto de disposición podrá también incluirse en la solicitud la petición de que la autorización se extienda a la celebración de venta directa, sin necesidad de subasta ni intervención de persona o entidad especializada. En este caso, deberá acompañarse de dictamen pericial de valoración del precio de mercado del bien o derecho de que se trate y especificarse las demás condiciones del acto de disposición que se pretenda realizar.
 
 ## Ficha `sub_div_024` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:8fd73ced6e6a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:8fd73ced6e6a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 64. Tramitación.
 1. Admitida a trámite la solicitud por el letrado de la Administración de Justicia, este citará a comparecencia al Ministerio Fiscal, así como a todas las personas que, según los distintos casos, exijan las leyes y, en todo caso, a la persona con discapacidad y al menor que tenga suficiente madurez y, en todo caso, cuando sea mayor de doce años.
@@ -639,7 +639,7 @@ Artículo 67. Ámbito de aplicación.
 Se aplicarán las normas de este Capítulo a las actuaciones judiciales previstas en el Título VIII del Libro I del Código Civil relativas a la desaparición y a las declaraciones de ausencia y fallecimiento de una persona.
 
 ## Ficha `sub_div_025` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:603079b64990 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:603079b64990 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 68. Competencia, legitimación y postulación.
 1. En la declaración de ausencia y fallecimiento, será competente el Juzgado de Primera Instancia del último domicilio de la persona de cuya declaración de ausencia o fallecimiento se trate, o, en su defecto, el de su última residencia.
@@ -661,7 +661,7 @@ Téngase en cuenta que esta actualización del apartado 2, establecida por la di
 Se modifica el apartado 2 por la disposición final 4.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_026` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:cb153e7468e4 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:cb153e7468e4 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 71. Resolución y nombramiento de representante del ausente.
 1. Practicadas las pruebas que se hayan estimado necesarias y finalizada la comparecencia, el Secretario judicial, si por el resultado de la prueba procediera, dictará decreto de declaración legal de ausencia, nombrará al representante del ausente con arreglo a lo dispuesto en el artículo 184 del Código Civil a quien le corresponderá la pesquisa de la persona del ausente, la protección y administración de sus bienes y el cumplimiento de sus obligaciones, y dispondrá cuanto proceda con arreglo a dicho Código, según el caso de que se trate.
@@ -700,7 +700,7 @@ Artículo 78. Ámbito de aplicación y competencia.
 2. Será competente para conocer de estos expedientes el Juez de Primera Instancia de la localidad donde haya de realizarse la extracción o el trasplante, a elección del solicitante.
 
 ## Ficha `sub_div_027` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:edd56706bb00 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:edd56706bb00 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 79. Solicitud y tramitación del expediente.
 1. El expediente se iniciará mediante solicitud del donante o comunicación del Director del Centro sanitario en que vaya a efectuarse la extracción o persona en quien delegue, que expresará las circunstancias personales y familiares del donante, el objeto de la donación, el centro sanitario en que ha de efectuarse la extracción, la identidad del médico responsable del trasplante o extracción o en el que se delegue y se acompañará el certificado médico sobre la salud mental y física del donante, emitido de conformidad con lo dispuesto en la normativa correspondiente.
@@ -725,7 +725,7 @@ e) Que no exista otro procedimiento judicial legalmente indicado para la demostr
 Se añade por la disposición final 3 de la Ley 20/2022, de 19 de octubre. Ref. BOE-A-2022-17099#df-3
 
 ## Ficha `sub_div_028` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:64e830b075d6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:64e830b075d6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 80 ter. Competencia, legitimación y postulación.
 1. Será competente para conocer de este expediente el Juzgado de Primera Instancia del lugar donde acaecieron los hechos a los que se refiere la declaración judicial interesada y, si fueran varios lugares, el de cualquiera de ellos a elección del solicitante.
@@ -764,7 +764,7 @@ Artículo 82. Solicitud.
 El expediente se iniciará mediante solicitud dirigida al Juzgado que expresará los motivos de índole particular, familiar o social en la que se basa, y a la que se acompañarán los documentos y antecedentes necesarios que acrediten la concurrencia de la justa causa exigida por el Código Civil para que proceda la dispensa y, en su caso, la proposición de prueba, cuya práctica se acordará por el Juez. Si se tratara del impedimento de parentesco, en la solicitud se expresará, con claridad el árbol genealógico de los contrayentes.
 
 ## Ficha `sub_div_029` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:c4de803e47cb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:c4de803e47cb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 83. Tramitación y resolución.
 1. Admitida a trámite por el Secretario judicial la solicitud, citará a la comparecencia a los contrayentes y a aquellos que pudieran estar interesados, quienes serán oídos. Para la dispensa del impedimento de muerte dolosa del cónyuge anterior deberá citarse, además, al Ministerio Fiscal. En la comparecencia se practicarán las pruebas que hubieren sido propuestas y acordadas.
@@ -799,7 +799,7 @@ b) Cuando la medida de apoyo de la persona con discapacidad hubiera sido provist
 Téngase en cuenta que esta última actualización establecida por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 ## Ficha `sub_div_030` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e5c88b0c1c41 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:e5c88b0c1c41 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 87. Ámbito de aplicación, competencia y legitimación. 1. Se aplicarán las disposiciones de esta Sección para adoptar medidas en relación al ejercicio inadecuado de la potestad de guarda de menores o personas con capacidad modificada judicialmente o a la administración de sus bienes en los casos a que se refieren los artículos 158, 164, 165, 167 y 216 del Código Civil. Y en concreto: a) Para la adopción de las medidas de protección de los menores y de las personas con capacidad modificada judicialmente establecidas en el artículo 158 del Código Civil. b) Para el nombramiento de un administrador judicial para la administración de los bienes adquiridos por el hijo por sucesión en la que el padre, la madre o ambos hubieran sido justamente desheredados o no hubieran podido heredar por causa de indignidad, y no se hubiera designado por el causante persona para ello, ni pudiera tampoco desempeñar dicha función el otro progenitor. c) Para atribuir a los progenitores que carecieren de medios la parte de los frutos que en equidad proceda de los bienes adquiridos por el hijo por título gratuito cuando el disponente hubiere ordenado de manera expresa que no fueran para los mismos, así como de los adquiridos por sucesión en que el padre, la madre o ambos hubieran sido justamente desheredados o no hubieran podido heredar por causa de indignidad, y de aquellos donados o dejados a los hijos especialmente para su educación o carrera. d) Para la adopción de las medidas necesarias para asegurar y proteger los bienes de los hijos, exigir caución o fianza para continuar los progenitores con su administración o incluso nombrar un Administrador cuando la administración de los progenitores ponga en peligro el patrimonio del hijo. 2. Será competente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con capacidad modificada judicialmente. No obstante, si el ejercicio conjunto de la patria potestad por los progenitores o la atribución de la guarda y custodia de los hijos hubiera sido establecido por resolución judicial, así como cuando estuvieran sujetos a tutela será competente para conocer del expediente el Juzgado de Primera Instancia que hubiera conocido del inicial. 3. Las medidas a que se refiere este Capítulo se adoptarán de oficio o a instancia del propio afectado, de cualquier pariente o del Ministerio Fiscal. Cuando se soliciten respecto de una persona con capacidad modificada judicialmente, podrán adoptarse asimismo a instancia de cualquier interesado."
 Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
@@ -819,7 +819,7 @@ Artículo 89. Actuación en casos de tutela. En los casos de tutela del menor o 
 Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_031` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:ce7a678629db · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:ce7a678629db · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 90. Ámbito de aplicación, competencia, postulación y tramitación.
 1. Se seguirán los trámites regulados en las normas comunes de esta Ley cuando los cónyuges, individual o conjuntamente, soliciten la intervención o autorización judicial para:
@@ -855,7 +855,7 @@ c) Para la aprobación de la partición realizada por el contador-partidor cuand
 3. La tramitación y decisión de estos expedientes, que se ajustará a las normas comunes de esta Ley y a lo dispuesto en el Código Civil, corresponderá al Secretario judicial del Juzgado de Primera Instancia del último domicilio o residencia habitual del causante, o de donde estuviere la mayor parte de su patrimonio, con independencia de su naturaleza de conformidad con la ley aplicable, o el del lugar en que hubiera fallecido, siempre que estuvieran en España, a elección del solicitante. En defecto de todos ellos, será competente el Juzgado de Primera Instancia del lugar del domicilio del solicitante.
 
 ## Ficha `sub_div_032` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:9467876a9feb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:9467876a9feb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 93. Ámbito de aplicación.
 1. Se aplicarán las disposiciones de este Capítulo en todos los casos en que, conforme a la ley, la validez de la aceptación o repudiación de la herencia necesite autorización o aprobación judicial.
@@ -898,7 +898,7 @@ Artículo 98. Ámbito de aplicación, competencia y postulación.
 3. Para la actuación en el presente expediente no será preceptiva la intervención de Abogado ni Procurador.
 
 ## Ficha `sub_div_033` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:782a89c692d0 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:782a89c692d0 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 99. Tramitación.
 1. El que promueva la consignación judicial expresará en su solicitud los datos y circunstancias de identificación de los interesados en la obligación a que se refiera la consignación, el domicilio o los domicilios en que puedan ser citados, así como las razones de esta, todo lo relativo al objeto de la consignación, su puesta a disposición del órgano judicial y, en su caso, lo que se solicite en cuanto a su depósito.
@@ -935,7 +935,7 @@ Se aplicarán las disposiciones de este Capítulo cuando se pretenda obtener el 
 Tampoco resultarán de aplicación a los inmuebles cuya titularidad corresponda a las Administraciones Públicas, cuyo deslinde se practicará conforme a su legislación específica.
 
 ## Ficha `sub_div_034` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:53ed1e53ee5c · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:53ed1e53ee5c · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 105. Competencia, legitimación y postulación.
 1. Será competente para el conocimiento de este expediente el Secretario judicial del Juzgado de Primera Instancia correspondiente al lugar donde estuviera situada la finca o la mayor parte de ella.
@@ -969,7 +969,7 @@ c) El pliego de condiciones particulares con arreglo a las cuales haya de celebr
 3. En la solicitud podrá pedirse al Secretario judicial que acuerde la venta del bien o derecho por persona o entidad especializada. De estimarse procedente, el Secretario judicial acordará dicha venta con sujeción a lo establecido en al artículo 641 de la Ley de Enjuiciamiento Civil en cuanto sea compatible con las disposiciones de este Título.
 
 ## Ficha `sub_div_035` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:0fbd755cdcb7 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:0fbd755cdcb7 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 111. Tramitación.
 1. El Secretario judicial, antes de resolver sobre la solicitud, consultará el Registro Público Concursal a los efectos previstos en la legislación especial.
@@ -1003,7 +1003,7 @@ Artículo 115. Forma de realizar la exhibición.
 2. La exhibición se realizará ante el Secretario judicial en el domicilio o establecimiento de la persona obligada a llevar los libros, o mediante su aportación en soporte informático si así se hubiera acordado, y el solicitante podrá examinar los libros, documentos o soportes especificados por sí o con la colaboración de los expertos que haya designado en su solicitud y que el Juez haya autorizado, levantándose por el Secretario judicial acta de lo actuado.
 
 ## Ficha `sub_div_036` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:af9aacc9170a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:af9aacc9170a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 116. Multas coercitivas.
 1. Si la persona obligada a la exhibición se negara injustificadamente, obstaculizara o quebrantara el deber de colaborar y facilitar el acceso a la documentación solicitada, será requerida por el Secretario judicial, a instancia del solicitante, para que lo haga y se abstenga de reiterar el quebrantamiento, con apercibimiento de la imposición de multa y de incurrir en un delito de desobediencia a la autoridad judicial.
@@ -1061,7 +1061,7 @@ Artículo 126. Competencia, legitimación y postulación.
 3. En la tramitación de estos expedientes será preceptiva la intervención de Abogado y Procurador.
 
 ## Ficha `sub_div_037` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e6f0590b45b7 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:e6f0590b45b7 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 127. Tramitación.
 1. El expediente se iniciará mediante escrito en que se hará constar la concurrencia de los requisitos exigidos legalmente para proceder a la disolución judicial de la sociedad, acompañando los documentos en que se apoye la solicitud.
@@ -1104,7 +1104,7 @@ Téngase en cuenta que esta actualización del apartado 2, establecida por la di
 Se modifica el apartado 2 por la disposición final 4.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_038` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:5c95966d827d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:5c95966d827d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 135. Tramitación.
 1. El expediente se iniciará mediante un escrito en el que el interesado justificará su legitimación para promoverlo. Si se hubiere denunciado la desposesión del valor ante la Sociedad Rectora del mercado secundario oficial correspondiente, deberá hacerse constar, expresando la fecha de la presentación de la denuncia.
@@ -1134,7 +1134,7 @@ Artículo 138. Tramitación.
 4. Aceptado el cargo, se le proveerá del consiguiente nombramiento, debiendo emitir el dictamen en el plazo de treinta días, el cual se incorporará al expediente, dándose por finalizado el mismo.
 
 ## Ficha `sub_div_039` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:192e8a944906 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:192e8a944906 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 139. Procedencia de la conciliación.
 1. Se podrá intentar la conciliación con arreglo a las previsiones de este Título para alcanzar un acuerdo con el fin de evitar un pleito.
@@ -1174,7 +1174,7 @@ Artículo 144. Comparecencia al acto de conciliación.
 4. Si el Secretario judicial o el Juez de Paz, en su caso, considerase acreditada la justa causa alegada por el solicitante o requerido para no concurrir, se señalará nuevo día y hora para la celebración del acto de conciliación en el plazo de los cinco días siguientes a la decisión de suspender el acto.
 
 ## Ficha `sub_div_040` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:68c43ca5a59a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T13:47:32.549032 -->
+<!-- hash:68c43ca5a59a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:53:04.491917 -->
 
 Artículo 145. Celebración del acto de conciliación.
 1. En el acto de conciliación expondrá su reclamación el solicitante, manifestando los fundamentos en que la apoye; contestará el requerido lo que crea conveniente y podrán los intervinientes exhibir o aportar cualquier documento en que funden sus alegaciones. Si no hubiera avenencia entre los interesados, el Secretario judicial o el Juez de Paz procurará avenirlos, permitiéndoles replicar y contrarreplicar, si quisieren y ello pudiere facilitar el acuerdo.

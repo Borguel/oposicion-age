@@ -1,10 +1,10 @@
 # La evitación del proceso: Conciliación previa y reclamación administrativa previa. El proceso ordinario: Demanda, conciliación y juicio. Recursos: de suplicación y de casación, con referencia al recurso de casación para la unificación de doctrina; disposiciones comunes a los recursos de suplicación y casación.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_42`
-- Publicado: sí · fichas: 38
+- Publicado: sí · fichas: 40
 
 ## Ficha `sub_div_001` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:7d5e4c0279e3 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+<!-- hash:7d5e4c0279e3 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 63. Conciliación o mediación previas.
 Será requisito previo para la tramitación del proceso el intento de conciliación o, en su caso, de mediación ante el servicio administrativo correspondiente o ante el órgano que asuma estas funciones que podrá constituirse mediante los acuerdos interprofesionales o los convenios colectivos a los que se refiere el artículo 83 del Texto Refundido de la Ley del Estatuto de los Trabajadores, así como mediante los acuerdos de interés profesional a los que se refieren el artículo 13 y el apartado 1 del artículo 18 de la Ley del Estatuto del trabajo autónomo.
@@ -20,7 +20,7 @@ b) Los supuestos en que, en cualquier momento del proceso, después de haber dir
 Se modifican los apartados 1 y 2.a) por el art. 104.16 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-16 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.1 de la Ley 39/2015, de 1 de octubre. Ref. BOE-A-2015-10565#dftercera. Se modifica el apartado 1 por el art. 22.1 de la Ley 3/2012, de 6 de julio. Ref. BOE-A-2012-9110. Se modifica el apartado 1 por el art. 22.1 del Real Decreto-ley 3/2012, de 10 de febrero. Ref. BOE-A-2012-2076.
 
 ## Ficha `sub_div_002` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:fbf20db032b0 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+<!-- hash:fbf20db032b0 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 65. Efectos de la solicitud de conciliación o de mediación previa. Los laudos arbitrales.
 1. La presentación de la solicitud de conciliación o de mediación interrumpirá la prescripción o suspenderá la caducidad de acciones desde la fecha de dicha presentación, reiniciándose o reanudándose respectivamente el cómputo de los plazos al día siguiente de intentada la conciliación o mediación o transcurridos quince días hábiles desde su presentación sin que se haya celebrado.
@@ -42,7 +42,7 @@ Téngase en cuenta que esta actualización del apartado 1, establecida por el ar
 Se modifica el apartado 1 por el art. 104.17 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-16 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_003` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:34cbd8e6c909 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+<!-- hash:34cbd8e6c909 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 67. Impugnación del acuerdo de conciliación o de mediación.
 1. El acuerdo de conciliación o de mediación podrá ser impugnado por las partes y por quienes pudieran sufrir perjuicio por aquél, ante el juzgado o tribunal al que hubiera correspondido el conocimiento del asunto objeto de la conciliación o de la mediación, mediante el ejercicio por las partes de la acción de nulidad por las causas que invalidan los contratos o por los posibles perjudicados con fundamento en su ilegalidad o lesividad.
@@ -65,7 +65,7 @@ No será necesario agotar la vía administrativa para interponer demanda de tute
 Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.3 de la Ley 39/2015, de 1 de octubre. Ref. BOE-A-2015-10565#dftercera. Se modifica el apartado 1 por el art. 22.2 de la Ley 3/2012, de 6 de julio. Ref. BOE-A-2012-9110. Se modifica el apartado 1 por el art. 22.2 del Real Decreto-ley 3/2012, de 10 de febrero. Ref. BOE-A-2012-2076.
 
 ## Ficha `sub_div_004` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:84676b03cc83 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+<!-- hash:a80444d364da · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 71. Reclamación administrativa previa en materia de prestaciones de Seguridad Social.
 1. Será requisito necesario para formular demanda en materia de prestaciones de Seguridad Social, que los interesados interpongan reclamación previa ante la Entidad gestora de las mismas. Se exceptúan los procedimientos de impugnación de las resoluciones administrativas expresas en las que se acuerda el alta médica emitidas por los órganos competentes de las Entidades gestoras de la Seguridad Social al agotarse el plazo de duración de trescientos sesenta y cinco días de la prestación de incapacidad temporal.
@@ -93,8 +93,26 @@ Téngase en cuenta que esta última actualización establecida por la disposici�
 Artículo 73. Efectos de la reclamación administrativa previa o de la vía administrativa. La reclamación previa interrumpirá los plazos de prescripción y suspenderá los de caducidad, reanudándose estos últimos al día siguiente al de la notificación de la resolución o del transcurso del plazo en que deba entenderse desestimada."
 Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.5 de la Ley 39/2015, de 1 de octubre. Ref. BOE-A-2015-10565#dftercera.
 
+Artículo 74. Principios del proceso.
+1. Los jueces y tribunales del orden jurisdiccional social y los secretarios judiciales en su función de ordenación del procedimiento y demás competencias atribuidas por el artículo 456 de la Ley Orgánica del Poder Judicial, interpretarán y aplicarán las normas reguladoras del proceso social ordinario según los principios de inmediación, oralidad, concentración y celeridad.
+2. Los principios indicados en el apartado anterior orientarán la interpretación y aplicación de las normas procesales propias de las modalidades procesales reguladas en la presente Ley.
+
 ## Ficha `sub_div_005` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:4322a3196577 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+<!-- hash:b5c0f6b48869 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
+
+Artículo 75. Deberes procesales de las partes.
+1. Los órganos judiciales rechazarán de oficio en resolución fundada las peticiones, incidentes y excepciones formuladas con finalidad dilatoria o que entrañen abuso de derecho. Asimismo, corregirán los actos que, al amparo del texto de una norma, persigan un resultado contrario al previsto en la Constitución y en las leyes para el equilibrio procesal, la tutela judicial y la efectividad de las resoluciones.
+2. Quienes no sean parte en el proceso deben cumplir las obligaciones que les impongan los jueces y tribunales ordenadas a garantizar los derechos que pudieran corresponder a las partes y a asegurar la efectividad de las resoluciones judiciales.
+3. Si se produjera un daño evaluable económicamente, el perjudicado podrá reclamar la oportuna indemnización ante el juzgado o tribunal que estuviere conociendo o hubiere conocido el asunto principal.
+4. Todos deberán ajustarse en sus actuaciones en el proceso a las reglas de la buena fe. De vulnerarse estas, así como en caso de formulación de pretensiones temerarias, sin perjuicio de lo dispuesto en el número anterior, el juez, la jueza o el tribunal podrá imponer mediante auto, en pieza separada, de forma motivada y respetando el principio de proporcionalidad, ponderando las circunstancias del hecho, la capacidad económica y los perjuicios causados al proceso y a otros intervinientes o a terceros, una multa que podrá oscilar de seiscientos a seis mil euros, sin que en ningún caso pueda superar la cuantía de la tercera parte del litigio.
+Aquel al que se hubiere impuesto la multa prevista en el párrafo anterior podrá ser oído en justicia. La audiencia en justicia se pedirá en el plazo de los tres días siguientes al de la notificación de la multa, mediante escrito presentado ante el juez, la jueza o el tribunal que la haya impuesto. La audiencia será resuelta mediante auto contra el que cabrá recurso de alzada en cinco días ante la Sala de Gobierno correspondiente, que lo resolverá previo informe del juez, jueza o Sala que impuso la multa.
+De apreciarse temeridad o mala fe en la sentencia o en la resolución de los recursos de suplicación o casación, se estará a lo dispuesto en sus reglas respectivas.
+Téngase en cuenta que éste apartado 4, modificado por el art. 24.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "4. Todos deberán ajustarse en sus actuaciones en el proceso a las reglas de la buena fe. De vulnerarse éstas, así como en caso de formulación de pretensiones temerarias, sin perjuicio de lo dispuesto en el número anterior, el juez o tribunal podrá imponer mediante auto, en pieza separada, de forma motivada y respetando el principio de proporcionalidad, ponderando las circunstancias del hecho, la capacidad económica y los perjuicios causados al proceso y a otros intervinientes o a terceros, una multa que podrá oscilar de ciento ochenta a seis mil euros, sin que en ningún caso pueda superar la cuantía de la tercera parte del litigio. Aquel al que se hubiere impuesto la multa prevista en el párrafo anterior podrá ser oído en justicia. La audiencia en justicia se pedirá en el plazo de los tres días siguientes al de la notificación de la multa, mediante escrito presentado ante el juez o tribunal que la haya impuesto. La audiencia será resuelta mediante auto contra el que cabrá recurso de alzada en cinco días ante la Sala de Gobierno correspondiente, que lo resolverá previo informe del juez o Sala que impuso la multa. De apreciarse temeridad o mala fe en la sentencia o en la resolución de los recursos de suplicación o casación, se estará a lo dispuesto en sus reglas respectivas."
+5. El incumplimiento de las obligaciones de colaboración con el proceso y de cumplir las resoluciones de los jueces y tribunales y de los secretarios judiciales en su función de ordenación del procedimiento y demás competencias atribuidas por el artículo 456 de la Ley Orgánica del Poder Judicial, sin perjuicio de lo previsto en los apartados 3 y 4 anteriores, darán lugar, respectivamente, a la aplicación de los apremios pecuniarios a las partes y de las multas coercitivas a los demás intervinientes o terceros, en los términos establecidos en los apartados 2 y 3 del artículo 241, pudiendo ser oídos en justicia en la forma prevista en el apartado anterior.
+Se modifica el apartado 4, con efectos de 3 de abril de 2025, por el art. 24.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6
+
+## Ficha `sub_div_006` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:4322a3196577 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 76. Solicitud de actos preparatorios y diligencias preliminares.
 1. Quien pretenda demandar, podrá solicitar del órgano judicial que aquel contra quien se proponga dirigir la demanda preste declaración acerca de algún hecho relativo a la personalidad, capacidad, representación o legitimación de éste, o con igual finalidad aporte algún documento, cuyo conocimiento sea necesario para el juicio.
@@ -114,8 +132,8 @@ Artículo 78. Causas y normas aplicables a la anticipación de la prueba.
 1. Quien pretenda demandar o presuma que va a ser demandado podrá solicitar previamente del juez o tribunal la práctica anticipada de algún medio de prueba cuando exista el temor fundado de que, por causa de las personas o del estado de las cosas, dichos actos no puedan realizarse en el momento procesal generalmente previsto o cuya realización presente graves dificultades en dicho momento, incluido el examen de testigos cuando por la edad avanzada de alguno de éstos, peligro inminente de su vida, proximidad de una ausencia o estancia en un lugar con el que sean imposibles o difíciles las comunicaciones o cualquier otro motivo grave y justificado, sea presumible que no va a ser posible mantener su derecho por falta de justificación.
 2. Cualquiera de las partes una vez iniciado el proceso, pero en todo caso sin dar lugar a suspensión del acto de juicio, podrá solicitar la práctica anticipada de pruebas que no puedan ser realizadas en el acto del juicio, o cuya realización presente graves dificultades en dicho momento. El juez o tribunal decidirá lo pertinente para su práctica en los términos previstos por la norma que regule el medio de prueba correspondiente y con sujeción en lo demás, en cuanto resulte aplicable, a lo dispuesto en los artículos 293 a 297 y apartado 1 del artículo 298 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil. Contra la resolución denegatoria no cabrá recurso alguno, sin perjuicio del que, por este motivo, pueda interponerse en su día contra la sentencia.
 
-## Ficha `sub_div_006` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:af075e0d8bd1 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_007` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:af075e0d8bd1 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 79. Régimen aplicable para la adopción de medidas cautelares.
 1. Las medidas cautelares que resulten necesarias para asegurar la efectividad de la tutela judicial que pudiera acordarse en sentencia se regirán por lo dispuesto en los artículos 721 a 747 de la Ley de Enjuiciamiento Civil con la necesaria adaptación a las particularidades del proceso social y oídas las partes, si bien podrá anticiparse en forma motivada la efectividad de las medidas cuando el solicitante así lo pida y acredite que concurren razones de urgencia o que la audiencia previa puede comprometer el buen fin de la medida cautelar.
@@ -128,8 +146,8 @@ Los trabajadores y beneficiarios de prestaciones de Seguridad Social y los sindi
 6. En procedimientos referidos a las resoluciones de la autoridad laboral sobre paralización de trabajos por riesgo para la seguridad y salud de los trabajadores, así como en caso de responsabilidad empresarial sobre enfermedades profesionales por falta de reconocimientos médicos, podrán adoptarse las medidas a que se refiere el apartado anterior de este artículo a efectos del aseguramiento de las responsabilidades empresariales derivadas, conforme a lo dispuesto en el artículo 195 y apartado 2 del artículo 197 del Texto Refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio.
 7. En los procesos en los que se ejercite la acción de extinción del contrato de trabajo a instancia del trabajador con fundamento en el artículo 50 del Estatuto de los Trabajadores en aquellos casos en los que se justifique que la conducta empresarial perjudica la dignidad o la integridad física o moral de trabajador, pueda comportar una posible vulneración de sus demás derechos fundamentales o libertades públicas o posibles consecuencias de tal gravedad que pudieran hacer inexigible la continuidad de la prestación en su forma anterior, podrá acordarse, a instancia del demandante, alguna de las medidas cautelares contempladas en el apartado 4 del artículo 180 de esta Ley¸ con mantenimiento del deber empresarial de cotizar y de abonar los salarios sin perjuicio de lo que pueda resolverse en la sentencia.
 
-## Ficha `sub_div_007` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:4490d5d0793d · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_008` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:4490d5d0793d · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 80. Forma y contenido de la demanda.
 1. La demanda se formulará por escrito, pudiendo utilizar los formularios y procedimientos facilitados al efecto en la oficina judicial donde deba presentarse, y habrá de contener los siguientes requisitos generales:
@@ -143,8 +161,8 @@ f) Fecha y firma.
 Téngase en cuenta que ésta modificación, por la que se suprime el apartado 2 y se renumera el anterior apartado 3 como 2, por el art. 24.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "2. De la demanda y documentos que la acompañen se presentarán por el actor tantas copias como demandados y demás interesados en el proceso haya, así como para el Ministerio Fiscal, en los casos en que legalmente deba intervenir, así como de los demás documentos requeridos según la modalidad procesal aplicable. 3. A la demanda se acompañará la documentación justificativa de haber intentado la previa conciliación o mediación, o de haber transcurrido el plazo exigible para su realización sin que se hubiesen celebrado, o del agotamiento de la vía administrativa, cuando proceda, o alegación de no ser necesarias éstas, así como los restantes documentos de aportación preceptiva con la demanda según la modalidad procesal aplicable."
 Se suprime el apartado 2 y se renumera el anterior apartado 3 como 2, con efectos de 3 de abril de 2025, por el art. 24.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6
 
-## Ficha `sub_div_008` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:9bb87a4f94c3 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_009` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:9bb87a4f94c3 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 81. Admisión de la demanda.
 1. El letrado o letrada de la Administración de Justicia, dentro de los tres días siguientes a la recepción de la demanda, requerirá a las partes y al Ministerio Fiscal de conformidad con el artículo 5, si entendiera que concurren los supuestos de falta de jurisdicción o competencia. Cumplido el trámite dará inmediata cuenta al juez, la jueza o el tribunal para que resuelva lo que estime oportuno. En otro caso, sin perjuicio de los procedimientos de señalamiento inmediato que puedan establecerse, resolverá sobre la admisión a trámite de aquélla, con señalamiento de juicio en la forma prevista en el artículo siguiente, o advertirá a la parte de los defectos u omisiones en que haya incurrido al redactar la demanda en relación con los presupuestos procesales necesarios que pudieran impedir la válida prosecución y término del proceso, así como en relación con los documentos de preceptiva aportación con la misma, salvo lo dispuesto en el apartado 3 para la conciliación o mediación previa, a fin de que los subsane dentro del plazo de cuatro días.
@@ -158,8 +176,8 @@ Téngase en cuenta que esta actualización, establecida por el art. 104.18 del R
 Artículo 81. Admisión de la demanda. 1. El secretario judicial, dentro de los tres días siguientes a la recepción de la demanda, dará cuenta al juez o tribunal, si entendiera que concurren los supuestos de falta de jurisdicción o competencia o, en otro caso, sin perjuicio de los procedimientos de señalamiento inmediato que puedan establecerse, resolverá sobre la admisión a trámite de aquélla, con señalamiento de juicio en la forma prevista en el artículo siguiente, o advertirá a la parte de los defectos u omisiones en que haya incurrido al redactar la demanda en relación con los presupuestos procesales necesarios que pudieran impedir la válida prosecución y término del proceso, así como en relación con los documentos de preceptiva aportación con la misma, salvo lo dispuesto en el apartado 3 de este mismo artículo para la conciliación o mediación previa, a fin de que los subsane dentro del plazo de cuatro días. 2. Realizada la subsanación, el secretario judicial dentro de los tres días siguientes admitirá la demanda. En otro caso, dará cuenta al juez o tribunal para que por el mismo se resuelva, dentro de los tres días siguientes, sobre su admisibilidad. 3. Si a la demanda no se acompañara certificación del acto de conciliación o mediación previa, o de la papeleta de conciliación o de la solicitud de mediación, de no haberse celebrado en plazo legal, el secretario judicial, sin perjuicio de resolver sobre la admisión y proceder al señalamiento, advertirá al demandante que ha de acreditar la celebración o el intento del expresado acto en el plazo de quince días, contados a partir del día siguiente a la recepción de la notificación, con apercibimiento de archivo de las actuaciones en caso contrario, quedando sin efecto el señalamiento efectuado. 4. Si la demanda fuera admisible, o una vez subsanada la misma, y en ella se solicitasen diligencias de preparación de la prueba a practicar en juicio, así como en los casos de solicitud posterior dentro del plazo legal de tales diligencias o de cualquier otra diligencia de anticipación o aseguramiento de la prueba, se dará cuenta al juez o tribunal para que resuelva lo procedente, dentro de los tres días siguientes, debiendo notificarse la resolución correspondiente junto con la admisión a tramite de la demanda y la notificación del señalamiento."
 Se modifica por el art. 104.18 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-16 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
-## Ficha `sub_div_009` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:55435163903f · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_010` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:55435163903f · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 82. Señalamiento de los actos de conciliación y juicio.
 
@@ -193,8 +211,8 @@ Transcurrido este plazo, sólo se admitirán a la parte actora o demandada los d
 
 Cuando un documento, medio o instrumento sobre hechos relativos al fondo del asunto, se presentase una vez precluido el plazo indicado en este apartado, las demás partes podrán alegar en el juicio la improcedencia de tomarlo en consideración, por no encontrarse en ninguno de los casos indicados. El tribunal resolverá en el acto y, si apreciare ánimo dilatorio o mala fe procesal en la presentación del documento, podrá, además, imponer al responsable una multa dentro de los límites fijados en el apartado 4 del artículo 75.
 
-## Ficha `sub_div_010` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:3b01dfae9859 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_011` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:3b01dfae9859 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 6. Cuando la representación y defensa en juicio sea atribuida al abogado del Estado, se le concederá un plazo de veintidós días para la consulta a la Abogacía General del Estado. Cuando la representación y defensa en juicio sea atribuida al letrado o letrada de la Administración de la Seguridad Social, se le concederá igualmente un plazo de veintidós días para la consulta a la Dirección del Servicio Jurídico de la Administración de la Seguridad Social. Este mismo plazo se entenderá, respecto de las Comunidades Autónomas, para consulta al organismo que establezca su legislación propia, así como cuando la representación y presencia en juicio sea atribuida al letrado o letrada de las Cortes Generales. El señalamiento del juicio se hará de modo que tenga lugar en fecha posterior al indicado plazo.
 
@@ -202,8 +220,8 @@ Téngase en cuenta que la modificación de este precepto por el art. 24.5 de la 
 
 Se modifica, con efectos de 3 de abril de 2025, por el art. 24.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6
 
-## Ficha `sub_div_011` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:b9cf9e1e1436 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_012` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:b9cf9e1e1436 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 83. Suspensión de los actos de conciliación y juicio.
 1. Sólo a petición de ambas partes o por motivos justificados, acreditados ante el secretario judicial, podrá éste suspender, por una sola vez, los actos de conciliación y juicio, señalándose nuevamente dentro de los diez días siguientes a la fecha de la suspensión. Excepcionalmente y por circunstancias trascendentes adecuadamente probadas, podrá acordarse una segunda suspensión.
@@ -214,8 +232,8 @@ Téngase en cuenta que este apartado 3, modificado por el art. 24.6 de la Ley Or
 4. Las personas profesionales de la Abogacía y de la procura podrán acogerse a las mismas causas de suspensión por circunstancias personales o familiares que se recogen para cada uno de dichos profesionales en la Ley de Enjuiciamiento Civil. Tales causas de suspensión serán igualmente aplicables a los graduados y graduadas sociales.
 Se modifica el apartado 3, con efectos de 3 de abril de 2025, por el art. 24.6 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6 Se añade el apartado 4 por el art. 226.1 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-38 Este apartado 4 entra en vigor el 29 de julio de 2023, según establece la disposición final 9 del citado Real Decreto-ley.
 
-## Ficha `sub_div_012` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:53c89c34d3a1 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_013` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:53c89c34d3a1 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 84. Celebración del acto de conciliación.
 1. El letrado o letrada de la Administración de Justicia intentará la conciliación, llevando a cabo la labor mediadora que le es propia, y advertirá a las partes de los derechos y obligaciones que pudieran corresponderles. Si las partes alcanzan la avenencia, dictará decreto aprobándola y acordando, además, el archivo de las actuaciones. Del mismo modo, corresponderá al letrado letrada de la Administración de Justicia la aprobación del acuerdo alcanzado por las partes antes del día señalado para el acto del juicio, de haberse señalado conciliación anticipada, o en la misma fecha del juicio de tratarse de conciliación y juicio señalados sucesivamente. A tal efecto las partes podrán anticipar la conciliación por vía telemática.
@@ -230,8 +248,8 @@ Téngase en cuenta que los apartados 1 y 3, modificados por el art. 24.7 de la L
 6. La acción para impugnar la validez de la conciliación se ejercitará ante el mismo juzgado o tribunal al que hubiera correspondido la demanda, por los trámites y con los recursos establecidos en esta Ley. La acción caducará a los treinta días de la fecha de su celebración. Para los terceros perjudicados el plazo contará desde que pudieran haber conocido el acuerdo. Las partes podrán ejercitar la acción de nulidad por las causas que invalidan los contratos y la impugnación por los posibles terceros perjudicados podrá fundamentarse en ilegalidad o lesividad.
 Se modifican los apartados 1 y 3, con efectos de 3 de abril de 2025, por el art. 24.7 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6
 
-## Ficha `sub_div_013` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:38b6f8d00d06 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_014` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:38b6f8d00d06 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 85. Celebración del juicio.
 1. En el acto del juicio, habiéndose dado cuenta de lo actuado, se resolverá, en primer término, motivadamente, en forma oral y oídas las partes, sobre las cuestiones previas que se puedan formular en ese acto, así como sobre los recursos u otras incidencias pendientes de resolución, sin perjuicio de la ulterior sucinta fundamentación en la sentencia, cuando proceda. Igualmente serán oídas las partes y, en su caso, se resolverá, motivadamente y en forma oral, lo procedente sobre las cuestiones que el juez, la jueza o el tribunal pueda plantear en ese momento sobre su competencia, los presupuestos de la demanda o el alcance y límites de la pretensión formulada, respetando las garantías procesales de las partes y sin prejuzgar el fondo del asunto.
@@ -247,8 +265,8 @@ No será necesaria reconvención para alegar compensación de deudas, siempre qu
 8. El juez o tribunal, una vez practicada la prueba y antes de las conclusiones, salvo que exista oposición de alguna de las partes, podrá suscitar la posibilidad de llegar a un acuerdo y de no alcanzarse el mismo en ese momento proseguirá la celebración del juicio.
 Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 24.8 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6 Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.6 de la Ley 39/2015, de 1 de octubre. Ref. BOE-A-2015-10565#dftercera.
 
-## Ficha `sub_div_014` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:bd51d866d438 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_015` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:bd51d866d438 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 86. Prejudicialidad penal y social.
 1. En ningún caso se suspenderá el procedimiento por seguirse causa criminal sobre los hechos debatidos.
@@ -262,8 +280,8 @@ Artículo 86 bis. Procedimiento testigo.
 Téngase en cuenta que este precepto, añadido por el art. 104.19 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-16, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2.
 Se añade por el art. 104.19 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-16 Este artículo entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
-## Ficha `sub_div_015` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:43bdee281255 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_016` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:43bdee281255 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 87. Práctica de la prueba en el acto de juicio.
 1. Se admitirán las pruebas que se formulen y puedan practicarse en el acto, respecto de los hechos sobre los que no hubiere conformidad salvo en los casos en que la materia objeto del proceso esté fuera del poder de disposición de los litigantes, siempre que aquéllas sean útiles y directamente pertinentes a lo que sea el objeto del juicio y a las alegaciones o motivos de oposición previamente formulados por las partes en el trámite de ratificación o de contestación de la demanda. Podrán admitirse también aquellas que requieran la traslación del juez o tribunal fuera del local de la audiencia, si se estimasen imprescindibles. En este caso, se suspenderá el juicio por el tiempo estrictamente necesario.
@@ -281,8 +299,8 @@ Artículo 88. Diligencias finales.
 2. Transcurrido el plazo inicial de práctica sin haberse podido llevar a efecto, el órgano judicial dictará un nuevo proveído, fijando nuevo plazo no superior a diez días para la ejecución del acuerdo y librando las comunicaciones oportunas. Si dentro de éste tampoco se hubiera podido practicar la prueba, el juez o tribunal, previa audiencia de las partes, acordará que los autos queden definitivamente conclusos para sentencia.
 3. Si la diligencia consistiere en el interrogatorio de parte o en la aportación de algún documento por alguna de las partes y ésta no compareciese o no lo presentase sin causa justificada en el plazo fijado, podrán estimarse probadas las alegaciones hechas por la parte contraria en relación con la prueba acordada.
 
-## Ficha `sub_div_016` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:7decdd63c31a · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_017` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:7decdd63c31a · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 89. Documentación del acto de juicio.
 
@@ -324,13 +342,13 @@ e) Declaración hecha por el juez o tribunal de conclusión de los autos, mandan
 
 7. La acreditación de la identidad de las partes y de su representación procesal se efectuará ante el secretario judicial en la comparecencia de conciliación, o de no ser preceptiva la misma, mediante diligencia.
 
-## Ficha `sub_div_017` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:667bf48f9e08 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_018` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:667bf48f9e08 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Se modifican los apartados 1 y 2 por el art. 104.20 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-16 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
-## Ficha `sub_div_018` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:7b3d1236aba8 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_019` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:7b3d1236aba8 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 90. Preparación y admisibilidad de los medios de prueba.
 1. Las partes, previa justificación de la utilidad y pertinencia de las diligencias propuestas, podrán servirse de cuantos medios de prueba se encuentren regulados en la Ley para acreditar los hechos controvertidos o necesitados de prueba, incluidos los procedimientos de reproducción de la palabra, de la imagen y del sonido o de archivo y reproducción de datos, que deberán ser aportados por medio de soporte adecuado y poniendo a disposición del órgano jurisdiccional los medios necesarios para su reproducción y posterior constancia en autos.
@@ -346,8 +364,8 @@ No será necesaria autorización judicial si la actuación viniera exigida por l
 7. En caso de negativa injustificada de la persona afectada a la realización de las actuaciones acordadas por el órgano jurisdiccional, la parte interesada podrá solicitar la adopción de las medidas que fueran procedentes, pudiendo igualmente valorarse en la sentencia dicha conducta para tener por probados los hechos que se pretendía acreditar a través de la práctica de dichas pruebas, así como a efectos de apreciar temeridad o mala fe procesal.
 Se modifica el apartado 3, con efectos de 3 de abril de 2025, por el art. 24.9 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6
 
-## Ficha `sub_div_019` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:17c086fb413c · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_020` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:17c086fb413c · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 91. Interrogatorio de las partes.
 1. Las preguntas para la prueba de interrogatorio de parte se propondrán verbalmente, sin admisión de pliegos.
@@ -377,8 +395,8 @@ Artículo 95. Informes de expertos.
 4. En procesos derivados de accidente de trabajo y enfermedad profesional, el órgano judicial, si lo estima procedente, podrá recabar informe de la Inspección de Trabajo y Seguridad Social y de los organismos públicos competentes en materia de prevención y salud laboral, así como de las entidades e instituciones legalmente habilitadas al efecto.
 5. Cuando, sobre hechos relevantes para el proceso, sea pertinente que informen personas jurídicas y entidades públicas en cuanto tales, por referirse esos hechos a su actividad, sin que quepa o sea necesario individualizar en personas físicas determinadas el conocimiento de lo que para el proceso interese, la parte a quien convenga esta prueba podrá proponer que la persona jurídica o entidad, a requerimiento del tribunal, responda por escrito sobre los hechos en los diez días anteriores al juicio. Dicho informe se presentará hasta el momento del acto del juicio, sin previo traslado a las partes y sin perjuicio de que pueda acordarse como diligencia final su ampliación.
 
-## Ficha `sub_div_020` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:3333084cb0a5 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_021` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:3333084cb0a5 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 96. Carga de la prueba en casos de discriminación y en accidentes de trabajo.
 1. En aquellos procesos en que de las alegaciones de la parte actora se deduzca la existencia de indicios fundados de discriminación por razón de sexo, orientación o identidad sexual, origen racial o étnico, religión o convicciones, discapacidad, edad, acoso y en cualquier otro supuesto de vulneración de un derecho fundamental o libertad pública, corresponderá al demandado la aportación de una justificación objetiva y razonable, suficientemente probada, de las medidas adoptadas y de su proporcionalidad.
@@ -404,8 +422,8 @@ No obstante cuando se reclamen prestaciones o cantidades periódicas, la sentenc
 Artículo 100. Salarios por asistencia a actos procesales.
 El empresario vendrá obligado a abonar al demandante que personalmente hubiese comparecido, el importe de los salarios correspondientes al tiempo necesario para la asistencia a los actos de conciliación y juicio y a cualquier comparecencia judicial, así como a la conciliación o mediación previa en su caso, salvo cuando fuera preceptivo otorgar representación conforme al artículo 19 de esta Ley y no fuere requerido de asistencia personal, o cuando se haya declarado que obró de mala fe o con temeridad.
 
-## Ficha `sub_div_021` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:a8e555cdcfd6 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_022` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:a8e555cdcfd6 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 101. Proceso monitorio.
 En reclamaciones frente a empresarios que no se encuentren en situación de concurso, referidas a cantidades vencidas, exigibles y de cuantía determinada, derivadas de su relación laboral, excluyendo las reclamaciones de carácter colectivo que se pudieran formular por la representación de los trabajadores, así como las que se interpongan contra las entidades gestoras o colaboradoras de la Seguridad Social, que no excedan de quince mil euros, el trabajador podrá formular su pretensión en la forma siguiente:
@@ -423,18 +441,29 @@ e) Si no hubiera sido posible notificar personalmente en la forma exigida el req
 f) Si se formulase oposición sólo en cuanto a parte de la cantidad reclamada, el demandante podrá solicitar del juzgado que se dicte auto acogiendo la reclamación en cuanto a las cantidades reconocidas o no impugnadas. Este auto servirá de título de ejecución, que el demandante podrá solicitar mediante simple escrito sin necesidad de esperar a la resolución que recaiga respecto de las cantidades controvertidas.
 Téngase en cuenta que esta actualización, establecida por el art. 104.22 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-16, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "
 
-## Ficha `sub_div_022` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:5d64cf9eb3b8 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_023` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:53fce9702580 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 101. Proceso monitorio. En reclamaciones frente a empresarios que no se encuentren en situación de concurso, referidas a cantidades vencidas, exigibles y de cuantía determinada, derivadas de su relación laboral, excluyendo las reclamaciones de carácter colectivo que se pudieran formular por la representación de los trabajadores, así como las que se interpongan contra las Entidades gestoras o colaboradoras de la Seguridad Social, que no excedan de seis mil euros, cuando conste la posibilidad de su notificación por los procedimientos previstos en los artículos 56 y 57 de esta Ley, el trabajador podrá formular su pretensión en la forma siguiente: a) El proceso monitorio comenzará por petición inicial en la que se expresarán la identidad completa y precisa del empresario deudor, datos de identificación fiscal, domicilio completo y demás datos de localización, y en su caso de comunicación, por medios informáticos y telefónicos, tanto del demandante como del demandado, así como el detalle y desglose de los concretos conceptos, cuantías y períodos reclamados. Deberá acompañarse copia del contrato, recibos de salarios, comunicación empresarial o reconocimiento de deuda, certificado o documento de cotización o informe de vida laboral, u otros documentos análogos de los que resulte un principio de prueba de la relación laboral y de la cuantía de la deuda, así como documentación justificativa de haber intentado la previa conciliación o mediación cuando éstas sean exigibles. La solicitud se presentará, preferentemente, por medios informáticos, de disponerse de ellos, pudiendo extenderse en el modelo o formulario que se facilite al efecto. b) El secretario judicial procederá a la comprobación de los requisitos anteriores, completando, en su caso, los indicados en la solicitud con otros domicilios, datos de identificación o que afecten a la situación empresarial, utilizando a tal fin los medios de que disponga el juzgado, y concederá trámite de subsanación por cuatro días de cualquier defecto que apreciare, salvo que sean insubsanables. En caso de apreciar defectos insubsanables, o de no subsanarse en plazo los apreciados, dará cuenta al juez para que resuelva sobre la admisión o inadmisión de la petición. De ser admisible la petición, requerirá al empresario para que, en el plazo de diez días, pague al trabajador, acreditándolo ante el juzgado, o comparezca ante éste y alegue sucintamente, en escrito de oposición, las razones por las que a su entender, no debe, en todo o en parte, la cantidad reclamada, con apercibimiento de que de no pagar la cantidad reclamada ni comparecer alegando las razones de la negativa al pago, se despachará ejecución contra él. Este requerimiento no podrá practicarse mediante edictos. Del requerimiento se dará traslado por igual plazo al Fondo de Garantía Salarial, plazo que se ampliará respecto del mismo por otros diez días más, si manifestase que necesita efectuar averiguaciones sobre los hechos de la solicitud, en especial sobre la solvencia empresarial. c) Transcurrido el plazo conferido en el requerimiento, de haberse abonado o consignado el total importe se archivará el proceso, previa entrega de la cantidad al solicitante. De no haber mediado en dicho plazo oposición, por escrito y en forma motivada, del empresario o del Fondo de Garantía Salarial, el secretario judicial dictará decreto dando por terminado el proceso monitorio y dará traslado al demandante para que inste el despacho de ejecución, bastando para ello con la mera solicitud. Desde la fecha de este decreto se devengará el interés procesal del apartado 2 del artículo 251 de esta Ley. Contra el auto de despacho de la ejecución, conteniendo la orden general de ejecución, procederá oposición según lo previsto en el apartado 4 del artículo 239 de esta Ley y pudiendo alegarse a tal efecto la falta de notificación del requerimiento. Contra el auto resolutorio de la oposición no procederá recuso de suplicación. d) En caso de insolvencia o concurso posteriores, el auto de despacho de la ejecución servirá de título bastante, a los fines de la garantía salarial que proceda según la naturaleza originaria de la deuda; si bien no tendrá eficacia de cosa juzgada, aunque excluirá litigio ulterior entre empresario y trabajador con idéntico objeto y sin perjuicio de la determinación de la naturaleza salarial o indemnizatoria de la deuda y demás requisitos en el expediente administrativo oportuno frente a la institución de garantía, en su caso. e) Si se formulase oposición en el plazo y la forma expresada en la letra b) anterior, se dará traslado a la parte actora, que podrá, en los cuatro días siguientes, presentar, ante el Juzgado de lo Social, demanda en la forma prevenida en este mismo artículo, en cuyo caso se procederá seguidamente al señalamiento ulterior de los actos de conciliación y juicio en la forma ordinariamente prevista, sobreseyendo en caso contrario las actuaciones. f) Si no hubiera sido posible notificar en la forma exigida el requerimiento de pago se procederá a dar traslado al actor para que presente demanda en el mismo plazo, si a su derecho interesare, siguiéndose el mismo trámite anterior. g) Si se formulase oposición sólo en cuanto a parte de la cantidad reclamada, el demandante podrá solicitar del juzgado que se dicte auto acogiendo la reclamación en cuanto a las cantidades reconocidas o no impugnadas. Este auto servirá de título de ejecución, que el demandante podrá solicitar mediante simple escrito sin necesidad de esperar a la resolución que recaiga respecto de las cantidades controvertidas."
 Se modifica por el art. 104.22 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-16 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
+
+## Ficha `sub_div_024` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:83963e5cd3a5 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
+
+Artículo 102. Modalidades procesales.
+1. En todo lo que no esté expresamente previsto en el presente Título, regirán las disposiciones establecidas para el proceso ordinario.
+2. Se dará al procedimiento la tramitación que resulte conforme a la modalidad procesal expresada en la demanda. No obstante, si en cualquier momento desde la presentación de la demanda se advirtiere la inadecuación del procedimiento seguido, se procederá a dar al asunto la tramitación que corresponda a la naturaleza de las pretensiones ejercitadas, sin vinculación necesaria a la modalidad elegida por las partes y completando, en su caso, los trámites que fueren procedentes según la modalidad procesal adecuada, con aplicación del régimen de recursos que corresponda a la misma. No procederá el sobreseimiento del proceso o la absolución en la instancia por inadecuación de la modalidad procesal, salvo cuando no sea posible completar la tramitación seguida hasta ese momento o cuando la parte actora persista en la modalidad procesal inadecuada.
+3. Las acciones del trabajador autónomo económicamente dependiente cuyo conocimiento corresponda al orden social se ejercitarán a través del proceso ordinario o de la modalidad procesal adecuada a la naturaleza de las pretensiones formuladas, dentro del plazo de prescripción o de caducidad previsto en su caso para la misma o que resulte de la modalidad procesal aplicable, y en su defecto, regirá el plazo de prescripción de un año desde que pudieran ser ejercitadas.
+
+Artículo 189. Recurso de queja.
+Los recursos de queja de que conozcan las Salas de lo Social de los Tribunales Superiores de Justicia o la Sala de lo Social del Tribunal Supremo, según los casos, se tramitarán de conformidad con lo dispuesto en la Ley de Enjuiciamiento Civil para recurrir en queja.
 
 Artículo 190. Competencia.
 1. Las Salas de lo Social de los Tribunales Superiores de Justicia conocerán de los recursos de suplicación que se interpongan contra las resoluciones dictadas por los Juzgados de lo Social de su circunscripción, así como contra los autos y sentencias que puedan dictar los Jueces de lo Mercantil que se encuentren en su circunscripción y que afecten al derecho laboral.
 2. Procederá dicho recurso contra las resoluciones que se determinan en esta Ley y por los motivos que en ella se establecen.
 
-## Ficha `sub_div_023` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:3beff73f32c9 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_025` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:3beff73f32c9 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 191. Ámbito de aplicación.
 
@@ -496,13 +525,13 @@ d) Los autos que decidan el recurso de reposición interpuesto contra los que di
 
 4.º En los mismos casos, procederá también recurso de suplicación en ejecución provisional si se hubieran excedido materialmente los límites de la misma o se hubiera declarado la falta de jurisdicción o competencia del orden social.
 
-## Ficha `sub_div_024` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:791dfe9ff717 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_026` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:791dfe9ff717 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Se modifica la letra b) del apartado 3 por el art. 104.26 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-16 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican los apartados 2.e) y 3.a) por el art. 24.1 y 2 de la Ley 3/2012, de 6 de julio. Ref. BOE-A-2012-9110. Se modifican los apartados 2.e) y 3.a) por el art. 24.1 y 2 del Real Decreto-ley 3/2012, de 10 de febrero. Ref. BOE-A-2012-2076.
 
-## Ficha `sub_div_025` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:0e6ad7fa02e2 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_027` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:0e6ad7fa02e2 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 192. Determinación de la cuantía del proceso.
 1. Si fuesen varios los demandantes o algún demandado reconviniese, la cuantía litigiosa a efectos de la procedencia o no del recurso, la determinará la reclamación cuantitativa mayor sin intereses ni recargos por mora.
@@ -532,8 +561,8 @@ Téngase en cuenta que este apartado 1, modificado por el art. 24.10 de la Ley O
 3. También habrán de señalarse de manera suficiente para que sean identificados, el concreto documento o pericia en que se base cada motivo de revisión de los hechos probados que se aduzca e indicando la formulación alternativa que se pretende.
 Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 24.10 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6
 
-## Ficha `sub_div_026` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:df1f296fd653 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_028` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:df1f296fd653 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 197. Traslado a las otras partes.
 1. Interpuesto el recurso en tiempo y forma, el secretario judicial proveerá en el plazo de dos días dando traslado del mismo para su impugnación, a la parte o partes recurridas por un plazo común de cinco días para todas ellas. En los escritos de impugnación, que se presentarán acompañados de tantas copias como sean las demás partes para su traslado a las mismas, podrán alegarse motivos de inadmisibilidad del recurso, así como eventuales rectificaciones de hecho o causas de oposición subsidiarias aunque no hubieran sido estimadas en la sentencia, con análogos requisitos a los indicados en el artículo anterior.
@@ -560,8 +589,8 @@ Artículo 202. Efectos de la estimación del recurso.
 2. Si la infracción cometida versara sobre las normas reguladoras de la sentencia, la estimación del motivo obligará a la Sala a resolver lo que corresponda, dentro de los términos en que aparezca planteado el debate. Pero si no pudiera hacerlo, por ser insuficiente el relato de hechos probados de la resolución recurrida y por no poderse completar por el cauce procesal correspondiente, acordará la nulidad en todo o en parte de dicha resolución y de las siguientes actuaciones procesales, concretando en caso de nulidad parcial los extremos de la resolución impugnada que conservan su firmeza, y mandará reponer lo actuado al momento de dictar sentencia, para que se salven las deficiencias advertidas y sigan los autos su curso legal.
 3. De estimarse alguno de los restantes motivos comprendidos en el artículo 193, la Sala resolverá lo que corresponda, con preferencia de la resolución de fondo del litigio, dentro de los términos en que aparezca planteado el debate, incluso sobre extremos no resueltos en su momento en la sentencia recurrida por haber apreciado alguna circunstancia obstativa, así como, en su caso, sobre las alegaciones deducidas en los escritos de impugnación, siempre y cuando el relato de hechos probados y demás antecedentes no cuestionados obrantes en autos resultaran suficientes.
 
-## Ficha `sub_div_027` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:475ca985de36 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_029` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:475ca985de36 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 203. Estimación total y parcial del recurso.
 1. Cuando la Sala revoque totalmente la sentencia de instancia y el recurrente haya consignado en metálico la cantidad importe de la condena o asegurado la misma conforme a lo prevenido en esta Ley, así como constituido el depósito para recurrir, el fallo dispondrá la devolución de todas las consignaciones y del depósito y la cancelación de los aseguramientos prestados, una vez firme la sentencia.
@@ -583,8 +612,8 @@ c) De haberse practicado prueba, el Tribunal resolverá dar traslado para conclu
 d) Los autos se señalarán para votación y fallo en el plazo de los diez días siguientes a la presentación de la contestación de la demanda o, en su caso, de la presentación de conclusiones o de la celebración de la vista.
 e) La sentencia se dictará en el plazo de los diez días siguientes a la votación y fallo, y en ella se efectuarán los pronunciamientos que correspondan en los términos establecidos en el apartado 9 del artículo 151, y contra ella no cabrá ulterior recurso.
 
-## Ficha `sub_div_028` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:bb81a541b658 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_030` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:bb81a541b658 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 206. Resoluciones procesales recurribles en casación.
 Son recurribles en casación:
@@ -618,8 +647,8 @@ Si el secretario judicial apreciara la existencia de defectos subsanables, reque
 2. Si la resolución impugnada no fuera recurrible en casación, si el recurso no se hubiera preparado dentro de plazo, o si el recurrente hubiera incumplido los requisitos necesarios para la preparación del recurso de modo insubsanable o no hubiera subsanado dichos requisitos dentro del término conferido al efecto, en la forma dispuesta en el apartado 5 del artículo 230, la Sala de instancia declarará, mediante auto, tener por no preparado el recurso, quedando firme, en su caso, la resolución impugnada. Contra este auto podrá recurrirse en queja ante la Sala de lo Social del Tribunal Supremo.
 3. Preparado el recurso, el secretario judicial concederá a la parte o partes recurrentes, por el orden de preparación, el plazo de quince días para formalizar el recurso, durante cuyo plazo, a partir de la notificación de la resolución al letrado designado, los autos se encontrarán a su disposición en la oficina judicial de la Sala para su entrega o su examen, en la forma dispuesta en el apartado 1 del artículo 48, en soporte convencional o mediante acceso informático o soporte electrónico de disponerse de tales medios. Este plazo correrá cualquiera que sea el momento en que el letrado recogiera o examinara los autos puestos a su disposición. Si la Sala dispusiera de medios para dar simultáneo traslado o acceso a las actuaciones a todas las partes recurrentes, dispondrá que tanto la puesta a disposición de las mismas, como la formalización del recurso, se efectúen dentro de un plazo común a todos los recurrentes.
 
-## Ficha `sub_div_029` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:9d5333d359f2 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_031` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:9d5333d359f2 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 210. Interposición del recurso.
 1. El escrito de formalización se presentará ante la Sala que dictó la resolución impugnada, por el abogado designado al efecto quien, de no indicarse otra cosa, asumirá desde ese momento la representación de la parte en el recurso, designando un domicilio a efectos de notificaciones, con todos los datos necesarios para su práctica, con los efectos del apartado 2 del artículo 53.
@@ -641,8 +670,8 @@ El escrito deberá estar suscrito por letrado, quien de no indicarse otra cosa a
 Artículo 212. Remisión de los autos.
 Transcurrido el plazo de impugnación y, en su caso, el de alegaciones del apartado 3 del artículo anterior, háyanse presentado o no escritos en tal sentido, y previo traslado de las alegaciones si se hubieran presentado, se elevarán los autos a la Sala de lo Social del Tribunal Supremo dentro de los cinco días siguientes.
 
-## Ficha `sub_div_030` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:0435f5d29743 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_032` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:0435f5d29743 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 213. Decisión sobre la admisión del recurso.
 1. Recibidos los autos en la Sala de lo Social del Tribunal Supremo, si el secretario judicial apreciara defectos subsanables en el recurso, concederá a la parte un plazo de cinco días a tal efecto para la aportación de los documentos omitidos o subsanación de los defectos apreciados. De no efectuarse la subsanación en el tiempo y forma establecidos la Sala dictará auto de inadmisión del recurso declarando la firmeza en su caso de la resolución recurrida, con pérdida del depósito constituido y remisión de las actuaciones a la Sala de procedencia. Contra dicho auto sólo procederá recurso de reposición.
@@ -669,8 +698,8 @@ Artículo 216. Devolución de cantidades consignadas.
 2. Si estimado el recurso de casación se condenara a una cantidad inferior a la fijada en la resolución recurrida, el fallo dispondrá la devolución parcial de las consignaciones, en la cuantía que corresponda a la diferencia de las dos condenas, y la cancelación también parcial de los aseguramientos realizados.
 3. En todos los supuestos de estimación parcial del recurso de casación, el fallo dispondrá la devolución de la totalidad del depósito.
 
-## Ficha `sub_div_031` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:2989f2dac5a3 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_033` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:2989f2dac5a3 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 217. Pérdida de las cantidades consignadas.
 1. Si el recurso fuese desestimado y el recurrente hubiese tenido que consignar en metálico la cantidad importe de la condena o asegurar la misma y constituir el depósito, el fallo dispondrá la pérdida de las consignaciones a las que se dará el destino que corresponda o el mantenimiento de los aseguramientos prestados hasta que se cumpla la sentencia o se resuelva, en su caso, la realización de los mismos y la pérdida del citado depósito.
@@ -679,8 +708,8 @@ Artículo 217. Pérdida de las cantidades consignadas.
 Artículo 218. Sentencias recurribles.
 Son recurribles en casación para la unificación de doctrina, las sentencias dictadas en suplicación por las Salas de lo Social de los Tribunales Superiores de Justicia.
 
-## Ficha `sub_div_032` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:439847e93c4d · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_034` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:439847e93c4d · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 219. Finalidad del recurso. Legitimación del Ministerio Fiscal.
 
@@ -708,15 +737,15 @@ d) Cuando no existieran aún resoluciones suficientes e idóneas sobre todas las
 
 e) Cuando la cuestión debatida presente interés casacional objetivo.
 
-## Ficha `sub_div_033` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:080154a46ad3 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_035` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:080154a46ad3 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Téngase en cuenta que los apartados 1 y 3, modificados por el art. 24.12 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6, entran en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "1. El recurso tendrá por objeto la unificación de doctrina con ocasión de sentencias dictadas en suplicación por las Salas de lo Social de los Tribunales Superiores de Justicia, que fueran contradictorias entre sí, con la de otra u otras Salas de los referidos Tribunales Superiores o con sentencias del Tribunal Supremo, respecto de los mismos litigantes u otros diferentes en idéntica situación donde, en mérito a hechos, fundamentos y pretensiones sustancialmente iguales, se hubiere llegado a pronunciamientos distintos. [...] 3. El Ministerio Fiscal, en su función de defensa de la legalidad, de oficio o a instancia de los sindicatos, organizaciones empresariales, asociaciones representativas de los trabajadores autónomos económicamente dependientes o entidades públicas que, por las competencias que tengan atribuidas, ostenten interés legítimo en la unidad jurisprudencial sobre la cuestión litigiosa, y con independencia de la facultad que ordinariamente tiene atribuida conforme al artículo siguiente de esta Ley, podrá interponer recurso de casación para unificación de doctrina. Dicho recurso podrá interponerse cuando, sin existir doctrina unificada en la materia de que se trate, se hayan dictado pronunciamientos distintos por los Tribunales Superiores de Justicia, en interpretación de unas mismas normas sustantivas o procesales y en circunstancias sustancialmente iguales, así como cuando se constate la dificultad de que la cuestión pueda acceder a unificación de doctrina según los requisitos ordinariamente exigidos o cuando las normas cuestionadas por parte de los tribunales del orden social sean de reciente vigencia o aplicación, por llevar menos de cinco años en vigor en el momento de haberse iniciado el proceso en primera instancia, y no existieran aún resoluciones suficientes e idóneas sobre todas las cuestiones discutidas que cumplieran los requisitos exigidos en el apartado 1 de este artículo. El recurso podrá prepararlo la Fiscalía de Sala de lo Social del Tribunal Supremo dentro de los diez días siguientes a la notificación a la Fiscalía de la Comunidad Autónoma de la sentencia impugnada, mediante escrito reducido a la manifestación del propósito de entablar el recurso y exponiendo sucintamente la fundamentación que se propondrá desarrollar en el mismo. El escrito se presentará ante la Sala que dictó la resolución impugnada y del mismo se dará traslado a las demás partes, hayan o no preparado las mismas recurso. Las partes podrán dentro de los cinco días siguientes, solicitar que en el recurso el Ministerio Fiscal interese la alteración de la situación jurídica particular resultante de la sentencia recurrida y el contenido de las pretensiones que el ministerio público habría de formular en su nombre en tal caso. Trascurrido el plazo anterior, aunque no se hubieran presentado escritos de las partes en el sentido expresado, dentro de los cinco días siguientes se elevarán los autos a la Sala de lo Social del Tribunal Supremo junto con los escritos de preparación que se hubieran presentado y las actuaciones que se hubieren practicado hasta ese momento en el estado en que se encuentren, previo emplazamiento por el secretario judicial a las demás partes que no hubieran recurrido para su personación por escrito por medio de letrado ante la Sala de lo Social del Tribunal Supremo dentro del plazo de los diez días siguientes, debiendo acreditarse la representación de la parte de no constar previamente en las actuaciones. La parte recurrente en su caso, y el Ministerio Fiscal se entenderán personados de derecho con la remisión de los autos. Las actuaciones ulteriores se seguirán ante la Sala de lo Social del Tribunal Supremo conforme a las reglas establecidas en los artículos 222 a 228 con las adaptaciones necesarias teniendo en cuenta las especialidades de esta modalidad del recurso. En caso de estimación del recurso, la sentencia fijará en el fallo la doctrina jurisprudencial y podrá afectar a la situación jurídica particular derivada de la sentencia recurrida conforme a las pretensiones oportunamente deducidas por el Ministerio Fiscal y por las partes comparecidas en el recurso que se hubieren adherido al mismo. En defecto de solicitud de parte o en el caso de que las partes no hayan recurrido, la sentencia respetará la situación jurídica particular derivada de la sentencia recurrida y en cuanto afecte a las pretensiones deducidas por el Ministerio Fiscal, de ser estimatoria, fijará en el fallo la doctrina jurisprudencial. En este caso, el fallo se publicará en el Boletín Oficial del Estado y, a partir de su inserción en él, complementará el ordenamiento jurídico, vinculando en tal concepto a todos los jueces y tribunales del orden jurisdiccional social diferentes al Tribunal Supremo."
 
 Se modifican los apartados 1 y 3, con efectos de 3 de abril de 2025, por el art. 24.12 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6
 
-## Ficha `sub_div_034` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:7bf04fe585d7 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_036` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:7bf04fe585d7 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 220. Preparación del recurso.
 1. El recurso podrá prepararlo cualquiera de las partes o el Ministerio Fiscal dentro de los diez días siguientes a la notificación de la sentencia impugnada.
@@ -738,8 +767,8 @@ Artículo 222. Resolución sobre la preparación del recurso.
 Si el secretario judicial apreciara la existencia de defectos subsanables, requerirá su subsanación conforme al apartado 5 del artículo 230, dando cuenta a la Sala si ésta no se produjera para que resuelva lo que proceda.
 2. Si la resolución impugnada no fuera recurrible en casación, si el recurso no se hubiera preparado dentro de plazo, si el escrito de preparación no contuviera las menciones exigidas para la fundamentación del recurso, o si el recurrente hubiera incumplido los requisitos necesarios para la preparación del recurso de modo insubsanable o no hubiera subsanado dichos requisitos dentro del término conferido al efecto, en la forma dispuesta en el apartado 5 del artículo 230, la Sala de suplicación declarará, mediante auto, tener por no preparado el recurso, quedando firme, en su caso, la resolución impugnada. Contra este auto podrá recurrirse en queja ante la Sala de lo Social del Tribunal Supremo.
 
-## Ficha `sub_div_035` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:2dd7c7f66fe4 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_037` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:2dd7c7f66fe4 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 223. Interposición del recurso.
 1. Preparado en tiempo y forma el recurso, el secretario judicial, dentro de los dos días siguientes, concederá a la parte o partes recurrentes el plazo común de quince días para interponer el recurso ante la misma Sala de suplicación, a partir de la notificación de la resolución al letrado o letrados designados, durante cuyo plazo los autos se encontrarán a su disposición en la oficina judicial de la Sala para su entrega o examen, si lo estiman necesario. En el caso de que la Sala disponga de los autos en soporte electrónico o pueda accederse a ellos por medios telemáticos, podrá sustituir el traslado material de las actuaciones por tales medios, conforme dispone el apartado 1 del artículo 48.
@@ -763,8 +792,8 @@ c) La exposición argumentada de la concurrencia del interés casacional objetiv
 Téngase en cuenta que esta adición de la letra c) al apartado 1 y del apartado 5, por el art. 24.15 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6, entran en vigor el 3 de abril de 2025, según determina su disposición final 38.1.
 Se añaden la letra c) al apartado 1 y el apartado 5, con efectos de 3 de abril de 2025, por el art. 24.15 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6
 
-## Ficha `sub_div_036` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:9fe09a2f74a7 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_038` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:9fe09a2f74a7 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 225. Decisión sobre la admisión del recurso.
 
@@ -802,8 +831,8 @@ Cuando la inadmisión se refiera solamente a alguno de los motivos aducidos o a 
 
 Téngase en cuenta que ésta modificación de los apartados 1, 3, 4 y 5, por el art. 24.16 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "1. Recibidos los autos en la Sala de lo Social del Tribunal Supremo, si el letrado o letrada de la Administración de Justicia apreciara el defecto insubsanable de haberse preparado o interpuesto fuera de plazo dictará decreto poniendo fin al trámite del recurso, contra el que sólo procederá recurso de revisión. De apreciar defectos subsanables en la tramitación del recurso, o en su preparación e interposición, concederá a la parte un plazo de diez días para la aportación de los documentos omitidos o la subsanación de los defectos apreciados. De no efectuarse la subsanación en el tiempo y forma establecidos, dará cuenta a la Sala para que resuelva lo que proceda y, de dictarse auto poniendo fin al trámite del recurso, declarará la firmeza en su caso de la resolución recurrida, con pérdida del depósito constituido y remisión de las actuaciones a la Sala de procedencia. [...] 3. El magistrado ponente, dará cuenta a la Sala del recurso interpuesto y de las causas de inadmisión que apreciare, en su caso. Si la Sala estimare que concurre alguna de las causas de inadmisión referidas en las letras a), b) y c) del apartado siguiente, pasará los autos al Ministerio Fiscal, de no haber interpuesto el recurso, para que, en el plazo de cinco días, informe sobre la admisión o inadmisión del mismo. Si la Sala estimare que concurre la causa de inadmisión referida en las letras d) y e) del apartado siguiente acordará oír al recurrente sobre las mismas por un plazo de cinco días, con ulterior informe del Ministerio Fiscal por otros cinco días, de no haber interpuesto el recurso. 4. Son causas de inadmisión: a) el incumplimiento de manera manifiesta e insubsanable de los requisitos procesales para preparar o interponer el recurso, b) la carencia sobrevenida del objeto del recurso, c) la falta de contradicción entre las sentencias comparadas, d) la falta de contenido casacional de la pretensión, e) el haberse desestimado en el fondo otros recursos en supuestos sustancialmente iguales. 5. Si la Sala estimara que concurre alguna de las causas de inadmisión referidas dictará, en el plazo de tres días, auto declarando la inadmisión y la firmeza de la resolución recurrida, con imposición al recurrente de las costas causadas, de haber comparecido en el recurso las partes recurridas, en los términos establecidos en esta ley y sin que quepa recurso contra dicha resolución. El auto de inadmisión comportará, en su caso, la pérdida del depósito constituido, dándose a las consignaciones y aseguramientos prestados el destino que corresponda, de acuerdo con la sentencia de suplicación."
 
-## Ficha `sub_div_037` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:6450448875ca · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_039` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:6450448875ca · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 6. Si por la Sección de admisiones se apreciare la falta de competencia funcional para el conocimiento del litigio, se concederá audiencia a las partes y al Ministerio Fiscal por un plazo común de tres días. Finalizado el plazo, se señalará dentro de los diez días siguientes para deliberación, votación y fallo, debiendo dictarse sentencia dentro de los diez días siguientes a la celebración de la votación.
 
@@ -811,8 +840,8 @@ Téngase en cuenta que ésta modificación de los apartados 1, 3, 4 y 5, por el 
 
 Se modifican los apartados 1, 3, 4 y 5, con efectos de 3 de abril de 2025, por el art. 24.16 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-6 Se modifica por el art. 226.2 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-38 Esta modificación entra en vigor el 29 de julio de 2023, según establece la disposición final 9 del citado Real Decreto-ley.
 
-## Ficha `sub_div_038` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:db246c078a29 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:13.125947 -->
+## Ficha `sub_div_040` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:db246c078a29 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:06.484121 -->
 
 Artículo 225 bis. Suspensión de recursos de casación pendientes de tramitación en caso de identidad jurídica sustancial.
 1. Cuando por la Sección de admisión de la Sala de lo Social del Tribunal Supremo se constate la existencia de un gran número de recursos que susciten una cuestión jurídica sustancialmente igual, podrá acordar la admisión de uno o varios de ellos, cuando cumplan las exigencias impuestas en los artículos 221 y 224 y presenten contenido casacional, para su tramitación y resolución preferente, suspendiendo el trámite de admisión de los demás hasta que se dicte sentencia en el primero o primeros.

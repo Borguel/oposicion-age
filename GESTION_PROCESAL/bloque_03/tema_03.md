@@ -1,10 +1,178 @@
 # El juicio verbal. Procesos que se sustancian por el trámite del juicio verbal. Clases de demandas. Admisión y traslado de la demanda y citación para la vista. Inasistencia de las partes a la vista. Desarrollo de la vista. Recursos frente a las resoluciones interlocutorias. Juicios verbales de carácter plenario y sumario. El verbal de desahucio. El precario. El juicio sobre tutela posesoria. La tutela de derechos reales inscritos. El juicio de alimentos. La rectificación de hechos. El juicio verbal en materias de compraventas a plazos y arrendamientos financieros.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_03`
-- Publicado: sí · fichas: 14
+- Publicado: sí · fichas: 22
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:18c04b2b9d41 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+<!-- hash:c99d568e1d45 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
+
+Artículo 248. Clases de procesos declarativos.
+1. Toda contienda judicial entre partes que no tenga señalada por la Ley otra tramitación, será ventilada y decidida en el proceso declarativo que corresponda.
+2. Pertenecen a la clase de los procesos declarativos:
+1.º El juicio ordinario.
+2.º El juicio verbal.
+3. Las normas de determinación de la clase de juicio por razón de la cuantía sólo se aplicarán en defecto de norma por razón de la materia.
+
+## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:1c35fd0d2ae8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
+
+Artículo 249. Ámbito del juicio ordinario.
+
+1. Se decidirán en el juicio ordinario, cualquiera que sea su cuantía:
+
+1.º Las demandas relativas a derechos honoríficos de la persona.
+
+2.º Las que pretendan la tutela del derecho al honor, a la intimidad y a la propia imagen, y las que pidan la tutela judicial civil de cualquier otro derecho fundamental, salvo las que se refieran al derecho de rectificación. En estos procesos, será siempre parte el Ministerio Fiscal y su tramitación tendrá carácter preferente.
+
+3.º Las demandas sobre impugnación de acuerdos sociales adoptados por Juntas o Asambleas Generales o especiales de socios o de obligacionistas o por órganos colegiados de administración en entidades mercantiles.
+
+4.º Las demandas en materia de competencia desleal, defensa de la competencia, en aplicación de los artículos 101 y 102 del Tratado de Funcionamiento de la Unión Europea o de los artículos 1 y 2 de la Ley 15/2007, de 3 de julio, de Defensa de la Competencia, propiedad industrial, propiedad intelectual y publicidad, siempre que no versen exclusivamente sobre reclamaciones de cantidad, en cuyo caso se tramitarán por el procedimiento que les corresponda en función de la cuantía que se reclame y los recursos contra las resoluciones de la Oficina Española de patentes y marcas en materia de propiedad industrial que pongan fin a la vía administrativa que se tramitarán por los trámites del juicio verbal conforme a lo dispuesto en el artículo 250.3 de esta ley.
+
+No obstante, se estará a lo dispuesto en el numeral 12.º del apartado 1 del artículo 250 de esta ley cuando se trate del ejercicio de la acción de cesación en defensa de los intereses colectivos y de los intereses difusos de los consumidores y usuarios en materia de publicidad.
+
+5.º Las demandas en que se ejerciten acciones colectivas relativas a condiciones generales de contratación en los casos previstos en la legislación sobre esta materia.
+
+6.º Las que versen sobre cualesquiera asuntos relativos a arrendamientos urbanos o rústicos de bienes inmuebles, salvo que se trate de reclamaciones de rentas o cantidades debidas por el arrendatario o del desahucio por falta de pago o por extinción del plazo de la relación arrendaticia, o salvo que sea posible hacer una valoración de la cuantía del objeto del procedimiento, en cuyo caso el proceso será el que corresponda a tenor de las reglas generales de esta ley.
+
+7.º Las que ejerciten una acción de retracto de cualquier tipo.
+
+8.º Cuando se ejerciten las acciones que otorga a las Juntas de Propietarios y a éstos la Ley 49/1960, de 21 de julio, sobre propiedad horizontal, siempre que no versen exclusivamente sobre reclamaciones de cantidad, en cuyo caso se tramitarán por las reglas del juicio verbal o por el procedimiento especial que corresponda.
+
+2. Se decidirán también en el juicio ordinario las demandas cuya cuantía exceda de quince mil euros y aquéllas cuyo interés económico resulte imposible de calcular, ni siquiera de modo relativo.
+
+Téngase en cuenta que esta actualización, establecida por el art. 103.43 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Se decidirán en el juicio ordinario, cualquiera que sea su cuantía: 1.º Las demandas relativas a derechos honoríficos de la persona. 2.º Las que pretendan la tutela del derecho al honor, a la intimidad y a la propia imagen, y las que pidan la tutela judicial civil de cualquier otro derecho fundamental, salvo las que se refieran al derecho de rectificación. En estos procesos, será siempre parte el Ministerio Fiscal y su tramitación tendrá carácter preferente. 3.º Las demandas sobre impugnación de acuerdos sociales adoptados por Juntas o Asambleas Generales o especiales de socios o de obligacionistas o por órganos colegiados de administración en entidades mercantiles. 4.º Las demandas en materia de competencia desleal, defensa de la competencia, en aplicación de los artículos 101 y 102 del Tratado de Funcionamiento de la Unión Europea o de los artículos 1 y 2 de la Ley 15/2007, de 3 de julio, de Defensa de la Competencia, propiedad industrial, propiedad intelectual y publicidad, siempre que no versen exclusivamente sobre reclamaciones de cantidad, en cuyo caso se tramitarán por el procedimiento que les corresponda en función de la cuantía que se reclame y los recursos contra las resoluciones de la Oficina Española de Patentes y Marcas en materia de propiedad industrial que pongan fin a la vía administrativa, que se tramitarán por los trámites del juicio verbal conforme a lo dispuesto en el artículo 250.3 de esta ley. No obstante, se estará a lo dispuesto en el punto 12 del apartado 1 del artículo 250 de esta ley cuando se trate del ejercicio de la acción de cesación en defensa de los intereses colectivos y de los intereses difusos de los consumidores y usuarios en materia de publicidad. 5.º Las demandas en que se ejerciten acciones relativas a condiciones generales de contratación en los casos previstos en la legislación sobre esta materia, salvo lo dispuesto en el punto 12.º del apartado 1 del artículo 250. 6.º Las que versen sobre cualesquiera asuntos relativos a arrendamientos urbanos o rústicos de bienes inmuebles, salvo que se trate de reclamaciones de rentas o cantidades debidas por el arrendatario o del desahucio por falta de pago o por extinción del plazo de la relación arrendaticia, o salvo que sea posible hacer una valoración de la cuantía del objeto del procedimiento, en cuyo caso el proceso será el que corresponda a tenor de las reglas generales de esta Ley. 7.º Las que ejerciten una acción de retracto de cualquier tipo. 8.º Cuando se ejerciten las acciones que otorga a las Juntas de Propietarios y a éstos la Ley de Propiedad Horizontal, siempre que no versen exclusivamente sobre reclamaciones de cantidad, en cuyo caso se tramitarán por el procedimiento que corresponda. 2. Se decidirán también en el juicio ordinario las demandas cuya cuantía excedan de seis mil euros y aquéllas cuyo interés económico resulte imposible de calcular, ni siquiera de modo relativo."
+
+## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:2088c0fb82f5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
+
+Se modifica por el art. 103.43 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 1.4º por la disposición final 1.5 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#df Se modifica el apartado 1.6º por el art. 3.1 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#at Se modifica el apartado 1.6 por el art. 2.7 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 2 entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el apartado 2 por el art. 15.143 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el apartado 1.4 por la disposición adicional 2.3 de la Ley 15/2007, de 3 de julio. Ref. BOE-A-2007-12946 Se modifica el apartado 1.4 y 5 por el art. 1.6 de la Ley 39/2002, de 28 de octubre. Ref. BOE-A-2002-20855 Se convierte a euros la cuantía contemplada en el apartado 2 por el Anexo II del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
+
+## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:0976aabeb898 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
+
+Artículo 250. Ámbito del juicio verbal.
+
+1. Se decidirán en juicio verbal, cualquiera que sea su cuantía, las demandas siguientes:
+
+1.º Las que versen sobre reclamación de cantidades por impago de rentas y cantidades debidas y las que, igualmente, con fundamento en el impago de la renta o cantidades debidas por el arrendatario, o en la expiración del plazo fijado contractual o legalmente, pretendan que el dueño, usufructuario o cualquier otra persona con derecho a poseer una finca rústica o urbana dada en arrendamiento, ordinario o financiero o en aparcería, recuperen la posesión de dicha finca.
+
+2.º Las que pretendan la recuperación de la plena posesión de una finca rústica o urbana, cedida en precario, por el dueño, usufructuario o cualquier otra persona con derecho a poseer dicha finca.
+
+3.º Las que pretendan que el tribunal ponga en posesión de bienes a quien los hubiere adquirido por herencia si no estuvieren siendo poseídos por nadie a título de dueño o usufructuario.
+
+4.º Las que pretendan la tutela sumaria de la tenencia o de la posesión de una cosa o derecho por quien haya sido despojado de ellas o perturbado en su disfrute.
+
+Podrán pedir la inmediata recuperación de la plena posesión de una vivienda o parte de ella, siempre que se hayan visto privados de ella sin su consentimiento, la persona física que sea propietaria o poseedora legítima por otro título, las entidades sin ánimo de lucro con derecho a poseerla y las entidades públicas propietarias o poseedoras legítimas de vivienda social.
+
+5.º Las que pretendan que el tribunal resuelva, con carácter sumario, la suspensión de una obra nueva.
+
+6.º Las que pretendan que el tribunal resuelva, con carácter sumario, la demolición o derribo de obra, edificio, árbol, columna o cualquier otro objeto análogo en estado de ruina y que amenace causar daños a quien demande.
+
+7.º Las que, instadas por los titulares de derechos reales inscritos en el Registro de la Propiedad, demanden la efectividad de esos derechos frente a quienes se opongan a ellos o perturben su ejercicio, sin disponer de título inscrito que legitime la oposición o la perturbación.
+
+8.º Las que soliciten alimentos debidos por disposición legal o por otro título.
+
+9.º Las que supongan el ejercicio de la acción de rectificación de hechos inexactos y perjudiciales.
+
+10.º Las que pretendan que el tribunal resuelva, con carácter sumario, sobre el incumplimiento por el comprador de las obligaciones derivadas de los contratos inscritos en el Registro de Venta a Plazos de Bienes Muebles y formalizados en el modelo oficial establecido al efecto, al objeto de obtener una sentencia condenatoria que permita dirigir la ejecución exclusivamente sobre el bien o bienes adquiridos o financiados a plazos.
+
+11.º Las que pretendan que el tribunal resuelva, con carácter sumario, sobre el incumplimiento de un contrato de arrendamiento financiero, de arrendamiento de bienes muebles, o de un contrato de venta a plazos con reserva de dominio, siempre que estén inscritos en el Registro de Venta a Plazos de Bienes Muebles y formalizados en el modelo oficial establecido al efecto, mediante el ejercicio de una acción exclusivamente encaminada a obtener la inmediata entrega del bien al arrendador financiero, al arrendador o al vendedor o financiador en el lugar indicado en el contrato, previa declaración de resolución de éste, en su caso.
+
+12.º Las que supongan el ejercicio de la acción de cesación en defensa de los intereses colectivos y difusos de los consumidores y usuarios.
+
+13.º Las que pretendan la efectividad de los derechos reconocidos en el artículo 160 del Código Civil. En estos casos el juicio verbal se sustanciará con las peculiaridades dispuestas en el Capítulo I del Título I del Libro IV de esta ley.
+
+14.º Las demandas en que se ejerciten acciones individuales relativas a condiciones generales de contratación en los casos previstos en la legislación sobre esta materia.
+
+15.º Aquéllas en las que se ejerciten las acciones que otorga a las Juntas de Propietarios y a éstos la Ley 49/1960, de 21 de julio, sobre Propiedad Horizontal, siempre que versen exclusivamente sobre reclamaciones de cantidad, sea cual fuere dicha cantidad.
+
+16.º Aquéllas en las que se ejercite la acción de división de cosa común.
+
+2. Se decidirán también en el juicio verbal las demandas cuya cuantía no exceda de quince mil euros y no se refieran a ninguna de las materias previstas en el apartado 1 del artículo anterior.
+
+3. Se decidirán en juicio verbal, con las especialidades establecidas en el artículo 447 bis de esta ley, los recursos contra las resoluciones que agoten la vía administrativa dictadas en materia de propiedad industrial por la Oficina Española de Patentes y Marcas.
+
+## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:83189aa4d09a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
+
+Téngase en cuenta que esta actualización, establecida por el art. 103.44 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Se decidirán en juicio verbal, cualquiera que sea su cuantía, las demandas siguientes: 1.º Las que versen sobre reclamación de cantidades por impago de rentas y cantidades debidas y las que, igualmente, con fundamento en el impago de la renta o cantidades debidas por el arrendatario, o en la expiración del plazo fijado contractual o legalmente, pretendan que el dueño, usufructuario o cualquier otra persona con derecho a poseer una finca rústica o urbana dada en arrendamiento, ordinario o financiero o en aparcería, recuperen la posesión de dicha finca. 2.º Las que pretendan la recuperación de la plena posesión de una finca rústica o urbana, cedida en precario, por el dueño, usufructuario o cualquier otra persona con derecho a poseer dicha finca. 3.º Las que pretendan que el tribunal ponga en posesión de bienes a quien los hubiere adquirido por herencia si no estuvieren siendo poseídos por nadie a título de dueño o usufructuario. 4.º Las que pretendan la tutela sumaria de la tenencia o de la posesión de una cosa o derecho por quien haya sido despojado de ellas o perturbado en su disfrute. Podrán pedir la inmediata recuperación de la plena posesión de una vivienda o parte de ella, siempre que se hayan visto privados de ella sin su consentimiento, la persona física que sea propietaria o poseedora legítima por otro título, las entidades sin ánimo de lucro con derecho a poseerla y las entidades públicas propietarias o poseedoras legítimas de vivienda social. 5.º Las que pretendan que el tribunal resuelva, con carácter sumario, la suspensión de una obra nueva. 6.º Las que pretendan que el tribunal resuelva, con carácter sumario, la demolición o derribo de obra, edificio, árbol, columna o cualquier otro objeto análogo en estado de ruina y que amenace causar daños a quien demande. 7.º Las que, instadas por los titulares de derechos reales inscritos en el Registro de la Propiedad, demanden la efectividad de esos derechos frente a quienes se oponga a ellos o perturben su ejercicio, sin disponer de título inscrito que legitime la oposición o la perturbación. 8.º Las que soliciten alimentos debidos por disposición legal o por otro título. 9.º Las que supongan el ejercicio de la acción de rectificación de hechos inexactos y perjudiciales. 10.º Las que pretendan que el tribunal resuelva, con carácter sumario, sobre el incumplimiento por el comprador de las obligaciones derivadas de los contratos inscritos en el Registro de Venta a Plazos de Bienes Muebles y formalizados en el modelo oficial establecido al efecto, al objeto de obtener una sentencia condenatoria que permita dirigir la ejecución exclusivamente sobre el bien o bienes adquiridos o financiados a plazos. 11.º Las que pretendan que el tribunal resuelva, con carácter sumario, sobre el incumplimiento de un contrato de arrendamiento financiero, de arrendamiento de bienes muebles, o de un contrato de venta a plazos con reserva de dominio, siempre que estén inscritos en el Registro de Venta a Plazos de Bienes Muebles y formalizados en el modelo oficial establecido al efecto, mediante el ejercicio de una acción exclusivamente encaminada a obtener la inmediata entrega del bien al arrendador financiero, al arrendador o al vendedor o financiador en el lugar indicado en el contrato, previa declaración de resolución de éste, en su caso. 12.º Las que supongan el ejercicio de la acción de cesación en defensa de los intereses colectivos y difusos de los consumidores y usuarios. 13.º Las que pretendan la efectividad de los derechos reconocidos en el artículo 160 del Código Civil. En estos casos el juicio verbal se sustanciará con las peculiaridades dispuestas en el capítulo I del título I del libro IV de esta ley. 2. Se decidirán también en el juicio verbal las demandas cuya cuantía no exceda de seis mil euros y no se refieran a ninguna de las materias previstas en el apartado 1 del artículo anterior. 3. Se decidirán en juicio verbal, con las especialidades establecidas en el artículo 447 bis de esta ley, los recursos contra las resoluciones que agoten la vía administrativa dictadas en materia de propiedad industrial por la Oficina Española de Patentes y Marcas."
+
+Se modifica por el art. 103.44 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el apartado 3 por la disposición final 1.6 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#df Se modifica el apartado 1.4 por el art. único.2 de la Ley 5/2018, de 11 de junio. Ref. BOE-A-2018-7833 Se modifica el punto 11 del apartado 1 por el art. 4.4 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 1.1 por el art. 2.8 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 2 entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el apartado 2 por el art. 15.144 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el punto 13 al apartado 1 por el art. 2 de la Ley 42/2003, de 21 de noviembre. Ref. BOE-A-2003-21338 Téngase en cuenta que aunque esta Ley lo numera como punto 12, debe considerarse que se está añadiendo el punto 13, puesto que el núm. 12 lo añadió la Ley 39/2002, de 28 de octubre. Se añade el punto 12 al apartado 1 por el art. 1.7 de la Ley 39/2002, de 28 de octubre. Ref. BOE-A-2002-20855 Se convierte a euros la cuantía contemplada en el apartado 2 por el Anexo II del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
+
+## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:79395ebd1367 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
+
+Artículo 251. Reglas de determinación de la cuantía.
+La cuantía se fijará según el interés económico de la demanda, que se calculará de acuerdo con las reglas siguientes:
+1.ª Si se reclama una cantidad de dinero determinada, la cuantía de la demanda estará representada por dicha cantidad, y si falta la determinación, aun en forma relativa, la demanda se considerará de cuantía indeterminada.
+2.ª Cuando el objeto del proceso sea la condena de dar bienes muebles o inmuebles, con independencia de que la reclamación se base en derechos reales o personales, se estará al valor de los mismos al tiempo de interponerse la demanda, conforme a los precios corrientes en el mercado o en la contratación de bienes de la misma clase.
+Para este cálculo podrá servirse el actor de cualesquiera valoraciones oficiales de los bienes litigiosos, si no es posible determinar el valor por otros medios, sin que se pueda atribuir a los inmuebles un valor inferior al que conste en el catastro.
+3.ª La anterior regla de cálculo se aplicará también:
+1.º A las demandas dirigidas a garantizar el disfrute de las facultades que se derivan del dominio.
+2.º A las demandas que afecten a la validez, nulidad o eficacia del título de dominio, así como a la existencia o a la extensión del dominio mismo.
+3.º A aquellas otras peticiones, distintas de las establecidas en los dos casos anteriores, en que la satisfacción de la pretensión dependa de que se acredite por el demandante la condición de dueño.
+4.º A las demandas basadas en el derecho a adquirir la propiedad de un bien o conjunto de bienes, ya sea por poseer un derecho de crédito que así lo reconoce, ya sea por cualquiera de los modos de adquisición de la propiedad, o por el derecho de retracto, de tanteo o de opción de compra ; cuando el bien se reclame como objeto de una compraventa, tiene preferencia como criterio de valoración el precio pactado en el contrato, siempre que no sea inferior en el caso de los inmuebles a su valor catastral.
+5.º Cuando el proceso verse sobre la posesión, y no sea aplicable otra regla de este artículo.
+6.º A las acciones de deslinde, amojonamiento y división de la cosa común.
+4.ª En los casos en que la reclamación verse sobre usufructo o la nuda propiedad, el uso, la habitación, el aprovechamiento por turnos u otro derecho real limitativo del dominio no sujeto a regla especial, el valor de la demanda se fijará atendiendo a la base imponible tributaria sobre la que gire el impuesto para la constitución o transmisión de estos derechos.
+5.ª El valor de una demanda relativa a una servidumbre será el precio satisfecho por su constitución si constare y su fecha no fuese anterior en más de cinco años. En otro caso, se estimará por las reglas legales establecidas para fijar el precio de su constitución al tiempo del litigio, cualquiera que haya sido el modo de adquirirla, y, a falta de ellas, se considerará como cuantía la vigésima parte del valor de los predios dominante y sirviente, teniendo en cuenta lo dispuesto en la regla segunda de este artículo sobre bienes muebles e inmuebles.
+6.ª En las demandas relativas a la existencia, inexistencia, validez o eficacia de un derecho real de garantía, el valor será el del importe de las sumas garantizadas por todos los conceptos.
+7.ª En los juicios sobre el derecho a exigir prestaciones periódicas, sean temporales o vitalicias, se calculará el valor por el importe de una anualidad multiplicado por diez, salvo que el plazo de la prestación fuera inferior a un año, en que se estará al importe total de la misma.
+8.ª En los juicios que versen sobre la existencia, validez o eficacia de un título obligacional, su valor se calculará por el total de lo debido, aunque sea pagadero a plazos. Este criterio de valoración será aplicable en aquellos procesos cuyo objeto sea la creación, modificación o extinción de un título obligacional o de un derecho de carácter personal, siempre que no sea aplicable otra regla de este artículo.
+9.ª En los juicios sobre arrendamientos de bienes, salvo cuando tengan por objeto reclamaciones de las rentas o cantidades debidas, la cuantía de la demanda será el importe de una anualidad de renta, cualquiera que sea la periodicidad con que ésta aparezca fijada en el contrato.
+10.ª En aquellos casos en que la demanda verse sobre valores negociados en Bolsa, la cuantía vendrá determinada por la media del cambio medio ponderado de los mismos, determinado conforme a la legislación aplicable durante el año natural anterior a la fecha de interposición de la demanda, o por la media del cambio medio ponderado de los valores durante el período en que éstos se hubieran negociado en Bolsa, cuando dicho período fuera inferior al año.
+Si se trata de valores negociados en otro mercado secundario, la cuantía vendrá determinada por el tipo medio de negociación de los mismos durante el año natural anterior a la interposición de la demanda, en el mercado secundario en el que se estén negociando, o por el tipo medio de negociación durante el tiempo en que se hubieran negociado en el mercado secundario, cuando los valores se hayan negociado en dicho mercado por un período inferior al año.
+El tipo medio de negociación o, en su caso, la media del cambio medio ponderado, se acreditará por certificación expedida por el órgano rector del mercado secundario de que se trate.
+Si los valores carecen de negociación, la cuantía se calculará de acuerdo con las normas de valoración contable vigentes en el momento de interposición de la demanda.
+11.ª Cuando la demanda tenga por objeto una prestación de hacer, su cuantía consistirá en el coste de aquello cuya realización se inste o en el importe de los daños y perjuicios derivados del incumplimiento, sin que en este caso sean acumulables ambas cantidades, salvo si además de instarse el cumplimiento, se pretende también la indemnización. El importe o cálculo de los daños y perjuicios habrá de ser tenido en cuenta cuando la prestación sea personalísima o consista en un no hacer, y ello incluso si lo que se insta con carácter principal es el cumplimiento.
+12.ª En los pleitos relativos a una herencia o a un conjunto de masas patrimoniales o patrimonios separados, se aplicarán las reglas anteriores respecto de los bienes, derechos o créditos que figuren comprendidos en la herencia o en el patrimonio objeto del litigio.
+Se modifica la regla 9 por el art. 2.9 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733
+
+## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:af6a14a1beaf · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
+
+Artículo 252. Reglas especiales en casos de procesos con pluralidad de objetos o de partes.
+Cuando en el proceso exista pluralidad de objetos o de partes, la cuantía de la demanda se calculará de acuerdo con las reglas siguientes:
+1.ª Cuando en la demanda se acumulen varias acciones principales, que no provengan de un mismo título, la cuantía de la demanda vendrá determinada por la cuantía de la acción de mayor valor. Idéntico criterio se seguirá para el caso de que las acciones estén acumuladas de forma eventual.
+2.ª Si las acciones acumuladas provienen del mismo título o con la acción principal se piden accesoriamente intereses, frutos, rentas o daños y perjuicios, la cuantía vendrá determinada por la suma del valor de todas las acciones acumuladas. Pero si el importe de cualquiera de las acciones no fuera cierto y líquido, sólo se tomará en cuenta el valor de las acciones cuyo importe sí lo fuera.
+Para la fijación del valor no se tomarán en cuenta los frutos, intereses o rentas por correr, sino sólo los vencidos. Tampoco se tomará en cuenta la petición de condena en costas.
+Sin perjuicio de lo anterior, si las acciones acumuladas fueran la de desahucio por falta de pago o por expiración legal o contractual del plazo, y la de reclamación de rentas o cantidades debidas, la cuantía de la demanda vendrá determinada por la acción de mayor valor.
+3.ª Cuando en una misma demanda se acumulen varias acciones reales referidas a un mismo bien mueble o inmueble, la cuantía nunca podrá ser superior al valor de la cosa litigiosa.
+4.ª Cuando se reclamen varios plazos vencidos de una misma obligación se tomará en cuenta como cuantía la suma de los importes reclamados, salvo que se pida en la demanda declaración expresa sobre la validez o eficacia de la obligación, en que se estará al valor total de la misma. Si el importe de alguno de los plazos no fuera cierto, se excluirá éste del cómputo de la cuantía.
+5.ª No afectarán a la cuantía de la demanda, o a la de la clase de juicio a seguir por razón de la cuantía, la reconvención ni la acumulación de autos.
+6.ª La concurrencia de varios demandantes o de varios demandados en una misma demanda en nada afectará a la determinación de la cuantía, cuando la petición sea la misma para todos ellos. Lo mismo ocurrirá cuando los demandantes o demandados lo sean en virtud de vínculos de solidaridad.
+7.ª Cuando la pluralidad de partes determine también la pluralidad de las acciones afirmadas, la cuantía se determinará según las reglas de determinación de la cuantía que se contienen en este artículo.
+8.ª En caso de ampliación de la demanda, se estará también a lo ordenado en las reglas anteriores.
+Se modifica la regla 2 por el art. 2.10 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733
+
+Artículo 253. Expresión de la cuantía en la demanda.
+1. El actor expresará justificadamente en su escrito inicial la cuantía de la demanda. Dicha cuantía se calculará, en todo caso, conforme a las reglas de los artículos anteriores.
+La alteración del valor de los bienes objeto del litigio que sobrevenga después de interpuesta la demanda, no implicará la modificación de la cuantía ni la de la clase de juicio.
+2. La cuantía de la demanda deberá ser expresada con claridad y precisión. No obstante, podrá indicarse en forma relativa, si el actor justifica debidamente que el interés económico del litigio al menos iguala la cuantía mínima correspondiente al juicio ordinario, o que no rebasa la máxima del juicio verbal. En ningún caso podrá el actor limitarse a indicar la clase de juicio a seguir, ni hacer recaer en el demandado la carga de determinar la cuantía.
+3. Cuando el actor no pueda determinar la cuantía ni siquiera en forma relativa, por carecer el objeto de interés económico, por no poderse calcular dicho interés conforme a ninguna de las reglas legales de determinación de la cuantía, o porque, aun existiendo regla de cálculo aplicable, no se pudiera determinar aquélla al momento de interponer la demanda, ésta se sustanciará conforme a los cauces del juicio ordinario.
+
+Artículo 254. Control de oficio de la clase de juicio por razón de la cuantía.
+1. Al juicio se le dará inicialmente la tramitación que haya indicado el actor en su demanda.
+No obstante, si a la vista de las alegaciones de la demanda el Letrado de la Administración de Justicia advirtiere que el juicio elegido por el actor no corresponde al valor señalado o a la materia a que se refiere la demanda, acordará por diligencia de ordenación que se dé al asunto la tramitación que corresponda. Contra esta diligencia cabrá recurso directo de revisión ante el Tribunal, que no producirá efectos suspensivos.
+El Tribunal no estará vinculado por el tipo de juicio solicitado en la demanda.
+2. Si, en contra de lo señalado por el actor, el Letrado de la Administración de Justicia considera que la demanda es de cuantía inestimable o no determinable, ni aun en forma relativa, y que por tanto no procede seguir los cauces del juicio verbal, deberá, mediante diligencia, dar de oficio al asunto la tramitación del juicio ordinario, siempre que conste la designación de procurador y la firma de abogado.
+3. Se podrán corregir de oficio los errores aritméticos del actor en la determinación de la cuantía. También los consistentes en la selección defectuosa de la regla legal de cálculo de la cuantía, si en la demanda existieran elementos fácticos suficientes como para poder determinarla correctamente a través de simples operaciones matemáticas.
+Una vez calculada adecuadamente la cuantía, se dará al proceso el curso que corresponda.
+4. En ningún caso podrá el Tribunal inadmitir la demanda porque entienda inadecuado el procedimiento por razón de la cuantía. Pero si la demanda se limitare a indicar sin más la clase de juicio que corresponde, o si, tras apreciarse de oficio por el Secretario que la cuantía fijada es incorrecta, no existieren en aquélla elementos suficientes para calcularla correctamente, no se dará curso a los autos hasta que el actor no subsane el defecto de que se trate.
+El plazo para la subsanación será de diez días, pasados los cuales el Tribunal resolverá lo que proceda.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1, 2 y 4 por el art. 15.145 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:588246fa8fdc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
+
+Artículo 255. Impugnación de la cuantía y de la clase de juicio por razón de la cuantía.
+1. El demandado podrá impugnar la cuantía de la demanda cuando entienda que, de haberse determinado de forma correcta, el procedimiento a seguir sería otro, o resultaría procedente el recurso de apelación.
+2. En el juicio ordinario se impugnará la adecuación del procedimiento por razón de la cuantía en la contestación a la demanda y la cuestión será resuelta en la audiencia previa al juicio.
+3. En el juicio verbal, el demandado impugnará la cuantía o la clase de juicio por razón de la cuantía en la contestación a la demanda, y el tribunal resolverá la cuestión en el trámite del artículo 438.10.
+Se modifica el apartado 3, con efectos de 3 de abril de 2025, por el art. 22.21 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 1 por el art. 103.45 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 3 por el art. único.29 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
+
+## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:18c04b2b9d41 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 437. Forma de la demanda. Acumulación objetiva y subjetiva de acciones.
 1. El juicio verbal principiará por demanda, con el contenido y forma propios del juicio ordinario, siendo también de aplicación lo dispuesto para dicho juicio en materia de preclusión de alegaciones y litispendencia.
@@ -21,8 +189,8 @@ Téngase en cuenta que esta actualización del apartado 2, establecida por el ar
 5. Podrán acumularse las acciones que uno tenga contra varios sujetos o varios contra uno siempre que se cumplan los requisitos establecidos en el artículo 72 y en el apartado 1 del artículo 73.
 Se modifica el apartado 2 por el art. 103.73 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el apartado 3 bis por el art. único.3 de la Ley 5/2018, de 11 de junio. Ref. BOE-A-2018-7833 Se modifica por el art. único.49 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica el apartado 2 por el art. 1.3 de la Ley 4/2011, de 24 de marzo. Ref. BOE-A-2011-5392. Se modifica el apartado 3 por el art. 2.11 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Se añade el apartado 3 por la disposición final 3.5 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863 Se convierte a euros la cuantía contemplada en el apartado 2 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
-## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:3d5d7133174f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:3d5d7133174f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 438. Admisión de la demanda y contestación. Reconvención.
 
@@ -54,8 +222,8 @@ En los dos supuestos anteriores, el decreto dando por terminado el juicio de des
 
 6. En todos los casos de desahucio, también se apercibirá al demandado en el requerimiento que se le realice que, de no comparecer a la vista, se declarará el desahucio sin más trámites y que queda citado para recibir la notificación de la sentencia que se dicte el sexto día siguiente al señalado para la vista, presencialmente o a través de sede electrónica. Igualmente, en la resolución que se dicte teniendo por opuesto al demandado se fijará día y hora exacta para que tenga lugar, en su caso, el lanzamiento, que deberá verificarse antes de treinta días desde la fecha señalada para la vista, advirtiendo al demandado que, si la sentencia fuese condenatoria y no se recurriera, se procederá al lanzamiento en el día y la hora fijadas, sin necesidad de notificación posterior.
 
-## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:cb202f4266d2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:cb202f4266d2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 En todos los casos de desahucio y en todos los decretos o resoluciones judiciales que tengan como objeto el señalamiento del lanzamiento, independientemente de que este se haya intentado llevar a cabo con anterioridad, se deberá incluir el día y hora exacta en que tendrá lugar el mismo.
 
@@ -75,8 +243,8 @@ Cuando la única prueba que resulte admitida sea la de documentos, y éstos ya s
 
 Se modifica el apartado 8 y se añaden los apartados 9 y 10, con efectos de 3 de abril de 2025, por el art. 22.34 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican los apartados 1 y 4 y se añaden los apartados 5 a 8 por el art. 103.74 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.50 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta que las referencias a "Secretario judicial" deberán entenderse realizadas a "Letrado de la Administración de Justicia" conforme a la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167 Se añade una excepción 4 al apartado 3 por la disposición final 3.12 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2009-18733. Se modifica el apartado 3 por el art. 2.12 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Se modifica el apartado 3 por la disposición final 3.6 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863 Se convierte a euros la cuantía contemplada en el punto 3 del apartado 3 por el Anexo II del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
-## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:898d9a529ed9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_012` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:898d9a529ed9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 438 bis. Procedimiento testigo.
 1. En el caso de las demandas referidas en el artículo 250.1.14.º, sin perjuicio de lo dispuesto en el párrafo primero del artículo 438.1, el letrado o letrada de la Administración de Justicia procederá a dar cuenta al tribunal, con carácter previo a la admisión de la demanda, cuando considere que la misma incluye pretensiones que están siendo objeto de procedimientos anteriores planteados por otros litigantes, que no es preciso realizar un control de transparencia de la cláusula ni valorar la existencia de vicios en el consentimiento del contratante y que las condiciones generales de contratación cuestionadas tienen identidad sustancial.
@@ -94,8 +262,8 @@ c) La extensión de los efectos de la sentencia dictada en el procedimiento test
 Téngase en cuenta que este artículo, añadido por el art. 103.75 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 Se añade por el art. 103.75 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Este artículo entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.50 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta que las referencias a "Secretario judicial" deberán entenderse realizadas a "Letrado de la Administración de Justicia" conforme a la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167 Se añade una excepción 4 al apartado 3 por la disposición final 3.12 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2009-18733. Se modifica el apartado 3 por el art. 2.12 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Se modifica el apartado 3 por la disposición final 3.6 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863 Se convierte a euros la cuantía contemplada en el punto 3 del apartado 3 por el Anexo II del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
-## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d4810824f9f3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_013` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:d4810824f9f3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 439. Inadmisión de la demanda en casos especiales.
 1. No se admitirán las demandas que pretendan retener o recobrar la posesión si se interponen transcurrido el plazo de un año a contar desde el acto de la perturbación o el despojo.
@@ -115,8 +283,8 @@ c) (Anulado)
 8. Tampoco se admitirán las demandas de juicio verbal cuando no se cumplan los requisitos de admisibilidad, que, para casos especiales, puedan establecer las leyes.
 Se declara la inconstitucionalidad y nulidad de los apartados 6.c) y 7, en la redacción dada por la disposición final 5.2 de la Ley 12/2023, de 24 de mayo, por Sentencia del TC 26/2025, de 29 de enero. Ref. BOE-A-2025-4079 Se renumera el apartado 5 como 8 y se añade un nuevo 5, con efectos de 3 de abril de 2025, por el art. 22.35 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se añaden los apartados 6 y 7 por la disposición final 5.2 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se modifica el apartado 4 por el art. 4.5 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937.
 
-## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d060e4e1ead6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_014` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:d060e4e1ead6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 439 bis. Reclamación previa relativa a la actividad de concesión de préstamos o créditos de manera oficial.
 A los fines previstos en el apartado 5 del artículo 439, el consumidor remitirá la reclamación previa a la persona física o jurídica que realice la actividad de concesión de préstamos o créditos de manera profesional, que deberá admitir o denegar la reclamación. Recibida la reclamación, la persona o entidad destinataria efectuará un cálculo de la cantidad a devolver de manera desglosada, incluyendo necesariamente las cantidades que correspondan en concepto de intereses. En su caso, admitirá o rechazará la nulidad de las cláusulas que el consumidor señale como abusivas.
@@ -131,8 +299,8 @@ Las partes no podrán ejercitar entre sí ninguna acción judicial o extrajudici
 La formalización de la escritura pública y la inscripción registral que, en su caso, pudiera derivarse del acuerdo entre el concedente del préstamo o crédito y el consumidor devengará exclusivamente los derechos arancelarios notariales y registrales correspondientes, de manera respectiva, a un documento sin cuantía y a una inscripción mínima, cualquiera que sea la base.
 Se añade, con efectos de 3 de abril de 2025, por el art. 22.36 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4
 
-## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:10cac9b60116 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_015` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:10cac9b60116 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 440. Citación para la vista.
 Contestada la demanda y, en su caso, la reconvención o el crédito compensable, o transcurridos los plazos correspondientes, el letrado o letrada de la Administración de Justicia, cuando haya de celebrarse vista de acuerdo con lo expresado en el artículo 438, citará a las partes a tal fin dentro de los cinco días siguientes. La vista habrá de tener lugar dentro del plazo máximo de un mes.
@@ -140,8 +308,8 @@ En la citación se fijará el día y hora en el que haya de celebrarse la vista,
 En la citación se hará constar que la vista no se suspenderá por inasistencia del demandado y se advertirá a los litigantes que, si no asistieren y se hubiere admitido su interrogatorio, podrán considerarse admitidos los hechos del interrogatorio conforme a lo dispuesto en el artículo 304. Asimismo, se prevendrá a la parte demandante y demandada de lo dispuesto en el artículo 442, para el caso de que no comparecieren a la vista.
 Se modifica, con efectos de 3 de abril de 2025, por el art. 22.37 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 103.76 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el apartado 5 por la disposición final 5.3 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se modifican los apartados 3 y 4 por el art. 3.2 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#at Se modifica la rúbrica y el apartado 1 por el art. único.51 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 3 y 4 por el art. 2.4 de la Ley 4/2013, de 4 de junio. Ref. BOE-A-2013-5941. Se modifica el apartado 1 por la disposición final 3.13 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifica el apartado 3 y se añade el 4 por el art. 4.6 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 3 por el art. 2.13 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 1 entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el apartado 1 por el art. 15.180 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el apartado 3 por la disposición final 3.7 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863
 
-## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:4c551dd0c584 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_016` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:4c551dd0c584 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 441. Casos especiales en la tramitación inicial del juicio verbal.
 
@@ -173,8 +341,8 @@ Cuando el demandado contestara a la demanda con arreglo a lo previsto en el pár
 
 Contra la sentencia que se dicte en los casos de ausencia de oposición a que se refieren los dos párrafos anteriores no se dará recurso alguno.
 
-## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fbcef8bed276 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_017` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:fbcef8bed276 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 5. En los casos de los números 1.º, 2.º, 4.º y 7.º del apartado 1 del artículo 250, siempre que el inmueble objeto de la controversia constituya la vivienda habitual de la parte demandada, se informará a esta, en el decreto de admisión a trámite de la demanda, de la posibilidad de acudir a las Administraciones Públicas autonómicas y locales competentes en materia de vivienda, asistencia social, evaluación e información de situaciones de necesidad social y atención inmediata a personas en situación o riesgo de exclusión social. La información deberá comprender los datos exactos de identificación de dichas Administraciones y el modo de tomar contacto con ellas, a efectos de que puedan apreciar la posible situación de vulnerabilidad de la parte demandada.
 
@@ -204,13 +372,13 @@ d) En caso de que alguno de los miembros de la unidad familiar tenga declarada d
 
 A estos mismos efectos, el tribunal para apreciar la vulnerabilidad social podrá considerar el hecho de que, entre quienes ocupen la vivienda, se encuentren personas dependientes de conformidad con lo dispuesto en el apartado 2 del artículo 2 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, víctimas de violencia sobre la mujer o personas menores de edad.
 
-## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:cd4c9e83b076 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_018` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:cd4c9e83b076 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Se modifica el apartado 1 por el art. 103.77 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican los apartados 1 bis y 5 y se añaden los apartados 6 y 7 por la disposición final 5.4 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se añade el apartado 5 por el art. 3.3 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#at Se deja sin efecto la incorporación del apartado 1 ter por Resolución de 22 de enero de 2019 que publica el Acuerdo del Congreso de los Diputados por el que se deroga el Real Decreto-ley 21/2018, de 14 de diciembre. Ref. BOE-A-2019-799 Se añade el apartado 1 ter por el art. 3.1 del Real Decreto-ley 21/2018, de 14 de diciembre. Ref. BOE-A-2018-17293#at Se añade el apartado 1 bis por el art. único.4 de la Ley 5/2018, de 11 de junio. Ref. BOE-A-2018-7833 Se modifica por el art. único.52 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero del apartado 4 por el art. 4.7 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifican los apartados 1, 3 y 4 por el art. 15.181 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se convierte a euros la cuantía contemplada en el apartado 4 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
-## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:4845df4007ff · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_019` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:4845df4007ff · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 442. Inasistencia de las partes a la vista.
 1. Si el demandante no asistiese a la vista, y el demandado no alegare interés legítimo en la continuación del proceso para que se dicte sentencia sobre el fondo, se tendrá en el acto por desistido a aquél de la demanda, se le impondrán las costas causadas y se le condenará a indemnizar al demandado comparecido, si éste lo solicitare y acreditare los daños y perjuicios sufridos.
@@ -225,8 +393,8 @@ La actividad de negociación deberá desarrollarse en el plazo máximo que fije 
 4. Si no hubiere conformidad sobre todos ellos, se practicarán seguidamente las pruebas que resultaron en su momento admitidas. La proposición de prueba de las partes podrá completarse con arreglo a lo dispuesto en el apartado 1 del artículo 429.
 Se modifica, con efectos de 3 de abril de 2025, por el art. 22.38 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. único.54 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica el apartado 3 por la disposición final 3.14 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112.
 
-## Ficha `sub_div_012` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8095ba5da92e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_020` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:8095ba5da92e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 444. Causas tasadas de oposición.
 1. Cuando en el juicio verbal se pretenda la recuperación de finca, rústica o urbana, dada en arrendamiento, por impago de la renta o cantidad asimilada sólo se permitirá al demandado alegar y probar el pago o las circunstancias relativas a la procedencia de la enervación.
@@ -252,8 +420,8 @@ Contra las resoluciones del tribunal sobre admisión o inadmisión de pruebas en
 Téngase en cuenta que esta actualización, establecida por el art. 103.80 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "Contra las resoluciones del tribunal sobre admisión o inadmisión de pruebas sólo cabrá recurso de reposición, que se sustanciará y resolverá en el acto, y si se desestimare, la parte podrá formular protesta a efecto de hacer valer sus derechos, en su caso, en la segunda instancia."
 Se modifica por el art. 103.80 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.55 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
 
-## Ficha `sub_div_013` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d43601492ad2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_021` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:d43601492ad2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 447. Sentencia. Ausencia de cosa juzgada en casos especiales.
 1. Practicadas las pruebas, incluidas las diligencias finales a las que serán de aplicación lo dispuesto en el artículo 435, el tribunal podrá conceder a las partes un turno de palabra para formular oralmente conclusiones. A continuación, se dará por terminada la vista y el tribunal, salvo en los casos en que pronuncie sentencia oralmente según lo establecido en el artículo 210.3, dictará sentencia dentro de los diez días siguientes. Se exceptúan los juicios verbales en que se pida el desahucio de finca urbana, en que la sentencia se dictará en los cinco días siguientes, convocándose en el acto de la vista a las partes a la sede del tribunal para recibir la notificación sino estuvieran representadas por procurador o no debiera realizarse por medios telemáticos, que tendrá lugar el día más próximo posible dentro de los cinco siguientes al de la sentencia.
@@ -264,8 +432,8 @@ En relación con las demandas en las que se acumulen a la pretensión de desahuc
 4. Tampoco tendrán efectos de cosa juzgada las resoluciones judiciales a las que, en casos determinados, las leyes nieguen esos efectos.
 Se modifica el apartado 1 y se añade un párrafo en el apartado 2, con efectos de 3 de abril de 2025, por el art. 22.41 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el primer párrafo del apartado 1 por el art. único.56 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican los apartados 1 y 2 por el art. 2.14 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Se modifica el apartado 1 por la disposición final 3.8 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863
 
-## Ficha `sub_div_014` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8e67a36d2753 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:47.786843 -->
+## Ficha `sub_div_022` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:8e67a36d2753 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:31.612715 -->
 
 Artículo 447 bis. Especialidades para la tramitación de los recursos contra las resoluciones que agoten la vía administrativa dictadas en materia de propiedad industrial por la Oficina Española de Patentes y Marcas.
 La impugnación de las resoluciones que agoten la vía administrativa dictadas en materia de propiedad industrial por la Oficina Española de Patentes y Marcas se sustanciará por los trámites del juicio verbal con las siguientes especialidades:

@@ -1,10 +1,10 @@
 # El Letrado de la Administración de Justicia en la Ley Orgánica del Poder Judicial: funciones y competencias. Ordenación del cuerpo superior jurídico de Letrados de la Administración de Justicia: Secretario de Gobierno y Secretarios Coordinadores.
 
 - Oposición: **AUXILIO_JUDICIAL** · bloque: `bloque_01` (Organización del Estado y de la Administración de Justicia) · tema: `tema_11`
-- Publicado: sí · fichas: 54
+- Publicado: sí · fichas: 62
 
 ## Ficha `sub_div_001` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:a7c71725a30d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:46:56.546244 -->
+<!-- hash:a7c71725a30d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 440.
 Los Letrados de la Administración de Justicia son funcionarios públicos que constituyen un Cuerpo Superior Jurídico, único, de carácter nacional, al servicio de la Administración de Justicia, dependiente del Ministerio de Justicia, y que ejercen sus funciones con el carácter de autoridad, ostentando la dirección de la Oficina judicial.
@@ -30,7 +30,7 @@ De no existir oferta de empleo público, el Ministerio de la Presidencia, Justic
 Se modifica el apartado 2 por el art. 1.90 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2 y la referencia a los "Secretarios judiciales" en los apartados 1 y 3 por el art. único.58 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_002` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2c67ad2b03b8 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:46:56.546244 -->
+<!-- hash:2c67ad2b03b8 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 443.
 1. El ingreso en el Cuerpo de Letrados de la Administración de Justicia se produce por el cumplimiento de las siguientes condiciones:
@@ -69,7 +69,7 @@ No obstante, los letrados de la Administración de Justicia que se presenten com
 Se modifica por el art. 1 de la Ley Orgánica 6/2021, de 28 de abril. Ref. BOE-A-2021-6944#ap Se modifica el apartado 1 por el art. único.62 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade un párrafo al apartado 1 por el art. único.4 de la Ley Orgánica 8/2011, de 21 de julio. Ref. BOE-A-2011-12627. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactada la letra a) del apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:9f3cfcb632d6 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:46:56.546244 -->
+<!-- hash:9f3cfcb632d6 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 446.
 1. Los Letrados de la Administración de Justicia deberán abstenerse en los casos establecidos para los Jueces y Magistrados y, si no lo hicieran, podrán ser recusados.
@@ -104,7 +104,7 @@ Se reconocerán los trienios correspondientes a los servicios prestados que tend
 Se añade la letra e) al apartado 3 por el art. único.27 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica el primer párrafo del apartado 5 y la referencia a los "Secretarios judiciales" de los apartados 3 y 4 por el art. único.64 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica el apartado 5 por la disposición final 1.3 de la Ley Orgánica 13/2007, de 19 de noviembre. Ref. BOE-A-2007-19879. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 17 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8af1fc2db8af · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:46:56.546244 -->
+<!-- hash:8af1fc2db8af · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 448.
 1. La cuantía del sueldo se establecerá para cada una de las categorías en que se estructura el Cuerpo de Letrados de la Administración de Justicia y la antigüedad se remunerará mediante un incremento sucesivo del cinco por ciento del sueldo inicial correspondiente a la categoría de ingreso por cada tres años de servicio. En todo caso se respetará la cuantía de los trienios reconocida a los letrados de la Administración de Justicia pertenecientes al extinguido Cuerpo de los Secretarios de Magistratura de Trabajo. Los letrados de la Administración de Justicia tendrán derecho a percibir dos pagas extraordinarias al año por importe, cada una de ellas, de una mensualidad de sueldo y antigüedad y, en su caso, una cantidad proporcional del complemento general de puesto, en los términos que se fijen por ley para la Administración de Justicia, que se harán efectivas en los meses de junio y diciembre, siempre que los perceptores estuvieran en servicio activo o con derecho a devengo del sueldo el día primero de los meses indicados.
@@ -133,7 +133,7 @@ En todo caso, para poder concursar deberá haber transcurrido un período mínim
 Se modifica el apartado 1 y la referencia a los "Secretarios judiciales" del apartado 3 por el art. único.65 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:0731ba19bae7 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:46:56.546244 -->
+<!-- hash:0731ba19bae7 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 451.
 1. Las suplencias por ausencia, enfermedad, suspensión o vacante de Letrados de la Administración de Justicia serán cubiertas por quien designe su inmediato superior jerárquico.
@@ -158,8 +158,272 @@ Cuando se utilicen medios técnicos de grabación o reproducción, las vistas se
 4. En el ejercicio de esta función no precisarán de la intervención adicional de testigos.
 Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 1.17 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_006` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:6dc3e25a141b · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:c8761586e7d5 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
+
+Artículo 454.
+1. Los letrados de la Administración de Justicia son responsables de la función de documentación que les es propia, así como de la formación de los autos y expedientes, dejando constancia de las resoluciones que dicten los jueces y magistrados, o ellos mismos cuando así lo autorice la ley.
+2. Los letrados de la Administración de Justicia ejercerán competencias de organización, gestión, inspección y dirección del personal en aspectos técnicos procesales, asegurando en todo caso la coordinación con los órganos de gobierno del Poder Judicial y con las comunidades autónomas con competencias transferidas.
+3. Garantizarán que el reparto de asuntos se realiza de conformidad con las normas que a tal efecto aprueben las Salas de Gobierno de los Tribunales de Justicia y serán responsables del buen funcionamiento del registro de recepción de documentos, expidiendo en su caso las certificaciones que en esta materia sean solicitadas por las partes.
+4. Facilitarán a las partes interesadas y a cuantos manifiesten y justifiquen un interés legítimo y directo, la información que soliciten sobre el estado de las actuaciones judiciales no declaradas secretas ni reservadas.
+5. Promoverán el empleo de los medios técnicos, audiovisuales e informáticos de documentación con que cuente la unidad donde prestan sus servicios.
+Se modifica la referencia a los "Secretarios judiciales" en los apartados 1 y 2 por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+Artículo 455.
+Será responsabilidad del Letrado de la Administración de Justicia organizar la dación de cuenta, que se realizará en los términos establecidos en las leyes procesales.
+Se modifica por el art. único.67 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se declara que este artículo no es inconstitucional, en la redacción dada por la Ley Orgánica 16/1984, de 8 de noviembre, interpretado en el sentido indicado en el fundamento jurídico 5 de la Sentencia 105/2000, de 13 de abril. Ref. BOE-T-2000-9230. Se modifica por el art. 16 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 456.
+1. El Letrado de la Administración de Justicia impulsará el proceso en los términos que establecen las leyes procesales.
+2. A tal efecto, dictará las resoluciones necesarias para la tramitación del proceso, salvo aquéllas que las leyes procesales reserven a Jueces o Tribunales. Estas resoluciones se denominarán diligencias, que podrán ser de ordenación, de constancia, de comunicación o de ejecución.
+3. Se llamará decreto a la resolución que dicte el Letrado de la Administración de Justicia con el fin de admitir la demanda, poner término al procedimiento del que tenga atribuida exclusiva competencia, o cuando sea preciso o conveniente razonar su decisión. Será siempre motivado y contendrá, en párrafos separados y numerados, los antecedentes de hecho y los fundamentos de derecho en que se basa.
+4. Las diligencias de ordenación y los decretos serán recurribles en los casos y formas previstos en las leyes procesales.
+5. Las resoluciones de carácter gubernativo de los Letrados de la Administración de Justicia se denominarán acuerdos.
+6. Los Letrados de la Administración de Justicia, cuando así lo prevean las leyes procesales, tendrán competencias en las siguientes materias:
+a) Ejecución, salvo aquellas competencias que exceptúen las leyes procesales por estar reservadas a Jueces y Magistrados.
+b) Jurisdicción voluntaria, asumiendo su tramitación y resolución, sin perjuicio de los recursos que quepa interponer.
+c) Conciliación, llevando a cabo la labor mediadora que les sea propia.
+d) Tramitación y, en su caso, resolución de los procedimientos monitorios.
+e) Mediación.
+f) Cualesquiera otras que expresamente se prevean.
+Se modifica por el art. único.68 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+Artículo 457.
+Los letrados de la Administración de Justicia dirigirán en el aspecto técnico-procesal al personal integrante de la Oficina judicial, ordenando su actividad e impartiendo las órdenes e instrucciones que estime pertinentes en el ejercicio de esta función.
+Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:3ef8072618c8 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
+
+Artículo 458.
+1. Los letrados de la Administración de Justicia serán responsables del Archivo Judicial de Gestión, en el que, de conformidad con la normativa establecida al efecto, se conservarán y custodiarán aquellos autos y expedientes cuya tramitación no esté finalizada, salvo el tiempo en que estuvieren en poder del juez o del magistrado ponente u otros magistrados integrantes del tribunal.
+2. Por real decreto se establecerán las normas reguladoras de la ordenación y archivo de autos y expedientes que no estuviesen pendientes de actuación alguna, así como del expurgo de los archivos judiciales.
+Con carácter general se procederá a la destrucción de autos y expedientes judiciales transcurridos seis años desde la firmeza de la resolución que de manera definitiva puso término al procedimiento que dio lugar a la formación de aquéllos. Se exceptúan de lo anterior aquéllos formados para la instrucción de causas penales seguidas por delito, así como los supuestos que reglamentariamente pudiesen ser contemplados, especialmente en atención al valor cultural, social o histórico de lo archivado.
+Previamente, el Letrado de la Administración de Justicia concederá audiencia por un tiempo no inferior a quince días a las partes que estuvieron personadas para que interesen, en su caso, el desglose de aquellos documentos originales que hubiesen aportado o ejerciten los derechos que esta Ley les reconoce en los artículos 234 y 235.
+3. Corresponde al Ministerio de Justicia la determinación de los libros de registro que han de existir en los juzgados y tribunales y establecer las normas reguladoras de la llevanza de los mismos mediante los reglamentos oportunos.
+4. El letrado de la Administración de Justicia será responsable de la llevanza de los libros de registro a través de las aplicaciones informáticas correspondientes y, en su defecto, manualmente, impartiendo las oportunas instrucciones al personal de él dependiente.
+Se modifica el apartado 2 y la referencia a los "Secretarios judiciales" por el art. único.69 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+Artículo 459.
+1. Los letrados de la Administración de Justicia responderán del depósito de los bienes y objetos afectos a los expedientes judiciales, así como del de las piezas de convicción en las causas penales, en los locales dispuestos a tal fin. Todo ello, sin perjuicio de las excepciones que puedan establecerse reglamentariamente en cuanto al destino que deba darse a éstos en supuestos especiales.
+2. Los letrados de la Administración de Justicia responderán del debido depósito en las instituciones que se determinen de cuantas cantidades y valores, consignaciones y fianzas se produzcan, siguiendo las instrucciones que al efecto se dicten.
+Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+Artículo 460.
+Los letrados de la Administración de Justicia colaborarán con la Administración tributaria en la gestión de los tributos que les sea encomendada en la normativa específica.
+Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:cc1e5dbf967a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
+
+Artículo 461.
+1. La estadística judicial, que se elaborará conforme a los criterios que se establezcan, será responsabilidad de los letrados de la Administración de Justicia. Los Secretarios de Gobierno respectivos velarán por su cumplimiento contrastando la veracidad de los datos.
+2. La Estadística Judicial constituye un instrumento básico al servicio de las Administraciones públicas y del Consejo General del Poder Judicial para la planificación, desarrollo y ejecución de las políticas públicas relativas a la Administración de Justicia y, en particular, para las siguientes finalidades:
+a) El ejercicio de la política legislativa del Estado en materia de justicia.
+b) La modernización de la organización judicial.
+c) La planificación y gestión de los recursos humanos y medios materiales al servicio de la Administración de Justicia.
+d) El ejercicio de la función de inspección sobre los juzgados y tribunales.
+La Estadística Judicial asegurará, en el marco de un plan de transparencia, la disponibilidad permanente y en condiciones de igualdad por las Cortes Generales, el Gobierno, las Comunidades Autónomas, el Consejo General del Poder Judicial y la Fiscalía General del Estado de información actualizada, rigurosa y debidamente contrastada sobre la actividad y carga de trabajo de todos los órganos, servicios y oficinas judiciales de España, así como sobre las características estadísticas de los asuntos sometidos a su conocimiento. Los ciudadanos tendrán pleno acceso a la estadística judicial, mediante la utilización de medios electrónicos, en la forma que reglamentariamente se establezca.
+3. La Comisión Nacional de Estadística Judicial, integrada por el Ministerio de Justicia, una representación de las Comunidades Autónomas con competencias en la materia, el Consejo General del Poder Judicial y la Fiscalía General del Estado, aprobará los planes estadísticos, generales y especiales, de la Administración de Justicia y establecerá criterios uniformes que, en su caso, tengan en cuenta la perspectiva de género y la variable de sexo, y sean de obligado cumplimiento para todos sobre la obtención, tratamiento informático, transmisión y explotación de los datos estadísticos del sistema judicial español.
+La estructura, composición y funciones de la Comisión Nacional de Estadística Judicial serán establecidas reglamentariamente por el Gobierno, mediante real decreto, previo informe del Consejo General del Poder Judicial, del Fiscal General del Estado, de la Agencia de Protección de Datos y de las Comunidades Autónomas con competencias en la materia.
+Los sistemas informáticos de gestión procesal de la Administración de Justicia permitirán en todo caso la extracción automatizada de la totalidad de los datos exigidos en los correspondientes boletines estadísticos.
+4. No obstante, las Administraciones públicas con competencias en materias de Administración de Justicia podrán llevar a cabo las explotaciones de otros datos estadísticos que puedan ser recabados a través de los sistemas informáticos, siempre que se consideren necesarias o útiles para su gestión.
+Se modifica el apartado 2 por el art. único.28 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica el apartado 3 y la referencia a los "Secretarios judiciales" del apartado 1 por el art. único.70 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+Artículo 462.
+Los letrados de la Administración de Justicia asumirán todas aquéllas otras funciones que legal y reglamentariamente se establezcan.
+Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
+
+Artículo 463.
+1. Bajo la superior dependencia del Ministerio de Justicia el Cuerpo de Letrados de la Administración de Justicia se ordena jerárquicamente en la forma que se determine en las relaciones de puestos de trabajo. En este sentido, realizarán todas aquellas funciones de naturaleza análoga a las que les son propias, inherentes al puesto de trabajo que ocupen y que les sean encomendadas por sus superiores.
+2. Los órganos superiores de gobierno del Cuerpo de Letrados de la Administración de Justicia son, por orden jerárquico, los siguientes:
+a) El Secretario General de la Administración de Justicia.
+b) Los Secretarios de Gobierno.
+c) Los Secretarios Coordinadores Provinciales.
+3. Cuando en un servicio común procesal prestaren servicios varios letrados de la Administración de Justicia, la relación de puestos de trabajo determinará su dependencia jerárquica y funcional.
+4. Como instrumento de participación democrática del colectivo del Cuerpo de Letrados de la Administración de Justicia, se constituirá un Consejo del Secretariado en el seno del Ministerio de Justicia, con funciones consultivas en las materias que afecten al mencionado cuerpo. Su organización, funcionamiento y competencias se desarrollarán reglamentariamente.
+Se modifica el apartado 2 y la referencia a los "Secretarios judiciales" por el art. único.71 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:53fe4df2d085 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
+
+Artículo 464.
+1. Habrá un Secretario de Gobierno en el Tribunal Supremo, en la Audiencia Nacional y en cada Tribunal Superior de Justicia, así como en las ciudades de Ceuta y Melilla, elegido entre miembros integrantes del Cuerpo de Letrados de la Administración de Justicia que, como mínimo, hayan prestado servicio durante diez años en puestos de segunda categoría, el cual ejercerá además las funciones de Secretario de la Sala de Gobierno del respectivo Tribunal.
+2. El Secretario de Gobierno ostentará, como superior jerárquico, la dirección de los letrados de la Administración de Justicia que prestan sus servicios en las oficinas judiciales dependientes de dichos Tribunales y en las Ciudades de Ceuta y Melilla. Para ello ejercerá las competencias que esta ley orgánica les reconoce, así como todas aquéllas que reglamentariamente se establezcan.
+3. Será nombrado y removido libremente por el Ministerio de Justicia, previo informe del Consejo del Secretariado sobre la idoneidad de los candidatos o candidatas solicitantes.
+Dicho nombramiento se realizará a propuesta del órgano competente de las comunidades autónomas cuando éstas tuvieren competencias asumidas en materia de Administración de Justicia y con informe de la Sala de Gobierno del Tribunal respectivo. Para el de las Ciudades de Ceuta y Melilla el informe será emitido por la Sala de Gobierno del Tribunal Superior de Justicia de Andalucía.
+No se podrá ocupar más de diez años el mismo puesto de Secretario o Secretaria de Gobierno.
+Las comunidades autónomas con competencias para proponer el nombramiento de un Secretario o una Secretaria de Gobierno también podrán proponer su cese.
+4. En caso de ausencia, enfermedad, suspensión o vacante del Secretario o Secretaria de Gobierno del Tribunal Supremo o de la Audiencia Nacional, así como de las Ciudades de Ceuta y Melilla, asumirá sus funciones el letrado o la letrada de la Administración de Justicia que designe el titular de la Secretaría General de la Administración de Justicia. En estos mismos supuestos y respecto al Secretario o Secretaria de Gobierno de los Tribunales Superiores de Justicia, asumirá sus funciones el Secretario Coordinador de la provincia en donde tenga su sede el respectivo tribunal o, en su defecto, el letrado o la letrada de la Administración de Justicia que designe el titular de la Secretaría General de la Administración de Justicia.
+5. A los letrados o letradas de la Administración de Justicia que sean nombrados Secretarios o Secretarias de Gobierno se les reservará, durante el tiempo que ocuparen dicho cargo, la plaza que vinieren ocupando con anterioridad a dicho nombramiento. Durante su mandato, dicha plaza podrá ser cubierta en régimen de comisión de servicios.
+6. Las Administraciones públicas competentes, en sus respectivos territorios, dotarán a los Secretarios o Secretarias de Gobierno de los medios materiales y recursos humanos necesarios para el ejercicio de las funciones que tienen atribuidas.
+Se modifican los apartados 3 a 6 por el art. 1.91 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 1 por el art. único.29 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifican los apartados 3 y 5 y la referencia a los "Secretarios judiciales" por el art. único.72 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:19b2929ae017 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
+
+Artículo 465.
+Serán competencias de los Secretarios de Gobierno:
+1. La inspección de los servicios que sean responsabilidad de los letrados de la Administración de Justicia de su respectivo ámbito competencial, sin perjuicio de la que corresponda al Consejo General del Poder Judicial, a las Salas de Gobierno o, en su caso, al Presidente del Tribunal o de la Sala respectivos.
+2. La incoación de expedientes disciplinarios por las posibles infracciones que los letrados de la Administración de Justicia puedan cometer en el ejercicio de sus funciones, así como la imposición de la sanción de apercibimiento.
+3. Proponer al Ministerio de Justicia el nombramiento de los letrados de la Administración de Justicia de libre designación en su ámbito territorial, que hubiesen participado en la correspondiente convocatoria, así como su cese cuando éste proceda.
+4. Control y seguimiento estadístico.
+5. Dirección y organización de los letrados de la Administración de Justicia que de él dependan, respetando y tutelando su independencia en el ejercicio de la fe pública.
+6. Impartir instrucciones a los letrados de la Administración de Justicia de su respectivo ámbito territorial, a solicitud de las comunidades autónomas con competencias asumidas, cuando sea precisa la colaboración de aquellos para garantizar la efectividad de las funciones que tienen éstas en materia de medios personales y materiales al servicio de la Administración de Justicia.
+7. Proponer al Ministerio de Justicia, o en su caso a la comunidad autónoma con competencias transferidas, las medidas que, a su juicio, deberían adoptarse para el mejor funcionamiento de la Administración de Justicia que fueren de su respectiva competencia, comunicando al Ministerio de Justicia cuantas incidencias afecten a los letrados de la Administración de Justicia que de él dependan.
+8. Cursar circulares e instrucciones de servicio a los letrados de la Administración de Justicia de su territorio, así como velar por el correcto cumplimiento de las que, a su vez, dirija el Ministerio de Justicia, las cuales en ningún caso podrán suponer una intromisión en el desarrollo de la actividad procesal de jueces o magistrados, ni contradecir las decisiones adoptadas por la Sala de Gobierno en el ámbito de sus competencias. Tampoco podrán impartir instrucciones particulares relativas a asuntos concretos en los que un letrado de la Administración de Justicia intervenga en calidad de fedatario o en el ejercicio de sus competencias de ordenación y dirección del proceso.
+9. Concesión de permisos y licencias a los Letrados de la Administración de Justicia de su territorio, pudiendo delegar en el Secretario Coordinador.
+10. Conocer de los incidentes de recusación de los Letrados de la Administración de Justicia.
+11. Elaborar los planes anuales de suplencias de Letrados de la Administración de Justicia y proponer al Ministerio de Justicia la lista de candidatos considerados idóneos para ejercer como Letrados de la Administración de Justicia sustitutos en el ámbito territorial de cada Comunidad Autónoma.
+12. Las demás previstas en el reglamento orgánico del Cuerpo de Letrados de la Administración de Justicia.
+Se modifican los apartados 9 y 10 y la referencia a los "Secretarios judiciales" y se añaden los apartados 11 y 12 por el art. único.73 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+Artículo 466.
+1. En cada provincia existirá un Secretario Coordinador o una Secretaria Coordinadora, nombrado o nombrada por el Ministerio de Justicia por el procedimiento de libre designación, a propuesta del Secretario o Secretaria de Gobierno, de acuerdo con las comunidades autónomas con competencias asumidas, elegido o elegida entre miembros integrantes del Cuerpo de Letrados de la Administración de Justicia que lleven al menos diez años en el Cuerpo, y como mínimo hayan estado cinco años en puestos de segunda categoría.
+Antes del nombramiento se oirá al Consejo del Secretariado sobre la idoneidad de los candidatos solicitantes.
+Además, en la Comunidad Autónoma de las Illes Balears habrá un Secretario Coordinador o una Secretaria Coordinadora en las islas de Menorca e Ibiza, y en la Comunidad Autónoma de Canarias, otro u otra en las islas de Lanzarote y de La Palma.
+En las comunidades autónomas uniprovinciales, las funciones del Secretario Coordinador o la Secretaria Coordinadora serán asumidas por el Secretario o Secretaria de Gobierno, salvo en aquellas que, por razón del servicio, sea aconsejable su existencia.
+No se podrá ocupar más de diez años el mismo puesto de Secretario Coordinador o Secretaria Coordinadora.
+2. Los requisitos y procedimiento para su nombramiento se determinarán en el Reglamento Orgánico del Cuerpo de Letrados de la Administración de Justicia, si bien en todo caso deberá contar con al menos cinco años de antigüedad en la segunda categoría.
+3. En casos de ausencia, enfermedad, suspensión o vacante, será sustituido por el letrado de la Administración de Justicia que designe el Secretario de Gobierno que reúna los requisitos exigidos para su nombramiento.
+4. A los letrados o letradas de la Administración de Justicia que sean nombrados Secretarios o Secretarias Coordinadores se les reservará, durante el tiempo que ocuparen dicho cargo, la plaza que vinieren ocupando con anterioridad a dicho nombramiento. Durante su mandato, dicha plaza podrá ser cubierta en régimen de comisión de servicios.
+Se modifica por el art. 1.92 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 1 por el art. único.30 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifican los apartados 1 y 4 y la referencia a los "Secretarios judiciales" por el art. único.74 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:a97fba0880c5 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
+
+Artículo 467.
+Bajo la dependencia directa del Secretario de Gobierno, el Secretario Coordinador ejercerá las siguientes competencias:
+1. Dictar instrucciones de servicio a los Letrados de la Administración de Justicia de su ámbito territorial para el adecuado funcionamiento de los servicios que tienen encomendados.
+2. Controlar la correcta ejecución de las circulares e instrucciones de servicio que dicte el Secretario de Gobierno del que dependa.
+3. Dar cuenta de forma inmediata al Secretario de Gobierno de cuantos hechos sean relevantes al buen funcionamiento de la Administración de Justicia, así como de las necesidades de medios personales y materiales de las secretarías ubicadas en su territorio.
+4. Colaborar con las comunidades autónomas con competencias asumidas, para la efectividad de las funciones que éstas ostenten en materia de medios personales y materiales.
+5. Coordinar el funcionamiento de cuantos servicios comunes procesales se encuentren ubicados en su territorio, o en su caso, asumir directamente su dirección cuando exista un único servicio común procesal provincial.
+6. Proponer al Ministerio de Justicia las comisiones de servicio de Letrados de la Administración de Justicia que, dentro de su territorio, sean precisas para el correcto funcionamiento de las oficinas judiciales.
+7. Resolver las suplencias y sustituciones de los Letrados de la Administración de Justicia de su ámbito.
+8. Resolver los incidentes de abstención de los Letrados de la Administración de Justicia que de él dependan de acuerdo con lo previsto en esta Ley.
+9. Conceder, por delegación del Secretario de Gobierno, los permisos y licencias a los Letrados de la Administración de Justicia de su territorio.
+10. Las demás que establezcan las leyes y su propio reglamento orgánico.
+Se modifican los apartados 7 y 8 y la referencia a los "Secretarios judiciales" y se añaden los apartados 9 y 10 por el art. único.75 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 18.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 468.
+1. Los Letrados de la Administración de Justicia estarán sujetos a responsabilidad disciplinaria, en los supuestos y de acuerdo con los principios que se establecen en este Libro.
+2. No podrá imponerse sanción por la comisión de una falta grave o muy grave, sino en virtud de expediente disciplinario instruido al efecto, mediante el procedimiento que se establezca en el reglamento orgánico del Cuerpo de Letrados de la Administración de Justicia que se dicte en desarrollo de esta Ley.
+Para la imposición de sanciones por faltas leves, no será preceptiva la previa instrucción del expediente, salvo el trámite de audiencia al interesado.
+Además de los autores, serán responsables disciplinariamente los superiores que teniendo conocimiento de los hechos, los consintieren, así como quienes indujeran o encubrieran las faltas muy graves y graves cuando de dichos actos se deriven graves daños para la Administración o los ciudadanos.
+3. Las Comunidades Autónomas con competencias asumidas podrán poner en conocimiento de los superiores jerárquicos de los Letrados de la Administración de Justicia con destino en oficinas judiciales radicadas en su territorio, aquellas conductas de los mismos que puedan ir en detrimento del deber de colaboración establecido en esta Ley Orgánica con las Comunidades Autónomas.
+La autoridad competente para la incoación y tramitación de los expedientes disciplinarios dará cuenta a aquéllas de las decisiones que se adopten.
+4. El procedimiento disciplinario que se establezca en desarrollo de esta ley orgánica deberá garantizar al letrado de la Administración de Justicia expedientado, además de los reconocidos por el artículo 35 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, los siguientes derechos:
+a) A la presunción de inocencia.
+b) A ser notificado del nombramiento de instructor y secretario, así como a recusar a los mismos.
+c) A ser notificado de los hechos imputados, de la infracción que constituyan y de las sanciones que, en su caso, puedan imponerse, así como de la resolución sancionadora.
+d) A formular alegaciones.
+e) A proponer cuantas pruebas sean adecuadas para la determinación de los hechos.
+f) A poder actuar en el procedimiento asistido de letrado o de los representantes sindicales que determine.
+5. Cuando de la instrucción de un procedimiento disciplinario resulte la existencia de indicios fundados de la comisión de una infracción penal, se suspenderá su tramitación, poniéndolo en conocimiento del Ministerio Fiscal.
+6. La incoación de un procedimiento penal no será obstáculo para la iniciación de un expediente disciplinario por los mismos hechos, pero no se dictará resolución en éste hasta tanto no haya recaído sentencia firme o auto de sobreseimiento en la causa penal.
+En todo caso, la declaración de hechos probados contenida en la resolución que pone término al procedimiento penal, vinculará a la resolución que se dicte en el expediente disciplinario, sin perjuicio de la distinta calificación jurídica que pueda merecer una y otra vía.
+Sólo podrá recaer sanción penal y disciplinaria sobre los mismos hechos cuando no hubiere identidad de fundamento jurídico y bien jurídico protegido.
+Se modifican los apartados 1, 2 y 3 y la referencia a los "Secretarios judiciales" por el art. único.76 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:dad685122979 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
+
+Artículo 468 bis.
+1. Las faltas podrán ser muy graves, graves y leves.
+1. Se consideran faltas muy graves:
+a) El incumplimiento del deber de fidelidad a la Constitución en el ejercicio de la función pública.
+b) Toda actuación que suponga discriminación por razón de nacimiento, origen racial o étnico, género, sexo u orientación sexual, religión o convicciones, opinión, discapacidad, edad o cualquier otra condición o circunstancia personal o social.
+c) El abandono del servicio.
+d) La adopción de acuerdos o resoluciones manifiestamente ilegales, cuando se cause perjuicio grave al interés público o lesionen derechos fundamentales de los ciudadanos.
+e) La revelación o utilización por el Letrado de la Administración de Justicia de hechos o datos conocidos en el ejercicio de su función o con ocasión de ésta, cuando se cause perjuicio a la tramitación de un proceso o a cualquier persona.
+f) La utilización indebida de la documentación o información a que tengan o hayan tenido acceso por razón de su cargo o función.
+g) La negligencia en la custodia de documentos que dé lugar a su difusión o conocimiento indebido.
+h) El retraso, la desatención o el incumplimiento reiterados de las funciones inherentes al puesto de trabajo o funciones encomendadas.
+i) La utilización de las facultades que tenga atribuidas para influir en procesos electorales de cualquier naturaleza y ámbito.
+j) El incumplimiento grave de las decisiones judiciales cuya ejecución tengan encomendadas.
+k) La desobediencia grave o reiterada a las órdenes o instrucciones verbales o escritas de un superior emitidas por éste en el ejercicio de sus competencias, referidas a funciones o tareas propias del puesto de trabajo del interesado, salvo que sean manifiestamente ilegales.
+l) La utilización de la condición de Letrado de la Administración de Justicia para la obtención de un beneficio indebido para sí o para un tercero.
+m) La realización de actividades declaradas incompatibles por ley.
+n) La inobservancia del deber de abstención, a sabiendas de que concurre alguna de las causas legalmente previstas.
+o) Los actos que impidan el ejercicio de los derechos fundamentales, de las libertades públicas y de los derechos sindicales.
+p) El incumplimiento del deber de atender los servicios esenciales en caso de huelga.
+q) El acoso sexual.
+r) La agresión grave a cualquier persona con la que se relacionen en el ejercicio de sus funciones.
+s) La arbitrariedad en el uso de autoridad que cause perjuicio grave a los subordinados o al servicio.
+t) Las acciones y omisiones que hayan dado lugar en sentencia firme a una declaración de responsabilidad civil contraída en el ejercicio de la función por dolo o culpa grave.
+u) La comisión de una falta grave cuando hubiere sido anteriormente sancionado por otras dos graves que hayan adquirido firmeza, sin que hubieren sido canceladas o procedido la cancelación de las anotaciones correspondientes.
+2. Se consideran faltas graves:
+a) La desobediencia expresa a las órdenes o instrucciones de un superior, emitidas por éste en el ejercicio de sus competencias, referidas a funciones o tareas propias del puesto de trabajo del interesado, salvo que sean manifiestamente ilegales.
+b) El incumplimiento de las decisiones judiciales cuya ejecución les ha sido encomendada, cuando no constituya falta muy grave.
+c) La arbitrariedad en el uso de autoridad en el ejercicio de sus funciones cuando no constituya falta muy grave.
+d) La negligencia en la custodia de documentos, así como la utilización indebida de los mismos o de la información que conozcan por razón del cargo, cuando tales conductas no constituyan falta muy grave.
+e) La tercera falta injustificada de asistencia en un período de tres meses.
+f) La negligencia, la desatención o retraso injustificado en el cumplimiento de las funciones inherentes al puesto de trabajo o funciones encomendadas cuando no constituya falta muy grave.
+g) El ejercicio de cualquier actividad susceptible de compatibilidad, conforme a lo dispuesto en la Ley 53/1984, de 26 de diciembre, sobre incompatibilidades del personal al servicio de las Administraciones públicas, sin obtener la pertinente autorización o habiéndola obtenido con falta de veracidad en los presupuestos alegados.
+h) La falta de consideración grave con los superiores, iguales o subordinados, así como con los profesionales o ciudadanos.
+i) Causar daño grave en los documentos o material de trabajo, así como en los locales destinados a la prestación del servicio.
+j) La utilización inadecuada de los medios informáticos y materiales empleados en el ejercicio de sus funciones y el incumplimiento de las instrucciones facilitadas para su utilización, así como la indebida utilización de las claves de acceso a los sistemas informáticos.
+k) Las acciones u omisiones dirigidas a eludir los sistemas de control de horarios o a impedir que sean detectados los incumplimientos injustificados de la jornada de trabajo.
+l) Dejar de promover la exigencia de la responsabilidad disciplinaria que proceda al personal que integre su oficina, cuando conocieran o debieran conocer el incumplimiento grave por los mismos de los deberes que les correspondan.
+m) Obstaculizar las labores de inspección.
+n) Promover su abstención de forma claramente injustificada.
+o) El reiterado incumplimiento del horario de trabajo sin causa justificada.
+p) La comisión de una falta de carácter leve, habiendo sido sancionado anteriormente por resolución firme por otras dos leves, sin que hubieran sido canceladas o procedido la cancelación de las correspondientes anotaciones.
+3. Se consideran faltas leves:
+a) La falta de consideración con los superiores, iguales o subordinados, así como con los profesionales o ciudadanos, cuando no constituya una infracción más grave.
+b) El incumplimiento de los deberes propios de su cargo o puesto de trabajo o la negligencia en su desempeño, siempre que tales conductas no constituyan infracción más grave.
+c) La desatención o retraso injustificado en el cumplimiento de sus funciones, cuando no constituya falta más grave.
+d) La ausencia injustificada por un día.
+e) El incumplimiento del horario de trabajo sin causa justificada cuando no constituya falta grave.
+Se añade por el art. único.77 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
+
+## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:f3f683da7a6e · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:07:53.269998 -->
+
+Artículo 468 ter.
+En la imposición de sanciones por los órganos competentes deberá observarse la debida adecuación o proporcionalidad entre la gravedad del hecho constitutivo de la infracción y la sanción aplicada, considerándose especialmente los siguientes criterios para la graduación de la sanción a aplicar:
+a) Intencionalidad.
+b) Perjuicio causado a la Administración o a los ciudadanos.
+c) Grado de participación en la comisión de la falta.
+d) Reiteración o reincidencia.
+Se añade por el art. único.78 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
+
+Artículo 468 quáter.
+1. Las sanciones que se pueden imponer a los Letrados de la Administración de Justicia por las faltas cometidas en el ejercicio de su cargo son:
+a) Apercibimiento.
+b) Multa de hasta 3.000 euros.
+c) Suspensión de empleo y sueldo.
+d) Traslado forzoso fuera del municipio de destino.
+e) Separación del servicio.
+f) Cese en el puesto de trabajo.
+2. Las sanciones previstas en las letras c) y d) del apartado anterior podrán imponerse por la comisión de faltas graves y muy graves, graduándose su duración en función de las circunstancias que concurran en el hecho objeto de sanción.
+La sanción de separación de servicio sólo podrá imponerse por faltas muy graves.
+La suspensión de funciones impuesta por la comisión de una falta muy grave no podrá ser superior a tres años ni inferior a un año. Si se impone por falta grave, no excederá de un año.
+Los Letrados de la Administración de Justicia a los que se sancione con traslado forzoso no podrán obtener nuevo destino en el municipio de origen durante tres años, cuando hubiese sido impuesta por falta muy grave, y durante uno, cuando hubiera correspondido a la comisión de una falta grave.
+La sanción de cese en el puesto de trabajo sólo será aplicable a los Letrados de la Administración de Justicia suplentes por comisión de faltas graves o muy graves.
+La sanción de multa solo podrá imponerse por la comisión de faltas graves.
+La sanción de apercibimiento sólo podrá imponerse por la comisión de faltas leves.
+Se añade por el art. único.79 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
+
+Artículo 469.
+1. Son competentes para la incoación de expedientes disciplinarios a los funcionarios del Cuerpo de Letrados de la Administración de Justicia, el Ministerio de Justicia, el Secretario de Gobierno y los Secretarios Coordinadores Provinciales. La tramitación de los mismos corresponde al Ministerio de Justicia.
+2. Para la imposición de las sanciones serán competentes:
+a) El Secretario General de la Administración de Justicia, el Secretario de Gobierno y el Secretario Coordinador Provincial, para la sanción de apercibimiento respecto de quienes dependiesen de ellos.
+b) El Secretario General de la Administración de Justicia, para la sanción de multa.
+c) El Ministro de Justicia, para la sanción de suspensión, traslado forzoso, separación del servicio y cese en el puesto de trabajo.
+Se modifica por el art. único.80 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+Artículo 469 bis.
+1. Las faltas muy graves prescribirán a los dos años, las graves al año y las leves a los seis meses.
+2. El plazo de prescripción comenzará a contarse desde que la falta se haya cometido.
+En los casos en los que un mismo hecho dé lugar a la apertura de causa penal y a procedimiento disciplinario, los plazos de prescripción de la falta disciplinaria no comenzarán a computarse sino desde la conclusión de la causa penal.
+3. El plazo de prescripción se interrumpirá en el momento de notificación del acuerdo de iniciación del expediente disciplinario, volviendo a computarse el plazo si el procedimiento permaneciera paralizado durante más de dos meses por causas no imputables al expedientado.
+4. Las sanciones impuestas por faltas muy graves prescribirán a los dos años; las impuestas por faltas graves al año, y las impuestas por faltas leves a los seis meses. El plazo de prescripción comenzará a computarse desde el día siguiente a aquel en que adquiera firmeza la resolución en que se imponga la sanción.
+Se añade por el art. único.81 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
+
+## Ficha `sub_div_014` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:6dc3e25a141b · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo único. Aprobación del Reglamento Orgánico del Cuerpo de Secretarios Judiciales.
 Se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judiciales cuyo texto se incluye a continuación.
@@ -195,8 +459,8 @@ Artículo 6. Funciones como responsables de la actividad de documentación.
 a) Los Secretarios Judiciales serán responsables de la función de documentación que les es propia, así como de la formación de los autos y expedientes, dejando constancia de las resoluciones que dicten los Jueces y Magistrados, o ellos mismos cuando así lo autorice la ley.
 b) Serán responsables de la llevanza de los libros de registro, correspondiendo al Ministerio de Justicia la determinación de los que han de existir en los Juzgados y Tribunales y el establecimiento de las normas reguladoras de su llevanza, mediante los reglamentos oportunos.
 
-## Ficha `sub_div_007` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:61fb8b3f8cc7 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_015` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:61fb8b3f8cc7 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 7. Funciones como impulsores y ordenadores del proceso.
 Corresponde al Secretario Judicial el impulso del proceso en los términos que establecen las leyes procesales. En el ejercicio de esta función:
@@ -216,8 +480,8 @@ Dicho protocolo para la tramitación de los procedimientos ha de tener carácter
 El protocolo incluirá los criterios de prelación en la tramitación de los asuntos de conformidad con lo establecido en las leyes y respetando las competencias procesales de los jueces y tribunales, los documentos normalizados a emplear en cada caso en concreto, las normas de actuación necesarias para la estandarización de las tareas procesales, las normas de actuación y comunicación entre las distintas unidades de la Oficina judicial cuando ambas deban intervenir en la tramitación del procedimiento, las medidas concretas necesarias para verificar el control de calidad del trabajo procesal de las Oficinas judiciales, así como la integración de las instrucciones recibidas de las Comunidades Autónomas que hayan recibido los traspasos de medios personales al servicio de la Administración de Justicia para garantizar la efectividad de las funciones de éstas en materia de organización y gestión de medios personales y materiales al servicio de la Administración de Justicia y todos aquellos otros datos que el redactor del protocolo crea convenientes para la más eficiente tramitación de los procedimientos judiciales.
 La toma de posesión o cese del Secretario Judicial correspondiente no implica la derogación del protocolo que esté en ese momento vigente, que sólo quedará sin efecto por la aprobación de otro posterior.
 
-## Ficha `sub_div_008` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:e34fddd3016d · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_016` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:e34fddd3016d · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 9. Funciones de colaboración y cooperación con otros órganos y Administraciones.
 a) Los Secretarios Judiciales asegurarán la coordinación con los órganos de gobierno del Poder Judicial y con las Comunidades Autónomas que hayan recibido los traspasos de medios personales al servicio de la Administración de Justicia, para posibilitar el ejercicio de sus respectivas competencias en aras a conseguir un adecuado servicio público de la justicia.
@@ -252,8 +516,8 @@ Artículo 14. Secretarios de Gobierno.
 3) Las Administraciones públicas competentes, en sus respectivos territorios, dotarán a los Secretarios de Gobierno de los medios materiales y recursos humanos necesarios para el ejercicio de las funciones que tienen atribuidas.
 4) En el Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia podrá existir un Vicesecretario de Gobierno, que ejercerá exclusivamente las funciones de Secretario de la Sala de Gobierno, en ausencia del Secretario de Gobierno de los respectivos Tribunales. El nombramiento recaerá en el Secretario Judicial más antiguo de los destinados en dichos órganos y compatibilizará dicha función con las que le correspondan en el puesto de trabajo del que es titular.
 
-## Ficha `sub_div_009` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:b6e7f38cf14f · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_017` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:b6e7f38cf14f · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 15. Nombramiento y toma de posesión de los Secretarios de Gobierno.
 1) Los Secretarios de Gobierno de los Tribunales Superiores de Justicia serán nombrados libremente por el Ministerio de Justicia. Dicho nombramiento se realizará a propuesta del órgano competente de la respectiva Comunidad Autónoma cuando éstas tuvieran competencias asumidas en materia de Administración de Justicia, que también podrán proponer su cese.
@@ -263,8 +527,8 @@ En todos los nombramientos se recabará informe del Consejo del Secretariado.
 El nombramiento será por un plazo de cinco años renovable por períodos iguales. Los Secretarios de Gobierno podrán renunciar al ejercicio de tal cargo por motivos debidamente justificados. Dicha renuncia se presentará por escrito y habrá de ser aceptada por el Ministerio de Justicia, debiendo haber transcurrido un período mínimo de dos años desde que comenzaran el ejercicio de su cargo, salvo que concurrieran circunstancias excepcionales, que igualmente deben ser apreciadas. De la aceptación de la renuncia se dará conocimiento a la respectiva Comunidad Autónoma.
 2) Los nombrados prestarán juramento o promesa y tomarán posesión de su cargo ante el Ministro de Justicia en la fecha que se determine en la Orden Ministerial en la que se acuerden sus nombramientos y posteriormente ante la Sala de Gobierno del Tribunal o Audiencia en el que desempeñarán las funciones de Secretarios de Sala de Gobierno.
 
-## Ficha `sub_div_010` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:b46e4a941eaf · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_018` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:b46e4a941eaf · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 16. Competencias de los Secretarios de Gobierno.
 Los Secretarios de Gobierno tendrán las siguientes competencias, referidas en cada caso a su concreto ámbito de actuación:
@@ -288,8 +552,8 @@ q) Proponer al Ministerio de Justicia la lista de candidatos considerados idóne
 r) Las demás previstas en las leyes y en el presente Reglamento Orgánico.
 s) Todas aquellas funciones inherentes al cargo que les sean encomendadas por el Secretario General de la Administración de Justicia.
 
-## Ficha `sub_div_011` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:e9b1ceb8a08c · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_019` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:e9b1ceb8a08c · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 17. Secretarios Coordinadores Provinciales. Nombramiento y toma de posesión.
 1) En cada provincia habrá un Secretario Coordinador, que será nombrado y removido por el Ministerio de Justicia por el procedimiento de libre designación, a propuesta del Secretario de Gobierno del Tribunal Superior de Justicia respectivo, de acuerdo con las Comunidades Autónomas que hayan recibido los traspasos de medios personales al servicio de la Administración de Justicia, de entre todos aquellos Secretarios Judiciales que se presenten a la convocatoria pública, para lo que deberán contar con al menos cinco años de antigüedad en la segunda categoría del Cuerpo.
@@ -322,8 +586,8 @@ p) Dar curso legal a las quejas que reciban sobre las actuaciones de los Secreta
 q) Todas aquellas funciones inherentes al cargo que les sean encomendadas por el Secretario General de la Administración de Justicia o el Secretario de Gobierno respectivo.
 r) Las demás previstas en las leyes y en el presente Reglamento Orgánico.
 
-## Ficha `sub_div_012` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:2dea3f333179 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_020` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:2dea3f333179 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 19. Cese de los Secretarios de Gobierno y de los Secretarios Coordinadores Provinciales.
 1. Los Secretarios de Gobierno y los Secretarios Coordinadores Provinciales que cesaren en su cargo quedarán adscritos, a su elección y hasta la obtención de un puesto de trabajo con carácter definitivo, al Tribunal o Audiencia en el que cesen, a puesto de trabajo de su categoría personal en cualquier Oficina judicial de la localidad de procedencia, si hubiera vacante en ella en el momento en que se produzca el cese, o a la Audiencia Provincial de su ciudad de procedencia en el caso de que no hubiera tal vacante.
@@ -334,8 +598,8 @@ Artículo 19. Cese de los Secretarios de Gobierno y de los Secretarios Coordinad
 Artículo 20. El Secretario General de la Administración de Justicia.
 Incardinado en la estructura orgánica del Ministerio de Justicia, el Secretario General de la Administración de Justicia es el órgano encargado de la dirección y coordinación de los Secretarios de Gobierno y del resto de los Secretarios Judiciales.
 
-## Ficha `sub_div_013` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:eb9f0c37a04b · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_021` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:eb9f0c37a04b · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 21. Competencias del Secretario General de la Administración de Justicia.
 El Secretario General de la Administración de Justicia tiene las siguientes competencias:
@@ -363,8 +627,8 @@ Artículo 22. Consejo del Secretariado.
 3) Son vocales natos del Consejo del Secretariado el Director General de Relaciones con la Administración de Justicia, que lo presidirá el Secretario General de la Administración de Justicia, que actuará como secretario, y tres vocales designados, que serán dos Secretarios de Gobierno y un Secretario Coordinador Provincial designados por el Ministerio de Justicia.
 4) Serán electores todos los Secretarios Judiciales que el día de la correspondiente elección se encuentren en situación de servicio activo.
 
-## Ficha `sub_div_014` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:77b74ee489d2 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_022` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:77b74ee489d2 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 23. Funciones del Consejo del Secretariado.
 Corresponde al Consejo del Secretariado:
@@ -403,8 +667,8 @@ Artículo 25. Funcionamiento del Consejo del Secretariado.
 5) Las actas se aprobarán en la sesión siguiente pudiendo, no obstante, el Secretario emitir certificación de los acuerdos adoptados haciendo constar tal circunstancia en la certificación.
 6) Los miembros del Consejo del Secretariado tendrán derecho a percibir las indemnizaciones por razón del servicio que puedan corresponderles de acuerdo con la legislación vigente para los Funcionarios de la Administración General del Estado.
 
-## Ficha `sub_div_015` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:fee27a9cb6bf · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_023` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:fee27a9cb6bf · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 26. Juntas de Secretarios Judiciales.
 1) Los Secretarios Judiciales podrán reunirse en Juntas, Generales o Sectoriales, bajo la Presidencia del Secretario Coordinador Provincial para las Juntas Generales y también para las Sectoriales a celebrar en aquellas localidades en las que los órganos unipersonales de un mismo orden jurisdiccional excedan de diez. En las localidades que no alcancen tal número las Juntas Sectoriales las presidirá el Secretario Judicial más antiguo, si no asistiere el Coordinador Provincial.
@@ -441,8 +705,8 @@ Artículo 31. Ingreso en el Cuerpo de Secretarios Judiciales por el sistema de c
 2) El Ministerio de Justicia con la aprobación de los Ministerios de Economía y Hacienda y de Administraciones Públicas, podrá convocar este concurso-oposición con carácter excepcional y cuando lo considere imprescindible para las necesidades del servicio como medida tendente a la consolidación de empleo temporal que permita una disminución del alto porcentaje de eventualidad que pudiere existir en el Cuerpo y que no hubiera sido absorbido por los sistemas ordinarios de ingreso.
 3) El Ministerio de Justicia aprobará una Orden que contenga el temario al que se ajustará la fase de oposición, sin que la reducción de éste pueda ser superior al treinta y cinco por ciento del programa de acceso por el sistema de oposición libre. En la misma Orden se establecerá la graduación de las puntuaciones y la valoración máxima en conjunto de cada uno de los méritos correspondientes a los solicitantes, y que se evaluarán en la fase de concurso.
 
-## Ficha `sub_div_016` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:e498e98d68ab · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_024` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:e498e98d68ab · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 32. Promoción interna.
 1) Los funcionarios de carrera del Cuerpo o Escala de Gestión Procesal y Administrativa podrán acceder al Cuerpo de Secretarios Judiciales por promoción interna siempre que lleven al menos dos años de servicios efectivos en aquel Cuerpo o Escala o en el de Oficiales de la Administración de Justicia y cumplan todos y cada uno de los requisitos establecidos en el artículo 37 de este Reglamento al tiempo de finalizar el plazo de presentación de solicitudes.
@@ -450,8 +714,8 @@ Artículo 32. Promoción interna.
 3) Para la fase de oposición, que tendrá carácter eliminatorio y se celebrará en primer lugar, la convocatoria podrá establecer la exención de pruebas sobre aquellas materias cuyo conocimiento se haya acreditado suficientemente en las de ingreso al Cuerpo de Gestión Procesal y Administrativa, sin que en ningún caso la reducción de contenidos pueda ser superior al cincuenta por ciento del programa de acceso por el sistema de oposición libre. La fase de concurso, de carácter no eliminatorio, consistirá en la valoración de la antigüedad, el trabajo desarrollado y los cursos de formación acreditados relacionados con las funciones propias del Cuerpo de Secretarios Judiciales.
 4) El Tribunal que haya de evaluar las pruebas de ingreso en el Cuerpo de Secretarios Judiciales por promoción interna será el mismo que juzgue la oposición libre, designado conforme a lo establecido en el artículo 33 de este Reglamento.
 
-## Ficha `sub_div_017` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:ddf6a760ec13 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_025` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:ddf6a760ec13 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 33. Tribunales de selección.
 1) El Tribunal calificador de las pruebas selectivas para el ingreso en el Cuerpo de Secretarios Judiciales será nombrado para cada convocatoria.
@@ -477,8 +741,8 @@ f) Guardar secreto respecto de los asuntos que conozcan y la documentación a la
 Divulgar el resultado, puntuaciones, o cualquier otro dato relativo a las pruebas y calificaciones antes de su promulgación oficial.
 Proporcionar información sobre el contenido de los ejercicios y de las propuestas presentadas para su elaboración.
 
-## Ficha `sub_div_018` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:dc389dd560b6 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_026` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:dc389dd560b6 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 35. Convocatorias.
 1) El Ministro de Justicia mediante Orden ministerial aprobará las convocatorias previo informe favorable de la Dirección General de la Función Pública del Ministerio de Administraciones Públicas.
@@ -514,8 +778,8 @@ e) No hallarse inhabilitado para el ejercicio de funciones públicas.
 f) No haber sido separado, mediante procedimiento disciplinario, de cualquier Cuerpo del Estado, de las Comunidades Autónomas o de las Administraciones Locales, ni suspendido para el ejercicio de funciones públicas, en vía disciplinaria o judicial, salvo que hubiera sido debidamente rehabilitado.
 g) No padecer enfermedad o defecto físico o psíquico que le impida el desempeño del cargo.
 
-## Ficha `sub_div_019` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:da01c1d99cda · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_027` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:da01c1d99cda · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 38. Reserva de plazas y admisión al proceso selectivo de personas discapacitadas.
 1) En las convocatorias se reservará un cupo no inferior al cinco por ciento de las vacantes para ser cubiertas por personas con discapacidad cuyo grado de minusvalía sea igual o superior al 33 por ciento, siempre que superen las pruebas selectivas y acrediten la compatibilidad para el desempeño de las funciones y tareas correspondientes en la forma que se determina en este Reglamento. Las plazas así reservadas que no resulten cubiertas al finalizar las pruebas selectivas se acumularán al turno libre.
@@ -536,8 +800,8 @@ Artículo 40. Relación de aprobados y aportación de documentación.
 3) Quienes dentro del plazo indicado, y salvo casos de fuerza mayor, no presentasen la documentación requerida o de la misma se dedujese que carecen de alguno de los requisitos exigidos, no podrán ser nombrados, quedando anuladas todas las actuaciones, sin perjuicio de la responsabilidad en la que, en su caso, pudieran haber incurrido por falsedad en la solicitud de participación.
 4) Los que ya tuvieran la condición de funcionarios públicos, estarán exentos de justificar las condiciones y requisitos acreditados para obtener su anterior nombramiento, debiendo presentar, únicamente, certificación del Ministerio u Organismo en el que presten sus servicios en la que conste su condición y demás circunstancias requeridas para su nombramiento.
 
-## Ficha `sub_div_020` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:cb68167a74f5 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_028` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:cb68167a74f5 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 41. Funcionarios en prácticas.
 1) Los aspirantes que hayan superado las pruebas selectivas serán nombrados funcionarios en prácticas y seguirán un curso que tendrá carácter asimismo selectivo en el Centro de Estudios Jurídicos de la Administración de Justicia, curso que se desarrollará y resolverá conforme a lo previsto en la normativa reguladora del Centro y que en todo caso constará de un período de aprendizaje teórico-práctico en el propio Centro por tiempo no inferior a dos meses y de otro período posterior de práctica tuteladas en las Oficinas judiciales por tiempo no inferior a cuatro meses.
@@ -579,8 +843,8 @@ d) Pena principal o accesoria de inhabilitación absoluta o especial para el eje
 e) Condena a pena privativa de libertad superior a tres años por razón de delito doloso. Los Tribunales que dictaren estas sentencias deberán remitir testimonio de ellas al Ministerio de Justicia, una vez que hubieren ganado firmeza.
 f) Jubilación forzosa, voluntaria o por incapacidad permanente para el servicio.
 
-## Ficha `sub_div_021` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:1c39de3c232c · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_029` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:1c39de3c232c · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 47. Renuncia.
 1) La renuncia será voluntaria, manifestada por escrito y aceptada expresamente por el Ministerio de Justicia, por lo que no surtirá efecto hasta que tal aceptación sea comunicada al interesado. Esta renuncia no inhabilita para obtener un nuevo ingreso en la Administración pública a través de los procedimientos de selección establecidos.
@@ -623,8 +887,8 @@ Artículo 54. Jubilación por incapacidad permanente.
 4) Con base en las actuaciones anteriores y, en su caso, en la ampliación de la pericia que pudiera haberse solicitado, el Director General de Relaciones con la Administración de Justicia dictará resolución que notificará al interesado y al Secretario de Gobierno correspondiente.
 5) Si la resolución fuera la de jubilación por incapacidad permanente, el Director General iniciará de oficio el procedimiento para el reconocimiento de la correspondiente pensión, dirigiéndose a la Dirección General de Coste de Personal y Pensiones Públicas en los plazos y forma establecidos por la normativa aplicable para dicho reconocimiento en el ámbito de cobertura del Régimen de Clases Pasivas del Estado.
 
-## Ficha `sub_div_022` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:b32a1bac286a · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_030` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:b32a1bac286a · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 55. Contenido de la resolución de jubilación.
 1) La resolución que acuerde la jubilación contendrá necesariamente los siguientes extremos:
@@ -671,8 +935,8 @@ f) Cualquier otro que permita apreciar objetivamente la incidencia del delito o 
 3) La solicitud, en unión de los antecedentes que obren en el Ministerio, se remitirá al Consejo del Secretariado y una vez emitido su parecer, se dará traslado del expediente al Consejo General del Poder Judicial para que emitan el oportuno informe, que será preceptivo, sobre las circunstancias que pudieran concurrir en el peticionario y que tuvieren relación con el servicio y funcionamiento de la Administración de Justicia. Dichos informes se remitirán al Ministerio de Justicia para la resolución que proceda.
 4) Tenidos en cuenta los criterios señalados en este artículo, la Dirección General de Relaciones con la Administración de Justicia formulará propuesta de resolución, dando vista al interesado del expediente instruido, con inclusión de la propuesta de resolución formulada, para que en el plazo máximo de quince días presente las alegaciones que estime oportunas, debidamente justificadas.
 
-## Ficha `sub_div_023` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:97fbbe5ed35a · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_031` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:97fbbe5ed35a · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 60. Terminación.
 1) Será órgano competente para la resolución de los expedientes de rehabilitación el Ministro de Justicia, a cuyo fin el órgano instructor le elevará la propuesta de resolución.
@@ -712,8 +976,8 @@ Artículo 64. Declaración y efectos de la situación de servicios especiales.
 3) Asimismo, se les computará el tiempo que permanezcan en tal situación a efectos de adquisición de la categoría personal, antigüedad y derechos pasivos. Tendrán derecho a la reserva de la plaza que ocupasen al pasar a esa situación o la que pudieran obtener durante su permanencia en la misma.
 4) Las plazas reservadas podrán proveerse a través de los mecanismos ordinarios de provisión, en la forma y condiciones que se establecen en este Reglamento.
 
-## Ficha `sub_div_024` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:3109b36d5437 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_032` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:3109b36d5437 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 65. Tipos de excedencia voluntaria.
 1) Procederá declarar en la situación de excedencia voluntaria a los Secretarios Judiciales que lo soliciten, en los siguientes casos:
@@ -740,8 +1004,8 @@ Artículo 68. Suspensión de funciones.
 1) Los Secretarios Judiciales declarados suspensos, quedarán privados del ejercicio de sus funciones durante el tiempo que dure la suspensión
 2) La suspensión de funciones podrá ser provisional o definitiva.
 
-## Ficha `sub_div_025` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:3cfbcd36b4ab · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_033` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:3cfbcd36b4ab · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 69. Suspensión provisional.
 1) La suspensión provisional podrá acordarse durante la tramitación de un procedimiento judicial o disciplinario.
@@ -764,8 +1028,8 @@ Artículo 71. Excedencia por razón de violencia sobre la mujer Secretario Judic
 5) El reingreso en el servicio activo de la letrada de la Administración de Justicia en situación administrativa de excedencia por razón de violencia sobre la mujer de duración no superior a seis meses se producirá en el puesto que tenga reservado conforme a lo indicado en el apartado 2); si el periodo de duración de la excedencia es superior a seis meses, el reingreso exigirá que la letrada de la Administración de Justicia participe en todos los concursos que se anuncien para cubrir plazas de su categoría hasta obtener destino. De no hacerlo así, se le declarará en situación de excedencia voluntaria por interés particular.
 Se modifica el apartado 1 y se añaden los apartados 4 y 5, por el art. 1.7 del Real Decreto 1280/2024, de 17 de diciembre. Ref. BOE-A-2024-26773
 
-## Ficha `sub_div_026` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:93a8c98b2ba5 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_034` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:93a8c98b2ba5 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 72. Reingreso desde situaciones que comportan reserva de puesto de trabajo.
 1) Quienes pierdan la condición en cuya virtud hubieran sido declarados en la situación de servicios especiales, deberán solicitar el reingreso al servicio activo en el plazo máximo de diez días, a contar desde el siguiente al cese en el puesto o cargo, e incorporarse a su destino dentro de los veinte días inmediatamente siguientes a dicho cese.
@@ -790,8 +1054,8 @@ Además, el reingreso al servicio activo desde la situación de excedencia volun
 5) En el supuesto de la excedencia regulada en el artículo 65 e) de este Reglamento, los que solicitaren el reingreso al servicio activo quedarán adscritos al Tribunal Superior de Justicia de la Comunidad Autónoma de su último destino, debiendo participar en el primer concurso de traslados que se convoque, en el que tendrán preferencia para obtener puesto de su categoría en la provincia o, en su defecto, Comunidad Autónoma de dicho último destino.
 6) Podrá efectuarse el reingreso por adscripción provisional condicionado a las necesidades del servicio, cuando existiera plaza vacante de la categoría. La plaza asignada con carácter provisional, se convocará para su provisión definitiva, teniendo el adscrito provisional la obligación de participar en la convocatoria, solicitando el puesto que ocupa provisionalmente. Si no obtuviera destino definitivo, se le adjudicará de forma definitiva cualquiera de los puestos de trabajo que resulten vacantes en dicho concurso.
 
-## Ficha `sub_div_027` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:a499592f18d2 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_035` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:a499592f18d2 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 74. Plazos y documentación para el reingreso desde situaciones que no comportan reserva del puesto de trabajo.
 1) Los Secretarios Judiciales que se encuentren en situación de excedencia voluntaria por encontrarse en servicio activo en un Cuerpo o Escala de las Administraciones públicas, de la Administración de Justicia o en la Carrera Judicial o Fiscal o desempeñando un cargo o prestando servicios en organismos o Entidades del sector público, deberán solicitar el reingreso al servicio activo en el Cuerpo de Secretarios Judiciales en el plazo máximo de diez días, a contar desde el siguiente al del cese en la relación de servicios que dio origen a dicha excedencia. De no hacerlo, se les declarará en situación de excedencia voluntaria por interés particular.
@@ -826,8 +1090,8 @@ No se podrá comenzar a consolidar la primera categoría sin haber consolidado l
 4) La categoría de la plaza en que se prestan servicios determinará el salario base a percibir excepto cuando se haya consolidado una categoría superior. En este caso la categoría consolidada opera como garantía de la percepción del sueldo correspondiente a la misma, cuando se ocupe un puesto de inferior categoría.
 Se modifica por la disposición final 1 del Real Decreto 1039/2026, de 25 de noviembre. Ref. BOE-A-2026-24911 Se modifica por el art. 1.8 del Real Decreto 1280/2024, de 17 de diciembre. Ref. BOE-A-2024-26773 Esta modificación entra en vigor el día siguiente a la publicación en el BOE de la resolución del concurso de traslado extrardinario previsto en su disposición adicional única, según establece la disposición final única del citado Real Decreto. Dicho concurso se publicó en el BOE de 29 de marzo de 2025.
 
-## Ficha `sub_div_028` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:c414ee6459ef · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_036` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:c414ee6459ef · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 78. Grupos en los que se clasifican los puestos de trabajo.
 1) Los puestos de trabajo a desempeñar por los letrados y letradas de la Administración de Justicia se clasifican en los siguientes grupos:
@@ -875,8 +1139,8 @@ d) De huelga, en los términos contenidos en la legislación general del Estado 
 e) A la negociación colectiva y a la participación en la determinación de las condiciones de trabajo, para lo cual se establecerán los marcos adecuados que permitan una mayor y más intensa participación de los representantes de los Secretarios Judiciales, a través de grupos de trabajo, mesas o cualquier otro foro de diálogo y negociación.
 f) De reunión.
 
-## Ficha `sub_div_029` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:9f27a4352596 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_037` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:9f27a4352596 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 82 bis. Derecho a la libre asociación profesional.
 1) Los letrados y letradas podrán asociarse libremente a asociaciones profesionales. Sólo podrán formar parte de ellas quienes ostenten la condición de letrados o letradas en servicio activo, y no podrán estar asociados o asociadas a más de una.
@@ -907,8 +1171,8 @@ De proceder la orden o instrucción del Secretario Coordinador Provincial, si é
 Si la orden o instrucción fuere del Secretario de Gobierno, el Secretario Judicial podrá plantear la cuestión al Secretario General de la Administración de Justicia, quien resolverá definitivamente del mismo modo.
 En el caso de que la orden o instrucción hubiera sido dictada por el Secretario General de la Administración de Justicia, la cuestión será planteada ante el Secretario de Estado de Justicia para su resolución definitiva.
 
-## Ficha `sub_div_030` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:ab4ccd2f7447 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_038` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:ab4ccd2f7447 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 84. Vacaciones.
 1) Con carácter general las vacaciones anuales retribuidas serán de un mes natural o de veintidós días hábiles anuales por año completo de servicio, o el tiempo que corresponda proporcionalmente si el tiempo de servicios efectivos prestados durante el año fuese inferior. Los Secretarios Judiciales destinados en la Comunidad Autónoma de Canarias podrán acumular en un solo período las vacaciones correspondientes a dos años.
@@ -942,8 +1206,8 @@ Artículo 88. Licencia por asuntos propios.
 1) Se podrán disfrutar licencias por asuntos propios sin derecho a retribución alguna, cuya duración acumulada no podrá, en ningún caso, exceder de tres meses cada dos años de servicios efectivos y su concesión estará subordinada a las necesidades del servicio.
 2) La solicitud de licencia por asuntos propios se elevará al Secretario de Gobierno respectivo, con informe del Secretario Coordinador, en el que se hará constar si durante la ausencia del funcionario quedará debidamente atendido el servicio y en qué forma.
 
-## Ficha `sub_div_031` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:f6617902074f · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_039` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:f6617902074f · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 89. Licencia por enfermedad.
 1) La enfermedad o accidente que impidan el normal desempeño de las funciones, darán lugar a licencias por enfermedad.
@@ -975,8 +1239,8 @@ Artículo 92. Órganos competentes para el otorgamiento de vacaciones, permisos 
 Artículo 93. Recursos.
 Contra las resoluciones por las que se acuerden o denieguen vacaciones, permisos y licencias de los Secretarios Judiciales, cabe recurso de alzada ante la Dirección General de Relaciones con la Administración de Justicia.
 
-## Ficha `sub_div_032` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:0de360b1cfd3 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_040` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:0de360b1cfd3 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 94. Clases de retribuciones.
 1) Las retribuciones serán básicas y complementarias.
@@ -1007,8 +1271,8 @@ Artículo 95. Cuantías retribuciones básicas y complementarias.
 5) Mediante Orden Ministerial, a propuesta conjunta de los Ministros de Justicia y de Hacienda, previa negociación con las organizaciones sindicales y oídas las Asociaciones profesionales de Secretarios Judiciales legalmente constituidas, se procederá a la determinación de la remuneración por servicio de guardia.
 6) La asignación individual de la cuantía de las gratificaciones y la fijación de los criterios para su percepción se determinarán por resolución del Ministerio de Justicia.
 
-## Ficha `sub_div_033` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:d9fce14b6f9e · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_041` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:d9fce14b6f9e · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 96. Formación inicial y continuada.
 1) Los Secretarios Judiciales tendrán derecho a la promoción profesional a través de los mecanismos que se establezcan de acuerdo con los principios de igualdad, mérito, capacidad y publicidad. El Ministerio de Justicia garantizará que los Secretarios Judiciales reciban una formación inicial y continuada, especializada y de alta calidad, durante toda su carrera profesional, con el fin de mejorar sus capacidades profesionales de forma que les permita una mejor y más pronta adaptación a sus puestos de trabajo y les posibilite su promoción profesional.
@@ -1038,8 +1302,8 @@ Artículo 100. Ordenación del Cuerpo de Letrados de la Administración de Justi
 Los puestos de trabajo a desempeñar por letrados y letradas de la Administración de Justicia se ordenan a través de las relaciones de puestos de trabajo, que en todo caso serán públicas, en la forma prevista en la Ley Orgánica 1/1985, de 1 de julio, del Poder Judicial.
 Se modifica por la disposición final 2.1 del Real Decreto 530/2025, de 24 de junio. Ref. BOE-A-2025-12861#df-2
 
-## Ficha `sub_div_034` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:2168181740f1 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_042` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:2168181740f1 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 101. Elaboración y aprobación de las relaciones de puestos de trabajo.
 1) El Ministerio de Justicia es competente en todo el territorio del Estado para la ordenación de los puestos de trabajo asignados al Cuerpo de Secretarios Judiciales, que deberá ser negociada con las organizaciones sindicales más representativas, oídas las Comunidades Autónomas que hayan recibido los traspasos de medios personales al servicio de la Administración de Justicia y el Consejo del Secretariado.
@@ -1077,8 +1341,8 @@ Los horarios que se establezcan deberán respetar en todo caso el horario de aud
 5) Cuando las peculiaridades de algunos servicios u órganos jurisdiccionales así lo aconsejen, podrán establecerse horarios especiales, que figurarán en las relaciones de puestos de trabajo y serán objeto del complemento retributivo que se determine.
 6) El incumplimiento de la jornada dará lugar al descuento automático, sin necesidad de expediente disciplinario, de las retribuciones correspondientes al tiempo no trabajado, calculado en la forma establecida por la normativa de aplicación. A estos efectos, se considera trabajo efectivo el prestado dentro del horario establecido en la forma que se determine, teniendo en cuenta las compensaciones horarias que procedan, y el que corresponda a permisos retribuidos, así como los créditos de horas retribuidas por funciones sindicales.
 
-## Ficha `sub_div_035` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:f9d6060e45b0 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_043` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:f9d6060e45b0 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 104. Régimen de guardias.
 1) El Consejo General del Poder Judicial, oídos el Ministerio de Justicia, el Ministerio Fiscal y las Comunidades Autónomas con traspasos recibidos, así como los Colegios de Abogados y Procuradores de cada demarcación, determinará los órganos jurisdiccionales y otros servicios de la Administración de Justicia que han de permanecer en servicio de guardia, así como los horarios y las condiciones en que se realizará el mismo.
@@ -1105,8 +1369,8 @@ Artículo 108. Concurso.
 a) Concurso de traslado. Por este sistema, con carácter general, se proveerán los puestos de trabajo genéricos.
 b) Concurso específico de méritos. Por este sistema se cubrirán los puestos de trabajo singularizados para cuya provisión no esté previsto en las relaciones de puestos de trabajo el sistema de libre designación.
 
-## Ficha `sub_div_036` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:ba27b9f17f6e · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_044` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:ba27b9f17f6e · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 109. Concurso de traslado.
 1) Para la adjudicación de los puestos de trabajo, se valorarán los siguientes méritos:
@@ -1133,8 +1397,8 @@ La memoria consistirá en un análisis de las tareas del puesto y de los requisi
 4) La propuesta de resolución deberá recaer sobre el candidato que haya obtenido mayor puntuación, sumados los resultados finales de las dos fases.
 5) El Ministerio de Justicia regulará, de considerarlo conveniente, la posible realización de cursos de especialización que deberán superarse para la cobertura de determinados puestos de trabajo que así lo requieran, cursos que organizará, en su caso, el Centro de Estudios Jurídicos.
 
-## Ficha `sub_div_037` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:6c27a56e8de1 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_045` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:6c27a56e8de1 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 111. Comisiones de Valoración.
 1) La evaluación de méritos corresponderá a una Comisión de Valoración que será nombrada por el Ministerio de Justicia y estará integrada por:
@@ -1174,8 +1438,8 @@ Artículo 116. Resolución.
 1) El plazo para la resolución del concurso será de tres meses si se tratara de puestos genéricos y de cuatro si tuvieran el carácter de singularizados, contados desde el día siguiente al de finalización del plazo de presentación de solicitudes.
 2) La resolución del concurso, que se publicará en el Boletín Oficial del Estado, deberá ser motivada y acreditará el cumplimiento de las normas reglamentarias y de las bases de la convocatoria, la observancia del procedimiento debido y la valoración final de los méritos de los candidatos.
 
-## Ficha `sub_div_038` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:8907da496c3e · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_046` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:8907da496c3e · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 117. Toma de posesión.
 1) El plazo para tomar posesión será de tres días hábiles si el destino no implica cambio de residencia, de ocho días hábiles si implica cambio de localidad dentro de la misma Comunidad Autónoma, o de veinte días hábiles si es consecuencia de reingreso al servicio activo o comporta cambio de Comunidad Autónoma, con excepción de Canarias, Illes Balears, Ceuta o Melilla, en cuyo caso el plazo será de un mes.
@@ -1209,8 +1473,8 @@ Artículo 122. Nombramientos.
 Artículo 123. Toma de posesión.
 El régimen de toma de posesión del nuevo destino será el establecido en el artículo 117 de este Reglamento.
 
-## Ficha `sub_div_039` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:cde20924d727 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_047` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:cde20924d727 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 124. Cese.
 1) Las personas nombradas para puestos de trabajo de libre designación podrán ser cesadas por la persona titular del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes con carácter discrecional. También podrá proponer el cese de las mismas el Secretario o la Secretaria de Gobierno de su ámbito territorial. La resolución por la que se acuerde dicho cese deberá ser motivada y expresar las causas concretas del cese. Las personas cesadas quedarán adscritas provisionalmente, y en tanto no obtengan otro destino con carácter definitivo, a un puesto de trabajo genérico correspondiente a su Cuerpo y categoría dentro del mismo municipio y con efectos del día siguiente al del cese. De no haber vacante en un puesto de su categoría, quedarán adscritas a cualquier otro puesto asignado al Cuerpo de Letrados dentro del mismo municipio. De existir diversas plazas vacantes, en todo caso se oirá a la persona interesada sobre sus preferencias para la adscripción.
@@ -1238,8 +1502,8 @@ Si no obtuviera destino definitivo, se le adjudicará de forma definitiva cualqu
 6) Cuando se produjera una situación de incompatibilidad o prohibición por circunstancias sobrevenidas, que dé origen a traslado forzoso y no existiera vacante que no implique cambio de residencia, supuesto en el que será de aplicación el régimen establecido en el apartado 4 de este mismo artículo.
 7) Cuando se reincorpore a su puesto de trabajo el titular que se encontraba en situación de servicios especiales. En este caso, de existir vacante en su mismo centro de destino, se le asignará ésta con carácter definitivo. En caso contrario, se procederá de acuerdo con lo previsto en el número 4 de este artículo.
 
-## Ficha `sub_div_040` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:f44677210ab4 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_048` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:f44677210ab4 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 127. Comisión de servicio.
 1) Cuando un destino quedase vacante, podrá ser cubierto en caso de urgente e inaplazable necesidad mediante comisión de servicios de carácter voluntario.
@@ -1258,8 +1522,8 @@ Artículo 128. Sustituciones.
 1) Las sustituciones por ausencia, enfermedad, suspensión o vacante de Secretarios Judiciales serán cubiertas por quien designe su inmediato superior jerárquico. Esta designación únicamente podrá recaer en otro Secretario Judicial, o en un Secretario Judicial sustituto.
 2) Como norma general los Secretarios Judiciales se sustituirán entre sí. Con carácter excepcional y subsidiario, una vez agotadas las posibilidades entre titulares, podrán ser nombrados Secretarios sustitutos, aun sin pertenecer al Cuerpo de Secretarios Judiciales, sin carácter de profesionalidad y con inamovilidad temporal, ostentando los mismos derechos y deberes del Secretario titular y con idéntica amplitud que éste.
 
-## Ficha `sub_div_041` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:2f911675ad05 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_049` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:2f911675ad05 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 129. Sustitución ordinaria.
 1) De acuerdo con lo dispuesto en el artículo 464 de la Ley Orgánica del Poder Judicial, los Secretarios de Gobierno del Tribunal Supremo y de la Audiencia Nacional, así como los de las Ciudades de Ceuta y Melilla, serán sustituidos por el Secretario de mayor antigüedad escalafonal de sus respectivos tribunal o ciudad; y los Secretarios de Gobierno de los Tribunales Superiores de Justicia serán sustituidos por el Secretario Coordinador de la provincia donde tenga su sede el mencionado Tribunal, o en su defecto, por el Secretario de mayor antigüedad escalafonal de los destinados en dicho Tribunal.
@@ -1290,8 +1554,8 @@ Cuando la sustitución genere derechos económicos con arreglo a lo establecido 
 Artículo 132. Comunicación de incidencias.
 Si se produjera la suspensión de una vista o de cualquier actuación procesal por ausencia de Secretario Judicial, el Coordinador Provincial lo pondrá en conocimiento con carácter inmediato del Secretario de Gobierno, con expresión de las causas que la hubieran motivado y de las medidas que se adoptaron para tratar de evitar tal suspensión. El Secretario de Gobierno deberá comunicarlo al Ministerio de Justicia, en el plazo máximo de 24 horas, con indicación de las circunstancias concurrentes.
 
-## Ficha `sub_div_042` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:a3a55442b815 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_050` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:a3a55442b815 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 133. Secretarios sustitutos.
 En el supuesto de que en alguno de los puestos de trabajo reservados a Secretarios Judiciales no pudiera hacerse efectiva la sustitución mediante el mecanismo ordinario del artículo 129 de este Reglamento, la designación recaerá en un Secretario Judicial sustituto, cuya selección, nombramiento y cese se ajustará al procedimiento que se establece en los artículos siguientes.
@@ -1315,8 +1579,8 @@ g) Los que pertenecieran a algún Cuerpo de la Administración y se encontraran 
 h) Los aspirantes que tengan la condición legal de discapacitados con grado igual o superior al 33 por 100 deberán presentar certificación de los órganos competentes que acredite su capacidad funcional para desempeñar las tareas propias del Cuerpo de Secretarios Judiciales.
 4) Los que formaran parte de una bolsa, a la convocatoria de una nueva deberán, si así lo desean, participar en la misma, procediéndose a la valoración de los méritos alegados de acuerdo con lo previsto en la convocatoria.
 
-## Ficha `sub_div_043` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:cb514e901c93 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_051` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:cb514e901c93 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 136. Constitución de las bolsas.
 1) Terminado el plazo de presentación de solicitudes, se procederá por los respectivos Secretarios de Gobierno a la valoración de los méritos alegados por los aspirantes que reúnan los requisitos exigidos en el artículo anterior.
@@ -1342,8 +1606,8 @@ Los interesados tendrán diez días hábiles para efectuar reclamaciones ante el
 7) Una vez confirmada por el Secretario General de la Administración de Justicia la relación de los aspirantes definitivamente admitidos, y publicada en la forma señalada en el apartado 5) así como en la página web del Ministerio, será remitida a los Secretarios de Gobierno correspondientes.
 8) Los que se encontraran prestando servicio en un puesto de trabajo en el momento de constitución de una nueva bolsa, continuarán en el mismo hasta tanto se produzca su cese por las causas previstas.
 
-## Ficha `sub_div_044` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:f6acffa05cdd · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_052` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:f6acffa05cdd · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 137. Llamamiento y nombramiento de Secretarios sustitutos.
 1) El llamamiento se realizará por el Secretario Coordinador Provincial en su ámbito territorial y se producirá por riguroso orden de colocación de los aspirantes en las Bolsas.
@@ -1374,8 +1638,8 @@ Artículo 139. Estatuto de los Secretarios sustitutos.
 1) Los Secretarios sustitutos, durante el tiempo por el que fueran nombrados, tendrán iguales derechos, deberes e incompatibilidades y prohibiciones que los funcionarios de carrera del Cuerpo de Secretarios Judiciales, siempre que ello sea adecuado a la naturaleza de su condición.
 2) Efectuada la toma de posesión, serán dados de alta en el Régimen General de la Seguridad Social e incluidos en la correspondiente nómina. Percibirán las retribuciones correspondientes al puesto de trabajo desempeñado, excepto la correspondiente al concepto de antigüedad. En cuanto a las retribuciones variables y especiales, su percepción se regirá por las reglas generales aplicables al Cuerpo de Secretarios Judiciales.
 
-## Ficha `sub_div_045` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:ab836f5c979e · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_053` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:ab836f5c979e · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 140. Incompatibilidades.
 1) El cargo de Secretario Judicial es incompatible:
@@ -1402,8 +1666,8 @@ a) En las Oficinas judiciales de los Juzgados y Tribunales donde ejerzan habitua
 b) En las Oficinas judiciales de los Juzgados o Audiencias Provinciales que comprendan dentro de su circunscripción territorial una población en la que, por poseer él mismo, su cónyuge, persona unida por análoga relación de afectividad, o parientes de segundo grado de consanguinidad intereses económicos, tengan arraigo que pueda obstaculizarles el imparcial ejercicio de la función. Se exceptúan las poblaciones superiores a 100.000 habitantes en las que radique la sede del órgano jurisdiccional.
 c) En las Oficinas judiciales de una Audiencia o Juzgado en que hayan ejercido la Abogacía o el cargo de Procurador en los dos años anteriores a su nombramiento.
 
-## Ficha `sub_div_046` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:196dfae67433 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_054` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:196dfae67433 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 142. Destino forzoso.
 1) Cuando un nombramiento dé lugar a una situación de prohibición o incompatibilidad de las previstas en los artículos anteriores, quedará el mismo sin efecto y se destinará con carácter forzoso al Secretario Judicial, sin perjuicio de la responsabilidad disciplinaria en que hubiera podido incurrirse.
@@ -1448,8 +1712,8 @@ El órgano competente para resolver sobre la abstención resolverá en el plazo 
 5) En su caso, la suspensión del proceso terminará cuando el sustituto reciba las actuaciones.
 6) La abstención y la sustitución del Secretario Judicial que se ha abstenido serán comunicadas a las partes, incluyendo el nombre del sustituto.
 
-## Ficha `sub_div_047` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:68bf18441036 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_055` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:68bf18441036 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 148. Procedimiento de recusación.
 1) La recusación deberá proponerse tan pronto como se tenga conocimiento de la causa en que se funde, pues en otro caso no se admitirá a trámite, si bien los Secretarios Judiciales no podrán ser recusados durante la práctica de cualquier diligencia o actuación de que estuvieren encargados.
@@ -1472,8 +1736,8 @@ Artículo 149. Ámbito de aplicación.
 2) De igual manera será de aplicación a los Secretarios Judiciales sustitutos y Secretarios Judiciales en prácticas que participen en procesos de selección para acceder al Cuerpo de Secretarios Judiciales.
 Se modifica el apartado 1 por el art. 1.26 del Real Decreto 1280/2024, de 17 de diciembre. Ref. BOE-A-2024-26773
 
-## Ficha `sub_div_048` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:60eb34c28036 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_056` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:60eb34c28036 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 150. Principios y garantías del procedimiento disciplinario.
 1) El procedimiento disciplinario regulado en el presente título reconoce al letrado o a la letrada de la Administración de Justicia expedientado o expedientada, además de los reconocidos por el artículo 13 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los siguientes derechos:
@@ -1521,8 +1785,8 @@ Se modifica por el art. 1.33 del Real Decreto 1280/2024, de 17 de diciembre. Ref
 Artículo 157. Personas responsables.
 Además de los autores, serán responsables disciplinariamente los superiores que consintieran las faltas muy graves y graves, así como quienes las indujeran o encubrieran, cuando de dichos actos se deriven graves daños para la Administración o los ciudadanos.
 
-## Ficha `sub_div_049` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:8dc3d89a53df · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_057` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:8dc3d89a53df · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 158. Sanciones.
 1) No podrá imponerse sanción por la comisión de falta muy grave o grave, sino en virtud de expediente disciplinario instruido al efecto mediante el procedimiento establecido en el Capítulo VI del presente Título.
@@ -1571,8 +1835,8 @@ Se modifica por el art. 1.37 del Real Decreto 1280/2024, de 17 de diciembre. Ref
 Artículo 163. Extinción de la responsabilidad disciplinaria.
 La responsabilidad disciplinaria se extingue por el cumplimiento de la sanción, fallecimiento del Secretario Judicial, prescripción de la falta o de la sanción, el indulto y la amnistía.
 
-## Ficha `sub_div_050` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:1e99a6f45100 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_058` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:1e99a6f45100 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 164. Pérdida de la condición de letrado o letrada de la Administración de Justicia y cese de letrado sustituto o letrada sustituta.
 1) Si durante la tramitación del procedimiento disciplinario se produjese la pérdida de la condición de letrado o letrada de la Administración de Justicia de la persona expedientada, se dictará resolución en la que, con invocación de la causa, se declarará terminado el procedimiento por desaparición sobrevenida de su objeto, sin perjuicio de la responsabilidad patrimonial o penal que le pueda ser exigida, y se ordenará el archivo de las actuaciones, salvo que por la persona interesada se inste de forma motivada la continuación del expediente a los meros efectos de fijación de los hechos. Al mismo tiempo, se dejarán sin efecto cuantas medidas de carácter provisional se hubieren adoptado con respecto al funcionario expedientado o a la funcionaria expedientada.
@@ -1611,8 +1875,8 @@ Artículo 169 Suspensión provisional.
 7) Contra la resolución por la que se acuerde la medida de suspensión provisional cabrá interponer recurso de alzada ante el órgano superior jerárquico del que los dictó y potestativo de reposición, conforme a la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 Se modifican los apartados 1 y 7 por el art. 1.41 del Real Decreto 1280/2024, de 17 de diciembre. Ref. BOE-A-2024-26773
 
-## Ficha `sub_div_051` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:81c8eddbfb9f · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_059` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:81c8eddbfb9f · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 170. Trámite de audiencia.
 Para la imposición de sanciones por faltas leves no será preceptiva la previa instrucción del expediente, salvo el trámite de audiencia al interesado, que deberá evacuarse en todo caso por el respectivo Secretario de Gobierno o Coordinador Provincial con las siguientes formalidades:
@@ -1650,8 +1914,8 @@ Artículo 174. Abstención y recusación.
 Serán de aplicación al Instructor o a la Instructora y al Secretario o a la Secretaria las normas relativas a la abstención y recusación establecidas en los artículos 23 y 24 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
 Se modifica por el art. 1.45 del Real Decreto 1280/2024, de 17 de diciembre. Ref. BOE-A-2024-26773
 
-## Ficha `sub_div_052` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:35eb5baf8d7c · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_060` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:35eb5baf8d7c · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 175. Primeras actuaciones instructoras.
 1) El Instructor o la Instructora practicará cuantas pruebas y actuaciones sean necesarias para la determinación y comprobación de los hechos y responsabilidades susceptibles de sanción, con intervención de la persona interesada, que podrá actuar desde el inicio del expediente asistido de abogado o abogada, representantes designados por la asociación profesional o de los representantes sindicales que determine, acreditados por su Sindicato.
@@ -1689,8 +1953,8 @@ Artículo 180. Propuesta de resolución.
 Artículo 181. Remisión a la autoridad competente.
 Contestada la propuesta de resolución o transcurrido el plazo sin alegación alguna, se remitirá, con carácter inmediato, el expediente completo a la autoridad que hubiere ordenado la incoación del procedimiento para la decisión que proceda.
 
-## Ficha `sub_div_053` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:62eea819f496 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_061` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:62eea819f496 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 182. Remisión en caso de incompetencia.
 Cuando la autoridad que hubiere ordenado la incoación del expediente entienda procedente la imposición de una sanción que no esté dentro de su competencia, lo remitirá junto con su propuesta a la autoridad que sea competente.
@@ -1729,8 +1993,8 @@ Se numera el apartado 1 y se añade el 2 por el art. 1.54 del Real Decreto 1280/
 Artículo 188. Anotación de las sanciones.
 Las sanciones disciplinarias serán anotadas en el Registro Central de Personal del Ministerio de Justicia, con expresión de las faltas que las motivaron.
 
-## Ficha `sub_div_054` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
-<!-- hash:8f38cded5451 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T13:46:56.546244 -->
+## Ficha `sub_div_062` — Real Decreto 1608/2005, de 30 de diciembre, por el que se aprueba el Reglamento Orgánico del Cuerpo de Secretarios Judic
+<!-- hash:8f38cded5451 · fuente: BOE legislación consolidada BOE-A-2006-839 · ingesta: 2026-12-13T23:07:53.269998 -->
 
 Artículo 189. Cancelación de la anotación de las sanciones.
 1) La Autoridad competente para sancionar lo es también para decretar la cancelación de la anotación correspondiente.

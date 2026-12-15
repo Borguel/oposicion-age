@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 14
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:664039d80cf0 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:664039d80cf0 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 571. Ámbito del presente Título.
 Las disposiciones del presente Título se aplicarán cuando la ejecución forzosa proceda en virtud de un título ejecutivo del que, directa o indirectamente, resulte el deber de entregar una cantidad de dinero líquida.
@@ -36,7 +36,7 @@ Artículo 574. Ejecución en casos de intereses variables.
 2. En todos los casos anteriores será de aplicación lo dispuesto en los números segundo y tercero del apartado primero del artículo anterior y en los apartados segundo y tercero de dicho artículo.
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2abe5f50adb7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:2abe5f50adb7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 575. Determinación de la cantidad y despacho de la ejecución.
 1. La ejecución se despachará por la cantidad que se reclame en la demanda ejecutiva en concepto de principal e intereses ordinarios y moratorios vencidos, incrementada por la que se prevea para hacer frente a los intereses que, en su caso, puedan devengarse durante la ejecución y a las costas de ésta. La cantidad prevista para estos dos conceptos, que se fijará provisionalmente, no podrá superar el 30 por 100 de la que se reclame en la demanda ejecutiva, sin perjuicio de la posterior liquidación.
@@ -65,7 +65,7 @@ Cuando el ejecutante solicite la ampliación automática de la ejecución, deber
 En el caso del apartado anterior, la ampliación de la ejecución no comportará la adopción automática de estas medidas, que sólo se acordarán, si procede, cuando el ejecutante las solicite después de cada vencimiento que no hubiera sido atendido.
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fad4e66b9547 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:fad4e66b9547 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 579. Ejecución dineraria en casos de bienes especialmente hipotecados o pignorados.
 1. Cuando la ejecución se dirija exclusivamente contra bienes hipotecados o pignorados en garantía de una deuda dineraria se estará a lo dispuesto en el capítulo V de este Título. Si, subastados los bienes hipotecados o pignorados, su producto fuera insuficiente para cubrir el crédito, el ejecutante podrá pedir el despacho de la ejecución por la cantidad que falte, y contra quienes proceda, y la ejecución proseguirá con arreglo a las normas ordinarias aplicables a toda ejecución.
@@ -88,7 +88,7 @@ Artículo 581. Casos en que procede el requerimiento de pago. 1. Cuando la ejecu
 Se modifica por el art. 103.108 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 1 por el art. 15.238 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d921cd54074c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:d921cd54074c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 582. Lugar del requerimiento de pago.
 El requerimiento de pago se efectuará en el domicilio que figure en el título ejecutivo. Podrá también hacerse través de la sede judicial electrónica en el caso de que el ejecutado esté obligado a intervenir con la Administración de Justicia a través de medios electrónicos. Pero, a petición del ejecutante, el requerimiento podrá hacerse, además, en cualquier lugar en el que, incluso de forma accidental, el ejecutado pudiera ser hallado.
@@ -121,7 +121,7 @@ Artículo 587. Momento del embargo.
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.240 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:15e129e3ac79 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:15e129e3ac79 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 588. Nulidad del embargo indeterminado. Embargo de cuentas abiertas en entidades de crédito.
 1. Será nulo el embargo sobre bienes y derechos cuya efectiva existencia no conste.
@@ -146,7 +146,7 @@ El Letrado de la Administración de Justicia no reclamará datos de organismos y
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.243 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:6affe1dce4ee · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:6affe1dce4ee · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 591. Deber de colaboración.
 1. Todas las personas y entidades públicas y privadas están obligadas a prestar su colaboración en las actuaciones de ejecución y a entregar al Letrado de la Administración de Justicia encargado de la ejecución o al procurador del ejecutante, cuando así lo solicite su representado y a su costa, cuantos documentos y datos tengan en su poder, y cuya entrega haya sido acordada por el Letrado de la Administración de Justicia, sin más limitaciones que los que imponen el respeto a los derechos fundamentales o a los límites que, para casos determinados, expresamente impongan las leyes. Cuando dichas personas o entidades alegaran razones legales o de respeto a los derechos fundamentales para no realizar la entrega dejando sin atender la colaboración que les hubiera sido requerida, el Letrado de la Administración de Justicia dará cuenta al Tribunal para que éste acuerde lo procedente.
@@ -181,7 +181,7 @@ Artículo 594. Posterior transmisión de bienes embargados no pertenecientes al 
 2. Lo dispuesto en el apartado anterior se entenderá sin perjuicio de las acciones de resarcimiento o enriquecimiento injusto o de nulidad de la enajenación.
 
 ## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:352f558dae1a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:352f558dae1a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 595. Tercería de dominio. Legitimación.
 1. Podrá interponer tercería de dominio, en forma de demanda, quien, sin ser parte en la ejecución, afirme ser dueño de un bien embargado como perteneciente al ejecutado y que no ha adquirido de éste una vez trabado el embargo.
@@ -225,7 +225,7 @@ Artículo 604. Resolución estimatoria y alzamiento del embargo.
 El auto que estime la tercería de dominio ordenará el alzamiento de la traba y la remoción del depósito, así como la cancelación de la anotación preventiva y de cualquier otra medida de garantía del embargo del bien al que la tercería se refiriera.
 
 ## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:1a060f2f7e77 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:1a060f2f7e77 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 605. Bienes absolutamente inembargables.
 No serán en absoluto embargables:
@@ -266,7 +266,7 @@ Lo dispuesto en el artículo anterior no será de aplicación cuando se proceda 
 Se modifica, con efectos de 3 de abril de 2025, por el art. 22.48 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por la disposición final 3.4 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera.
 
 ## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:7b95bf3e093c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:7b95bf3e093c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 609. Efectos de la traba sobre bienes inembargables.
 El embargo trabado sobre bienes inembargables será nulo de pleno derecho.
@@ -294,7 +294,7 @@ Téngase en cuenta que esta actualización del apartado 1, establecida por el ar
 Se modifica el apartado 1 por el art. 103.110 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 y se añade el apartado 3 por el art. 15.254 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:0e65c3d94e75 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:0e65c3d94e75 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 613. Efectos del embargo. Anotaciones preventivas y terceros poseedores.
 1. El embargo concede al acreedor ejecutante el derecho a percibir el producto de lo que se obtenga de la realización de los bienes embargados a fin de satisfacer el importe de la deuda que conste en el título, los intereses que procedan y las costas de la ejecución.
@@ -330,7 +330,7 @@ Si el crédito del tercerista no constase en título ejecutivo, el ejecutado que
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.256 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:e208cbcb17f8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:e208cbcb17f8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 620. Efectos de la sentencia. Costas de la tercería y participación del tercerista en los costes de la ejecución.
 1. La sentencia que se dicte en la tercería de mejor derecho resolverá sobre la existencia del privilegio y el orden en que los créditos deben ser satisfechos en la ejecución en que aquella sentencia recaiga, pero sin prejuzgar otras acciones que a cada uno pudiera corresponder, especialmente las de enriquecimiento.
@@ -351,7 +351,7 @@ El letrado o letrada de la Administración de Justicia podrá acordar que esta o
 Se añade un párrafo al apartado 1, con efectos de 3 de abril de 2025, por el art. 22.49 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y 3 por el art. 15.258 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_012` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:9963a4c43149 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:9963a4c43149 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 623. Garantía del embargo de valores e instrumentos financieros.
 1. Si lo embargado fueran valores u otros instrumentos financieros, el embargo se notificará a quien resulte obligado al pago, en caso de que éste debiere efectuarse periódicamente o en fecha determinada, o a la entidad emisora, en el supuesto de que fueran redimibles o amortizables a voluntad del tenedor o propietario de los mismos. A la notificación del embargo se añadirá el requerimiento de que, a su vencimiento o, en el supuesto de no tener vencimiento, en el acto de recibir la notificación, se retenga, a disposición del tribunal, el importe o el mismo valor o instrumento financiero, así como los intereses o dividendos que, en su caso, produzcan.
@@ -387,7 +387,7 @@ A instancia de parte o, de oficio, si no cumpliere sus obligaciones, el Letrado 
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.261 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_013` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2afd4fbabc91 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:2afd4fbabc91 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 628. Gastos del depósito.
 1. Si el depositario fuera persona distinta del ejecutante, del ejecutado y del tercero poseedor del bien mueble objeto del depósito tendrá derecho al reembolso de los gastos ocasionados por el transporte, conservación, custodia, exhibición y administración de los bienes, pudiendo acordarse por el Letrado de la Administración de Justicia encargado de la ejecución, mediante diligencia de ordenación, el adelanto de alguna cantidad por el ejecutante, sin perjuicio de su derecho al reintegro en concepto de costas.
@@ -407,7 +407,7 @@ Artículo 630. Casos en que procede.
 Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 90, de 14 de abril de 2000. Ref. BOE-A-2000-7052
 
 ## Ficha `sub_div_014` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:90ff1e52f06f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:25.075429 -->
+<!-- hash:90ff1e52f06f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:07.925640 -->
 
 Artículo 631. Constitución de la administración. Nombramiento de administrador y de interventores.
 1. Para constituir la administración judicial, se citará de comparecencia ante el Letrado de la Administración de Justicia encargado de la ejecución a las partes y, en su caso, a los administradores de las sociedades, cuando éstas no sean la parte ejecutada, así como a los socios o partícipes cuyas acciones o participaciones no se hayan embargado, a fin de que lleguen a un acuerdo o efectúen las alegaciones y prueba oportunas sobre el nombramiento de administrador, persona que deba desempeñar tal cargo, exigencia o no de caución, forma de actuación, mantenimiento o no de la administración preexistente, rendición de cuentas y retribución procedente.

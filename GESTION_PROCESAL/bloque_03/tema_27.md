@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 13
 
 ## Ficha `sub_div_001` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:3b2228cdda07 · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:3b2228cdda07 · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 1. Competencia del Tribunal del Jurado.
 1. El Tribunal del Jurado, como institución para la participación de los ciudadanos en la Administración de Justicia, tendrá competencia para el enjuiciamiento de los delitos atribuidos a su conocimiento y fallo por esta u otra Ley respecto de los contenidos en las siguientes rúbricas:
@@ -54,7 +54,7 @@ Asimismo, cuando diversas acciones y omisiones constituyan un delito continuado 
 Se modifican los apartados 1 y 2 por el art. 1.10 y .11 de la Ley Orgánica 8/1995, de 16 de noviembre. Ref. BOE-A-1995-24958.
 
 ## Ficha `sub_div_002` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:854eb010146d · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:854eb010146d · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 6. Derecho y deber de jurado.
 La función de jurado es un derecho ejercitable por aquellos ciudadanos en los que no concurra motivo que lo impida y su desempeño un deber para quienes no estén incursos en causa de incompatibilidad o prohibición ni puedan excusarse conforme a esta Ley.
@@ -105,7 +105,7 @@ Nadie podrá formar parte como jurado del Tribunal que conozca de una causa en l
 Se modifica el apartado 3 por el art. 1.16 de la Ley Orgánica 8/1995, de 16 de noviembre. Ref. BOE-A-1995-24958.
 
 ## Ficha `sub_div_003` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:1776cac317ab · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:1776cac317ab · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 12. Excusa para actuar como jurado.
 Podrán excusarse para actuar como jurado:
@@ -139,7 +139,7 @@ El Juez Decano dará traslado de la reclamación o advertencia, en su caso, al i
 Si alguna fuese estimada, mandará hacer las rectificaciones o exclusiones que corresponda, comunicando su resolución a la Delegación Provincial de la Oficina del Censo Electoral y notificándola al interesado. Contra dicha resolución no cabe recurso.
 
 ## Ficha `sub_div_004` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:df94bee01401 · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:df94bee01401 · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 16. Comunicación y rectificación de las listas definitivas.
 1. Ultimada la lista definitiva por cada provincia, la Delegación Provincial de la Oficina del Censo Electoral la enviará al Presidente de la Audiencia Provincial respectiva, quien remitirá copia al Presidente del Tribunal Superior de Justicia correspondiente y al Presidente de la Sala de lo Penal del Tribunal Supremo. Asimismo, remitirá copia a los Ayuntamientos de la respectiva provincia para su exposición durante los dos años de vigencia de la citada lista.
@@ -176,7 +176,7 @@ El Magistrado-Presidente señalará día para la vista de la excusa, advertencia
 Se modifica por el art. 1.22 de la Ley Orgánica 8/1995, de 16 de noviembre. Ref. BOE-A-1995-24958.
 
 ## Ficha `sub_div_005` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:715ee102371e · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:715ee102371e · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 23. Nuevo sorteo para completar la lista de candidatos a jurados designados para una causa.
 1. Si, como consecuencia de la resolución anterior, la lista de candidatos a jurados designados para una causa quedase reducida a menos de veinte, el Magistrado-Presidente dispondrá que el Secretario proceda al inmediato sorteo, en igual forma que el inicial, de los candidatos a jurados necesarios para completar dicho número, entre los de la lista bienal de la provincia correspondiente, previa convocatoria de las partes, citando a los designados para el día del juicio oral.
@@ -212,7 +212,7 @@ Si de las diligencias practicadas resultaren indicios racionales de delito disti
 Se modifica por el art. 1.31 de la Ley Orgánica 8/1995, de 16 de noviembre. Ref. BOE-A-1995-24958.
 
 ## Ficha `sub_div_006` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:a92d646d6b4b · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:a92d646d6b4b · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 29. Escrito de solicitud de juicio oral y calificación.
 1. El escrito solicitando la apertura del juicio oral tendrá el contenido a que se refiere el artículo 650 de la Ley de Enjuiciamiento Criminal.
@@ -258,7 +258,7 @@ c) El auto de apertura del juicio oral.
 Se modifica el apartado 1 por el art. 1.35 de la Ley Orgánica 8/1995, de 16 de noviembre. Ref. BOE-A-1995-24958.
 
 ## Ficha `sub_div_007` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:6c2ec36cc05d · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:6c2ec36cc05d · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 35. Emplazamiento de las partes y designación del Magistrado-Presidente.
 1. El Juez mandará emplazar a las partes para que se personen dentro del término de quince días ante el Tribunal competente para el enjuiciamiento.
@@ -295,7 +295,7 @@ Las recusaciones se oirán y resolverán en el propio acto por el Magistrado-Pre
 Se modifican los apartados 1 y 2 por el art. 1.37 de la Ley Orgánica 8/1995, de 16 de noviembre. Ref. BOE-A-1995-24958.
 
 ## Ficha `sub_div_008` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:755dd2378999 · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:755dd2378999 · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 39. Forma de completar el número mínimo de candidatos a jurados y posibles sanciones.
 1. Si, como consecuencia de la incomparecencia de algunos de los candidatos a jurados convocados, o de las exclusiones que se deriven de lo dispuesto en el artículo anterior, no resultasen al menos veinte candidatos a jurados, se procederá a un nuevo señalamiento dentro de los quince días siguientes. Se citará al efecto a los comparecidos y a los ausentes y a un número no superior a ocho que serán designados por sorteo en el acto de entre los de la lista bienal. Si las partes alegasen en ese momento alguna causa de incapacidad, incompatibilidad o prohibición de los así designados que fuese aceptada por el Magistrado-Presidente sin protesta de las demás partes no recusantes, se completará con un nuevo sorteo hasta obtener la cifra de los ocho complementarios.
@@ -339,7 +339,7 @@ La ausencia injustificada del tercero responsable civil citado en debida forma n
 Se modifica el párrafo 1 por el art. 1.44 de la Ley Orgánica 8/1995, de 16 de noviembre. Ref. BOE-A-1995-24958.
 
 ## Ficha `sub_div_009` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:c4ffb7876d5b · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:c4ffb7876d5b · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 45. Alegaciones previas de las partes al Jurado.
 El juicio comenzará mediante la lectura por el Secretario de los escritos de calificación. Seguidamente el Magistrado-Presidente abrirá un turno de intervención de las partes para que expongan al Jurado las alegaciones que estimen convenientes a fin de explicar el contenido de sus respectivas calificaciones y la finalidad de la prueba que han propuesto. En tal ocasión podrán proponer al Magistrado-Presidente nuevas pruebas para practicarse en el acto, resolviendo éste tras oír a las demás partes que deseen oponerse a su admisión.
@@ -381,7 +381,7 @@ Cuando el Ministerio Fiscal y demás partes acusadoras, en sus conclusiones defi
 Se modifica el término Magistrado-presidente por Magistrado-Presidente según establece el art. 1.50 de la Ley Orgánica 8/1995, de 16 de noviembre. Ref. BOE-A-1995-24958
 
 ## Ficha `sub_div_010` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:cf9ebce35dec · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:cf9ebce35dec · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 52. Objeto del veredicto.
 1. Concluido el juicio oral, después de producidos los informes y oídos los acusados, el Magistrado-Presidente procederá a someter al Jurado por escrito el objeto del veredicto conforme a las siguientes reglas:
@@ -421,7 +421,7 @@ Artículo 56. Incomunicación del Jurado.
 Se modifica el apartado 2 por el art. 1.47 de la Ley Orgánica 8/1995, de 16 de noviembre. Ref. BOE-A-1995-24958.
 
 ## Ficha `sub_div_011` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:c507155917f6 · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:c507155917f6 · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 57. Ampliación de instrucciones.
 1. Si alguno de los jurados tuviere duda sobre cualquiera de los aspectos del objeto del veredicto, podrá pedir, por escrito y a través del Secretario, la presencia del Magistrado-Presidente para que amplíe las instrucciones. La comparecencia de éste se hará en audiencia pública, asistido del Secretario y en presencia del Ministerio Fiscal y demás partes.
@@ -447,7 +447,7 @@ Artículo 60. Votación sobre culpabilidad o inculpabilidad, remisión condicion
 Se modifica el apartado 1 por el art. 1.48 de la Ley Orgánica 8/1995, de 16 de noviembre. Ref. BOE-A-1995-24958
 
 ## Ficha `sub_div_012` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:ecc1053916ba · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:ecc1053916ba · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 61. Acta de la votación.
 1. Concluida la votación, se extenderá un acta con los siguientes apartados:
@@ -494,7 +494,7 @@ Artículo 66. Cese del Jurado en sus funciones.
 2. Hasta ese momento los suplentes habrán permanecido a disposición del Tribunal en el lugar que se les indique.
 
 ## Ficha `sub_div_013` — Ley Orgánica 5/1995, de 22 de mayo, del Tribunal del Jurado.
-<!-- hash:a6ee98d6ea24 · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T13:52:25.496754 -->
+<!-- hash:a6ee98d6ea24 · fuente: BOE legislación consolidada BOE-A-1995-12095 · ingesta: 2026-12-13T23:55:18.654545 -->
 
 Artículo 67. Veredicto de inculpabilidad.
 Si el veredicto fuese de inculpabilidad, el Magistrado-Presidente dictará en el acto sentencia absolutoria del acusado a que se refiera, ordenando, en su caso, la inmediata puesta en libertad.

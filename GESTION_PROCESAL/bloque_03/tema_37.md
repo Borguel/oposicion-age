@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 3
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:af63f613004f · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:56.395702 -->
+<!-- hash:af63f613004f · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:49.531369 -->
 
 Artículo 78.
 
@@ -37,7 +37,7 @@ Si las partes no comparecieren o lo hiciere sólo el demandado, el Juez o Tribun
 7. Acto seguido, el demandado podrá formular las alegaciones que a su derecho convengan, comenzando, en su caso, por las cuestiones relativas a la jurisdicción, a la competencia objetiva y territorial y a cualquier otro hecho o circunstancia que pueda obstar a la válida prosecución y término del proceso mediante sentencia sobre el fondo.
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:d8da661e78e7 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:56.395702 -->
+<!-- hash:d8da661e78e7 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:49.531369 -->
 
 8. Oído el demandante sobre estas cuestiones, el Juez resolverá lo que proceda, y si mandase proseguir el juicio, el demandado podrá pedir que conste en acta su disconformidad. Lo mismo podrá hacer el demandante si el Juez, al resolver sobre alguna de dichas cuestiones, declinara el conocimiento del asunto en favor de otro Juzgado o Tribunal o entendiese que debe declarar la inadmisibilidad del recurso.
 
@@ -80,7 +80,7 @@ Cuando no se pudiesen utilizar los medios de registro por cualquier causa, el le
 a) Lugar, fecha, juez o jueza que preside el acto, partes comparecientes, representantes, en su caso, y defensores que las asisten.
 
 ## Ficha `sub_div_003` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:0538c1a3ac20 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:56.395702 -->
+<!-- hash:0538c1a3ac20 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:49.531369 -->
 
 b) Breve resumen de las alegaciones de las partes, medios de prueba propuestos por ellas, declaración expresa de su pertinencia o impertinencia, razones de la denegación y protesta, en su caso.
 

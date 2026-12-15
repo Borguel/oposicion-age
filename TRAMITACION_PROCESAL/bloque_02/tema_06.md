@@ -1,10 +1,103 @@
 # Procedimiento de juicio sobre delitos leves. Juicios Rápidos. La ejecución en el proceso penal, con especial referencia a la ejecución de los delitos leves. La pieza de responsabilidad civil en el proceso penal.
 
 - Oposición: **TRAMITACION_PROCESAL** · bloque: `bloque_02` (Derecho procesal) · tema: `tema_06`
-- Publicado: sí · fichas: 20
+- Publicado: sí · fichas: 22
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:df2b52f405b5 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+<!-- hash:a78757cded7f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
+
+Artículo 239.
+En los autos o sentencias que pongan término a la causa o a cualquiera de los incidentes deberá resolverse sobre el pago de las costas procesales.
+
+Artículo 240.
+Esta resolución podrá consistir:
+1.º En declarar las costas de oficio.
+2.º En condenar a su pago a los procesados, señalando la parte proporcional de que cada uno de ellos deba responder, si fuesen varios.
+No se impondrán nunca las costas a los procesados que fueren absueltos.
+3.º En condenar a su pago al querellante particular o actor civil.
+Serán éstos condenados al pago de las costas cuando resultare de las actuaciones que han obrado con temeridad o mala fe.
+
+Artículo 241.
+Las costas consistirán:
+1.º En el reintegro del papel sellado empleado en la causa.
+2.º En el pago de los derechos de Arancel.
+3.º En el de los honorarios devengados por los Abogados y peritos.
+4.º En el de las indemnizaciones correspondientes a los testigos que las hubiesen reclamado, si fueren de abono, y en los demás gastos que se hubiesen ocasionado en la instrucción de la causa.
+
+Artículo 242.
+Cuando se declaren de oficio las costas no habrá lugar al pago de las cantidades a que se refiere los números 1 y 2 del artículo anterior.
+Los Procuradores y Abogados que hubiesen representado y defendido a cualquiera de las partes, y los Peritos y testigos que hubiesen declarado a su instancia, podrán exigir de aquélla, si no se le hubiere reconocido el derecho a la asistencia jurídica gratuita, el abono de los derechos, honorarios e indemnizaciones que les correspondieren, reclamándolos del Juez o Tribunal que conociese de la causa.
+Se procederá a su exacción por la vía de apremio si, presentadas las respectivas reclamaciones y hechas saber a las partes, no pagasen éstas en el término prudencial que el Secretario judicial señale, ni tacharen aquéllas de indebidas o excesivas. En este último caso se procederá con arreglo a lo dispuesto en la Ley de Enjuiciamiento Civil.
+El Secretario judicial que interviniere en la ejecución de la sentencia hará la tasación de las costas de que habla el número 1 y 2 del artículo anterior. Los honorarios de los Abogados y Peritos se acreditarán por minutas firmadas por los que los hubiesen devengado. Las indemnizaciones de los testigos se computarán por la cantidad que oportunamente se hubiese fijado en la causa. Los demás gastos serán regulados por el Secretario judicial, con vista de los justificantes.
+Se modifica por el art. 2.32 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 243.
+Hechas la tasación y regulación de costas, se dará vista al Ministerio fiscal y a la parte condenada al pago, para que manifiesten lo que tengan por conveniente en el término de tres días.
+
+Artículo 244.
+Transcurrido el plazo establecido en el artículo anterior sin haber sido impugnada la tasación de costas practicada, o tachadas de indebidas o excesivas alguna de las partidas de honorarios, se procederá con arreglo a lo dispuesto en la Ley de Enjuiciamiento Civil.
+Se modifica por el art. 2.33 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 245.
+Aprobadas o reformadas la tasación y regulación, se procederá a hacer efectivas las costas por la vía de apremio establecida en la Ley de Enjuiciamiento Civil con los bienes de los que hubiesen sido condenados a su pago.
+
+Artículo 246.
+Si los bienes del penado no fuesen bastantes para cubrir todas las responsabilidades pecuniarias, se procederá, para el orden y preferencia de pago, con arreglo a lo establecido en los artículos respectivos del Código Penal.
+
+Artículo 615.
+Cuando en la instrucción del sumario aparezca indicada la existencia de la responsabilidad civil de un tercero con arreglo a los artículos respectivos del Código Penal, o por haber participado alguno por título lucrativo de los efectos del delito, el Juez, a instancia del actor civil, exigirá fianza a la persona contra quien resulte la responsabilidad. Si no se prestase, el Secretario judicial embargará con arreglo a lo dispuesto en el Título IX de este libro los bienes que sean necesarios.
+Se modifica por el art. 2.69 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 616.
+La persona a quien se exigiere la fianza o cuyos bienes fueren embargados podrá, durante el sumario, manifestar por escrito las razones que tenga para que no se la considere civilmente responsable y las pruebas que pueda ofrecer para el mismo objeto.
+
+Artículo 617.
+El Secretario judicial dará vista del escrito a la parte a quien interese, y ésta lo evacuará en el término de tres días, proponiendo también las pruebas que deban practicarse en apoyo de su pretensión.
+Se modifica por el art. 2.70 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 618.
+Seguidamente, el Juez decretará la práctica de las pruebas propuestas, y resolverá sobre las pretensiones formuladas siempre que pudiere hacerlo sin retraso ni perjuicio del objeto principal de la instrucción.
+
+Artículo 619.
+Para todo lo relativo a la responsabilidad civil de un tercero y a los incidentes a que diere lugar la ocupación y en su día la restitución de cosas que se hallaren en su poder se formará pieza separada, pero sin que por ningún motivo se entorpezca ni suspenda el curso de la instrucción.
+
+Artículo 620.
+Lo dispuesto en los artículos anteriores se observará también respecto a cualquier pretensión que tuviere por objeto la restitución a su dueño de alguno de los efectos e instrumentos del delito que se hallaren en poder de un tercero.
+La restitución a su dueño de los instrumentos y objetos del delito no podrá verificarse en ningún caso hasta después que se haya celebrado el juicio oral, excepto en el previsto en el artículo 844 de esta Ley.
+
+Artículo 621.
+Los autos dictados en estos incidentes se llevarán a efecto, sin perjuicio de que las partes a quienes perjudiquen puedan reproducir sus pretensiones en el juicio oral, o de la acción civil correspondiente, que podrán entablar en otro caso.
+
+## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:2212ec5eaf6e · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
+
+Artículo 621 bis.
+1. En los delitos contra la Hacienda Pública, cuando la Administración Tributaria hubiera dictado un acto de liquidación, la existencia del procedimiento penal no paralizará la actuación administrativa y podrán iniciarse las actuaciones dirigidas al cobro salvo que el Juez, de oficio o a instancia de parte, hubiere acordado la suspensión de las actuaciones de ejecución conforme a lo dispuesto en el artículo 305.5 del Código Penal.
+2. Solicitada la suspensión de la ejecución del acto de liquidación, el Juez o Tribunal, previa audiencia por el plazo de diez días al Ministerio Fiscal y a la Administración perjudicada, resolverá mediante auto, en el plazo de diez días, si accede a la suspensión solicitada, en cuyo caso habrá de fijar el alcance de la garantía que haya de prestarse y el plazo para hacerlo, que en ningún caso excederá de dos meses, salvo que concurran las circunstancias señaladas en el apartado 6.
+3. La garantía así prestada deberá cubrir suficientemente el importe resultante de la liquidación administrativa practicada, los intereses de demora que genere la suspensión y los recargos que procederían en caso de ejecución de la misma.
+4. El auto de concesión de la suspensión quedará sin efecto de forma automática y sin necesidad de pronunciamiento judicial ulterior, si transcurrido el plazo señalado en el apartado 2 para la formalización de la garantía, ésta no hubiese tenido lugar.
+5. La suspensión sólo afectará al procedimiento seguido frente al encausado respecto del que se haya acordado y las actuaciones de cobro dirigidas frente al resto de encausados no se paralizarán hasta que la deuda resulte pagada o garantizada en su totalidad por el obligado tributario.
+6. Si no se pudiese prestar garantía en todo o en parte, excepcionalmente el Juez podrá acordar la suspensión con dispensa total o parcial de garantías si apreciare que la ejecución pudiese ocasionar daños irreparables o de muy difícil reparación.
+7. Contra los autos que resuelvan la solicitud de suspensión del acto de liquidación cabrá recurso de apelación, en un solo efecto.
+Se añade por la disposición final 1.2 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#dfprimera.
+
+Artículo 621 ter.
+1. La suspensión producirá efectos desde que, dictado el auto a que se refiere el artículo anterior, resulte constituida debidamente la garantía correspondiente conforme a lo dispuesto en el artículo anterior, en cuyo caso se entenderán retrotraídos sus efectos al momento de su solicitud, sin perjuicio de lo dispuesto en los apartados siguientes de éste artículo.
+2. Si, como consecuencia de las actuaciones desarrolladas por la Administración, hubiesen resultado embargados, bienes o derechos del encausado con anterioridad a la fecha del auto por el que se acuerde la suspensión, dichos embargos mantendrán su eficacia durante el plazo concedido a dicho encausado para formalizar la garantía que cubra las cantidades a que se refiere el apartado 3 del artículo anterior o, en su caso, las que le resulten exigibles al mismo.
+En todo caso el Ministerio Fiscal o la Administración perjudicada podrán solicitar al Tribunal que se constituyan como garantía a efectos de la suspensión, los embargos ya realizados o derechos reales que puedan constituirse sobre los bienes afectados por los mismos, de considerarse que dichos bienes garantizan de forma más adecuada el cobro que las garantías ofrecidas por el encausado. Particularmente, podrá hacerse tal solicitud cuando la suspensión se hubiese solicitado con dispensa total o parcial de garantías.
+En el supuesto en que se hubiese acordado la suspensión con dispensa total o parcial de garantías, mantendrán su eficacia los ingresos realizados que hubiesen minorado las cuantías adeudadas, sin que los mismos resulten afectados por la retroacción a que se refiere el apartado 1 del presente artículo.
+3. La Administración no podrá proceder a la enajenación de los bienes y derechos embargados en el curso del procedimiento de apremio hasta que la sentencia condenatoria que confirme total o parcialmente la liquidación, sea firme, salvo en los supuestos que a continuación se indican, en los que la enajenación deberá autorizarse por el Tribunal.
+a) Cuando sean perecederos.
+b) Si su propietario hiciera abandono de ellos o, debidamente requerido sobre el destino del efecto judicial, no haga manifestación alguna.
+c) De ser los gastos de conservación y depósito superiores al valor del objeto en sí.
+d) Cuando su conservación pueda resultar peligrosa para la salud o seguridad pública.
+e) Si se depreciaren por el transcurso del tiempo, aun cuando no sufran deterioro.
+No serán susceptibles de enajenación los efectos que tengan el carácter de piezas de convicción y los que deban quedar a expensas del procedimiento, salvo que encuentren comprendidos en los supuestos a) y c) anteriores.
+4. Una vez acordada la suspensión, con o sin garantía, podrá ser modificada o revocada durante el curso del proceso si cambiaran las circunstancias en virtud de las cuales se hubiera adoptado.
+Se añade por la disposición final 1.2 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#dfprimera.
+
+## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:df2b52f405b5 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 795.
 1. Sin perjuicio de lo establecido para los demás procesos especiales, el procedimiento regulado en este Título se aplicará a la instrucción y al enjuiciamiento de delitos castigados con pena privativa de libertad que no exceda de cinco años, o con cualesquiera otras penas, bien sean únicas, conjuntas o alternativas, cuya duración no exceda de diez años, cualquiera que sea su cuantía, siempre que el proceso penal se incoe en virtud de un atestado policial y que la Policía Judicial haya detenido a una persona y la haya puesto a disposición del Juzgado de guardia o que, aun sin detenerla, la haya citado para comparecer ante el Juzgado de guardia por tener la calidad de denunciado en el atestado policial y, además, concurra cualquiera de las circunstancias siguientes:
@@ -27,8 +120,8 @@ Téngase en cuenta que esta actualización, que añade las letras i) y j), estab
 4. En todo lo no previsto expresamente en el presente Título se aplicarán supletoriamente las normas del Título II de este mismo Libro, relativas al procedimiento abreviado.
 Se añaden las letras i) y j) al apartado 1.2ª, con efectos de 3 de abril de 2025, por el art. 20.15 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se modifica la regla 2ª del apartado 1 por la disposición final 1.2.l) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se modifica por el art. 2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
-## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:190a8f7b0319 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:190a8f7b0319 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 796.
 1. Sin perjuicio de cuanto se establece en el Título III del Libro II y de las previsiones del capítulo II del Título II de este Libro, la Policía Judicial deberá practicar en el tiempo imprescindible y, en todo caso, durante el tiempo de la detención, las siguientes diligencias:
@@ -49,8 +142,8 @@ Todo conductor podrá solicitar prueba de contraste consistente en análisis de 
 Lo dispuesto en este apartado se entiende sin perjuicio de dar conocimiento inmediatamente al juez de guardia y al Ministerio Fiscal de la comisión del hecho y de la continuación de las investigaciones para su debida constancia.
 Se modifica el apartado 1.7 por la disposición final 1.4 de la Ley Orgánica 5/2010, de 22 de junio. Ref. BOE-A-2010-9953. Se modifica la regla 4ª del apartado 1 y se añade el apartado 4 por la disposición final 1.2.m) y .n) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se modifica por el art. 2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
-## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:80387ba606ba · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:80387ba606ba · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 797.
 1. El juzgado de guardia, tras recibir el atestado policial, junto con los objetos, instrumentos y pruebas que, en su caso, lo acompañen, incoará, si procede, diligencias urgentes. Contra este auto no cabrá recurso alguno. Sin perjuicio de las demás funciones que tiene encomendadas, practicará, cuando resulten pertinentes, las siguientes diligencias, en el orden que considere más conveniente o aconsejen las circunstancias, con la participación activa del Ministerio Fiscal:
@@ -80,8 +173,8 @@ No obstante el detenido, si lo hubiere, habrá de ser puesto a disposición del 
 3. Para la realización de las citaciones antes referidas, la Policía Judicial fijará el día y la hora de la comparecencia coordinadamente con el Juzgado de Violencia sobre la Mujer. A estos efectos el Consejo General del Poder Judicial, de acuerdo con lo establecido en el artículo 110 de la Ley Orgánica del Poder Judicial, dictará los Reglamentos oportunos para asegurar esta coordinación.
 Se añade por el art. 54 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Redactado conforme a la corrección de errores publicada en BOE núm. 87, de 12 de abril de 2005. Ref. BOE-A-2005-5835.
 
-## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:3aa622b64aa9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:3aa622b64aa9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 798.
 1. A continuación, el Juez oirá a las partes personadas y al Ministerio Fiscal sobre cuál de las resoluciones previstas en el apartado siguiente procede adoptar. Además, las partes acusadoras y el Ministerio Fiscal podrán solicitar cualesquiera medidas cautelares frente al investigado o, en su caso, frente al responsable civil, sin perjuicio de las que se hayan podido adoptar anteriormente.
@@ -97,8 +190,8 @@ Artículo 799.
 2. No obstante lo dispuesto, en aquellos partidos judiciales en que el servicio de guardia no sea permanente y tenga una duración superior a veinticuatro horas, el plazo establecido en el apartado anterior podrá prorrogarse por el Juez por un período adicional de setenta y dos horas en aquellas actuaciones en las que el atestado se hubiera recibido dentro de las cuarenta y ocho anteriores a la finalización del servicio de guardia.
 Se modifica por el art. 2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
-## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:a219884dc42b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:a219884dc42b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 800.
 1. Cuando el Juez de guardia hubiere acordado continuar este procedimiento, en el mismo acto oirá al Ministerio Fiscal y a las partes personadas para que se pronuncien sobre si procede la apertura del juicio oral o el sobreseimiento y para que, en su caso, soliciten o se ratifiquen en lo solicitado respecto de la adopción de medidas cautelares. En todo caso, si el Ministerio Fiscal y el acusador particular, si lo hubiera, solicitaren el sobreseimiento, el Juez procederá conforme a lo previsto en el artículo 782. Cuando el Ministerio Fiscal o la acusación particular soliciten la apertura del juicio oral, el Juez de guardia procederá conforme a lo previsto en el apartado 1 del artículo 783, resolviendo mediante auto lo que proceda. Cuando se acuerde la apertura del juicio oral, dictará en forma oral auto motivado, que deberá documentarse y no será susceptible de recurso alguno.
@@ -112,8 +205,8 @@ También se acordará la práctica de las citaciones propuestas por el Ministeri
 7. En todo caso, las partes podrán solicitar al Juzgado de guardia, que así lo acordará, la citación de testigos o peritos que tengan la intención de proponer para el acto del juicio, sin perjuicio de la decisión que sobre la admisión de pruebas adopte el órgano enjuiciador.
 Se modifican los apartados 2 y 3 por el art. 2.114 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica por el art. 2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621.
 
-## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:bc506bf951cc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:bc506bf951cc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 801.
 1. Sin perjuicio de la aplicación en este procedimiento del artículo 787, el acusado podrá prestar su conformidad ante el juzgado de guardia y dictar éste sentencia de conformidad, cuando concurran los siguientes requisitos:
@@ -133,8 +226,8 @@ Artículo 802.
 Téngase en cuenta que esta actualización, establecida por el art. 20.16 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "1. El juicio oral se desarrollará en los términos previstos por los artículos 786 a 788. 2. En el caso de que, por motivo justo valorado por el Juez, no pueda celebrarse el juicio oral en el día señalado, o de que no pueda concluirse en un solo acto, señalará fecha para su celebración o continuación el día más inmediato posible y, en todo caso, dentro de los quince siguientes, teniendo en cuenta las necesidades de la agenda programada de señalamientos y las demás circunstancias contenidas en el artículo 182.4 de la Ley de Enjuiciamiento Civil y artículo 785 de la presente Ley, lo que se hará saber a los interesados. 3. La sentencia se dictará dentro de los tres días siguientes a la terminación de la vista, en los términos previstos por el artículo 789."
 Se modifica, con efectos de 3 de abril de 2025, por el art. 20.16 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se modifica el apartado 2 por el art. 2.116 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica por el art. 2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se deroga por la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621.
 
-## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:2376ae5d16dc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:2376ae5d16dc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 803.
 1. Frente a la sentencia dictada por el Juzgado de lo Penal podrá interponerse recurso de apelación, que se sustanciará conforme a lo previsto en los artículos 790 a 792, con las siguientes especialidades:
@@ -187,8 +280,8 @@ Si el encausado carece de asistencia letrada se le designará abogado de oficio 
 Para que la comparecencia pueda celebrarse, la solicitud de designación de abogado de oficio debe realizarse en el término de cinco días hábiles antes de la fecha para la que esté señalada.
 Se añade por el art. único.9 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
-## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:09a8b88eb0ca · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:09a8b88eb0ca · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 803 bis h. Comparecencia.
 1. Para la aceptación de la propuesta de sanción el encausado habrá de comparecer en el juzgado de instrucción asistido de letrado.
@@ -229,8 +322,8 @@ Artículo 803 ter c. Notificación e impugnación de la sentencia.
 La sentencia en la que se acuerde el decomiso será notificada a la persona afectada por el mismo aunque no hubiera comparecido en el proceso, sin perjuicio de lo dispuesto en el apartado 2 del artículo 803 ter a. La persona afectada podrá interponer contra la sentencia los recursos previstos en esta ley, aunque deberá circunscribir su recurso a los pronunciamientos que afecten directamente a sus bienes, derechos o situación jurídica, y no podrá extenderlo a las cuestiones relacionadas con la responsabilidad penal del encausado.
 Se añade por el art. único.10 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
-## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:329622fba59d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:329622fba59d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 803 ter d. Incomparecencia del tercero afectado por el decomiso.
 1. La incomparecencia del tercero afectado por el decomiso que fue citado de conformidad con lo dispuesto en esta ley tendrá como efecto su declaración en rebeldía. La rebeldía del tercero afectado se regirá por las normas establecidas por la Ley de Enjuiciamiento Civil respecto al demandado rebelde, incluidas las previstas para las notificaciones, los recursos frente a la sentencia y la rescisión de la sentencia firme a instancia del rebelde, si bien, en caso de rescisión de la sentencia, la misma se limitará a los pronunciamientos que afecten directamente al tercero en sus bienes, derechos o situación jurídica. En tal caso, se remitirá certificación al tribunal que hubiera dictado sentencia en primera instancia, si es distinto al que hubiera dictado la sentencia rescindente y, a continuación, se seguirán las reglas siguientes:
@@ -279,8 +372,8 @@ Artículo 803 ter k. Comparecencia del encausado rebelde o con la capacidad modi
 2. La comparecencia en el procedimiento de decomiso autónomo del encausado con la capacidad modificada judicialmente para comparecer en el proceso penal suspendido se regirá por las normas de la Ley de Enjuiciamiento Civil.
 Se añade por el art. único.10 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
-## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:9c32f55316b1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_012` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:9c32f55316b1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 803 ter l. Demanda de solicitud de decomiso autónomo.
 1. La demanda de decomiso autónomo se presentará por escrito que expresará en apartados separados y numerados:
@@ -332,8 +425,8 @@ Las autoridades y funcionarios de quienes el Ministerio Fiscal recabase su colab
 3. Asimismo, el Ministerio Fiscal podrá dirigirse a las entidades financieras, organismos y registros públicos y personas físicas o jurídicas para que faciliten, en el marco de su normativa específica, la relación de bienes o derechos del ejecutado de los que tengan constancia.
 Se añade por el art. único.10 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
-## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:673904896d66 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_013` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:673904896d66 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 803 ter r. Recursos y revisión de la sentencia firme.
 1. Son aplicables en el procedimiento de decomiso autónomo las normas reguladoras de los recursos aplicables al proceso penal abreviado.
@@ -354,8 +447,8 @@ a) se descubra la existencia de bienes, efectos o ganancias a los que deba exten
 b) no se haya resuelto anteriormente sobre la procedencia del decomiso de los mismos.
 Se añade por el art. único.10 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
-## Ficha `sub_div_012` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:a2e31ad74388 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_014` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:a2e31ad74388 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 962.
 1. Cuando la Policía Judicial tenga noticia de un hecho que presente los caracteres de delito leve de lesiones o maltrato de obra, de hurto flagrante, de amenazas, de coacciones o de injurias, cuyo enjuiciamiento corresponda al Juzgado de Instrucción al que se debe entregar el atestado o a otro del mismo partido judicial, procederá de forma inmediata a citar ante el Juzgado de Guardia a los ofendidos y perjudicados, al denunciante, al denunciado y a los testigos que puedan dar razón de los hechos. Al hacer dicha citación se apercibirá a las personas citadas de las respectivas consecuencias de no comparecer ante el Juzgado de guardia. Asimismo, se les apercibirá de que podrá celebrarse el juicio de forma inmediata en el Juzgado de guardia, incluso aunque no comparezcan, y de que han de comparecer con los medios de prueba de que intenten valerse. Al denunciante y al ofendido o perjudicado se les informará de sus derechos en los términos previstos en los artículos 109, 110 y 967.
@@ -368,8 +461,8 @@ Téngase en cuenta que esta última actualización del apartado 1 establecida po
 A estos efectos el Consejo General del Poder Judicial, de acuerdo con lo establecido en el artículo 110 de la Ley Orgánica del Poder Judicial, dictará los Reglamentos oportunos para asegurar esta coordinación.
 Se modifica el apartado 1 por la disposición final 2.9 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. Se añade el apartado 5 por el art. 56 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica el apartado 1 por la disposición final 1.2.q) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se modifican los apartados 1 y 2 por la disposición adicional única.1 y 2 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614. Se modifica por el art. 3 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
-## Ficha `sub_div_013` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e167ca0cb574 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_015` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:e167ca0cb574 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 963.
 1. Recibido el atestado conforme a lo previsto en el artículo anterior, si el juez estima procedente la incoación del juicio, adoptará alguna de las siguientes resoluciones:
@@ -383,8 +476,8 @@ El sobreseimiento del procedimiento será notificado a los ofendidos por el deli
 Téngase en cuenta que esta última actualización establecida por la disposición final 2.10 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. entra en vigor el 1 de julio de 2015. Redacción anterior: "1. Recibido el atestado conforme a lo previsto en el artículo anterior, si el Juez de guardia estima procedente la incoación de juicio de faltas, decidirá la inmediata celebración del juicio en el caso de que hayan comparecido las personas citadas o de que, aun no habiendo comparecido alguna de ellas, el Juzgado reputare innecesaria su presencia. Asimismo, para acordar la inmediata celebración del juicio, el Juzgado de guardia tendrá en cuenta si ha de resultar imposible la práctica de algún medio de prueba que se considere imprescindible. 2. Para acordar la celebración inmediata del juicio de faltas, será necesario que el asunto le corresponda al Juzgado de guardia en virtud de las normas de competencia y de reparto."
 Se modifica por la disposición final 2.10 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. Se suprime el apartado 2 y se reenumera el apartado 3 como 2 por la disposición adicional única.3 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614. Se modifica por el art. 3 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
-## Ficha `sub_div_014` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:46b8d33b1bb0 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_016` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:46b8d33b1bb0 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 964.
 1. En los supuestos no contemplados por el artículo 962, cuando la Policía Judicial tenga noticia de un hecho que presente los caracteres de algún delito leve, formará de manera inmediata el correspondiente atestado que remitirá sin dilación al Juzgado de guardia salvo para aquellos supuestos exceptuados en el artículo 284 de esta ley. Dicho atestado recogerá las diligencias practicadas, así como el ofrecimiento de acciones al ofendido o perjudicado, practicado conforme a los artículos 109, 110 y 967, y la designación, si disponen de ellos, de una dirección de correo electrónico y un número de teléfono a los que serán remitidas las comunicaciones y notificaciones que deban realizarse. Si no los pudieran facilitar o lo solicitaren expresamente, las notificaciones les serán remitidas por correo ordinario al domicilio que designen.
@@ -396,8 +489,8 @@ b) Acordará celebrar de forma inmediata el juicio si, estando identificado el d
 3. Las citaciones se harán al Ministerio Fiscal, salvo que el delito leve fuere perseguible sólo a instancia de parte, al querellante o denunciante, si lo hubiere, al denunciado y a los testigos y peritos que puedan dar razón de los hechos. Al practicar las citaciones, se apercibirá a las personas citadas de las respectivas consecuencias de no comparecer ante el Juzgado de guardia, se les informará que podrá celebrarse el juicio aunque no asistan, y se les indicará que han de comparecer con los medios de prueba de que intenten valerse. Asimismo, se practicarán con el denunciado las actuaciones señaladas en el apartado 2 del artículo 962.
 Se modifica el apartado 1 por el art. único.16 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726. Se modifica por la disposición final 2.11 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. Se modifica el apartado 1 por la disposición adicional única.4 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614. Se modifica por el art. 3 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
-## Ficha `sub_div_015` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:b9d56a5b54a6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_017` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:b9d56a5b54a6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 965.
 1. Si no fuere posible la celebración del juicio durante el servicio de guardia, se seguirán las reglas siguientes:
@@ -420,8 +513,8 @@ Sin perjuicio de lo dispuesto en el párrafo anterior, para el enjuiciamiento de
 Téngase en cuenta que esta última actualización del apartado 1, establecida por el art. único.20 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725., entra en vigor el 6 de diciembre de 2015, según determina la disposición final 4 de la citada ley orgánica. Redacción anterior: "1. En las citaciones que se efectúen al denunciante, al ofendido o perjudicado y al imputado para la celebración del juicio, se les informará de que pueden ser asistidos por abogado si lo desean y de que deberán acudir al juicio con los medios de prueba de que intenten valerse. A la citación del imputado se acompañará copia de la querella o de la denuncia que se haya presentado."
 Se modifica el apartado 1 por el art. único.20 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica el apartado 1 por la disposición final 2.14 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. Se modifica por el art. 3 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
-## Ficha `sub_div_016` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:d66b2e0972e1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_018` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:d66b2e0972e1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 968.
 En el caso de que por motivo justo no pueda celebrarse el juicio oral en el día señalado o de que no pueda concluirse en un solo acto, el Secretario judicial señalará para su celebración o continuación el día más inmediato posible y, en todo caso, dentro de los siete siguientes, haciéndolo saber a los interesados.
@@ -451,8 +544,8 @@ Artículo 973.
 Téngase en cuenta que esta última actualización del apartado 2 establecida por la disposición final 2.16 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. entra en vigor el 1 de julio de 2015. Redacción anterior: "2. La sentencia se notificará a los ofendidos y perjudicados por la falta, aunque no se hayan mostrado parte en el procedimiento. En la notificación se hará constar los recursos procedentes contra la resolución comunicada, así como el plazo para su presentación y órgano judicial ante quien deba interponerse."
 Se modifica el apartado 2 por la disposición final 2.16 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. Se modifica por el art. 3 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
-## Ficha `sub_div_017` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:9717ef48db94 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_019` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:9717ef48db94 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 974.
 1. La sentencia se llevará a efecto inmediatamente transcurrido el término fijado en el párrafo tercero del artículo 212, si no hubiere apelado ninguna de las partes y hubiere transcurrido, también, el plazo de impugnación para los ofendidos y perjudicados no comparecidos en el juicio.
@@ -500,8 +593,8 @@ Hecha esta declaración, se procederá a ejecutar la sentencia aunque el reo est
 Cuando el culpable de varias infracciones penales haya sido condenado en distintos procesos por hechos que pudieron ser objeto de uno solo, conforme a lo previsto en el artículo 17 de esta Ley, el Juez o Tribunal que hubiera dictado la última sentencia, de oficio, a instancia del Ministerio Fiscal o del condenado, procederá a fijar el límite del cumplimiento de las penas impuestas conforme a lo dispuesto en el artículo 76 del Código Penal. Para ello, el Secretario judicial reclamará la hoja histórico-penal del Registro central de penados y rebeldes y testimonio de las sentencias condenatorias y previo dictamen del Ministerio Fiscal, cuando no sea el solicitante, el Juez o Tribunal dictará auto en el que se relacionarán todas las penas impuestas al reo, determinando el máximo de cumplimiento de las mismas. Contra tal auto podrán el Ministerio Fiscal y el condenado interponer recurso de casación por infracción de Ley.
 Se modifica el párrafo tercero por el art. 2.150 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
-## Ficha `sub_div_018` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:650927ed59a0 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_020` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:650927ed59a0 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 988 bis.
 1. El juez o tribunal dará traslado del auto de incoación de la ejecutoria a la representación de cada uno de los condenados para que, en el plazo de diez días, se pronuncien en un mismo escrito sobre las siguientes circunstancias:
@@ -523,8 +616,8 @@ Si fueran impugnadas por alguna de las partes, se dará traslado al resto para a
 Téngase en cuenta que este artículo, añadido por el art. 20.17 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1.
 Se añade, con efectos desde el 3 de abril de 2025, por el art. 20.17 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2
 
-## Ficha `sub_div_019` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e1173ddf32d9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_021` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:e1173ddf32d9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 989.
 1. Los pronunciamientos sobre responsabilidad civil serán susceptibles de ejecución provisional con arreglo a lo dispuesto en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
@@ -550,8 +643,8 @@ Los confinados que se supongan en estado de demencia serán constituidos en obse
 Artículo 992.
 Consignada la gravedad de la sospecha, el Comandante del presidio dará cuenta inmediatamente, con copia literal del expediente instruido, al Presidente del Tribunal sentenciador de que procedan los confinados, sin perjuicio de ponerlo en conocimiento de la Dirección General de Establecimientos Penales.
 
-## Ficha `sub_div_020` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:715cce3d2800 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:47:56.270150 -->
+## Ficha `sub_div_022` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:715cce3d2800 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:53:36.348039 -->
 
 Artículo 993.
 El Presidente pasará el expediente a que se refiere el artículo anterior al Tribunal sentenciador, el cual, con preferencia, oirá al Fiscal y al acusador particular de la causa, si lo hubiere, y dándose intervención y audiencia al defensor del penado, o nombrándosele de oficio para este caso si no lo tuviese, acordará la instrucción más amplia y formal sobre los hechos y el estado físico y moral de los pacientes, por los mismos medios legales de prueba que se hubieran empleado si el incidente hubiese ocurrido durante el seguimiento de la causa, comisionando al efecto al Juez de instrucción del partido en que se hallen los confinados.

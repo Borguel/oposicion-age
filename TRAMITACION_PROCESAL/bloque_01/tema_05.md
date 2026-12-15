@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 15
 
 ## Ficha `sub_div_001` — Tratado de la Unión Europea (TUE)
-<!-- hash:d5955d3c51f7 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_001 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:d5955d3c51f7 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_001 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 13  
 1. La Unión dispone de un marco institucional que tiene como finalidad promover sus valores, 
@@ -28,7 +28,7 @@ Unión Europea.
 Social y por un Comité de las Regiones que ejercerán funciones consultivas.
 
 ## Ficha `sub_div_002` — Tratado de la Unión Europea (TUE)
-<!-- hash:1b9bd84f0717 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_002 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:1b9bd84f0717 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_002 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 15  
 1. El Consejo Europeo dará a la Unión los impulsos necesarios para su desarrollo y definirá sus 
@@ -59,7 +59,7 @@ Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad
 El Presidente del Consejo Europeo no podrá ejercer mandato nacional alguno.
 
 ## Ficha `sub_div_003` — Tratado de la Unión Europea (TUE)
-<!-- hash:d77e0c7a8aa7 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_003 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:d77e0c7a8aa7 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_003 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 16  
 1. El Consejo ejercerá conjuntamente con el Parlamento Europeo la función legislativa y la función 
@@ -99,7 +99,7 @@ rotación igual, de conformidad con las condiciones establecidas en el artículo
 Funcionamiento de la Unión Europea.ES C 202/24 Diario Oficial de la Unión Europea 7.6.2016
 
 ## Ficha `sub_div_004` — Tratado de la Unión Europea (TUE)
-<!-- hash:2b735a24e395 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_004 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:2b735a24e395 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_004 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 17  
 1. La Comisión promoverá el interés general de la Unión y tomará las iniciativas adecuadas con 
@@ -164,7 +164,7 @@ Comisión deberán dimitir colectivamente de sus cargos y el Alto Representante 
 Asuntos Exteriores y Política de Seguridad deberá dimitir del cargo que ejerce en la Comisión.
 
 ## Ficha `sub_div_005` — Tratado de la Unión Europea (TUE)
-<!-- hash:4572c1dde813 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_005 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:4572c1dde813 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_005 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 18  
 1. El Consejo Europeo nombrará por mayoría cualificada, con la aprobación del Presidente de la 
@@ -184,7 +184,7 @@ los procedimientos por los que se rige el funcionamiento de la Comisión en la m
 sea compatible con los apartados 2 y 3.
 
 ## Ficha `sub_div_006` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:1a073252fc74 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_006 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:1a073252fc74 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_006 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 235  
 1. En caso de votación, cada miembro del Consejo Europeo podrá actuar en representación de 
@@ -213,7 +213,7 @@ SECCIÓN TERCERA
 EL CONSEJO
 
 ## Ficha `sub_div_007` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:3cee740d26cf · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_007 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:3cee740d26cf · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_007 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 237  
 (antiguo artículo 204 TCE)  
@@ -288,7 +288,7 @@ SECCIÓN CUARTA
 LA COMISIÓN
 
 ## Ficha `sub_div_008` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:34a1b9345fa3 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_008 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:34a1b9345fa3 · fuente: Copia de Temario GACE/bloque_02/tema_02/sub_div_008 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 244  
 De conformidad con el apartado 5 del artículo 17 del Tratado de la Unión Europea, los miembros 
@@ -367,7 +367,7 @@ SECCIÓN QUINTA
 EL TRIBUNAL DE JUSTICIA DE LA UNIÓN EUROPEA
 
 ## Ficha `sub_div_009` — Tratado de la Unión Europea (TUE)
-<!-- hash:180415ae5e8f · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_001 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:180415ae5e8f · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_001 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 14  
 1. El Parlamento Europeo ejercerá conjuntamente con el Consejo la función legislativa y la función 
@@ -386,7 +386,7 @@ secreto, para un mandato de cinco años.
 4. El Parlamento Europeo elegirá a su Presidente y a la Mesa de entre sus diputados.
 
 ## Ficha `sub_div_010` — Tratado de la Unión Europea (TUE)
-<!-- hash:b399304fff7a · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_002 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:b399304fff7a · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_002 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 19  
 1. El Tribunal de Justicia de la Unión Europea comprenderá el Tribunal de Justicia, el Tribunal 
@@ -412,7 +412,7 @@ TÍTULO IV
 DISPOSICIONES SOBRE LAS COOPERACIONES REFORZADAS
 
 ## Ficha `sub_div_011` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:e978a4c191be · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_003 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:e978a4c191be · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_003 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 223  
 (antiguo artículo 190, apartados 4 y 5, TCE)  
@@ -549,7 +549,7 @@ SECCIÓN SEGUNDA
 EL CONSEJO EUROPEO
 
 ## Ficha `sub_div_012` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:51c5692025e8 · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_004 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:51c5692025e8 · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_004 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 251  
 (antiguo artículo 221 TCE)  
@@ -673,7 +673,7 @@ Si el Estado de que se trate no se atuviere a este dictamen en el plazo determin
 ésta podrá recurrir al Tribunal de Justicia de la Unión Europea.ES C 202/160 Diario Oficial de la Unión Europea 7.6.2016
 
 ## Ficha `sub_div_013` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:b6385b4f6a8d · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_005 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:b6385b4f6a8d · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_005 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 259  
 (antiguo artículo 227 TCE)  
@@ -786,7 +786,7 @@ Esta obligación se entiende sin perjuicio de la que pueda resultar de la aplica
 del artículo 340.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/163
 
 ## Ficha `sub_div_014` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:4321dfced50b · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_006 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:4321dfced50b · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_006 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 267  
 (antiguo artículo 234 TCE)  
@@ -918,7 +918,7 @@ SECCIÓN SEXTA
 EL BANCO CENTRAL EUROPEO
 
 ## Ficha `sub_div_015` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:36f0d3386b6f · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_008 · ingesta: 2026-12-13T13:45:24.950148 -->
+<!-- hash:36f0d3386b6f · fuente: Copia de Temario GACE/bloque_02/tema_03/sub_div_008 · ingesta: 2026-12-13T22:50:19.815256 -->
 
 Artículo 285  
 (antiguo artículo 246 TCE)  

@@ -1,10 +1,10 @@
 # Los Cuerpos Generales (II): Situaciones administrativas. Ordenación de la actividad profesional. Provisión de puestos de trabajo. Régimen disciplinario.
 
 - Oposición: **AUXILIO_JUDICIAL** · bloque: `bloque_01` (Organización del Estado y de la Administración de Justicia) · tema: `tema_14`
-- Publicado: sí · fichas: 51
+- Publicado: sí · fichas: 57
 
 ## Ficha `sub_div_001` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:67b8578afc8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:67b8578afc8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 470.
 1. Este Libro tiene por objeto la determinación del estatuto jurídico, de conformidad con lo previsto en el artículo 122 de la Constitución Española, de los funcionarios que integran los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa, de Auxilio Judicial y de Ayudantes de Laboratorio del Instituto Nacional de Toxicología y Ciencias Forenses.
@@ -34,7 +34,7 @@ Artículo 474.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 18.2 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 ## Ficha `sub_div_002` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8aa433aa0854 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:8aa433aa0854 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 475.
 Los cuerpos de funcionarios a que se refiere el artículo anterior se clasificarán en:
@@ -52,7 +52,7 @@ El Cuerpo de Ayudantes de Laboratorio del Instituto Nacional de Toxicología y C
 Se modifica el tercer párrafo de la letra b) por el art. único.83 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Téngase en cuenta la disposición transitoria 7 de la citada Ley orgánica en cuanto a la dilación del requisito de especialidad en Medicina Forense. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ee0c0ba5cc7a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:ee0c0ba5cc7a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 476.
 1. Corresponde al Cuerpo de Gestión Procesal y Administrativa colaborar en la actividad procesal de nivel superior, así como la realización de tareas procesales propias.
@@ -72,7 +72,7 @@ k) Realizar todas aquellas funciones que legal o reglamentariamente se establezc
 Se modifican las letras g), h) e i) del apartado 1 por el art. 1.93 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.84 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade el apartado 5 por el art. 7.3 de la Ley Orgánica 9/2000, de 22 de diciembre. Ref. BOE-A-2000-23661
 
 ## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8f91f6d0b963 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:8f91f6d0b963 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 477.
 Corresponde con carácter general al Cuerpo de Tramitación Procesal y Administrativa la realización de cuantas actividades tengan carácter de apoyo a la gestión procesal, según el nivel de especialización del puesto desempeñado, bajo el principio de jerarquía y de conformidad con lo establecido en las relaciones de puestos de trabajo.
@@ -101,7 +101,7 @@ i) La realización de todas aquellas funciones que legal o reglamentariamente se
 Se modifica la letra i) por el art. 1.95 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2b8a055eaf8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:2b8a055eaf8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 479.
 1. Los Institutos de Medicina Legal y Ciencias Forenses son órganos técnicos adscritos al Ministerio de Justicia, o en su caso a aquellas Comunidades Autónomas con competencia en la materia, cuya misión principal es auxiliar a la Administración de Justicia en el ámbito de su disciplina científica y técnica.
@@ -123,7 +123,7 @@ f) La realización de funciones de investigación y colaboración que deriven de
 Se modifica por el art. único.86 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Téngase en cuenta la disposición transitoria 6 de la citada Ley orgánica para los casos en que no estén constituidos los Institutos de Medicina Legal y Ciencias Forenses. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:3699a32c1776 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:3699a32c1776 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 480.
 1. El Instituto Nacional de Toxicología y Ciencias Forenses es un órgano técnico adscrito al Ministerio de Justicia, cuya misión principal es auxiliar a la Administración de Justicia y contribuir a la unidad de criterio científico, a la calidad de la pericia analítica y al desarrollo de las ciencias forenses. Además, desarrollará las siguientes funciones:
@@ -148,7 +148,7 @@ Prestarán servicio, en los supuestos y condiciones que se establezcan en las re
 Se modifican los apartados 3 y 4 por la disposición final 4.5 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-4 Se modifica por el art. único.87 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 2 por el art. 6.2 de la Ley Orgánica 5/1997, de 4 de diciembre. Ref. BOE-A-1997-26034
 
 ## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ad1f5b4e8dec · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:ad1f5b4e8dec · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 481.
 1. En el Ministerio de Justicia existirá un Registro Central de personal funcionario al servicio de la Administración de Justicia, en el que se inscribirá a todo el personal funcionario de los Cuerpos al servicio de la Administración de Justicia y en el que se anotarán preceptivamente todos los actos que afecten a la vida administrativa de los mismos.
@@ -172,7 +172,7 @@ Artículo 482.
 Se modifica el apartado 3 por el art. único.32 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica el apartado 5 por el art. único.89 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 2.2 de la Ley Orgánica 8/2002, de 24 de octubre. Ref. BOE-A-2002-20822 Se modifica el apartado 1 por el art. 6.3 de la Ley Orgánica 5/1997, de 4 de diciembre. Ref. BOE-A-1997-26034
 
 ## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:c6f1ff582895 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:c6f1ff582895 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 483.
 1. De acuerdo con los principios contenidos en el artículo 103.1 de la Constitución Española, el personal funcionario de carrera será seleccionado con criterios de objetividad y con arreglo a los principios de igualdad, mérito, capacidad y también de publicidad.
@@ -200,7 +200,7 @@ La calificación obtenida servirá para fijar el orden de prelación. No obstant
 Se modifica el apartado 1 por el art. único.90 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:89ff4efd9305 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:89ff4efd9305 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 486.
 1. La elaboración de los temarios y de las bases de convocatoria por las que han de regirse los procesos selectivos para ingreso en los cuerpos de funcionarios a que se refiere este libro, se encomendará a una Comisión de Selección de Personal, que estará formada por:
@@ -228,7 +228,7 @@ Los puestos de trabajo que se oferten a los funcionarios de nuevo ingreso deber�
 Se modifica el apartado 3 por el art. único.35 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ad5a947df5d3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:ad5a947df5d3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 489.
 1. El Ministerio de Justicia o, en su caso, los órganos competentes de las Comunidades Autónomas que hayan recibido los traspasos de medios personales para el funcionamiento de la Administración de Justicia, podrán nombrar funcionarios interinos por necesidades del servicio, cuando no sea posible, con la urgencia exigida por las circunstancias, la prestación por funcionario de carrera y siempre que concurra alguna de las siguientes circunstancias:
@@ -254,7 +254,7 @@ d) Cualquier otra función de consulta o participación que reglamentariamente p
 Se añade por el art. único.37 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987
 
 ## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:dfe497f49f29 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:dfe497f49f29 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 490.
 1. Se garantiza la promoción interna, mediante el ascenso desde un cuerpo para cuyo ingreso se ha exigido determinada titulación a otro cuerpo para cuyo acceso se exige la titulación inmediata superior o, en el caso de los cuerpos especiales, mediante la posibilidad de acceder a las diferentes especialidades de un mismo cuerpo.
@@ -286,7 +286,7 @@ c) Por incapacidad permanente para el servicio.
 Se modifica por el art. 1.97 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:a0be26eed870 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:a0be26eed870 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 493.
 Podrán ser rehabilitados mediante el procedimiento que reglamentariamente se establezca:
@@ -329,7 +329,7 @@ f) De reunión.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:369bccf10f65 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:369bccf10f65 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 497.
 Los funcionarios de la Administración de Justicia están obligados a:
@@ -367,7 +367,7 @@ b) Por lo que se refiere a Cuerpos Generales:
 Se modifica la letra b) del apartado 3 por el art. único.94 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 2.4 de la Ley Orgánica 7/1992, de 20 de noviembre. Ref. BOE-A-1992-25817
 
 ## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e9e939d80899 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:e9e939d80899 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 499.
 1. La abstención del funcionario se comunicará por escrito motivado a quien sea competente para dictar la resolución que ponga término al pleito o causa en la respectiva instancia. En caso de ser estimada la abstención, será reemplazado en el proceso por quien legalmente deba sustituirle. De ser desestimada, habrá de continuar actuando en el asunto.
@@ -392,7 +392,7 @@ Los horarios que se establezcan deberán respetar en todo caso el horario de aud
 Se modifica el apartado 4 por el art. único.95 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 2.6 de la Ley Orgánica 7/1992, de 20 de noviembre. Ref. BOE-A-1992-25817
 
 ## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:f9dfe9e97298 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:f9dfe9e97298 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 501.
 1. El Consejo General del Poder Judicial, oídos el Ministerio de Justicia y las comunidades autónomas con competencias asumidas, así como los Colegios de Abogados y Procuradores de cada demarcación, determinará los órganos jurisdiccionales y otros servicios de la Administración de Justicia que han de permanecer en servicio de guardia, así como los horarios y las condiciones en que se realizará el mismo.
@@ -410,7 +410,7 @@ Artículo 503.
 Se modifica el apartado 1 por el art. 1.99 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 1 por el art. único.39 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Véase la disposición transitoria segunda de la citada Ley Orgánica. Se modifica por el art. único.26 de la Ley Orgánica 8/2012, de 27 de diciembre. Ref. BOE-A-2012-15648. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 21.4 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Se deroga el apartado 2 por la disposición derogatoria única de la Ley Orgánica 7/1992, de 20 de noviembre. Ref. BOE-A-1992-25817
 
 ## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:90db60982032 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:90db60982032 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 504.
 1. Por razón de matrimonio, los funcionarios tendrán derecho a una licencia de quince días de duración y se concederá con plenitud de derechos económicos.
@@ -441,7 +441,7 @@ Artículo 505.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:1860ffa3b6ff · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:1860ffa3b6ff · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 506.
 Los funcionarios de carrera de los cuerpos a los que se refiere este libro, pueden hallarse en alguna de las siguientes situaciones administrativas:
@@ -480,7 +480,7 @@ Artículo 508.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_018` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:12928ed29d39 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:12928ed29d39 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 509.
 1. Los funcionarios tendrán derecho a un período de excedencia no superior a tres años para atender al cuidado de cada hijo, tanto cuando sea por naturaleza como por adopción o acogimiento permanente o preadoptivo, a contar desde la fecha de nacimiento o, en su caso, de la resolución judicial o administrativa. La concesión de la excedencia estará condicionada a la previa declaración de no desempeñar otra actividad que impida o menoscabe el cuidado del hijo.
@@ -516,7 +516,7 @@ Artículo 513.
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_019` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ef38d6a4657b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:ef38d6a4657b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 514.
 1. Los funcionarios procedentes de situaciones administrativas con derecho a reserva de puesto de trabajo se reincorporarán al servicio activo en la forma y condiciones que se determinen por la autoridad competente para su concesión.
@@ -556,7 +556,7 @@ Artículo 518.
 Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_020` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:9a4fb59784ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:9a4fb59784ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 519.
 1. La cuantía de las retribuciones básicas será igual para cada uno de los cuerpos, con independencia del lugar de prestación de los servicios o del puesto que se desempeñe, y vendrán determinadas en la Ley de Presupuestos Generales del Estado para cada año, en función de la especialidad de los Cuerpos al servicio de la Administración de Justicia.
@@ -578,7 +578,7 @@ Artículo 520.
 Se modifica el apartado 1 por el art. 1.100 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. 1 de la Ley Orgánica 6/2021, de 28 de abril. Ref. BOE-A-2021-6944#ap Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_021` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:d0f988c8c9ae · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:d0f988c8c9ae · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 521.
 1. La ordenación del personal funcionario de los Cuerpos a que se refieren los libros V y VI y su integración en las distintas unidades u oficinas se realizará a través de las relaciones de puestos de trabajo que se aprueben y que, en todo caso, serán públicas.
@@ -624,7 +624,7 @@ En las relaciones de puestos de trabajo de las Oficinas de Registro Civil se ide
 Se modifica por el art. 1.101 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la letra A) del apartado 3 y la referencia a los "Secretarios judiciales" del apartado 2 por el art. único.99 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se suprime un inciso del apartado 3.A) por el art. único.5 de la Ley Orgánica 8/2011. de 21 de julio. Ref. BOE-A-2011-12627. Se modifica el apartado 2 y la letra A) del apartado 3 por el art. 1.18 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644.
 
 ## Ficha `sub_div_022` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:bdf0d6bff707 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:bdf0d6bff707 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 522.
 1. El Ministerio de Justicia elaborará y aprobará, previa negociación con las organizaciones sindicales más representativas, las relaciones de puestos de trabajo en que se ordenen los puestos de trabajo de las oficinas y unidades previstas en el artículo 520.1, correspondientes a su respectivo ámbito de actuación. La aprobación de las relaciones de puestos de trabajo se realizará mediante resolución de la persona titular del centro directivo que tenga atribuida esta competencia.
@@ -655,7 +655,7 @@ Serán competentes para la provisión de los puestos de trabajo ubicados en sus 
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_023` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:f0c755402293 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:f0c755402293 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 526.
 1. El concurso consiste en la comprobación y valoración de los méritos que puedan alegarse, de acuerdo con las bases de la convocatoria y conforme al baremo que se establezca en la misma.
@@ -686,7 +686,7 @@ También podrán ser adscritos provisionalmente a un puesto de trabajo correspon
 Se modifica el párrafo primero del apartado 2 y la referencia a los "Secretarios judiciales" por el art. único.100 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_024` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:4accbd57b1c0 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:4accbd57b1c0 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 528.
 1. Redistribución de efectivos.
@@ -715,7 +715,7 @@ En las convocatorias para puestos de trabajo de las comunidades autónomas con c
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_025` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:b0422777697d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:b0422777697d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 531.
 1. La provisión de puestos genéricos vacantes se efectuará mediante concursos de traslados, que serán convocados y resueltos en sus ámbitos respectivos por el Ministerio de Justicia y por las comunidades autónomas que hayan recibido los traspasos de medios personales y en los que podrán participar todos los funcionarios que reúnan los requisitos exigidos, cualquiera que sea el territorio en que se encuentren destinados.
@@ -753,7 +753,7 @@ Sólo podrá recaer sanción penal y disciplinaria sobre los mismos hechos, cuan
 Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_026` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:843fbfcbe795 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:843fbfcbe795 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 535.
 El procedimiento disciplinario que se establezca en desarrollo de esta ley orgánica deberá garantizar al funcionario expedientado, además de los reconocidos por el artículo 35 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, los siguientes derechos:
@@ -766,7 +766,7 @@ El procedimiento disciplinario que se establezca en desarrollo de esta ley orgá
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_027` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:5f64d0f919ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:5f64d0f919ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 536.
 Las faltas podrán ser muy graves, graves y leves.
@@ -825,7 +825,7 @@ En el Reglamento General de Régimen Disciplinario de los funcionarios al servic
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_028` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:338abd3f954f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:338abd3f954f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 538.
 Las sanciones que se pueden imponer a los funcionarios por las faltas cometidas en el ejercicio de su cargo son:
@@ -856,7 +856,7 @@ Artículo 540.
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_029` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:39f5a9d614e6 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:39f5a9d614e6 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo único. Aprobación del Reglamento de ingreso, provisión de puestos de trabajo y promoción profesional del personal funcionario al servicio de la Administración de Justicia.
 Se aprueba el Reglamento de ingreso, provisión de puestos de trabajo y promoción profesional del personal funcionario al servicio de la Administración de Justicia, cuyo texto se inserta a continuación.
@@ -894,7 +894,7 @@ Artículo 8. Características de las pruebas selectivas.
 Las pruebas optativas que se establezcan para evaluar los conocimientos de la lengua oficial propia o del derecho propio de las comunidades autónomas, así como las certificaciones que puedan acreditar dichos conocimientos, serán las que resulten de aplicación según la normativa en vigor en las comunidades autónomas que la tengan establecida. A este fin, la Comisión de Selección de Personal recabará de las Comunidades Autónomas dicha normativa y determinará la puntuación que deba otorgarse en las respectivas convocatorias.
 
 ## Ficha `sub_div_030` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:d0d566036d9a · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:d0d566036d9a · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 9. Comisión de Selección de Personal.
 1. El Ministro de Justicia nombrará mediante orden una Comisión de Selección de Personal que estará formada por:
@@ -928,7 +928,7 @@ Los Tribunales Delegados actuarán, en su ámbito territorial, por delegación d
 En la composición de los tribunales de pruebas selectivas, se promoverá la paridad entre mujeres y hombres.
 
 ## Ficha `sub_div_031` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:86251fc4eaa4 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:86251fc4eaa4 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 13. Reglas adicionales sobre su composición y funcionamiento.
 1. Los tribunales no podrán estar formados mayoritariamente por funcionarios pertenecientes al mismo cuerpo objeto de la selección.
@@ -955,7 +955,7 @@ Artículo 15. Resoluciones de los tribunales. Revisión e impugnación.
 3. Contra las resoluciones de los tribunales y sus actos de trámite que impidan continuar el procedimiento o produzcan indefensión podrán interponerse los recursos que procedan ante la autoridad que los haya nombrado, de acuerdo con lo establecido en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
 
 ## Ficha `sub_div_032` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:669388a51eab · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:669388a51eab · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 16. Convocatorias.
 1. Las pruebas selectivas se convocarán por el Ministerio de Justicia. Las plazas ubicadas en el territorio de una comunidad autónoma con traspasos recibidos se ofertarán por el ámbito territorial de la comunidad autónoma de que se trate, salvo renuncia expresa de la misma, en cuyo caso serán objeto de agrupación. Cuando el número de plazas o el mejor desarrollo de los procesos lo aconseje, se podrán agrupar las vacantes correspondientes a uno o varios territorios.
@@ -993,7 +993,7 @@ Artículo 19. Discapacidades.
 En este supuesto, en tanto se emita el dictamen el aspirante podrá participar en el proceso selectivo, quedando en suspenso la resolución definitiva sobre su admisión o exclusión hasta la recepción del dictamen.
 
 ## Ficha `sub_div_033` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:45f99abe4678 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:45f99abe4678 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 20. Listas de admitidos y excluidos.
 1. Expirado el plazo de presentación de solicitudes, la autoridad convocante dictará resolución, en el plazo que se establezca en la convocatoria, declarando aprobada la lista provisional de admitidos y excluidos. En dicha resolución se indicarán los lugares en que se encuentran expuestas al público las listas certificadas completas de aspirantes admitidos y excluidos, con indicación de la causa de exclusión, señalándose un plazo de diez días hábiles para su subsanación. La citada resolución deberá publicarse de forma simultánea en el «Boletín Oficial del Estado» y, en su caso, en los diarios oficiales de las comunidades autónomas con traspasos recibidos. Si dicha simultaneidad no fuese posible, los términos y plazos establecidos en la convocatoria se contarán, en todo caso, a partir de la publicación en el «Boletín Oficial del Estado».
@@ -1023,7 +1023,7 @@ Artículo 24. Periodo de prácticas o curso selectivo.
 6. Quienes no pudieran realizar o concluir el curso selectivo o periodo de prácticas por causa de fuerza mayor, cesarán en su condición de funcionarios en prácticas, pudiendo volver a ser nombrados como tales en el curso inmediatamente posterior que se convoque de la misma clase, conservando la puntuación obtenida en la oposición o concurso-oposición previos.
 
 ## Ficha `sub_div_034` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:96572e67ba69 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:96572e67ba69 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 25. Derechos y deberes de los funcionarios en prácticas.
 1. Los funcionarios en prácticas tendrán derecho a percibir una retribución equivalente al sueldo y las pagas extraordinarias correspondientes al cuerpo al que accedan y, siempre que superen el curso o periodo de prácticas, al cómputo a efectos económicos del tiempo de permanencia en los centros, institutos o servicios de formación correspondientes, o en los centros de destino.
@@ -1049,7 +1049,7 @@ En este último supuesto, el destino adjudicado al funcionario de nuevo ingreso 
 3. Los puestos de trabajo no ocupados por los funcionarios de promoción interna a que se refiere el apartado 2 del artículo 29 de este reglamento, serán ofertados a los aspirantes que hayan superado el proceso selectivo por el turno libre.
 
 ## Ficha `sub_div_035` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:35e3b1c1d18e · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:35e3b1c1d18e · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 29. Juramento o promesa y toma de posesión.
 1. La condición de funcionario de carrera se adquirirá con la toma de posesión del primer destino, que tendrá lugar en el plazo de veinte días naturales contados desde el día siguiente al de la publicación de su nombramiento en el «Boletín Oficial del Estado», previo juramento o promesa prestados en la forma siguiente: «Juro o prometo guardar y hacer guardar fielmente la Constitución y el resto del ordenamiento jurídico, lealtad a la Corona y cumplir los deberes de mi cargo frente a todos». Cuando la toma de posesión del puesto de trabajo se realice en las comunidades autónomas con lengua oficial propia, este juramento podrá efectuarse en dicha lengua.
@@ -1081,7 +1081,7 @@ Artículo 34. Derechos de los funcionarios de promoción interna.
 Los funcionarios que accedan por promoción interna tendrán, en todo caso, preferencia sobre los aspirantes que no procedan de este turno para la elección de los puestos de trabajo vacantes ofertados. Los no ocupados de forma efectiva por los funcionarios de promoción interna, no se considerarán vacantes y se proveerán en la forma establecida en el artículo 28.3. de este reglamento.
 
 ## Ficha `sub_div_036` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:f2207f487834 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:f2207f487834 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 35. Permiso retribuido para funcionarios que accedan a otros Cuerpos al servicio de la Administración de Justicia por promoción interna.
 Los funcionarios de carrera en servicio activo o situación asimilada que accedan a un nuevo cuerpo por el sistema de promoción interna, tendrán derecho a partir de la toma de posesión al permiso retribuido que establece la disposición adicional quinta del Real Decreto 364/1995, de 10 de marzo, o norma que en el futuro pudiere sustituirle para la Administración General del Estado.
@@ -1121,7 +1121,7 @@ d) Los equipos que se constituyan, cuando así lo establezca las relaciones de p
 Se modifica por la disposición final 1.2.3 del Real Decreto 530/2025, de 24 de junio. Ref. BOE-A-2025-12861#df Se añade por el art. único.2 del Real Decreto 748/2010, de 4 de junio. Ref. BOE-A-2010-9710.
 
 ## Ficha `sub_div_037` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:ac4d5d2be1a5 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:ac4d5d2be1a5 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 40. Formas de provisión.
 1. La provisión de los puestos de trabajo se llevará a cabo por los procedimientos de concurso, que será el sistema ordinario, o de libre designación, de conformidad con lo que determinen las relaciones de puestos de trabajo y en atención a la naturaleza de las funciones a desempeñar.
@@ -1164,7 +1164,7 @@ Artículo 47. Presentación de solicitudes de participación en concursos para p
 Las solicitudes se dirigirán al órgano convocante en el plazo que se establezca en la convocatoria y contendrán, en caso de ser varios los puestos de trabajo solicitados, el orden de preferencia de éstos.
 
 ## Ficha `sub_div_038` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:02883633d54b · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:02883633d54b · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 48. Méritos.
 1. La valoración de méritos para la adjudicación de los puestos de trabajo se hará de la forma siguiente:
@@ -1176,7 +1176,7 @@ c) Además de los méritos contemplados en los apartados anteriores, las bases d
 4. En caso de empate se acudirá a la mayor antigüedad en el cuerpo de que se trate y, de persistir el empate, al número de orden obtenido en el proceso selectivo de acceso a dicho cuerpo, incluido el idioma o derecho propios.
 
 ## Ficha `sub_div_039` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:4975fbe10038 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:4975fbe10038 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 49. Convocatoria de concursos específicos para cubrir puestos de trabajo singularizados.
 1. Los puestos de trabajo singularizados que figuren como tales en las relaciones de puestos de trabajo, se cubrirán mediante convocatoria de concursos específicos, sin perjuicio de lo establecido en el artículo 56 de este reglamento en lo que se refiere a la provisión de puestos por el sistema de libre designación.
@@ -1208,7 +1208,7 @@ Artículo 51. Resolución.
 4. La resolución de los concursos genéricos y específicos, que se publicará en el diario oficial de la comunidad autónoma correspondiente y en el «Boletín Oficial del Estado», se motivará con referencia al cumplimiento de las normas reglamentarias y de las bases de la convocatoria. En todo caso deberán quedar acreditadas en el procedimiento, como fundamentos de la resolución adoptada, la observancia del procedimiento debido y la valoración final de los méritos de los candidatos.
 
 ## Ficha `sub_div_040` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:b090854aedc2 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:b090854aedc2 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 52. Toma de posesión.
 1. El plazo de toma de posesión en los concursos genéricos y específicos será de tres días si no implica cambio de localidad del funcionario; ocho días si implica cambio de localidad dentro de la Comunidad Autónoma y veinte días si implica cambio de comunidad autónoma, con excepción de la Comunidad Autónoma de Canarias, Comunidad Autónoma de las Illes Balears, Ciudad de Ceuta y Ciudad de Melilla, en que será de un mes tanto si el puesto de trabajo en las islas o en las ciudades es el de origen como si es el de destino. Cuando el adjudicatario de plaza obtenga con su toma de posesión el reingreso en el servicio activo el plazo será de veinte días. En los plazos indicados por días se considerarán en todo caso como naturales.
@@ -1252,7 +1252,7 @@ Artículo 61. Toma de posesión.
 El régimen de posesión del nuevo destino será el establecido en el artículo 52 de este reglamento.
 
 ## Ficha `sub_div_041` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:844cbb05bbd8 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:844cbb05bbd8 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 62. Cese.
 1. Los funcionarios nombrados para puestos de trabajo de libre designación podrán ser cesados con carácter discrecional, mediante resolución en la que la motivación se referirá exclusivamente a la competencia para adoptarla. También podrán renunciar a dichos puestos de trabajo, mediante solicitud razonada en la que harán constar los motivos profesionales o personales para esta renuncia y siempre que hayan desempeñado el citado puesto al menos durante un año.
@@ -1283,7 +1283,7 @@ Artículo 66. Reordenación de efectivos.
 5. El puesto de trabajo al que se acceda a través de reordenación tendrá carácter definitivo, iniciándose el cómputo del tiempo mínimo de permanencia para poder concursar desde la fecha de la resolución por la que se accedió por primera vez con carácter definitivo al centro de destino del que procedían si se trata de funcionarios de nuevo ingreso, o desde la fecha de la resolución de convocatoria, conforme a lo dispuesto en el artículo 46.1 de este reglamento.
 
 ## Ficha `sub_div_042` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:be9e734960c9 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:be9e734960c9 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 67. Reasignación forzosa.
 1. Los puestos o plazas que no sean cubiertos mediante la reordenación de efectivos, serán posteriormente asignados mediante un proceso de reasignación forzosa. Se aplicará entre centros de destino diferentes, dentro del mismo municipio, a los funcionarios afectados por un proceso de reordenación que no hubiesen obtenido puesto a través de los procesos de movilidad voluntaria. No obstante, en este supuesto se ofrecerán los puestos no asignados en las fases anteriores a los funcionarios afectados y se adjudicarán según el orden de prelación que se establezca conforme a lo dispuesto en el artículo 66 de este reglamento. En caso de empate se resolverá por antigüedad en el cuerpo de que se trate.
@@ -1318,7 +1318,7 @@ Artículo 71. Reingreso de los declarados en situación de suspensión definitiv
 4. Los funcionarios suspensos que hayan sido adscritos con carácter provisional deberán participar en el primer concurso de traslado que se convoque, con objeto de obtener un puesto de trabajo. De no participar en este concurso o no obtener el puesto de trabajo solicitado, se les destinará, en su caso, con carácter definitivo a cualquiera de los no adjudicados a los otros concursantes, dentro del ámbito territorial correspondiente en que se encuentren adscritos.
 
 ## Ficha `sub_div_043` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:75148b23c497 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:75148b23c497 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 72. Reingreso de los rehabilitados.
 1. El funcionario repuesto en su condición de tal en virtud de rehabilitación por la causa establecida en el ar-tículo 76.1 de este reglamento, deberá solicitar el reingreso al servicio activo en el plazo de diez días a partir de la notificación de la resolución de rehabilitación y, en tal caso, el Ministerio de Justicia o la comunidad autónoma con traspasos recibidos, lo incorporará con carácter definitivo a la primera vacante de su cuerpo que se produzca, en la localidad en que se encontraba destinado cuando se produjo la incapacidad permanente para el servicio. De no existir vacante en dicha localidad, se le adjudicará destino en la más próxima a ella.
@@ -1346,7 +1346,7 @@ Artículo 74. Sustituciones.
 7. El funcionario sustituto cesará cuando se incorpore el titular del puesto o finalice la causa que motivó la sustitución.
 
 ## Ficha `sub_div_044` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:0442442fb66f · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:0442442fb66f · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 75. Sustitución en las Oficinas de Justicia en los municipios, Agrupaciones de Oficinas de Justicia en los municipios.
 1. En las Oficinas de Justicia y en las agrupaciones de Oficinas de Justicia en los municipios en que preste servicio personal de la Administración de Justicia, en los casos de vacante, permisos, vacaciones o licencias, las sustituciones se realizarán con arreglo al siguiente orden:
@@ -1381,7 +1381,7 @@ Artículo 79. Instrucción.
 2. En el supuesto de rehabilitación por desaparición de la causa que motivó la jubilación por incapacidad permanente, el órgano instructor del procedimiento se dirigirá a la unidad competente de la Administración General del Estado o de la comunidad autónoma, a los efectos de que por parte de dicha unidad se ordene el reconocimiento médico del funcionario y se emita nuevo dictamen médico que, en su caso, sirva de base para declarar su rehabilitación, procediéndose hasta la fase de elaboración de la propuesta de resolución de acuerdo con los trámites establecidos para la instrucción del procedimiento de jubilación por incapacidad.
 
 ## Ficha `sub_div_045` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:4f82a02ec701 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:40.338319 -->
+<!-- hash:4f82a02ec701 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 80. Criterios para la formulación de la propuesta de resolución.
 1. En los supuestos de cambio de nacionalidad y jubilación por incapacidad permanente para el servicio, la acreditación suficiente de las causas objetivas que posibilitan la rehabilitación será determinante para que el órgano competente para la tramitación del procedimiento formule propuesta de resolución estimatoria de la solicitud del interesado.
@@ -1404,8 +1404,290 @@ Artículo 81. Terminación.
 5. Si la resolución adoptada fuera desestimatoria, el interesado no podrá solicitar de nuevo la rehabilitación hasta que no varíen las circunstancias y requisitos exigidos y, en todo caso, en el supuesto de condenas a penas de inhabilitación o como consecuencia de separación del servicio por sanción disciplinaria, hasta el transcurso de dos años desde la resolución desestimatoria.
 6. El período transcurrido entre la pérdida de la condición de funcionario y la rehabilitación no será computable a efectos del reconocimiento y cálculo de una pensión posterior, cualquiera que fuese su causa. Tampoco será computable a efectos de ascensos, trienios y derechos pasivos que puedan corresponder según el régimen de Seguridad Social que sea de aplicación al funcionario.
 
-## Ficha `sub_div_046` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:2b755bc47a64 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:40.338319 -->
+## Ficha `sub_div_046` — Real Decreto 796/2005, de 1 de julio, por el que se aprueba el Reglamento general de régimen disciplinario del personal
+<!-- hash:b19cc7cd0c7e · fuente: BOE legislación consolidada BOE-A-2005-12703 · ingesta: 2026-12-13T23:08:55.527837 -->
+
+Artículo único. Aprobación del Reglamento general de régimen disciplinario del personal al servicio de la Administración de Justicia.
+Se aprueba el Reglamento general de régimen disciplinario del personal al servicio de la Administración de Justicia, cuyo texto se inserta a continuación.
+
+Artículo 1. Objeto.
+Este reglamento tiene por objeto regular el régimen disciplinario de los funcionarios al servicio de la Administración de Justicia, sin perjuicio de las disposiciones complementarias que, en el ejercicio de las competencias reconocidas en la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, dicten en materia de régimen disciplinario las comunidades autónomas que hayan recibido los traspasos de medios personales para el funcionamiento de la Administración de Justicia, disposiciones que, en todo caso, deberán respetar lo establecido en este reglamento.
+
+Artículo 2. Ámbito de aplicación.
+1. Este reglamento será de aplicación a los funcionarios de carrera que integren los siguientes cuerpos:
+a) Cuerpo de Gestión Procesal y Administrativa.
+b) Cuerpo de Tramitación Procesal y Administrativa.
+c) Cuerpo de Auxilio Judicial.
+d) Cuerpo de Médicos Forenses.
+e) Cuerpo de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses.
+f) Cuerpo de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses.
+g) Cuerpo de Ayudantes de Laboratorio del Instituto Nacional de Toxicología y Ciencias Forenses.
+2. El reglamento también será de aplicación a los funcionarios interinos que desarrollen funciones propias de los cuerpos enumerados en el apartado anterior, así como a los funcionarios en prácticas que participen en procesos de selección para acceder a ellos.
+
+Artículo 3. Principios y garantías del procedimiento disciplinario.
+1. El procedimiento disciplinario regulado en este reglamento reconoce al funcionario expedientado, además de los reconocidos por el artículo 35 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, los siguientes derechos:
+a) A la presunción de inocencia.
+b) A ser notificado del nombramiento de instructor y secretario, así como a recusarles.
+c) A ser notificado de los hechos imputados, de la infracción que constituyan y de las sanciones que, en su caso, puedan imponerse, así como de la resolución sancionadora.
+d) A formular alegaciones.
+e) A proponer cuantas pruebas sean adecuadas para la determinación de los hechos.
+f) A poder actuar en el procedimiento asistido de letrado o de los representantes sindicales que determine.
+2. No podrán aplicarse al funcionario expedientado preceptos contrarios o más restrictivos que los establecidos en este reglamento.
+3. Siempre respetando lo dispuesto en los artículos 537 y 538 de la Ley Orgánica 6/1985, de 1 de julio, deberá guardarse la debida proporcionalidad entre la falta cometida y la sanción impuesta.
+4. No podrá exigirse responsabilidad disciplinaria por hechos cometidos con posterioridad a la pérdida de la condición de funcionario.
+
+Artículo 4. Concurrencia de responsabilidad patrimonial o penal.
+1. El régimen disciplinario establecido en este reglamento se entiende sin perjuicio de la responsabilidad patrimonial o penal en que puedan incurrir los funcionarios, que se hará efectiva en la forma que determine la ley.
+2. Cuando de la instrucción de un procedimiento disciplinario resulte la existencia de indicios fundados de la comisión de una infracción penal, el instructor suspenderá su tramitación y lo pondrá en conocimiento de la autoridad que hubiera ordenado la incoación para su oportuna comunicación al Ministerio Fiscal.
+3. La incoación de un procedimiento penal no será obstáculo para la iniciación de un expediente disciplinario por los mismos hechos, pero no se dictará resolución en este hasta tanto no haya recaído sentencia o auto de sobreseimiento firmes en la causa penal. En todo caso, la declaración de hechos probados contenida en la resolución que pone término al procedimiento penal vinculará a la resolución que se dicte en el expediente disciplinario, sin perjuicio de la distinta calificación jurídica que puedan merecer en una y otra vía.
+4. Sólo podrá recaer sanción penal y disciplinaria sobre los mismos hechos cuando no hubiera identidad de fundamento jurídico y bien jurídico protegido.
+
+Artículo 5. Comunicaciones a los órganos de representación de los funcionarios.
+1. Cuando se incoe un expediente disciplinario a un funcionario que tenga la condición de delegado sindical, delegado de personal o cargo electivo en el nivel provincial, autonómico o estatal en las organizaciones sindicales, deberá notificarse dicha incoación a la correspondiente sección sindical, junta de personal o central sindical, según proceda, para que puedan ser oídas durante la tramitación del procedimiento.
+Dicha notificación deberá, asimismo, realizarse cuando la incoación del expediente se practique dentro del año siguiente al cese del expedientado en alguna de las condiciones enumeradas en el párrafo anterior. También deberá realizarse si el afectado por el procedimiento disciplinario es candidato durante el período electoral.
+2. Cuando se trate de funcionarios que se encuentren afiliados a un sindicato, se notificará la incoación del expediente a dicho sindicato y a la junta de personal, siempre que, preguntado al efecto, el funcionario no exprese su oposición a tal comunicación.
+3. Cuando se trate de un funcionario sin afiliación sindical, se comunicará la incoación a la junta de personal, siempre que el funcionario, igualmente consultado, no se oponga a dicha comunicación.
+
+Artículo 6. Clases de faltas.
+Las faltas disciplinarias cometidas por los funcionarios en el desempeño de sus puestos de trabajo podrán ser muy graves, graves y leves.
+
+## Ficha `sub_div_047` — Real Decreto 796/2005, de 1 de julio, por el que se aprueba el Reglamento general de régimen disciplinario del personal
+<!-- hash:859345715d5c · fuente: BOE legislación consolidada BOE-A-2005-12703 · ingesta: 2026-12-13T23:08:55.527837 -->
+
+Artículo 7. Faltas muy graves.
+Se consideran faltas muy graves:
+a) El incumplimiento del deber de fidelidad a la Constitución en el ejercicio de la función pública.
+b) Toda actuación que suponga discriminación por razón de sexo, raza, religión, lengua, opinión, lugar de nacimiento o vecindad o cualquier otra condición o circunstancia personal o social.
+c) El abandono del servicio.
+d) La emisión de informes o la adopción de acuerdos o resoluciones manifiestamente ilegales, cuando se cause perjuicio grave al interés público o se lesionen derechos fundamentales de los ciudadanos.
+e) La utilización indebida de la documentación o información a que tengan o hayan tenido acceso por razón de su cargo o función.
+f) La negligencia en la custodia de documentos que dé lugar a su difusión o conocimiento indebidos.
+g) El incumplimiento reiterado de las funciones inherentes al puesto de trabajo o de las funciones encomendadas.
+h) La utilización de las facultades que tenga atribuidas, para influir en procesos electorales de cualquier naturaleza y ámbito.
+i) El incumplimiento de las decisiones judiciales cuya ejecución tengan encomendada.
+j) La desobediencia grave o reiterada a las órdenes o instrucciones verbales o escritas de un superior, emitidas por este en el ejercicio de sus competencias, referidas a funciones o tareas propias del puesto de trabajo del interesado, salvo que sean manifiestamente ilegales.
+k) La utilización de la condición de funcionario para la obtención de un beneficio indebido para sí o para un tercero.
+l) La realización de actividades declaradas incompatibles por la ley.
+m) La inobservancia del deber de abstención, a sabiendas de que concurre alguna de las causas legalmente previstas.
+n) Los actos que impidan el ejercicio de los derechos fundamentales, de las libertades públicas y de los derechos sindicales.
+ñ) El incumplimiento del deber de atender los servicios esenciales en caso de huelga.
+o) El acoso sexual.
+p) La agresión grave a cualquier persona con la que se relacione en el ejercicio de sus funciones.
+q) La arbitrariedad en el uso de autoridad que cause perjuicio grave a los subordinados o al servicio.
+r) Las acciones y omisiones que hayan dado lugar en sentencia firme a una declaración de responsabilidad civil contraída en el ejercicio de la función por dolo o culpa grave.
+s) La comisión de una falta grave cuando hubiese sido anteriormente sancionado por otras dos graves que hayan adquirido firmeza, sin que hubieran sido canceladas o procedido la cancelación de las anotaciones correspondientes.
+
+Artículo 8. Faltas graves.
+Se consideran faltas graves:
+a) La desobediencia expresa a las órdenes o instrucciones de un superior, emitidas por este en el ejercicio de sus competencias, referidas a funciones o tareas propias del puesto de trabajo del interesado, salvo que sean manifiestamente ilegales.
+b) El incumplimiento de las decisiones judiciales cuya ejecución les ha sido encomendada, cuando no constituya falta muy grave.
+c) El abuso de autoridad en el ejercicio de sus funciones cuando no constituya falta muy grave.
+d) La negligencia en la custodia de documentos, así como la utilización indebida de estos o de la información que conozcan por razón del cargo, cuando tales conductas no constituyan falta muy grave.
+e) La tercera falta injustificada de asistencia en un período de tres meses.
+f) La negligencia o retraso injustificado en el cumplimiento de las funciones inherentes al puesto de trabajo o de las funciones encomendadas cuando no constituya un notorio incumplimiento de estas.
+g) El ejercicio de cualquier actividad susceptible de compatibilidad, conforme a lo dispuesto en la Ley 53/1984, de 26 de diciembre, sobre incompatibilidades del personal al servicio de las Administraciones públicas, sin obtener la pertinente autorización o habiéndola obtenido con falta de veracidad en los presupuestos alegados.
+h) La falta de consideración grave con los superiores, iguales o subordinados, así como con los profesionales o ciudadanos.
+i) Causar daño grave en los documentos o material de trabajo, así como en los locales destinados a la prestación del servicio.
+j) La utilización inadecuada de los medios informáticos y materiales empleados en el ejercicio de sus funciones y el incumplimiento de las instrucciones facilitadas para su utilización, así como la indebida utilización de las claves de acceso a los sistemas informáticos.
+k) Las acciones u omisiones dirigidas a eludir los sistemas de control de horarios o a impedir que sean detectados los incumplimientos injustificados de la jornada de trabajo.
+l) Dejar de promover la exigencia de la responsabilidad disciplinaria que proceda al personal que integre su oficina, cuando conociera o debiera conocer el incumplimiento grave por este de los deberes que le corresponda.
+m) Obstaculizar las labores de inspección.
+n) Promover su abstención de forma claramente injustificada.
+ñ) El reiterado incumplimiento del horario de trabajo sin causa justificada.
+o) La comisión de una falta de carácter leve si hubiera sido sancionado anteriormente por resolución firme por otras dos leves, sin que hubieran sido canceladas o procedido la cancelación de las correspondientes anotaciones.
+
+Artículo 9. Faltas leves.
+Se consideran faltas leves:
+a) La falta de consideración con los superiores, iguales o subordinados, así como con los profesionales o ciudadanos, cuando no constituya una infracción más grave.
+b) El incumplimiento de los deberes propios de su cargo o puesto de trabajo o la negligencia en su desempeño, siempre que tales conductas no constituyan infracción más grave.
+c) El retraso injustificado en el cumplimiento de sus funciones cuando no constituya falta más grave.
+d) La ausencia injustificada por un día.
+e) El incumplimiento del horario de trabajo sin causa justificada cuando no constituya falta grave.
+
+Artículo 10. Personas responsables.
+Además de los autores, serán responsables disciplinariamente los superiores que consintieran las faltas muy graves y graves, así como quienes las indujeran o encubrieran, cuando de dichos actos se deriven graves daños para la Administración o los ciudadanos.
+
+Artículo 11. Sanciones.
+No podrá imponerse sanción por la comisión de falta muy grave o grave, sino en virtud de expediente disciplinario instruido al efecto mediante el procedimiento establecido en el título II.
+Para la imposición de sanciones por faltas leves no será preceptiva la previa instrucción del expediente, salvo el trámite de audiencia al interesado regulado en el ar-tículo 23.
+
+Artículo 12. Clases de sanciones.
+Las sanciones que se pueden imponer a los funcionarios por las faltas cometidas en el desempeño de sus puestos de trabajo son:
+a) Apercibimiento.
+b) Suspensión de empleo y sueldo.
+c) Traslado forzoso fuera del municipio de destino.
+d) Separación del servicio.
+
+## Ficha `sub_div_048` — Real Decreto 796/2005, de 1 de julio, por el que se aprueba el Reglamento general de régimen disciplinario del personal
+<!-- hash:0d5cd67cac51 · fuente: BOE legislación consolidada BOE-A-2005-12703 · ingesta: 2026-12-13T23:08:55.527837 -->
+
+Artículo 13. Faltas y sanciones.
+1. Las faltas leves sólo podrán ser corregidas con apercibimiento.
+2. Las faltas graves podrán ser sancionadas con suspensión de empleo y sueldo hasta tres años o con traslado forzoso fuera del municipio.
+3. Las faltas muy graves podrán ser sancionadas con suspensión de empleo y sueldo de tres años y un día hasta seis años, con traslado forzoso fuera del municipio o con separación del servicio.
+4. Los funcionarios a los que se sancione con traslado forzoso no podrán obtener nuevo destino en el municipio de origen durante un año cuando la sanción hubiese sido impuesta por falta grave, y durante tres años cuando hubiera correspondido a la comisión de una falta muy grave. Dichos plazos se computarán desde la fecha de toma de posesión en el destino al que hayan sido trasladados. Si la sanción no se hubiera ejecutado en el plazo previsto en el artículo 40, el cómputo comenzará el día siguiente al de la finalización de dicho plazo.
+
+Artículo 14. Criterios para la determinación de la graduación de las sanciones.
+1. Para la determinación de la sanción, se tendrá en cuenta:
+a) La intencionalidad.
+b) El perjuicio causado a la Administración o a los ciudadanos.
+c) El grado de participación en la comisión de la falta.
+d) La reiteración o reincidencia.
+En ningún caso se computarán a los efectos de reiteración o reincidencia las sanciones canceladas o que hubieran podido serlo.
+2. La determinación motivada de la clase de sanción que se imponga por falta grave o muy grave se hará atendiendo al número y entidad de los presupuestos anteriormente señalados que hayan concurrido en la comisión de la falta.
+Para la imposición de la sanción de separación del servicio se tendrá especialmente en consideración que la conducta en que consista la falta haya sido realizada de manera consciente y querida, o bien que haya sido fruto de una grave falta de atención, cuidado o diligencia exigibles al funcionario.
+3. La sanción de suspensión de empleo y sueldo no podrá exceder de la mitad de su duración máxima cuando los hechos objeto del expediente hubieran sido cometidos por negligencia y el perjuicio ocasionado a la Administración o a los ciudadanos no merezca el calificativo de grave. En otro caso, la sanción podrá imponerse en toda su extensión.
+4. Dentro de los límites mínimo y máximo resultantes de la aplicación de la regla anterior, la duración concreta de la sanción de suspensión de empleo y sueldo se determinará de forma motivada en la resolución y en atención a las circunstancias concurrentes en la falta y en el infractor, y especialmente a las siguientes: si la falta se agotó en un único acto o supuso una conducta repetida en el tiempo, o si el funcionario expedientado hubiera procedido a reparar o disminuir las consecuencias de la falta cometida. Cuando lo justifique la debida adecuación entre la sanción que deba aplicarse, la escasa gravedad del hecho constitutivo de la infracción y las circunstancias concurrentes, el órgano competente para resolver deberá imponer la sanción en su duración mínima.
+
+Artículo 15. Órganos competentes.
+1. Serán órganos competentes para la imposición de las sanciones disciplinarias:
+a) El Ministro de Justicia para imponer la sanción de separación del servicio en todo caso.
+b) El Ministerio de Justicia, a través del titular de la Dirección General de Relaciones con la Administración de Justicia, y los órganos que se determinen por las comunidades autónomas que hayan recibido los traspasos de medios personales para el funcionamiento de la Administración de Justicia, en relación con los funcionarios destinados en sus respectivos ámbitos de competencia, para la imposición de las sanciones de apercibimiento, suspensión de empleo y sueldo y traslado forzoso fuera del municipio de destino.
+2. No obstante, cuando la sanción de traslado forzoso suponga la movilidad del territorio de una comunidad autónoma al de otra con competencias asumidas, será competente para acordarla el Ministro de Justicia, previo informe favorable de la comunidad autónoma a cuyo territorio se traslada al funcionario sancionado.
+
+Artículo 16. Extinción de la responsabilidad disciplinaria.
+La responsabilidad disciplinaria se extingue por el cumplimiento de la sanción, el fallecimiento del funcionario, la prescripción de la falta o de la sanción, el indulto y la amnistía.
+
+Artículo 17. Pérdida de la condición de funcionario.
+Si durante la tramitación del procedimiento disciplinario se produjese la pérdida de la condición de funcionario del expedientado, se dictará una resolución en la que, con invocación de la causa, se declarará terminado el procedimiento por desaparición sobrevenida de su objeto, sin perjuicio de la responsabilidad patrimonial o penal que le pueda ser exigida, y se ordenará el archivo de las actuaciones, salvo que por el interesado se inste de forma motivada la continuación del expediente. Al mismo tiempo, se dejarán sin efecto cuantas medidas de carácter provisional se hubieran adoptado con respecto al funcionario expedientado.
+
+Artículo 18. Prescripción de las faltas y cómputo de plazos.
+1. Las faltas leves prescribirán a los dos meses; las graves, a los seis meses, y las muy graves, al año. El plazo se computará desde la fecha de su comisión.
+2. En los casos en los que un hecho dé lugar a la apertura de causa penal, los plazos de prescripción no comenzarán a computarse sino desde la firmeza de la resolución por la que se concluya la causa.
+3. El plazo de prescripción se interrumpirá en el momento en que se inicie el procedimiento disciplinario. El plazo de prescripción volverá a computarse si el expediente permaneciera paralizado durante más de seis meses por causas no imputables al funcionario sujeto a procedimiento.
+4. En los supuestos de paralización de las actuaciones, el simple acto recordatorio que apremie la inactividad no será eficaz para interrumpir el transcurso de la prescripción.
+
+Artículo 19. Prescripción de las sanciones y cómputo de plazos.
+1. Las sanciones impuestas prescribirán a los cuatro meses, en el caso de las faltas leves; al año, en los casos de faltas graves, y a los dos años, en los casos de faltas muy graves.
+2. El plazo de prescripción se computará a partir del día siguiente a aquel en que adquiera firmeza la resolución en que se imponga.
+
+## Ficha `sub_div_049` — Real Decreto 796/2005, de 1 de julio, por el que se aprueba el Reglamento general de régimen disciplinario del personal
+<!-- hash:63545970316e · fuente: BOE legislación consolidada BOE-A-2005-12703 · ingesta: 2026-12-13T23:08:55.527837 -->
+
+Artículo 20. Órganos competentes.
+Serán competentes para la incoación y tramitación de expedientes disciplinarios, respecto de los funcionarios destinados en sus respectivos ámbitos de competencias en el momento de producirse los hechos objeto del expediente, el Ministerio de Justicia, a través del titular de la Dirección General de Relaciones con la Administración de Justicia, y los órganos que determinen las comunidades autónomas que hayan recibido los traspasos de medios personales para el funcionamiento de la Administración de Justicia, en sus respectivos ámbitos territoriales y respecto de los funcionarios destinados en ellos.
+
+Artículo 21. Información previa.
+1. Cuando de la denuncia no resulten elementos de juicio suficientes para decidir acerca de su archivo o de la incoación del expediente, o cuando lo juzgue preciso el órgano competente para la incoación, acordará la práctica de una información previa, que podrá tener carácter reservado. Cuando deba tener carácter reservado, la resolución por la que así se acuerde deberá ser motivada.
+2. El órgano competente podrá solicitar información a las personas u órganos que considere oportuno.
+3. La práctica de esta información previa no interrumpirá la prescripción.
+4. En el caso de incoarse el expediente disciplinario, la información previa se incorporará a este.
+
+Artículo 22. Suspensión provisional.
+1. Durante la tramitación del procedimiento se podrá acordar la suspensión provisional del interesado por la autoridad que ordenó su incoación, a propuesta del instructor, mediante resolución motivada y previa audiencia del interesado. Sólo podrá acordarse cuando existan indicios racionales de la comisión de una falta grave o muy grave, y la duración de la medida no podrá exceder de seis meses cuando se trate de falta muy grave, y de tres meses cuando se trate de falta grave, salvo en el caso de una paralización del procedimiento imputable al interesado. Cuando se trate de faltas graves, la medida tendrá carácter excepcional y sólo podrá acordarse cuando su falta de adopción pudiera causar perjuicio a la Administración de Justicia, a los intereses generales o a los ciudadanos particularmente afectados.
+2. El funcionario declarado en situación de suspensión provisional quedará privado, durante el tiempo de permanencia en dicha situación, del ejercicio de sus funciones y no podrá prestar servicios en ninguna Administración pública ni en organismos públicos o entidades de derecho público vinculadas a ellas.
+3. Los efectos derivados de la situación de suspensión provisional serán los establecidos para los funcionarios de la Administración General del Estado declarados en esta situación.
+4. Cuando la suspensión no sea declarada definitiva, el tiempo de duración de esta se computará como de servicio activo, y deberá acordarse la inmediata incorporación del funcionario a su puesto de trabajo, con recono-cimiento de los derechos económicos y demás que procedan desde la fecha de efectos de la suspensión.
+5. De ser confirmada la suspensión, el tiempo que el funcionario hubiera permanecido en la situación de suspensión provisional será abonado para el cómputo de la suspensión definitiva.
+6. Cuando se haya incoado un procedimiento penal por los mismos hechos que hubieran dado lugar al procedimiento disciplinario, la autoridad que hubiera ordenado la incoación de este último comunicará al órgano jurisdiccional la adopción de la medida de suspensión provisional.
+7. Contra la resolución por la que se acuerde la medida de suspensión provisional cabrá interponer los recursos previstos en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+
+Artículo 23. Trámite de audiencia.
+Para la imposición de sanciones por faltas leves no será preceptiva la previa instrucción del expediente, salvo el trámite de audiencia al interesado, que deberá evacuarse en todo caso por la unidad administrativa a la que corresponda la gestión de personal, con las siguientes formalidades:
+a) La citación que se efectúe al funcionario deberá expresar el hecho que se le imputa, y se le advertirá de que, si lo estimase oportuno, podrá comparecer asistido de un letrado o de los representantes sindicales que determine, así como con las pruebas de que intente valerse. La citación, a la que se unirá una copia de la documentación existente hasta ese momento, se realizará con, al menos, una antelación de siete días a aquel en que tenga lugar la práctica de la audiencia.
+b) Si la prueba fuese testifical y los testigos propuestos se negasen a comparecer a su instancia, lo comunicará a la unidad administrativa con una antelación, al menos, de 72 horas a la fecha señalada para el trámite de audiencia, para que sean citados de oficio por aquella.
+c) Verificado el trámite de audiencia y practicadas las pruebas propuestas, en su caso, la unidad administrativa elevará lo actuado a la autoridad competente para dictar resolución. Si se hubiera denegado la práctica de alguna prueba solicitada por el funcionario, en dicha resolución deberá motivarse tal denegación.
+d) Serán de aplicación a los funcionarios de la unidad administrativa a cuyo cargo esté la realización de estos trámites las normas relativas a la abstención y recusación establecidas en el artículo 28.
+
+Artículo 24. Transformación de las actuaciones.
+Si durante la tramitación de las actuaciones se advirtiese que los hechos investigados revisten caracteres de falta muy grave o grave, el funcionario encargado de estas someterá el asunto al órgano que ordenó su iniciación, que acordará lo procedente.
+
+Artículo 25. Iniciación del procedimiento.
+1. El procedimiento se iniciará por acuerdo del órgano competente, bien por propia iniciativa, bien como consecuencia de denuncia, y todo ello sin perjuicio de las facultades que la Ley Orgánica 6/1985, de 1 de julio, otorga para promover la exigencia de responsabilidad disciplinaria.
+2. Si el procedimiento se hubiera iniciado como consecuencia de denuncia, se notificará al firmante de esta el acuerdo de incoación o de no incoación del expediente.
+3. A los efectos de este artículo se entiende por denuncia el acto por el que cualquier persona, órgano o institución, en cumplimiento o no de una obligación legal, pone en conocimiento del órgano competente para la incoación del procedimiento la existencia de un determinado hecho que pudiera constituir una de las faltas relacionadas en los artículos 7, 8 ó 9.
+4. No se dará trámite a las denuncias anónimas, ni siquiera para la información previa regulada en el artículo 21.
+5. El procedimiento disciplinario se impulsará de oficio en todos sus trámites.
+
+## Ficha `sub_div_050` — Real Decreto 796/2005, de 1 de julio, por el que se aprueba el Reglamento general de régimen disciplinario del personal
+<!-- hash:e3cb5376244b · fuente: BOE legislación consolidada BOE-A-2005-12703 · ingesta: 2026-12-13T23:08:55.527837 -->
+
+Artículo 26. Contenido del acuerdo de incoación y su notificación.
+1. En el acuerdo de incoación se designará un instructor, que será un funcionario público perteneciente a un cuerpo o escala de grupo de titulación igual o superior al del expedientado. No podrá ser instructor el secretario de la oficina judicial en la que preste servicios el funcionario expedientado, ni un funcionario destinado en la misma unidad, ni aquel otro funcionario que haya intervenido en los trámites de información previa.
+2. En el acuerdo de incoación se designará un secretario que deberá tener la condición de funcionario público y no podrá estar destinado en la misma unidad que el funcionario expedientado ni haber intervenido en los trámites de información previa.
+3. La incoación del procedimiento, con el nombramiento del instructor y el secretario y la expresión del cuerpo a que pertenezcan y su destino, se notificará al funcionario sujeto a expediente.
+4. En el acuerdo de incoación se especificará de forma suficiente la causa que motiva la apertura del procedimiento, así como la falta presuntamente cometida. Asimismo, se le hará saber que puede actuar asistido de un letrado o de los representantes sindicales que determine. Si hubo información previa, se le hará entrega de una copia de ella.
+
+Artículo 27. Abstención y recusación.
+1. Se aplicarán al instructor y al secretario las normas relativas a la abstención y recusación establecidas en los artículos 28 y 29 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+2. El derecho de recusación podrá ejercitarse desde el momento en que sean notificadas al interesado la identidad del instructor y la del secretario, y durante toda la instrucción del expediente.
+3. La abstención y la recusación se plantearán mediante un escrito motivado ante la autoridad que acordó el nombramiento, que resolverá en el término de tres días. En el caso de recusación, se dará audiencia al recusado con la mayor brevedad posible, y el plazo de tres días comenzará a contar tras haber sido oído.
+4. Contra los acuerdos adoptados en materia de abstención y recusación no procederá recurso alguno, sin perjuicio de que el interesado pueda alegar la recusación en el escrito de interposición del correspondiente recurso contra el acuerdo que ponga fin al procedimiento disciplinario.
+
+Artículo 28. Primeras actuaciones instructoras.
+1. El instructor practicará cuantas pruebas y actuaciones sean necesarias para la determinación y comprobación de los hechos y responsabilidades susceptibles de sanción, con intervención del interesado, que podrá actuar desde el inicio del expediente asistido de abogado o de los representantes sindicales que determine, acreditados por su sindicato.
+2. Como primeras actuaciones, el instructor procederá a tomar declaración al interesado, a quien dará copia de esta, y a evacuar cuantas diligencias se deduzcan de la comunicación o denuncia que motivó la incoación del expediente y de lo que aquel hubiera alegado en su declaración. El interesado designará en dicho acto el domicilio a los efectos de notificaciones.
+
+Artículo 29. Contenido del pliego de cargos y proposición de pruebas.
+1. A la vista de las actuaciones practicadas, y en un plazo no superior a un mes contado a partir de la notificación de la apertura del procedimiento, el instructor formulará, si procediese, pliego de cargos, en el que se expondrán los hechos imputados con expresión, en su caso, de la falta presuntamente cometida y de las sanciones que puedan ser de aplicación. En caso contrario, propondrá el archivo del expediente.
+El instructor, excepcionalmente y siempre por causas justificadas y debidamente motivadas, podrá solicitar por una sola vez a la autoridad que ordenó la incoación del procedimiento la ampliación del plazo referido en el párrafo anterior por otro de 15 días, salvo en el caso de que no se hubiera recibido el resultado de diligencias de prueba acordadas a instancia del funcionario expedientado, o de oficio por el instructor; en tal supuesto, la ampliación de plazo será de un mes. Tal decisión se notificará al expedientado.
+2. El pliego de cargos deberá redactarse de modo claro y preciso, en párrafos separados y numerados por cada uno de los hechos imputados al funcionario. El instructor deberá proponer en el momento de elaborar el pliego de cargos, a la vista del resultado de las actuaciones practicadas, el mantenimiento o levantamiento de la medida de suspensión provisional que, en su caso, se hubiera adoptado.
+3. El pliego de cargos, junto con una copia de las actuaciones y diligencias practicadas, se notificará al interesado para que en el plazo de 10 días pueda contestarlo con las alegaciones que resulten convenientes, con la aportación de cuantos documentos considere de interés y la proposición de las demás pruebas que estime necesarias para su defensa.
+
+Artículo 30. Resolución sobre admisión de pruebas.
+1. Contestado el pliego de cargos o transcurrido el plazo sin hacerlo, el instructor resolverá sobre la práctica de las pruebas propuestas por el interesado, previa declaración de pertinencia, así como de todas aquellas que considere oportunas.
+2. La denegación total o parcial de las pruebas propuestas por el interesado deberá realizarse por resolución motivada contra la que no cabrá recurso alguno, sin perjuicio de que el interesado pueda reproducir su pretensión en el escrito de interposición del correspondiente recurso contra la resolución que ponga fin al procedimiento disciplinario.
+
+Artículo 31. Práctica de las pruebas.
+1. La resolución por la que se acuerde la práctica de las pruebas se notificará al interesado de forma fehaciente, para que pueda intervenir en su práctica en la forma que el instructor determine motivadamente. En el caso de que se hayan admitido pruebas distintas de la documental, la notificación se realizará con una antelación mínima de 48 horas a la práctica de dichas pruebas.
+2. Las pruebas se practicarán a presencia del instructor y del secretario, quien levantará acta de su resultado. El secretario estará encargado de que el expediente se encuentre debidamente ordenado y foliado, de modo que no exista riesgo de pérdida de ningún documento.
+3. El funcionario podrá intervenir en la práctica de las pruebas asistido de su abogado o de los representantes sindicales que determine.
+4. Para la práctica de las pruebas se dispondrá del plazo de un mes.
+
+Artículo 32. Traslado al interesado para formular alegaciones.
+1. Cumplimentadas las precedentes diligencias, el instructor pondrá de manifiesto el expediente al interesado con carácter inmediato para que en el plazo de 10 días alegue lo que estime pertinente a su defensa y aporte cuantos documentos considere de interés.
+2. Se facilitará una copia completa del expediente al interesado cuanto este así lo solicite.
+
+## Ficha `sub_div_051` — Real Decreto 796/2005, de 1 de julio, por el que se aprueba el Reglamento general de régimen disciplinario del personal
+<!-- hash:9fa2fa0e761b · fuente: BOE legislación consolidada BOE-A-2005-12703 · ingesta: 2026-12-13T23:08:55.527837 -->
+
+Artículo 33. Propuesta de resolución.
+1. Cumplido lo anterior, en el plazo de los 15 días siguientes el instructor formulará la propuesta de resolución en la que se fijarán con precisión los hechos, que deberán guardar relación con los que se hicieron constar en el pliego de cargos y con las pruebas practicadas, se hará su valoración jurídica para determinar la falta que se considere cometida, señalándose la responsabilidad del funcionario, y se indicará la sanción que se estime procedente imponer de acuerdo con lo establecido en el artículo 14 o, en su caso, se propondrá el archivo del expediente.
+2. Dicha propuesta de resolución se notificará por el instructor al interesado para que, en el plazo de 15 días, alegue cuanto considere conveniente en su defensa.
+
+Artículo 34. Remisión a la autoridad competente.
+Contestada la propuesta de resolución o transcurrido el plazo sin alegación alguna, se remitirá, con carácter inmediato, el expediente completo a la autoridad que hubiera ordenado la incoación del procedimiento para la decisión que proceda.
+
+Artículo 35. Remisión en caso de incompetencia.
+Cuando la autoridad que hubiera ordenado la incoación del expediente entienda procedente la imposición de una sanción que no esté dentro de su competencia, lo remitirá junto con su propuesta a la autoridad que sea competente.
+
+Artículo 36. Devolución del expediente al instructor.
+1. El órgano competente para imponer la sanción podrá devolver el expediente al instructor para la práctica de las diligencias imprescindibles para la resolución.
+2. En tal caso, el instructor, antes de remitir de nuevo el expediente al órgano competente para imponer la sanción, dará vista de lo actuado al funcionario expedientado, para que en el plazo de 10 días alegue cuanto estime conveniente.
+
+Artículo 37. Resolución.
+1. La resolución, que pone fin al procedimiento disciplinario, deberá adoptarse en el plazo de 15 días desde la recepción del expediente por la autoridad competente y se pronunciará sobre todas las cuestiones planteadas en este.
+2. La resolución que ponga fin al procedimiento disciplinario deberá determinar con toda precisión la falta que se estime cometida, señalará los preceptos en que aparezca recogida, el funcionario responsable y la sanción que se impone.
+3. La resolución habrá de ser motivada y en ella no se podrán aceptar hechos distintos de los que sirvieron de base al pliego de cargos y a la propuesta de resolución, sin perjuicio de su distinta valoración jurídica.
+4. Si en la resolución se estimase la inexistencia de falta o de responsabilidad del funcionario, se declarará concluido el expediente y se ordenará su archivo.
+5. En la resolución que ponga fin al procedimiento, tanto si es sancionadora como de conclusión y archivo, se harán las declaraciones oportunas en orden a la medida de suspensión provisional que se hubiera podido adoptar durante la tramitación del procedimiento.
+6. La resolución será notificada al interesado con expresión del recurso o recursos que quepan contra ella, el órgano ante el que han de presentarse y los plazos para interponerlos.
+7. De las resoluciones por faltas muy graves han de ser informados en todo caso las juntas o delegados de personal correspondientes. También deberán ser informados cuando se trate de faltas graves, salvo que el funcionario sancionado, debidamente preguntado sobre este extremo, manifieste su oposición a dicha comunicación.
+8. La resolución deberá ser notificada al jefe de la unidad u órgano en que desempeñe su puesto de trabajo el funcionario sancionado.
+
+Artículo 38. Duración del procedimiento disciplinario.
+La duración del procedimiento disciplinario no excederá de 12 meses. Vencido este plazo sin que se haya dictado y notificado la resolución que ponga fin al procedimiento, se producirá su caducidad.
+No se producirá la caducidad si el expediente hubiese quedado paralizado por causa imputable al interesado.
+
+Artículo 39. Recursos.
+El régimen de recursos aplicable a las resoluciones que pongan fin al procedimiento será el establecido en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+
+Artículo 40. Ejecución de las sanciones.
+Una vez agotada la vía administrativa, las sanciones disciplinarias se ejecutarán según los términos de la resolución en que se impongan y en el plazo máximo de un mes desde la notificación de la resolución al interesado, salvo cuando por causas justificadas se establezca otro distinto en dicha resolución.
+
+Artículo 41. Anotación de las sanciones.
+1. Las sanciones disciplinarias serán anotadas en el Registro central de personal del Ministerio de Justicia, con expresión de las faltas que las motivaron.
+2. Las comunidades autónomas que hayan recibido los traspasos de medios personales para el funcionamiento de la Administración de Justicia deberán dar cuenta al Ministerio de Justicia de las sanciones impuestas al personal destinado en ellas para su constancia en el citado registro.
+
+Artículo 42. Cancelación de la anotación de las sanciones.
+1. La autoridad competente para sancionar lo es también para decretar la cancelación de la anotación correspondiente.
+2. La anotación de la sanción de apercibimiento quedará cancelada, de oficio o a instancia del interesado, por el transcurso del plazo de seis meses desde que adquirió firmeza, si durante ese tiempo no hubiera dado lugar el sancionado a otro procedimiento disciplinario que termine con la imposición de sanción.
+3. La anotación de las restantes sanciones, excepto la de separación del servicio, podrá cancelarse de oficio o a instancia del interesado cuando hayan transcurrido, al menos, dos o cuatro años desde el cumplimiento de la sanción, según se trate de falta grave o muy grave, y si el interesado no hubiera dado lugar a nuevo procedimiento disciplinario que termine con la imposición de sanción desde la firmeza del acuerdo sancionador.
+4. La cancelación borrará el antecedente a todos los efectos y deberá comunicarse de oficio al Registro central de personal.
+5. En ningún caso se computarán a los efectos de reincidencia las sanciones cuyas anotaciones hayan sido canceladas o hubieran podido serlo.
+
+## Ficha `sub_div_052` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:2b755bc47a64 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 85. Situaciones administrativas de los funcionarios de carrera.
 1. Los funcionarios de carrera se hallarán en alguna de las siguientes situaciones:
@@ -1441,8 +1723,8 @@ l) Cuando sean activados como reservistas voluntarios para prestar servicios en 
 3. Quienes se encuentren en situación de servicios especiales tendrán derecho, al menos, a reingresar al servicio activo en la misma localidad, en las condiciones y con las retribuciones correspondientes a la categoría, nivel o escalón de la carrera consolidados, de acuerdo con el sistema de carrera administrativa vigente en la Administración Pública a la que pertenezcan. Tendrán, asimismo, los derechos que cada Administración Pública pueda establecer en función del cargo que haya originado el pase a la mencionada situación. En este sentido, las Administraciones Públicas velarán para que no haya menoscabo en el derecho a la carrera profesional de los funcionarios públicos que hayan sido nombrados altos cargos, miembros del Poder Judicial o de otros órganos constitucionales o estatutarios o que hayan sido elegidos alcaldes, retribuidos y con dedicación exclusiva, presidentes de diputaciones o de cabildos o consejos insulares, Diputados o Senadores de las Cortes Generales y miembros de las asambleas legislativas de las comunidades autónomas. Como mínimo, estos funcionarios recibirán el mismo tratamiento en la consolidación del grado y conjunto de complementos que el que se establezca para quienes hayan sido directores generales y otros cargos superiores de la correspondiente Administración Pública.
 4. La declaración de esta situación procederá en todo caso, en los supuestos que se determinen en el presente Estatuto y en las leyes de Función Pública que se dicten en desarrollo del mismo.
 
-## Ficha `sub_div_047` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:05c5450de24d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:40.338319 -->
+## Ficha `sub_div_053` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:05c5450de24d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 88. Servicio en otras Administraciones Públicas.
 1. Los funcionarios de carrera que, en virtud de los procesos de transferencias o por los procedimientos de provisión de puestos de trabajo, obtengan destino en una Administración Pública distinta, serán declarados en la situación de servicio en otras Administraciones Públicas. Se mantendrán en esa situación en el caso de que por disposición legal de la Administración a la que acceden se integren como personal propio de ésta.
@@ -1453,8 +1735,8 @@ Se reconoce la igualdad entre todos los funcionarios propios de las comunidades 
 3. Los funcionarios de carrera en la situación de servicio en otras Administraciones Públicas que se encuentren en dicha situación por haber obtenido un puesto de trabajo mediante los sistemas de provisión previstos en este Estatuto, se rigen por la legislación de la Administración en la que estén destinados de forma efectiva y conservan su condición de funcionario de la Administración de origen y el derecho a participar en las convocatorias para la provisión de puestos de trabajo que se efectúen por esta última. El tiempo de servicio en la Administración Pública en la que estén destinados se les computará como de servicio activo en su cuerpo o escala de origen.
 4. Los funcionarios que reingresen al servicio activo en la Administración de origen, procedentes de la situación de servicio en otras Administraciones Públicas, obtendrán el reconocimiento profesional de los progresos alcanzados en el sistema de carrera profesional y sus efectos sobre la posición retributiva conforme al procedimiento previsto en los convenios de Conferencia Sectorial y demás instrumentos de colaboración que establecen medidas de movilidad interadministrativa, previstos en el artículo 84 del presente Estatuto. En defecto de tales convenios o instrumentos de colaboración, el reconocimiento se realizará por la Administración Pública en la que se produzca el reingreso.
 
-## Ficha `sub_div_048` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:a4b7c8953a3e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:40.338319 -->
+## Ficha `sub_div_054` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:a4b7c8953a3e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 89. Excedencia.
 1. La excedencia de los funcionarios de carrera podrá adoptar las siguientes modalidades:
@@ -1484,8 +1766,8 @@ Durante los dos primeros meses de esta excedencia la funcionaria tendrá derecho
 Dicha excedencia será autorizada y mantenida en el tiempo en tanto que resulte necesaria para la protección y asistencia social integral de la persona a la que se concede, ya sea por razón de las secuelas provocadas por la acción terrorista, ya sea por la amenaza a la que se encuentra sometida, en los términos previstos reglamentariamente.
 Se modifican los apartados 1.d), 5 y 6 por la disposición final 10.3 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-10 Se modifican los apartados 1 y 5 por la disposición final 16.8 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se modifica la letra d) del apartado 1 y el primer párrafo del apartado 5, con efectos desde el 7 de octubre de 2022, por la disposición final 15.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-15
 
-## Ficha `sub_div_049` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:a83826b39c37 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:40.338319 -->
+## Ficha `sub_div_055` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:a83826b39c37 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 90. Suspensión de funciones.
 1. El funcionario declarado en la situación de suspensión quedará privado durante el tiempo de permanencia en la misma del ejercicio de sus funciones y de todos los derechos inherentes a la condición. La suspensión determinará la pérdida del puesto de trabajo cuando exceda de seis meses.
@@ -1517,8 +1799,8 @@ e) Principio de presunción de inocencia.
 3. Cuando de la instrucción de un procedimiento disciplinario resulte la existencia de indicios fundados de criminalidad, se suspenderá su tramitación poniéndolo en conocimiento del Ministerio Fiscal.
 Los hechos declarados probados por resoluciones judiciales firmes vinculan a la Administración.
 
-## Ficha `sub_div_050` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:f651b57de2f5 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:40.338319 -->
+## Ficha `sub_div_056` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:f651b57de2f5 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 95. Faltas disciplinarias.
 1. Las faltas disciplinarias pueden ser muy graves, graves y leves.
@@ -1564,8 +1846,8 @@ Artículo 97. Prescripción de las faltas y sanciones.
 2. El plazo de prescripción de las faltas comenzará a contarse desde que se hubieran cometido, y desde el cese de su comisión cuando se trate de faltas continuadas.
 El de las sanciones, desde la firmeza de la resolución sancionadora.
 
-## Ficha `sub_div_051` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:db5109703b09 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:40.338319 -->
+## Ficha `sub_div_057` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:db5109703b09 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:55.527837 -->
 
 Artículo 98. Procedimiento disciplinario y medidas provisionales.
 1. No podrá imponerse sanción por la comisión de faltas muy graves o graves sino mediante el procedimiento previamente establecido.

@@ -1,10 +1,10 @@
 # Procesos especiales: Despidos, Seguridad Social, Conflictos Colectivos, Impugnación de los convenios colectivos. Tutela de derechos fundamentales. F) Normativa sobre Derecho Mercantil.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_43`
-- Publicado: sí · fichas: 11
+- Publicado: sí · fichas: 24
 
 ## Ficha `sub_div_001` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:80bcef53ab19 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
+<!-- hash:80bcef53ab19 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
 
 Artículo 103. Presentación de la demanda por despido.
 1. El trabajador podrá reclamar contra el despido, dentro de los veinte días hábiles siguientes a aquél en que se hubiera producido. Dicho plazo será de caducidad a todos los efectos y no se computarán los sábados, domingos y los festivos en la sede del órgano jurisdiccional.
@@ -38,7 +38,7 @@ b) Fecha y forma del despido, causas invocadas para el mismo, en su caso, y hech
 c) Si el trabajador ostenta o ha ostentado en el año anterior al despido, la condición de delegado de personal, miembro del comité de empresa o delegado sindical, así como cualquier otra circunstancia relevante para la declaración de nulidad o improcedencia o para la titularidad de la opción derivada, en su caso.
 
 ## Ficha `sub_div_002` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:4b37a0ba58ee · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
+<!-- hash:4b37a0ba58ee · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
 
 Artículo 108. Calificación del despido por la sentencia.
 1. En el fallo de la sentencia, el juez calificará el despido como procedente, improcedente o nulo.
@@ -62,7 +62,7 @@ c) En los despidos improcedentes de trabajadores cuya relación laboral sea de c
 Se modifica el apartado 1 por el art. 23.1 de la Ley 3/2012, de 6 de julio. Ref. BOE-A-2012-9110. Se modifica el apartado 1 por el art. 23.1 del Real Decreto-ley 3/2012, de 10 de febrero. Ref. BOE-A-2012-2076.
 
 ## Ficha `sub_div_003` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:20c42b319b4a · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
+<!-- hash:01a5e8e2d20c · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
 
 Artículo 111. Efectos del recurso contra la sentencia de declaración de improcedencia del despido.
 1. Si la sentencia que declarase la improcedencia del despido fuese recurrida, la opción ejercitada por el empresario tendrá los siguientes efectos:
@@ -83,8 +83,251 @@ A efectos del reconocimiento de un futuro derecho a la protección por desempleo
 Artículo 113. Efectos de la declaración de nulidad del despido.
 Si el despido fuera declarado nulo se condenará a la inmediata readmisión del trabajador con abono de los salarios dejados de percibir. La sentencia será ejecutada de forma provisional en los términos establecidos por el artículo 297, tanto si fuera recurrida por el empresario como si lo fuera por el trabajador.
 
+Artículo 114. Impugnación de sanciones.
+1. El trabajador podrá impugnar la sanción que le hubiere sido impuesta mediante demanda, que habrá de ser presentada dentro del plazo señalado en el artículo 103.
+2. En los procesos de impugnación de sanciones por faltas graves o muy graves a los trabajadores que ostenten la condición de representante legal o sindical, la parte demandada habrá de aportar el expediente contradictorio legalmente establecido.
+3. Corresponderá al empresario probar la realidad de los hechos imputados al trabajador, y su entidad, sin que puedan ser admitidos otros motivos de oposición a la demanda que los alegados en su momento para justificar la sanción. Las alegaciones, pruebas y conclusiones deberán ser realizadas por las partes en el orden establecido para los despidos disciplinarios.
+
 ## Ficha `sub_div_004` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:49bb96c6d811 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
+<!-- hash:40840ba17266 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 115. Contenido de la sentencia.
+1. La sentencia contendrá alguno de los pronunciamientos siguientes:
+a) Confirmar la sanción, cuando se haya acreditado el cumplimiento de las exigencias de forma y la realidad del incumplimiento imputado al trabajador, así como su entidad, valorada según la graduación de faltas y sanciones prevista en las disposiciones legales o en el convenio colectivo aplicable.
+b) Revocarla totalmente, cuando no haya sido probada la realidad de los hechos imputados al trabajador o éstos no sean constitutivos de falta, condenando al empresario al pago de los salarios que hubieran dejado de abonarse en cumplimiento de la sanción.
+c) Revocarla en parte, con análogo pronunciamiento de condena económica por el período de exceso en su caso, cuando la falta cometida no haya sido adecuadamente calificada, pero los hechos constituyan infracción de menor entidad según las normas alegadas por las partes, de no haber prescrito la falta de menor gravedad antes de la imposición de la sanción más grave. En este caso, el juez podrá autorizar la imposición, en el plazo de caducidad de los diez días siguientes a notificación de sentencia firme, de una sanción adecuada a la gravedad de la falta, y la decisión empresarial será revisable a instancia del trabajador, en el plazo igualmente de caducidad de los veinte días siguientes a su notificación, por medio del incidente de ejecución de dicha sentencia previsto en el artículo 238.
+d) Declararla nula, si hubiese sido impuesta sin observar los requisitos formales establecidos legal, convencional o contractualmente, o cuando éstos presenten defectos de tal gravedad que no permitan alcanzar la finalidad para la que fueron requeridos, así como cuando tenga como móvil alguna de las causas de discriminación prevista en la Constitución y en la ley, o se produzca con violación de derechos fundamentales y libertades públicas del trabajador, incluidos, en su caso, los demás supuestos que comportan la declaración de nulidad del despido en el apartado 2 del artículo 108. También será nula la sanción cuando consista en alguna de las legalmente prohibidas o no estuviera tipificada en las disposiciones legales o en el convenio colectivo aplicable.
+2. A los efectos de lo previsto en el apartado anterior serán nulas las sanciones impuestas a los representantes legales de los trabajadores o a los delegados sindicales por faltas graves o muy graves, sin la previa audiencia de los restantes integrantes de la representación a que el trabajador perteneciera así como a los trabajadores afiliados a un sindicato, sin dar audiencia a los delegados sindicales.
+3. Contra las sentencias dictadas en estos procesos no cabrá recurso alguno, salvo en los casos de sanciones por faltas muy graves, apreciadas judicialmente.
+
+Artículo 116. Reclamación del pago de salarios de tramitación.
+1. Si, desde la fecha en que se tuvo por presentada la demanda por despido, hasta la sentencia del juzgado o tribunal que por primera vez declare su improcedencia, hubiesen transcurrido más de noventa días hábiles, el empresario, una vez firme la sentencia, podrá reclamar al Estado los salarios pagados al trabajador que excedan de dicho plazo.
+2. En el supuesto de insolvencia provisional del empresario, el trabajador podrá reclamar directamente al Estado los salarios a los que se refiere el apartado anterior, que no le hubieran sido abonados por aquél.
+Se modifica el apartado 1 por la disposición final 14.2 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
+
+Artículo 117. Requisito del agotamiento de la vía administrativa previa a la vía judicial.
+1. Para demandar al Estado por los salarios de tramitación, será requisito previo haber reclamado en vía administrativa en la forma y plazos establecidos, contra cuya denegación el empresario o, en su caso, el trabajador, podrá promover la oportuna acción ante el juzgado que conoció en la instancia del proceso de despido.
+2. A la demanda habrá de acompañarse copia de la resolución administrativa denegatoria o de la instancia de solicitud de pago.
+3. El plazo de prescripción de esta acción es el previsto en el apartado 2 del artículo 59 del texto refundido de la Ley del Estatuto de los Trabajadores, iniciándose el cómputo del mismo, en caso de reclamación efectuada por el empresario, desde el momento en que éste sufre la disminución patrimonial ocasionada por el abono de los salarios de tramitación y, en caso de reclamación por el trabajador, desde la fecha de notificación al mismo del auto judicial que haya declarado la insolvencia del empresario.
+Téngase en cuenta que esta última actualización establecida por la disposición final 3.8 de la Ley 39/2015, de 1 de octubre Ref. BOE-A-2015-10565#dftercera. entra en vigor el 2 de octubre de 2016, según determina su disposición final 7. Redacción anterior: "
+
+Artículo 117. Requisito de la reclamación administrativa previa. 1. Para demandar al Estado por los salarios de tramitación, será requisito previo haber reclamado en vía administrativa en la forma y plazos establecidos, contra cuya denegación el empresario o, en su caso, el trabajador, podrá promover la oportuna acción ante el juzgado que conoció en la instancia del proceso de despido. 2. A la demanda habrá de acompañarse copia de la resolución administrativa denegatoria o de la instancia de solicitud de pago. 3. El plazo de prescripción de esta acción es el previsto en el apartado 2 del artículo 59 del Texto Refundido de la Ley del Estatuto de los Trabajadores, iniciándose el cómputo del mismo, en caso de reclamación efectuada por el empresario, desde el momento en que éste sufre la disminución patrimonial ocasionada por el abono de los salarios de tramitación y, en caso de reclamación por el trabajador, desde la fecha de notificación al mismo del auto judicial que haya declarado la insolvencia del empresario."
+Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.8 de la Ley 39/2015, de 1 de octubre. Ref. BOE-A-2015-10565#dftercera.
+
+Artículo 118. Celebración del acto de juicio.
+1. Admitida la demanda, el secretario judicial señalará día para el juicio en los cinco siguientes, citando al efecto al trabajador, al empresario y al abogado del Estado, sin que se suspenda el procedimiento para que éste pueda elevar consulta a la Dirección General del Servicio Jurídico del Estado.
+2. El juicio versará tan sólo sobre la procedencia y cuantía de la reclamación, y no se admitirán pruebas encaminadas a revisar las declaraciones probadas en la sentencia de despido.
+
+## Ficha `sub_div_005` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:e0051bf8f542 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 119. Cómputo del tiempo.
+1. A efectos del cómputo de tiempo que exceda de los sesenta días hábiles a que se refiere el artículo 116, serán excluidos del mismo los períodos siguientes:
+a) El tiempo invertido en la subsanación de la demanda, por no haber acreditado la celebración de la conciliación, de la mediación o de la reclamación administrativa previa, o por defectos, omisiones o imprecisiones en aquélla.
+b) El período en que estuviesen suspendidos los autos, a petición de parte, por suspensión del acto del juicio en los términos previstos en el artículo 83.
+c) El tiempo que dure la suspensión para acreditar la presentación de la querella, en los casos en que cualquiera de las partes alegase la falsedad de un documento que pueda ser de notoria influencia en el pleito.
+2. En los supuestos enunciados anteriormente el juez, apreciando las pruebas aportadas, decidirá si los salarios correspondientes al tiempo invertido han de correr a cargo del Estado o del empresario. Excepcionalmente, podrá privar al trabajador de su percepción, si apreciase que en su actuación procesal ha incurrido en manifiesto abuso de derecho.
+Téngase en cuenta que con la reforma que introduce la disposición final 14.2 del Real Decreto-ley 20/2012, de 13 de julio, Ref. BOE-A-2012-9364. el artículo 116 se refiere a noventa días hábiles.
+
+Artículo 120. Tramitación.
+1. Los procesos derivados de la extinción del contrato de trabajo por causas objetivas, se ajustarán a las normas contenidas en el Capítulo relativo a los procesos por despidos y sanciones sin perjuicio de las especialidades que se enuncian en los artículos siguientes.
+2. En los supuestos de extinción de contrato de trabajo previsto en el artículo 49.1.n) del Estatuto de los Trabajadores el procedimiento será urgente y se le dará tramitación preferente.
+Se numera como apartado 1 y se añade el apartado 2 por la disposición final 1 de la Ley 2/2025, de 29 de abril. Ref. BOE-A-2025-8567
+
+Artículo 121. Plazo de ejercicio de la acción. Carga de la prueba.
+1. El plazo para ejercitar la acción de impugnación de la decisión extintiva será de veinte días, que en todo caso comenzará a contarse a partir del día siguiente a la fecha de extinción del contrato de trabajo. El trabajador podrá anticipar el ejercicio de su acción a partir del momento en que reciba la comunicación empresarial de preaviso.
+2. La percepción por el trabajador de la indemnización ofrecida por el empresario o el uso del permiso para buscar nuevo puesto de trabajo no enervan el ejercicio de la acción ni suponen conformidad con la decisión empresarial.
+3. Cuando el trabajador vinculado por la empresa con un contrato de fomento de la contratación indefinida alegue que la utilización por la empresa del procedimiento de despido objetivo no se ajusta a derecho porque la causa real del despido es disciplinaria, corresponderá al mismo la carga de la prueba sobre esta cuestión.
+
+Artículo 122. Calificación de la extinción del contrato.
+1. Se declarará procedente la decisión extintiva cuando el empresario, habiendo cumplido los requisitos formales exigibles, acredite la concurrencia de la causa legal indicada en la comunicación escrita. Si no la acreditase, se calificará de improcedente.
+2. La decisión extintiva será nula en los supuestos señalados en el artículo 53.4 del Estatuto de los Trabajadores, así como cuando se haya efectuado en fraude de ley, eludiendo las normas establecidas para los despidos colectivos, en los casos a que se refiere el último párrafo del artículo 51.1 del Estatuto de los Trabajadores.
+3. La decisión extintiva se calificará de improcedente cuando no se hubieren cumplido los requisitos establecidos en el apartado 1 del artículo 53 del Texto Refundido de la Ley del Estatuto de los Trabajadores.
+No obstante, la no concesión del preaviso o el error excusable en el cálculo de la indemnización no determinará la improcedencia del despido, sin perjuicio de la obligación del empresario de abonar los salarios correspondientes a dicho período o al pago de la indemnización en la cuantía correcta, con independencia de los demás efectos que procedan.
+Se modifica el apartado 2 por el art. 129.2 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a1-41
+
+Artículo 123. Efectos de la sentencia.
+1. Si la sentencia estimase procedente la decisión del empresario, se declarará extinguido el contrato de trabajo, condenando al empresario, en su caso, a satisfacer al trabajador las diferencias que pudieran existir, tanto entre la indemnización que ya hubiese percibido y la que legalmente le corresponda, como las relativas a los salarios del período de preaviso, en los supuestos en que éste no se hubiera cumplido.
+2. Cuando se declare improcedente o nula la decisión extintiva, se condenará al empresario en los términos previstos para el despido disciplinario, sin que los salarios de tramitación puedan deducirse de los correspondientes al período de preaviso.
+3. En los supuestos en que proceda la readmisión, el trabajador habrá de reintegrar la indemnización recibida una vez sea firme la sentencia.
+4. El juez acordará, en su caso, la compensación entre la indemnización percibida y la que fije la sentencia.
+
+## Ficha `sub_div_006` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:6fb0b2800825 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 124. Despidos colectivos por causas económicas, organizativas, técnicas o de producción o derivadas de fuerza mayor.
+
+1. La decisión empresarial podrá impugnarse por los representantes legales de los trabajadores a través del proceso previsto en los apartados siguientes. Cuando la impugnación sea formulada por los representantes sindicales, éstos deberán tener implantación suficiente en el ámbito del despido colectivo.
+
+2. La demanda podrá fundarse en los siguientes motivos:
+
+a) Que no concurre la causa legal indicada en la comunicación escrita.
+
+b) Que no se ha realizado el período de consultas o entregado la documentación prevista en el artículo 51.2 del Estatuto de los Trabajadores o no se ha respetado el procedimiento establecido en el artículo 51.7 del mismo texto legal.
+
+c) Que la decisión extintiva se ha adoptado con fraude, dolo, coacción o abuso de derecho.
+
+d) Que la decisión extintiva se ha efectuado vulnerando derechos fundamentales y libertades públicas.
+
+En ningún caso podrán ser objeto de este proceso las pretensiones relativas a la inaplicación de las reglas de prioridad de permanencia previstas legal o convencionalmente o establecidas en el acuerdo adoptado en el período de consultas. Tales pretensiones se plantearán a través del procedimiento individual al que se refiere el apartado 11 del presente artículo.
+
+3. Cuando la decisión extintiva no se haya impugnado por los sujetos a los que se refiere el apartado 1 o por la autoridad laboral de acuerdo con el artículo 148.b) de esta ley, una vez transcurrido el plazo de caducidad de veinte días para el ejercicio de la acción por los representantes de los trabajadores, el empresario, en el plazo de veinte días desde la finalización del plazo anterior, podrá interponer demanda con la finalidad de que se declare ajustada a derecho su decisión extintiva. Estarán legitimados pasivamente los representantes legales de los trabajadores, y la sentencia que se dicte tendrá naturaleza declarativa y producirá efectos de cosa juzgada sobre los procesos individuales en los términos del apartado 5 del artículo 160 de esta ley.
+
+La presentación de la demanda por el empresario suspenderá el plazo de caducidad de la acción individual del despido.
+
+4. En caso de que el período de consultas regulado en el artículo 51 del Estatuto de los Trabajadores hubiera finalizado con acuerdo, también deberá demandarse a los firmantes del mismo.
+
+5. Para presentar la demanda no será necesario agotar ninguna de las formas de evitación del proceso contempladas en el Título V del Libro I de la presente Ley.
+
+6. La demanda deberá presentarse en el plazo de caducidad de veinte días desde la fecha del acuerdo alcanzado en el período de consultas o de la notificación a los representantes de los trabajadores de la decisión empresarial de despido colectivo.
+
+7. Si una vez iniciado el proceso por los representantes de los trabajadores se plantease demanda de oficio de conformidad con lo previsto en el artículo 148.b) de esta Ley, se suspenderá ésta hasta la resolución de aquél. En este supuesto, la autoridad laboral estará legitimada para ser parte en el proceso incoado por los representantes de los trabajadores o por el empresario. La sentencia, una vez firme, tendrá eficacia de cosa juzgada sobre el proceso de oficio pendiente de resolución.
+
+8. Este proceso tendrá carácter urgente. La preferencia en el despacho de estos asuntos será absoluta sobre cualesquiera otros, salvo los de tutela de los derechos fundamentales y libertades públicas. Contra las resoluciones de tramitación que se dicten no cabrá recurso, salvo el de declaración inicial de incompetencia.
+
+9. Admitida a trámite la demanda, el secretario judicial dará traslado de la misma al empresario demandado y le requerirá para que en el plazo de cinco días presente, preferiblemente en soporte informático, la documentación y las actas del período de consultas y la comunicación a la autoridad laboral del resultado del mismo.
+
+En ese mismo requerimiento, el secretario judicial ordenará al empresario que, en el plazo de cinco días, notifique a los trabajadores que pudieran resultar afectados por el despido colectivo la existencia del proceso planteado por los representantes de los trabajadores, para que en el plazo de quince días comuniquen al órgano judicial un domicilio a efectos de notificación de la sentencia.
+
+En caso de negativa injustificada del empresario a remitir estos documentos o a informar a los trabajadores que pudieran resultar afectados, el secretario judicial reiterará por la vía urgente su inmediata remisión en el plazo de tres días, con apercibimiento de que de no cumplirse en plazo este segundo requerimiento se impondrán las medidas a las que se refiere el apartado 5 del artículo 75, y se podrán tener por ciertos a los efectos del juicio posterior los hechos que pretende acreditar la parte demandante.
+
+Al admitirse la demanda, el secretario judicial acordará recabar de la Autoridad Laboral copia del expediente administrativo relativo al despido colectivo.
+
+10. En la misma resolución de admisión a trámite, el secretario judicial señalará el día y la hora en que haya de tener lugar la celebración del acto del juicio, que deberá tener lugar en única convocatoria dentro de los quince días siguientes a la admisión a trámite de la demanda. En la citación se acordará de oficio el previo traslado entre las partes o la aportación anticipada, en soporte preferiblemente informático, con cinco días de antelación al acto de juicio, de la prueba documental o pericial que, por su volumen o complejidad, sea conveniente posibilitar su examen previo al momento de la práctica de la prueba.
+
+11. La sentencia se dictará dentro de los cinco días siguientes a la celebración del juicio y será recurrible en casación ordinaria.
+
+Se declarará ajustada a derecho la decisión extintiva cuando el empresario, habiendo cumplido lo previsto en los artículos 51.2 o 51.7 del Estatuto de los Trabajadores, acredite la concurrencia de la causa legal esgrimida.
+
+La sentencia declarará no ajustada a Derecho la decisión extintiva cuando el empresario no haya acreditado la concurrencia de la causa legal indicada en la comunicación extintiva.
+
+La sentencia declarará nula la decisión extintiva únicamente cuando el empresario no haya realizado el período de consultas o entregado la documentación prevista en el artículo 51.2 del Estatuto de los Trabajadores o no haya respetado el procedimiento establecido en el artículo 51.7 del mismo texto legal u obtenido la autorización judicial del juez del concurso en los supuestos en que esté legalmente prevista, así como cuando la medida empresarial se haya efectuado en vulneración de derechos fundamentales y libertades públicas. En este supuesto la sentencia declarará el derecho de los trabajadores afectados a la reincorporación a su puesto de trabajo, de conformidad con lo previsto en los apartados 2 y 3 del artículo 123 de esta ley.
+
+## Ficha `sub_div_007` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:a694d9c905e4 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+12. Una vez firme la sentencia, se notificará a quienes hubieran sido parte y a los trabajadores que pudieran resultar afectados por el despido colectivo que hubiesen puesto en conocimiento del órgano judicial un domicilio a efectos de notificaciones, a los efectos previstos en la letra b) del apartado 13 de este artículo.
+
+La sentencia firme se notificará para su conocimiento a la autoridad laboral, la entidad gestora de la prestación por desempleo y la Administración de la Seguridad Social cuando no hubieran sido parte en el proceso.
+
+13. El trabajador individualmente afectado por el despido podrá impugnar el mismo a través del procedimiento previsto en los artículos 120 a 123 de esta ley, con las especialidades que a continuación se señalan.
+
+a) Cuando el despido colectivo no haya sido impugnado a través del procedimiento regulado en los apartados anteriores, serán de aplicación al proceso individual de despido las siguientes reglas específicas:
+
+1.ª El plazo para la impugnación individual dará comienzo una vez transcurrido el plazo de caducidad de veinte días para el ejercicio de la acción por los representantes de los trabajadores.
+
+2.ª Cuando el objeto del debate verse sobre preferencias atribuidas a determinados trabajadores, éstos también deberán ser demandados.
+
+3.ª El despido será nulo, además de por los motivos recogidos en el artículo 122.2 de esta ley, únicamente cuando el empresario no haya realizado el periodo de consultas o entregado la documentación prevista en el artículo 51.2 del Estatuto de los Trabajadores o no haya respetado el procedimiento establecido en el artículo 51.7 del mismo texto legal, o cuando no se hubiese obtenido la autorización judicial del juez del concurso, en los supuestos en que esté legalmente prevista.
+
+4.ª También será nula la extinción del contrato acordada por el empresario sin respetar las prioridades de permanencia que pudieran estar establecidas en las leyes, los convenios colectivos o en el acuerdo alcanzado durante el periodo de consultas. Esta nulidad no afectará a las extinciones que dentro del mismo despido colectivo hayan respetado las prioridades de permanencia.
+
+b) Cuando el despido colectivo haya sido impugnado a través del procedimiento regulado en los apartados anteriores de este artículo, serán de aplicación las siguientes reglas:
+
+1.ª El plazo de caducidad para la impugnación individual comenzará a computar desde la firmeza de la sentencia dictada en el proceso colectivo, o, en su caso, desde la conciliación judicial.
+
+2.ª La sentencia firme o el acuerdo de conciliación judicial tendrán eficacia de cosa juzgada sobre los procesos individuales, por lo que el objeto de dichos procesos quedará limitado a aquellas cuestiones de carácter individual que no hayan sido objeto de la demanda formulada a través del proceso regulado en los apartados anteriores.
+
+3.ª Será nula la extinción del contrato acordada por el empresario sin respetar las prioridades de permanencia que pudieran estar establecidas en las leyes, los convenios colectivos o en el acuerdo alcanzado durante el periodo de consultas. Esta nulidad no afectará a las extinciones que dentro del mismo despido colectivo hayan respetado las prioridades de permanencia.
+
+Se modifican los apartados 3, 6, 11 y 13 por el art. 11.1 de la Ley 1/2014, de 28 de febrero. Ref. BOE-A-2014-2219. Téngase en cuenta que las modificaciones indicadas serán de aplicación respecto de los procesos por despidos colectivos que se inicien a partir del 4 de agosto de 2013, según establece la disposición transitoria 3 de la citada Ley. Se modifican los apartados 3, 6, 11 y 13 por el art. 11.1 del Real Decreto-ley 11/2013, de 2 de agosto. Ref. BOE-A-2013-8556. Se modifica por el art. 23.5 de la Ley 3/2012, de 6 de julio.Ref. BOE-A-2012-9110. Se modifica por el art. 23.5 del Real Decreto-ley 3/2012, de 10 de febrero. Ref. BOE-A-2012-2076. Téngase en cuenta que la modalidad procesal prevista en este artículo será de aplicación a los despidos colectivos iniciados con posterioridad a la entrada en vigor del citado Real Decreto-ley, según dispone su disposición transitoria 11.
+
+## Ficha `sub_div_008` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:a8e12b97be00 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 125. Fijación de vacaciones.
+El procedimiento para la fijación individual o plural de la fecha de disfrute de las vacaciones se regirá por las reglas siguientes:
+a) Cuando la fecha esté precisada en convenio colectivo, o por acuerdo entre el empresario y los representantes de los trabajadores, o hubiera sido fijada unilateralmente por aquél, el trabajador dispondrá de un plazo de veinte días, a partir de aquel en que tuviera conocimiento de dicha fecha, para presentar la demanda en el Juzgado de lo Social.
+b) Cuando no estuviera señalada la fecha de disfrute de las vacaciones, la demanda deberá presentarse, al menos, con dos meses de antelación a la fecha de disfrute pretendida por el trabajador.
+c) Si una vez iniciado el proceso se produjera la fijación de las fechas de disfrute de conformidad con lo previsto en el artículo 38 del Texto Refundido de la Ley del Estatuto de los Trabajadores, no se interrumpirá la continuación del procedimiento.
+d) Cuando el objeto del debate verse sobre preferencias atribuidas a determinados trabajadores, éstos también deberán ser demandados.
+
+Artículo 126. Urgencia del procedimiento.
+El procedimiento será urgente y se le dará tramitación preferente. El acto de la vista habrá de señalarse por el secretario judicial dentro de los cinco días siguientes al de la admisión de la demanda. La sentencia, que no tendrá recurso, deberá ser dictada en el plazo de tres días.
+
+Artículo 127. Supuestos, legitimación y plazo.
+1. Los laudos arbitrales previstos en el artículo 76 del Texto Refundido de la Ley del Estatuto de los Trabajadores, podrán ser impugnados a través del proceso previsto en los artículos siguientes.
+2. Se someterán a dicho arbitraje todas las impugnaciones relativas al proceso electoral desde la promoción de las elecciones, incluida la validez de la comunicación a la oficina pública del propósito de celebrar las mismas, así como todas las actuaciones electorales previas y posteriores a la constitución de la Mesa Electoral y las decisiones de ésta, y la atribución de los resultados, hasta la entrada de las actas en la oficina pública dependiente de la autoridad administrativa o laboral.
+3. La impugnación podrá plantearse por quienes tengan interés legítimo, incluida la empresa cuando en ella concurra dicho interés, en el plazo de tres días, contados desde que tuvieron conocimiento del mismo.
+
+Artículo 128. Fundamento de la demanda.
+La demanda sólo podrá fundarse en:
+a) Indebida apreciación o no apreciación de cualquiera de las causas contempladas en el apartado 2 del artículo 76 del Texto Refundido de la Ley del Estatuto de los Trabajadores, siempre que la misma haya sido alegada por el promotor en el curso del arbitraje.
+b) Haber resuelto el laudo aspectos no sometidos al arbitraje o que, de haberlo sido, no puedan ser objeto del mismo. En estos casos la anulación afectará sólo a los aspectos no sometidos a decisión o no susceptibles de arbitraje, siempre que los mismos tengan sustantividad propia y no aparezcan indisolublemente unidos a la cuestión principal.
+c) Promover el arbitraje fuera de los plazos estipulados en el artículo 76 del Texto Refundido de la Ley del Estatuto de los Trabajadores.
+d) No haber concedido el árbitro a las partes la oportunidad de ser oídas o de presentar pruebas.
+
+Artículo 129. Legitimación pasiva.
+1. La demanda deberá dirigirse contra las personas y sindicatos que fueron partes en el procedimiento arbitral, así como frente a cualesquiera otros afectados por el laudo objeto de impugnación.
+2. En ningún caso tendrán la consideración de demandados los comités de empresa, los delegados de personal, o la mesa electoral.
+
+Artículo 130. Litisconsorcio pasivo necesario.
+Si examinada la demanda el secretario judicial estima que puede no haber sido dirigida contra todos los afectados, citará a las partes para que comparezcan ante el órgano judicial, dentro del día siguiente, a una audiencia preliminar en la que éste, oyendo a las partes sobre la posible situación de litisconsorcio pasivo necesario, resolverá sobre la misma en el acto.
+
+Artículo 131. Legitimación de sindicatos y empresario.
+En estos procesos podrán comparecer como parte, cuando tengan interés legítimo, los sindicatos, el empresario y los componentes de candidaturas no presentadas por sindicatos.
+
+Artículo 132. Especialidades del proceso.
+1. Este proceso se tramitará con urgencia y tendrá las siguientes especialidades:
+a) Al admitir la demanda, se acordará recabar de la oficina pública texto del laudo arbitral, así como copia del expediente administrativo relativo al proceso electoral. La documentación referida deberá ser enviada por el requerido dentro del día siguiente.
+b) El acto del juicio habrá de celebrarse dentro de los cinco días siguientes a la admisión de la demanda. La sentencia, contra la que no cabe recurso, habrá de dictarse en el plazo de tres días, debiendo ser comunicada a las partes y a la oficina pública.
+c) La sustanciación de este proceso no suspenderá el desarrollo del procedimiento electoral, salvo que se acuerde motivadamente por el juez, a petición de parte, caso de concurrir causa justificativa y en la forma establecida en el artículo 180.
+2. Cuando el demandante hubiera sido la empresa y el juez apreciase que la demanda tenía por objeto obstaculizar o retrasar el proceso electoral, la sentencia que resuelva la pretensión impugnatoria impondrá la sanción prevista en el apartado 4 del artículo 75 y en el apartado 3 del artículo 97.
+
+Artículo 133. Denegación del registro de actas. Competencia territorial y legitimación.
+1. Ante el Juzgado de lo Social en cuya circunscripción se encuentre la oficina pública se podrá impugnar la denegación por ésta del registro de las actas relativas a elecciones de delegados de personal y miembros de comités de empresa. Podrán ser demandantes quienes hubiesen obtenido algún representante en el acta de elecciones.
+2. La Administración a la que esté adscrita la oficina pública será siempre parte, dirigiéndose la demanda también contra quienes hayan presentado candidatos a las elecciones objeto de la resolución administrativa.
+
+Artículo 134. Plazo.
+El plazo de ejercicio de la acción de impugnación será de diez días, contados a partir de aquel en que se reciba la notificación.
+
+Artículo 135. Especialidades del proceso.
+1. Este proceso se tramitará con urgencia. En la resolución por la que se admita la demanda se requerirá a la oficina pública competente el envío del expediente administrativo, que habrá de ser remitido en el plazo de dos días.
+2. El acto del juicio habrá de celebrarse dentro de los cinco días siguientes a la recepción del expediente.
+3. La sentencia, contra la que no cabe recurso, habrá de dictarse en el plazo de tres días, debiendo ser comunicada a las partes y a la oficina pública. De estimar la demanda, la sentencia ordenará de inmediato el registro del acta electoral.
+
+## Ficha `sub_div_009` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:f1c34be07f92 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 136. Certificación de capacidad representativa sindical.
+1. Las resoluciones de la oficina pública dependiente de la autoridad administrativa o laboral relativas a la expedición de certificaciones de la capacidad representativa de los sindicatos o de los resultados electorales podrán ser impugnadas por el sindicato o sindicatos interesados, ante el Juzgado de lo Social en cuya circunscripción se encuentre la oficina pública correspondiente, dentro del plazo de diez días siguientes a la expedición o denegación de la certificación, dirigiéndose en su caso la demanda contra los demás sindicatos a los que afecte la declaración pretendida.
+2. La resolución que admita a trámite la demanda señalará el juicio con carácter urgente dentro del plazo de los diez días siguientes y dispondrá la reclamación del expediente administrativo de la oficina pública para su remisión al juzgado dentro de los dos días siguientes.
+3. La sentencia habrá de dictarse en el plazo de tres días y resolverá sobre los términos de la certificación emitida en función de las pretensiones oportunamente deducidas por las partes. Contra dicha resolución, que se notificará a la oficina pública y a las partes, cabrá recurso de suplicación.
+
+Artículo 137. Reclamación de categoría o grupo profesional.
+1. La demanda que inicie este proceso será acompañada de informe emitido por el comité de empresa o, en su caso, por los delegados de personal sobre las funciones superiores alegadas y la correspondencia de las mismas dentro del sistema de clasificación aplicable. En el caso de que estos órganos no hubieran emitido el informe en el plazo de quince días, al demandante le bastará acreditar que lo ha solicitado.
+2. En la resolución por la que se admita la demanda, se recabará informe de la Inspección de Trabajo y Seguridad Social, remitiéndole copia de la demanda y documentos que la acompañen. El informe versará sobre los hechos invocados, en relación con el sistema de clasificación aplicable, y demás circunstancias concurrentes relativas a la actividad del actor, y deberá emitirse en el plazo de quince días.
+3. A la acción de reclamación de la categoría o grupo profesional será acumulable la reclamación de las diferencias salariales correspondientes. Contra la sentencia que recaiga no se dará recurso alguno, salvo que las diferencias salariales reclamadas alcancen la cuantía requerida para el recurso de suplicación.
+
+## Ficha `sub_div_010` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:e1739533df30 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 138. Tramitación.
+1. El proceso se iniciará por demanda de los trabajadores afectados por la decisión empresarial, aunque no se haya seguido el procedimiento de los artículos 40, 41 y 47 del Estatuto de los Trabajadores. La demanda deberá presentarse en el plazo de caducidad de los veinte días hábiles siguientes a la notificación por escrito de la decisión a los trabajadores o a sus representantes, conforme a lo dispuesto en el apartado 4 del artículo 59 del Estatuto de los Trabajadores, plazo que no comenzará a computarse hasta que tenga lugar dicha notificación, sin perjuicio de la prescripción en todo caso de las acciones derivadas por el transcurso del plazo previsto en el apartado 2 del artículo 59 del Estatuto de los Trabajadores.
+2. Cuando el objeto del debate verse sobre preferencias atribuidas a determinados trabajadores, éstos también deberán ser demandados. Igualmente deberán ser demandados los representantes de los trabajadores cuando, tratándose de traslados, modificaciones, suspensiones o reducciones de carácter colectivo, la medida cuente con la conformidad de aquéllos.
+3. El órgano jurisdiccional podrá recabar informe urgente de la Inspección de Trabajo y Seguridad Social, remitiéndole copia de la demanda y documentos que la acompañen. El informe versará sobre los hechos invocados como justificativos de la decisión empresarial en relación con la modificación acordada y demás circunstancias concurrentes.
+4. Si una vez iniciado el proceso se plantease demanda de conflicto colectivo contra la decisión empresarial, aquel proceso se suspenderá hasta la resolución de la demanda de conflicto colectivo, que una vez firme tendrá eficacia de cosa juzgada sobre el proceso individual en los términos del apartado 3 del artículo 160.
+No obstante, el acuerdo entre el empresario y los representantes legales de los trabajadores que pudiera recaer una vez iniciado el proceso no interrumpirá la continuación del procedimiento.
+5. El procedimiento será urgente y se le dará tramitación preferente. El acto de la vista habrá de señalarse dentro de los cinco días siguientes al de la admisión de la demanda, de no haberse recabado el informe previsto en el apartado 3 de este artículo.
+6. La sentencia deberá ser dictada en el plazo de cinco días y será inmediatamente ejecutiva. Contra la misma no procederá ulterior recurso, salvo en los supuestos de movilidad geográfica previstos en el apartado 2 del artículo 40 del Estatuto de los Trabajadores, en los de modificaciones sustanciales de condiciones de trabajo cuando tengan carácter colectivo de conformidad con el apartado 4 del artículo 41 del referido Estatuto, y en las suspensiones y reducciones de jornada previstas en el artículo 47 del Estatuto de los Trabajadores que afecten a un número de trabajadores igual o superior a los umbrales previstos en el apartado 1 del artículo 51 del Estatuto de los Trabajadores.
+7. La sentencia declarará justificada o injustificada la decisión empresarial, según hayan quedado acreditadas o no, respecto de los trabajadores afectados, las razones invocadas por la empresa.
+La sentencia que declare justificada la decisión empresarial reconocerá el derecho del trabajador a extinguir el contrato de trabajo en los supuestos previstos en el apartado 1 del artículo 40 y en el apartado 3 del artículo 41 del Estatuto de los Trabajadores, concediéndole al efecto el plazo de quince días.
+La sentencia que declare injustificada la medida reconocerá el derecho del trabajador a ser repuesto en sus anteriores condiciones de trabajo, así como al abono de los daños y perjuicios que la decisión empresarial hubiera podido ocasionar durante el tiempo en que ha producido efectos.
+Se declarará nula la decisión adoptada en fraude de Ley, eludiendo las normas relativas al periodo de consultas establecido en los artículos 40.2, 41.4 y 47 del Estatuto de los Trabajadores, así como cuando tenga como móvil alguna de las causas de discriminación previstas en la Constitución y en la Ley, o se produzca con violación de derechos fundamentales y libertades públicas del trabajador, incluidos, en su caso, los demás supuestos que comportan la declaración de nulidad del despido en el apartado 2 del artículo 108.
+8. Cuando el empresario no procediere a reintegrar al trabajador en sus anteriores condiciones de trabajo o lo hiciere de modo irregular, el trabajador podrá solicitar la ejecución del fallo ante el Juzgado de lo Social y la extinción del contrato por causa de lo previsto en la letra c) del apartado 1 del artículo 50 del Estatuto de los Trabajadores, conforme a lo establecido en los artículos 279, 280 y 281.
+9. Si la sentencia declarara la nulidad de la medida empresarial, su ejecución se efectuará en sus propios términos, salvo que el trabajador inste la ejecución prevista en el apartado anterior. En todo caso serán de aplicación los plazos establecidos en el mismo.
+Se modifica por el art. 23.7 de la Ley 3/2012, de 6 de julio. Ref. BOE-A-2012-9110. Se modifica por el art. 23.7 del Real Decreto-ley 3/2012, de 10 de febrero. Ref. BOE-A-2012-2076.
+
+## Ficha `sub_div_011` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:3a11d556669a · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 138 bis. Tramitación en reclamaciones sobre acceso, reversión y modificación del trabajo a distancia.
+1. El procedimiento para las reclamaciones sobre acceso, reversión y modificación del trabajo a distancia se regirá por las siguientes reglas:
+a) La persona trabajadora dispondrá de un plazo de veinte días hábiles, a partir de que la empresa le comunique su negativa o su disconformidad con la propuesta realizada por la persona trabajadora, para presentar demanda ante el Juzgado de lo Social.
+b) El órgano jurisdiccional podrá recabar informe urgente de la Inspección de Trabajo y Seguridad Social, remitiéndole copia de la demanda y documentos que la acompañen. El informe versará sobre la negativa o la disconformidad comunicada por la empresa respecto de la propuesta realizada por la persona trabajadora y demás circunstancias concurrentes.
+c) El procedimiento será urgente y se le dará tramitación preferente. El acto de la vista habrá de señalarse dentro de los cinco días siguientes al de la admisión de la demanda. La sentencia se dictará en el plazo de tres días. Contra la misma no procederá recurso, salvo cuando se haya acumulado pretensión de resarcimiento de perjuicios que por su cuantía pudiera dar lugar a recurso de suplicación, en cuyo caso el pronunciamiento será ejecutivo desde que se dicte la sentencia.
+2. Cuando la causa de la reclamación en materia de trabajo a distancia esté relacionada con el ejercicio de los derechos de conciliación de la vida personal, familiar y laboral, reconocidos legal o convencionalmente, se regirá por el procedimiento establecido en el artículo 139.
+Se añade por la disposición final 2.2 de la Ley 10/2021, de 9 de julio. Ref. BOE-A-2021-11472#df-2 Téngase en cuenta que este artículo ya fue añadido por el Real Decreto-ley 28/2020, de 22 de septiembre. Se añade por la disposición final 2.2 del Real Decreto-ley 28/2020, de 22 de septiembre. Ref. BOE-A-2020-11043#df-2
 
 Artículo 139. Tramitación.
 1. El procedimiento para el ejercicio de los derechos de conciliación de la vida personal, familiar y laboral, reconocidos legal o convencionalmente, se regirá por las siguientes reglas:
@@ -103,18 +346,21 @@ b) Será urgente y se le dará tramitación preferente.
 c) El acto de la vista habrá de señalarse dentro de los cinco días siguientes a la admisión de la demanda, y la sentencia, que no tendrá recurso, se dictará en el plazo de tres días y sus efectos se limitarán al alta médica impugnada, sin condicionar otros procesos diversos, sea en lo relativo a la contingencia, a la base reguladora, a las prestaciones derivadas o a cualquier otro extremo.
 d) No podrán acumularse otras acciones, ni siquiera la reclamación de diferencias de prestación económica por incapacidad temporal, si bien la sentencia que estime indebida el alta dispondrá la reposición del beneficiario en la prestación que hubiera venido percibiendo, en tanto no concurra causa de extinción de la misma, por el transcurso del tiempo por el que hubiere sido reconocida o por otra causa legal de extinción.
 
+## Ficha `sub_div_012` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:6cb93e46a5a0 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
 Artículo 141. Legitimación de las Entidades gestoras y Tesorería General de la Seguridad Social.
 1. Las entidades u organismos gestores y la Tesorería General de la Seguridad Social, podrán personarse y ser tenidas por parte, con plenitud de posibilidades de alegación y defensa, incluida la de interponer el recurso o remedio procesal que pudiera proceder, en los pleitos en materia de prestaciones de Seguridad Social y, en general, en los procedimientos en los que tengan interés por razón del ejercicio de sus competencias, sin que tal intervención haga retroceder ni detener el curso de las actuaciones.
 A tal efecto el secretario judicial deberá efectuar las actuaciones precisas para constatar la posible existencia de las situaciones anteriores y acordar, en su caso, que les sean notificadas las resoluciones de admisión a trámite, señalamiento de la vista o incidente y demás resoluciones, incluida la que ponga fin al trámite correspondiente.
 2. El órgano jurisdiccional podrá solicitar de dichas entidades y organismos los antecedentes de que dispongan en relación con los hechos objeto del procedimiento y los mismos podrán igualmente aportar dichos antecedentes, estén o no personados en las actuaciones, en cuanto pudieran afectar a las prestaciones que gestionen, a los fines de completar los elementos de conocimiento del órgano jurisdiccional en la resolución del asunto.
 
-## Ficha `sub_div_005` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:b79f45855d5c · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
-
 Artículo 142. Documentación en procesos por accidente de trabajo o enfermedad profesional.
 1. Si en las demandas por accidente de trabajo o enfermedad profesional no se consignara el nombre de la Entidad gestora o, en su caso, de la Mutua de accidentes de trabajo y enfermedades profesionales de la Seguridad Social, el secretario judicial, antes del señalamiento del juicio, requerirá al empresario demandado para que en plazo de cuatro días presente el documento acreditativo de la cobertura de riesgo. Si transcurrido este plazo no lo presentara, vistas las circunstancias que concurran y oyendo a la Tesorería General de la Seguridad Social, el juez acordará el embargo de bienes del empresario en cantidad suficiente para asegurar el resultado del juicio y cuantas medidas cautelares se consideren necesarias.
 Iguales medidas se adoptarán, en el procedimiento correspondiente, en relación con el aseguramiento del riesgo y el documento de cobertura de las mejoras voluntarias o complementarias de seguridad social y de otras posibles responsabilidades del empresario o de terceros por accidente de trabajo y enfermedad profesional, a cuyo efecto el empresario o el tercero deberán aportar en el plazo antes indicado y previo requerimiento al efecto, el documento de aseguramiento y los datos de la entidad aseguradora que cubra el mismo, con apercibimiento de adoptarse la medida de embargo preventivo prevista anteriormente u otras medidas cautelares idóneas.
 2. En los procesos para la determinación de contingencia o de la falta de medidas de seguridad en accidentes de trabajo y enfermedad profesional, y en los demás supuestos en que lo estime necesario, la resolución en la que se admita la demanda a trámite deberá interesar de la Inspección Provincial de Trabajo y Seguridad Social, si no figurase ya en el expediente o en los autos, informe relativo a las circunstancias en que sobrevino el accidente o enfermedad, trabajo que realizaba el accidentado o enfermo, salario que percibía y base de cotización, que será expedido necesariamente en el plazo máximo de diez días. Con antelación de al menos cinco días a la celebración del juicio, el secretario judicial deberá reiterar la remisión de dicho informe si éste no hubiere tenido todavía entrada en los autos.
+
+## Ficha `sub_div_013` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:260789f427d7 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
 
 Artículo 143. Remisión del expediente administrativo.
 1. Al admitirse a trámite la demanda se reclamará a la Entidad gestora o al organismo gestor o colaborador la remisión del expediente o de las actuaciones administrativas practicadas en relación con el objeto de la misma, en original o copia, en soporte escrito o preferentemente informático, y, en su caso, informe de los antecedentes que posea en relación con el contenido de la demanda, en plazo de diez días. El expediente se enviará completo, foliado y, en su caso, autentificado y acompañado de un índice de los documentos que contenga. Si se remitiera el expediente original, el letrado o letrada de la Administración de Justicia lo devolverá a la entidad de procedencia, firme que sea la sentencia, dejando en los autos nota de ello.
@@ -125,9 +371,6 @@ Téngase en cuenta que esta actualización del apartado 1, establecida por el ar
 4. En el proceso no podrán aducirse por ninguna de las partes hechos distintos de los alegados en el expediente administrativo, salvo en cuanto a los hechos nuevos o que no hubieran podido conocerse con anterioridad.
 Se modifica el apartado 1 por el art. 104.24 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-16 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
-## Ficha `sub_div_006` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:28cd3165355b · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
-
 Artículo 144. Efectos de la falta de remisión del expediente administrativo.
 1. Cumplido el plazo de remisión del expediente sin que se hubiera recibido el mismo, el secretario judicial reiterará por la vía urgente su inmediata remisión. El juicio se celebrará en el día señalado, aunque la entidad correspondiente no hubiera remitido el expediente o su copia, salvo que justificara suficientemente la omisión.
 2. Si al demandante le conviniera la aportación del expediente a sus propios fines, podrá solicitar la suspensión del juicio, para que se reitere la orden de remisión del expediente en un nuevo plazo de diez días con apercibimiento de imposición de las medidas a las que se refiere el apartado 5 del artículo 75.
@@ -136,6 +379,9 @@ Dicho plazo será de cinco días en los procesos de impugnación de altas médic
 
 Artículo 145. Responsabilidad disciplinaria por la falta de remisión del expediente administrativo.
 La falta de remisión del expediente y cualquier otro incumplimiento de las obligaciones de colaboración con el proceso se notificará por el secretario judicial al director de la entidad gestora u organismo gestor, a los efectos de la posible exigencia de responsabilidades disciplinarias, sin perjuicio de demás medidas que puedan ser procedentes.
+
+## Ficha `sub_div_014` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:feb4954c8f49 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
 
 Artículo 146. Revisión de actos declarativos de derechos.
 1. Las Entidades, órganos u Organismos gestores, o el Fondo de Garantía Salarial no podrán revisar por sí mismos sus actos declarativos de derechos en perjuicio de sus beneficiarios, debiendo, en su caso, solicitar la revisión ante el Juzgado de lo Social competente, mediante la oportuna demanda que se dirigirá contra el beneficiario del derecho reconocido.
@@ -159,8 +405,88 @@ b) Las afirmaciones de hechos que se contengan en la comunicación base del proc
 4. La sentencia que estime la demanda de la Entidad Gestora será inmediatamente ejecutiva.
 5. Cuando la sentencia adquiera firmeza se comunicará a la Inspección de Trabajo y Seguridad Social.
 
-## Ficha `sub_div_007` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:49872452e89a · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
+Artículo 148. Ámbito de aplicación.
+El proceso podrá iniciarse de oficio como consecuencia:
+a) De las certificaciones de las resoluciones firmes que dicte la autoridad laboral derivadas de las actas de infracción de la Inspección de Trabajo y Seguridad Social en las que se aprecien perjuicios económicos para los trabajadores afectados.
+b) De los acuerdos de la autoridad laboral competente, cuando ésta apreciara fraude, dolo, coacción o abuso de derecho en la conclusión de los acuerdos de suspensión, reducción de la jornada o extinción a que se refieren el artículo 47 y el apartado 6 del artículo 51 del Texto Refundido de la Ley del Estatuto de los Trabajadores, y los remitiera a la autoridad judicial a efectos de su posible declaración de nulidad. Del mismo modo actuará la autoridad laboral cuando la entidad gestora de la prestación por desempleo hubiese informado que la decisión extintiva de la empresa pudiera tener por objeto la obtención indebida de las prestaciones por parte de los trabajadores afectados, por inexistencia de la causa motivadora de la situación legal de desempleo.
+c) De las actas de infracción o comunicaciones de la Inspección de Trabajo y Seguridad Social acerca de la constatación de una discriminación por razón de sexo y en las que se recojan las bases de los perjuicios estimados para el trabajador, a los efectos de la determinación de la indemnización correspondiente.
+Igualmente se iniciará el procedimiento como consecuencia de las correspondientes comunicaciones y a los mismos efectos en los supuestos de discriminación por razón de origen racial o étnico, religión y convicciones, discapacidad, edad u orientación sexual u otros legalmente previstos.
+Se suprime la letra d) por la disposición final 9 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-9 Téngase en cuenta para su aplicación la disposición transitoria 5 de la citada Ley. Se modifica la letra b) por el art. 23.11 de la Ley 3/2012, de 6 de julio. Ref. BOE-A-2012-9110.
+
+## Ficha `sub_div_015` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:484973baa7f4 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 149. Requisitos de la demanda.
+1. En la demanda de oficio se consignarán los requisitos generales exigidos por la presente Ley para las demandas de los procesos ordinarios, expresando las personas contra las que se dirige y la concreta condena que se pida frente a ellas según el contenido de la pretensión, los hechos que resulten imprescindibles para resolver las cuestiones planteadas y, en concreto, aquéllos que se estiman constitutivos de discriminación o de otro incumplimiento laboral. Asimismo se consignará, en su caso, el acuerdo de suspensión, reducción de jornada o extinción impugnado y la causa invocada, junto con la identificación de las partes que intervinieron en el mismo, precisando la concreta pretensión declarativa o de condena que se pide del órgano jurisdiccional, con expresión, de proceder, de los perjuicios estimados o de las bases para la determinación de la indemnización correspondiente, así como de los datos identificativos de los trabajadores afectados y sus domicilios.
+2. Siempre que las expresadas demandas afecten a más de diez trabajadores, el secretario judicial les requerirá para que designen representantes en la forma prevista en el artículo 19.
+
+Artículo 150. Admisión de la demanda y tramitación.
+1. El secretario judicial examinará la demanda, al efecto de comprobar si reúne todos los requisitos exigidos, advirtiendo a la autoridad laboral, en su caso, los defectos u omisiones de que adolezca a fin de que sean subsanados en el término de diez días. Realizada la subsanación, admitirá la demanda. En otro caso, dará cuenta al tribunal para que por el mismo se resuelva sobre la admisión de la demanda.
+2. Admitida a trámite la demanda, continuará el procedimiento con arreglo a las normas generales del presente texto, con las especialidades siguientes:
+a) El procedimiento se seguirá de oficio, aun sin asistencia de los trabajadores perjudicados, a los que se emplazará al efecto y una vez comparecidos tendrán la consideración de parte, si bien no podrán desistir ni solicitar la suspensión del proceso.
+b) La conciliación tan sólo podrá autorizarse por el secretario judicial o en su caso por el juez o tribunal, cuando fuera cumplidamente satisfecha la totalidad de los perjuicios causados por la infracción.
+c) Los pactos entre trabajadores y empresarios posteriores al acta de infracción tan sólo tendrán eficacia en el supuesto de que hayan sido celebrados en presencia del inspector de trabajo que levantó el acta o de la autoridad laboral.
+d) Las afirmaciones de hechos que se contengan en la resolución o comunicación base del proceso harán fe salvo prueba en contrario, incumbiendo toda la carga de la prueba a la parte demandada.
+e) Las sentencias que se dicten en estos procesos habrán de ejecutarse siempre de oficio.
+
+## Ficha `sub_div_016` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:16fc4f27f423 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 151. Tramitación.
+
+1. De no existir regulación especial, el procedimiento iniciado por demanda en impugnación de los actos administrativos en materia laboral dirigida contra el Estado, Comunidades Autónomas, Entidades Locales u otras Administraciones u Organismos públicos se regirá por los principios y reglas del proceso ordinario laboral, con las especialidades contenidas en esta Sección. En lo no expresamente previsto serán de aplicación las normas reguladoras de la jurisdicción contencioso-administrativa, en cuanto sean compatibles con los principios del proceso social.
+
+2. Con la demanda deberá acreditarse, en su caso, el agotamiento de la vía administrativa en la forma y plazos que correspondan según la normativa aplicable a la Administración autora del acto, en la forma establecida en el artículo 69 de esta Ley, salvo lo dispuesto en el apartado 2 del artículo 70 de la misma y en el artículo 44 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-Administrativa, que será de aplicación a los litigios entre Administraciones públicas ante el orden jurisdiccional social.
+
+3. En la demanda se identificará con precisión el acto o resolución objeto de impugnación y la Administración pública o Entidad de derecho público contra cuya actividad se dirija el recurso y se hará indicación, en su caso, de las personas o entidades cuyos derechos o intereses legítimos pudieran quedar afectados por la estimación de las pretensiones del demandante.
+
+4. En caso de omitirse los requisitos anteriores, el secretario judicial dispondrá que se subsane el defecto en el plazo de cuatro días. Realizada la subsanación, se admitirá la demanda. En otro caso, dará cuenta al tribunal para que por el mismo se resuelva sobre su admisión.
+
+5. Estarán legitimados para promover el proceso, los destinatarios del acto o resolución impugnada o quienes ostenten derechos o intereses legítimos en su revocación o anulación. La legitimación pasiva corresponde a la Administración o Entidad pública autora del acto.
+
+Los empresarios y los trabajadores afectados o los causahabientes de ambos, así como aquellos terceros a los que pudieran alcanzar las responsabilidades derivadas de los hechos considerados por el acto objeto de impugnación y quienes pudieran haber resultado perjudicados por los mismos, podrán comparecer como parte en el procedimiento y serán emplazados al efecto, en especial cuando se trate de enjuiciar hechos que pudieran ser constitutivos de accidente de trabajo o enfermedad profesional.
+
+En los litigios sobre sanciones administrativas en materia de acoso laboral sexual o por razón de sexo, la víctima estará legitimada para comparecer en el procedimiento según su libre decisión y no podrá ser demandada o emplazada de comparecencia contra su voluntad. Si se requiriese el testimonio de la víctima el órgano jurisdiccional velará por las condiciones de su práctica en términos compatibles con su situación personal y con las restricciones de publicidad e intervención de las partes y de sus representantes que sean necesarias.
+
+6. Los sindicatos y asociaciones empresariales más representativos, así como aquellos con implantación en el ámbito de efectos del litigio, y el empresario y la representación unitaria de los trabajadores en el ámbito de la empresa, podrán personarse y ser tenidos como parte en los procesos en los que tengan interés en defensa de los intereses económicos y sociales que les son propios o en su función de velar por el cumplimiento de las normas vigentes, sin que tal intervención haga detener o retroceder el curso de las actuaciones.
+
+7. El plazo de interposición de la demanda será el previsto en los artículos 69 y 70 o el expresamente señalado, en su caso, según la modalidad procesal aplicable, siendo de aplicación a este respecto, lo previsto en el artículo 73 de esta Ley.
+
+8. En orden al señalamiento del juicio, reclamación del expediente administrativo, emplazamiento de los posibles interesados, congruencia con el expediente administrativo y demás aspectos relacionados se estará a lo dispuesto en los artículos 143 a 145.
+
+Los hechos constatados por los inspectores de Trabajo y Seguridad Social o por los Subinspectores de Empleo y Seguridad Social actuantes que se formalicen en las actas de infracción observando los requisitos legales pertinentes, tendrán presunción de certeza, sin perjuicio de las pruebas que en defensa de los respectivos derechos e intereses puedan aportar los interesados. El mismo valor probatorio tendrán los hechos constatados por los funcionarios a los que se reconoce la condición de autoridad, y que se formalicen en documento público observando los requisitos legales pertinentes.
+
+9. La sentencia efectuará los pronunciamientos que correspondan según las pretensiones oportunamente formuladas por las partes y, en concreto:
+
+a) Declarará la inadmisibilidad de la demanda por carencia de jurisdicción, por no ser susceptible de impugnación el acto recurrido, haberse formulado aquélla fuera del plazo establecido o cuando se aprecie la falta de cualquier otro presupuesto procesal, así como cuando se impugnen actos que sean reproducción de otros anteriores definitivos y firmes y los confirmatorios de actos consentidos por no haber sido recurridos en tiempo y forma.
+
+b) Desestimará la demanda cuando se ajuste a derecho el acto impugnado.
+
+c) Estimará la demanda si se aprecia infracción del ordenamiento jurídico, incluida la desviación de poder por haberse utilizado las potestades administrativas para fines distintos de los legalmente previstos. En este caso, la sentencia declarará no conforme a derecho el acto impugnado y lo anulará total o parcialmente y, cuando así proceda, ordenará el cese o la modificación de la actuación impugnada o impondrá el reconocimiento de una determinada situación jurídica individualizada.
+
+d) En caso de declaración de nulidad del acto o resolución por omisión de requisitos de forma subsanables de carácter esencial que hayan ocasionado indefensión, podrá disponerse la nulidad del procedimiento seguido a los solos efectos de retrotraerlo al momento de producción. La declaración de la caducidad del expediente, no impedirá la nueva iniciación de la actuación administrativa si por su naturaleza no estuviera sujeta a un plazo extintivo de cualquier clase, sin que el procedimiento caducado tenga eficacia interruptiva de dicho plazo.
+
+10. La Administración autora de un acto administrativo declarativo de derechos cuyo conocimiento corresponda a este orden jurisdiccional, está legitimada para impugnarlo ante este mismo orden, previa su declaración de lesividad para el interés público en los términos legalmente establecidos y en el plazo de dos meses a contar desde el día siguiente a la fecha de declaración de lesividad. La revisión de actos declarativos de derechos de sus beneficiarios por las entidades u organismos gestores y servicios comunes en materia de Seguridad Social y desempleo se regirá por lo dispuesto en los artículos 146 y 147.
+
+## Ficha `sub_div_017` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:a2ffea781bda · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+11. La sentencia que deje sin efecto una resolución administrativa en virtud de la cual se hubieren producido extinciones de la relación de trabajo derivadas de fuerza mayor declarará el derecho de los trabajadores afectados a reincorporarse en su puesto de trabajo.
+
+Salvo que el empresario dentro de los cinco días siguientes a la firmeza de la sentencia opte, por escrito ante el órgano judicial, por indemnizar a los trabajadores con la indemnización establecida para el despido improcedente, deberá comunicar por escrito a dichos trabajadores la fecha de su reincorporación al trabajo dentro de los quince días siguientes a la referida firmeza. El trabajador, en su caso y de conformidad con lo dispuesto en el artículo 110.1 de esta Ley, tendrá derecho a los salarios dejados de percibir, con deducción de los que hubiere recibido desde la extinción y con devolución o deducción de las cantidades percibidas como indemnización, según lo dispuesto en los apartados 3 y 4 del artículo 123 de esta Ley. De no readmitir el empresario al trabajador o de efectuarse la readmisión de modo irregular, éste podrá instar la ejecución de la sentencia en los veinte días siguientes conforme, en lo demás, a lo establecido en los artículos 279 a 281 de esta Ley.
+
+De dejarse sin efecto la resolución administrativa por apreciarse vulneración de derechos fundamentales o libertades públicas, los trabajadores tendrán derecho a la inmediata readmisión y al abono de los salarios dejados de percibir y podrán, en su caso, instar la ejecución conforme a los artículos 282 y siguientes de esta Ley.
+
+De haber percibido el trabajador prestaciones por desempleo, se aplicarán las disposiciones del apartado 5 del artículo 209 del Texto Refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio, en función de que haya tenido lugar o no la readmisión del trabajador.
+
+Se añade el apartado 11 por el art. 23.8 de la Ley 3/2012, de 6 de julio. Ref. BOE-A-2012-9110. Se suprime el apartado 11 por el art. 23.8 del Real Decreto-ley 3/2012, de 10 de febrero. Ref. BOE-A-2012-2076.
+
+## Ficha `sub_div_018` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:ab921a64da1e · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 152. Adopción de medidas cautelares.
+1. Los interesados podrán solicitar, en cualquier estado del proceso, la suspensión del acto o resolución administrativos recurridos y en general cuantas medidas aseguren la efectividad de la sentencia, cuando la ejecución del acto impugnado pudiera hacer perder su finalidad legítima a la demanda. El juez o tribunal dictará seguidamente auto, resolviendo sobre la suspensión, una vez oídas las partes por tres días, salvo que concurran razones de especial urgencia, en cuyo caso se podrá anticipar la medida sin perjuicio de la posterior audiencia de las partes. La medida cautelar podrá denegarse cuando de ésta pudiera seguirse perturbación grave de los intereses generales o de terceros que el juez o tribunal ponderará en forma circunstanciada.
+2. En procedimientos de impugnación de resoluciones de la autoridad laboral sobre paralización de trabajos por riesgo grave e inminente para la seguridad y la salud, el trabajador o trabajadores afectados, su representación unitaria o sindical y el empresario interesado podrán solicitar el alzamiento, mantenimiento o adopción de la medida en los términos del apartado anterior. A tal efecto se citará al empresario y a los trabajadores afectados o a sus representantes a una audiencia preliminar en el día y hora que se señale dentro de las cuarenta y ocho horas siguientes, debiendo el juez o tribunal requerir de la Inspección de Trabajo y Seguridad Social la aportación dentro del mismo plazo de las actuaciones que hubiera practicado al respecto y, en caso de considerarlo necesario, la presencia en la audiencia del funcionario que hubiera ordenado la paralización, así como de los técnicos que le hubieren asistido. En el procedimiento podrán personarse las entidades gestoras, colaboradoras y servicios públicos de salud, en relación con las responsabilidades empresariales conforme al artículo 195 del Texto Refundido de la Ley General de Seguridad Social, aprobado por Real Decreto Legislativo 1/1994, de 20 de junio, en caso de incumplimiento de la paralización de los trabajos acordada por la autoridad laboral y solicitar las medidas cautelares que procedan en orden al aseguramiento de las prestaciones que deban dispensar o anticipar las citadas entidades. Los trabajadores y su representación unitaria o sindical podrán igualmente solicitar la adopción de las mismas medidas cautelares en relación con el referido aseguramiento.
 
 Artículo 153. Ámbito de aplicación.
 1. Se tramitarán a través del presente proceso las demandas que afecten a intereses generales de un grupo genérico de trabajadores o a un colectivo genérico susceptible de determinación individual y que versen sobre la aplicación e interpretación de una norma estatal, convenio colectivo, cualquiera que sea su eficacia, pactos o acuerdos de empresa, o de una decisión empresarial de carácter colectivo, incluidas las que regulan el apartado 2 del artículo 40, el apartado 2 del artículo 41, y las suspensiones y reducciones de jornada previstas en el artículo 47 del Estatuto de los Trabajadores que afecten a un número de trabajadores igual o superior a los umbrales previstos en el apartado 1 del artículo 51 del Estatuto de los Trabajadores, o de una práctica de empresa y de los acuerdos de interés profesional de los trabajadores autónomos económicamente dependientes, así como la impugnación directa de los convenios o pactos colectivos no comprendidos en el artículo 163 de esta Ley. Las decisiones empresariales de despidos colectivos se tramitarán de conformidad con lo previsto en el artículo 124 de esta Ley.
@@ -180,6 +506,9 @@ e) Las asociaciones representativas de los trabajadores autónomos económicamen
 Artículo 155. Intervención de sindicatos, asociaciones empresariales y órganos de representación.
 En todo caso, los sindicatos representativos, de conformidad con los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, las asociaciones empresariales representativas en los términos del artículo 87 del Texto Refundido de la Ley del Estatuto de los Trabajadores y los órganos de representación legal o sindical podrán personarse como partes en el proceso, aun cuando no lo hayan promovido, siempre que su ámbito de actuación se corresponda o sea más amplio que el del conflicto.
 
+## Ficha `sub_div_019` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:3bbdc34dd527 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
 Artículo 156. Intento de conciliación o de mediación.
 1. Será requisito necesario para la tramitación del proceso el intento de conciliación o de mediación en los términos previstos en el artículo 63.
 2. Lo acordado en conciliación o mediación tendrá, según su naturaleza, la misma eficacia atribuida a los convenios colectivos por el artículo 82 del Texto Refundido de la Ley del Estatuto de los Trabajadores, siempre que las partes que concilien, ostenten la legitimación y adopten el acuerdo conforme a los requisitos exigidos por las citadas normas. En tal caso se enviará copia de la misma a la autoridad laboral. En el caso de los trabajadores autónomos económicamente dependientes, el acuerdo alcanzado tendrá la eficacia correspondiente a los acuerdos de interés profesional regulados en el artículo 13 de la Ley del Estatuto del trabajo autónomo.
@@ -198,9 +527,6 @@ El proceso podrá iniciarse también mediante comunicación de la autoridad labo
 Artículo 159. Urgencia y preferencia del proceso.
 Este proceso tendrá carácter urgente. La preferencia en el despacho de estos asuntos será absoluta sobre cualesquiera otros, salvo los de tutela de los derechos fundamentales y libertades públicas.
 
-## Ficha `sub_div_008` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:c644b8a3e0a4 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
-
 Artículo 160. Celebración del juicio y sentencia.
 1. Una vez admitida la demanda o la comunicación de la autoridad laboral, el secretario judicial citará a las partes para la celebración del acto del juicio, que deberá tener lugar, en única convocatoria, dentro de los cinco días siguientes a la admisión a trámite de la demanda.
 2. La sentencia se dictará dentro de los tres días siguientes, notificándose, en su caso, a la autoridad laboral competente.
@@ -214,6 +540,9 @@ Contra las resoluciones que se dicten en su tramitación no cabrá recurso, salv
 
 Artículo 162. Archivo de actuaciones.
 De recibirse en el juzgado o tribunal comunicación de las partes de haber quedado solventado el conflicto, se procederá por el secretario judicial sin más al archivo de las actuaciones, cualquiera que sea el estado de su tramitación anterior a la sentencia.
+
+## Ficha `sub_div_020` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:566d11ec929c · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
 
 Artículo 163. Iniciación.
 1. La impugnación de un convenio colectivo de los regulados en el Título III del Texto Refundido de la Ley del Estatuto de los Trabajadores o de los laudos arbitrales sustitutivos de éstos, por considerar que conculca la legalidad vigente o lesiona gravemente el interés de terceros, podrá promoverse de oficio ante el juzgado o Sala competente, mediante comunicación remitida por la autoridad correspondiente.
@@ -233,9 +562,6 @@ c) La relación de las representaciones integrantes de la comisión o mesa negoc
 6. El Ministerio Fiscal será parte siempre en estos procesos.
 7. A la comunicación de oficio se acompañará el convenio impugnado y copias del mismo para cuantos sean parte en el proceso.
 
-## Ficha `sub_div_009` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:630277262d30 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
-
 Artículo 165. Legitimación.
 1. La legitimación activa para impugnar un convenio colectivo, por los trámites del proceso de conflicto colectivo corresponde:
 a) Si la impugnación se fundamenta en la ilegalidad, a los órganos de representación legal o sindical de los trabajadores, sindicatos y asociaciones empresariales interesadas, así como al Ministerio Fiscal, a la Administración General del Estado y a la Administración de las Comunidades Autónomas su respectivo ámbito. A los efectos de impugnar las cláusulas que pudieran contener discriminaciones directas o indirectas por razón de sexo, están también legitimados el Instituto de la Mujer y los organismos correspondientes de las Comunidades Autónomas.
@@ -249,6 +575,44 @@ Artículo 166. Celebración del juicio y sentencia.
 2. La sentencia, que se dictará dentro de los tres días siguientes, se comunicará a la autoridad laboral, y será ejecutiva desde el momento en que se dicte, no obstante el recurso que contra ella pudiera interponerse. Una vez firme producirá efectos de cosa juzgada sobre los procesos individuales pendientes de resolución o que puedan plantearse en todos los ámbitos de la jurisdicción sobre los preceptos convalidados, anulados o interpretados objeto del proceso.
 3. Cuando la sentencia sea anulatoria, en todo o en parte, del convenio colectivo impugnado y éste hubiera sido publicado, también se publicará en el Boletín Oficial en que aquél se hubiere insertado.
 
+Artículo 167. Legitimación.
+1. Los promotores de los sindicatos de trabajadores en fase de constitución, y los firmantes del acta de constitución de los mismos, podrán impugnar las resoluciones de las oficinas públicas que rechacen el depósito de los estatutos presentados para su publicidad.
+2. La Administración pública a la que esté adscrita la oficina de depósito de estatutos autora de la resolución impugnada, así como el Ministerio Fiscal, serán siempre parte en estos procesos.
+
+Artículo 168. Plazo.
+El plazo para el ejercicio de la acción de impugnación será de diez días hábiles, contados a partir de aquél en que sea recibida la notificación de la resolución denegatoria expresa o transcurra un mes desde la presentación de los estatutos sin que hubieren notificado a los promotores defectos a subsanar.
+
+## Ficha `sub_div_021` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:9e4567382a0f · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 169. Contenido de la demanda.
+A la demanda deberán acompañarse copias de los estatutos y de la resolución denegatoria, de haber ésta recaído expresamente, o bien copia acreditativa de la presentación de dichos estatutos.
+
+Artículo 170. Remisión del expediente.
+Dentro del siguiente día hábil a la admisión de la demanda, el secretario judicial requerirá de la oficina pública competente el envío del expediente, que habrá de ser remitido en el plazo de cinco días.
+
+Artículo 171. Efectos de la sentencia estimatoria.
+La sentencia, de estimar la demanda, ordenará de inmediato el depósito del estatuto sindical en la correspondiente oficina pública.
+
+Artículo 172. Impugnación de la resolución administrativa denegatoria del depósito de la modificación de estatutos.
+1. Las reglas establecidas en la presente Sección serán de aplicación a los procesos de impugnación de la resolución denegatoria del depósito de los estatutos de los sindicatos, en los casos de modificación de los mismos, así como respecto de las modificaciones de los estatutos de los sindicatos que ya tuvieran personalidad jurídica.
+2. Estarán legitimados para impugnar la resolución administrativa los representantes del sindicato, pudiendo comparecer como coadyuvantes sus afiliados.
+
+Artículo 173. Legitimación.
+1. El Ministerio Fiscal y quienes acrediten un interés directo, personal y legítimo podrán solicitar la declaración judicial de no ser conformes a Derecho los estatutos de los sindicatos, o sus modificaciones, que hayan sido objeto de depósito y publicación, tanto en el caso de que estén en fase de constitución como en el de que hayan adquirido personalidad jurídica.
+2. Estarán pasivamente legitimados los promotores del sindicato y los firmantes del acta de constitución, así como quienes legalmente representen al sindicato, caso de haber ya adquirido éste personalidad jurídica.
+3. El Ministerio Fiscal será siempre parte en estos procesos.
+
+Artículo 174. Remisión del expediente.
+Admitida la demanda, el secretario judicial requerirá a la oficina pública correspondiente la remisión de la copia autorizada del expediente, debiendo dicha oficina enviarla en el plazo de cinco días.
+
+Artículo 175. Efectos de la sentencia.
+1. Caso de ser estimatoria, la sentencia declarará la nulidad de las cláusulas estatutarias que no sean conformes a Derecho o de los estatutos en su integridad.
+2. La sentencia deberá ser comunicada a la oficina pública correspondiente.
+
+Artículo 176. Tramitación.
+Los procesos de impugnación de las resoluciones administrativas que denieguen el depósito de los estatutos de las asociaciones empresariales, o de sus modificaciones, así como las de declaración de no ser conforme a Derecho dichos estatutos, o sus modificaciones, se sustanciarán, respectivamente, por los trámites de las modalidades procesales reguladas en las secciones anteriores. El Ministerio Fiscal será siempre parte en dichos procesos, con independencia de su legitimación activa para promover los mismos.
+
 Artículo 177. Legitimación.
 1. Cualquier trabajador o sindicato que, invocando un derecho o interés legítimo, considere lesionados los derechos de libertad sindical, huelga u otros derechos fundamentales y libertades públicas, incluida la prohibición de tratamiento discriminatorio y del acoso, podrá recabar su tutela a través de este procedimiento cuando la pretensión se suscite en el ámbito de las relaciones jurídicas atribuidas al conocimiento del orden jurisdiccional social o en conexión directa con las mismas, incluidas las que se formulen contra terceros vinculados al empresario por cualquier título, cuando la vulneración alegada tenga conexión directa con la prestación de servicios.
 2. En aquellos casos en los que corresponda al trabajador, como sujeto lesionado, la legitimación activa como parte principal, podrán personarse como coadyuvantes el sindicato al que éste pertenezca, cualquier otro sindicato que ostente la condición de más representativo, así como, en supuestos de discriminación, las entidades públicas o privadas entre cuyos fines se encuentre la promoción y defensa de los intereses legítimos afectados, si bien no podrán personarse, recurrir ni continuar el proceso contra la voluntad del trabajador perjudicado.
@@ -259,8 +623,8 @@ Artículo 178. No acumulación con acciones de otra naturaleza.
 1. El objeto del presente proceso queda limitado al conocimiento de la lesión del derecho fundamental o libertad pública, sin posibilidad de acumulación con acciones de otra naturaleza o con idéntica pretensión basada en fundamentos diversos a la tutela del citado derecho o libertad.
 2. Cuando la tutela del derecho deba necesariamente realizarse a través de las modalidades procesales a que se refiere el artículo 184, se aplicarán en cuanto a las pretensiones de tutela de derechos fundamentales y libertades públicas las reglas y garantías previstas en este Capítulo, incluida la citación como parte al Ministerio Fiscal.
 
-## Ficha `sub_div_010` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:c26325b32089 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
+## Ficha `sub_div_022` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:c26325b32089 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
 
 Artículo 179. Tramitación.
 1. La tramitación de estos procesos tendrá carácter urgente a todos los efectos, siendo preferente respecto de todos los que se sigan en el juzgado o tribunal. Los recursos que se interpongan se resolverán por el Tribunal con igual preferencia.
@@ -282,8 +646,8 @@ Artículo 181. Conciliación y juicio.
 2. En el acto del juicio, una vez justificada la concurrencia de indicios de que se ha producido violación del derecho fundamental o libertad pública, corresponderá al demandado la aportación de una justificación objetiva y razonable, suficientemente probada, de las medidas adoptadas y de su proporcionalidad.
 3. El juez o la Sala dictará sentencia en el plazo de tres días desde la celebración del acto del juicio publicándose y notificándose inmediatamente a las partes o a sus representantes.
 
-## Ficha `sub_div_011` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
-<!-- hash:f7015f144084 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T13:53:22.277400 -->
+## Ficha `sub_div_023` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:3a920e632652 · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
 
 Artículo 182. Sentencia.
 1. La sentencia declarará haber lugar o no al amparo judicial solicitado y, en caso de estimación de la demanda, según las pretensiones concretamente ejercitadas:
@@ -302,3 +666,41 @@ Artículo 183. Indemnizaciones.
 Artículo 184. Demandas de ejercicio necesario a través de la modalidad procesal correspondiente.
 No obstante lo dispuesto en los artículos anteriores y sin perjuicio de lo dispuesto en el apartado 2 del artículo 178, las demandas por despido y por las demás causas de extinción del contrato de trabajo, las de modificaciones sustanciales de condiciones de trabajo, las de suspensión del contrato y reducción de jornada por causas económicas, técnicas, organizativas o de producción o derivadas de fuerza mayor, las de disfrute de vacaciones, las de materia electoral, las de impugnación de estatutos de los sindicatos o de su modificación, las de movilidad geográfica, las de derechos de conciliación de la vida personal, familiar y laboral a las que se refiere el artículo 139, las de impugnación de convenios colectivos y las de sanciones impuestas por los empresarios a los trabajadores en que se invoque lesión de derechos fundamentales y libertades públicas se tramitarán inexcusablemente, con arreglo a la modalidad procesal correspondiente a cada una de ellas, dando carácter preferente a dichos procesos y acumulando en ellos, según lo dispuesto en el apartado 2 del artículo 26, las pretensiones de tutela de derechos fundamentales y libertades públicas con las propias de la modalidad procesal respectiva.
 Se modifica por el art. 23.10 de la Ley 3/2012, de 6 de julio. Ref. BOE-A-2012-9110. Se modifica por el art. 23.10 del Real Decreto-ley 3/2012, de 10 de febrero. Ref. BOE-A-2012-2076.
+
+Artículo 185. Especialidades.
+A los procesos seguidos sin que haya comparecido el demandado, les serán de aplicación las normas contenidas en el Título V del Libro II de la Ley de Enjuiciamiento Civil, con las especialidades siguientes:
+1. No será necesaria la declaración de rebeldía del demandado que, citado en forma, no comparezca al juicio.
+2. A petición del demandante se podrá decretar el embargo de bienes muebles e inmuebles u otras medidas cautelares en lo necesario para asegurar el suplico.
+3. El plazo para solicitar la audiencia será de veinte días desde la notificación personal de la sentencia o desde que conste el conocimiento procesal o extraprocesal de la misma y en todo caso de cuatro meses desde la notificación de la sentencia en el Boletín Oficial correspondiente, en los supuestos y condiciones previstos en el artículo 501 de la Ley de Enjuiciamiento Civil.
+4. La petición de audiencia se formulará ante el órgano judicial que hubiere dictado la sentencia firme que se pretende rescindir.
+5. La audiencia al demandado se sustanciará ante el órgano que conoció del litigio en instancia.
+6. En ambos supuestos se seguirán los trámites del proceso ordinario regulado en esta Ley, con aplicación de lo previsto en el apartado 2 del artículo 504 y regla 3.ª, del apartado 1 del artículo 507 de la Ley de Enjuiciamiento Civil, con exclusión de los trámites de las reglas 1.ª y 2.ª del apartado 1 del artículo 507 de la referida Ley.
+7. La pretensión de nulidad de la sentencia o resolución firme por defectos de forma que hayan causado indefensión deberá plantearse, de concurrir los presupuestos para ello, por la vía del incidente de nulidad de actuaciones regulado en el artículo 241 de la Ley Orgánica del Poder Judicial.
+
+## Ficha `sub_div_024` — Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.
+<!-- hash:b798ada0b5de · fuente: BOE legislación consolidada BOE-A-2011-15936 · ingesta: 2026-12-13T23:56:15.961211 -->
+
+Artículo 186. Recurso de reposición.
+1. Contra las diligencias de ordenación y decretos no definitivos cabrá recurso de reposición ante el secretario judicial que dictó la resolución recurrida, excepto en los casos en que la ley prevea recurso directo de revisión.
+2. Contra todas las providencias y autos cabrá recurso de reposición ante el mismo juez o tribunal que dictó la resolución recurrida.
+3. La interposición del recurso de reposición no tendrá efectos suspensivos respecto de la resolución recurrida.
+4. No habrá lugar al recurso de reposición contra providencias, autos, diligencias de ordenación y decretos que se dicten en los procesos de conflictos colectivos, en los procesos en materia electoral, cuando versen sobre el ejercicio de conciliación de la vida personal familiar y laboral, y en los procesos de impugnación de convenios colectivos, sin perjuicio, en su caso, de poder efectuar la alegación correspondiente en el acto de la vista.
+
+Artículo 187. Tramitación.
+1. El recurso de reposición deberá interponerse en el plazo de tres días contra las resoluciones dictadas en procedimientos seguidos ante un órgano unipersonal y de cinco días contra las resoluciones dictadas en procedimientos seguidos ante un órgano colegiado, expresándose la infracción en que la resolución hubiera incurrido a juicio del recurrente.
+2. Si no se cumplieran los requisitos establecidos en el apartado anterior, se inadmitirá, mediante providencia no susceptible de recurso, la reposición interpuesta frente a providencias y autos, y mediante decreto, directamente recurrible en revisión, la formulada contra diligencias de ordenación y decretos no definitivos.
+3. Admitido a trámite el recurso de reposición, por el secretario judicial se concederá a las demás partes personadas un plazo común de tres o cinco días, según el carácter unipersonal o colegiado del órgano en el que se haya dictado la resolución recurrida, para impugnarlo, si lo estiman conveniente.
+4. Transcurrido el plazo de impugnación, háyanse o no presentado escritos, el juez o tribunal, si se tratara de reposición interpuesta frente a providencias o autos, o el secretario judicial si hubiera sido formulada frente a diligencias de ordenación o decretos, resolverán sin más trámites mediante auto o decreto, respectivamente, en un plazo de tres o de cinco días, según el carácter unipersonal o colegiado del órgano.
+5. Contra el auto resolutorio del recurso de reposición no se dará nuevo recurso, salvo en los supuestos expresamente establecidos en la presente Ley, sin perjuicio de poder efectuar la alegación correspondiente en el acto de la vista, en su caso, o de la responsabilidad civil que en otro caso proceda.
+
+Artículo 188. Impugnación de la resolución del recurso de reposición.
+1. Contra el decreto resolutivo de la reposición cabrá recurso de revisión. También cabrá recurso directo de revisión contra los decretos que pongan fin al procedimiento o impidan su continuación. Dichos recursos carecerán de efectos suspensivos sin que, en ningún caso, proceda actuar en sentido contrario a lo que se hubiese resuelto.
+Cabrá interponer igualmente recurso directo de revisión contra los decretos en aquellos casos en que expresamente se prevea.
+Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 104.25 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-16, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "1. Contra el decreto resolutivo de la reposición no se dará recurso alguno, sin perjuicio de reproducir la cuestión al recurrir, si fuere procedente, la resolución definitiva. Téngase en cuenta que el primer párrafo del apartado 1 se declara inconstitucional y nulo por Sentencia del TC 72/2018, de 21 de junio. Ref. BOE-A-2018-10514 Cabrá recurso directo de revisión contra los decretos que pongan fin al procedimiento o impidan su continuación. Dicho recurso carecerá de efectos suspensivos sin que, en ningún caso, proceda actuar en sentido contrario a lo que se hubiese resuelto. Cabrá interponer igualmente recurso directo de revisión contra los decretos en aquellos casos en que expresamente se prevea."
+2. El recurso directo de revisión deberá interponerse en el plazo de tres o cinco días, según el carácter unipersonal o colegiado del órgano en el que se haya dictado la resolución recurrida, mediante escrito en el que deberá fundamentarse la infracción en que la resolución hubiera incurrido.
+Cumplidos los anteriores requisitos, el secretario judicial, mediante diligencia de ordenación, admitirá el recurso, concediendo a las demás partes personadas un plazo común de tres o cinco días, según el carácter unipersonal o colegiado del órgano en el que se haya dictado la resolución recurrida, para impugnarlo si lo estiman conveniente.
+Si no se cumplieran los requisitos de admisibilidad del recurso, el juez o tribunal lo inadmitirá mediante providencia.
+Transcurrido el plazo para impugnación, háyanse presentado o no escritos, el juez o tribunal resolverá sin más trámites, mediante auto, en un plazo de tres o de cinco días, según el carácter unipersonal o colegiado del órgano.
+Contra las resoluciones sobre admisión o inadmisión no cabrá recurso alguno.
+3. Contra el auto dictado resolviendo el recurso de revisión, únicamente cabrá recurso de suplicación o de casación cuando así expresamente se prevea en esta Ley.
+Se modifica el apartado 1 por el art. 104.25 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-16 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se declara inconstitucional y nulo el primer párrafo del apartado 1 por Sentencia del TC 72/2018, de 21 de junio. Ref. BOE-A-2018-10514

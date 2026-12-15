@@ -1,10 +1,10 @@
 # Libertad sindical. El Sindicato en la Constitución Española. Elecciones sindicales según la Ley de órganos de representación y el Estatuto Básico del Empleado Público. El derecho de huelga. Salud y prevención de riesgos laborales.
 
 - Oposición: **AUXILIO_JUDICIAL** · bloque: `bloque_01` (Organización del Estado y de la Administración de Justicia) · tema: `tema_15`
-- Publicado: sí · fichas: 27
+- Publicado: sí · fichas: 41
 
 ## Ficha `sub_div_001` — Constitución Española.
-<!-- hash:088a2b333ce7 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:47:57.789565 -->
+<!-- hash:088a2b333ce7 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 28
 1. Todos tienen derecho a sindicarse libremente. La ley podrá limitar o exceptuar el ejercicio de este derecho a las Fuerzas o Institutos armados o a los demás Cuerpos sometidos a disciplina militar y regulará las peculiaridades de su ejercicio para los funcionarios públicos. La libertad sindical comprende el derecho a fundar sindicatos y a afiliarse al de su elección, así como el derecho de los sindicatos a formar confederaciones y a fundar organizaciones sindicales internacionales o a afiliarse a las mismas. Nadie podrá ser obligado a afiliarse a un sindicato.
@@ -15,7 +15,7 @@ Artículo 37
 2. Se reconoce el derecho de los trabajadores y empresarios a adoptar medidas de conflicto colectivo. La ley que regule el ejercicio de este derecho, sin perjuicio de las limitaciones que puedan establecer, incluirá las garantías precisas para asegurar el funcionamiento de los servicios esenciales de la comunidad.
 
 ## Ficha `sub_div_002` — Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical.
-<!-- hash:1307dcf0cd8e · fuente: BOE legislación consolidada BOE-A-1985-16660 · ingesta: 2026-12-13T13:47:57.789565 -->
+<!-- hash:1307dcf0cd8e · fuente: BOE legislación consolidada BOE-A-1985-16660 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo primero.
 1. Todos los trabajadores tienen derecho a sindicarse libremente para la promoción y defensa de sus intereses económicos y sociales.
@@ -63,7 +63,7 @@ Artículo quinto.
 4. Los sindicatos constituidos al amparo de esta Ley podrán beneficiarse de las exenciones y bonificaciones fiscales que legalmente se establezcan.
 
 ## Ficha `sub_div_003` — Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical.
-<!-- hash:6de59c86eb2d · fuente: BOE legislación consolidada BOE-A-1985-16660 · ingesta: 2026-12-13T13:47:57.789565 -->
+<!-- hash:6de59c86eb2d · fuente: BOE legislación consolidada BOE-A-1985-16660 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo sexto.
 1. La mayor representatividad sindical reconocida a determinados sindicatos les confiere una singular posición jurídica a efectos, tanto de participación institucional como de acción sindical.
@@ -102,7 +102,7 @@ c) A la asistencia y el acceso a los centros de trabajo para participar en activ
 2. Los representantes sindicales que participen en las Comisiones negociadoras de convenios colectivos manteniendo su vinculación como trabajador en activo en alguna empresa tendrán derecho a la concesión de los permisos retribuidos que sean necesarios para el adecuado ejercicio de su labor como negociadores, siempre que la empresa esté afectada por la negociación.
 
 ## Ficha `sub_div_004` — Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical.
-<!-- hash:cd104fbaef44 · fuente: BOE legislación consolidada BOE-A-1985-16660 · ingesta: 2026-12-13T13:47:57.789565 -->
+<!-- hash:cd104fbaef44 · fuente: BOE legislación consolidada BOE-A-1985-16660 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo diez.
 1. En las empresas o, en su caso, en los centros de trabajo que ocupen a más de 250 trabajadores, cualquiera que sea la clase de su contrato, las Secciones Sindicales que puedan constituirse por los trabajadores afiliados a los sindicatos con presencia en los comités de empresa o en los órganos de representación que se establezcan en las Administraciones públicas estarán representadas, a todos los efectos, por delegados sindicales elegidos por y entre sus afiliados en la empresa o en el centro de trabajo.
@@ -135,8 +135,393 @@ El sindicato a que pertenezca el trabajador presuntamente lesionado, así como c
 Artículo quince.
 Si el órgano judicial entendiese probada la violación del derecho de libertad sindical decretará el cese inmediato del comportamiento antisindical, así como la reparación consiguiente de sus consecuencias ilícitas, remitiendo las actuaciones al Ministerio Fiscal, a los efectos de depuración de eventuales conductas delictivas.
 
-## Ficha `sub_div_005` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:63a6e4a06f8e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_005` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:480fe5e4a5fd · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 1.
+1. La presente Ley regula los órganos de representación y la participación, así como los procedimientos de determinación de las condiciones de trabajo, del personal que preste sus servicios en las distintas Administraciones Públicas, siempre que esté vinculado a las mismas a través de una relación de carácter administrativo o estatutario.
+Véase la disposición adicional única.1 del Real Decreto 1846/1994, de 9 de septiembre. Ref. BOE-A-1994-20237#daunica. en cuanto a la incorporación de ciertos colectivos de personal.
+2. Se incluye en la presente Ley el personal funcionario al servicio de los órganos constitucionales, sin perjuicio de lo dispuesto en el artículo 72 de la Constitución Española y el personal al servicio de la Administración de Justicia a que se refiere el artículo 454 de la Ley Orgánica 6/1985, de 1 de julio, en relación con su artículo 456.
+3. Siempre que en esta Ley se hace referencia a los funcionarios públicos, debe entenderse hecha al personal comprendido en los apartados 1 y 2 de este artículo.
+Véase la disposición adicional única.1 del Real Decreto 1846/1994, de 9 de septiembre. Ref. BOE-A-1994-20237#daunica. en cuanto a la incorporación de ciertos colectivos de personal. Se modifica el apartado 2 por el art. único.1 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Redactado conforme a la corrección de errores publicada en BOE núm. 169, de 16 de julio de 1994. Ref. BOE-A-1994-16661.
+
+Artículo 2.
+1. Quedan excluidos de la presente Ley:
+a) Los miembros de las Fuerzas Armadas y de los Institutos Armados de carácter militar.
+b) Los Jueces, Magistrados y Fiscales, sin perjuicio del ejercicio de sus derechos de asociación profesional, de conformidad con lo dispuesto en el artículo 401 de la Ley Orgánica del poder judicial.
+c) Los miembros de los Cuerpos y Fuerzas de Seguridad, que se regirán por la Ley Orgánica 2/1986, de 13 de marzo, salvo los Cuerpos de Policía Local, a los que será de aplicación la presente Ley de acuerdo con lo dispuesto en el artículo 52.2 de dicha Ley orgánica.
+d) El personal laboral al servicio de las distintas Administraciones Públicas, que se regirá por la legislación laboral común, sin perjuicio de lo previsto en los artículos 39 y 40 y en las Disposiciones adicionales quinta y sexta.
+2. Las normas de la presente Ley tienen carácter supletorio para el personal no laboral al servicio del Estado y de la Administración Pública no incluido en su ámbito de aplicación en todo aquello que no sea incompatible con su legislación específica.
+Se modifica el apartado 1.d) por el art. único.1 de la Ley 21/2006, de 20 de junio. Ref. BOE-A-2006-11049.
+
+Artículo 3.
+Sin perjuicio de las formas de representación establecidas en la Ley 11/1985, de 2 de agosto, de Libertad Sindical, los funcionarios públicos tendrán derecho a constituir, de acuerdo con lo establecido en este capítulo, los órganos de representación de sus intereses ante las Administraciones Públicas y otros Entes públicos.
+
+Artículo 4.
+Los órganos específicos de representación de los funcionarios públicos son los Delegados de Personal y las Juntas de Personal.
+
+Artículo 5.
+La representación de los funcionarios en aquellas Entidades Locales que cuenten al menos con diez funcionarios y no alcancen el número de 50, corresponderá a los Delegados de Personal. Igualmente, podrá haber un Delegado de Personal en aquellos centros que cuenten entre seis y diez funcionarios si así lo decidieran éstos por mayoría.
+Los funcionarios elegirán Delegados de Personal de acuerdo con la siguiente proporción:
+Hasta 30 funcionarios, uno.
+De 31 a 49 funcionarios, tres, que ejercerán su representación mancomunadamente.
+Se modifica por la disposición adicional 4 de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#cuaa.
+
+Artículo 6.
+1. Las Juntas de Personal se constituirán en Unidades Electorales, siempre que las mismas cuenten con un censo mínimo de 50 funcionarios.
+2. Sin perjuicio de lo previsto en el artículo 5 de esta Ley, en caso de que el número de funcionarios fuere inferior a 50, estos se agregarán al Censo de la unidad electoral correspondiente al Organismo del que dependan o al que estén adscritos.
+
+## Ficha `sub_div_006` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:4ff5ebe279ec · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 7.
+Se constituirá una Junta de Personal en cada una de las siguientes Unidades Electorales:
+1. En la Administración del Estado
+(Derogado)
+2. En la Administración de Justicia
+(Derogado)
+3. En las Comunidades Autónomas
+3.1 En las Comunidades Autónomas pluriprovinciales:
+3.1.1 Una en los servicios centrales de cada una de ellas.
+3.1.2 Una en cada provincia para los funcionarios destinados en ellas.
+3.2 En las Comunidades Autónomas uniprovinciales:
+3.2.1 Una para todos los funcionarios destinados en ellas.
+3.3 Otras Juntas de Personal:
+3.3.1 Una en cada provincia para el personal docente de los Centros públicos no universitarios, cuando están transferidos los servicios.
+3.3.2 Una en cada área de salud para el personal al servicio de Instituciones Sanitarias Públicas dependientes de la Comunidad Autónoma.
+3.3.3 Una en cada universidad dependiente de la Comunidad Autónoma para los funcionarios de los Cuerpos docentes y otra para el personal de Administración y Servicios.
+3.3.4 Una para el personal de cada Organismo autónomo, siempre que en conjunto tenga un censo mínimo de 150 funcionarios.
+De no alcanzarse dicho mínimo los funcionarios ejercerán su representación a través de las Juntas previstas en los apartados 3.1.1, 3.1.2 y 3.2.1 de este artículo.
+4. En la Administración Local
+Una en cada uno de los Ayuntamientos, Diputaciones provinciales, Cabildos, Consejos insulares y demás Entidades Locales.
+5. Previa negociación y acuerdo con las Organizaciones Sindicales legitimadas según lo dispuesto en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, los órganos de gobierno de las Administraciones Públicas podrán modificar o establecer Juntas de Personal en razón al número o peculiarida­des de sus colectivos, adecuando las mismas a las estructuras administrativas y/o a los ámbitos de negociación constituidos o que se constituyan.
+Se derogan los apartados 1 y 2 por la disposición derogatoria única.4.b) del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364#ddunica. Se modifica el apartado 5 por el art. único.2 de la Ley 21/2006, de 20 de junio. Ref. BOE-A-2006-11049. Véase la disposición adicional única.2 y 3 del Real Decreto 1846/1994, de 9 de septiembre. Ref. BOE-A-1994-20237#daunica. en cuanto a la incorporación de ciertos colectivos de personal. Se modifica el apartado 1.1 y 2 y se deroga el 1.3.3. por el art. único.2 al 5 y por la disposición derogatoria única de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
+
+Artículo 8.
+La Junta de Personal se compone de un número de representantes de acuerdo con la siguiente escala:
+De 50 a 100 funcionarios: 5.
+De 101 a 250 funcionarios: 7.
+De 251 a 500 funcionarios: 11.
+De 501 a 750 funcionarios: 15.
+De 751 a 1.000 funcionarios: 19.
+De 1.001 en adelante, dos por cada 1.000 o fracción, con un máximo de 75.
+Las Juntas de Personal elegirán de entre sus miembros un Presidente y un Secretario y elaborarán su propio reglamento de procedimiento, que no podrá contravenir lo dispuesto en la Ley, remitiendo copia del mismo y de sus modificaciones al órgano competente. Uno y otras deberán ser aprobados por los votos favorables de, al menos, dos tercios de sus miembros.
+
+Artículo 9.
+Las Juntas de Personal y los Delegados de Personal, en su caso, tendrán las siguientes facultades, en sus respectivos ámbitos:
+1. Recibir información que le será facilitada trimestralmente sobre la política de personal del Departamento, Organismo o Entidad local.
+2. Emitir informe, a solicitud de la Administración Pública correspondiente, sobre las siguientes materias:
+a) Traslado total o parcial de las instalaciones.
+b) Planes de formación de personal.
+c) Implantación o revisión de sistemas de organización y métodos de trabajo.
+3. Ser informados de todas las sanciones impuestas por faltas muy graves.
+4. Tener conocimiento y ser oídos en las siguientes cuestiones y materias:
+a) Establecimiento de la jornada laboral y horario de trabajo.
+b) Régimen de permisos, vacaciones y licencias.
+c) Cantidades que perciba cada funcionario por complemento de productividad.
+5. Conocer, al menos, trimestralmente, las estadísticas sobre el índice de absentismo y sus causas, los accidentes en acto de servicio y enfermedades profesionales y sus consecuencias, los índices de siniestralidad, los estudios periódicos o especiales del ambiente y las condiciones de trabajo, así como de los mecanismos de prevención que se utilicen.
+6. Vigilar el cumplimiento de las normas vigentes en materia de condiciones de trabajo, seguridad social y empleo, y ejercer, en su caso, las acciones legales oportunas ante los organismos competentes.
+7. Vigilar y controlar las condiciones de seguridad e higiene en el desarrollo del, trabajo.
+8. Participar en la gestión de obras sociales para el personal establecidas en la Administración correspondiente.
+9. Colaborar con la Administración correspondiente para conseguir el establecimiento de cuantas medidas procuren el mantenimiento e incremento de la productividad.
+10. Informar a sus representados en todos los temas y cuestiones a que se refiere este artículo.
+
+Artículo 10.
+Se reconoce a las Juntas de Personal, colegiadamente, por decisión mayoritaria de sus miembros y, en su caso, a los Delegados de personal, mancomunadamente, legitimación para iniciar, como interesados, los correspondientes procedimientos administrativos y ejercitar las acciones en vía administrativa o judicial en todo lo relativo al ámbito de sus funciones.
+Los miembros de las Juntas de Personal y estas en su conjunto, así como los Delegados de personal, en su caso, observaran sigilo profesional en todo lo referente a los temas en que la Administración señale expresamente el carácter reservado, aun después de expirar su mandato. En todo caso, ningún documento reservado entregado por la Administración podrá ser utilizado fuera del estricto ámbito de la Administración o para fines distintos a los que motivaron su entrega.
+
+## Ficha `sub_div_007` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:a0cc6a09f0c1 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 11.
+Los miembros de la Junta de Personal y los Delegados de personal, en su caso, como representantes legales de los funcionarios, dispondrán en el ejercicio de su función representativa de las siguientes garantías y derechos:
+a) El acceso y libre circulación por las dependencias de su Unidad electoral, sin que entorpezca el normal funcionamiento de las correspondientes unidades.
+b) La distribución libre de todo tipo de publicaciones, ya se refieran a cuestiones profesionales o sindicales.
+c) Ser oída la Junta de Personal o restantes Delegados de personal en los expedientes disciplinarios a que pudieran ser sometidos sus miembros durante el tiempo de su mandato y durante el año inmediatamente posterior, sin perjuicio de la audiencia al interesado regulada en el procedimiento sancionador.
+d) Un crédito de horas mensuales dentro de la jornada de trabajo y retribuidas como de trabajo efectivo, de acuerdo con la siguiente escala:
+Hasta 100 funcionarios: 15.
+De 101 a 250 funcionarios: 20.
+De 251 a 500 funcionarios: 30.
+De 501 a 750 funcionarios: 35.
+De 751 en adelante: 40.
+Los miembros de la Junta de Personal de la misma candidatura que así lo manifiesten podrán proceder, previa comunicación al órgano que ostente la Jefatura de Personal ante la que aquélla ejerza su representación, a su acumulación, sin que ésta se pueda efectuar en cuantía superior a diez horas mensuales a favor de los funcionarios que ocupen los puestos de trabajo previstos en el apartado b), número 1, artículo 20 de la Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública.
+e) No ser trasladados ni sancionados durante el ejercicio de sus funciones ni dentro del año siguiente a la expiración de su mandato, salvo en caso de que esta se produzca por revocación o dimisión, siempre que el traslado o la sanción se base en la acción del funcionario en el ejercicio de su representación.
+Asimismo, no podrán ser discriminados en su promoción económica o profesional en razón, precisamente, del desempeño de su representación.
+
+Artículo 12.
+El mandato de los miembros de las Juntas de Personal y de los delegados de personal, en su caso, será de cuatro años, pudiendo ser reelegidos. El mandato se entenderá prorrogado si, a su término, no se hubiesen promovido nuevas elecciones, sin que los representantes con mandato prorrogado se contabilicen a efectos de determinar la capacidad representativa de los sindicatos.
+Se deroga el párrafo 2 por la disposición derogatoria única de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Se modifica por la disposición final 2 de la Ley 11/1994, de 19 de mayo. Ref. BOE-A-1994-11610.
+
+## Ficha `sub_div_008` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:7eb87ac2f44d · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 13.
+1. Podrán promover la celebración de elecciones a Delegados y Juntas de Personal:
+a) Los sindicatos más representativos a nivel estatal.
+b) Los sindicatos más representativos a nivel de Comunidad Autónoma, cuando la unidad electoral afectada esté ubicada en el ámbito geográfico de la misma.
+c) Los sindicatos que, sin ser más representativos, hayan conseguido al menos el 10 por 100 de los representantes a los que se refiere esta Ley en el conjunto de las Administraciones públicas.
+d) Los sindicatos que hayan obtenido al menos dicho porcentaje del 10 por 100 en la unidad electoral en la que se pretende promover las elecciones.
+e) Los funcionarios de la unidad electoral, por acuerdo mayoritario.
+Las Organizaciones sindicales con capacidad para promover elecciones tendrán derecho a que la Administración pública correspondiente les suministre el censo de personal funcionario de las unidades electorales afectadas, distribuido por Organismos o centros de trabajo, con el fin de que puedan llevar a cabo tal promoción en los respectivos ámbitos.
+2. Los promotores comunicarán al órgano competente en materia de personal en la unidad electoral correspondiente y a la oficina pública de registro su propósito de celebrar elecciones con un plazo mínimo de, al menos, un mes de antelación al inicio del proceso electoral. En dicha comunicación los promotores deberán identificar con precisión la unidad electoral en la que se desea celebrar el proceso electoral y la fecha de inicio de éste, que será la de constitución de la Mesa electoral y, en todo caso, no podrá comenzar antes de un mes ni más allá de tres meses contabilizados a partir del registro de la comunicación en la oficina pública.
+Esta oficina pública de registro, dentro del siguiente día hábil, expondrá en el tablón de anuncios los preavisos presentados, facilitando copia de los mismos a los sindicatos que así lo soliciten.
+3. Sólo podrá promoverse la celebración de elecciones de manera generalizada en uno o varios ámbitos funcionales o territoriales, previo acuerdo mayoritario de los sindicatos más representativos, de los sindicatos que, sin ser más representativos, hayan conseguido, al menos, el 10 por 100 de los representantes a los que se refiere esta Ley en el conjunto de las Administraciones públicas y de aquellos sindicatos que hayan obtenido, al menos, dicho porcentaje del 10 por 100 en el ámbito o sector correspondiente. Dichos acuerdos deberán comunicarse a la oficina pública de registro para su depósito y publicidad.
+4. Cuando se promuevan elecciones para renovar la representación por conclusión de la duración del mandato, tal promoción sólo podrá efectuarse a partir de la fecha en que falten tres meses para el vencimiento del mandato.
+5. Podrán promoverse elecciones parciales cuando exista, al menos, un 50 por 100 de vacantes en las Juntas de Personal o de los Delegados de personal, o cuando se produzca un aumento de, al menos, un 25 por 100 de la plantilla. La duración del mandato de los representantes elegidos será por el tiempo que falte para completar los cuatro años.
+La acomodación de la representación de los funcionarios a las disminuciones significativas de la plantilla se realizará por acuerdo entre el órgano competente en materia de personal correspondiente y los representantes de los funcionarios.
+6. El incumplimiento de cualquiera de los requisitos establecidos en este artículo para la promoción de elecciones determinará la nulidad del proceso electoral, aunque la omisión de la comunicación al órgano competente en materia de personal podrá suplirse por medio del traslado al mismo de una copia de la comunicación presentada a la oficina pública, siempre que ésta se produzca con una anterioridad mínima de veinte días respecto de la fecha de iniciación del proceso electoral fijado en el escrito de promoción.
+La renuncia a la promoción con posterioridad a la comunicación a la oficina pública no impedirá el desarrollo del proceso electoral, siempre que se cumplan todos los requisitos que permitan la validez del mismo.
+En caso de concurrencia de promotores para la realización de elecciones en una unidad electoral determinada se considerará válida, a efectos de iniciación del proceso electoral, la primera convocatoria registrada, excepto en los supuestos en que la mayoría sindical de una unidad electoral determinada con Junta de Personal haya presentado otra fecha distinta, en cuyo caso prevalecerá esta última, siempre y cuando dichas convocatorias cumplan con los requisitos establecidos. En este último supuesto la promoción deberá acompañarse de una comunicación fehaciente de dicha promoción de elecciones a los que hubieran realizado otra u otras con anterioridad.
+Se modifica por el art. único.6 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Se derogan los párrafos 2 y 3 por la disposición derogatoria de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#dd.
+
+Artículo 15.
+Los funcionarios públicos ejercerán su derecho al voto en las Mesas Electorales establecidas de acuerdo con lo previsto en el artículo 26 y que correspondan al puesto de trabajo desempeñado.
+
+Artículo 16.
+1. Serán electores y elegibles los funcionarios que se encuentren en la situación de servicio activo.
+La relación de servicio con la Administración Pública no se verá alterada por el acceso del personal interino a la condición de representante.
+2. No tendrán la condición de electores ni elegibles:
+a) Los funcionarios públicos que se encuentren en las situaciones administrativas de excedencia, suspensión y servicios especiales. No obstante lo anterior, los funcionarios que sean declarados en servicios especiales en virtud de lo dispuesto en el párrafo primero, letra l), apartado 2 del artículo 29 de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, tendrán la condición de electores y elegibles.
+b) Quienes sean nombrados por Real Decreto acordado en Consejo de Ministros o por decreto de los Consejos de Gobierno de las Comunidades Autónomas y, en todo caso, quienes desempeñen cargos con categoría de Director general o asimilados u otros de rango superior.
+c) El personal eventual. No obstante, los funcionarios públicos que desempeñen puestos expresamente calificados de confianza o asesoramiento especial y hayan sido declarados en la situación administrativa de servicios especiales, tendrán la condición de electores, pero no la de elegibles y ejercerán su derecho en la unidad electoral a la que pertenecerían de no encontrarse en situación de servicios especiales.
+
+Artículo 17.
+1. Podrán presentar candidatos a las Juntas de Personal y a Delegados de personal las Organizaciones sindicales legalmente constituidas o las coaliciones de éstas.
+2. También podrán presentarse candidaturas avaladas por un número de firmas de electores de su misma unidad electoral, equivalente, al menos, al triple de los miembros a elegir.
+Se modifica por el art. único.7 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
+
+## Ficha `sub_div_009` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:61700948c181 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 18.
+1. Las elecciones a representantes de los funcionarios en las Juntas de Personal se ajustarán a las siguientes reglas:
+a) Cada elector podrá dar su voto a una sola de las listas proclamadas. Estas listas deberán contener, como mínimo, tantos nombres como puestos a cubrir. No obstante, la renuncia de cualquier candidato presentado en algunas de las listas para las elecciones antes de la fecha de la votación no implicará la suspensión del proceso electoral, ni la anulación de dicha candidatura aun cuando sea incompleta, siempre y cuando la lista afectada permanezca con un número de candidatos, al menos, del 60 por 100 de los puestos a cubrir. En cada lista deberán figurar las siglas del sindicato, coalición o grupo de funcionarios que la presente.
+b) No tendrán derecho a la atribución de representantes en la Junta de Personal aquellas listas que no hayan obtenido como mínimo el 5 por 100 de los votos.
+c) Mediante el sistema de representación proporcional se atribuirá a cada lista el número de puestos que le corresponda, de conformidad con el cociente que resulte de dividir el número de votos validos de las listas que hayan obtenido el 5 por 100 o más de los votos por el de puestos a cubrir. Los puestos sobrantes, en su caso, se atribuirán a las listas, en orden decreciente, según el resto de votos a cada una de ellas.
+d) Dentro de cada lista se elegirá a los candidatos por el orden en que figuren en la candidatura.
+e) Los representantes elegidos en cada candidatura se atribuirán al presentador, sindicato o grupo de funcionarios.
+Los representantes elegidos en candidaturas presentadas por coaliciones electorales se atribuirán a éstas.
+2. La inobservancia de cualquiera de las reglas anteriores determinará la nulidad de la elección del candidato o candidatos afectados.
+Se modifica el apartado 1.a) por el art. único.8 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
+
+Artículo 19.
+En la elección para Delegados de Personal, cada elector podrá dar su voto a un número máximo de aspirantes equivalente al de puestos a cubrir entre los candidatos proclamados. Resultarán elegidos los que obtengan el mayor número de votos.
+En caso de empate resultara elegido el candidato de mayor antigüedad en la Función Pública.
+Cuando se produzca vacante se cubrirá automáticamente por el funcionario que hubiera obtenido en la votación un número de votos inmediatamente inferior al último de los elegidos. El sustituto lo será por el tiempo que reste del mandato.
+
+Artículo 20.
+1. Las Juntas de Personal y los Delegados de Personal se elegirán mediante sufragio personal, libre, directo y secreto. Podrá emitirse por correos en la forma que se establezca, de acuerdo con las normas electorales.
+2. Solamente podrán ser revocados los miembros de la Junta y Delegados de Personal durante el mandato por decisión de quienes los hubieran elegido, mediante asamblea convocada al efecto a instancia de un tercio como mínimo de sus electores y por acuerdo adoptado por mayoría absoluta de éstos mediante sufragio personal, libre, directo y secreto. No obstante, hasta transcurridos seis meses de su elección, no podrá efectuarse su revocación.
+No podrán efectuarse propuestas de revocación hasta transcurridos seis meses de la anterior.
+3. En el caso de producirse vacante por dimisión o por cualquier otra causa en las Juntas de Personal, aquélla se cubrirá automáticamente por el candidato siguiente de la misma lista a la que pertenezca el sustituto. El sustituto lo será por el tiempo que reste de mandato.
+4. Las sustituciones, revocaciones, dimisiones y extinciones de los mandatos, se comunicarán a la oficina pública de registro y al órgano competente ante quien se ostente la representación, publicándose, asimismo, en el tablón de anuncios.
+Se modifica el apartado 4 por el art. único.9 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Se modifica el apartado 4 por la disposición adicional 3 de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#tercera.
+
+Artículo 21.
+La Administración pública correspondiente facilitará el censo de funcionarios y los medios personales y materiales para la celebración de las elecciones.
+Se modifica por el art. único.10 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
+
+## Ficha `sub_div_010` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:83641077187d · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 25.
+1. Los sindicatos con capacidad para promover elecciones en cada unidad electoral podrán acordar en la misma, por mayoría, el número y la distribución de las distintas Mesas electorales. En caso de no existir acuerdo, se constituirá una Mesa electoral por cada 250 funcionarios o fracción, otorgándose la facultad de distribuir las Mesas existentes, si éstas fueran varias, a la Mesa electoral Coordinadora.
+Sin perjuicio de las funciones que corresponden a la Mesa electoral coordinadora según lo dispuesto en el apartado 3 del presente artículo, a las Mesas electorales, una vez constituidas, compete vigilar el proceso electoral, determinar la lista de electores, fijar el número de representantes a elegir, recibir la presentación de candidaturas y proclamar las mismas, fijar la fecha y presidir la votación, realizar el escrutinio de los resultados, levantar las actas correspondientes y dar traslado de las mismas a la oficina pública de registro y a los demás interesados.
+2. La Mesa electoral coordinadora estará formada por el Presidente, que será el funcionario de más antigüedad, de acuerdo con el tiempo de servicios reconocido y dos Vocales que serán los funcionarios de mayor y menor edad de entre los incluidos en el censo correspondiente.
+Los Presidentes y Vocales de las demás Mesas electorales serán los que sigan en más antigüedad, mayor y menor edad en la misma unidad electoral.
+El Vocal de menor edad actuará de Secretario. Se designarán suplentes a aquellos funcionarios que sigan a los titulares de la Mesa electoral en el orden indicado de antigüedad o edad.
+3. La Mesa electoral coordinadora, una vez constituida, tendrá las siguientes funciones:
+a) Vigilar el proceso electoral con objeto de preservar la unidad electoral.
+b) Fijar los criterios a tener en cuenta en el proceso electoral.
+c) Distribuir el número de mesas electorales en función de los centros de trabajo existentes.
+d) Determinar la lista de electores.
+e) Fijar el número de representantes a elegir.
+f) Recibir la presentación de candidatos.
+Se modifica por el art. único.11 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Redactado conforme a la corrección de errores publicada en BOE núm. 169, de 16 de julio de 1994. Ref. BOE-A-1994-16661. Se derogan los apartados 1 y 2 en lo que respecta a las referencias indicadas por la disposición derogatoria de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#dd.
+
+Artículo 26.
+1. Comunicado al órgano competente en materia de personal de la unidad electoral afectada, conforme a lo dispuesto en el artículo 13, apartado 2 de la presente Ley, el propósito de celebrar elecciones por sus promotores, dicho órgano gestor de personal expondrá en el tablón de anuncios el escrito de promoción durante doce días hábiles. Transcurrido este período dará traslado del escrito de promoción a los funcionarios que, de conformidad con el artículo anterior deberán constituir la Mesa o, en su caso, las Mesas electorales, poniéndolo simultáneamente en conocimiento de los promotores.
+Las Mesas electorales se constituirán formalmente, mediante acta otorgada al efecto, en la fecha fijada por los promotores en su comunicación del propósito de celebrar elecciones, que será la fecha de iniciación del proceso electoral.
+2. Cuando se trate de elecciones a Delegado de personal, el órgano gestor de personal, en el mismo término, remitirá a los componentes de la Mesa electoral censo de funcionarios, que se ajustará, a estos efectos, a modelo normalizado.
+La Mesa electoral cumplirá las siguientes funciones:
+- Hará público entre los trabajadores el censo con indicación de quiénes son electores.
+- Fijará el número de representantes y la fecha tope para la presentación de candidaturas.
+- Recibirá y proclamará las candidaturas que se presenten.
+- Señalará la fecha de votación.
+- Redactará el acta de escrutinio en un plazo no superior a tres días naturales.
+Los plazos para cada uno de los actos serán señalados por la Mesa con criterios de razonabilidad y según lo aconsejan las circunstancias, pero, en todo caso, entre su constitución y la fecha de las elecciones no mediarán más de diez días.
+En el caso de elecciones en centros de trabajo de hasta treinta trabajadores en los que se elige un solo Delegado de personal, desde la constitución de la Mesa hasta los actos de votación y proclamación de candidatos electos habrá de transcurrir veinticuatro horas, debiendo, en todo caso, la Mesa hacer pública con la suficiente antelación la hora de celebración de la votación. Si se hubiera presentado alguna reclamación se hará constar en el acta, así como la resolución que haya tomado la Mesa.
+3. Cuando se trate de elecciones a Junta de Personal, las Mesas electorales obtendrán de la Administración el censo de funcionarios y confeccionarán con los medios que les habrá de facilitar la Administración pública correspondiente la lista de electores, que se hará pública en los tablones de anuncios de todos los centros de trabajo, mediante su exposición durante un tiempo no inferior a setenta y dos horas.
+La Mesa resolverá cualquier incidencia o reclamación relativa a inclusiones, exclusiones o correcciones que se presenten hasta veinticuatro horas después de haber finalizado el plazo de exposición de la lista y publicará la lista definitiva dentro de las veinticuatro horas siguientes. A continuación, la Mesa, o el conjunto de ellas, determinará el número de representantes que hayan de ser elegidos.
+4. Las candidaturas se presentarán ante las Mesas electorales durante los nueve días hábiles siguientes a la publicación de la lista definitiva de electores. La proclamación se hará en los dos días laborables inmediatamente posteriores a la fecha de conclusión de dicho plazo, publicándose en los tablones de anuncios citados. Contra el acuerdo de proclamación se podrá reclamar dentro del día hábil siguiente ante las propias Mesas, resolviendo éstas en el primer día laborable posterior a tal fecha. Entre la proclamación de candidatos y la votación mediará un plazo de, al menos, cinco días hábiles.
+Cuando cualquiera de los componentes de una Mesa sea candidato cesará en la misma y le sustituirá en ella su suplente.
+Cada candidatura para las elecciones a Juntas de Personal o, en su caso, cada candidato para la elección de Delegados de personal, podrá nombrar un Interventor de Mesa. Asimismo, la Administración correspondiente podrá designar un representante que asista a la votación y al escrutinio, con voz pero sin voto.
+Se modifica por el art. único.12 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
+
+## Ficha `sub_div_011` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:96105582b338 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 27.
+1. El acto de votación se efectuará en los centros o lugares de trabajo, en la Mesa que corresponda a cada elector y durante la jornada laboral, teniéndose en cuenta, en su caso, las normas que regulen el voto por correo.
+El voto será libre, secreto, personal y directo, depositándose en urnas cerradas las papeletas, que en tamaño, color, impresión y calidad de papel, serán de iguales características en cada unidad electoral.
+2. Inmediatamente después de celebrada la votación, las Mesas electorales procederán públicamente al recuento de votos, mediante la lectura, en alta voz, de las papeletas.
+Del resultado del escrutinio se levantará acta, en la que constará, al menos, además de la composición de la Mesa o Mesas, el número de votantes, los votos obtenidos por cada lista, así como, en su caso, los votos nulos y las demás incidencias habidas. Una vez redactada el acta, ésta será firmada por los componentes de la Mesa o Mesas, los Interventores y los representantes de la Administración correspondiente, si los hubiere.
+3. Las Mesas electorales presentarán durante los tres días hábiles siguientes al de la finalización del escrutinio, copias de tal acta a la Administración pública afectada, a las Organizaciones sindicales que hubieran presentado candidaturas, a los representantes electos y a la Dirección General de la Función Pública del Ministerio para las Administraciones Públicas, como órgano que ostenta la Secretaría del Consejo Superior de la Función Pública, exponiendo otra copia del acta en el tablón de anuncios de cada uno de los centros de trabajo de la unidad electoral en donde quedarán proclamados oficialmente los resultados electorales.
+Asimismo, el Presidente de la Mesa electoral o el Vocal en el que se delegue por escrito, presentará, en el mismo período de los tres días hábiles siguientes al de la conclusión del escrutinio, el original del acta, junto con las papeletas de votos nulos o impugnados por los Interventores y las actas de constitución de las Mesas, en la oficina pública de registro, la cual procederá, en el inmediato día hábil, a la publicación en sus tablones de anuncios de una copia del acta, entregando otras copias a los sindicatos que lo soliciten y a la Administración pública afectada, con indicación de la fecha en que finaliza el plazo para impugnarla. Mantendrá el depósito de las papeletas hasta cumplirse los plazos de impugnación y, transcurridos diez días hábiles desde la publicación, procederá a la inscripción de las actas electorales en el registro establecido al efecto, o bien denegará dicha inscripción.
+Corresponde a la oficina pública el registro de las actas, así como la expedición de copias auténticas de las mismas y, a requerimiento del sindicato interesado, de las certificaciones acreditativas de su capacidad representativa a los efectos de los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y de los artículos 30 y 31 de esta Ley. Dichas certificaciones consignarán si el sindicato tiene o no la condición de más representativo o representativo, salvo que el ejercicio de las funciones o facultades correspondientes requieran la precisión de la concreta representatividad ostentada.
+A los efectos de expedición de las certificaciones acreditativas de la capacidad representativa en el ámbito estatal, las Comunidades Autónomas con competencias para la ejecución de funciones en materia de depósito de actas relativas a las elecciones de órganos de representación, deberán remitir mensualmente copia de las actas electorales registradas a la oficina pública estatal.
+4. La denegación del registro de un acta por la oficina pública sólo podrá hacerse cuando se trate de actas que no vayan extendidas en el modelo oficial normalizado, falta de comunicación de la promoción electoral a la oficina pública de registro, falta de la firma del Presidente de la Mesa electoral y omisión o ilegibilidad en las actas de alguno de los datos que impida el cómputo electoral.
+En estos supuestos, la oficina pública requerirá, dentro del día siguiente hábil, al Presidente de la Mesa electoral para que en el plazo de diez días hábiles proceda a la subsanación correspondiente. Dicho requerimiento será comunicado a los sindicatos que hayan obtenido representación y al resto de las candidaturas. Una vez efectuada la subsanación, la oficina pública procederá al registro del acta electoral correspondiente. Transcurrido dicho plazo sin que se haya efectuado la subsanación, o no realizada ésta en forma, la oficina pública procederá en el plazo de diez días hábiles a denegar el registro, comunicándolo a los sindicatos que hayan obtenido representación y al Presidente de la Mesa.
+En el caso de que la denegación del registro se deba a ausencia de comunicación de la promoción electoral a la oficina pública de registro, no cabrá requerimiento de subsanación, por lo que, comprobada la falta por la oficina pública, ésta procederá sin más trámite a la denegación del registro, comunicándolo al Presidente de la Mesa electoral a los sindicatos que hayan obtenido representación y al resto de las candidaturas.
+La resolución denegatoria del registro podrá ser impugnada ante el orden Jurisdiccional Social, a través de la modalidad procesal establecida en el Libro II, Título II, capítulo V, sección segunda, subsección segunda del texto articulado de la Ley de Procedimiento Laboral.
+Se modifica por el art. único.13 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Redactado conforme a la corrección de errores publicada en BOE núm. 169, de 16 de julio de 1994. Ref. BOE-A-1994-16661. Se modifica el apartado 6 por la disposición final 2 de la Ley 11/1994, de 19 de mayo. Ref. BOE-A-1994-11610. Se modifica el apartado 5 por la disposición adicional 3 de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363.
+
+## Ficha `sub_div_012` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:2c8e72da7200 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 28.
+1. Las impugnaciones en materia electoral se tramitarán conforme al procedimiento arbitral regulado en este artículo, con excepción de las reclamaciones contra las denegaciones de inscripción, en las cuales podrá optarse entre la promoción de dicho arbitraje o el planteamiento directo de la impugnación ante la Jurisdicción Social.
+2. Todos los que tengan interés legítimo podrán impugnar la elección, las decisiones que adopten las Mesas, así como cualquier otra actuación de las mismas a lo largo del proceso electoral, fundándose para ello en la existencia de vicios graves que pudieran afectar a las garantías del proceso electoral y que alteren su resultado, en la falta de capacidad o legitimidad de los candidatos elegidos, en la discordancia entre el acta y el desarrollo del proceso electoral y en la falta de correlación entre el número de funcionarios que figuran en el acta de elecciones y el número de representantes elegidos. La impugnación de actos de la Mesa electoral requerirá haber efectuado reclamación ante la misma dentro del día laborable siguiente al acto de votación, la cual deberá ser resuelta por dicha Mesa en el posterior día hábil.
+3. Serán árbitros los designados conforme al procedimiento que se regula en este apartado, salvo en el caso de que las partes de un procedimiento arbitral se pusieran de acuerdo en la designación de un árbitro distinto.
+El árbitro o árbitros serán designados, con arreglo a los principios de neutralidad y profesionalidad, entre Licenciados en Derecho, Graduados Sociales o titulación equivalente, por acuerdo unánime de los sindicatos más representativos, a nivel estatal o de Comunidades Autónomas, de los que ostenten el 10 por 100 o más de los Delegados de personal y de los miembros de las Juntas de Personal en el ámbito de todas las Administraciones públicas, y de los que ostenten el 10 por 100 o más de representantes en el ámbito territorial, funcional o de la unidad electoral correspondiente. Si no existiera acuerdo unánime entre los sindicatos señalados anteriormente, la forma de designación será la prevista en la legislación laboral.
+La duración del mandato de los árbitros será de cinco años, siendo susceptible de renovación.
+La Administración facilitará la utilización de sus medios personales y materiales por los árbitros, en la medida necesaria para que éstos desarrollen sus funciones.
+4. Cuando la impugnación afecte a los procesos electorales regulados en esta Ley, los árbitros deberán abstenerse o, en su defecto, podrán ser recusados, en los supuestos siguientes:
+a) Tener interés personal en el asunto del que se trate.
+b) Ser funcionario adscrito a la unidad electoral afectada por el arbitraje.
+c) Tener parentesco de consanguinidad dentro del cuarto grado o afinidad dentro del segundo con cualquiera de los interesados, o con los asesores, representantes legales o mandatarios que intervengan en el procedimiento.
+d) Compartir despacho profesional, estar asociado, tener amistad íntima o enemistad manifiesta con alguna de las personas mencionadas en el apartado anterior.
+e) Tener relación de servicio con persona natural o jurídica interesada directamente en el asunto o haberle prestado en los últimos dos años servicios profesionales de cualquier tipo y en cualquier circunstancia o lugar.
+Se modifica por el art. único.14 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
+
+Artículo 29.
+1. El procedimiento arbitral se iniciará mediante escrito dirigido a la oficina pública provincial correspondiente, del cual los propios solicitantes del arbitraje trasladarán copias a los promotores del proceso electoral y a los sindicatos, coaliciones o grupos de funcionarios que hayan presentado candidatos a las elecciones objeto de impugnación. Este escrito, en el que figurarán los hechos que se tratan de impugnar, deberá presentarse en un plazo de tres días hábiles, contados desde el día siguiente a aquél en que se hubieran producido los hechos o resuelto la reclamación por la Mesa; en el caso de impugnaciones promovidas por sindicatos que no hubieran presentado candidaturas en el centro de trabajo en el que se hubiera celebrado la elección, los tres días se computarán desde el día en que se conozca el hecho impugnable. Si se impugnasen actos del día de la votación o posteriores al mismo, el plazo será de diez días hábiles, contados a partir de la entrada de las actas en la oficina pública.
+Mientras se desarrolle el procedimiento arbitral y, en su caso, la posterior impugnación judicial, quedará paralizada la tramitación de un nuevo procedimiento arbitral. El planteamiento del arbitraje interrumpirá los plazos de prescripción.
+2. La oficina pública dará traslado al árbitro del escrito en el día hábil posterior a su recepción, así como de una copia del expediente electoral administrativo. Si se hubieran presentado actas electorales para registro, se suspenderá su tramitación.
+En las veinticuatro horas siguientes el árbitro convocará a las partes interesadas de comparecencia ante él, lo que habrá de tener lugar en los tres días hábiles siguientes. Si las partes, antes de comparecer ante el árbitro designado de conformidad a lo establecido en el artículo 28, apartado 3, de esta Ley, se pusieran de acuerdo y designaren uno distinto, lo notificarán a la oficina pública para que dé traslado a este árbitro del expediente administrativo electoral, continuando con el mismo el resto del procedimiento.
+3. El árbitro, previa práctica de las pruebas procedentes o conformes a Derecho, que podrán incluir la personación en el centro de trabajo y la solicitud de la colaboración necesaria de la Administración pública afectada y de otras instancias administrativas, dictará laudo escrito y razonado dentro de los tres días hábiles siguientes a la comparecencia de las partes, resolviendo en derecho sobre la impugnación electoral y, en su caso, sobre el registro de las actas.
+El laudo será notificado por el árbitro a los interesados y a la oficina pública provincial competente, la cual, si se hubiese impugnado la votación, o la denegación del registro, procederá a la inscripción del acta o a su rechazo, según el contenido del laudo.
+Dicho laudo arbitral podrá ser impugnado ante el orden Jurisdiccional Social, a través de la modalidad procesal establecida en el Libro II, Título II, capítulo V, sección segunda, subsección primera del texto articulado de la Ley de Procedimiento Laboral.
+Se modifica por el art. único.15 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
+
+## Ficha `sub_div_013` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:0ace605c2068 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 30.
+La negociación colectiva y la participación en la determinación de las condiciones de trabajo de los funcionarios públicos se efectuará mediante la capacidad representativa reconocida a las Organizaciones Sindicales en los artículos 6.3, c); 7.1 y 7.2 de la Ley Orgánica de Libertad Sindical y lo previsto en este Capítulo.
+A este efecto, se constituirán Mesas de negociación en las que estarán presentes los representantes de la Administración Pública correspondiente y las Organizaciones Sindicales más representativas a nivel estatal y de Comunidad Autónoma, así como los Sindicatos que hayan obtenido el 10 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal.
+Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
+
+Artículo 31.
+1. A los efectos del artículo anterior se constituirá una Mesa General de Negociación en el ámbito de la Administración del Estado, así como en cada una de las Comunidades Autónomas y Entidades Locales, que será competente para la determinación de las condiciones de trabajo de los funcionarios públicos del ámbito correspondiente.
+Constituida la Mesa General en la Administración del Estado, se constituirán Mesas sectoriales de negociación para la negociación colectiva y la determinación de las condiciones de trabajo en los sectores específicos que a continuación se relacionan:
+— Para el personal docente en los centros públicos no universitarios.
+— Para el personal de los servicios de Correos, Telégrafos y Caja Postal de Ahorros.
+— Para el personal al servicio de las Instituciones sanitarias públicas.
+— Para el personal al servicio de la Administración de Justicia.
+— Para el personal funcionario de las Universidades.
+— Para el personal de la Administración Central e Institucional y de las Entidades Gestoras de la Seguridad Social.
+Por decisión de la Mesa General podrán constituirse otras Mesas sectoriales, en atención al número y peculiaridades de sectores conciertos de funcionarios públicos.
+La competencia de las Mesas sectoriales se extenderá a los temas que no hayan sido objeto de decisión por parte de la Mesa General.
+2. En la Mesa General estarán presentes las Organizaciones Sindicales más representativas a nivel estatal y de Comunidad Autónoma, así como los Sindicatos que hayan obtenido el 10 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal.
+En las Mesas sectoriales, además de las Organizaciones Sindicales más representativas a nivel estatal y las de Comunidad Autónoma, estarán presentes los sindicatos que hayan obtenido en el correspondiente sector el 10 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal.
+3. La Mesa General y las Mesas sectoriales de negociación se reunirán, al menos, una vez al año.
+Igualmente tendrán lugar reuniones por decisión de la Administración Pública correspondiente; por acuerdo entre ésta y las Organizaciones Sindicales presentes en la correspondiente Mesa, y por solicitud de todas las Organizaciones Sindicales presentes en la respectiva Mesa.
+Se modifica el apartado 2 párrafo 2 por el art. único.3 de la Ley 21/2006, de 20 de junio. Ref. BOE-A-2006-11049. Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
+
+Artículo 32.
+Serán objeto de negociación en su ámbito respectivo y en relación con las competencias de cada Administración Pública las materias siguientes:
+a) El incremento de retribuciones de los funcionarios y del personal estatutario de las Administraciones Públicas que proceda incluir en el Proyecto de Presupuestos Generales del Estado de cada año, así como el incremento de las demás retribuciones a establecer, para su respectivo personal, en los proyectos normativos correspondientes de ámbito autonómico y local.
+b) La determinación y aplicación de las retribuciones de los funcionarios públicos.
+c) La preparación y diseño de los planes de oferta de empleo público.
+d) La clasificación de puestos de trabajo.
+e) La determinación de los programas y fondos para la acción de promoción interna, formación y perfeccionamiento.
+f) La determinación de las prestaciones y pensiones de las clases pasivas y, en general, todas aquellas materias que afecten, de algún modo, a la mejora de las condiciones de vida de los funcionarios jubilados.
+g) Los sistemas de ingreso, provisión y promoción profesional de los funcionarios públicos.
+h) Las propuestas sobre derechos sindicales y de participación.
+i) Medidas sobre salud laboral.
+j) Todas aquellas materias que afecten, de algún modo, al acceso a la Función Pública, Carrera administrativa, retribuciones y Seguridad Social, o a las condiciones de trabajo de los funcionarios públicos y cuya regulación exija norma con rango de Ley.
+k) Las materias de índole económica, de prestación de servicio sindical, asistencial, y en general cuantas otras afecten a las condiciones de trabajo y al ámbito de relaciones de los funcionarios públicos y sus Organizaciones Sindicales con la Administración.
+Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
+
+Artículo 33.
+El proceso de negociación se abrirá, con carácter anual, en la fecha que en común acuerdo fijen el Gobierno u órganos de gobierno de las restantes Administraciones Públicas y los Sindicatos más representativos a nivel estatal y de Comunidad Autónoma, según lo dispuesto en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y comprenderá, de entre las materias relacionadas en el artículo anterior, las que ambas partes estimen oportuno.
+Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
+
+Artículo 34.
+1. Quedan excluidas de la obligatoriedad de la negociación, en su caso, las decisiones de las Administraciones Públicas que afecten a sus potestades de organización, al ejercicio del derecho de los ciudadanos ante los funcionarios públicos y al procedimiento de formación de los actos y disposiciones administrativos.
+2. Cuando las consecuencias de las decisiones de las Administracio­nes Públicas que afecten a sus potestades de organización puedan tener repercusión sobre las condiciones de trabajo de los funcionarios públicos, procederá la consulta a las Organizaciones Sindicales y Sindicatos a que hacen referencia los artículos 30 y 31.2 de la presente Ley.
+Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
+
+## Ficha `sub_div_014` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:742cebb586d2 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 35.
+Los representantes de la Administración del Estado, de las Comunidades Autónomas o de las Entidades Locales y de las Organizaciones Sindicales o Sindicatos a que hacen referencia los artículos 30 y 31.2 de la presente Ley podrán llegar a Acuerdos y Pactos para la determinación de las condiciones de trabajo de los funcionarios públicos.
+Los Pactos se celebrarán sobre materias que se correspondan estrictamente con el ámbito competencial del órgano administrativo que lo suscriba y vincularán directamente a las partes.
+Los Acuerdos versarán sobre materias competencia del Consejo de Ministros, Consejos de Gobierno de Comunidades Autónomas u órganos correspondientes de las Entidades Locales. Para su validez y eficacia será necesaria la aprobación expresa y formal de estos órganos en su ámbito respectivo.
+Los Pactos y Acuerdos deberán establecer las partes intervinientes y el plazo de vigencia, así como su ámbito personal, funcional y territorial.
+Por acuerdo de las partes, podrán establecerse comisiones de seguimiento de los Pactos y Acuerdos.
+Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
+
+Artículo 36.
+Los Acuerdos aprobados y los Pactos celebrados se remitirán a la oficina pública a que hace referencia la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y serán de inmediato publicados en el "Boletín Oficial del Estado" o diarios oficiales correspondientes.
+Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
+
+Artículo 37.
+1. El Gobierno, los Consejos de Gobierno de las Comunidades Autónomas o el órgano correspondiente de las Entidades Locales podrán determinar, respectivamente, las instrucciones a que deberán atenerse sus representantes cuando proceda la negociación con la representación sindical establecida en este Capítulo.
+2. Corresponderá al Gobierno, en los términos del artículo 3.2, b), de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, y a los órganos de gobierno de las demás Administra­ciones Públicas en sus respectivos ámbitos, establecer las condiciones de trabajo de los funcionarios públicos en los casos en que no se produzca acuerdo en su negociación o no se alcance la aprobación expresa y formal a que alude el artículo 35.
+Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
+
+Artículo 38.
+1. Las Administraciones Públicas y los Sindicatos a que se refieren los artículos 30 y 31.2 podrán nombrar de mutuo acuerdo un mediador o mediadores cuando no resulte posible llegar a acuerdo en la negociación o surjan conflictos en el cumplimiento de los Acuerdos o Pactos.
+2. La mediación se efectuará conforme al procedimiento que reglamentariamente se determine.
+3. Las propuestas del mediador y la oposición de las partes, en su caso, deberán hacerse públicas de inmediato.
+Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
+
+Artículo 39.
+De acuerdo con lo establecido en los artículos 6 y 7 de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, en el Consejo Superior de la Función Pública como Órgano Superior Colegiado de participación del personal al servicio de las Administraciones Públicas, existirán 17 representantes designados por las Organizaciones Sindicales de acuerdo con las siguientes normas:
+1. Un puesto por cada una de las Organizaciones Sindicales más representativas a nivel estatal y de Comunidad Autónoma.
+2. Los puestos restantes se distribuirán entre las Organizaciones Sindicales que hayan obtenido el 10 por 100 o más de los Delegados de Personal y miembros de Juntas de Personal, en forma proporcional a la audiencia obtenida valorada en función de los resultados alcanzados en las elecciones previstas en la presente Ley, así como en las elecciones del personal laboral al servicio de las Administraciones Públicas.
+
+Artículo 40.
+1. Las Administraciones Públicas podrán establecer órganos colegiados para la participación de las Organizaciones Sindicales en las materias relacionadas con el sistema retributivo y el régimen del personal a su servicio.
+2. La representación de las Organizaciones Sindicales en los órganos a que se refiere el apartado anterior, se realizará de acuerdo con lo dispuesto en el artículo anterior, si bien la audiencia a que se refiere el número 2 de dicho artículo se entenderá referida al ámbito territorial de las Comunidades Autónomas cuando se trate de órganos colegiados de estas.
+
+Artículo 41.
+Están legitimados para convocar una reunión:
+a) Las Organizaciones Sindicales directamente o a través de los Delegados Sindicales.
+b) Los Delegados de Personal.
+c) Las Juntas de Personal.
+d) Cualesquiera funcionarios de las Administraciones respectivas, siempre que su número no sea inferior al 40 por 100 del colectivo convocado.
+
+## Ficha `sub_div_015` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
+<!-- hash:b92e64c1f40d · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo 42.
+1. Las reuniones en el centro de trabajo se autorizarán fuera de las horas de trabajo, salvo acuerdo entre el órgano competente en materia de personal y quienes estén legitimados para convocar las reuniones a que se refiere el artículo anterior. En este ultimo caso, sólo podrán concederse autorizaciones hasta un máximo de treinta y seis horas anuales. De éstas, dieciocho corresponderán a las secciones sindicales y el resto a los Delegados o Juntas de Personal.
+Téngase en cuenta que se declara inconstitucional el inciso destacado en el apartado 1 por Sentencia del TC 43/1996, de 14 de marzo. Ref. BOE-T-1996-8584.
+2. Cuando las reuniones hayan de tener lugar dentro de la jornada de trabajo, la convocatoria deberá referirse a la totalidad del colectivo de que se trate, salvo en las reuniones de las Secciones Sindicales.
+3. En cualquier caso, la celebración de la reunión no perjudicará la prestación de los servicios.
+4. En aquellos centros de trabajo en que presten servicios más de 250 funcionarios, se habilitará un local con dotación de material adecuado para uso de las Organizaciones Sindicales, Delegados de Personal o miembros de las Juntas de Personal, cuya utilización se instrumentará mediante acuerdo entre ellas.
+5. En todos los centros de trabajo habrán de existir lugares adecuados para la exposición, con carácter exclusivo, de cualquier anuncio sindical.
+El número y distribución de los tablones de anuncios será el adecuado al tamaño y estructura del centro, de forma que se garantice la publicidad más amplia de los anuncios que se expongan. En todo caso, las unidades administrativas con ubicación independiente, cualquiera que sea su rango, deberán disponer de, al menos, un tablón de anuncios.
+Se declara inconstitucional el inciso destacado en el apartado 1 por Sentencia del TC 43/1996, de 14 de marzo. Ref. BOE-T-1996-8584.
+
+Artículo 43.
+1. Serán requisitos para convocar una reunión los siguientes:
+a) Comunicar por escrito su celebración con antelación de dos días hábiles.
+b) En este escrito se indicará:
+La hora y el lugar de la celebración.
+El orden del día.
+Los datos de los firmantes que acrediten estar legitimados para convocar la reunión, de conformidad con lo dispuesto en el artículo anterior.
+Téngase en cuenta que se declara inconstitucional el inciso destacado en el apartado 1 por Sentencia del TC 43/1996, de 14 de marzo. Ref. BOE-T-1996-8584.
+2. Si antes de las veinticuatro horas anteriores a la fecha de la celebración de la reunión, la Autoridad administrativa competente no formulase objeciones a la misma mediante resolución motivada podrá celebrarse sin otro requisito posterior.
+3. Los convocantes de la reunión serán responsables del normal desarrollo de la misma.
+Se declara inconstitucional el inciso destacado en el apartado 1 por Sentencia del TC 43/1996, de 14 de marzo. Ref. BOE-T-1996-8584.
+
+## Ficha `sub_div_016` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:63a6e4a06f8e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 31. Principios generales.
 1. Los empleados públicos tienen derecho a la negociación colectiva, representación y participación institucional para la determinación de sus condiciones de trabajo.
@@ -169,8 +554,8 @@ Asimismo, una Administración o Entidad Pública podrá adherirse a los acuerdos
 6. El proceso de negociación se abrirá, en cada Mesa, en la fecha que, de común acuerdo, fijen la Administración correspondiente y la mayoría de la representación sindical. A falta de acuerdo, el proceso se iniciará en el plazo máximo de un mes desde que la mayoría de una de las partes legitimadas lo promueva, salvo que existan causas legales o pactadas que lo impidan.
 7. Ambas partes estarán obligadas a negociar bajo el principio de la buena fe y proporcionarse mutuamente la información que precisen relativa a la negociación.
 
-## Ficha `sub_div_006` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:db97ce4c1944 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_017` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:db97ce4c1944 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 35. Constitución y composición de las Mesas de Negociación.
 1. Las Mesas a que se refieren los artículos 34, 36.3 y disposición adicional duodécima de este Estatuto quedarán válidamente constituidas cuando, además de la representación de la Administración correspondiente, y sin perjuicio del derecho de todas las organizaciones sindicales legitimadas a participar en ellas en proporción a su representatividad, tales organizaciones sindicales representen, como mínimo, la mayoría absoluta de los miembros de los órganos unitarios de representación en el ámbito de que se trate.
@@ -210,8 +595,8 @@ c) La determinación de condiciones de trabajo del personal directivo.
 d) Los poderes de dirección y control propios de la relación jerárquica.
 e) La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y la promoción profesional.
 
-## Ficha `sub_div_007` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:0fa3bdc24027 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_018` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:0fa3bdc24027 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 38. Pactos y Acuerdos.
 1. En el seno de las Mesas de Negociación correspondientes, los representantes de las Administraciones Públicas podrán concertar Pactos y Acuerdos con la representación de las organizaciones sindicales legitimadas a tales efectos, para la determinación de condiciones de trabajo de los funcionarios de dichas Administraciones.
@@ -232,8 +617,8 @@ En este supuesto, las Administraciones Públicas deberán informar a las organiz
 13. Los Pactos y Acuerdos que sucedan a otros anteriores los derogan en su integridad, salvo los aspectos que expresamente se acuerde mantener.
 Se suprime el último párrafo del apartado 10 por la disposición final 24.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-24
 
-## Ficha `sub_div_008` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:190f5490b0d9 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_019` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:190f5490b0d9 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 39. Órganos de representación.
 1. Los órganos específicos de representación de los funcionarios son los Delegados de Personal y las Juntas de Personal.
@@ -278,8 +663,8 @@ e) No ser trasladados ni sancionados por causas relacionadas con el ejercicio de
 Artículo 42. Duración de la representación.
 El mandato de los miembros de las Juntas de Personal y de los Delegados de Personal, en su caso, será de cuatro años, pudiendo ser reelegidos. El mandato se entenderá prorrogado si, a su término, no se hubiesen promovido nuevas elecciones, sin que los representantes con mandato prorrogado se contabilicen a efectos de determinar la capacidad representativa de los Sindicatos.
 
-## Ficha `sub_div_009` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:bd83ac4b898d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_020` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:bd83ac4b898d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 43. Promoción de elecciones a Delegados y Juntas de Personal.
 1. Podrán promover la celebración de elecciones a Delegados y Juntas de Personal, conforme a lo previsto en el presente Estatuto y en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical:
@@ -317,8 +702,8 @@ d) Los empleados públicos de las Administraciones respectivas en número no inf
 2. Las reuniones en el centro de trabajo se autorizarán fuera de las horas de trabajo, salvo acuerdo entre el órgano competente en materia de personal y quienes estén legitimados para convocarlas.
 La celebración de la reunión no perjudicará la prestación de los servicios y los convocantes de la misma serán responsables de su normal desarrollo.
 
-## Ficha `sub_div_010` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:fd86c4ef54dc · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_021` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:fd86c4ef54dc · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 1. Normativa sobre prevención de riesgos laborales.
 La normativa sobre prevención de riesgos laborales está constituida por la presente Ley, sus disposiciones de desarrollo o complementarias y cuantas otras normas, legales o convencionales, contengan prescripciones relativas a la adopción de medidas preventivas en el ámbito laboral o susceptibles de producirlas en dicho ámbito.
@@ -358,8 +743,8 @@ c) Los procedimientos para la utilización de los agentes citados anteriormente 
 d) Todas aquellas otras características del trabajo, incluidas las relativas a su organización y ordenación, que influyan en la magnitud de los riesgos a que esté expuesto el trabajador.
 8.º Se entenderá por «equipo de protección individual» cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo, así como cualquier complemento o accesorio destinado a tal fin.
 
-## Ficha `sub_div_011` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:4fca09b8e7ae · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_022` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:4fca09b8e7ae · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 5. Objetivos de la política.
 1. La política en materia de prevención tendrá por objeto la promoción de la mejora de las condiciones de trabajo dirigida a elevar el nivel de protección de la seguridad y la salud de los trabajadores en el trabajo.
@@ -386,8 +771,8 @@ f) Condiciones de trabajo o medidas preventivas específicas en trabajos especia
 g) Procedimiento de calificación de las enfermedades profesionales, así como requisitos y procedimientos para la comunicación e información a la autoridad competente de los daños derivados del trabajo.
 2. Las normas reglamentarias indicadas en el apartado anterior se ajustarán, en todo caso, a los principios de política preventiva establecidos en esta Ley, mantendrán la debida coordinación con la normativa sanitaria y de seguridad industrial y serán objeto de evaluación y, en su caso, de revisión periódica, de acuerdo con la experiencia en su aplicación y el progreso de la técnica.
 
-## Ficha `sub_div_012` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:b1319c263fbe · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_023` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:b1319c263fbe · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 7. Actuaciones de las Administraciones públicas competentes en materia laboral.
 1. En cumplimiento de lo dispuesto en la presente Ley, las Administraciones públicas competentes en materia laboral desarrollarán funciones de promoción de la prevención, asesoramiento técnico, vigilancia y control del cumplimiento por los sujetos comprendidos en su ámbito de aplicación de la normativa de prevención de riesgos laborales, y sancionarán las infracciones a dicha normativa, en los siguientes términos:
@@ -411,8 +796,8 @@ Asimismo, prestará, de acuerdo con las Administraciones competentes, apoyo téc
 3. En relación con las Instituciones de la Unión Europea, el Instituto Nacional de Seguridad e Higiene en el Trabajo actuará como centro de referencia nacional, garantizando la coordinación y transmisión de la información que deberá facilitar a escala nacional, en particular respecto a la Agencia Europea para la Seguridad y la Salud en el Trabajo y su Red.
 4. El Instituto Nacional de Seguridad e Higiene en el Trabajo ejercerá la Secretaría General de la Comisión Nacional de Seguridad y Salud en el Trabajo, prestándole la asistencia técnica y científica necesaria para el desarrollo de sus competencias.
 
-## Ficha `sub_div_013` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:76a6a3c355bd · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_024` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:76a6a3c355bd · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 9. Inspección de Trabajo y Seguridad Social.
 1. Corresponde a la Inspección de Trabajo y Seguridad Social la función de la vigilancia y control de la normativa sobre prevención de riesgos laborales.
@@ -440,8 +825,8 @@ b) La implantación de sistemas de información adecuados que permitan la elabor
 c) La supervisión de la formación que, en materia de prevención y promoción de la salud laboral, deba recibir el personal sanitario actuante en los servicios de prevención autorizados.
 d) La elaboración y divulgación de estudios, investigaciones y estadísticas relacionados con la salud de los trabajadores.
 
-## Ficha `sub_div_014` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:5582f588c541 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_025` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:5582f588c541 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 11. Coordinación administrativa.
 La elaboración de normas preventivas y el control de su cumplimiento, la promoción de la prevención, la investigación y la vigilancia epidemiológica sobre riesgos laborales, accidentes de trabajo y enfermedades profesionales determinan la necesidad de coordinar las actuaciones de las Administraciones competentes en materia laboral, sanitaria y de industria para una más eficaz protección de la seguridad y la salud de los trabajadores.
@@ -476,8 +861,8 @@ El empresario desarrollará una acción permanente de seguimiento de la activida
 5. El coste de las medidas relativas a la seguridad y la salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores.
 Se modifica el apartado 2 por el art. 2.1 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
-## Ficha `sub_div_015` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:e3db9caec895 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_026` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:e3db9caec895 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 15. Principios de la acción preventiva.
 1. El empresario aplicará las medidas que integran el deber general de prevención previsto en el artículo anterior, con arreglo a los siguientes principios generales:
@@ -508,8 +893,8 @@ Las actividades de prevención deberán ser modificadas cuando se aprecie por el
 3. Cuando se haya producido un daño para la salud de los trabajadores o cuando, con ocasión de la vigilancia de la salud prevista en el artículo 22, aparezcan indicios de que las medidas de prevención resultan insuficientes, el empresario llevará a cabo una investigación al respecto, a fin de detectar las causas de estos hechos.
 Se añade el apartado 2 bis por el art. 8.2 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725 Se modifica el título y los apartados 1 y 2 por el art. 2.2 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
-## Ficha `sub_div_016` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:c17855b66490 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_027` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:c17855b66490 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 17. Equipos de trabajo y medios de protección.
 1. El empresario adoptará las medidas necesarias con el fin de que los equipos de trabajo sean adecuados para el trabajo que deba realizarse y convenientemente adaptados a tal efecto, de forma que garanticen la seguridad y la salud de los trabajadores al utilizarlos.
@@ -537,8 +922,8 @@ Artículo 20. Medidas de emergencia.
 El empresario, teniendo en cuenta el tamaño y la actividad de la empresa, así como la posible presencia de personas ajenas a la misma, deberá analizar las posibles situaciones de emergencia y adoptar las medidas necesarias en materia de primeros auxilios, lucha contra incendios y evacuación de los trabajadores, designando para ello al personal encargado de poner en práctica estas medidas y comprobando periódicamente, en su caso, su correcto funcionamiento. El citado personal deberá poseer la formación necesaria, ser suficiente en número y disponer del material adecuado, en función de las circunstancias antes señaladas.
 Para la aplicación de las medidas adoptadas, el empresario deberá organizar las relaciones que sean necesarias con servicios externos a la empresa, en particular en materia de primeros auxilios, asistencia médica de urgencia, salvamento y lucha contra incendios, de forma que quede garantizada la rapidez y eficacia de las mismas.
 
-## Ficha `sub_div_017` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:0c792704c5f4 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_028` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:0c792704c5f4 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 21. Riesgo grave e inminente.
 1. Cuando los trabajadores estén o puedan estar expuestos a un riesgo grave e inminente con ocasión de su trabajo, el empresario estará obligado a:
@@ -562,8 +947,8 @@ No obstante lo anterior, el empresario y las personas u órganos con responsabil
 5. En los supuestos en que la naturaleza de los riesgos inherentes al trabajo lo haga necesario, el derecho de los trabajadores a la vigilancia periódica de su estado de salud deberá ser prolongado más allá de la finalización de la relación laboral, en los términos que reglamentariamente se determinen.
 6. Las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo por personal sanitario con competencia técnica, formación y capacidad acreditada.
 
-## Ficha `sub_div_018` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:752dfdc71e44 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_029` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:752dfdc71e44 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 23. Documentación.
 1. El empresario deberá elaborar y conservar a disposición de la autoridad laboral la siguiente documentación relativa a las obligaciones establecidas en los artículos anteriores:
@@ -591,8 +976,8 @@ Artículo 25. Protección de trabajadores especialmente sensibles a determinados
 Los trabajadores no serán empleados en aquellos puestos de trabajo en los que, a causa de sus características personales, estado biológico o por su discapacidad física, psíquica o sensorial debidamente reconocida, puedan ellos, los demás trabajadores u otras personas relacionadas con la empresa ponerse en situación de peligro o, en general, cuando se encuentren manifiestamente en estados o situaciones transitorias que no respondan a las exigencias psicofísicas de los respectivos puestos de trabajo.
 2. Igualmente, el empresario deberá tener en cuenta en las evaluaciones los factores de riesgo que puedan incidir en la función de procreación de los trabajadores y trabajadoras, en particular por la exposición a agentes físicos, químicos y biológicos que puedan ejercer efectos mutagénicos o de toxicidad para la procreación, tanto en los aspectos de la fertilidad, como del desarrollo de la descendencia, con objeto de adoptar las medidas preventivas necesarias.
 
-## Ficha `sub_div_019` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:f663b0fc88ea · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_030` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:f663b0fc88ea · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 26. Protección de la maternidad.
 1. La evaluación de los riesgos a que se refiere el artículo 16 de la presente Ley deberá comprender la determinación de la naturaleza, el grado y la duración de la exposición de las trabajadoras en situación de embarazo o parto reciente a agentes, procedimientos o condiciones de trabajo que puedan influir negativamente en la salud de las trabajadoras o del feto, en cualquier actividad susceptible de presentar un riesgo específico. Si los resultados de la evaluación revelasen un riesgo para la seguridad y la salud o una posible repercusión sobre el embarazo o la lactancia de las citadas trabajadoras, el empresario adoptará las medidas necesarias para evitar la exposición a dicho riesgo, a través de una adaptación de las condiciones o del tiempo de trabajo de la trabajadora afectada. Dichas medidas incluirán, cuando resulte necesario, la no realización de trabajo nocturno o de trabajo a turnos.
@@ -610,8 +995,8 @@ A tal fin, la evaluación tendrá especialmente en cuenta los riesgos específic
 En todo caso, el empresario informará a dichos jóvenes y a sus padres o tutores que hayan intervenido en la contratación, conforme a lo dispuesto en la letra b) del artículo 7 del texto refundido de la Ley del Estatuto de los Trabajadores aprobado por el Real Decreto legislativo 1/1995, de 24 de marzo, de los posibles riesgos y de todas las medidas adoptadas para la protección de su seguridad y salud.
 2. Teniendo en cuenta los factores anteriormente señalados, el Gobierno establecerá las limitaciones a la contratación de jóvenes menores de dieciocho años en trabajos que presenten riesgos específicos.
 
-## Ficha `sub_div_020` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:9239621a1e75 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_031` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:9239621a1e75 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 28. Relaciones de trabajo temporales, de duración determinada y en empresas de trabajo temporal.
 1. Los trabajadores con relaciones de trabajo temporales o de duración determinada, así como los contratados por empresas de trabajo temporal, deberán disfrutar del mismo nivel de protección en materia de seguridad y salud que los restantes trabajadores de la empresa en la que prestan sus servicios.
@@ -636,8 +1021,8 @@ Artículo 29. Obligaciones de los trabajadores en materia de prevención de ries
 6.º Cooperar con el empresario para que éste pueda garantizar unas condiciones de trabajo que sean seguras y no entrañen riesgos para la seguridad y la salud de los trabajadores.
 3. El incumplimiento por los trabajadores de las obligaciones en materia de prevención de riesgos a que se refieren los apartados anteriores tendrá la consideración de incumplimiento laboral a los efectos previstos en el artículo 58.1 del Estatuto de los Trabajadores o de falta, en su caso, conforme a lo establecido en la correspondiente normativa sobre régimen disciplinario de los funcionarios públicos o del personal estatutario al servicio de las Administraciones públicas. Lo dispuesto en este apartado será igualmente aplicable a los socios de las cooperativas cuya actividad consista en la prestación de su trabajo, con las precisiones que se establezcan en sus Reglamentos de Régimen Interno.
 
-## Ficha `sub_div_021` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:54d38fc4fa72 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_032` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:54d38fc4fa72 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 30. Protección y prevención de riesgos profesionales.
 1. En cumplimiento del deber de prevención de riesgos profesionales, el empresario designará uno o varios trabajadores para ocuparse de dicha actividad, constituirá un servicio de prevención o concertará dicho servicio con una entidad especializada ajena a la empresa.
@@ -652,8 +1037,8 @@ Los trabajadores a que se refieren los párrafos anteriores deberán guardar sig
 7. Las personas o entidades especializadas que pretendan desarrollar la actividad de auditoría del sistema de prevención habrán de contar con una única autorización de la autoridad laboral, que tendrá validez en todo el territorio español. El vencimiento del plazo máximo del procedimiento de autorización sin haberse notificado resolución expresa al interesado permitirá entender desestimada la solicitud por silencio administrativo, con el objeto de garantizar una adecuada protección de los trabajadores.
 Se modifica el apartado 5 por el art. 39.1 de la Ley 14/2013, de 27 de septiembre. Ref. BOE-A-2013-10074. Se modifica el apartado 5 y se añade el apartado 7 por el art. 8.3 y 4 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725
 
-## Ficha `sub_div_022` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:ad2831e4fb9c · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_033` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:ad2831e4fb9c · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 31. Servicios de prevención.
 1. Si la designación de uno o varios trabajadores fuera insuficiente para la realización de las actividades de prevención, en función del tamaño de la empresa, de los riesgos a que están expuestos los trabajadores o de la peligrosidad de las actividades desarrolladas, con el alcance que se establezca en las disposiciones a que se refiere la letra e) del apartado 1 del artículo 6 de la presente Ley, el empresario deberá recurrir a uno o varios servicios de prevención propios o ajenos a la empresa, que colaborarán cuando sea necesario.
@@ -695,8 +1080,8 @@ Cuando la presencia sea realizada por diferentes recursos preventivos éstos deb
 En este supuesto, tales trabajadores deberán mantener la necesaria colaboración con los recursos preventivos del empresario.
 Se añade por el art. 4.3 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
-## Ficha `sub_div_023` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:ace116e994d4 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_034` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:ace116e994d4 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 33. Consulta de los trabajadores.
 1. El empresario deberá consultar a los trabajadores, con la debida antelación, la adopción de las decisiones relativas a:
@@ -719,8 +1104,8 @@ b) Se deberá establecer el ámbito específico que resulte adecuado en cada cas
 c) Cuando en el indicado ámbito existan diferentes órganos de representación del personal, se deberá garantizar una actuación coordinada de todos ellos en materia de prevención y protección de la seguridad y la salud en el trabajo, posibilitando que la participación se realice de forma conjunta entre unos y otros, en el ámbito específico establecido al efecto.
 d) Con carácter general, se constituirá un único Comité de Seguridad y Salud en el ámbito de los órganos de representación previstos en la Ley de Organos de Representación del Personal al Servicio de las Administraciones Públicas, que estará integrado por los Delegados de Prevención designados en dicho ámbito, tanto para el personal con relación de carácter administrativo o estatutario como para el personal laboral, y por representantes de la Administración en número no superior al de Delegados. Ello no obstante, podrán constituirse Comités de Seguridad y Salud en otros ámbitos cuando las razones de la actividad y el tipo y frecuencia de los riesgos así lo aconsejen.
 
-## Ficha `sub_div_024` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:975931c8c92b · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_035` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:975931c8c92b · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 35. Delegados de Prevención.
 1. Los Delegados de Prevención son los representantes de los trabajadores con funciones específicas en materia de prevención de riesgos en el trabajo.
@@ -758,8 +1143,8 @@ g) Proponer al órgano de representación de los trabajadores la adopción del a
 3. Los informes que deban emitir los Delegados de Prevención a tenor de lo dispuesto en la letra c) del apartado 1 de este artículo deberán elaborarse en un plazo de quince días, o en el tiempo imprescindible cuando se trate de adoptar medidas dirigidas a prevenir riesgos inminentes. Transcurrido el plazo sin haberse emitido el informe, el empresario podrá poner en práctica su decisión.
 4. La decisión negativa del empresario a la adopción de las medidas propuestas por el Delegado de Prevención a tenor de lo dispuesto en la letra f) del apartado 2 de este artículo deberá ser motivada.
 
-## Ficha `sub_div_025` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:b80a588b4ebf · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_036` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:b80a588b4ebf · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 37. Garantías y sigilo profesional de los Delegados de Prevención.
 1. Lo previsto en el artículo 68 del Estatuto de los Trabajadores en materia de garantías será de aplicación a los Delegados de Prevención en su condición de representantes de los trabajadores.
@@ -791,8 +1176,8 @@ d) Conocer e informar la memoria y programación anual de servicios de prevenci�
 3. A fin de dar cumplimiento a lo dispuesto en esta Ley respecto de la colaboración entre empresas en los supuestos de desarrollo simultáneo de actividades en un mismo centro de trabajo, se podrá acordar la realización de reuniones conjuntas de los Comités de Seguridad y Salud o, en su defecto, de los Delegados de Prevención y empresarios de las empresas que carezcan de dichos Comités, u otras medidas de actuación coordinada.
 Se modifica la letra a) del apartado 1 por el art. 8.8 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725 Se modifica la letra a) del apartado 1 por el art. 5 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
-## Ficha `sub_div_026` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:edcfff53f964 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_037` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:edcfff53f964 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 40. Colaboración con la Inspección de Trabajo y Seguridad Social.
 1. Los trabajadores y sus representantes podrán recurrir a la Inspección de Trabajo y Seguridad Social si consideran que las medidas adoptadas y los medios utilizados por el empresario no son suficientes para garantizar la seguridad y la salud en el trabajo.
@@ -821,8 +1206,8 @@ Si se incumpliera el requerimiento formulado, persistiendo los hechos infractore
 3. Los requerimientos efectuados por los funcionarios públicos a que se refiere el artículo 9.2 de esta ley, en ejercicio de sus funciones de apoyo y colaboración con la Inspección de Trabajo y Seguridad Social, se practicarán con los requisitos y efectos establecidos en el apartado anterior, pudiendo reflejarse en el Libro de Visitas de la Inspección de Trabajo y Seguridad Social, en la forma que se determine reglamentariamente.
 Se añade el apartado 3 por el art. 6 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
-## Ficha `sub_div_027` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:8b01b95423d4 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T13:47:57.789565 -->
+## Ficha `sub_div_038` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
+<!-- hash:8b01b95423d4 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 44. Paralización de trabajos.
 1. Cuando el Inspector de Trabajo y Seguridad Social compruebe que la inobservancia de la normativa sobre prevención de riesgos laborales implica, a su juicio, un riesgo grave e inminente para la seguridad y la salud de los trabajadores podrá ordenar la paralización inmediata de tales trabajos o tareas. Dicha medida será comunicada a la empresa responsable, que la pondrá en conocimiento inmediato de los trabajadores afectados, del Comité de Seguridad y Salud, del Delegado de Prevención o, en su ausencia, de los representantes del personal. La empresa responsable dará cuenta al Inspector de Trabajo y Seguridad Social del cumplimiento de esta notificación.
@@ -845,3 +1230,141 @@ El Gobierno o, en su caso, los órganos de gobierno de las Comunidades Autónoma
 
 Artículo 54. Limitaciones a la facultad de contratar con la Administración.
 Las limitaciones a la facultad de contratar con la Administración por la comisión de delitos o por infracciones administrativas muy graves en materia de seguridad y salud en el trabajo, se regirán por lo establecido en la Ley 13/1995, de 18 de mayo, de Contratos de las Administraciones Públicas.
+
+## Ficha `sub_div_039` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo.
+<!-- hash:c7f225cde920 · fuente: BOE legislación consolidada BOE-A-1977-6061 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo uno.
+El derecho de huelga, en el ámbito de las relaciones laborales, podrá ejercerse en los términos previstos en este Real Decreto-ley.
+
+Artículo dos.
+Son nulos los pactos establecidos en contratos individuales de trabajo que contengan la renuncia o cualquier otra restricción al derecho de huelga.
+
+Artículo tres.
+Uno. La declaración de huelga, cualquiera que sea su ámbito, exige, en todo caso, la adopción de acuerdo expreso, en tal sentido, en cada centro de trabajo.
+Dos. Están facultados para acordar la declaración de huelga:
+a) Los trabajadores, a través de sus representantes. El acuerdo será adoptado, en reunión conjunta de dichos representantes, por decisión mayoritaria de los mismos. De la reunión, a la que habrán de asistir al menos el setenta y cinco por ciento de los representantes, se levantará acta, que deberán firmar los asistentes.
+b) Directamente los propios trabajadores del centro de trabajo, afectados por el conflicto, cuando el veinticinco por ciento de la plantilla decida se someta a votación dicho acuerdo. La votación habrá de ser secreta y se decidirá por mayoría simple. El resultado de ésta se hará constar en acta.
+Tres. El acuerdo de declaración de huelga habrá de ser comunicado al empresario o empresarios afectados y a la autoridad laboral por los representantes de los trabajadores.
+La comunicación de huelga deberá hacerse por escrito y notificada con cinco días naturales de antelación, al menos, a su fecha de iniciación. Cuando el acuerdo de declaración de huelga lo adopten directamente los trabajadores mediante votación, el plazo de preaviso comenzará a contarse desde que los representantes de los trabajadores comuniquen al empresario la celebración de la misma. La comunicación de huelga habrá de contener los objetivos de ésta, gestiones realizadas para resolver las diferencias, fecha de su inicio y composición del comité de huelga.
+Se declara la inconstitucionalidad de las exigencias establecidas en los incisos destacados por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
+Se declara la inconstitucionalidad de las exigencias establecidas en los incisos destacados de los apartados 1 y 2 por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
+
+Artículo cuatro.
+Cuando la huelga afecte a empresas encargadas de cualquier clase de servicios públicos, el preaviso del comienzo de huelga al empresario y a la autoridad laboral habrá de ser, al menos, de diez días naturales. Los representantes de los trabajadores deberán dar a la huelga, antes de su iniciación, la publicidad necesaria para que sea conocida por los usuarios del servicio.
+
+Artículo cinco.
+Sólo podrán ser elegidos miembros del comité de huelga trabajadores del propio centro de trabajo afectados por el conflicto.
+La composición del comité de huelga no podrá exceder de doce personas.
+Corresponde al comité de huelga participar en cuantas actuaciones sindicales, administrativas o judiciales se realicen para la solución del conflicto.
+El fallo de la Sentencia del TC 11/1981 Ref. BOE-T-1981-9433 establece: "Que el apartado 1.º del artículo 5.º no es inconstitucional referido a huelgas cuyo ámbito no exceda de un solo Centro de trabajo, pero que lo es, en cambio, cuando las huelgas comprendan varios Centros de trabajo."
+Se declara la inconstitucionalidad del párrafo 1, cuando las huelgas comprendan varios centros de trabajo, por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
+
+Artículo seis.
+Uno. El ejercicio del derecho de huelga no extingue la relación de trabajo, ni puede dar lugar a sanción alguna, salvo que el trabajador, durante la misma, incurriera en falta laboral.
+Dos. Durante la huelga se entenderá suspendido el contrato de trabajo y el trabajador no tendrá derecho al salario.
+Tres. El trabajador en huelga permanecerá en situación de alta especial en la Seguridad Social, con suspensión de la obligación de cotización por parte del empresario y del propio trabajador. El trabajador en huelga no tendrá derecho a la prestación por desempleo, ni a la económica por incapacidad laboral transitoria.
+Cuatro. Se respetará la libertad de trabajo de aquellos trabajadores que no quisieran sumarse a la huelga.
+Cinco. En tanto dure la huelga, el empresario no podrá sustituir a los huelguistas por trabajadores que no estuviesen vinculados a la empresa al tiempo de ser comunicada la misma, salvo caso de incumplimiento de las obligaciones contenidas en el apartado número siete de este artículo.
+Seis. Los trabajadores en huelga podrán efectuar publicidad de la misma, en forma pacífica, y llevar a efecto recogida de fondos sin coacción alguna.
+Siete. El Comité de huelga habrá de garantizar durante la misma la prestación de los servicios necesarios para la seguridad de las personas y de las cosas, mantenimiento de los locales, maquinaria, instalaciones, materias primas y cualquier otra atención que fuese precisa para la ulterior reanudación de las tareas de la empresa. Corresponde al empresario la designación de los trabajadores que deban efectuar dichos servicios.
+El fallo de la Sentencia del TC 11/1981, de 8 de abril, Ref. BOE-T-1981-9433. establece: "Que es inconstitucional el apartado 7.º del artículo 6.º en cuanto atribuye de manera exclusiva al empresario la facultad de designar los trabajadores que durante la huelga deban velar por el mantenimiento de los locales, maquinaria e instalaciones."
+Se declara la inconstitucionalidad del apartado 7, en cuanto atribuye de manera exclusiva al empresario la facultad de designar los trabajadores que deban efectuar dichos servicios, por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
+
+Artículo siete.
+Uno. El ejercicio del derecho de huelga habrá de realizarse, precisamente, mediante la cesación de la prestación de servicios por los trabajadores afectados y sin ocupación por los mismos del centro de trabajo o de cualquiera de sus dependencias.
+Dos. Las huelgas rotatorias, las efectuadas por los trabajadores que presten servicios en sectores estratégicos con la finalidad de interrumpir el proceso productivo, las de celo o reglamento y, en general, cualquier forma de alteración colectiva en el régimen de trabajo distinta a la huelga, se considerarán actos ilícitos o abusivos.
+
+## Ficha `sub_div_040` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo.
+<!-- hash:157abe667752 · fuente: BOE legislación consolidada BOE-A-1977-6061 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo ocho.
+Uno. Los Convenios Colectivos podrán establecer normas complementarias relacionadas con los procedimientos de solución de los conflictos que den origen a la huelga, así como la renuncia, durante su vigencia, al ejercicio de tal derecho.
+Dos. Desde el momento del preaviso y durante la huelga, el Comité de huelga y el empresario, y en su caso los representantes designados por los distintos Comités de huelga y por los empresarios afectados, deberán negociar para llegar a un acuerdo, sin perjuicio de que en cualquier momento los trabajadores puedan dar por terminada aquélla. El pacto que ponga fin a la huelga tendrá la misma eficacia que lo acordado en Convenio Colectivo.
+
+Artículo nueve.
+La Inspección de Trabajo podrá ejercer su función de mediación desde que se comunique la huelga hasta la solución del conflicto.
+
+Artículo diez.
+El Gobierno, a propuesta del Ministerio de Trabajo, teniendo en cuenta la duración o las consecuencias de la huelga, las posiciones de las partes y el perjuicio grave de la economía nacional, podrá acordar la reanudación de la actividad laboral en el plazo que determine, por un período máximo de dos meses o, de modo definitivo, mediante el establecimiento de un arbitraje obligatorio. El incumplimiento de este acuerdo podrá dar lugar a la aplicación de lo dispuesto en los artículos 15 y 16.
+Cuando la huelga se declare en empresas encargadas de la prestación de cualquier género de servicios públicos o de reconocida e inaplazable necesidad y concurran circunstancias de especial gravedad, la Autoridad gubernativa podrá acordar las medidas necesarias para asegurar el funcionamiento de los servicios. El Gobierno, asimismo, podrá adoptar a tales fines las medidas de intervención adecuadas.
+El fallo de la Sentencia del TC 11/1981, de 8 de abril, Ref. BOE-T-1981-9433. establece: "Que es inconstitucional el párrafo 1.º del artículo 10 en cuanto faculta al Gobierno para imponer la reanudación del trabajo, pero no en cuanto le faculta para instituir un arbitraje obligatorio, siempre que en él se respete el requisito de imparcialidad de los árbitros." "Que no es inconstitucional el párrafo 2.º del artículo 10 que atribuye a la autoridad gubernativa la potestad de dictar las medidas necesarias para determinar el mantenimiento de los servicios esenciales a la comunidad, en cuanto que el ejercicio de esta potestad está sometido a la jurisdicción de los Tribunales de justicia y al recurso de amparo ante este Tribunal."
+Se declara la inconstitucionalidad del párrafo 1, en cuanto faculta al Gobierno para imponer la reanudación del trabajo, pero no en cuanto le faculta para instituir un arbitraje obligatorio, siempre que en él se respete el requisito de imparcialidad de los árbitros por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
+
+Artículo once.
+La huelga es ilegal:
+a) Cuando se inicie o se sostenga por motivos políticos o con cualquier otra finalidad ajena al interés profesional de los trabajadores afectados.
+b) Cuando sea de solidaridad o apoyo, salvo que afecte directamente al interés profesional de quienes la promuevan o sostengan.
+c) Cuando tenga por objeto alterar, dentro de su período de vigencia, lo pactado en un Convenio Colectivo o lo establecido por laudo.
+d) Cuando se produzca contraviniendo lo dispuesto en el presente Real Decreto-ley, o lo expresamente pactado en Convenio Colectivo para la solución de conflictos.
+Se declara inconstitucional el inciso destacado del apartado b) por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
+Se declara la inconstitucionalidad del inciso destacado del apartado b) por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
+
+Artículo doce.
+Uno. Los empresarios sólo podrán proceder al cierre del centro de trabajo en caso de huelga o cualesquiera otra modalidad de irregularidad colectiva en el régimen de trabajo, cuando concurra alguna de las circunstancias que siguen:
+a) Existencia de notorio peligro de violencia para las personas o de daños graves para las cosas.
+b) Ocupación ilegal del centro de trabajo o de cualquiera de sus dependencias, o peligro cierto de que ésta se produzca.
+c) Que el volumen de la inasistencia o irregularidades en el trabajo impidan gravemente el proceso normal de producción.
+Dos. El cierre patronal, efectuado dentro de los términos establecidos en el presente Real Decreto-ley, producirá respecto al personal afectado los efectos previstos en los párrafos uno, dos y tres del artículo seis del mismo.
+
+Artículo trece.
+Uno. El empresario que al amparo de lo prevenido en el artículo anterior procediera al cierre del centro de trabajo, deberá ponerlo en conocimiento de la Autoridad laboral en el término de doce horas.
+Dos. El cierre de los centros de trabajo se limitará al tiempo indispensable para asegurar la reanudación de la actividad de la empresa, o para la remoción de las causas que lo motivaron.
+
+Artículo catorce.
+El empresario que hubiera acordado el cierre del centro de trabajo al amparo de lo prevenido en el artículo doce y que no lo hubiera reabierto a iniciativa propia o a instancia de los trabajadores, deberá hacerlo, dando opción a su personal a reintegrarse a la actividad laboral, cuando fuera requerido a tales fines por la Autoridad laboral, en el plazo que establezca el propio requerimiento, incurriendo en caso contrario en las sanciones previstas en el artículo quince.
+
+Artículo quince.
+El empresario que procediera al cierre del centro de trabajo, salvo en los supuestos previstos en el artículo doce, será sancionado en la forma y por los órganos que establece el artículo treinta y tres de la Ley de Relaciones Laborales.
+Las sanciones que establece dicho artículo se entienden sin perjuicio de la obligación empresarial de reabrir el centro de trabajo ilícitamente cerrado y de abono a los trabajadores que hayan dejado de prestar sus servicios como consecuencia del cierre del centro de trabajo los salarios devengados durante el período de cierre ilegal.
+
+Artículo dieciséis.
+Uno. Los trabajadores que participaren en huelga ilegal o cualquier otra forma de alteración colectiva en el régimen normal de trabajo, incurrirán en la falta prevista en el apartado j) del artículo treinta y tres de este Real Decreto-ley.
+Dos. Los trabajadores que, de acuerdo con el artículo seis, párrafo siete, fuesen designados para el mantenimiento de los servicios previstos y se negasen a ello, incurrirán en la causa justa de despido establecida en el apartado k) del artículo treinta y tres del presente Real Decreto-ley, sin perjuicio de las demás responsabilidades que procedieran.
+
+## Ficha `sub_div_041` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo.
+<!-- hash:fbdccde4a3e8 · fuente: BOE legislación consolidada BOE-A-1977-6061 · ingesta: 2026-12-13T23:09:18.641750 -->
+
+Artículo diecisiete.
+Uno. La solución de situaciones conflictivas que afecten a intereses generales de los trabajadores podrá tener lugar por el procedimiento de Conflicto Colectivo de Trabajo que se regula en este título.
+Dos. Cuando los trabajadores utilicen el procedimiento de Conflicto Colectivo de Trabajo no podrán ejercer el derecho de huelga.
+Tres. Declarada la huelga, podrán, no obstante, los trabajadores desistir de la misma y someterse al procedimiento de Conflicto Colectivo de Trabajo.
+
+Artículo dieciocho.
+Uno. Sólo podrán instar la iniciación de Conflicto Colectivo de Trabajo:
+a) Los representantes de los trabajadores en el ámbito correspondiente al conflicto, por iniciativa propia o a instancia de sus representados.
+b) Los empresarios o sus representantes legales, según el ámbito del conflicto.
+Dos. Cuando el procedimiento de conflicto colectivo se inicie a instancia de los empresarios, y los trabajadores ejerzan el derecho de huelga, se suspenderá dicho procedimiento, archivándose las actuaciones.
+
+Artículo diecinueve.
+La competencia para conocer de los Conflictos Colectivos de Trabajo corresponde, según su naturaleza:
+a) Al Delegado de Trabajo de la provincia en que se plantea el conflicto. La Dirección General de Trabajo será competente en los conflictos colectivos laborales que afecten a trabajadores de varias provincias.
+b) Al Orden Jurisdiccional Laboral, de acuerdo con lo establecido en esta disposición y en la Ley de Procedimiento Laboral.
+
+Artículo veinte.
+No podrá plantearse Conflicto Colectivo de Trabajo para modificar lo pactado en Convenio Colectivo o establecido por laudo.
+
+Artículo veintiuno.
+El planteamiento de Conflicto Colectivo de Trabajo se formalizará por escrito, firmado y fechado, en el que consten nombre, apellidos, domicilio y carácter de las personas que lo plantean y determinación de los trabajadores y empresarios afectados; hechos sobre los que verse el conflicto, peticiones concretas que se formulen, así como los demás datos que procedan.
+
+Artículo veintidós.
+El escrito a que se refiere el artículo anterior habrá de presentarse ante la Delegación de Trabajo de la provincia en que se plantee el conflicto. Cuando el conflicto afecte a trabajadores de varias provincias, dicho escrito será presentado ante la Dirección General de Trabajo.
+
+Artículo veintitrés.
+En las veinticuatro horas siguientes al día de la presentación del escrito citado en el artículo veintiuno, la Autoridad laboral remitirá copia del mismo a la parte frente a la que se plantee el conflicto y convocará a las partes de comparecencia ante ella, la que habrá de tener lugar dentro de los tres días siguientes.
+
+Artículo veinticuatro.
+En la comparecencia, la Autoridad laboral intentará la avenencia entre las partes. Los acuerdos serán adoptados por mayoría simple de las representaciones de cada una de las mismas. Dicho acuerdo tendrá la misma eficacia que lo pactado en Convenio Colectivo.
+Las partes podrán designar a uno o varios Arbitros. En tal caso éstos, que cuando sean varios habrán de actuar conjuntamente, deberán dictar su laudo en el término de cinco días. La decisión que adopten tendrá la misma eficacia que si hubiera habido acuerdo entre las partes.
+
+Artículo veinticinco.
+Si las partes no llegaran a un acuerdo, ni designaren uno o varios Arbitros, la Autoridad laboral procederá del siguiente modo:
+a) Si el conflicto derivara de discrepancias relativas a la interpretación de una norma preexistente, estatal o convenida colectivamente, remitirá las actuaciones practicadas, con su informe, a la Magistratura de Trabajo, que procederá conforme a lo dispuesto en la Ley de Procedimiento Laboral.
+b) Si el conflicto se planteara para modificar las condiciones de trabajo, la Autoridad laboral dictará laudo de obligado cumplimiento resolviendo sobre todas las cuestiones planteadas.
+Se declara inconstitucional el apartado b) por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
+Se declara la inconstitucionalidad del apartado b) por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
+
+Artículo veintiséis.
+Los laudos de obligado cumplimiento, que habrán de ser dictados en el término de los cinco días siguientes a la fecha de comparecencia adoptarán la forma de resolución fundada y decidirán de modo claro y preciso, tanto respecto de las cuestiones que se hubiesen planteado en el escrito inicial como de las suscitadas en la comparecencia de las partes relacionadas con el conflicto. Estos laudos tendrán fuerza ejecutiva inmediata. Podrán ser recurridos en alzada ante la Autoridad laboral de grado superior, de conformidad con el artículo ciento veintidós, de la Ley de Procedimiento Administrativo. Una vez agotada la vía gubernativa podrán ser impugnados ante la jurisdicción competente.
+Se declara inconstitucional por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
+Se declara la inconstitucionalidad por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.

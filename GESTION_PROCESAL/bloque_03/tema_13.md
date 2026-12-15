@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 6
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a4b02975fade · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:36.911901 -->
+<!-- hash:a4b02975fade · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:19.252258 -->
 
 Artículo 699. Despacho de la ejecución.
 Cuando el título ejecutivo contuviere condena u obligación de hacer o no hacer o de entregar cosa distinta a una cantidad de dinero, en el auto por el que se despache ejecución se requerirá al ejecutado para que, dentro del plazo que el tribunal estime adecuado, cumpla en sus propios términos lo que establezca el título ejecutivo.
@@ -29,7 +29,7 @@ Artículo 702. Entrega de cosas genéricas o indeterminadas.
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.313 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:7fa01dc8791d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:36.911901 -->
+<!-- hash:7fa01dc8791d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:19.252258 -->
 
 Artículo 703. Entrega de bienes inmuebles.
 1. Si el título dispusiere la transmisión o entrega de un bien inmueble, una vez dictado el auto autorizando y despachando la ejecución, el Letrado de la Administración de Justicia responsable de la misma ordenará de inmediato lo que proceda según el contenido de la condena y, en su caso, dispondrá lo necesario para adecuar el Registro al título ejecutivo.
@@ -52,7 +52,7 @@ Si el título ejecutivo obliga a hacer alguna cosa el tribunal requerirá al deu
 Se modifica, con efectos de 3 de abril de 2025, por el art. 22.74 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:78b6ecfa581a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:36.911901 -->
+<!-- hash:78b6ecfa581a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:19.252258 -->
 
 Artículo 706. Condena de hacer no personalísimo.
 1. Cuando el hacer a que obligue el título ejecutivo no sea personalísimo, si el ejecutado no lo llevara a cabo en el plazo señalado por el Letrado de la Administración de Justicia, el ejecutante podrá pedir que se le faculte para encargarlo a un tercero, a costa del ejecutado, o reclamar el resarcimiento de daños y perjuicios.
@@ -73,7 +73,7 @@ Cuando la indeterminación afectase a elementos esenciales del negocio o contrat
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero del apartado 1 por el art. 15.318 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2b986c63b845 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:36.911901 -->
+<!-- hash:2b986c63b845 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:19.252258 -->
 
 Artículo 709. Condena de hacer personalísimo.
 1. Cuando el título ejecutivo se refiera a un hacer personalísimo, el ejecutado podrá manifestar al tribunal, dentro del plazo que se le haya concedido para cumplir el requerimiento a que se refiere el artículo 699, los motivos por los que se niega a hacer lo que el título dispone y alegar lo que tenga por conveniente sobre el carácter personalísimo o no personalísimo de la prestación debida. Transcurrido este plazo sin que el ejecutado haya realizado la prestación, el ejecutante podrá optar entre pedir que la ejecución siga adelante para entregar a aquél un equivalente pecuniario de la prestación de hacer o solicitar que se apremie al ejecutado con una multa por cada mes que transcurra sin llevarlo a cabo desde la finalización del plazo. El tribunal resolverá por medio de auto lo que proceda, accediendo a lo solicitado por el ejecutante cuando estime que la prestación que sea objeto de la condena tiene las especiales cualidades que caracterizan el hacer personalísimo. En otro caso, ordenará proseguir la ejecución con arreglo a lo dispuesto en el artículo 706.
@@ -98,7 +98,7 @@ Artículo 712. Ámbito de aplicación del procedimiento.
 Se procederá del modo que ordenan los artículos siguientes siempre que, conforme a esta Ley, deba determinarse en la ejecución forzosa el equivalente pecuniario de una prestación no dineraria o fijar la cantidad debida en concepto de daños y perjuicios o de frutos, rentas, utilidades o productos de cualquier clase o determinar el saldo resultante de la rendición de cuentas de una administración.
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a23f546a9b7c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:36.911901 -->
+<!-- hash:a23f546a9b7c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:19.252258 -->
 
 Artículo 713. Petición de liquidación y presentación de relación de daños y perjuicios.
 1. Junto con el escrito en que solicite motivadamente su determinación judicial, el que haya sufrido los daños y perjuicios presentará una relación detallada de ellos, con su valoración, pudiendo acompañar los dictámenes y documentos que considere oportunos.
@@ -134,7 +134,7 @@ Cuando el acreedor no se conformare con la liquidación, ésta se sustanciará c
 Se modifica el párrafo primero del apartado 1 por el art. 15.327 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:f4dc16339a09 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:36.911901 -->
+<!-- hash:f4dc16339a09 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:19.252258 -->
 
 Artículo 720. Rendición de cuentas de una administración.
 Las disposiciones contenidas en los artículos 718 y 719 serán aplicables al caso en que el título ejecutivo se refiriese al deber de rendir cuentas de una administración y entregar el saldo de las mismas; pero los plazos podrán ampliarse mediante decreto por el Letrado de la Administración de Justicia responsable de la ejecución cuando lo estime necesario, atendida la importancia y complicación del asunto.

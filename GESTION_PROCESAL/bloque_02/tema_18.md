@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 22
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:45930ae39d67 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:45930ae39d67 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 149. Clases de actos de comunicación.
 Los actos procesales de comunicación serán:
@@ -24,7 +24,7 @@ Artículo 150. Notificación de resoluciones y diligencias de ordenación.
 Se modifica el apartado 4 por la disposición final 5.1 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se añade el apartado 4 por el art. único.1 de la Ley 5/2018, de 11 de junio. Ref. BOE-A-2018-7833 Se modifican los apartados 1 y 2 por el art. 15.80 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d93c2fe99f88 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:d93c2fe99f88 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 151. Tiempo de la comunicación.
 1. Todas las resoluciones dictadas por los Tribunales o Letrados de la Administración de Justicia se notificarán en el plazo máximo de tres días desde su fecha o publicación.
@@ -36,7 +36,7 @@ Téngase en cuenta que esta actualización del apartado 2, establecida por el ar
 Se modifica el apartado 2 por el art. 225.2 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-37 Esta modificación entra en vigor el 29 de julio de 2023, según establece la disposición final 9 del citado Real Decreto-ley. Se suspende la aplicación de lo dispuesto en el apartado 2, en relación con los actos de comunicación del Ministerio Fiscal, hasta el 31 de diciembre de 2020 inclusive, siendo hasta dicha fecha el plazo regulado en el citado apartado de diez días naturales, según establece la disposición adicional 4 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#da-4 Se suspende la aplicación de lo dispuesto en el apartado 2, en relación con los actos de comunicación del Ministerio Fiscal, hasta el 31 de diciembre de 2020, siendo hasta dicha fecha el plazo regulado en el citado apartado de 10 días naturales, según establece la disposición adicional 4 del Real Decreto-ley 16/2020, de 28 de abril. Ref. BOE-A-2020-4705#da-4 Se modifica el apartado 2 por el art. único.16 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Véase la disposición transitoria 4 de la citada ley en cuanto al plazo del apartado 2. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por la disposición final 6.1.2 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fd4071fdee5f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:fd4071fdee5f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 152. Forma de los actos de comunicación. Respuesta.
 
@@ -85,14 +85,14 @@ El destinatario deberá identificar un dispositivo electrónico, servicio de men
 6. Si se practicase un mismo acto de comunicación dos o más veces, tendrá eficacia a efectos procesales la primera fecha en que se hubiese verificado, con independencia del medio que se hubiere empleado, a salvo los casos en los que las leyes procesales prevean expresamente la posibilidad de que una resolución se comunique más de una vez, en cuyo caso tendrá los efectos que dichas leyes determinen.
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:c05247cdbe68 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:c05247cdbe68 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Téngase en cuenta que esta actualización del apartado 2 y la adición del apartado 6, establecidas por el art. 103.23 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entran en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. Los actos de comunicación se practicarán por medios electrónicos cuando los sujetos intervinientes en un proceso estén obligados al empleo de los sistemas telemáticos o electrónicos existentes en la Administración de Justicia conforme al artículo 273, o cuando aquéllos, sin estar obligados, opten por el uso de esos medios, con sujeción, en todo caso, a las disposiciones contenidas en la normativa reguladora del uso de las tecnologías de la información y la comunicación en la Administración de Justicia. No obstante, los actos de comunicación no se practicarán por medios electrónicos cuando el acto vaya acompañado de elementos que no sean susceptibles de conversión en formato electrónico o así lo disponga la ley. El destinatario podrá identificar un dispositivo electrónico, servicio de mensajería simple o una dirección de correo electrónico que servirán para informarle de la puesta a su disposición de un acto de comunicación, pero no para la práctica de notificaciones. En tal caso, con independencia de la forma en que se realice el acto de comunicación, la oficina judicial enviará el referido aviso. La falta de práctica de este aviso no impedirá que la notificación sea considerada plenamente válida."
 
 Se modifica el apartado 2 y se añade el 6 por el art. 103.23 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.17 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.81 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:cdebd06461b8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:cdebd06461b8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 153. Comunicación por medio de procurador.
 La comunicación con las partes personadas en el juicio se hará a través de su procurador cuando éste las represente. El procurador firmará las notificaciones, emplazamientos, citaciones y requerimientos de todas clases que deban hacerse a su poderdante en el curso del pleito, incluso las de sentencias y las que tengan por objeto alguna actuación que deba realizar personalmente el poderdante.
@@ -104,7 +104,7 @@ Si hubiera de realizarse el acto en soporte papel, se remitirá al servicio, por
 Se modifica el apartado 2 por el art. único.18 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifica el apartado 2 por la disposición final 6.1.3 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:df3c154a4211 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:df3c154a4211 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 155. Actos de comunicación con las partes aún no personadas o no representadas por procurador o procuradora. Domicilio.
 
@@ -141,12 +141,12 @@ Asimismo, deberán comunicar los cambios relativos a su número de teléfono, fa
 En la cédula de emplazamiento o citación, o en el acto de comunicación de que se trate, se hará constar expresamente esta previsión y también el derecho a solicitar asistencia jurídica gratuita.
 
 ## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:58b1ad06e907 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:58b1ad06e907 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 22.10 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 103.24 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 2 por el art. único.19 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifica el apartado 3 por el art. 2.4 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que los apartados 1 y 5 entran en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifican los apartados 1 y 5 por el art. 15.82 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el segundo párrafo del apartado 3 por la disposición final 3.3 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863
 
 ## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:de9047925334 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:de9047925334 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 156. Averiguaciones del tribunal sobre el domicilio.
 1. En los casos en que el demandante manifestare que le es imposible designar un domicilio o residencia del demandado, y la averiguación del mismo fuere necesaria, se utilizarán por el letrado o la letrada de la Administración de Justicia los medios oportunos para averiguar esas circunstancias, pudiendo dirigirse, en su caso, a los Registros, organismos, Colegios profesionales, entidades y empresas a que se refiere el apartado 3 del artículo 155.
@@ -169,7 +169,7 @@ Téngase en cuenta que esta actualización, establecida por el art. 103.26 del R
 Se modifica por el art. 103.26 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:1e9aae718f59 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:1e9aae718f59 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 159. Comunicaciones con testigos, peritos y otras personas que no sean parte en el juicio.
 1. Las comunicaciones que deban hacerse a testigos, peritos y otras personas que, sin ser parte en el juicio, deban intervenir en él, se remitirán a sus destinatarios con arreglo a lo dispuesto en el apartado 1 del artículo 160. La remisión se hará al domicilio que designe la parte interesada, pudiendo realizarse, en su caso, las averiguaciones a que se refiere el artículo 156. Estas comunicaciones serán diligenciadas por el procurador de la parte que las haya propuesto, si así lo hubiera solicitado.
@@ -188,7 +188,7 @@ Téngase en cuenta que esta actualización del apartado 3 y la adición de los a
 Se modifica el apartado 3 y se añaden los apartados 4 y 5 por el art. 103.27 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.86 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:26ef42c89ce4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:26ef42c89ce4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 161. Comunicación por medio de copia de la resolución o de cédula.
 1. La entrega al destinatario de la comunicación de la copia de la resolución o de la cédula se efectuará en la sede judicial electrónica, en la sede del tribunal o en el domicilio de la persona que deba ser notificada, requerida, citada o emplazada, sin perjuicio de lo previsto en el ámbito de la ejecución.
@@ -204,7 +204,7 @@ Si no pudiera conocerse por este medio el domicilio del demandado y el demandant
 Se modifica el apartado 1 por el art. 103.28 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.21 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican el párrafo segundo del apartado 1, el apartado 2 y el párrafo primero del apartado 3 y se añade el apartado 5 por el art. 15.87 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el primer párrafo del apartado 3 por la disposición final 3.4 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863
 
 ## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d9155e15f16a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:d9155e15f16a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 162. Actos de comunicación por medios electrónicos, informáticos y similares.
 
@@ -225,14 +225,14 @@ No se practicarán actos de comunicación a los y las profesionales por vía ele
 3. Cuando la autenticidad de resoluciones, documentos, dictámenes o informes presentados o transmitidos por los medios a que se refiere el apartado anterior sólo pudiera ser reconocida o verificada mediante su examen directo o por otros procedimientos, podrán, no obstante, ser presentados en soporte electrónico mediante imágenes digitalizadas de los mismos, en la forma prevista en los artículos 267 y 268, si bien, en caso de que alguna de las partes, el tribunal en los procesos de familia, de medidas judiciales de apoyo de personas con discapacidad o de filiación, o el Ministerio Fiscal así lo solicitasen, habrán de aportarse aquéllos en su soporte papel original, en el plazo o momento procesal que a tal efecto se señale.
 
 ## Ficha `sub_div_012` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8c23fc1f36c6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:8c23fc1f36c6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Téngase en cuenta que esta actualización, establecida por el art. 103.29 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Cuando las oficinas judiciales y las partes o los destinatarios de los actos de comunicación estén obligados a enviarlos y recibirlos por medios electrónicos, telemáticos, infotelecomunicaciones o de otra clase semejante, que permitan el envío y la recepción de escritos y documentos, de forma tal que esté garantizada la autenticidad de la comunicación y de su contenido y quede constancia fehaciente de la remisión y recepción íntegras y del momento en que se hicieron, o cuando los destinatarios opten por estos medios, los actos de comunicación se efectuarán por aquellos, con el resguardo acreditativo de su recepción que proceda. Los profesionales y destinatarios obligados a utilizar estos medios, así como los que opten por los mismos, deberán comunicar a las oficinas judiciales el hecho de disponer de los medios antes indicados y la dirección electrónica habilitada a tal efecto. Asimismo se constituirá en el Ministerio de Justicia un registro accesible electrónicamente de los medios indicados y las direcciones correspondientes a los organismos públicos y profesionales obligados a su utilización. 2. En cualquiera de los supuestos a los que se refiere este artículo, cuando constando la correcta remisión del acto de comunicación por dichos medios técnicos, salvo los practicados a través de los servicios de notificaciones organizados por los Colegios de Procuradores, transcurrieran tres días sin que el destinatario acceda a su contenido, se entenderá que la comunicación ha sido efectuada legalmente desplegando plenamente sus efectos. Se exceptuarán aquellos supuestos en los que el destinatario justifique la falta de acceso al sistema de notificaciones durante ese periodo. Si la falta de acceso se debiera a causas técnicas y éstas persistiesen en el momento de ponerlas en conocimiento, el acto de comunicación se practicará mediante entrega de copia de la resolución. En cualquier caso, la notificación se entenderá válidamente recibida en el momento en que conste la posibilidad de acceso al sistema. No obstante, caso de producirse el acceso transcurrido dicho plazo pero antes de efectuada la comunicación mediante entrega, se entenderá válidamente realizada la comunicación en la fecha que conste en el resguardo acreditativo de su recepción. No se practicarán actos de comunicación a los profesionales por vía electrónica durante los días del mes de agosto, salvo que sean hábiles para las actuaciones que corresponda. 3. Cuando la autenticidad de resoluciones, documentos, dictámenes o informes presentados o transmitidos por los medios a que se refiere el apartado anterior solo pudiera ser reconocida o verificada mediante su examen directo o por otros procedimientos, podrán, no obstante, ser presentados en soporte electrónico mediante imágenes digitalizadas de los mismos, en la forma prevista en los artículos 267 y 268 de esta Ley, si bien, en caso de que alguna de las partes, el Tribunal en los procesos de familia, provisión de medidas judiciales de apoyo o filiación, o el Ministerio Fiscal, así lo solicitasen, habrán de aportarse aquellos en su soporte papel original, en el plazo o momento procesal que a tal efecto se señale."
 
 Se modifica por el art. 103.29 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 3, con efectos desde el 3 de septiembre de 2021, por el art. 4.4 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifica por el art. único.22 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifica el párrafo cuarto del apartado 1, que queda dividido en dos, por el art. 15.88 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica por la disposición final 6.1.4 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 ## Ficha `sub_div_013` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:b2d52a728a75 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:b2d52a728a75 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 163. Servicio Común Procesal de Actos de Comunicación.
 En las poblaciones donde esté establecido, el Servicio Común Procesal de Actos de Comunicación practicará los actos de comunicación que hayan de realizarse por la Oficina judicial, salvo cuando corresponda realizarlos al procurador en los supuestos y con los límites previstos por la ley.
@@ -246,7 +246,7 @@ Téngase en cuenta que esta actualización, establecida por el art. 103.30 del R
 Se modifica por el art. 103.30 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el primer párrafo por el art. único.23 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 2.2 de la Ley 4/2013, de 4 de junio. Ref. BOE-A-2013-5941. Se añade un párrafo por el art. 2.5 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el párrafo primero entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el párrafo primero por el art. 15.90 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el tercer párrafo por la disposición final 2.2 de la Ley 54/2007, de 28 de diciembre. Ref. BOE-A-2007-22438
 
 ## Ficha `sub_div_014` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8ccf7f9985f3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:8ccf7f9985f3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 165. Actos de comunicación mediante auxilio judicial.
 Cuando los actos de comunicación hayan de practicarse por tribunal distinto del que los hubiere ordenado, el despacho se remitirá por medio del sistema informático judicial salvo los supuestos en los que deba realizarse en soporte papel por ir el acto acompañado de elementos que no sean susceptibles de conversión en formato electrónico, y se acompañará la copia o cédula correspondiente y lo demás que en cada caso proceda.
@@ -270,7 +270,7 @@ Artículo 168. Responsabilidad de los funcionarios y profesionales interviniente
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.93 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_015` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:711c6eedd6b7 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:711c6eedd6b7 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 166.
 Los actos de comunicación se realizarán bajo la dirección del Secretario judicial.
@@ -334,7 +334,7 @@ Cuando las notificaciones, citaciones o emplazamientos hubieren de practicarse e
 Si hubiere de practicarse en el extranjero, se observarán para ello los trámites prescritos en los tratados, si los hubiese, y, en su defecto, se estará al principio de reciprocidad.
 
 ## Ficha `sub_div_016` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:1d20f85ac0bc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:1d20f85ac0bc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 178.
 Si el que haya de ser notificado, citado o emplazado no tuviere domicilio conocido, el Juez instructor ordenará lo conveniente para la averiguación del mismo. En este caso el Secretario judicial se dirigirá a la Policía Judicial, Registros oficiales, colegios profesionales, entidad o empresas en el que el interesado ejerza su actividad interesando dicha averiguación.
@@ -357,7 +357,7 @@ Se exceptúan:
 2.º Las citaciones que tengan por objeto la comparecencia obligatoria de éstos.
 
 ## Ficha `sub_div_017` — Real Decreto 1065/2015, de 27 de noviembre, sobre comunicaciones electrónicas en la Administración de Justicia en el ámb
-<!-- hash:d3bae6f936a5 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:d3bae6f936a5 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 1. Objeto y ámbito de aplicación.
 1. El presente real decreto tiene por objeto desarrollar la Ley 18/2011, de 5 de julio, reguladora del uso de las tecnologías de la información y la comunicación en la Administración de Justicia, en lo relativo a las comunicaciones y notificaciones electrónicas, así como a la presentación electrónica de escritos, documentos u otros medios o instrumentos y al traslado de copias, en el ámbito de la competencia del Ministerio de Justicia y sin perjuicio de las competencias asumidas por las Comunidades Autónomas.
@@ -396,7 +396,7 @@ f) Los funcionarios de las Administraciones Públicas para los trámites y actua
 g) Y los que legal o reglamentariamente se establezcan.
 
 ## Ficha `sub_div_018` — Real Decreto 1065/2015, de 27 de noviembre, sobre comunicaciones electrónicas en la Administración de Justicia en el ámb
-<!-- hash:1eb874e63ec9 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:1eb874e63ec9 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 5. Obligatoriedad para los profesionales de la justicia y los órganos y oficinas judiciales y fiscales.
 1. Todos los Abogados, Procuradores, Graduados Sociales, Abogados del Estado, Letrados de las Cortes Generales, de las Asambleas Legislativas y del Servicio Jurídico de la Administración de la Seguridad Social, de las demás Administraciones Públicas, de las Comunidades Autónomas o de los Entes Locales, así como los Colegios de Procuradores y administradores concursales tienen la obligación de utilizar los sistemas electrónicos existentes en la Administración de Justicia para la presentación de escritos y documentos y para la recepción de actos de comunicación.
@@ -426,7 +426,7 @@ Las Administraciones y organismos públicos y las Fuerzas y Cuerpos de Seguridad
 3. La presentación de toda clase de escritos, documentos, dictámenes, informes u otros medios o instrumentos deberá ir acompañada de un formulario normalizado con el detalle o índice comprensivo del número, orden y descripción somera del contenido de cada uno de los documentos, así como, en su caso, del órgano u oficina judicial o fiscal al que se dirige y el tipo y número de expediente y año al que se refiere el escrito. Este formulario normalizado se ajustará a las disposiciones del Reglamento 2/2010, sobre criterios generales de homogeneización de las actuaciones de los servicios comunes procesales, aprobado por Acuerdo, de 25 de febrero de 2010, del Pleno del Consejo General del Poder Judicial.
 
 ## Ficha `sub_div_019` — Real Decreto 1065/2015, de 27 de noviembre, sobre comunicaciones electrónicas en la Administración de Justicia en el ámb
-<!-- hash:471dcc19e823 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:471dcc19e823 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 10. Traslado de copias electrónicas.
 1. Cuando la presentación de escritos y documentos se realice por Procuradores y además deba efectuarse el traslado de copias en los términos previstos en el artículo 276 y siguientes de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, podrá llevarse a cabo a través de la plataforma del Consejo General de Procuradores de España aprobada técnicamente por el Ministerio de Justicia y conectada a LexNET.
@@ -454,7 +454,7 @@ Asimismo, el sistema LexNET garantiza el contenido íntegro de las comunicacione
 3. Cuando el envío proceda de una Administración u organismo público y de las Fuerzas y Cuerpos de Seguridad podrá utilizarse el sistema de acceso mediante usuario y contraseña, siempre que la comunicación se realice a través de los Sistemas de Aplicaciones y Redes para las Administraciones.
 
 ## Ficha `sub_div_020` — Real Decreto 1065/2015, de 27 de noviembre, sobre comunicaciones electrónicas en la Administración de Justicia en el ámb
-<!-- hash:b98e1f44f958 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:b98e1f44f958 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 14. Funcionalidades del sistema LexNET.
 El sistema LexNET prestará las siguientes funcionalidades:
@@ -481,7 +481,7 @@ Artículo 16. Disponibilidad del sistema LexNET.
 6. No obstante, la custodia de la información acreditativa de las transacciones realizadas a través del sistema LexNET corresponde al administrador del sistema, en las condiciones establecidas en el Fichero 1 «Custodia de la información acreditativa de las transacciones realizadas», del Anexo I.
 
 ## Ficha `sub_div_021` — Real Decreto 1065/2015, de 27 de noviembre, sobre comunicaciones electrónicas en la Administración de Justicia en el ámb
-<!-- hash:b4c54fcb4e01 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:b4c54fcb4e01 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 17. Operativa funcional del sistema en las presentaciones, traslado, comunicaciones y notificaciones electrónicas.
 1. La presentación de escritos y documentos procesales iniciadores y de trámite, el traslado de copias cuando intervenga Procurador y la realización de actos de comunicación a través del sistema LexNET requerirá por parte de los usuarios del sistema la previa cumplimentación de todos los campos de datos obligatorios que aparecen relacionados en el Anexo III, y que deberán ser coincidentes con los del formulario previsto en los artículos 36.4 y 38.1 de la Ley 18/2011, de 5 de julio.
@@ -505,7 +505,7 @@ Artículo 19. Sustituciones y autorizaciones de los profesionales de la justicia
 No obstante lo anterior, en las presentaciones de escritos y documentos, estos deberán haber sido firmados previamente por el titular del buzón con su certificado electrónico aunque la remisión se ejecute materialmente por un usuario autorizado por aquel.
 
 ## Ficha `sub_div_022` — Real Decreto 1065/2015, de 27 de noviembre, sobre comunicaciones electrónicas en la Administración de Justicia en el ámb
-<!-- hash:66df0cff69f5 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T13:38:19.918396 -->
+<!-- hash:66df0cff69f5 · fuente: BOE legislación consolidada BOE-A-2015-12999 · ingesta: 2026-12-13T23:53:07.161837 -->
 
 Artículo 20. Presentación de escritos y documentos a través de la sede judicial electrónica.
 Los ciudadanos que, no siendo preceptiva su representación o asistencia por profesionales de la justicia, opten por relacionarse con la Administración de Justicia por medios electrónicos o vengan obligados a ello por ley o reglamento presentarán los escritos, demandas, solicitudes y documentos en los formatos y con las características que se describen en el Anexo IV, a los órganos y oficinas judiciales y fiscales a través de la sede judicial electrónica, salvo que utilicen el Servicio Compartido de Gestión de Notificaciones Electrónicas y la Carpeta Ciudadana provistos por el Ministerio de Hacienda y Administraciones Públicas si los medios tecnológicos lo permiten.

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 8
 
 ## Ficha `sub_div_001` — Epígrafe 1
-<!-- hash:d00429d4f977 · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_001 · ingesta: 2026-12-13T13:48:49.778020 -->
+<!-- hash:d00429d4f977 · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_001 · ingesta: 2026-12-13T22:54:59.471685 -->
 
 Epígrafe 1 — Informática básica: conceptos fundamentales sobre el hardware y el software
 
@@ -47,7 +47,7 @@ Matiz: No confundir la CPU con la unidad central (el ordenador completo). La CPU
 El firmware: BIOS y UEFI
 
 ## Ficha `sub_div_002` — Epígrafe 1
-<!-- hash:81817d990172 · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_002 · ingesta: 2026-12-13T13:48:49.778020 -->
+<!-- hash:81817d990172 · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_002 · ingesta: 2026-12-13T22:54:59.471685 -->
 
 El firmware es un tipo de software que está grabado en un chip de memoria no volátil (ROM, EEPROM o Flash) y que proporciona el control de bajo nivel para el hardware del ordenador. Actúa como intermediario entre el hardware y el sistema operativo. El firmware más conocido es la BIOS (Basic Input/Output System), presente en ordenadores desde los años 80. La BIOS se almacena en una memoria ROM o Flash en la placa base. Sus funciones principales son: realizar el POST (Power-On Self Test) para verificar que los componentes esenciales (CPU, RAM, teclado) funcionan correctamente; cargar el gestor de arranque (bootloader) desde el disco duro; y proporcionar rutinas básicas de entrada/salida para el sistema operativo. La BIOS tiene limitaciones: solo puede arrancar desde discos MBR (Master Boot Record) de hasta 2 TB, y su interfaz es de texto. El UEFI (Unified Extensible Firmware Interface) es el sucesor moderno de la BIOS. Es un estándar más avanzado que permite arrancar desde discos GPT (GUID Partition Table), soporta discos de más de 2 TB, tiene interfaz gráfica, permite arranque seguro (Secure Boot) para verificar la integridad del sistema operativo, y es extensible mediante módulos. UEFI puede incluir un modo de compatibilidad llamado CSM (Compatibility Support Module) para emular la BIOS tradicional.
 
@@ -78,7 +78,7 @@ El software es el conjunto de programas, instrucciones y datos que permiten al h
 Recuerda: La diferencia clave entre software libre y código abierto es filosófica: el primero garantiza libertades, el segundo solo acceso al código. Ambos son gratuitos en la mayoría de los casos, pero no siempre.
 
 ## Ficha `sub_div_003` — Epígrafe 2
-<!-- hash:a02852157c17 · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_003 · ingesta: 2026-12-13T13:48:49.778020 -->
+<!-- hash:a02852157c17 · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_003 · ingesta: 2026-12-13T22:54:59.471685 -->
 
 Epígrafe 2 — Sistemas de almacenamiento de datos
 
@@ -121,14 +121,14 @@ Recuerda: La nube no es un lugar físico, sino un conjunto de servidores y servi
 Conceptos complementarios de almacenamiento y archivos
 
 ## Ficha `sub_div_004` — Epígrafe 2
-<!-- hash:039d5a0d3521 · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_004 · ingesta: 2026-12-13T13:48:49.778020 -->
+<!-- hash:039d5a0d3521 · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_004 · ingesta: 2026-12-13T22:54:59.471685 -->
 
 Un archivo (fichero) es una colección de datos identificada por un nombre y almacenada en un soporte. Se compone de un nombre, una extensión (que indica el tipo, ej. .docx, .pdf, .jpg) y una ruta de acceso. Los atributos de un archivo incluyen: tamaño, fecha de creación, fecha de modificación, permisos (lectura, escritura, ejecución) y atributos especiales (solo lectura, oculto, sistema). Los directorios (carpetas) son estructuras que organizan los archivos jerárquicamente. La fragmentación ocurre cuando un archivo se almacena en sectores no contiguos del disco, lo que ralentiza el acceso. La desfragmentación reorganiza los archivos para que sean contiguos, mejorando el rendimiento en HDD (no es necesaria en SSD). La compresión de archivos reduce su tamaño mediante algoritmos (ZIP, RAR, 7z). La copia de seguridad (backup) es una copia de los datos para protegerlos contra pérdidas. Existen copias completas, incrementales (solo cambios desde la última copia) y diferenciales (cambios desde la última copia completa). El cifrado protege los datos mediante algoritmos que los hacen ilegibles sin una clave.
 
 Matiz: La desfragmentación en SSD no solo es innecesaria, sino que puede acortar la vida útil del disco debido al desgaste de las celdas de memoria Flash. Los sistemas operativos modernos la deshabilitan automáticamente para SSD.
 
 ## Ficha `sub_div_005` — Epígrafe 3
-<!-- hash:06fed1a15e4d · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_005 · ingesta: 2026-12-13T13:48:49.778020 -->
+<!-- hash:06fed1a15e4d · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_005 · ingesta: 2026-12-13T22:54:59.471685 -->
 
 Epígrafe 3 — Sistemas operativos
 
@@ -169,14 +169,14 @@ Matiz: FAT32 es antiguo pero sigue siendo el estándar de facto para dispositivo
 Virtualización
 
 ## Ficha `sub_div_006` — Epígrafe 3
-<!-- hash:5573b3e9a20f · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_006 · ingesta: 2026-12-13T13:48:49.778020 -->
+<!-- hash:5573b3e9a20f · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_006 · ingesta: 2026-12-13T22:54:59.471685 -->
 
 La virtualización es una tecnología que permite crear versiones virtuales de recursos informáticos, como hardware, sistemas operativos, almacenamiento o redes. El software que lo permite se llama hipervisor (o monitor de máquinas virtuales). Existen dos tipos de hipervisores: Tipo 1 (bare-metal), que se ejecuta directamente sobre el hardware sin un SO anfitrión, como VMware ESXi, Microsoft Hyper-V y KVM (Linux); y Tipo 2 (alojado), que se ejecuta sobre un SO existente, como VirtualBox y VMware Workstation. Una máquina virtual (VM) es un entorno de software que emula un ordenador completo, con su propia CPU virtual, memoria, disco y dispositivos de red. Cada VM ejecuta su propio SO invitado (guest) de forma aislada de las demás. La virtualización permite consolidar servidores (varios SO en un solo hardware), probar sistemas operativos, crear entornos de desarrollo aislados y ejecutar aplicaciones heredadas. La contenedorización es una forma más ligera de virtualización que comparte el kernel del SO anfitrión, como Docker o LXC. Los contenedores son más rápidos de iniciar y consumen menos recursos que las VMs, pero están menos aislados.
 
 Recuerda: La diferencia clave entre una VM y un contenedor es que la VM incluye su propio SO, mientras que el contenedor comparte el kernel del anfitrión. La VM es más pesada pero más aislada.
 
 ## Ficha `sub_div_007` — Epígrafe 4
-<!-- hash:f82f935498da · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_007 · ingesta: 2026-12-13T13:48:49.778020 -->
+<!-- hash:f82f935498da · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_007 · ingesta: 2026-12-13T22:54:59.471685 -->
 
 Epígrafe 4 — Nociones básicas de seguridad informática
 
@@ -219,7 +219,7 @@ Matiz: No confundir identificación con firma. La identificación solo acredita 
 Firma electrónica y certificado digital
 
 ## Ficha `sub_div_008` — Epígrafe 4
-<!-- hash:b9d0438523df · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_008 · ingesta: 2026-12-13T13:48:49.778020 -->
+<!-- hash:b9d0438523df · fuente: Copia de Temario AGE/bloque_06/tema_01/sub_div_008 · ingesta: 2026-12-13T22:54:59.471685 -->
 
 El certificado digital es un documento electrónico que vincula la identidad de una persona o entidad con una clave pública. Es emitido por una Autoridad de Certificación (AC) o Prestador de Servicios de Certificación, como la Fábrica Nacional de Moneda y Timbre (FNMT) en España. El certificado contiene: datos del titular (nombre, NIF), la clave pública, la fecha de validez, el emisor y la firma digital de la AC. La firma electrónica se basa en la criptografía asimétrica: el firmante usa su clave privada para firmar, y el receptor usa la clave pública del firmante (contenida en el certificado) para verificar la firma. El proceso de firma implica calcular un resumen (hash) del documento y cifrarlo con la clave privada. Cualquier modificación del documento invalida la firma. El DNI electrónico (DNIe) es un documento nacional de identidad que incorpora un chip con certificados digitales para autenticación y firma. Los certificados pueden ser de persona física, de persona jurídica (representante de empresa), de sello electrónico (para entidades) y de servidor seguro (para sitios web HTTPS). La validez de un certificado puede ser revocada por la AC si se compromete la clave privada o si el titular cambia de situación.
 

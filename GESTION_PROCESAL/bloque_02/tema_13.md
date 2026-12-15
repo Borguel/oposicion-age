@@ -1,10 +1,47 @@
 # La representación y sus clases. Legitimación en el proceso civil. Asistencia letrada y representación procesal, estatuto jurídico, derechos y deberes. Intervención no preceptiva de estos profesionales. La intervención en los procesos civiles del Ministerio Fiscal y del Abogado del Estado.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_02` (Organización y funcionamiento de la Administración de Justicia) · tema: `tema_13`
-- Publicado: sí · fichas: 30
+- Publicado: sí · fichas: 45
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:10a46f17279b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:54.998024 -->
+<!-- hash:05a48e8bc6f0 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 10. Condición de parte procesal legítima.
+Serán considerados partes legítimas quienes comparezcan y actúen en juicio como titulares de la relación jurídica u objeto litigioso.
+Se exceptúan los casos en que por ley se atribuya legitimación a persona distinta del titular.
+
+Artículo 11. Legitimación para la defensa de derechos e intereses de consumidores y usuarios.
+1. Sin perjuicio de la legitimación individual de los perjudicados, las asociaciones de consumidores y usuarios legalmente constituidas estarán legitimadas para defender en juicio los derechos e intereses de sus asociados y los de la asociación, así como los intereses generales de los consumidores y usuarios.
+2. Cuando los perjudicados por un hecho dañoso sean un grupo de consumidores o usuarios cuyos componentes estén perfectamente determinados o sean fácilmente determinables, la legitimación para pretender la tutela de esos intereses colectivos corresponde a las asociaciones de consumidores y usuarios, a las entidades legalmente constituidas que tengan por objeto la defensa o protección de éstos, así como a los propios grupos de afectados.
+3. Cuando los perjudicados por un hecho dañoso sean una pluralidad de consumidores o usuarios indeterminada o de difícil determinación, la legitimación para demandar en juicio la defensa de estos intereses difusos corresponderá exclusivamente a las asociaciones de consumidores y usuarios que, conforme a la Ley, sean representativas.
+4.Las entidades habilitadas a las que se refiere el artículo 6.1.8 estarán legitimadas para el ejercicio de la acción de cesación para la defensa de los intereses colectivos y de los intereses difusos de los consumidores y usuarios.
+Los Jueces y Tribunales aceptarán dicha lista como prueba de la capacidad de la entidad habilitada para ser parte, sin perjuicio de examinar si la finalidad de la misma y los intereses afectados legitiman el ejercicio de la acción.
+5. El Ministerio Fiscal estará legitimado para ejercitar cualquier acción en defensa de los intereses de los consumidores y usuarios.
+Se modifica el apartado 4 y se añade el apartado 5 por la disposición adicional 2 de la Ley 3/2014, de 27 de marzo. Ref. BOE-A-2014-3329. Se añade el apartado 4 por el art. 1.2 de la Ley 39/2002, de 28 de octubre. Ref. BOE-A-2002-20855
+
+Artículo 11 bis. Legitimación para la defensa del derecho a la igualdad de trato y no discriminación.
+1. Para la defensa del derecho a la igualdad de trato y no discriminación, además de las personas afectadas y siempre con su autorización, estarán también legitimados la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, así como, en relación con las personas afiliadas o asociadas a los mismos, los partidos políticos, los sindicatos, las asociaciones profesionales de trabajadores autónomos, las organizaciones de personas consumidoras y usuarias y las asociaciones y organizaciones legalmente constituidas que tengan entre sus fines la defensa y promoción de los derechos humanos, de acuerdo con lo establecido en la Ley integral para la igualdad de trato y la no discriminación.
+2. Cuando las personas afectadas sean una pluralidad indeterminada o de difícil determinación, la legitimación para instar acciones judiciales en defensa de derechos o intereses difusos corresponderá a la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, a los partidos políticos, los sindicatos y las asociaciones profesionales de trabajadores autónomos más representativos, así como a las organizaciones de personas consumidoras y usuarias de ámbito estatal, a las organizaciones, de ámbito estatal o del ámbito territorial en el que se produce la situación de discriminación que tengan entre sus fines la defensa y promoción de los derechos humanos, de acuerdo con lo establecido en la Ley integral para la igualdad de trato y la no discriminación, sin perjuicio en todo caso de la legitimación individual de aquellas personas afectadas que estuviesen determinadas.
+Se modifica por la disposición final 2.1 de la Ley 15/2022, de 12 de julio. Ref. BOE-A-2022-11589#df-2 Se añade por la disposición adicional 5.1 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115
+
+## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:2ca94935fde4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 11 ter. Legitimación para la defensa del derecho a la igualdad de trato y no discriminación por razón de orientación e identidad sexual, expresión de género o características sexuales.
+1. Para la defensa de los derechos e intereses de las personas víctimas de discriminación por razones de orientación e identidad sexual, expresión de género o características sexuales, además de las personas afectadas y siempre que cuenten con su autorización expresa, estarán también legitimados los partidos políticos, las organizaciones sindicales, las organizaciones empresariales, las asociaciones profesionales de personas trabajadoras autónomas, las asociaciones de personas consumidoras y usuarias y las asociaciones y organizaciones legalmente constituidas que tengan entre sus fines la defensa y promoción de los derechos de las personas lesbianas, gais, bisexuales, trans e intersexuales o de sus familias, de acuerdo con lo establecido en la Ley para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI.
+2. Cuando las personas afectadas sean una pluralidad indeterminada o de difícil determinación, la legitimación para demandar en juicio la defensa de estos intereses difusos corresponderá exclusivamente a los organismos públicos con competencia en la materia, a los partidos políticos, las organizaciones sindicales, las organizaciones empresariales, las asociaciones profesionales de personas trabajadoras autónomas, las asociaciones de personas consumidoras y usuarias y las asociaciones y organizaciones legalmente constituidas que tengan entre sus fines la defensa y promoción de los derechos de las personas lesbianas, gais, bisexuales, trans e intersexuales o de sus familias.
+3. La persona acosada será la única legitimada en los litigios sobre acoso discriminatorio por razón de orientación e identidad sexual, expresión de género o características sexuales.
+Se añade por la disposición final 5.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-5
+
+Artículo 11 quater. Legitimación para la defensa de los derechos e intereses de los trabajadores por cuenta propia o autónomos del arte y la cultura.
+1. Las asociaciones de profesionales del sector artístico y cultural legalmente constituidas que tengan por objeto su defensa y protección, estarán legitimadas para defender en juicio los derechos e intereses de sus asociados y los de la asociación, así como los intereses generales de los trabajadores por cuenta propia o autónomos del arte y la cultura, siempre que cuenten con su autorización. También gozarán de la misma legitimación las federaciones, confederaciones y uniones constituidas por estas asociaciones.
+2. Cuando los trabajadores por cuenta propia o autónomos del arte y la cultura afectados sean una pluralidad indeterminada o de difícil determinación, la legitimación para demandar en juicio la defensa de estos intereses difusos corresponderá exclusivamente a las entidades profesionales indicadas en el apartado anterior.
+3. El Ministerio Fiscal estará legitimado para ejercitar cualquier acción en defensa de los intereses de los trabajadores por cuenta propia o autónomos del arte y la cultura.
+Téngase en cuenta que este artículo, añadido por el art. 103.2 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
+Se añade por el art. 103.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Este artículo entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
+
+## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:10a46f17279b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 23. Intervención de procurador.
 1. La comparecencia en juicio será por medio de procurador, que habrá de ser Licenciado en Derecho, Graduado en Derecho u otro título universitario de Grado equivalente, habilitado para ejercer su profesión en el tribunal que conozca del juicio.
@@ -19,8 +56,8 @@ En el ejercicio de las funciones contempladas en este apartado, y sin perjuicio 
 6. Para la práctica de los actos procesales y demás funciones atribuidas a los procuradores, los Colegios de Procuradores organizarán los servicios necesarios.
 Se modifican los apartados 4 y 5, con efectos de 3 de abril de 2025, por el art. 22.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican los apartados 1 y 2 y se añaden los apartados 4 a 6 por el art. único.2 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2.1 por el art. 1.1 de la Ley 4/2011, de 24 de marzo. Ref. BOE-A-2011-5392. Se añade el apartado 3 por el art. 15.10 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el apartado 1 por la disposición final 1 de la Ley 16/2006, de 26 de mayo. Ref. BOE-A-2006-9294. Se convierte a euros la cuantía contemplada en el punto 1 del apartado 2 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
-## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:f36ef2d61519 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:f36ef2d61519 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 24. Apoderamiento del procurador.
 1. El poder en que la parte otorgue su representación al procurador se podrá conferir en alguna de las siguientes formas:
@@ -41,8 +78,8 @@ Los procuradores que ostenten la representación procesal de un litigante benefi
 3.º En todos los demás casos en que así lo exijan las leyes.
 Se añade un párrafo al apartado 1 y se suprime el apartado 3, con efectos de 3 de abril de 2025, por el art. 22.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4
 
-## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:ae1bf8c12995 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:ae1bf8c12995 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 26. Aceptación del poder. Deberes del procurador.
 1. La aceptación del poder se presume por el hecho de usar de él el procurador.
@@ -75,8 +112,8 @@ Artículo 29. Provisión de fondos.
 Esta pretensión se deducirá ante el Tribunal que estuviere conociendo del asunto. Deducida dicha pretensión, por el Letrado de la Administración de Justicia se dará traslado al poderdante por el plazo de diez días y el Letrado de la Administración de Justicia resolverá mediante decreto lo que proceda, fijando, en su caso, la cantidad que estime necesaria y el plazo en que haya de entregarse, bajo apercibimiento de apremio.
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.13 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
-## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:640a2f61d483 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:640a2f61d483 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 30. Cesación del procurador.
 1. Cesará el procurador en su representación:
@@ -100,8 +137,8 @@ Artículo 31. Intervención de abogado.
 3.º Los escritos que tengan por objeto acreditar ante la Oficina judicial o Tribunal el cumplimiento de las actividades materiales del proceso de ejecución que les hayan sido expresamente delegadas a los procuradores por el juez, jueza o Tribunal en los términos previstos por la ley, sin perjuicio de la obligación de informar de su presentación a la dirección letrada del procedimiento.
 Se modifica el apartado 2, con efectos de 3 de abril de 2025, por el art. 22.6 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 2.1 por el art. único.5 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica el apartado 2.1 por el art. 1.2 de la Ley 4/2011, de 24 de marzo. Ref. BOE-A-2011-5392. Se convierte a euros la cuantía contemplada en el punto 1 del apartado 2 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
-## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:7844fe4d7537 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:7844fe4d7537 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 32. Intervención no preceptiva de abogado y procurador.
 1. Cuando, no resultando preceptiva la intervención de abogado y procurador, el demandante pretendiere comparecer por sí mismo y ser defendido por abogado, o ser representado por procurador, o ser asistido por ambos profesionales a la vez, lo hará constar así en la demanda.
@@ -122,8 +159,8 @@ Dicha resolución se comunicará por el medio más rápido posible a los Colegio
 4. En los juicios a los que se refiere el apartado anterior, el demandado deberá solicitar el reconocimiento del derecho de asistencia jurídica gratuita o interesar la designación de abogado y procurador de oficio dentro de los tres días siguientes al de la notificación de la demanda. Si la solicitud se realizara en un momento posterior, la falta de designación de abogado y procurador por los colegios profesionales no suspenderá la celebración del juicio, salvo en los supuestos contemplados en el párrafo segundo del artículo 16 de la Ley 1/1996, de 10 de enero, de Asistencia Jurídica Gratuita.
 Se añade el apartado 4 por el art. 2.3 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 2 entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el apartado 2 por el art. 15.16 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el apartado 3 por la disposición final 3.2 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863
 
-## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:915db2ef1015 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:915db2ef1015 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 34. Cuenta del procurador.
 1. Cuando un procurador tenga que exigir de su poderdante moroso las cantidades que éste le adeude por los derechos y gastos que hubiere suplido para el asunto, podrá presentar ante el letrado de la Administración de Justicia del lugar en que éste radicare cuenta detallada y justificada, manifestando que le son debidas y no satisfechas las cantidades que de ella resulten y reclame. Igual derecho que los procuradores tendrán sus herederos respecto a los créditos de esta naturaleza que aquéllos les dejaren. No será preceptiva la intervención de abogado ni procurador.
@@ -140,8 +177,8 @@ El auto que se dicte será directamente apelable en todo caso. El pronunciamient
 Téngase en cuenta que esta actualización del apartado 2 y la adición del apartado 4, establecidas por el art. 103.5 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entran en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. Presentada la cuenta y admitida por el letrado de la Administración de Justicia, éste requerirá al poderdante para que pague dicha suma o impugne la cuenta por ser indebida, en el plazo de diez días, bajo apercibimiento de apremio si no pagare ni formulare impugnación. Si, dentro de dicho plazo, se opusiere el poderdante, el letrado de la Administración de Justicia dará traslado al procurador por tres días para que se pronuncie sobre la impugnación. A continuación, el Letrado de la Administración de Justicia examinará la cuenta y las actuaciones procesales, así como la documentación aportada, y dictará, en el plazo de diez días, decreto determinando la cantidad que haya de satisfacerse al procurador, bajo apercibimiento de apremio si el pago no se efectuase dentro de los cinco días siguientes a la notificación. El decreto a que se refiere el párrafo anterior no será susceptible de recurso, pero no prejuzgará, ni siquiera parcialmente, la sentencia que pudiere recaer en juicio ordinario ulterior." Se declara la inconstitucionalidad y nulidad del párrafo tercero del apartado 2, por Sentencia del TC 34/2019, de 14 de marzo. Ref. BOE-A-2019-5727
 Se modifica el apartado 2 y se añade el 4 por el art. 103.5 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se declara la inconstitucionalidad y nulidad del párrafo tercero del apartado 2, en la redacción dada por la Ley 13/2009, de 3 de noviembre, cuyo texto coincide con la redacción actual, por Sentencia del TC 34/2019, de 14 de marzo. Ref. BOE-A-2019-5727 Se modifica por el art. único.6 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.17 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Téngase en cuenta que se declara la inconstitucionalidad y nulidad del párrafo tercero del apartado 2 por Sentencia del TC 34/2019, de 14 de marzo. Ref. BOE-A-2019-5727
 
-## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:9f8da0746b47 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:9f8da0746b47 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 35. Honorarios de los abogados.
 
@@ -171,13 +208,13 @@ El auto que se dicte será directamente apelable en todo caso. El pronunciamient
 
 Téngase en cuenta que esta actualización del apartado 2 y la adición del apartado 4, establecidas por el art. 103.6 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. Presentada esta reclamación, el letrado de la Administración de Justicia requerirá al deudor para que pague dicha suma o impugne la cuenta, en el plazo de diez días, bajo apercibimiento de apremio si no pagare ni formulare impugnación. Si, dentro del citado plazo, los honorarios se impugnaren por indebidos, se estará a lo dispuesto en los párrafos segundo y tercero del apartado 2 del artículo anterior. Si se impugnaran los honorarios por excesivos, el letrado de la Administración de Justicia dará traslado al abogado por tres días para que se pronuncie sobre la impugnación. Si no se aceptara la reducción de honorarios que se le reclama, el letrado de la Administración de Justicia procederá previamente a su regulación conforme a lo previsto en los artículos 241 y siguientes, salvo que el abogado acredite la existencia de presupuesto previo en escrito aceptado por el impugnante, y dictará decreto fijando la cantidad debida, bajo apercibimiento de apremio si no se pagase dentro de los cinco días siguientes a la notificación. Dicho decreto no será susceptible de recurso, pero no prejuzgará, ni siquiera parcialmente, la sentencia que pudiere recaer en juicio ordinario ulterior." Se declara la inconstitucionalidad y nulidad del inciso destacado del párrafo segundo y el párrafo cuarto del apartado 2 por Sentencia del TC 34/2019, de 14 de marzo. Ref. BOE-A-2019-5727
 
-## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:72adfca0c1c9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:72adfca0c1c9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Se modifica el apartado 2 y se añade el 4 por el art. 103.6 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se declara la inconstitucionalidad y nulidad del inciso destacado del párrafo segundo y el párrafo cuarto del apartado 2, en la redacción dada por la Ley 13/2009, de 3 de noviembre, cuyo texto coincide con la redacción actual, por Sentencia del TC 34/2019, de 14 de marzo. Ref. BOE-A-2019-5727 Se modifica por el art. único.7 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.18 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Téngase en cuenta que se declara la inconstitucionalidad y nulidad del inciso destacado del párrafo segundo y el párrafo cuarto del apartado 2 por Sentencia del TC 34/2019, de 14 de marzo. Ref. BOE-A-2019-5727
 
-## Ficha `sub_div_009` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
-<!-- hash:1782d2cda63c · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_011` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
+<!-- hash:1782d2cda63c · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 1. Objeto.
 1. La presente ley orgánica tiene por objeto regular el derecho de defensa, reconocido en el artículo 24 de la Constitución Española como derecho fundamental indisponible.
@@ -206,8 +243,8 @@ Una ley regulará las funciones de los profesionales del turno de oficio en el s
 7. La asistencia jurídica letrada del Estado y las instituciones públicas se regirá por su normativa de aplicación y esta ley orgánica.
 8. En el caso de menores de edad, la asistencia jurídica deberá velar por el posible conflicto de intereses con los representantes legales, solicitando la designación de un defensor judicial en su caso.
 
-## Ficha `sub_div_010` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
-<!-- hash:c5c2e0993eb3 · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_012` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
+<!-- hash:c5c2e0993eb3 · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 5. Derecho a la elección, renuncia y sustitución en la asistencia jurídica.
 1. Todas las personas tienen derecho a elegir libremente al profesional de la abogacía que vaya a asistirle en su defensa, así como a prescindir de sus servicios, sin perjuicio de las excepciones que puedan prever las leyes por razones justificadas.
@@ -237,8 +274,8 @@ Cuando se trate de menores, tienen derecho a ser oídos en cualquier procedimien
 Artículo 8. Derecho a la calidad de la asistencia jurídica.
 El derecho de defensa comprende la prestación de asistencia letrada o asesoramiento en Derecho y la defensa en juicio, que garanticen la calidad y accesibilidad del servicio. Para ello, los profesionales de la abogacía seguirán una formación legal continua y especializada según los casos.
 
-## Ficha `sub_div_011` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
-<!-- hash:ccbd7bc581a7 · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_013` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
+<!-- hash:ccbd7bc581a7 · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 9. Derecho a un lenguaje claro en los actos, resoluciones y comunicaciones procesales.
 1. Los actos y comunicaciones procesales se redactarán en lenguaje claro, de manera sencilla y accesible universalmente, de forma que permitan conocer a sus destinatarios el objeto y consecuencias del acto procesal comunicado.
@@ -279,8 +316,8 @@ Artículo 13. Garantía de la prestación del servicio por los profesionales de 
 La asistencia letrada será prestada por los profesionales de la abogacía, que son aquellas personas que, por cuenta propia o ajena, estando en posesión del título profesional regulado en la normativa sobre el acceso a las profesiones de la abogacía y la procura, están incorporadas a un colegio de la abogacía como ejercientes y se dedican de forma profesional al asesoramiento jurídico, a la solución de conflictos y a la defensa de derechos e intereses ajenos, tanto públicos como privados, en la vía judicial o extrajudicial.
 El turno de oficio, que incorpora a los profesionales designados para prestar el servicio obligatorio de justicia gratuita, es un pilar esencial de las garantías del derecho de defensa.
 
-## Ficha `sub_div_012` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
-<!-- hash:3e748be2e023 · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_014` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
+<!-- hash:3e748be2e023 · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 14. Garantías del profesional de la abogacía.
 1. Los poderes públicos garantizarán la actuación libre e independiente del profesional de la abogacía como presupuesto para la efectiva realización del derecho de defensa, garantizándose el acceso en condiciones de igualdad de estos profesionales a los escritos y procedimientos.
@@ -312,8 +349,8 @@ Los profesionales de la abogacía gozarán del derecho a manifestarse con libert
 Artículo 18. Garantías del profesional de la abogacía con discapacidad.
 El profesional de la abogacía con discapacidad tendrá derecho a utilizar la asistencia, apoyos y otros recursos accesibles universalmente que requiera para desempeñar de forma eficaz el ejercicio profesional del derecho de defensa.
 
-## Ficha `sub_div_013` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
-<!-- hash:8ffaac030e4b · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_015` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
+<!-- hash:8ffaac030e4b · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 19. Deberes de actuación de los profesionales de la abogacía.
 1. Los profesionales de la abogacía guiarán su actuación de conformidad con la Constitución Española y las leyes, con la buena fe procesal y con el cumplimiento de los deberes deontológicos de lealtad y honestidad en el desempeño del encargo, con especial atención a las normas y directrices establecidas por los consejos y colegios profesionales correspondientes. Los profesionales de abogacía, en aras de garantizar la defensa efectiva de sus clientes con discapacidad, cuando sea necesario, implementarán las garantías adicionales necesarias.
@@ -341,8 +378,8 @@ Artículo 24. Garantías de procedimiento en casos especiales.
 1. Los Consejos Autonómicos de la Abogacía tendrán competencia para sancionar en materia deontológica: por la grave repercusión en el ámbito de la profesión o en el ámbito económico, o por producir un perjuicio económico a una generalidad de personas, en aquellos supuestos que trasciendan la competencia territorial de un colegio de la abogacía dentro de su Comunidad Autónoma. El Consejo General de la Abogacía Española será competente a este respecto en aquellas comunidades autónomas en que no se haya constituido un Consejo Autonómico de la Abogacía.
 2. Los supuestos del apartado anterior que trasciendan la competencia territorial de dos o más Consejos Autonómicos se instruirán por el Consejo General de la Abogacía.
 
-## Ficha `sub_div_014` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:ae292dcbafcc · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_016` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:ae292dcbafcc · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 1. Objeto de la Ley.
 La presente Ley tiene por objeto determinar el contenido y alcance del derecho a la asistencia jurídica gratuita al que se refiere el artículo 119 de la Constitución y regular el procedimiento para su reconocimiento y efectividad.
@@ -354,8 +391,8 @@ Téngase en cuenta que esta última actualización establecida por la disposici�
 Artículo 1. Objeto de la Ley. La presente Ley tiene por objeto determinar el contenido y alcance del derecho a la asistencia jurídica gratuita al que se refiere el artículo 119 de la Constitución y regular el procedimiento para su reconocimiento y efectividad. El servicio de asistencia jurídica gratuita será obligatorio en los términos previstos en esta ley. Los Colegios profesionales podrán organizar el servicio y dispensar al colegiado cuando existan razones que lo justifiquen. Las disposiciones de esta ley serán de aplicación general en todo tipo de procesos judiciales, incluidos los recursos de amparo constitucional, la vía administrativa previa cuando así se establezca en la legislación específica, así como el asesoramiento previo al proceso contemplado en el apartado 1 del artículo 6."
 Se añade el último párrafo, con efectos de 1 de octubre de 2018, por la disposición final 1.1 de la por Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831 Se modifica por el art. único.1 de la Ley 2/2017, de 21 de junio. Ref. BOE-A-2017-7106 Esta modificación produce efectos desde el 1 de enero de 2017, según establece la disposición final única de la citada ley. Se modifica por la disposición final 3.1 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dftercera.
 
-## Ficha `sub_div_015` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:4eafa7daba5a · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_017` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:4eafa7daba5a · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 2. Ambito personal de aplicación.
 
@@ -393,8 +430,8 @@ En los distintos procesos que puedan iniciarse como consecuencia de la condició
 
 Téngase en cuenta que esta letra h), modificada por la disposición final 10.1 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-10, entra en vigor el 3 de octubre de 2025 según establece su disposición final 38.3. Redacción anterior: "h) Con independencia de la existencia de recursos para litigar, se reconoce el derecho de asistencia jurídica gratuita, que se les prestará de inmediato, a las víctimas de violencia de género, de terrorismo y de trata de seres humanos en aquellos procesos que tengan vinculación, deriven o sean consecuencia de su condición de víctimas, así como a las personas menores de edad y las personas con discapacidad necesitadas de especial protección cuando sean víctimas de delitos de homicidio, de lesiones de los artículos 149 y 150, en el delito de maltrato habitual previsto en el artículo 173.2, en los delitos contra la libertad, en los delitos contra la libertad e indemnidad sexual y en los delitos de trata de seres humanos. Este derecho asistirá también a los causahabientes en caso de fallecimiento de la víctima, siempre que no fueran partícipes en los hechos. A los efectos de la concesión del beneficio de justicia gratuita, la condición de víctima se adquirirá cuando se formule denuncia o querella, o se inicie un procedimiento penal, por alguno de los delitos a que se refiere esta letra, y se mantendrá mientras permanezca en vigor el procedimiento penal o cuando, tras su finalización, se hubiere dictado sentencia condenatoria. El beneficio de justifica gratuita se perderá tras la firmeza de la sentencia absolutoria, o del sobreseimiento definitivo o provisional por no resultar acreditados los hechos delictivos, sin la obligación de abonar el coste de las prestaciones disfrutadas gratuitamente hasta ese momento. En los distintos procesos que puedan iniciarse como consecuencia de la condición de víctima de los delitos a que se refiere esta letra y, en especial, en los de violencia de género, deberá ser el mismo abogado el que asista a aquella, siempre que con ello se garantice debidamente su derecho de defensa."
 
-## Ficha `sub_div_016` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:ab820f0d51df · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_018` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:ab820f0d51df · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 i) Con independencia de la existencia de recursos para litigar, se reconoce el derecho de asistencia jurídica gratuita a quienes a causa de un accidente acrediten secuelas permanentes que les impidan totalmente la realización de las tareas de su ocupación laboral o profesional habitual y requieran la ayuda de otras personas para realizar las actividades más esenciales de la vida diaria, cuando el objeto del litigio sea la reclamación de indemnización por los daños personales y morales sufridos.
 
@@ -406,8 +443,8 @@ l) En el orden penal, las personas jurídicas, cuando por requerimiento judicial
 
 Se modifica la letra h), por la disposición final 10.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-10 Esta modificación entra en vigor el 3 de octubre de 2025 según establece su disposición final 38.3. Se modifica la letra g) y se añade la l) por la disposición final 3 de la Ley Orgánica 5/2024, de 11 de noviembre. Ref. BOE-A-2024-23630#df-3 Téngase en cuenta la disposición transitoria de la citada Ley Orgánica sobre el régimen transitorio para la compensación de asistencia jurídica en el supuesto de la letra l). Se añade la letra k) por la disposición final 1 de la Ley 2/2023, de 20 de febrero. Ref. BOE-A-2023-4513#df Se añade una letra g) y se reordenan las letras g) a i) como h) a j) por la disposición final 3 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#df-3 Se modifica la letra g) por la disposición final 7 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-7 Se modifica la letra g) y se añade la i) por la disposición final 3.2 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dftercera. Se añaden las letras g) y h) por el art. 2.1 del Real Decreto-ley 3/2013, de 22 de febrero. Ref. BOE-A-2013-2029. Se modifica por el art. único.1 de la Ley 16/2005, de 18 de julio. Ref. BOE-A-2005-12376. Se modifica el apartado d) por la disposición final 4 de la Ley 22/2003, de 9 de julio. Ref. BOE-A-2003-13813. Se declara inconstitucional y nulo el inciso indicado del apartado a) por Sentencia del TC 95/2003, de 22 de mayo. Ref. BOE-T-2003-11607. Téngase en cuenta también el punto 2º del fallo en relación con el fundamento jurídico 7.
 
-## Ficha `sub_div_017` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:087112597a29 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_019` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:087112597a29 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 3. Requisitos básicos.
 1. Se reconocerá el derecho de asistencia jurídica gratuita a aquellas personas físicas que careciendo de patrimonio suficiente cuenten con unos recursos e ingresos económicos brutos, computados anualmente por todos los conceptos y por unidad familiar, que no superen los siguientes umbrales:
@@ -431,8 +468,8 @@ Artículo 5. Reconocimiento excepcional del derecho.
 En tales casos, la Comisión de Asistencia Jurídica Gratuita correspondiente determinará expresamente qué prestaciones de las contempladas en el artículo 6 son de aplicación al solicitante.
 Se modifica por el art. 2.4 del Real Decreto-ley 3/2013, de 22 de febrero. Ref. BOE-A-2013-2029. Se añade el párrafo 2 por el art. único.3 de la Ley 16/2005, de 18 de julio. Ref. BOE-A-2005-12376. Se modifica por la disposición adicional 4 de la Ley 40/2003, de 18 de noviembre. Ref. BOE-A-2003-21052.
 
-## Ficha `sub_div_018` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:1fc98092168c · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_020` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:1fc98092168c · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 6. Contenido material del derecho.
 El derecho a la asistencia jurídica gratuita comprende las siguientes prestaciones:
@@ -456,8 +493,8 @@ El Juez o Tribunal podrá acordar en resolución motivada que la asistencia peri
 Téngase en cuenta que esta apartado 11, añadido por disposición final 10.2 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-10, entra en vigor el 3 de abril de 2025 según establece su disposición final 38.1.
 Se añade el apartado 11, con efectos de 3 de abril de 2025, por la disposición final 10.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-10 Se modifica el apartado 3, con efectos de 1 de octubre de 2018, por la disposición final 1.2 de la por Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831 Se modifican los apartados 1, 2 y 10 por la disposición final 3.4 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dftercera. Se modifican los apartados 5 y 6 por el art. 2.5 del Real Decreto-ley 3/2013, de 22 de febrero. Ref. BOE-A-2013-2029. Se modifica el apartado 6 por la disposición final 15 de la Ley 1/2000, de 7 de enero. Ref. BOE-A-2000-323.
 
-## Ficha `sub_div_019` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:90fafdf495fd · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_021` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:90fafdf495fd · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 7. Extensión temporal.
 1. La asistencia jurídica gratuita en el transcurso de una misma instancia se extiende a todos sus trámites e incidencias, incluida la ejecución, pero no podrá aplicarse a un proceso distinto.
@@ -486,8 +523,8 @@ En las provincias donde exista más de un Colegio de Abogados o de Procuradores,
 Cuando el volumen de asuntos u otras circunstancias justificadas lo aconsejen, podrán crearse Delegaciones de la Comisión Provincial de Asistencia Jurídica Gratuita, con la composición y ámbito de actuación que reglamentariamente se determinen y garantizando, en todo caso, la homogeneidad de criterios para reconocer el derecho a la asistencia jurídica gratuita.
 Se modifica por la disposición final 3.7 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dftercera. Se modifica el primer párrafo del apartado 3 por la disposición adicional 2 de la Ley 7/2003, de 1 de abril. Ref. BOE-A-2003-6586. Se modifica por el art. 10 de la Ley 53/2002, de 30 de diciembre. Ref. BOE-A-2002-25412. Se declara que los incisos "están presididas por un miembro del Ministerio Fiscal" y "actuando uno de ellos como Secretario" del apartado 1, vulneran las competencias de la Generalidad de Cataluña y, por ello, no son de aplicación en el ámbito territorial de la Comunidad Autónoma de Cataluña, por Sentencia del TC 97/2001, de 5 de abril. Ref. BOE-T-2001-8433
 
-## Ficha `sub_div_020` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:d8bcf82ea779 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_022` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:d8bcf82ea779 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 11. Funcionamiento de las Comisiones de Asistencia Jurídica Gratuita.
 El funcionamiento de las Comisiones de Asistencia Jurídica Gratuita se ajustará a lo establecido en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, para los órganos colegiados.
@@ -514,8 +551,8 @@ Artículo 14. Subsanación de deficiencias.
 Si el Colegio de Abogados constatara que existen deficiencias en la solicitud o que la documentación presentada resulta insuficiente, lo comunicará al interesado, fijando con precisión los defectos o carencias advertidas y las consecuencias de la falta de subsanación, requiriéndole para que la complete en el plazo de diez días hábiles.
 Transcurrido este plazo sin que se haya aportado la documentación requerida, el Colegio de Abogados archivará la petición.
 
-## Ficha `sub_div_021` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:618ef9e10dc2 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_023` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:618ef9e10dc2 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 15. Designaciones provisionales y traslados.
 Si de la solicitud y sus documentos justificativos resulta acreditado que el peticionario se encuentra incluido en el ámbito definido en el artículo 2 de esta Ley, el Colegio de Abogados, subsanados los defectos advertidos, procederá en el plazo máximo de quince días, contado a partir de la recepción de la solicitud por dicho Colegio o de la subsanación de los defectos, a la designación provisional de abogado, comunicándolo inmediatamente al Colegio de Procuradores a fin de que, en caso de ser preceptivo, en el plazo máximo de tres días, se designe procurador que asuma la representación.
@@ -531,8 +568,8 @@ El cómputo del plazo de prescripción se reanudará desde la notificación al s
 En el supuesto de que esta petición hubiere sido denegada, fuere claramente abusiva y únicamente esté preordenada a dilatar los plazos, el órgano judicial que conozca de la causa podrá computar los plazos en los estrictos términos legalmente previstos, con todas las consecuencias que de ello se derive.
 Se modifica por la disposición final 3.10 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dftercera. Se modifica el párrafo 2 por el art. 2.7 del Real Decreto-ley 3/2013, de 22 de febrero. Ref. BOE-A-2013-2029. Se modifica el párrafo 2 por el art. 12.2 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica el párrafo 3 por el art. único.4 de la Ley 16/2005, de 18 de julio. Ref. BOE-A-2005-12376.
 
-## Ficha `sub_div_022` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:a34358406d22 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_024` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:a34358406d22 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 17. Comprobación de datos, resolución y notificación.
 1. Para verificar la exactitud y realidad de los datos económicos y, en especial, de la información relativa a las rentas y al patrimonio declarados por el solicitante del derecho a la asistencia jurídica gratuita, incluyendo, en su caso, los de su cónyuge o pareja de hecho, la Comisión realizará las comprobaciones y recabará telemáticamente toda la información que estime necesarias. Esta información podrá recabarse, en particular, de la Administración Tributaria correspondiente, del Catastro, de la Seguridad Social, así como de los Registros de la Propiedad y Mercantiles o de cualesquiera otros registros que tengan información relacionada con los indicios a que se refiere el artículo 3, debiendo ser remitida por medios telemáticos. La Administración Tributaria y la Seguridad Social facilitarán la información necesaria en el marco de lo establecido en su normativa específica.
@@ -554,8 +591,8 @@ La revocación contemplada en el párrafo anterior llevará consigo la obligaci�
 2. Si el órgano judicial que conociera de la pretensión ejercitada por el beneficiario de la asistencia jurídica gratuita apreciase abuso de derecho, temeridad, mala fe o fraude de ley en su ejercicio, en la resolución que ponga fin al proceso declarará la existencia del mismo, revocará el derecho de justicia gratuita y le condenará a abonar los gastos y costas procesales devengadas a su instancia, en los términos del apartado anterior. Dicha revocación se pondrá en conocimiento de la Comisión de Asistencia Jurídica Gratuita correspondiente a fin de que por la Administración pública competente se obtenga el reembolso, en su caso por la vía de apremio, de cuantas prestaciones se hubiesen obtenido como consecuencia del reconocimiento de su derecho a litigar gratuitamente.
 Se modifica por la disposición final 3.13 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dftercera.
 
-## Ficha `sub_div_023` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:91e1e9dde185 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_025` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:91e1e9dde185 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 20. Impugnación de la resolución.
 1. Quienes sean titulares de un derecho o de un interés legítimo podrán impugnar las resoluciones que, de modo definitivo, reconozcan, revoquen o denieguen el derecho a la asistencia jurídica gratuita.
@@ -587,8 +624,8 @@ Los Colegios de Abogados implantarán servicios de asesoramiento a los peticiona
 Los Colegios de Abogados facilitarán a los solicitantes de asistencia jurídica gratuita la información necesaria en relación al cumplimiento de los requisitos para su concesión, así como el auxilio en la redacción de las solicitudes correspondientes.
 Se modifica por el art. único.2 de la Ley 2/2017, de 21 de junio. Ref. BOE-A-2017-7106 Esta modificación produce efectos desde el 1 de enero de 2017, según establece la disposición final única de la citada ley.
 
-## Ficha `sub_div_024` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:e32ab70561ea · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_026` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:e32ab70561ea · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 23. Autonomía profesional y disciplina colegial.
 Los profesionales que presten el servicio obligatorio de justicia gratuita, a los que se refiere esta ley, desarrollarán su actividad con libertad e independencia de criterio, con sujeción a las normas deontológicas y a las normas que disciplinan el funcionamiento de los servicios colegiales de justicia gratuita.
@@ -627,8 +664,8 @@ Los abogados y procuradores designados desempeñaran sus funciones de asistencia
 Sólo en el orden penal podrán los abogados designados excusarse de la defensa. Para ello deberá concurrir un motivo personal y justo, que será apreciado por los Decanos de los Colegios.
 La excusa deberá formularse en el plazo de tres días desde la notificación de la designación y resolverse en el plazo de cinco días desde su presentación.
 
-## Ficha `sub_div_025` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:82547ff8de0a · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_027` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:82547ff8de0a · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 32. Insostenibilidad de la pretensión.
 Cuando el Abogado designado para un proceso considere insostenible la pretensión que pretende hacerse valer, deberá comunicarlo a la Comisión de Asistencia Jurídica Gratuita, dentro de los 15 días siguientes a su designación, exponiendo los motivos jurídicos en los que fundamenta su decisión. Transcurrido dicho plazo sin que se produzca tal comunicación, o sin que el Abogado pida su interrupción por falta de la documentación necesaria para evaluar la pretensión, éste queda obligado a asumir la defensa.
@@ -653,8 +690,8 @@ El mismo procedimiento previsto en los artículos anteriores se seguirá cuando 
 El cómputo del plazo para la interposición de los recursos quedará suspendido hasta tanto se resuelve materialmente la viabilidad de la pretensión.
 En el orden penal y respecto de los condenados no cabrá formular insostenibilidad de la pretensión.
 
-## Ficha `sub_div_026` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:3d8c30eb4181 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_028` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:3d8c30eb4181 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 36. Condena en costas.
 1. Si en la resolución que ponga fin al proceso hubiera pronunciamiento sobre costas, a favor de quien obtuvo el reconocimiento del derecho a la asistencia jurídica gratuita o de quien lo tuviera legalmente reconocido, deberá la parte contraria abonar las costas causadas en la defensa y representación de aquella, debiendo ser abonadas directamente a las personas profesionales que se hayan designado para su representación y dirección jurídica, quienes estarán legitimadas para instar su tasación y que estarán obligadas a devolver las cantidades eventualmente percibidas con cargo a fondos públicos por su intervención en el proceso. A tales efectos, se comunicará por la Oficina judicial a los colegios profesionales correspondientes dicha circunstancia.
@@ -677,8 +714,8 @@ a) La subvención se determinará para cada Colegio con un sistema de módulos c
 b) Hasta tanto no se cumpla el mencionado requisito, los Colegios percibirán la cuantía que resulte de aplicar el 8 por 100 al coste económico generado en cada período de liquidación por las actuaciones profesionales mencionadas en el artículo anterior.
 Se modifica el párrafo primero por la disposición final 3.20 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dftercera. Se modifica por la disposición adicional 30 de de la Ley 14/2000, de 29 de diciembre. Ref. BOE-A-2000-24357.
 
-## Ficha `sub_div_027` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:3f933dfc46e3 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_029` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:3f933dfc46e3 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 39. Gestión colegial de la subvención.
 Los Consejos Generales de la Abogacía Española y de los Colegios de los Procuradores de los Tribunales de España distribuirán entre los Colegios de Abogados y de Procuradores el importe de la subvención que corresponda a la actividad desarrollada por cada uno.
@@ -719,8 +756,8 @@ b) La ejecución de documentos públicos con fuerza ejecutiva.
 3. En el ámbito de aplicación de este capítulo, sus disposiciones prevalecerán entre los Estados miembros sobre los convenios y tratados multilaterales y bilaterales ratificados por ellos. En las relaciones con los demás Estados, la aplicación de este capítulo no afectará a los restantes convenios y tratados multilaterales y bilaterales ratificados por España.
 Se modifica el apartado 3 por el art. 12.5 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se añade por el art. único.7 de la Ley 16/2005, de 18 de julio. Ref. BOE-A-2005-12376.
 
-## Ficha `sub_div_028` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:6aa539a037a0 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_030` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:6aa539a037a0 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 47. Litigios transfronterizos.
 1. A los efectos de esta ley, se entiende por litigio transfronterizo aquel en el que la parte que solicita la asistencia jurídica gratuita reside habitualmente o está domiciliada en un Estado miembro de la Unión Europea distinto de aquel otro donde se halle el Juzgado o Tribunal competente para su conocimiento o en el que deba ejecutarse la resolución.
@@ -747,8 +784,8 @@ d) La defensa y representación gratuitas por Abogado y Procurador en el procedi
 2. Los documentos remitidos por las autoridades expedidoras competentes en aplicación de este Capítulo estarán exentos de legalización y de cualquier otra formalidad equivalente.
 Se añade por el art. único.7 de la Ley 16/2005, de 18 de julio. Ref. BOE-A-2005-12376.
 
-## Ficha `sub_div_029` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:e1fab7499dd3 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_031` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:e1fab7499dd3 · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 51. Solicitud del derecho.
 1. Las solicitudes de asistencia jurídica gratuita que provengan de otro Estado miembro de la Unión Europea para un litigio transfronterizo se presentarán ante el Colegio de Abogados del lugar donde se halle el Juzgado o Tribunal que haya de conocer del proceso principal para el que aquélla se solicita o ante el que se solicite el reconocimiento o ejecución de una resolución.
@@ -777,9 +814,441 @@ Si el Colegio de Abogados estimara que la petición carece de modo manifiesto de
 3. Sin perjuicio de lo previsto en el apartado anterior, el solicitante podrá beneficiarse de los derechos contemplados en el artículo 52 y presentar por sí mismo la solicitud de justicia gratuita ante la autoridad receptora competente del Estado miembro en el que se halle el Tribunal o en el que deba ejecutarse la resolución.
 Se añade por el art. único.7 de la Ley 16/2005, de 18 de julio. Ref. BOE-A-2005-12376.
 
-## Ficha `sub_div_030` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
-<!-- hash:8a86edfaad2d · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T13:37:54.998024 -->
+## Ficha `sub_div_032` — Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita.
+<!-- hash:8a86edfaad2d · fuente: BOE legislación consolidada BOE-A-1996-750 · ingesta: 2026-12-13T23:52:38.616361 -->
 
 Artículo 54. Denegación del derecho.
 Cuando la autoridad competente de otro Estado miembro deniegue la solicitud de justicia gratuita realizada desde España con ejercicio de los derechos del artículo 52, se exigirá, si concurren las circunstancias previstas en el artículo 19, el reintegro de los gastos correspondientes a las traducciones.
 Se añade por el art. único.7 de la Ley 16/2005, de 18 de julio. Ref. BOE-A-2005-12376.
+
+## Ficha `sub_div_033` — Real Decreto 996/2003, de 25 de julio, por el que se aprueba el Reglamento de asistencia jurídica gratuita.
+<!-- hash:f33a1b484dd1 · fuente: BOE legislación consolidada BOE-A-2003-15799 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo único. Aprobación de Reglamento.
+Se aprueba el Reglamento de asistencia jurídica gratuita, cuyo texto se inserta a continuación de este real decreto.
+
+Artículo 1. Objeto y ámbito de aplicación.
+1. Este reglamento regula el procedimiento para el reconocimiento del derecho a la asistencia jurídica gratuita, de conformidad con lo dispuesto en la Ley 1/1996, de 10 de enero, de Asistencia Jurídica Gratuita.
+2. Este reglamento será de aplicación al reconocimiento por la Administración General del Estado del derecho de asistencia jurídica gratuita en relación con:
+a) Todo tipo de procesos ante juzgados y tribunales con jurisdicción en todo el territorio nacional o en el territorio de una comunidad autónoma que no haya recibido los traspasos en materia de provisión de medios al servicio de la Administración de Justicia.
+b) Los procedimientos administrativos cuya tramitación y resolución corresponda a órganos de la Administración General del Estado, siempre que se encuentren legalmente comprendidos en el derecho de asistencia jurídica gratuita.
+3. Se exceptúan de lo dispuesto en los apartados anteriores los artículos 16; 20; apartados 1, 3 y 4 del artículo 27; 33; 34 y 35 de este reglamento, que, de conformidad con lo previsto en la disposición adicional primera de la Ley 1/1996, de 10 de enero, de Asistencia Jurídica Gratuita, serán de aplicación general en todo el territorio nacional.
+Se modifica por el art. único.1 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791
+
+Artículo 2. Ámbito territorial de las Comisiones de Asistencia Jurídica Gratuita.
+1. Se constituirá una Comisión Central de Asistencia Jurídica Gratuita en la ciudad de Madrid para el reconocimiento de este derecho en relación con los procesos seguidos ante órganos jurisdiccionales que extiendan su competencia a todo el territorio nacional, así como una en cada capital de provincia del ámbito competencial del Ministerio de Justicia, en las ciudades de Ceuta y Melilla y en las islas de Menorca e Ibiza, a las que corresponderán las funciones y competencias de estas comisiones previstas en la Ley de Asistencia Jurídica Gratuita y en este reglamento, en su respectivo ámbito territorial.
+2. Por real decreto, previa aprobación del Ministro de Administraciones Públicas, se podrá acordar la creación de delegaciones de las Comisiones de Asistencia Jurídica Gratuita en aquellos casos en los que el volumen de asuntos a tratar, las circunstancias geográficas u otras causas justificadas lo aconsejen.
+Cuando se trate de delegaciones de comisiones en cuya composición se integren funcionarios de Delegaciones o Subdelegaciones del Gobierno, conforme a lo establecido en el artículo 3.2.b), su creación se llevará a cabo a propuesta conjunta del Ministro de Justicia y del Ministro de Administraciones Públicas.
+3. El real decreto de creación de las delegaciones determinará su ámbito territorial y fijará su composición, en la que estarán representadas las mismas instituciones que integran con carácter general las Comisiones de Asistencia Jurídica Gratuita.
+4. Las delegaciones, que tendrán las mismas funciones que las Comisiones de Asistencia Jurídica Gratuita, estarán sujetas a las directrices de actuación y a los criterios generales que, para reconocer el derecho a la asistencia jurídica gratuita, adopten las comisiones provinciales, y les serán de aplicación las reglas de funcionamiento que se prevén en este reglamento.
+
+Artículo 3. Composición y designación de miembros.
+1. La Comisión Central de Asistencia Jurídica Gratuita estará presidida por un miembro del Ministerio Fiscal, designado por el Fiscal General del Estado, y compuesta por los Decanos del Colegio de Abogados y del Colegio de Procuradores de Madrid o por el abogado y procurador que ellos designen; por un Abogado del Estado y por un funcionario del Ministerio de Justicia, perteneciente a un cuerpo o escala del grupo A que, además, actuará como secretario.
+2. Las restantes Comisiones de Asistencia Jurídica Gratuita estarán presididas por un miembro del Ministerio Fiscal, que será designado por el Fiscal Jefe de la Fiscalía del Tribunal Superior de Justicia o, en su caso, de la Audiencia Provincial. Asimismo formarán parte de las comisiones los siguientes vocales:
+a) Un Abogado del Estado, designado por el Abogado General del Estado-Director del Servicio Jurídico del Estado.
+b) Un funcionario que ocupe un puesto de trabajo cuyo desempeño corresponda a funcionarios pertenecientes a cuerpos o escalas del grupo A, que ejercerá las funciones de secretario de la comisión y que será designado conforme a las siguientes reglas:
+1.ª Para las comisiones de aquellas provincias en las que exista Gerencia Territorial del Ministerio de Justicia, el funcionario será designado por el Subsecretario de Justicia, de entre los destinados en dicha Gerencia.
+2.ª Para las comisiones de aquellas provincias en las que no exista Gerencia Territorial del Ministerio de Justicia, el funcionario será designado por el Delegado o Subdelegado de Gobierno, en su caso, de entre los destinados en la Delegación o Subdelegación de Gobierno respectiva.
+3.ª Para las comisiones de las islas, en las que no radica la capital de provincia, el funcionario será designado por el Director Insular de la Administración General del Estado, de entre los destinados en la respectiva Dirección Insular.
+c) El Decano del Colegio de Abogados de la provincia, o el abogado que aquél designe.
+d) El Decano del Colegio de Procuradores de la provincia, o el procurador que aquél designe.
+En las provincias donde exista más de un Colegio de Abogados o de Procuradores, su representante será designado de común acuerdo por los Decanos de éstos.
+3. Al objeto de garantizar la continuidad de los trabajos y el buen funcionamiento de las comisiones, las instituciones encargadas de la designación nombrarán, además, un suplente por cada miembro de la comisión, incluido el presidente. Los miembros titulares y suplentes podrán actuar indistintamente.
+4. Los miembros de las Comisiones de Asistencia Jurídica Gratuita tendrán derecho a una indemnización en concepto de asistencia a las reuniones que celebren, en los términos, condiciones y por el importe que se establezca por el Ministerio de Hacienda, a propuesta del Ministerio de Justicia, de conformidad con lo establecido en los artículos 27 y 28 del Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
+
+## Ficha `sub_div_034` — Real Decreto 996/2003, de 25 de julio, por el que se aprueba el Reglamento de asistencia jurídica gratuita.
+<!-- hash:31ca2bce54ca · fuente: BOE legislación consolidada BOE-A-2003-15799 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 4. Dependencia orgánica, soporte administrativo y sede.
+1. Las Comisiones de Asistencia Jurídica Gratuita quedarán adscritas orgánicamente a las Gerencias Territoriales del Ministerio de Justicia o, donde no existan, a las Delegaciones o Subdelegaciones del Gobierno.
+Estos órganos prestarán el soporte administrativo y el apoyo técnico necesarios para su funcionamiento.
+2. Las Comisiones de Asistencia Jurídica Gratuita tendrán su sede en las dependencias que los órganos mencionados en el apartado anterior pongan a su disposición o, en su caso, en los de órganos judiciales radicados en su ámbito territorial.
+
+Artículo 5. Información sobre los servicios de justicia gratuita.
+1. Las Comisiones de Asistencia Jurídica Gratuita dispondrán de las listas de colegiados ejercientes adscritos a los servicios de justicia gratuita, con indicación de su domicilio profesional y, en su caso, de especializaciones por órdenes jurisdiccionales o en las diversas ramas jurídicas.
+En las sedes de las comisiones se expondrán las normas de funcionamiento, sede y horarios de atención al público de los servicios de orientación jurídica de los colegios de abogados.
+2. La información a la que se refiere el apartado anterior estará a disposición de toda persona interesada en acceder a los servicios de justicia gratuita, y será semestralmente actualizada por los respectivos colegios.
+
+Artículo 6. Normas de funcionamiento.
+1. El funcionamiento de las Comisiones de Asistencia Jurídica Gratuita se ajustará a lo establecido en la Ley de Asistencia Jurídica Gratuita y, con carácter general, se regirá por lo dispuesto en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, para los órganos colegiados.
+2. Las Comisiones de Asistencia Jurídica Gratuita se reunirán, con carácter ordinario, una vez cada 15 días, sin perjuicio de que el presidente de la comisión acuerde variar dicha periodicidad, atendiendo al volumen de los asuntos a tratar.
+
+Artículo 7. Funciones.
+Son funciones de las comisiones, en los términos previstos en la Ley de Asistencia Jurídica Gratuita, las siguientes:
+a) Reconocer, denegar o revocar, en su caso, el derecho a la asistencia jurídica gratuita, mediante confirmación o modificación, en su caso, de las decisiones previamente adoptadas por los colegios profesionales.
+b) Efectuar las comprobaciones y recabar la información que a lo largo de la tramitación de las solicitudes de asistencia jurídica gratuita se estimen necesarias, y requerir de la Administración correspondiente la confirmación de la exactitud de los datos alegados por los solicitantes, para lo cual podrán utilizarse, a tal efecto, los procedimientos telemáticos de transmisión de datos, siempre que el interesado así lo autorice.
+c) Adoptar, previa consulta a los respectivos colegios profesionales, aquellas medidas que permitan conocer, con la periodicidad que se estime conveniente, la situación de los expedientes.
+d) Recibir y trasladar al juzgado o tribunal correspondiente el escrito de impugnación de las resoluciones que, de modo definitivo, reconozcan o denieguen el derecho.
+e) Tramitar las comunicaciones relativas a la insostenibilidad de la pretensión presentadas por los abogados.
+f) Supervisar las actuaciones de los servicios de orientación jurídica previstos en el artículo 32, y actuar como órganos de comunicación con los colegios profesionales, a efectos de canalizar las quejas o denuncias formuladas como consecuencia de las actuaciones relacionadas con los servicios de asistencia jurídica gratuita, en aquellos casos en que tales iniciativas no se hayan planteado directamente ante los colegios.
+g) Cualquier otra competencia que le atribuya la normativa reguladora de la asistencia jurídica gratuita.
+
+Artículo 8. Iniciación.
+El procedimiento para reconocer el derecho a la asistencia jurídica gratuita se iniciará a instancia de parte, mediante la presentación del modelo normalizado incluido en el anexo I.I, debidamente firmado por el peticionario, y acompañándose la solicitud de la documentación que se señala en dicho anexo.
+Los impresos se facilitarán en las dependencias judiciales, en los servicios de orientación jurídica de los Colegios de Abogados y en las sedes de las Comisiones de Asistencia Jurídica Gratuita.
+Los Colegios de Abogados adoptarán las medidas necesarias para que los profesionales faciliten los impresos a los interesados y recaben de éstos su cumplimentación.
+
+Artículo 9. Presentación de la solicitud.
+1. Las solicitudes de asistencia jurídica gratuita se presentarán ante los servicios de orientación jurídica del Colegio de Abogados del lugar en que se halle el juzgado o tribunal que haya de conocer del proceso principal, o ante el juzgado del domicilio del solicitante si el proceso no se hubiera iniciado.
+En este último caso, el órgano judicial dará traslado inmediato de la petición al Colegio de Abogados territorialmente competente.
+2. Cuando el interesado fundamente su pretensión en las circunstancias excepcionales previstas en el artículo 5 de la Ley de Asistencia Jurídica Gratuita para obtener el reconocimiento del derecho, la solicitud se presentará directamente ante la Comisión de Asistencia Jurídica Gratuita, que resolverá determinando cuáles de los beneficios del artículo 6 de la Ley de Asistencia Jurídica Gratuita, y con qué alcance, son de aplicación al solicitante.
+3. En el orden penal y en el supuesto de que el juzgado o tribunal hubiera acordado cualquiera de las medidas privativas de libertad o restrictivas de derechos en los casos en que procedan conforme a la ley, de forma que no sea posible presentar la documentación exigida y en los plazos establecidos, el letrado designado remitirá directamente a la Comisión de Asistencia Jurídica Gratuita la solicitud debidamente firmada por el interesado, en la que constará, de modo expreso, la identidad del solicitante y del asunto o procedimiento de que se trate y a la que se unirá una diligencia acreditativa de la situación.
+
+Artículo 10. Subsanación de deficiencias.
+Los servicios de orientación jurídica de los Colegios de Abogados examinarán la documentación presentada y, si apreciaran que es insuficiente o que en la solicitud existen deficiencias, concederán al interesado un plazo de 10 días hábiles para la subsanación de los defectos advertidos.
+Transcurrido este plazo sin que se produzca la subsanación, el Colegio de Abogados archivará la petición, y lo notificará en el plazo de tres días a la Comisión de Asistencia Jurídica Gratuita correspondiente.
+
+## Ficha `sub_div_035` — Real Decreto 996/2003, de 25 de julio, por el que se aprueba el Reglamento de asistencia jurídica gratuita.
+<!-- hash:aa28d019e717 · fuente: BOE legislación consolidada BOE-A-2003-15799 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 11. Designaciones provisionales.
+1. Analizada la solicitud, y subsanados en su caso los defectos advertidos, si el Colegio de Abogados estimara que el peticionario cumple los requisitos legalmente establecidos para obtener el derecho a la asistencia jurídica gratuita, procederá en el plazo máximo de 15 días, contados a partir de la recepción de la solicitud o desde la subsanación de los defectos, a la designación provisional de abogado y lo comunicará en el mismo momento al Colegio de Procuradores para que, dentro de los tres días siguientes, se designe procurador si su intervención fuera preceptiva.
+En este último caso, el Colegio de Procuradores comunicará inmediatamente al de Abogados la designación efectuada.
+2. Realizada la designación provisional de abogado, y en su caso comunicada la del procurador, el Colegio de Abogados tendrá un plazo de tres días para trasladar a la Comisión de Asistencia Jurídica Gratuita correspondiente el expediente completo, así como las designaciones efectuadas, a los efectos de la verificación y resolución definitiva de la solicitud.
+
+Artículo 12. Ausencia de designaciones provisionales.
+En el caso de que el Colegio de Abogados estimara que el peticionario no cumple los requisitos referidos en el apartado 1 del artículo anterior, o que la pretensión principal contenida en la solicitud es manifiestamente insostenible o carente de fundamento, comunicará al solicitante en un plazo de cinco días que no ha efectuado el nombramiento provisional de abogado y, al mismo tiempo, trasladará la solicitud a la Comisión de Asistencia Jurídica Gratuita para que ésta resuelva definitivamente.
+
+Artículo 13. Designación provisional a requerimiento judicial.
+1. El órgano judicial que esté conociendo de un proceso podrá dictar resolución motivada, y requerirá de los colegios profesionales el nombramiento provisional de abogado y, en su caso, procurador si estimara preciso asegurar de forma inmediata los derechos de defensa y representación de las partes y alguna de ellas manifestara carecer de recursos económicos.
+2. Con dicha resolución, se adjuntará la solicitud del beneficio de justicia gratuita del interesado, debidamente firmada, solicitud que previamente le habrá sido facilitada por el propio órgano judicial.
+El nombramiento provisional de abogado y procurador a requerimiento judicial no obstará para que el posible interesado deba facilitar la correspondiente documentación para la obtención del beneficio de asistencia jurídica gratuita.
+
+Artículo 14. Reiteración de la solicitud.
+1. Cuando el Colegio de Abogados, en el plazo de 15 días a contar desde la recepción de la solicitud o, en su caso, desde la subsanación de los defectos advertidos, no haya realizado ninguna de las actuaciones previstas en los artículos 11 y 12, el solicitante podrá reiterar su solicitud ante la Comisión de Asistencia Jurídica Gratuita correspondiente.
+2. Reiterada la solicitud, la comisión recabará del colegio la inmediata remisión del expediente junto con un informe sobre la petición, y ordenará al mismo tiempo la designación provisional de abogado y, si fuera preceptivo, de procurador.
+
+Artículo 15. Instrucción del procedimiento.
+1. Recibido el expediente en cualquiera de los supuestos contemplados en los artículos 11, 12, 13 y 14, la Comisión de Asistencia Jurídica Gratuita dispondrá de un plazo de 30 días para efectuar las comprobaciones y recabar la información que estime necesarias para verificar la exactitud y realidad de los datos declarados por el solicitante.
+2. A los efectos previstos en el apartado anterior, la comisión podrá recabar de la Administración correspondiente la confirmación de los datos que consten en la documentación presentada con la solicitud, siempre que lo estime indispensable para dictar resolución, especialmente los de naturaleza tributaria.
+La petición de esta información, siempre que el interesado así lo autorice, podrá obtenerse por la comisión mediante los procedimientos de transmisión de datos a que se refiere el Real Decreto 209/2003, de 21 de febrero, por el que se regulan los registros y las notificaciones telemáticas, así como la utilización de medios telemáticos para la sustitución de la aportación de certificaciones por los ciudadanos.
+3. Asimismo, dentro del plazo establecido en el apartado 1 de este artículo, la Comisión de Asistencia Jurídica Gratuita podrá oír a la parte o partes contrarias en el pleito o contra las que se pretenda ejercitar la acción, cuando sean conocidas y se estime que pueden aportar datos para conocer la real situación económica del solicitante.
+En el caso de no comparecer éstas en el plazo de 10 días desde que fueran citadas, continuará la tramitación de la solicitud, sin perjuicio de su derecho a personarse en el procedimiento en cualquier momento anterior a su resolución definitiva y su posterior impugnación.
+4. La fase de instrucción del procedimiento para reconocer el derecho a la asistencia jurídica gratuita se regirá en todo caso por los principios de celeridad y sumariedad.
+
+Artículo 16. Resolución: contenido y efectos.
+1. Realizadas las comprobaciones pertinentes, la comisión dictará resolución que reconozca o deniegue el derecho a la asistencia jurídica gratuita en el plazo máximo de 30 días, a contar desde la recepción del expediente completo.
+En el caso de dictar resolución estimatoria, la comisión determinará, cuando sea necesario conforme a lo establecido en la Ley de Asistencia Jurídica Gratuita, cuáles de las prestaciones que integran el derecho son de aplicación al solicitante.
+Asimismo, a los efectos previstos por el artículo 6.10 de la Ley de Asistencia Jurídica Gratuita, cuando el solicitante a quien se reconozca el derecho acredite ingresos por debajo del salario mínimo interprofesional, se hará mención expresa de esta circunstancia en la resolución.
+2. La resolución estimatoria del derecho implicará la confirmación de las designaciones de abogado y, en su caso, de procurador, efectuadas provisionalmente por los colegios profesionales.
+En el supuesto de que dichas designaciones no se hubieran producido, la Comisión de Asistencia Jurídica Gratuita requerirá inmediatamente de los colegios el nombramiento de los profesionales que defiendan y, en su caso, representen al titular del derecho.
+3. La resolución desestimatoria implicará que las eventuales designaciones de oficio realizadas previamente queden sin efecto y, por tanto, el solicitante habrá de designar abogado y procurador de libre elección. En tales casos, el peticionario deberá abonar los honorarios y derechos económicos ocasionados por los servicios efectivamente prestados por los profesionales designados de oficio con carácter provisional, pero el abogado no podrá reclamar al procurador el pago de sus honorarios.
+
+## Ficha `sub_div_036` — Real Decreto 996/2003, de 25 de julio, por el que se aprueba el Reglamento de asistencia jurídica gratuita.
+<!-- hash:ff6a3565afa0 · fuente: BOE legislación consolidada BOE-A-2003-15799 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 17. Notificación de la resolución.
+1. La resolución de la Comisión de Asistencia Jurídica Gratuita se notificará en el plazo común de tres días al solicitante, al Colegio de Abogados y, en su caso, al Colegio de Procuradores, así como a las partes interesadas, y se comunicará al juzgado o tribunal que esté conociendo del proceso, o al juez decano de la localidad si aquél no se hubiera iniciado.
+2. Las notificaciones y comunicaciones las realizarán los secretarios de las Comisiones de Asistencia Jurídica Gratuita, a través de los órganos mencionados en el artículo 4.1.
+
+Artículo 18. Silencio administrativo.
+1. Transcurrido el plazo de 30 días establecido en el artículo 16 sin que la Comisión de Asistencia Jurídica Gratuita haya dictado resolución expresa, quedarán ratificadas las decisiones previas adoptadas por el Colegio de Abogados, sin perjuicio de la obligación de dictar resolución expresa a que se refiere el artículo 42 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+2. Si los colegios no hubieran adoptado decisión alguna en el supuesto a que se refiere el artículo 14.2, la falta de resolución expresa de la Comisión de Asistencia Jurídica Gratuita, dará lugar a que la solicitud se considere estimada, por lo que, a petición del interesado, el juez o tribunal que conozca del proceso, o el juez decano competente si la solicitud se realizó antes de la iniciación de aquél, procederá a requerir de los colegios profesionales la designación de abogado y, en su caso, de procurador y a declarar el derecho en su integridad.
+3. Cuando el interesado haya fundado su pretensión en las circunstancias excepcionales previstas en el artículo 5 de la Ley 1/1996, de 10 de enero, de Asistencia Jurídica Gratuita, la falta de resolución expresa de la Comisión de Asistencia Jurídica Gratuita dará lugar a que la solicitud se entienda estimada y, por tanto, reconocido el derecho.
+4. La estimación o desestimación presunta de la solicitud, se podrán hacer valer de conformidad con lo establecido en el artículo 43.5 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+
+Artículo 19. Impugnación de la resolución.
+Las resoluciones que reconozcan o denieguen el derecho a la asistencia jurídica gratuita podrán ser impugnadas por quienes sean titulares de un derecho o interés legítimo, según el procedimiento establecido en el artículo 20 de la Ley 1/1996, de 10 de enero, de Asistencia Jurídica Gratuita.
+
+Artículo 20. Revocación del derecho.
+1. La declaración errónea, el falseamiento u ocultación de datos por los solicitantes de asistencia jurídica gratuita que hayan sido determinantes para el reconocimiento del derecho darán lugar, en todo caso, a su revocación, que llevará consigo la obligación de pago de todos los honorarios de abogado y procurador devengados desde la concesión del derecho, así como el reembolso de la cantidad equivalente al coste de las demás prestaciones obtenidas.
+2. La Administración podrá exigir dicho reembolso mediante el procedimiento de apremio previsto en el Reglamento General de Recaudación, aprobado por el Real Decreto 1684/1990, de 20 de diciembre, todo ello sin perjuicio de las responsabilidades de otro orden que correspondan.
+3. La revocación del derecho será acordada por la Comisión de Asistencia Jurídica Gratuita competente, de conformidad con lo previsto en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+
+Artículo 21. Iniciación y presentación de la solicitud.
+1. Cuando se trate de la prestación del servicio de asistencia letrada al detenido, preso o denunciado en el procedimiento especial, para el enjuiciamiento rápido de delitos en los que se haya procedido a la designación de abogado de oficio, éste informará a su defendido del derecho que le asiste para solicitar el beneficio de asistencia jurídica gratuita, y le advertirá que, de no serle reconocido el derecho, deberá abonar a su cargo los honorarios correspondientes.
+Cuando proceda, el letrado recabará de su defendido la cumplimentación del modelo de solicitud correspondiente establecido en el anexo I.II, debidamente firmada, y dará traslado de ésta, en el plazo de 48 horas al servicio de orientación jurídica del Colegio de Abogados competente para su tramitación.
+2. Dada la inmediatez en la prestación de asistencia letrada, no será precisa la acreditación previa de la carencia de recursos económicos por parte del asistido, sin perjuicio de la obligación de presentar la documentación necesaria ante el Colegio de Abogados.
+3. No obstante, si el abogado designado para la defensa apreciara que el posible beneficiario carece, de manera notoria, de medios económicos, elaborará un informe conforme al modelo del anexo I.III que se unirá a la solicitud, para su valoración por la Comisión de Asistencia Jurídica Gratuita, que procederá, en su caso, a recabar las informaciones que estime necesarias sobre la situación económica del interesado.
+4. En la solicitud deberán constar los datos identificativos del solicitante y deberá estar debidamente firmada por éste. No obstante, si por cualquier circunstancia el asistido no firmara la solicitud y el letrado apreciara que es posible beneficiario de asistencia jurídica gratuita, se hará constar esta circunstancia, a fin de que continúe la tramitación, lo cual se acreditará mediante certificación expedida por el secretario del órgano judicial en el que se lleva a cabo la instrucción del procedimiento judicial.
+Si al asistido no le fuese reconocida posteriormente la condición de beneficiario de asistencia jurídica gratuita, el letrado actuante habrá de rembolsar a la Administración el importe de las retribuciones percibidas con motivo de su intervención profesional cuando perciba de aquél sus honorarios conforme a las reglas ordinarias.
+Este documento, en su caso, junto con el informe del letrado a que se refiere el párrafo anterior, se remitirá por el letrado al Colegio de Abogados correspondiente que, tras su registro, emitirá la oportuna valoración y lo remitirá a la Comisión de Asistencia Jurídica Gratuita para su resolución.
+
+## Ficha `sub_div_037` — Real Decreto 996/2003, de 25 de julio, por el que se aprueba el Reglamento de asistencia jurídica gratuita.
+<!-- hash:a740b0357489 · fuente: BOE legislación consolidada BOE-A-2003-15799 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 22. Presentación de documentación y remisión a la Comisión de Asistencia Jurídica Gratuita.
+1. El solicitante de asistencia jurídica gratuita estará obligado a presentar la documentación prevista en el anexo I.II en el servicio de orientación jurídica del Colegio de Abogados, en los cinco días siguientes a la fecha de la solicitud.
+2. Transcurrido dicho plazo, si el interesado no aportase la documentación, se le tendrá por desistido de su solicitud, y procederá el Colegio de Abogados a su archivo y notificación a la Comisión de Asistencia Jurídica Gratuita correspondiente.
+3. Analizada la solicitud y documentación presentada, si ésta fuere insuficiente, se le requerirá para que subsane los defectos advertidos en el plazo de 10 días; de no hacerlo así, se le tendrá igualmente por desistido. Si la documentación fuese suficiente o subsanase los defectos advertidos, una vez analizado el informe emitido por el letrado, el Colegio de Abogados adoptará una primera decisión provisional sobre si el solicitante reúne los requisitos legalmente exigidos para la concesión del derecho y la trasladará, junto con el expediente completo, en el plazo de tres días a la Comisión de Asistencia Jurídica Gratuita para su verificación y resolución definitiva, comunicándole asimismo la designación de letrado efectuada.
+
+Artículo 23. Instrucción y resolución del procedimiento.
+Recibido el expediente en la Comisión de Asistencia Jurídica Gratuita, ésta dará preferencia absoluta a la tramitación de estas solicitudes procurando que la resolución, que reconozca o deniegue el derecho, se dicte con anterioridad a la fecha de celebración del juicio oral y sin que en ningún caso el plazo para efectuar comprobaciones y recabar la información necesaria para verificar la exactitud de los datos declarados, así como para dictar resolución, exceda de 30 días desde su recepción.
+
+Artículo 24. Ausencia de resolución expresa.
+La falta de resolución expresa de la Comisión de Asistencia Jurídica Gratuita en el plazo establecido en el artículo anterior producirá la confirmación de las decisiones previas adoptadas por el Colegio de Abogados referentes al cumplimiento por parte del solicitante de los requisitos legalmente establecidos para ser beneficiario del derecho a la asistencia jurídica gratuita o al archivo de la solicitud por falta de documentación.
+
+Artículo 25. Aplicación supletoria de las normas comunes.
+En lo no previsto expresamente en esta sección, se aplicarán a este procedimiento las normas comunes contenidas en la sección 1.ª
+
+Artículo 25 bis. Iniciación y presentación de la solicitud.
+1. Cuando se trate de la prestación del servicio de orientación jurídica, defensa y asistencia letrada a las mujeres víctimas de violencia de género, éste se asegurará a todas las que lo soliciten, procediéndose de forma inmediata a la designación de abogado de oficio dentro del turno especializado en la defensa de las víctimas de violencia de género que a tal efecto se establezca por los Colegios de Abogados en sus respectivos ámbitos.
+2. Designado el abogado de oficio, éste informará a su defendida del derecho que le asiste para solicitar el beneficio de asistencia justicia gratuita, le informará de los requisitos necesarios para su reconocimiento, auxiliándola si fuese necesario en la redacción de los impresos de solicitud, y le advertirá que, de no serle reconocido con posterioridad el derecho a la asistencia jurídica gratuita, deberá abonar a su cargo los honorarios correspondientes.
+3. Si la interesada desea solicitar el derecho de asistencia jurídica gratuita, cumplimentará el modelo que se une como anexo I.IV y lo presentará en el Servicio de orientación jurídica del Colegio de Abogados territorialmente competente en el plazo máximo de 48 horas a contar desde el momento en que hubiese recibido la primera atención, o bien en el registro correspondiente del Juzgado de su domicilio dentro de ese mismo plazo máximo de 48 horas. En este último caso, el juzgado remitirá la solicitud al Colegio de Abogados territorialmente competente de forma inmediata.
+En la solicitud constarán los datos identificativos de la solicitante y deberá estar debidamente firmada por ésta; dada la inmediatez en la prestación de asistencia jurídica, no será precisa la acreditación previa de la carencia de recursos económicos por parte de la asistida, sin perjuicio de la obligación de presentar la documentación necesaria en el Colegio de Abogados.
+Se añade por el art. único.2 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791
+
+## Ficha `sub_div_038` — Real Decreto 996/2003, de 25 de julio, por el que se aprueba el Reglamento de asistencia jurídica gratuita.
+<!-- hash:4ac0c2913ea0 · fuente: BOE legislación consolidada BOE-A-2003-15799 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 25 ter. Presentación de la documentación.
+1. La solicitante de asistencia jurídica gratuita deberá presentar la documentación necesaria relacionada en el anexo I.IV en el Servicio de orientación jurídica del Colegio de Abogados juntamente con la solicitud, o bien en el plazo máximo de cinco días a partir de la presentación de la misma.
+2. Transcurrido dicho plazo, si la interesada no aportase la documentación se le tendrá por desistida de su solicitud y el Colegio de Abogados procederá a su archivo, dando cuenta al letrado para que actúe en consecuencia.
+3. Analizada la solicitud y la documentación presentada, si ésta fuese insuficiente, se requerirá a la solicitante para que subsane los defectos advertidos en el plazo de 10 días hábiles; de no hacerlo así, se le tendrá igualmente por desistida en su solicitud.
+4. Si la documentación fuese suficiente, subsanados en su caso los defectos advertidos, el Colegio de Abogados, en el plazo de tres días, trasladará el expediente a la Comisión de Asistencia Jurídica Gratuita junto con un informe sobre la procedencia de la pretensión, comunicando asimismo la designación efectuada del letrado que ha asumido la asistencia de oficio.
+Se añade por el art. único.2 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791
+
+Artículo 25 quater. Instrucción y resolución del procedimiento.
+1. Recibido el expediente en la Comisión de Asistencia Jurídica Gratuita y realizadas las comprobaciones pertinentes, ésta dictará resolución que reconozca o deniegue el derecho en el plazo máximo de 30 días a contar desde la recepción del expediente completo.
+Cuando se trate de la prestación del servicio de asistencia letrada a la mujer víctima de un delito susceptible de enjuiciamiento rápido, la Comisión de Asistencia Jurídica Gratuita dará preferencia a la tramitación de la solicitud, procurando que la resolución por la que se reconozca o deniegue el derecho se dicte con anterioridad a la fecha de celebración del juicio oral.
+2. La resolución se notificará en el plazo común de tres días a la solicitante, al Colegio de Abogados y, en su caso al Colegio de Procuradores, a las partes interesadas y al juzgado o tribunal que esté conociendo del proceso, o al Juez Decano de la localidad si aquél no se hubiera iniciado.
+Si la resolución fuese estimatoria, el letrado del turno de oficio designado inicialmente y, en su caso, el procurador quedarán confirmados, asumiendo la asistencia jurídica, la defensa y, en su caso, la representación gratuitas en todos los procesos y procedimientos administrativos que se deriven de la violencia padecida.
+3. Si fuese desestimatoria, la solicitante podrá designar abogado y procurador de libre elección, debiendo abonar los honorarios y derechos económicos ocasionados por los servicios efectivamente prestados a los profesionales designados de oficio con carácter provisional. En este caso, el letrado actuante habrá de reembolsar a la Administración el importe de las retribuciones percibidas con motivo de su intervención profesional.
+Se añade por el art. único.2 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791
+
+Artículo 25 quinquies. Aplicación supletoria de las normas comunes.
+En lo no previsto expresamente en esta sección, se aplicarán a este procedimiento las normas comunes contenidas en la sección 1.ª
+Se añade por el art. único.2 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791
+
+Artículo 26. Regulación y organización.
+1. Los Consejos Generales de la Abogacía Española y del Colegio de Procuradores de los Tribunales de España aprobarán las directrices generales sobre organización y funcionamiento de los servicios de asistencia letrada de oficio.
+2. Las Juntas de Gobierno de los Colegios de Abogados y de Procuradores regularán y organizarán los servicios de asistencia letrada y de defensa y representación de quienes soliciten abogado de oficio en cualquier jurisdicción o no designen abogado en la jurisdicción penal, conforme a las directrices adoptadas por los órganos a que se refiere el apartado anterior, que serán, en todo caso, de obligado cumplimiento.
+3. La organización de los servicios deberá garantizar su continuidad y, cuando el censo de profesionales lo permita, la especialización por órdenes jurisdiccionales, atendiendo a criterios de eficiencia y funcionalidad en la aplicación de los fondos públicos puestos a su disposición, velando por la distribución objetiva de turnos y medios.
+Los sistemas de distribución de turnos y medios serán públicos para todos los colegiados, así como para los solicitantes de asistencia jurídica gratuita.
+
+Artículo 27. Obligaciones profesionales.
+1. Los abogados y procuradores designados de oficio desempeñarán sus funciones de forma real y efectiva hasta la finalización del procedimiento en la instancia judicial de que se trate y, en su caso, la ejecución de las sentencias, si las actuaciones procesales en ésta se produjeran dentro de los dos años siguientes a la resolución judicial dictada en la instancia.
+2. En el procedimiento especial para el enjuiciamiento rápido de delitos, la asistencia letrada se prestará por el mismo abogado desde el momento de la detención, si la hubiese, o desde que se requiera dicha asistencia y hasta la finalización del procedimiento, incluido el juicio oral y, en su caso, la ejecución de la sentencia.
+3. En el supuesto de asistencia a las mujeres víctimas de violencia de género, la orientación jurídica, defensa y asistencia se asumirán por una misma dirección letrada desde el momento en que se requiera, y abarcará todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida hasta su finalización, incluida la ejecución de sentencia. Este mismo derecho asistirá también a los causahabientes en caso de fallecimiento de la víctima.
+4. Sólo en el orden penal los letrados designados podrán excusarse de la defensa, siempre que concurra un motivo personal y justo, que será apreciado por los decanos de los colegios. En el supuesto de atención a las víctimas de violencia de género, la aceptación de la excusa en el orden penal implicará el cese en los demás procedimientos y la designación de un nuevo letrado.
+Se modifica por el art. único.3 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791
+
+## Ficha `sub_div_039` — Real Decreto 996/2003, de 25 de julio, por el que se aprueba el Reglamento de asistencia jurídica gratuita.
+<!-- hash:a7f722bd137d · fuente: BOE legislación consolidada BOE-A-2003-15799 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 28. Régimen de guardias.
+1. Para la atención letrada al detenido durante la detención y la realización de las primeras diligencias de instrucción criminal que resulten procedentes, así como para la asistencia letrada a quien se le atribuya un delito en el atestado policial, haya sido detenido o no, para cuya instrucción y enjuiciamiento es de aplicación el procedimiento especial previsto en el título III de la Ley de Enjuiciamiento Criminal, en su redacción dada por la Ley 38/2002, de 24 de octubre, todos los Colegios de Abogados establecerán un régimen de guardias que garantice, de forma permanente, la asistencia y defensa de aquéllos.
+2. Para la orientación jurídica, defensa y asistencia letrada inmediatas de las mujeres víctimas de violencia de género en todos los procesos y procedimientos que tengan causa directa o indirecta en la violencia padecida y desde el momento en que lo requieran, todos los Colegios de Abogados establecerán un régimen de guardias especializado en la defensa de las víctimas de violencia de género.
+3. El régimen de guardias así como el número de letrados que integran cada servicio de guardia se determinará, entre otras circunstancias, en función del volumen de litigiosidad, ámbito territorial, características geográficas o situación y distancia de los centros de detención. A tal efecto, el Consejo General de la Abogacía Española, con la conformidad del Ministerio de Justicia, determinará los parámetros a que han de ajustarse los colegios profesionales en la determinación del número de letrados que ha de integrar el servicio de guardia.
+Se modifica por el art. único.3 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791
+
+Artículo 29. Prestación de los servicios de guardia.
+1. Con carácter general, los servicios de guardia se prestarán con periodicidad diaria, y se incorporarán a éstos, en situación de disponibilidad o de presencia física, todos los letrados que lo integren conforme al régimen establecido por el colegio respectivo, y que realizarán cuantas asistencias sean necesarias durante el servicio de guardia.
+2. Excepcionalmente, en aquellos colegios en los que la reducida dimensión de sus actividades u otras características así lo aconsejen, se podrán establecer servicios de guardia con diferente periodicidad, a los que se irán incorporando los letrados a medida que se produzca alguna incidencia que requiera asistencia letrada.
+3. Para la orientación jurídica, defensa y asistencia letrada inmediata de las mujeres víctimas de violencia de género se establecerá en cada Colegio de Abogados una guardia de disponibilidad de la que formarán parte letrados especializados en la defensa de las víctimas de violencia de género, en el número que se determine por el propio colegio de conformidad con los parámetros que a tal efecto se determinen conforme a lo dispuesto en el apartado 3 del artículo anterior y con la periodicidad que asimismo se determine.
+4. El régimen de prestación de servicios de guardia que se determine requerirá ser conocido, con carácter previo, por el Ministerio de Justicia.
+Se modifica por el art. único.3 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791
+
+Artículo 30. Efectos del reconocimiento del derecho.
+1. El reconocimiento del derecho a la asistencia jurídica gratuita llevará consigo la confirmación de las designaciones provisionales de abogado y, en su caso, procurador de oficio, y si éstas no se hubiesen producido, el nombramiento inmediato de los profesionales que defiendan y en su caso, representen al titular del derecho, así como del resto de las prestaciones que integren el derecho. En cada ámbito territorial, los Colegios de Abogados y los Colegios de Procuradores actuarán de manera coordinada para efectuar las designaciones que procedan en cada caso, y no podrá actuar, al mismo tiempo, un abogado de oficio y un procurador libremente elegido o viceversa, salvo que el profesional de libre elección renuncie por escrito a percibir sus honorarios o derechos ante el titular del derecho a la asistencia jurídica gratuita y ante el colegio ante el que se halle inscrito.
+2. En el orden penal, se asegurará en todo caso la defensa desde el momento mismo de la detención, sin perjuicio del abono por el cliente de los honorarios devengados si no le fuese reconocido el derecho a la asistencia jurídica gratuita.
+3. Cuando se trate de asistencia a la mujer víctima de violencia de género, se asegurará dicha asistencia desde el momento en que la mujer lo solicite, produciendo la falta de reconocimiento del derecho iguales efectos a los señalados en el apartado anterior.
+Se modifica por el art. único.4 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791
+
+Artículo 31. Renuncia a la designación.
+1. Quienes crean tener derecho a la asistencia jurídica gratuita podrán renunciar expresamente a la designación de abogado y procurador de oficio, nombrando libremente a profesionales de su confianza, y deberá hacer constar este extremo en la solicitud. La renuncia afectará a ambos.
+2. La renuncia posterior a la designación, que asimismo deberá afectar a ambos profesionales, tendrá que ser comunicada expresamente a la Comisión de Asistencia Jurídica Gratuita y a los colegios profesionales, y no implicará la pérdida de las demás prestaciones del derecho a asistencia jurídica gratuita que se hubiesen reconocido.
+3. Para asegurar la efectiva y mutua comunicación de las renuncias de los profesionales a la percepción de honorarios y derechos, así como las de los interesados a las designaciones de oficio, los Colegios de Abogados y Procuradores adoptarán cuantas medidas sean necesarias.
+
+Artículo 32. Servicios de orientación jurídica.
+1. Cada Colegio de Abogados contará necesariamente con un servicio de orientación jurídica que asumirá, además de las funciones que le asigne la Junta de Gobierno, el asesoramiento previo a los peticionarios de asistencia jurídica gratuita, la información sobre el cumplimiento de los requisitos necesarios para su reconocimiento y el auxilio en la redacción de los impresos normalizados de solicitud. Este servicio tendrá carácter gratuito para los solicitantes.
+2. Los Colegios de Abogados adoptarán las medidas precisas para facilitar el acceso de los ciudadanos a los servicios de orientación jurídica y para difundir adecuadamente la localización de sus dependencias y sus funciones.
+
+## Ficha `sub_div_040` — Real Decreto 996/2003, de 25 de julio, por el que se aprueba el Reglamento de asistencia jurídica gratuita.
+<!-- hash:bb218ce3f31e · fuente: BOE legislación consolidada BOE-A-2003-15799 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 33. Formación y especialización.
+1. De conformidad con lo previsto en el artículo 25 de la Ley de Asistencia Jurídica Gratuita, el Ministerio de Justicia, previo informe de los Consejos Generales de la Abogacía Española y de los Colegios de Procuradores de los Tribunales de España, establecerá los requisitos generales mínimos de formación y especialización necesarios para prestar los servicios de asistencia jurídica gratuita, así como aquellos relativos a experiencia profesional previa.
+2. Dichos requisitos serán de obligado cumplimiento para todos los colegios profesionales.
+Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 230, de 25 de septiembre de 2003. Ref. BOE-A-2003-17881
+
+Artículo 34. Responsabilidad patrimonial.
+1. Los daños producidos por el funcionamiento de los servicios colegiales de asistencia jurídica gratuita serán resarcidos conforme a las reglas y principios generales de responsabilidad patrimonial contenidos en la Ley de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+2. La anulación o modificación de las decisiones adoptadas por los colegios profesionales respecto de las designaciones provisionales de abogado y de procurador, que sean acordadas por las Comisiones de Asistencia Jurídica Gratuita en el momento de dictar resolución, o por los órganos judiciales que resuelvan las impugnaciones previstas en el artículo 20 de la Ley de Asistencia Jurídica Gratuita, no suponen en sí mismas título de imputación de responsabilidad a los colegios profesionales.
+3. La tramitación de las reclamaciones de indemnización se ajustará a lo previsto por el Real Decreto 429/1993, de 26 de marzo, por el que se aprueba el Reglamento de los procedimientos de las Administraciones públicas en materia de responsabilidad patrimonial, en lo que sea de aplicación y, en todo caso, con las siguientes precisiones:
+a) El procedimiento de reclamación de indemnización se iniciará mediante solicitud del interesado, que se dirigirá y presentará ante el colegio profesional que corresponda.
+b) La resolución final, que acuerde o desestime la indemnización reclamada, será adoptada, previo dictamen del Consejo de Estado, por la Junta de Gobierno del colegio respectivo.
+
+Artículo 35. Insostenibilidad de la pretensión.
+1. Cuando el abogado designado para un proceso considere insostenible la pretensión que pretende hacerse valer, deberá comunicarlo a la Comisión de Asistencia Jurídica Gratuita dentro de los seis días siguientes a su designación, mediante la presentación de un informe debidamente motivado en el que exponga los argumentos jurídicos en los que fundamenta su decisión, y se tramitará a continuación conforme a lo previsto en los artículos 32 a 35 de la Ley de Asistencia Jurídica Gratuita.
+Este mismo procedimiento se seguirá cuando se trate de interponer recursos contra resoluciones que hayan puesto fin al proceso en la instancia correspondiente, si el abogado del recurrente considerase inviable la pretensión.
+2. Los Colegios de Abogados llevarán un registro especial en el que se dejará constancia de los expedientes tramitados con motivo de la insostenibilidad de la pretensión formulada por los colegiados.
+
+Artículo 36. Subvención.
+1. El Ministerio de Justicia subvencionará con cargo a sus dotaciones presupuestarias la implantación y prestación de los servicios de asistencia jurídica gratuita por los Colegios de Abogados y Procuradores en su ámbito de gestión.
+El importe de la subvención se aplicará a retribuir las actuaciones profesionales previstas por la ley siempre que tengan por destinatarios a quienes sean beneficiarios del derecho a la asistencia jurídica gratuita. Asimismo, se destinará a retribuir los gastos devengados por la tramitación de los expedientes de asistencia jurídica gratuita, así como, en su caso, el asesoramiento y la orientación previos al proceso.
+2. Los libramientos de las subvenciones se efectuarán trimestralmente.
+Se modifica por el art. único.5 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791
+
+Artículo 37. Retribución de abogados y procuradores.
+1. La retribución de los abogados y procuradores se realizará conforme a bases económicas y módulos de compensación fijados en atención a la tipología de procedimientos en los que intervengan dichos profesionales.
+Los módulos y bases económicas de referencia, aplicables a partir de la entrada en vigor de este reglamento, serán los que se determinan en el anexo II.
+2. Para años sucesivos, el Ministro de Justicia, previo informe del Consejo General de la Abogacía Española, del Consejo General de los Colegios de Procuradores de los Tribunales de España y del Ministerio de Hacienda, determinará, en función de las dotaciones presupuestarias, el importe económico que, en atención a su complejidad, se asignará a cada una de las actuaciones previstas en el citado anexo II.
+
+## Ficha `sub_div_041` — Real Decreto 996/2003, de 25 de julio, por el que se aprueba el Reglamento de asistencia jurídica gratuita.
+<!-- hash:bdeea1ebf476 · fuente: BOE legislación consolidada BOE-A-2003-15799 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 38. Devengo de la indemnización.
+1. Los abogados y procuradores devengarán la retribución correspondiente a su actuación, en los porcentajes establecidos en el anexo III, una vez acrediten documentalmente ante sus respectivos colegios la intervención profesional realizada, que habrá de ser verificada por éstos. Dicha documentación se conservará por los colegios, quienes la pondrán a disposición del Consejo General de la Abogacía Española y, en su caso, del Ministerio de Justicia cuando sea solicitada.
+2. Cuando se trate del servicio de asistencia letrada al detenido, la indemnización se devengará por servicio de guardia de 24 horas al finalizar éste y las asistencias realizadas se considerarán, con las limitaciones que se establezcan, como una única actuación.
+Si, excepcionalmente, el servicio de guardia fuese de duración superior, se retribuirá por asistencia individualizada, sin que la retribución diaria de cada letrado, sea cual sea el número de las realizadas, pueda exceder del doble de la cantidad asignada por día a cada letrado por servicio de guardia de 24 horas.
+Las actuaciones posteriores a la primera declaración del detenido o preso se considerarán incluidas en la retribución que corresponda al procedimiento de que se trate conforme al baremo establecido en el anexo II
+3. Cuando se trate de asesoramiento y asistencia a la mujer víctima de violencia de género, el servicio de guardia se retribuirá conforme al baremo establecido en el anexo II. Las actuaciones posteriores en procesos o procedimientos administrativos que tengan su origen directo o indirecto en la violencia padecida se retribuirán igualmente conforme a las bases y módulos establecidos en el anexo II correspondientes al procedimiento de que se trate.
+4. Cuando se trate de un procedimiento de enjuiciamiento rápido, excepto en el supuesto a que se refiere el apartado anterior, en el que las actuaciones que se realicen se retribuirán en la forma indicada en él, todas las actuaciones, incluida la asistencia letrada al detenido, si la hubiera, se considerarán incluidas en la retribución que corresponda al procedimiento conforme al baremo establecido en el anexo II. No obstante, si una vez prestada la asistencia letrada al detenido en las diligencias policiales o en la primera comparecencia judicial, el juez determinara que el procedimiento no es susceptible de tramitación rápida, la actuación letrada de asistencia al detenido se considerará, a efectos de su retribución, como asistencia individualizada, y se devengará una vez adoptada la resolución judicial y previa su acreditación.
+5. Asimismo, si durante el servicio de guardia los letrados a quienes por turno corresponda no hubiesen efectuado ninguna intervención, serán retribuidos por haber permanecido en disponibilidad en la cuantía que se fija en el anexo II.
+Si, por el contrario, durante el tiempo de la guardia el número de letrados que constituye el servicio de guardia de asistencia para el enjuiciamiento rápido de delitos excepcionalmente resultase insuficiente, los letrados que forman parte del servicio de guardia de asistencia al detenido podrán pasar a reforzar dicho servicio, sin perjuicio de percibir la indemnización correspondiente por servicio de guardia al detenido. Este refuerzo, en cualquier caso, será acordado por el colegio correspondiente, a la vista de la situación planteada.
+6. En todos los casos, la documentación acreditativa de la actuación profesional realizada ha de ser presentada en el colegio, dentro del plazo de un mes natural, contado a partir de la fecha de su realización.
+Se modifica por el art. único.5 del Real Decreto 1455/2005, de 2 de diciembre. Ref. BOE-A-2005-20791 Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 230, de 25 de septiembre de 2003. Ref. BOE-A-2003-17881
+
+Artículo 39. Gastos de funcionamiento e infraestructura.
+1. El coste que genera a los Colegios Profesionales de Abogados y Procuradores el funcionamiento operativo de los servicios de asistencia jurídica gratuita, de las unidades encargadas del asesoramiento y la orientación previos al proceso a los ciudadanos y de la calificación provisional de las pretensiones solicitadas se compensará en función de la aplicación a cada expediente del siguiente módulo:
+a) Colegios de Abogados: 30 euros por expediente tramitado.
+b) Colegios de Procuradores: 3 euros por expediente tramitado.
+2. La cantidad resultante de multiplicar el módulo por cada expediente se devengará cuando quede constancia de que éste está completo y ha sido enviado a la correspondiente Comisión de Asistencia Jurídica Gratuita para su resolución definitiva.
+3. Dentro del mes natural siguiente al de finalización de cada trimestre, los Consejos Generales de la Abogacía Española y de los Procuradores de los Tribunales de España, así como las Comisiones de Asistencia Jurídica Gratuita, remitirán, por separado, al Ministerio de Justicia una certificación que contenga el número de expedientes completos tramitados por cada Colegio de Abogados y de Procuradores que han tenido entrada en las respectivas comisiones. En función de dichas certificaciones, el Ministerio de Justicia efectuará reglamentariamente los libramientos trimestrales que correspondan con cargo a sus dotaciones presupuestarias.
+4. Para subvencionar el coste que generen al Consejo General de la Abogacía Española y al Consejo General de los Colegios de Procuradores de los Tribunales de España sus actuaciones en materia de asistencia jurídica gratuita, trimestralmente los Consejos percibirán una cantidad igual a la resultante de aplicar el 11,5 por ciento al importe que corresponda a los colegios por los expedientes tramitados, según lo dispuesto en los apartados 1 y 2 de este artículo.
+
+Artículo 40. Gestión colegial de la subvención.
+1. Los Consejos Generales de la Abogacía Española y de los Colegios de Procuradores de los Tribunales de España distribuirán entre sus respectivos colegios el importe de la subvención que corresponda a cada uno, en función del número de actuaciones profesionales realizadas y acreditadas por éstos ante los citados Consejos Generales, así como de los expedientes tramitados, durante el trimestre inmediatamente anterior al de cada libramiento.
+2. Los Consejos Generales y los Colegios, en cuanto entidades colaboradoras para la gestión de la subvención, estarán sujetos a las reglas y obligaciones establecidas para dichos sujetos por la Ley General Presupuestaria.
+
+## Ficha `sub_div_042` — Real Decreto 996/2003, de 25 de julio, por el que se aprueba el Reglamento de asistencia jurídica gratuita.
+<!-- hash:c9d1ac1f4bde · fuente: BOE legislación consolidada BOE-A-2003-15799 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 41. Procedimiento de aplicación de la subvención.
+1. Dentro del mes natural siguiente al de la finalización de cada trimestre, el Consejo General de la Abogacía Española y el Consejo General de los Colegios de Procuradores de los Tribunales de España remitirán al Ministerio de Justicia una certificación que contenga los datos relativos al número y clase de actuaciones realizadas por cada colegio a lo largo del trimestre anterior, junto con la justificación del coste económico total asociado a aquéllas.
+2. En función de dichas certificaciones, el Ministerio de Justicia efectuará a continuación los libramientos trimestrales que correspondan, sin perjuicio de las posteriores regularizaciones que procedan una vez cumplimentada en su totalidad la justificación anual regulada en los artículos siguientes.
+
+Artículo 42. Justificación anual de la aplicación de la subvención.
+Dentro de los cuatro primeros meses de cada año, los Consejos Generales justificarán ante el Ministerio de Justicia la aplicación de la subvención percibida durante todo el ejercicio inmediatamente anterior. Si incumplieran dicha obligación, se suspenderán los sucesivos libramientos hasta que se rinda la cuenta. En el supuesto de que la cuenta justificativa fuese incompleta por retraso u omisión de algún Colegio de Abogados o de Procuradores, se detraerá de los libramientos posteriores una cantidad igual a la última distribuida por los Consejos Generales a dichos colegios.
+Las diferencias que puedan resultar de los libramientos a cuenta realizados conforme a lo previsto en el apartado 2 del artículo anterior se regularizarán una vez cumplimentado el trámite de justificación anual.
+
+Artículo 43. Contenido de la justificación anual.
+1. La justificación anual de la aplicación de los fondos percibidos a que se refiere el artículo anterior comprenderá, en el caso del Consejo General de la Abogacía Española, los siguientes extremos:
+a) Número total de prestaciones de asistencia letrada realizadas, así como su distribución en cada uno de los colegios.
+b) Número total de servicios de guardia realizados en los colegios.
+c) Cantidad distribuida a cada colegio para indemnizar las prestaciones de asistencia letrada en servicio de guardia y relación, por colegios, de las indemnizaciones percibidas por cada profesional que haya intervenido en la prestación del servicio.
+d) Número total de prestaciones de asistencia jurídica gratuita, excluidas las correspondientes a los servicios de guardia, así como su distribución entre cada uno de los colegios, desglosados ambos datos por tipo de procedimiento.
+e) Cantidades distribuidas a cada colegio para indemnizar las anteriores prestaciones y relación por colegios de las indemnizaciones percibidas por cada profesional que haya intervenido en aquéllas.
+f) Importe destinado a atender los gastos de infraestructura y funcionamiento operativo de los servicios de asistencia jurídica gratuita.
+g) Relación de las cantidades distribuidas a cada colegio por el Consejo General, para atender los gastos de organización, infraestructura y funcionamiento de los servicios, con indicación de los criterios seguidos para ello y detalle de la aplicación que de dichas cantidades haya realizado cada colegio.
+h) Importe de los intereses devengados, en su caso, por los sucesivos libramientos y aplicación de aquéllos.
+i) Aplicación de los requisitos de formación y especialización necesarios para prestar los servicios de asistencia jurídica gratuita.
+2. La justificación anual que deberá presentar el Consejo General de los Colegios de Procuradores de los Tribunales de España comprenderá los extremos mencionados en los párrafos d) a i) del apartado anterior.
+
+Artículo 44. Contabilización separada.
+Tanto el Consejo General de la Abogacía Española como los Colegios de Abogados, deberán contabilizar separadamente las cantidades libradas para atender a las finalidades referidas en la Ley de Asistencia Jurídica Gratuita y en este reglamento.
+Idéntica obligación corresponderá al Consejo General de los Colegios de Procuradores de los Tribunales de España y a los Colegios de Procuradores.
+
+Artículo 45. Abono de honorarios.
+1. El abono de los honorarios devengados por los profesionales a los que se refiere el segundo párrafo del artículo 6.6 de la Ley de Asistencia Jurídica Gratuita correrá a cargo del Ministerio de Justicia, excepto en los siguientes casos:
+a) Cuando en la sentencia que ponga fin al proceso haya pronunciamiento sobre costas a favor del titular del derecho a la asistencia jurídica gratuita.
+b) Cuando, venciendo en el pleito el titular del derecho a la asistencia jurídica gratuita y no existiendo en la sentencia pronunciamiento expreso sobre costas, los beneficios obtenidos por aquél en el procedimiento superen en tres veces la cuantía de las costas causadas en su defensa.
+2. En el supuesto de que en la sentencia que ponga fin al proceso fuera condenado en costas el titular del derecho a la asistencia jurídica gratuita, quedará éste obligado a abonar las peritaciones realizadas por técnicos privados, si dentro de los tres años siguientes a la terminación del proceso viniese a mejor fortuna.
+Para hacer efectiva dicha obligación, será de aplicación el procedimiento al que hace referencia el artículo 20.
+
+Artículo 46. Coste económico de las pruebas periciales.
+1. Antes de la realización de la prueba pericial, el técnico privado designado conforme a lo previsto en el párrafo segundo del artículo 6.6 de la Ley de Asistencia Jurídica Gratuita remitirá a la Gerencia del Ministerio de Justicia competente por razón del territorio, para su aprobación, una previsión del coste económico de aquélla, que incluirá necesariamente los extremos siguientes:
+a) Tiempo previsto para la realización de la pericia y valoración del coste por hora.
+b) Gastos necesarios para su realización.
+c) Copia de la resolución judicial que dio lugar a la realización de la prueba.
+La previsión inicial del coste quedará automáticamente aprobada si en el plazo de un mes, desde su remisión, la Gerencia Territorial no formula ningún reparo a su cuantifi-cación.
+2. La minuta de honorarios se ajustará a la previsión del coste económico, aprobada conforme a lo dispuesto en el apartado anterior. Para su devengo, el profesional aportará, además, documentos que acrediten el reconocimiento del derecho a la asistencia jurídica gratuita de quien instó la prueba pericial y pronunciamiento del órgano judicial sobre las costas generadas por el proceso.
+
+## Ficha `sub_div_043` — Ley 52/1997, de 27 de noviembre, de Asistencia Jurídica al Estado e Instituciones Públicas.
+<!-- hash:8e306e703f18 · fuente: BOE legislación consolidada BOE-A-1997-25338 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 1. Régimen de asistencia jurídica.
+1. La asistencia jurídica, consistente en el asesoramiento y la representación y defensa en juicio del Estado y de sus Organismos autónomos, así como la representación y defensa de los Órganos Constitucionales, cuyas normas internas no establezcan un régimen especial propio, corresponderá a los Abogados del Estado integrados en el Servicio Jurídico del Estado, de cuyo Director dependen sus unidades, denominadas Abogacías del Estado.
+No obstante, el asesoramiento jurídico en el ámbito del Ministerio de Defensa y de los Organismos autónomos adscritos al mismo corresponderá a los miembros del Cuerpo Jurídico Militar, conforme a lo establecido en la Ley 17/1989, de 19 de julio, reguladora del Régimen del Personal Militar Profesional, y demás disposiciones legales de aplicación.
+Todo ello sin perjuicio de las competencias atribuidas por la legislación a los Subsecretarios y Secretarios generales técnicos, así como de las funciones atribuidas por su normativa a la Asesoría Jurídica Internacional del Ministerio de Asuntos Exteriores como órgano asesor en materia de Derecho internacional.
+2. La asistencia jurídica de la Administración de la Seguridad Social, consistente en el asesoramiento jurídico y la representación y defensa en juicio en el ámbito de las Entidades Gestoras y Servicios Comunes de la Seguridad Social, corresponderá a los miembros del Cuerpo de Letrados de la Administración de la Seguridad Social.
+La coordinación y dirección de la asistencia jurídica de la Seguridad Social corresponde a la Secretaría de Estado de la Seguridad Social.
+3. Los Abogados del Estado podrán representar, defender y asesorar a las Comunidades Autónomas en los términos que, en su caso, se establezcan reglamentariamente y a través de los oportunos convenios de colaboración celebrados entre el Gobierno de la Nación y los órganos de gobierno de las Comunidades Autónomas.
+Asimismo, los Abogados del Estado podrán representar, defender y asesorar a las Corporaciones locales en los términos que se establezcan reglamentariamente y a través de los oportunos convenios de colaboración celebrados entre la Administración General del Estado y las respectivas Corporaciones o las Federaciones de las mismas.
+4. Salvo que sus disposiciones específicas establezcan otra previsión al efecto, podrá corresponder a los Abogados del Estado la asistencia jurídica a las entidades públicas empresariales reguladas en el capítulo III del Título III y disposiciones adicionales octava, novena y décima de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, mediante la formalización del oportuno convenio al efecto, en el que se determinará la compensación económica a abonar al Tesoro Público.
+5. La actuación de los Abogados del Estado ante el Tribunal de Justicia de las Comunidades Europeas, ante el Tribunal de Primera Instancia de las Comunidades Europeas, ante la Comisión y Tribunal Europeo de Derechos Humanos, así como, en su caso, ante los Tribunales y Organismos internacionales en los que actuasen en representación del Reino de España, se ajustará a lo dispuesto en la normativa específica en cada caso aplicable y, en su defecto, a lo dispuesto en la presente Ley.
+6. Para la representación y defensa del Estado español ante las jurisdicciones de Estados extranjeros se estará a lo establecido en la presente Ley y demás disposiciones vigentes y a lo que, en su caso, se determine reglamentariamente.
+Se añade un párrafo 2 al apartado 3 por el art. 50.1 de la Ley 14/2000, de 29 de diciembre. Ref. BOE-A-2000-24357
+
+Artículo 2. Representación y defensa de autoridades y empleados públicos.
+En los términos establecidos reglamentariamente, los Abogados del Estado podrán asumir la representación y defensa en juicio de las autoridades, funcionarios y empleados del Estado, sus Organismos públicos a que se refiere el artículo anterior y Órganos Constitucionales, cualquiera que sea su posición procesal, cuando los procedimientos se sigan por actos u omisiones relacionados con el cargo.
+
+Artículo 3. Dirección del Servicio Jurídico del Estado.
+1. La Dirección del Servicio Jurídico del Estado es el centro superior consultivo de la Administración del Estado, Organismos autónomos y entidades públicas dependientes, conforme a sus disposiciones reguladoras en el caso de estas últimas, y sin perjuicio de las competencias atribuidas por la legislación a los Subsecretarios y Secretarios generales técnicos, así como de las especiales funciones atribuidas al Consejo de Estado como supremo órgano consultivo del Gobierno, de conformidad con lo dispuesto en el artículo 107 de la Constitución y en su Ley Orgánica de desarrollo.
+2. La Dirección del Servicio Jurídico del Estado es igualmente el centro superior directivo de los asuntos contenciosos en los que sea parte el Estado y sus Organismos autónomos, o las entidades públicas empresariales u Órganos Constitucionales cuando corresponda.
+3. La Dirección del Servicio Jurídico del Estado y las unidades que la forman desempeñan sus funciones bajo la superior y única dirección del titular del Departamento ministerial en que se integra.
+4. En la Administración periférica las Abogacías del Estado, por la singularidad de sus funciones, tendrán la consideración de servicios no integrados.
+5. Las distintas Abogacías del Estado, cualquiera que sea su ubicación, dependerán jerárquica y funcionalmente de la Dirección del Servicio Jurídico del Estado.
+6. Las Abogacías del Estado tendrán en los distintos Ministerios el carácter de servicios comunes y, por tanto, bajo las competencias de dirección, organización y funcionamiento que respecto a estos servicios otorga la legislación a los Subsecretarios.
+
+Artículo 4. Abogados del Estado.
+1. Los Abogados del Estado, por el hecho de su nombramiento y toma de posesión en el destino, quedan habilitados para el ejercicio de todas las funciones y para el desempeño de todos los servicios propios de su cargo.
+2. Los puestos de trabajo de las Abogacías del Estado que tengan encomendado el desempeño de las funciones descritas en esta Ley se adscribirán mediante el desarrollo normativo adecuado con carácter exclusivo a los funcionarios del Cuerpo de Abogados del Estado, en el que se ingresará mediante oposición libre entre licenciados de Derecho.
+
+## Ficha `sub_div_044` — Ley 52/1997, de 27 de noviembre, de Asistencia Jurídica al Estado e Instituciones Públicas.
+<!-- hash:2309e5f92567 · fuente: BOE legislación consolidada BOE-A-1997-25338 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 5. Contraposición de intereses.
+En los supuestos en que, ante cualesquiera órdenes jurisdiccionales, litigasen entre sí u ostentasen intereses contrapuestos las Administraciones u Organismos públicos cuya representación legal o convencional ostente el Abogado del Estado, se observarán las siguientes reglas:
+a) Se atendrá, en primer lugar, a lo dispuesto en la normativa especial o en las cláusulas convencionales reguladoras de la asistencia jurídica a la entidad o entidades públicas empresariales u Organismo público regulado por su normativa específica de que se trate.
+b) En caso de silencio de la norma o convenio, la Dirección del Servicio Jurídico del Estado, antes de evacuar el primer trámite procesal, y en atención a la naturaleza de los intereses en conflicto, expondrá a las Administraciones, entidades u Organismos litigantes su criterio tanto en cuanto a la eventual solución extrajudicial del litigio, de ser esta posible, como, en su defecto, a la postulación que debiera asumir el Abogado del Estado, evitando en todo caso las situaciones de indefensión. Hayan o no manifestando su opinión las partes, con el informe previo de la Dirección del Servicio Jurídico del Estado, el titular del Departamento del que ésta dependa resolverá en definitiva lo procedente en cuanto a la postulación a asumir por el Abogado del Estado.
+
+Artículo 6. Colaboración entre los órganos interesados y el Servicio Jurídico del Estado.
+Los órganos interesados en los procesos, así como todos los de la Administración General del Estado a los que los órganos del Servicio Jurídico del Estado se lo soliciten, deberán prestar la colaboración precisa para la mejor defensa de los intereses en litigio.
+
+Artículo 7. Disposición de la acción procesal.
+1. Sin perjuicio de lo dispuesto en leyes especiales, para que el Abogado del Estado pueda válidamente desistir de acciones o recursos, apartarse de querellas, o allanarse a las pretensiones de la parte contraria, precisará autorización expresa de la Abogacía General del Estado-Dirección del Servicio Jurídico del Estado, que deberá previamente, en todo caso, recabar informe del Departamento, Organismo o entidad pública correspondiente.
+La firma de acuerdos amistosos ante el Tribunal Europeo de Derechos Humanos corresponde al titular de la Abogacía General del Estado, con el visto bueno de los titulares del Ministerio de Justicia y del Ministerio de Asuntos Exteriores.
+Téngase en cuenta que este apartado, modificado por la disposición final 12 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-12, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "1. Sin perjuicio de lo dispuesto en leyes especiales, para que el Abogado del Estado pueda válidamente desistir de acciones o recursos, apartarse de querellas, o allanarse a las pretensiones de la parte contraria, precisará autorización expresa de la Abogacía General del Estado - Dirección del Servicio Jurídico del Estado que deberá, previamente, en todo caso, recabar informe del Departamento, Organismo o entidad pública correspondiente."
+2. El informe deberá ser emitido por la unidad competente por razón de la materia y, en su caso, por el órgano autor del acto objeto del proceso. Los informes deberán contener los motivos jurídicos que fundamentan la disposición de la acción procesal. En los procesos en los que se ventilen pretensiones sobre derechos de la Hacienda Pública de cuantía superior a un millón de euros, el Departamento, organismo o entidad pública deberá acompañar al informe sobre la propuesta de allanamiento o desistimiento una memoria con la estimación de sus consecuencias económicas para la Hacienda Pública. La memoria deberá ser emitida por la unidad competente por razón de la materia.
+Se modifica el apartado 1, con efectos de 3 de abril de 2025, por la disposición final 12 de la Ley Orgánica 1/2025, de 2 de enero Ref. BOE-A-2025-76#df-12 Se modifica por la disposición final 8 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-9
+
+Artículo 8. Actuaciones ante el Tribunal Constitucional y Tribunal de Cuentas.
+La actuación del Abogado del Estado ante el Tribunal Constitucional y el Tribunal de Cuentas se regirá por lo dispuesto en las respectivas Leyes Orgánicas y demás disposiciones reguladoras de los mismos.
+
+Artículo 9. Actuaciones en procedimientos arbitrales y otras reclamaciones extrajudiciales.
+Previa autorización del titular del departamento, organismo público correspondiente, y con informe de la Dirección del Servicio Jurídico del Estado, los Abogados del Estado integrados en los Servicios Jurídicos del Estado podrán asumir la representación y defensa del Estado, sus organismos autónomos, entidades públicas de ellos dependientes y órganos constitucionales en procedimientos arbitrales y otras reclamaciones extrajudiciales de naturaleza nacional o internacional.
+Se modifica por el art. 68 de la Ley 62/2003, de 30 de diciembre. Ref. BOE-A-2003-23936
+
+Artículo 10. Jurisdicción militar.
+El ejercicio de las funciones de representación y defensa en juicio del Estado ante la jurisdicción militar se desarrollará de acuerdo con lo dispuesto en la Ley Orgánica 2/1989, de 13 de abril, Procesal Militar.
+
+Artículo 11. Notificaciones, citaciones, emplazamientos y demás actos de comunicación procesal.
+1. En los procesos seguidos ante cualquier jurisdicción en que sean parte la Administración General del Estado, los Organismos autónomos o los órganos constitucionales, salvo que las normas internas de estos últimos o las leyes procesales dispongan otra cosa, las notificaciones, citaciones, emplazamientos y demás actos de comunicación procesal se entenderán directamente con el Abogado del Estado en la sede oficial de la respectiva Abogacía del Estado.
+2. Cuando las entidades públicas empresariales u otros Organismos públicos regulados por su normativa específica sean representados y defendidos por el Abogado del Estado se aplicará igualmente lo dispuesto en el apartado anterior.
+3. Serán nulas las notificaciones, citaciones, emplazamientos y demás actos de comunicación procesal que no se practiquen con arreglo a lo dispuesto en este artículo.
+
+Artículo 12. Exención de depósitos y cauciones.
+El Estado y sus Organismos autónomos, así como las entidades públicas empresariales, los Organismos públicos regulados por su normativa específica dependientes de ambos y los órganos constitucionales, estarán exentos de la obligación de constituir los depósitos, cauciones, consignaciones o cualquier otro tipo de garantía previsto en las leyes.
+En los Presupuestos Generales del Estado y demás instituciones públicas se consignarán créditos presupuestarios para garantizar el pronto cumplimiento, si fuere procedente, de las obligaciones no aseguradas por la exención.
+
+## Ficha `sub_div_045` — Ley 52/1997, de 27 de noviembre, de Asistencia Jurídica al Estado e Instituciones Públicas.
+<!-- hash:83c0fe2aaead · fuente: BOE legislación consolidada BOE-A-1997-25338 · ingesta: 2026-12-13T23:52:38.616361 -->
+
+Artículo 13. Costas.
+1. La tasación de las costas en que fuere condenada la parte que actúe en el proceso en contra del Estado, sus organismos públicos, los órganos constitucionales o personas representadas y defendidas por el Abogado del Estado, se regirá, en cuanto a sus conceptos e importe, por las normas generales. En estos conceptos se incluirán, en todo caso, los correspondientes a las funciones de representación del Abogado del Estado.
+Firme la tasación de costas, las Delegaciones de Economía y Hacienda recaudarán las cantidades correspondientes según el procedimiento de recaudación a través de entidad colaboradora regulado en el Reglamento General de Recaudación. En defecto de pago en período voluntario, se utilizará el procedimiento administrativo de apremio conforme a lo previsto en el Reglamento General de Recaudación.
+A los importes ingresados por tasación de costas se les dará el destino establecido presupuestariamente.
+2. Las costas en que fuere condenada la parte que actúe en el proceso contra el Estado, Organismos públicos y órganos constitucionales se aplicarán al presupuesto de ingresos del Estado, salvo en los supuestos de los artículos 1.3 y 1.4 de esta Ley, que se regirán por lo establecido en el correspondiente convenio.
+3. Las costas a cuyo pago fuese condenado el Estado, sus Organismos públicos o los órganos constitucionales serán abonadas con cargo a los respectivos presupuestos, de acuerdo con lo establecido reglamentariamente.
+Se modifica el apartado 1 por la disposición final 4 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica el apartado 1 por el art. 50.2 de la Ley 14/2000, de 29 de diciembre. Ref. BOE-A-2000-24357
+
+Artículo 14. Suspensión del curso de los autos.
+1. En los procesos civiles que se dirijan contra el Estado, sus Organismos autónomos, entidades públicas dependientes de ambos o los órganos constitucionales, el Abogado del Estado recabará los antecedentes para la defensa de la Administración, Organismo o entidad representada, así como elevará, en su caso, consulta ante la Dirección del Servicio Jurídico del Estado. A tal fin, al recibir el primer traslado, citación o notificación del órgano jurisdiccional podrá pedir, y el Juez acordará, la suspensión del curso de los autos, salvo que, excepcionalmente, y por auto motivado, se estime que ello produciría grave daño para el interés general.
+El plazo de suspensión será fijado discrecionalmente por el Juez, sin que pueda exceder de un mes ni ser inferior a quince días. Dicho plazo se contará desde el día siguiente al de la notificación de la providencia por la que se acuerde la suspensión, no cabiendo contra tal providencia recurso alguno.
+2. En los interdictos, procedimientos del artículo 41 de la Ley Hipotecaria, aseguramiento de bienes litigiosos e incidentes, el plazo de suspensión será fijado discreccionalmente por el Juez, no siendo superior a diez días ni inferior a seis.
+
+Artículo 15. Fuero territorial del Estado.
+1. Para el conocimiento y resolución de los procesos civiles en que sean parte el Estado, los organismos públicos, los órganos constitucionales o cualquier entidad del sector público institucional cuya representación y defensa venga atribuida normativa o convencionalmente a los abogados del Estado, serán en todo caso competentes los juzgados y tribunales que tengan su sede en las capitales de provincia, en Ceuta o en Melilla. Esta norma se aplicará con preferencia a cualquier otra norma sobre competencia territorial que pudiera concurrir en el procedimiento.
+2. En las circunscripciones del Tribunal Superior de Justicia de Illes Balears y el Tribunal Superior de Justicia de Canarias, el fuero territorial del Estado previsto en el apartado anterior se aplicará con igual preferencia en la isla donde radique la sede de la capital de provincia.
+3. En los juzgados que radiquen en las restantes islas se podrá optar por el fuero previsto en el apartado anterior o el que resulte de aplicar las normas sobre competencia territorial previstas en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, a elección del demandante. Cuando se opte por este último, será de aplicación obligatoria lo previsto en el artículo 16 de esta ley.
+3. Lo dispuesto en este artículo no será de aplicación a los procesos universales.
+Se modifica por la disposición final 6.1 del Real Decreto-ley 8/2023, de 27 de diciembre. Ref. BOE-A-2023-26452#df-6 Téngase en cuenta que esta modificación será aplicable exclusivamente a los procedimientos judiciales incoados con posterioridad a su entrada en vigor, según establece la disposición transitoria 11 del citado Real Decreto-ley.
+
+Artículo 16. Comparecencia por videoconferencia.
+1. En los procesos ante el orden jurisdiccional civil, penal, contencioso- administrativo, laboral o militar en los que sea parte el Estado, los organismos públicos, los órganos constitucionales o cualquier entidad del sector público institucional cuya representación y defensa venga atribuida normativa o convencionalmente a los abogados del Estado, éstos podrán intervenir en las actuaciones a través de videoconferencia u otro sistema similar que permita la comunicación bidireccional y simultánea de la imagen y el sonido y la interacción visual, auditiva y verbal entre dos personas o grupos de personas geográficamente distantes.
+En el orden jurisdiccional penal, cuando se disponga la presencia física del investigado o acusado, será también necesaria la presencia física del abogado del Estado encargado de su representación y defensa. Cuando se permita la declaración telemática del investigado o acusado, el abogado del Estado encargado de su representación y defensa comparecerá junto con aquel o en la sede del órgano judicial.
+La comparecencia por videoconferencia por parte de la Abogacía del Estado se comunicará al órgano judicial con al menos diez días hábiles de antelación. Este plazo no deberá respetarse cuando el señalamiento de la actuación se haya notificado con una antelación inferior a la indicada.
+2. En los procesos en los que el abogado del Estado intervenga por medios electrónicos, las demás partes procesales podrán comparecer del mismo modo en los términos expuestos en el apartado anterior, si así lo solicitan.
+Se añade por la disposición final 6.2 del Real Decreto-ley 8/2023, de 27 de diciembre. Ref. BOE-A-2023-26452#df-6 Téngase en cuenta que esta modificación será aplicable exclusivamente a los procedimientos judiciales incoados con posterioridad a su entrada en vigor, según establece la disposición transitoria 11 del citado Real Decreto-ley.

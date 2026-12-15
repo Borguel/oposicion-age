@@ -4,7 +4,11 @@
 - Publicado: sí · fichas: 10
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:558ca4b98ab2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:52.404412 -->
+<!-- hash:30c1092058ea · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
+
+Artículo 5. Clases de tutela jurisdiccional.
+1. Se podrá pretender de los tribunales la condena a determinada prestación, la declaración de la existencia de derechos y de situaciones jurídicas, la constitución, modificación o extinción de estas últimas, la ejecución, la adopción de medidas cautelares y cualquier otra clase de tutela que esté expresamente prevista por la ley.
+2. Las pretensiones a que se refiere el apartado anterior se formularán ante el tribunal que sea competente y frente a los sujetos a quienes haya de afectar la decisión pretendida.
 
 Artículo 6. Capacidad para ser parte.
 1. Podrán ser parte en los procesos ante los tribunales civiles:
@@ -32,7 +36,7 @@ Téngase en cuenta que esta modificación de los apartados 1 y 2, establecida po
 Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se añade el apartado 8 por la disposición final 3.1 de la Ley 22/2003, de 9 de julio. Ref. BOE-A-2003-13813
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:f70b95d034e9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:52.404412 -->
+<!-- hash:f70b95d034e9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
 
 Artículo 7 bis. Ajustes para personas con discapacidad y personas mayores.
 1. En los procesos en los que participen personas con discapacidad y personas mayores que lo soliciten o, en todo caso, personas con una edad de ochenta años o más, se realizarán las adaptaciones y los ajustes que sean necesarios para garantizar su participación en condiciones de igualdad.
@@ -66,7 +70,7 @@ Serán considerados partes legítimas quienes comparezcan y actúen en juicio co
 Se exceptúan los casos en que por ley se atribuya legitimación a persona distinta del titular.
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a498bcfbea3a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:52.404412 -->
+<!-- hash:a498bcfbea3a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
 
 Artículo 11. Legitimación para la defensa de derechos e intereses de consumidores y usuarios.
 1. Sin perjuicio de la legitimación individual de los perjudicados, las asociaciones de consumidores y usuarios legalmente constituidas estarán legitimadas para defender en juicio los derechos e intereses de sus asociados y los de la asociación, así como los intereses generales de los consumidores y usuarios.
@@ -83,7 +87,7 @@ Artículo 11 bis. Legitimación para la defensa del derecho a la igualdad de tra
 Se modifica por la disposición final 2.1 de la Ley 15/2022, de 12 de julio. Ref. BOE-A-2022-11589#df-2 Se añade por la disposición adicional 5.1 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:f593bfdd8097 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:52.404412 -->
+<!-- hash:f593bfdd8097 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
 
 Artículo 11 ter. Legitimación para la defensa del derecho a la igualdad de trato y no discriminación por razón de orientación e identidad sexual, expresión de género o características sexuales.
 1. Para la defensa de los derechos e intereses de las personas víctimas de discriminación por razones de orientación e identidad sexual, expresión de género o características sexuales, además de las personas afectadas y siempre que cuenten con su autorización expresa, estarán también legitimados los partidos políticos, las organizaciones sindicales, las organizaciones empresariales, las asociaciones profesionales de personas trabajadoras autónomas, las asociaciones de personas consumidoras y usuarias y las asociaciones y organizaciones legalmente constituidas que tengan entre sus fines la defensa y promoción de los derechos de las personas lesbianas, gais, bisexuales, trans e intersexuales o de sus familias, de acuerdo con lo establecido en la Ley para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI.
@@ -111,7 +115,7 @@ El interviniente podrá, asimismo, utilizar los recursos que procedan contra las
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 3 por el art. 15.1 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:ad74ad927e18 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:52.404412 -->
+<!-- hash:ad74ad927e18 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
 
 Artículo 14. Intervención provocada.
 1. En caso de que la ley permita que el demandante llame a un tercero para que intervenga en el proceso sin la cualidad de demandado, la solicitud de intervención deberá realizarse en la demanda, salvo que la ley disponga expresamente otra cosa. Admitida por el tribunal la entrada en el proceso del tercero, éste dispondrá de las mismas facultades de actuación que la ley concede a las partes.
@@ -132,7 +136,7 @@ El Ministerio Fiscal será parte en estos procesos cuando el interés social lo 
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade un párrafo al apartado 1 por la disposición final 1 de la Ley 29/2009, de 30 de diciembre. Ref. BOE-A-2009-21162 Téngase en cuenta que los apartados 1, 2 y 3 entran en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifican los apartados 1, 2 y 3 por el art. 15.3 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el apartado 4 por el art. 1.3 de la Ley 39/2002, de 28 de octubre. Ref. BOE-A-2002-20855
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d16bfdc5eb24 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:52.404412 -->
+<!-- hash:d16bfdc5eb24 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
 
 Artículo 15 bis. Intervención en procesos de defensa de la competencia y de protección de datos.
 1. La Comisión Europea, la Comisión Nacional de los Mercados y la Competencia y los órganos competentes de las comunidades autónomas en el ámbito de sus competencias podrán intervenir en los procesos de defensa de la competencia y de protección de datos, sin tener la condición de parte, por propia iniciativa o a instancia del órgano judicial, mediante la aportación de información o presentación de observaciones escritas sobre cuestiones relativas a la aplicación de los artículos 101 y 102 del Tratado de Funcionamiento de la Unión Europea o los artículos 1 y 2 de la Ley 15/2007, de 3 de julio, de Defensa de la Competencia. Con la venia del correspondiente órgano judicial, podrán presentar también observaciones verbales. A estos efectos, podrán solicitar al órgano jurisdiccional competente que les remita o haga remitir todos los documentos necesarios para realizar una valoración del asunto de que se trate.
@@ -154,7 +158,7 @@ Artículo 15 quater. Publicidad e intervención en procesos para la defensa del 
 Se añade por la disposición final 5.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-5
 
 ## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d3f9b26cb590 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:52.404412 -->
+<!-- hash:d3f9b26cb590 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
 
 Artículo 16. Sucesión procesal por muerte.
 1. Cuando se transmita mortis causa lo que sea objeto del juicio, la persona o personas que sucedan al causante podrán continuar ocupando en dicho juicio la misma posición que éste, a todos los efectos.
@@ -179,7 +183,7 @@ En el caso a que se refiere la regla 4.ª del apartado 2 del artículo 14, de la
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.6 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:4592b35bef52 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:52.404412 -->
+<!-- hash:4592b35bef52 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
 
 Artículo 19. Derecho de disposición de los litigantes. Transacción y suspensión.
 1. Los litigantes están facultados para disponer del objeto del juicio y podrán renunciar, desistir del juicio, allanarse, someterse a mediación, a cualquier otro medio adecuado de solución de controversias o a arbitraje, y transigir sobre lo que sea objeto del mismo, excepto cuando la ley lo prohíba o establezca limitaciones por razones de interés general o en beneficio de tercero.
@@ -206,7 +210,7 @@ Artículo 21. Allanamiento.
 Se añade el apartado 3 por el art. 2.1 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733
 
 ## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:249385bae94b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:52.404412 -->
+<!-- hash:249385bae94b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
 
 Artículo 22. Terminación del proceso por satisfacción extraprocesal o carencia sobrevenida de objeto. Caso especial de enervación del desahucio.
 
@@ -245,6 +249,6 @@ La Administración General de Estado compensará los gastos en los que incurran 
 En la Comunidad Autónoma del País Vasco y en la Comunidad Foral de Navarra la instrumentación financiera se acordará bilateralmente con arreglo a sus respectivos regímenes económicos y financieros.
 
 ## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:b7bc98de9d15 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:37:52.404412 -->
+<!-- hash:b7bc98de9d15 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
 
 Se añade el apartado 6 por el art. 5.2 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a5 Téngase en cuenta para su aplicación la disposición transitoria segunda del citado Real Decrerto-ley. Se deja sin efecto la adición del apartado 6 por Resolución de 2 de octubre de 2026 que publica el Acuerdo del Congreso de los Diputados por el que se deroga el Real Decreto-ley 26/2026, de 29 de septiembre. Ref. BOE-A-2026-20526 Se añade el apartado 6 por el art 5.2 del Real Decreto-ley 26/2026, de 29 de septiembre. Ref. BOE-A-2026-20266#a5 Téngase en cuenta para su aplicación la disposición transitoria segunda del citado Real Decrerto-ley. Se modifica el apartado 2, con efectos de 3 de abril de 2025, por el art. 22.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el párrafo primero del apartado 4 por el art. 103.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 4 por el art. 2.1 de la Ley 4/2013, de 4 de junio. Ref. BOE-A-2013-5941. Se modifica el apartado 4 por el art. 4.1 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 4 y se añade el apartado 5 por el art. 2.2 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 1 y el párrafo primero del apartado 2 entran en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifican el apartado 1, el párrafo primero del apartado 2 y el párrafo primero del apartado 4 por el art. 15.9 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el segundo párrafo del apartado 4 por la disposición final 3.1 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863

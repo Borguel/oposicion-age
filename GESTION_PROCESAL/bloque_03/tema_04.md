@@ -1,10 +1,10 @@
 # Procesos especiales: Procedimientos para la división judicial de patrimonios: A) De la división de la herencia. B) Procedimiento para la liquidación del régimen económico matrimonial.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_04`
-- Publicado: sí · fichas: 8
+- Publicado: sí · fichas: 10
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:91b6111e1677 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:52.801217 -->
+<!-- hash:91b6111e1677 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:36.242446 -->
 
 Artículo 782. Solicitud de división judicial de la herencia.
 1. Cualquier coheredero o legatario de parte alícuota podrá reclamar judicialmente la división de la herencia, siempre que esta no deba efectuarla un comisario o contador-partidor designado por el testador, por acuerdo entre los coherederos o por el Letrado de la Administración de Justicia o el Notario.
@@ -31,7 +31,7 @@ Artículo 784. Designación del contador y de los peritos.
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 4 por el art. 15.353 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d5ea4b1201e2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:52.801217 -->
+<!-- hash:d5ea4b1201e2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:36.242446 -->
 
 Artículo 785. Entrega de la documentación al contador. Obligación de cumplir el encargo aceptado y plazo para hacerlo.
 1. Elegidos el contador y los peritos, en su caso, previa aceptación, el Letrado de la Administración de Justicia entregará los autos al primero y pondrá a disposición de éste y de los peritos cuantos objetos, documentos y papeles necesiten para practicar el inventario, cuando éste no hubiere sido hecho, y el avalúo, la liquidación y la división del caudal hereditario.
@@ -64,7 +64,7 @@ Artículo 788. Entrega de los bienes adjudicados a cada heredero.
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.356 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8eb435d2632f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:52.801217 -->
+<!-- hash:8eb435d2632f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:36.242446 -->
 
 Artículo 789. Terminación del procedimiento por acuerdo de los coherederos.
 En cualquier estado del juicio podrán los interesados separarse de su seguimiento y adoptar los acuerdos que estimen convenientes. Cuando lo solicitaren de común acuerdo, deberá el Letrado de la Administración de Justicia sobreseer el juicio y poner los bienes a disposición de los herederos.
@@ -80,7 +80,7 @@ Artículo 790. Aseguramiento de los bienes de la herencia y de los documentos de
 Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.26 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifica por la disposición final 3.15 de la ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera.
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:1920a64fcfb5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:52.801217 -->
+<!-- hash:1920a64fcfb5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:36.242446 -->
 
 Artículo 791. Intervención judicial de la herencia cuando no conste la existencia de testamento ni de parientes llamados a la sucesión legítima.
 1. En el caso a que se refiere el apartado 1 del artículo anterior, una vez practicadas las actuaciones que en él se mencionan, el Letrado de la Administración de Justicia adoptará mediante diligencia las medidas que estime más conducentes para averiguar si la persona de cuya sucesión se trata ha muerto con disposición testamentaria o sin ella, ordenando, a tal efecto, que se traiga a los autos certificado del Registro General de Actos de Última Voluntad, así como el certificado de defunción luego que sea posible.
@@ -103,7 +103,7 @@ Artículo 792. Intervención judicial de la herencia durante la tramitación de 
 Se modifica el apartado 1 por la disposición final 3.17 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391.
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fe5c71426d6f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:52.801217 -->
+<!-- hash:fe5c71426d6f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:36.242446 -->
 
 Artículo 793. Primeras actuaciones y citación de los interesados para la formación de inventario.
 1. Acordada la intervención del caudal hereditario en cualquiera de los casos a que se refieren los artículos anteriores ordenará el tribunal, por medio de auto, si fuere necesario y no se hubiera efectuado anteriormente, la adopción de las medidas indispensables para la seguridad de los bienes, así como de los libros, papeles, correspondencia y efectos del difunto susceptibles de sustracción u ocultación.
@@ -127,7 +127,7 @@ La sentencia que se pronuncie sobre la inclusión o exclusión de bienes en el i
 Se modifica el apartado 4 por el art. único.73 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero del apartado 4 por el art. 15.360 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a171954f8fd7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:52.801217 -->
+<!-- hash:0b923b68f804 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:36.242446 -->
 
 Artículo 795. Resolución sobre la administración, custodia y conservación del caudal hereditario.
 Hecho el inventario, determinará el tribunal, por medio de auto, lo que según las circunstancias corresponda sobre la administración del caudal, su custodia y conservación, ateniéndose, en su caso, a lo que sobre estas materias hubiere dispuesto el testador y, en su defecto, con sujeción a las reglas siguientes:
@@ -145,6 +145,71 @@ Artículo 796. Cesación de la intervención judicial de la herencia.
 Téngase en cuenta que este artículo, modificado por el art. 4.29 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "2. Durante la sustanciación del procedimiento de división judicial de la herencia podrán pedir los herederos, de común acuerdo, que cese la intervención judicial. El Letrado de la Administración de Justicia así lo acordará mediante decreto, salvo cuando alguno de los interesados sea menor o incapacitado y no tenga representante legal o cuando haya algún heredero ausente al que no haya podido citarse por ignorarse su paradero."
 Se modifica el apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 4.29 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.361 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
+## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:33d4e801c9a1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:36.242446 -->
+
+Artículo 797. Posesión del cargo de administrador de la herencia.
+1. Nombrado el administrador y prestada por éste la caución, el Letrado de la Administración de Justicia le pondrá en posesión de su cargo, dándole a conocer a las personas que el mismo designe de aquéllas con quienes deba entenderse para su desempeño.
+2. Para que pueda acreditar su representación el letrado o letrada de la Administración de Justicia le dará testimonio o copia auténtica, en que conste su nombramiento y que se halla en posesión del cargo.
+Téngase en cuenta que esta actualización del apartado 2, establecida por el art. 103.125 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. Para que pueda acreditar su representación el Letrado de la Administración de Justicia le dará testimonio, en que conste su nombramiento y que se halla en posesión del cargo."
+3. Podrá hacerse constar en el Registro de la Propiedad el estado de administración de las fincas de la herencia y el nombramiento de administrador mediante el correspondiente mandamiento expedido por el Letrado de la Administración de Justicia con los requisitos previstos en la legislación hipotecaria.
+Se modifica el apartado 2 por el art. 103.125 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.362 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 798. Representación de la herencia por el administrador.
+Mientras la herencia no haya sido aceptada por los herederos, el administrador de los bienes representará a la herencia en todos los pleitos que se promuevan o que estuvieren principiados al fallecer el causante y ejercitará en dicha representación las acciones que pudieran corresponder al difunto, hasta que se haga la declaración de herederos.
+Aceptada la herencia, el administrador sólo tendrá la representación de la misma en lo que se refiere directamente a la administración del caudal, su custodia y conservación, y en tal concepto podrá y deberá gestionar lo que sea conducente, ejercitando las acciones que procedan.
+
+Artículo 799. Rendición periódica de cuentas.
+1. El administrador rendirá cuenta justificada en los plazos que el tribunal le señale, los que serán proporcionados a la importancia y condiciones del caudal, sin que en ningún caso puedan exceder de un año.
+2. Al rendir la cuenta, el administrador consignará el saldo que de la misma resulte o presentará el resguardo original que acredite haberlo depositado en el establecimiento destinado al efecto. En el primer caso, el Letrado de la Administración de Justicia acordará inmediatamente mediante diligencia el depósito y, en el segundo, que se ponga en los autos diligencia expresiva de la fecha y cantidad del mismo.
+3. Para el efecto de instruirse de las cuentas y a fin de inspeccionar la administración o promover cualesquiera medidas que versen sobre rectificación o aprobación de aquéllas, serán puestas de manifiesto en la Oficina judicial a la parte que, en cualquier tiempo, lo pidiere.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y 3 por el art. 15.363 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 800. Rendición final de cuentas. Impugnación de las cuentas.
+1. Cuando el administrador cese en el desempeño de su cargo, rendirá una cuenta final complementaria de las ya presentadas.
+2. Todas las cuentas del administrador, incluso la final, serán puestas de manifiesto a las partes en la Oficina judicial, cuando cese en el desempeño de su cargo, por un término común, que el Letrado de la Administración de Justicia señalará mediante diligencia según la importancia de aquéllas.
+3. Pasado dicho término sin hacerse oposición a las cuentas, el Letrado de la Administración de Justicia dictará decreto aprobándolas y declarando exento de responsabilidad al administrador. En el mismo decreto mandará devolver al administrador la caución que hubiere prestado.
+4. Si las cuentas fueren impugnadas en tiempo hábil, se dará traslado del escrito de impugnación al cuentadante para que conteste conforme a lo establecido en el artículo 438. Las partes, en sus respectivos escritos de impugnación y contestación a ésta, podrán solicitar la celebración de vista, continuando la tramitación con arreglo a lo dispuesto para el juicio verbal.
+Se modifica el apartado 4 por el art. único.74 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y 3 por el art. 15.364 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:fa673d0a4ddc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:36.242446 -->
+
+Artículo 801. Conservación de los bienes de la herencia.
+1. El administrador está obligado bajo su responsabilidad, a conservar sin menoscabo los bienes de la herencia, y a procurar que den las rentas, productos o utilidades que corresponda.
+2. A este fin deberá hacer las reparaciones ordinarias que sean indispensables para la conservación de los bienes. Cuando sean necesarias reparaciones o gastos extraordinarios, lo pondrá en conocimiento del Juzgado, el cual, oyendo en una comparecencia a los interesados que menciona el apartado 3 del artículo 793, en el día y hora que a tal efecto se señale por el Letrado de la Administración de Justicia, y previo reconocimiento pericial y formación de presupuesto resolverá lo que estime procedente, atendidas las circunstancias del caso.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.365 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 802. Destino de las cantidades recaudadas por el administrador en el desempeño del cargo.
+1. El administrador depositará sin dilación a disposición del Juzgado las cantidades que recaude en el desempeño de su cargo, reteniendo únicamente las que fueren necesarias para atender los gastos de pleitos o notariales, pago de contribuciones y demás atenciones ordinarias.
+2. Para atender los gastos extraordinarios a que se refiere el artículo anterior el tribunal, mediante providencia, podrá dejar en poder del administrador la suma que se crea necesaria, mandando sacarla del depósito si no pudiere cubrirse con los ingresos ordinarios. Esto último se ordenará también cuando deba hacerse algún gasto ordinario y el administrador no disponga de la cantidad suficiente procedente de la administración de la herencia.
+Se modifica el apartado 1 por la disposición final 3.18 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera.
+
+Artículo 803. Prohibición de enajenar los bienes inventariados. Excepciones a dicha prohibición.
+1. El administrador no podrá enajenar ni gravar los bienes inventariados.
+2. Exceptúanse de esta regla:
+1.º Los que puedan deteriorarse.
+2.º Los que sean de difícil y costosa conservación.
+3.º Los frutos para cuya enajenación se presenten circunstancias que se estimen ventajosas.
+4.º Los demás bienes cuya enajenación sea necesaria para el pago de deudas, o para cubrir otras atenciones de la administración de la herencia.
+3. El tribunal, a propuesta del administrador, y oyendo a los interesados a que se refiere el apartado 3 del artículo 793, podrá decretar mediante providencia la venta de cualesquiera de dichos bienes, que se verificará en pública subasta conforme a lo establecido en la legislación notarial o en procedimiento de jurisdicción voluntaria.
+Los valores admitidos a cotización oficial se venderán a través de dicho mercado.
+
+Artículo 804. Retribución del administrador.
+1. El administrador no tendrá derecho a otra retribución que la siguiente:
+1.º Sobre el producto líquido de la venta de frutos y otros bienes muebles de los incluídos en el inventario, percibirá el 2 por 100.
+2.º Sobre el producto líquido de la venta de bienes raíces y cobranza de valores de cualquier especie, el 1 por 100.
+3.º Sobre el producto líquido de la venta de efectos públicos, el medio por 100.
+4.º Sobre los demás ingresos que haya en la administración, por conceptos diversos de los expresados en los párrafos precedentes, el Letrado de la Administración de Justicia le señalará del 4 al 10 por ciento, teniendo en consideración los productos del caudal y el trabajo de la administración.
+2. También podrá acordar el Letrado de la Administración de Justicia, mediante decreto, cuando lo considere justo, que se abonen al administrador los gastos de viajes que tenga necesidad de hacer para el desempeño de su cargo.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1.4 y 2 por el art. 15.366 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
+Artículo 805. Administraciones subalternas.
+1. Se conservarán las administraciones subalternas que para el cuidado de sus bienes tuviera el finado, con la misma retribución y facultades que aquél les hubiere otorgado.
+2. Dichos administradores rendirán sus cuentas y remitirán lo que recauden al administrador judicial, considerándose como dependientes del mismo, pero no podrán ser separados por éste sino por causa justa y con autorización mediante decreto del Letrado de la Administración de Justicia.
+3. Con la misma autorización podrá proveer el administrador judicial, bajo su responsabilidad las vacantes que resultaren.
+Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.367 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
+
 Artículo 806. Ámbito de aplicación.
 La liquidación de cualquier régimen económico matrimonial que, por capitulaciones matrimoniales o por disposición legal, determine la existencia de una masa común de bienes y derechos sujeta a determinadas cargas y obligaciones se llevará a cabo, en defecto de acuerdo entre los cónyuges, con arreglo a lo dispuesto en el presente capítulo y a las normas civiles que resulten aplicables.
 
@@ -152,8 +217,8 @@ Artículo 807. Competencia.
 Será competente para conocer del procedimiento de liquidación el Juzgado de Primera Instancia o Juzgado de Violencia sobre la Mujer que esté conociendo, o haya conocido o hubiera tenido la competencia para conocer del proceso de nulidad, separación o divorcio, o aquel ante el que se sigan o se hayan seguido las actuaciones sobre disolución del régimen económico matrimonial por alguna de las causas previstas en la legislación civil.
 Se modifica por el art. 2.1 de la Ley Orgánica 2/2022, de 21 de marzo. Ref. BOE-A-2022-4516#as
 
-## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:e5691df06fe9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:52.801217 -->
+## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:e5691df06fe9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:36.242446 -->
 
 Artículo 808. Solicitud de inventario.
 1. Admitida la demanda de nulidad, separación o divorcio, o iniciado el proceso en que se haya demandado la disolución del régimen económico matrimonial, cualquiera de los cónyuges o sus herederos, podrá solicitar la formación de inventario.
@@ -178,8 +243,8 @@ Artículo 810. Liquidación del régimen económico matrimonial.
 5. De no lograrse acuerdo entre los cónyuges o, de haber fallecido, sus herederos sobre la liquidación de su régimen económico-matrimonial, se procederá, mediante diligencia, al nombramiento de contador y, en su caso, peritos, conforme a lo establecido en el artículo 784 de esta ley, continuando la tramitación con arreglo a lo dispuesto en los artículos 785 y siguientes.
 Se modifica por el art. 2.3 de la Ley Orgánica 2/2022, de 21 de marzo. Ref. BOE-A-2022-4516#as Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 3 y 5 por el art. 15.369 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
-## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8e257d176079 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:50:52.801217 -->
+## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+<!-- hash:8e257d176079 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:36.242446 -->
 
 Artículo 811. Liquidación del régimen de participación.
 1. No podrá solicitarse la liquidación de régimen de participación hasta que no sea firme la resolución que declare disuelto el régimen económico matrimonial.

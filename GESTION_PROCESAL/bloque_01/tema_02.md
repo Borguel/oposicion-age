@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 57
 
 ## Ficha `sub_div_001` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:7d486525f2cb · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:7d486525f2cb · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 1. Objeto de la Ley.
 1. Las mujeres y los hombres son iguales en dignidad humana, e iguales en derechos y deberes. Esta Ley tiene por objeto hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, en particular mediante la eliminación de la discriminación de la mujer, sea cual fuere su circunstancia o condición, en cualesquiera de los ámbitos de la vida y, singularmente, en las esferas política, civil, laboral, económica, social y cultural para, en el desarrollo de los artículos 9.2 y 14 de la Constitución, alcanzar una sociedad más democrática, más justa y más solidaria.
@@ -49,7 +49,7 @@ Artículo 11. Acciones positivas.
 2. También las personas físicas y jurídicas privadas podrán adoptar este tipo de medidas en los términos establecidos en la presente Ley.
 
 ## Ficha `sub_div_002` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:6c0c7fe6008d · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:6c0c7fe6008d · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 12. Tutela judicial efectiva.
 1. Cualquier persona podrá recabar de los tribunales la tutela del derecho a la igualdad entre mujeres y hombres, de acuerdo con lo establecido en el artículo 53.2 de la Constitución, incluso tras la terminación de la relación en la que supuestamente se ha producido la discriminación.
@@ -102,7 +102,7 @@ f) Revisar y, en su caso, adecuar las definiciones estadísticas existentes con 
 Sólo excepcionalmente, y mediante informe motivado y aprobado por el órgano competente, podrá justificarse el incumplimiento de alguna de las obligaciones anteriormente especificadas.
 
 ## Ficha `sub_div_003` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:313b2d6b7d3f · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:313b2d6b7d3f · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 21. Colaboración entre las Administraciones públicas.
 1. La Administración General del Estado y las Administraciones de las Comunidades Autónomas cooperarán para integrar el derecho de igualdad entre mujeres y hombres en el ejercicio de sus respectivas competencias y, en especial, en sus actuaciones de planificación. En el seno de la Conferencia Sectorial de la Mujer podrán adoptarse planes y programas conjuntos de actuación con esta finalidad.
@@ -143,7 +143,7 @@ e) Adoptar medidas de acción positiva a la creación y producción artística e
 f) En general y al amparo del artículo 11 de la presente Ley, todas las acciones positivas necesarias para corregir las situaciones de desigualdad en la producción y creación intelectual artística y cultural de las mujeres.
 
 ## Ficha `sub_div_004` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:946a16c50d9c · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:946a16c50d9c · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 27. Integración del principio de igualdad en la política de salud.
 1. Las políticas, estrategias y programas de salud integrarán, en su formulación, desarrollo y evaluación, las distintas necesidades de mujeres y hombres y las medidas necesarias para abordarlas adecuadamente.
@@ -185,7 +185,7 @@ Artículo 32. Política española de cooperación para el desarrollo.
 3. La Administración española planteará un proceso progresivo, a medio plazo, de integración efectiva del principio de igualdad y del enfoque de género en desarrollo (GED), en todos los niveles de su gestión, que haga posible y efectiva la aplicación de la Estrategia Sectorial de Igualdad entre mujeres y hombres, que contemple actuaciones específicas para alcanzar la transversalidad en las actuaciones de la cooperación española, y la promoción de medidas de acción positiva que favorezcan cambios significativos en la implantación del principio de igualdad, tanto dentro de la Administración como en el mandato de desarrollo de la propia cooperación española.
 
 ## Ficha `sub_div_005` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:4e085e5156a2 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:4e085e5156a2 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 33. Contratos de las Administraciones públicas.
 Las Administraciones públicas, en el ámbito de sus respectivas competencias, a través de sus órganos de contratación y, en relación con la ejecución de los contratos que celebren, podrán establecer condiciones especiales con el fin de promover la igualdad entre mujeres y hombres en el mercado de trabajo, de acuerdo con lo establecido en la legislación de contratos del sector público.
@@ -235,7 +235,7 @@ Artículo 42. Programas de mejora de la empleabilidad de las mujeres.
 2. Los Programas de inserción laboral activa comprenderán todos los niveles educativos y edad de las mujeres, incluyendo los de Formación Profesional, Escuelas Taller y Casas de Oficios, dirigidos a personas en desempleo, se podrán destinar prioritariamente a colectivos específicos de mujeres o contemplar una determinada proporción de mujeres.
 
 ## Ficha `sub_div_006` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:fbca8202b9ac · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:fbca8202b9ac · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 43. Promoción de la igualdad en la negociación colectiva.
 De acuerdo con lo establecido legalmente, mediante la negociación colectiva se podrán establecer medidas de acción positiva para favorecer el acceso de las mujeres al empleo y la aplicación efectiva del principio de igualdad de trato y no discriminación en las condiciones de trabajo entre mujeres y hombres.
@@ -276,7 +276,7 @@ Téngase en cuenta que esta modificación del apartado 2, y los apartados añadi
 Se modifica el apartado 2 y se añaden del 4 al 6 por el art. 1.2 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a1 Téngase en cuenta que esta modificación se aplicará paulatinamente en la forma establecida por la disposición transitoria décima segunda de la presente norma, añadida por el art. 1.3 del citado Real Decreto-ley 6/2019.
 
 ## Ficha `sub_div_007` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:85f4543a01a6 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:85f4543a01a6 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 47. Transparencia en la implantación del plan de igualdad.
 Se garantiza el acceso de la representación legal de los trabajadores y trabajadoras o, en su defecto, de los propios trabajadores y trabajadoras, a la información sobre el contenido de los Planes de igualdad y la consecución de sus objetivos.
@@ -323,7 +323,7 @@ Artículo 55. Informe de impacto de género en las pruebas de acceso al empleo p
 La aprobación de convocatorias de pruebas selectivas para el acceso al empleo público deberá acompañarse de un informe de impacto de género, salvo en casos de urgencia y siempre sin perjuicio de la prohibición de discriminación por razón de sexo.
 
 ## Ficha `sub_div_008` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:c04d767ba0ba · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:c04d767ba0ba · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 56. Permisos y beneficios de protección a la maternidad y la conciliación de la vida personal, familiar y laboral.
 Sin perjuicio de las mejoras que pudieran derivarse de acuerdos suscritos entre la Administración General del Estado o los organismos públicos vinculados o dependientes de ella con los representantes del personal al servicio de la Administración Pública, la normativa aplicable a los mismos establecerá un régimen de excedencias, reducciones de jornada, permisos u otros beneficios con el fin de proteger la maternidad y facilitar la conciliación de la vida personal, familiar y laboral. Con la misma finalidad se reconocerá un permiso de paternidad, en los términos que disponga dicha normativa.
@@ -368,7 +368,7 @@ Las normas referidas al personal al servicio de las administraciones públicas e
 Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 10.4 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 ## Ficha `sub_div_009` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:16ebae36f187 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:16ebae36f187 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 67. Respeto del principio de igualdad.
 Las normas reguladoras de las Fuerzas y Cuerpos de Seguridad del Estado promoverán la igualdad efectiva entre mujeres y hombres, impidiendo cualquier situación de discriminación profesional, especialmente, en el sistema de acceso, formación, ascensos, destinos y situaciones administrativas.
@@ -421,14 +421,14 @@ d) Fomentar el conocimiento por el personal del Departamento del alcance y signi
 e) Velar por el cumplimiento de esta Ley y por la aplicación efectiva del principio de igualdad.
 
 ## Ficha `sub_div_010` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:0b6dee0e9365 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:0b6dee0e9365 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 78. Consejo de Participación de la Mujer.
 1. Se crea el Consejo de Participación de la Mujer, como órgano colegiado de consulta y asesoramiento, con el fin esencial de servir de cauce para la participación de las mujeres en la consecución efectiva del principio de igualdad de trato y de oportunidades entre mujeres y hombres, y la lucha contra la discriminación por razón de sexo.
 2. Reglamentariamente, se establecerán su régimen de funcionamiento, competencias y composición, garantizándose, en todo caso, la participación del conjunto de las Administraciones públicas y de las asociaciones y organizaciones de mujeres de ámbito estatal.
 
 ## Ficha `sub_div_011` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:e27631bee483 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:e27631bee483 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 1. Objeto de la Ley.
 1. La presente Ley tiene por objeto actuar contra la violencia que, como manifestación de la discriminación, la situación de desigualdad y las relaciones de poder de los hombres sobre las mujeres, se ejerce sobre éstas por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.
@@ -463,7 +463,7 @@ La Delegación del Gobierno contra la Violencia de Género, oída la Comisión a
 Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_012` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:170f530c892a · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:170f530c892a · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 4. Principios y valores del sistema educativo.
 1. El sistema educativo español incluirá entre sus fines la formación en el respeto de los derechos y libertades fundamentales y de la igualdad entre hombres y mujeres, así como en el ejercicio de la tolerancia y de la libertad dentro de los principios democráticos de convivencia.
@@ -512,7 +512,7 @@ Los medios de comunicación fomentarán la protección y salvaguarda de la igual
 La difusión de informaciones relativas a la violencia sobre la mujer garantizará, con la correspondiente objetividad informativa, la defensa de los derechos humanos, la libertad y dignidad de las mujeres víctimas de violencia y de sus hijos. En particular, se tendrá especial cuidado en el tratamiento gráfico de las informaciones.
 
 ## Ficha `sub_div_013` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:1483e44c0f06 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:1483e44c0f06 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 15. Sensibilización y formación.
 1. Las Administraciones sanitarias, en el seno del Consejo Interterritorial del Sistema Nacional de Salud, promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género y propondrán las medidas que estimen necesarias a fin de optimizar la contribución del sector sanitario en la lucha contra este tipo de violencia.
@@ -542,7 +542,7 @@ Dicha información comprenderá las medidas contempladas en esta ley relativas a
 Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_014` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:4b1fe92e1c3b · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:4b1fe92e1c3b · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 19. Derecho a la atención integral.
 1. Las mujeres víctimas de violencia de género tienen derecho a servicios sociales de atención, de emergencia, de apoyo y acogida y de recuperación integral. La organización de estos servicios por parte de las comunidades autónomas y las Corporaciones Locales responderá a los principios de atención permanente, actuación urgente, especialización de prestaciones y multidisciplinariedad profesional.
@@ -568,7 +568,7 @@ Artículo 19 bis. Derecho a la atención sanitaria.
 Se añade, con efectos desde el 7 de octubre de 2022, por la disposición final 9.5 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_015` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:8d0f2a6b8225 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:8d0f2a6b8225 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 20. Asistencia jurídica.
 1. Las víctimas de violencia de género tienen derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, y a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida. En estos supuestos, una misma dirección letrada deberá asumir la defensa de la víctima, siempre que con ello se garantice debidamente su derecho de defensa. Este derecho asistirá también a los causahabientes en caso de fallecimiento de la víctima, siempre que no fueran partícipes en los hechos. En todo caso, se garantizará la defensa jurídica, gratuita y especializada de forma inmediata a todas las víctimas de violencia de género que lo soliciten.
@@ -590,7 +590,7 @@ A los efectos de lo previsto en el párrafo anterior, se tomará una base de cot
 Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.6 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_016` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:d1ffe609e74f · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:d1ffe609e74f · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 22. Programa específico de empleo.
 1. En el marco de los planes anuales de empleo a los que se refiere el artículo 11 del texto refundido de la Ley de Empleo, aprobado por Real Decreto Legislativo 3/2015, de 23 de octubre, se desarrollará un programa de acción específico para las víctimas de violencia de género inscritas como demandantes de empleo.
@@ -629,7 +629,7 @@ Las víctimas de violencia de género tienen derecho a la reparación, lo que co
 Se añade, con efectos desde el 7 de octubre de 2022, por la disposición final 9.9 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_017` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:5112b30cf662 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:5112b30cf662 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 28 ter. Medidas para garantizar el derecho a la reparación.
 1. Las víctimas de violencia de género tienen derecho a la reparación, lo que comprende la indemnización a la que se refiere el apartado siguiente, las medidas necesarias para su completa recuperación física, psíquica y social, las acciones de reparación simbólica y las garantías de no repetición.
@@ -658,7 +658,7 @@ Artículo 30. Observatorio Estatal de Violencia sobre la Mujer.
 3. Reglamentariamente se determinarán sus funciones, su régimen de funcionamiento y su composición, en la que se garantizará, en todo caso, la participación de las Comunidades Autónomas, las entidades locales, los agentes sociales, las asociaciones de consumidores y usuarios, y las organizaciones de mujeres con implantación en todo el territorio del Estado así como de las organizaciones empresariales y sindicales más representativas.
 
 ## Ficha `sub_div_018` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:e3bb202f03b4 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:e3bb202f03b4 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 31. Fuerzas y Cuerpos de Seguridad.
 1. El Gobierno establecerá, en las Fuerzas y Cuerpos de Seguridad del Estado, unidades especializadas en la prevención de la violencia de género y en el control de la ejecución de las medidas judiciales adoptadas.
@@ -697,7 +697,7 @@ Se modifica el artículo 148 del Código Penal que queda redactado de la siguien
 5.º Si la víctima fuera una persona especialmente vulnerable que conviva con el autor.»
 
 ## Ficha `sub_div_019` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:44637e902ec0 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:44637e902ec0 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 37. Protección contra los malos tratos.
 El artículo 153 del Código Penal, queda redactado como sigue:
@@ -725,7 +725,7 @@ No obstante lo previsto en los párrafos anteriores, el Juez o Tribunal, razoná
 Redactado conforme a la corrección de errores del BOE núm. 87, del 12 de abril de 2005. Ref. BOE-A-2005-5835
 
 ## Ficha `sub_div_020` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:52547170b507 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:52547170b507 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 40. Quebrantamiento de condena.
 Se modifica el artículo 468 del Código Penal que queda redactado de la siguiente forma:
@@ -752,7 +752,7 @@ Se adiciona un artículo 87 bis en la Ley Orgánica 6/1985, de 1 de julio, del P
 4. En los partidos judiciales en que exista un solo Juzgado de Primera Instancia e Instrucción será éste el que asuma el conocimiento de los asuntos a que se refiere el artículo 87 ter de esta Ley.»
 
 ## Ficha `sub_div_021` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:5b1a8bdac267 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:5b1a8bdac267 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 44. Competencia.
 Se adiciona un artículo 87 ter en la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, con la siguiente redacción:
@@ -795,7 +795,7 @@ Se modifica el apartado 1 del artículo 4 de la Ley 38/1988, de 28 de diciembre,
 No obstante lo anterior, y atendidas las circunstancias geográficas, de ubicación y población, podrán crearse Juzgados de Violencia sobre la Mujer que atiendan a más de un partido judicial.»
 
 ## Ficha `sub_div_022` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:c2336b84f2c2 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:c2336b84f2c2 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 49. Sede de los Juzgados.
 Se modifica el artículo 9 de la Ley 38/1988, de 28 de diciembre, de Demarcación y Planta Judicial, que queda redactado de la siguiente forma:
@@ -841,7 +841,7 @@ Se adiciona un nuevo apartado 5 al artículo 962 de la Ley de Enjuiciamiento Cri
 A estos efectos el Consejo General del Poder Judicial, de acuerdo con lo establecido en el artículo 110 de la Ley Orgánica del Poder Judicial, dictará los Reglamentos oportunos para asegurar esta coordinación.»
 
 ## Ficha `sub_div_023` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:5c2a1bcf1c57 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:5c2a1bcf1c57 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 57. Pérdida de la competencia objetiva cuando se produzcan actos de violencia sobre la mujer.
 Se adiciona un nuevo artículo 49 bis en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, cuya redacción es la siguiente:
@@ -858,7 +858,7 @@ En estos supuestos no serán de aplicación las restantes normas de esta secció
 Redactados los apartados 1, 2 y 3 conforme a la corrección de errores del BOE núm. 87, del 12 de abril de 2005. Ref. BOE-A-2005-5835
 
 ## Ficha `sub_div_024` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:cc43ee5213a5 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:cc43ee5213a5 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 58. Competencias en el orden penal.
 Se modifica el artículo 14 de la Ley de Enjuiciamiento Criminal, que queda redactado de la siguiente forma:
@@ -892,7 +892,7 @@ Artículo 62. De la orden de protección.
 Recibida la solicitud de adopción de una orden de protección, el Juez de Violencia sobre la Mujer y, en su caso, el Juez de Guardia, actuarán de conformidad con lo dispuesto en el artículo 544 ter de la Ley de Enjuiciamiento Criminal.
 
 ## Ficha `sub_div_025` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:2c243b3dafa2 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:2c243b3dafa2 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 63. De la protección de datos y las limitaciones a la publicidad.
 1. En las actuaciones y procedimientos relacionados con la violencia de género se protegerá la intimidad de las víctimas; en especial, sus datos personales, los de sus descendientes y los de cualquier otra persona que esté bajo su guarda o custodia.
@@ -928,7 +928,7 @@ Artículo 69. Mantenimiento de las medidas de protección y seguridad.
 Las medidas de este capítulo podrán mantenerse tras la sentencia definitiva y durante la tramitación de los eventuales recursos que correspondiesen. En este caso, deberá hacerse constar en la sentencia el mantenimiento de tales medidas.
 
 ## Ficha `sub_div_026` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:6131ba68b0c2 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:6131ba68b0c2 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 70. Funciones del Fiscal contra la Violencia sobre la Mujer.
 Se añade un artículo 18 quáter en la Ley 50/1981, de 30 de diciembre, reguladora del Estatuto Orgánico del Ministerio Fiscal, con la siguiente redacción:
@@ -957,7 +957,7 @@ Para la cobertura de estas plazas será preciso, con carácter previo a la propu
 Redactado conforme a la corrección de errores del BOE núm. 87, del 12 de abril de 2005. Ref. BOE-A-2005-5835
 
 ## Ficha `sub_div_027` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:26698c8d2bbd · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:26698c8d2bbd · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 1. Objeto de la ley.
 1. La presente ley tiene por objeto garantizar y promover el derecho a la igualdad de trato y no discriminación, respetar la igual dignidad de las personas en desarrollo de los artículos 9.2, 10 y 14 de la Constitución.
@@ -1004,7 +1004,7 @@ En consecuencia, queda prohibida toda disposición, conducta, acto, criterio o p
 4. En las políticas contra la discriminación se tendrá en cuenta la perspectiva de género y se prestará especial atención a su impacto en las mujeres y las niñas como obstáculo al acceso a derechos como la educación, el empleo, la salud, el acceso a la justicia y el derecho a una vida libre de violencias, entre otros.
 
 ## Ficha `sub_div_028` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:29bcef69d1f5 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:29bcef69d1f5 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 5. Derechos a la información y al asesoramiento de las personas víctimas de discriminación.
 1. Todas las personas víctimas de discriminación, con independencia de su origen, religión, edad, o cualquier otra condición o circunstancia personal o social, independientemente de su situación administrativa en el Estado español, tienen garantizados los derechos reconocidos en esta ley.
@@ -1044,7 +1044,7 @@ La interpretación del contenido de esta ley, así como la actuación de los pod
 Para los efectos del apartado anterior, cuando se presenten diferentes interpretaciones, se deberá preferir aquella que proteja con mayor eficacia a las personas o a los grupos que sean afectados por conductas discriminatorias o intolerantes. La presente ley consagra los niveles mínimos de protección y no perjudica las disposiciones más favorables establecidas en otras normas, debiendo prevalecer el régimen jurídico que mejor garantice la no discriminación.
 
 ## Ficha `sub_div_029` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:4a0ed7d6c8e1 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:4a0ed7d6c8e1 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 8. Inducción, orden o instrucción de discriminar o de cometer una acción de intolerancia.
 Es discriminatoria toda inducción, orden o instrucción de discriminar o de cometer una acción de intolerancia por cualquiera de las causas establecidas en esta ley.
@@ -1076,7 +1076,7 @@ Artículo 12. Derecho a la igualdad de trato, a la no discriminación e intolera
 3. Los poderes públicos promoverán, fomentarán y apoyarán a las organizaciones sociales en las actividades de celebración de fechas conmemorativas, actos y eventos que contribuyan a promover los derechos humanos, la igualdad, la libertad, la tolerancia y la no discriminación, así como la incorporación de códigos deontológicos congruentes con estos valores.
 
 ## Ficha `sub_div_030` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:a462dee4f2d3 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:a462dee4f2d3 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 13. Derecho a la igualdad de trato y no discriminación en la educación.
 1. Las administraciones educativas, en el marco de sus respectivas competencias, tomarán medidas efectivas para la supresión de estereotipos y garantizarán la ausencia de cualquier forma de discriminación por razón de las causas previstas en esta ley, y en todo caso, en los criterios y prácticas sobre admisión y permanencia en el uso y disfrute de los servicios educativos, con independencia de la titularidad de los centros que los imparten.
@@ -1103,7 +1103,7 @@ Las administraciones públicas, en el ámbito de sus competencias, garantizarán
 A efectos de lo dispuesto en el párrafo anterior, los planes y programas sobre servicios sociales procurarán la atención prioritaria de los grupos especialmente vulnerables, con especial atención a la situación de las mujeres y las niñas. Estos planes incluirán programas de formación profesional que promuevan un enfoque de diversidad e igualdad de trato, que ayude a identificar situaciones de discriminación múltiple e interseccional, poniendo especial atención para establecer mecanismos que eviten excluir a las personas con una situación socioeconómica más débil o que se encuentren en situación de sinhogarismo u otras consecuencias derivadas de su situación de pobreza.
 
 ## Ficha `sub_div_031` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:a73d24301788 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:a73d24301788 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 17. Derecho a la igualdad de trato y no discriminación en la oferta al público de bienes y servicios.
 1. Las administraciones públicas, las entidades, empresas o particulares que ofrezcan al público bienes y servicios, en el marco de una actividad comercial o profesional, tales como servicios financieros, de transporte, formación, ocio o similares, no podrán discriminar en el acceso a los mismos por las causas mencionadas en el artículo 2 de la presente ley.
@@ -1137,7 +1137,7 @@ Las administraciones públicas competentes desarrollarán las medidas necesarias
 Redactado el apartado 3 conforme a la corrección de errores, publicada en BOE núm. 224, de 17 de septiembre de 2022. Ref. BOE-A-2022-15169
 
 ## Ficha `sub_div_032` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:b2baa8d73571 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:b2baa8d73571 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 22. Medios de comunicación social y publicidad, internet y redes sociales.
 1. Todos los medios de comunicación social respetarán el derecho a la igualdad de trato, evitando toda forma de discriminación en el tratamiento y formato accesible de la información, en sus contenidos y su programación.
@@ -1171,7 +1171,7 @@ Artículo 28. Tutela judicial del derecho a la igualdad de trato y no discrimina
 La tutela judicial frente a las vulneraciones del derecho a la igualdad de trato y no discriminación comprenderá, en los términos establecidos por las leyes procesales, la adopción de todas las medidas necesarias para poner fin a la discriminación de que se trate y, en particular, las dirigidas al cese inmediato de la discriminación, pudiendo acordar la adopción de medidas cautelares dirigidas a la prevención de violaciones inminentes o ulteriores, la indemnización de los daños y perjuicios causados y el restablecimiento de la persona perjudicada en el pleno ejercicio de su derecho, con independencia de su nacionalidad, de si son mayores o menores de edad o de si disfrutan o no de residencia legal.
 
 ## Ficha `sub_div_033` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:4413de632cd2 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:4413de632cd2 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 29. Legitimación para la defensa del derecho a la igualdad de trato y no discriminación.
 1. Sin perjuicio de la legitimación individual de las personas afectadas, los partidos políticos, los sindicatos, las asociaciones profesionales de trabajadores autónomos, las organizaciones de personas consumidoras y usuarias y las asociaciones y organizaciones legalmente constituidas que tengan entre sus fines la defensa y promoción de los derechos humanos estarán legitimadas, en los términos establecidos por las leyes procesales, para defender los derechos e intereses de las personas afiliadas o asociadas o usuarias de sus servicios en procesos judiciales civiles, contencioso-administrativos y sociales, siempre que cuenten con su autorización expresa.
@@ -1202,7 +1202,7 @@ Las empresas podrán hacer uso publicitario de sus acciones de responsabilidad e
 4. Los poderes públicos promoverán la enseñanza, formación y sensibilización en los valores democráticos, constitucionales y de los derechos humanos encaminados a erradicar prejuicios, conocimientos defectuosos, adoctrinamientos, fanatismos o radicalizaciones que alimenten la discriminación o la intolerancia, así como las conductas de estigmatización, hostilidad, odio y violencia, fortaleciendo comportamientos inspirados en el reconocimiento de la dignidad intrínseca de las personas, la igualdad, la libertad, la solidaridad, la justicia, la tolerancia, la no violencia, el pluralismo y la interculturalidad.
 
 ## Ficha `sub_div_034` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:fb6d55b93b1c · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:fb6d55b93b1c · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 34. Estrategia Estatal para la Igualdad de Trato y la No Discriminación.
 1. La Estrategia Estatal para la Igualdad de Trato y la No Discriminación es el instrumento principal de colaboración territorial de la Administración del Estado para el impulso, desarrollo y coordinación de las políticas y los objetivos generales de su competencia establecidos en esta ley, sin perjuicio y respetando las competencias del marco estatutario de las comunidades autónomas.
@@ -1231,7 +1231,7 @@ Artículo 36. Estadísticas y estudios.
 En todo caso, los datos de carácter personal obtenidos en el ámbito de las actuaciones a las que se refiere este artículo, deben cumplir la legislación reguladora de la protección de datos personales y, en su caso, quedarán protegidos por secreto estadístico y no podrán ser objeto de comunicación a terceros salvo en los casos expresamente establecidos en la legislación de protección de datos de carácter personal.
 
 ## Ficha `sub_div_035` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:e24f7430742e · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:e24f7430742e · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 37. Subvenciones públicas y contratación.
 1. Las administraciones públicas, en los planes estratégicos de subvenciones que adopten en el ejercicio de sus competencias, determinarán los ámbitos en que las bases reguladoras de las mismas deban incluir la valoración de actuaciones para la efectiva consecución de la igualdad de trato y no discriminación por parte de las entidades solicitantes.
@@ -1248,7 +1248,7 @@ Artículo 39. Diálogo con las organizaciones no gubernamentales.
 La Administración General del Estado, las Administraciones de las comunidades autónomas y ciudades con Estatuto de Autonomía y las entidades locales fomentarán el diálogo con las organizaciones no gubernamentales que tengan un interés legítimo en contribuir a la lucha contra la discriminación y la intolerancia, con el fin de promover el principio de igualdad de trato y el valor de la tolerancia.
 
 ## Ficha `sub_div_036` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:ae1085a20e53 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:ae1085a20e53 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 40. Creación y funciones.
 Se crea, en el ámbito de la Administración del Estado, la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, como autoridad independiente encargada de proteger y promover la igualdad de trato y no discriminación de las personas por razón de las causas y en los ámbitos competencia del Estado previstos en esta ley, tanto en el sector público como en el privado. La Autoridad Independiente para la Igualdad de Trato y la No Discriminación realizará las siguientes funciones:
@@ -1275,7 +1275,7 @@ q) Participar en el Consejo para la Promoción de la Igualdad de Trato y No Disc
 r) Cualquier otra que le sea atribuida por ley o reglamentariamente.
 
 ## Ficha `sub_div_037` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:f4fb5d957fed · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:f4fb5d957fed · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 41. Naturaleza, régimen jurídico, organización y funcionamiento.
 1. La Autoridad Independiente para la Igualdad de Trato y la No Discriminación es una entidad de derecho público, de las previstas en el artículo 109 de la Ley 40/2015 de 1 de octubre, de Régimen Jurídico del Sector Público, dotada de personalidad jurídica propia y plena capacidad pública y privada, que actúa para el cumplimiento de sus fines con plena independencia y autonomía funcional respecto de las administraciones públicas.
@@ -1288,7 +1288,7 @@ El cese será acordado por el Gobierno mediante Real Decreto a propuesta de la p
 A la persona titular de la Autoridad Independiente le será de aplicación el régimen de conflictos de intereses y de incompatibilidades previstos en la legislación vigente para los Altos Cargos de la Administración General del Estado.
 
 ## Ficha `sub_div_038` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:bb504eec6ea0 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:bb504eec6ea0 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 42. Personal y recursos económicos.
 1. El personal al servicio de la Autoridad Independiente será, con carácter general, funcionario de carrera de las administraciones públicas o, en su caso, personal laboral procedente de organismos nacionales o internacionales con funciones en materia de igualdad de trato y no discriminación.
@@ -1322,7 +1322,7 @@ Artículo 45. Relación con el Defensor del Pueblo.
 2. La Autoridad Independiente para la Igualdad de Trato y la No Discriminación podrá celebrar convenios de colaboración con el Defensor del Pueblo u órganos similares de las comunidades autónomas para establecer los mecanismos de cooperación que se consideren oportunos.
 
 ## Ficha `sub_div_039` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:8672bcdac012 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:8672bcdac012 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 46. Objeto y ámbito de aplicación.
 1. El presente Título tiene por objeto establecer el régimen de infracciones y sanciones que garantizan las condiciones básicas en materia de igualdad de trato y no discriminación. Este régimen de condiciones básicas podrá ser objeto de desarrollo y tipificación específica, en el ámbito de sus competencias, por la legislación autonómica, siendo de aplicación supletoria lo dispuesto en materia de potestad sancionadora en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, y en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
@@ -1357,7 +1357,7 @@ c) Las infracciones muy graves, con multas, en su grado mínimo, de 40.001 a 100
 3. La recaudación obtenida del cobro de las multas contempladas en el punto 1 de este artículo, será invertida en la promoción de sensibilización para la igualdad de trato y no discriminación y lucha contra la intolerancia.
 
 ## Ficha `sub_div_040` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:a67e6ac38dee · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:a67e6ac38dee · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 49. Criterios de graduación de las sanciones.
 1. La multa y la sanción accesoria, en su caso, impuesta por el órgano administrativo sancionador deberá guardar la debida adecuación y proporcionalidad con la gravedad del hecho constitutivo de la infracción, y el importe de la multa deberá fijarse de modo que al infractor no le resulte más beneficioso su abono que la comisión de la infracción. En todo caso, las sanciones se aplicarán en su grado mínimo, medio o máximo con arreglo a los siguientes criterios:
@@ -1392,7 +1392,7 @@ Si de la instrucción del procedimiento sancionador correspondiente resultase re
 En estos casos, el procedimiento se iniciará siempre de oficio, y el órgano competente para resolver el procedimiento será la persona titular del Ministerio competente por razón de la materia en el ámbito objetivo de aplicación de la ley en el que se haya cometido la conducta infractora, si bien cuando se trate de infracciones muy graves, y el importe de la sanción impuesta exceda los 300.000 euros, se requerirá acuerdo del Consejo de Ministros.
 
 ## Ficha `sub_div_041` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
-<!-- hash:ba0edee64111 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:ba0edee64111 · fuente: BOE legislación consolidada BOE-A-2022-11589 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 53. Información, atención y medidas de apoyo a las víctimas de discriminación e intolerancia.
 1. Los poderes públicos garantizarán la información a las víctimas, a través de servicios telemáticos y presenciales, para realizar una atención integral y multidisciplinar, a las víctimas de agresiones, actos de intolerancia o incidentes de odio y de conductas discriminatorias por cualquiera de las causas previstas en la ley.
@@ -1404,7 +1404,7 @@ Artículo 54. Campañas y apoyo a las organizaciones de víctimas y a las entida
 2. Los poderes públicos diseñarán y pondrán en marcha en los centros escolares, integrado en el Plan de Convivencia de los centros docentes, un protocolo específico para la alerta, identificación, asistencia y protección en el caso de acoso escolar en relación con las actitudes de discriminación, de intolerancia e incidentes de odio por cualquiera de las causas que se mencionan en los artículos de esta ley.
 
 ## Ficha `sub_div_042` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:86a5dd40f090 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:86a5dd40f090 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 1. Objeto.
 1. Esta Ley tiene por finalidad garantizar y promover el derecho a la igualdad real y efectiva de las personas lesbianas, gais, trans, bisexuales e intersexuales (en adelante, LGTBI), así como de sus familias.
@@ -1415,7 +1415,7 @@ Artículo 2. Ámbito de aplicación.
 Esta Ley será de aplicación a toda persona física o jurídica, de carácter público o privado, que resida, se encuentre o actúe en territorio español, cualquiera que fuera su nacionalidad, origen racial o étnico, religión, domicilio, residencia, edad, estado civil o situación administrativa, en los términos y con el alcance que se contemplan en esta ley y en el resto del ordenamiento jurídico.
 
 ## Ficha `sub_div_043` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:b24c6b89bb7e · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:b24c6b89bb7e · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 3. Definiciones.
 A los efectos de esta ley, se entiende por:
@@ -1454,7 +1454,7 @@ Artículo 6. Divulgación y sensibilización.
 Los poderes públicos, en el ámbito de sus competencias, promoverán campañas de sensibilización, divulgación y fomento del respeto a la diversidad en materia de orientación sexual, identidad sexual, expresión de género y características sexuales y a la diversidad familiar, dirigidas a toda la sociedad, y en especial en los ámbitos donde la discriminación afecte a sectores de población más vulnerables.
 
 ## Ficha `sub_div_044` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:0f38c35f7280 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:0f38c35f7280 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 7. Estadísticas y estudios.
 1. Los poderes públicos, en el ámbito de sus competencias, impulsarán la realización de estudios y encuestas sobre la situación de las personas LGTBI que permitan profundizar en la naturaleza y el alcance de las principales situaciones de discriminación que les afectan y registrar su evolución a lo largo del tiempo.
@@ -1487,7 +1487,7 @@ Artículo 11. Empleo público.
 Las Administraciones públicas, en el ámbito de sus competencias, garantizarán los derechos reconocidos en esta ley para el conjunto del personal a su servicio, e implantarán medidas para la promoción y defensa de la igualdad de trato y no discriminación de las personas LGTBI en el acceso al empleo público y carrera profesional, previa negociación con las organizaciones sindicales de conformidad con la normativa aplicable.
 
 ## Ficha `sub_div_045` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:80954ad4754c · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:80954ad4754c · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 12. Formación del personal al servicio de las Administraciones públicas.
 1. Las Administraciones públicas, en el ámbito de sus competencias, continuarán impartiendo formación inicial y continuada al personal a su servicio sobre diversidad en materia de orientación sexual, identidad sexual, expresión de género y características sexuales, sobre diversidad familiar y sobre igualdad y no discriminación de las personas LGTBI, que garantice su adecuada sensibilización y correcta actuación, dedicando especial atención al personal que presta sus servicios en los ámbitos de la salud, la educación, la juventud, las personas mayores, las familias, los servicios sociales, el empleo, la justicia, las fuerzas y cuerpos de seguridad, las fuerzas armadas, la diplomacia, el ocio, la cultura, el deporte y la comunicación.
@@ -1522,7 +1522,7 @@ e) Aprobar y desarrollar protocolos que faciliten la detección y comunicación 
 2. Sin perjuicio del proceso de actualización de la cartera común de servicios del Sistema Nacional de Salud, cuando las prestaciones de la misma sean las técnicas de reproducción humana asistida, se garantizará el acceso a estas técnicas a mujeres lesbianas, mujeres bisexuales y mujeres sin pareja en condiciones de igualdad con el resto de mujeres, y asimismo a las personas trans con capacidad de gestar, sin discriminación por motivos de identidad sexual.
 
 ## Ficha `sub_div_046` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:32680d9acfc4 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:32680d9acfc4 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 17. Prohibición de terapias de conversión.
 Se prohíbe la práctica de métodos, programas y terapias de aversión, conversión o contracondicionamiento, en cualquier forma, destinados a modificar la orientación o identidad sexual o la expresión de género de las personas, incluso si cuentan con el consentimiento de la persona interesada o de su representante legal.
@@ -1559,7 +1559,7 @@ c) El conocimiento de las especiales circunstancias del acoso y la violencia esc
 d) El funcionamiento de los protocolos de actuación que deben establecerse de conformidad con el artículo 34 de la Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia.
 
 ## Ficha `sub_div_047` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:d883c550cb62 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:d883c550cb62 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 23. Material didáctico respetuoso con la diversidad LGTBI.
 Las Administraciones educativas, en el ámbito de sus respectivas competencias, fomentarán el respeto a la diversidad sexual, de género y familiar en los materiales escolares, así como la introducción de referentes positivos LGTBI en los mismos, de manera natural, respetuosa y transversal, en todos los niveles de estudios y de acuerdo con las materias y edades.
@@ -1597,7 +1597,7 @@ Las Administraciones públicas, en el ámbito de sus competencias, adoptarán la
 Los servicios públicos de protección y de ciberseguridad desarrollarán campañas de concienciación en materia de ciberseguridad y prevención del ciberacoso para la ciudadanía, así como protocolos especiales de atención en casos de ciberacoso a las personas menores de edad y jóvenes LGTBI.
 
 ## Ficha `sub_div_048` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:9986a1fd819e · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:9986a1fd819e · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 30. Protección frente a la discriminación de las familias LGTBI.
 Las Administraciones públicas, en el marco de sus competencias, promoverán políticas activas de equiparación de derechos, de apoyo, de sensibilización y de visibilización de la orientación sexual, identidad sexual, expresión de género, características sexuales y diversidad familiar de las personas LGTBI.
@@ -1636,7 +1636,7 @@ Artículo 37. Familias del personal LGTBI del servicio exterior.
 3. La Administración General del Estado velará por que ninguna persona que se encuentre realizando una labor en el extranjero en nombre de la Administración pública de forma permanente, temporal u ocasional, o sus familiares, sea víctima de ningún trato LGTBIfóbico, dentro de los límites que establece el ordenamiento jurídico español.
 
 ## Ficha `sub_div_049` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:2efab22bf4e9 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:2efab22bf4e9 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 38. Protección internacional.
 1. A fin de proporcionar una adecuada tramitación de las solicitudes de protección internacional que, eventualmente, se presenten por personas LGTBI, así como por los familiares que les acompañen, el personal al servicio de las Administraciones públicas que participe en alguna de las fases del procedimiento o de la acogida de solicitantes de protección internacional recibirá una formación adecuada para el tratamiento no discriminatorio de las solicitudes y de las personas solicitantes, de conformidad con lo dispuesto en la normativa reguladora de protección internacional y en atención a las previsiones recogidas en esta ley.
@@ -1676,7 +1676,7 @@ En el supuesto de desacuerdo de las personas progenitoras o representantes legal
 4. Las personas menores de catorce años y mayores de doce podrán solicitar la autorización judicial para la modificación de la mención registral del sexo en los términos del capítulo I bis del título II de la Ley 15/2015, de 2 de julio, de Jurisdicción Voluntaria.
 
 ## Ficha `sub_div_050` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:005bb583878a · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:005bb583878a · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 44. Procedimiento para la rectificación registral de la mención relativa al sexo.
 1. La rectificación de la mención registral del sexo se tramitará y acordará con sujeción a las disposiciones de esta ley y de conformidad con lo establecido en la normativa reguladora del Registro Civil para los procedimientos registrales.
@@ -1708,7 +1708,7 @@ Transcurridos seis meses desde la inscripción en el Registro Civil de la rectif
 En el caso de que, tras haberse rectificado la modificación inicial, se quisiese proceder a una nueva rectificación, habrá de seguirse el procedimiento establecido en el capítulo I ter del título II de la Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
 
 ## Ficha `sub_div_051` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:7aed685f58c8 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:7aed685f58c8 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 48. Cambio de nombre en el Registro Civil de personas menores de edad.
 Las personas trans menores de edad, hayan iniciado o no el procedimiento de rectificación de la mención relativa al sexo, tienen derecho a obtener la inscripción registral del cambio de nombre por razones de identidad sexual, cumpliendo con los requisitos establecidos en la Ley 20/2011, de 21 de julio, del Registro Civil.
@@ -1742,7 +1742,7 @@ a) Fomentar la participación de las personas trans en el diseño e implementaci
 b) Apoyar a las organizaciones sociales que incluyan entre sus objetivos la defensa de los derechos de las personas trans.
 
 ## Ficha `sub_div_052` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:39ac5102f311 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:39ac5102f311 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 54. Fomento del empleo de las personas trans.
 El Ministerio de Trabajo y Economía Social, considerando las líneas de actuación de la Estrategia estatal para la inclusión social de las personas trans, diseñará medidas de acción positiva para la mejora de la empleabilidad de las personas trans y planes específicos para el fomento del empleo de este colectivo. En la elaboración de dichas medidas o planes, se tendrán en cuenta las necesidades específicas de las mujeres trans.
@@ -1790,7 +1790,7 @@ Artículo 62. Medidas de protección frente a la discriminación y la violencia.
 4. En la protección frente a la discriminación y la violencia por LGTIfobia podrá intervenir en todo caso la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, con las competencias y funciones establecidas en la Ley 15/2022, de 12 julio, integral para la igualdad de trato y la no discriminación.
 
 ## Ficha `sub_div_053` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:e85f8cb48051 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:e85f8cb48051 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 63. Actuación administrativa contra la discriminación.
 1. Cuando una autoridad pública, con ocasión del ejercicio de sus competencias, tenga conocimiento de un supuesto de discriminación por razón de las causas previstas en esta ley deberá, si es competente, incoar el correspondiente procedimiento administrativo, en el que se podrán acordar las medidas necesarias para investigar las circunstancias del caso y adoptar las medidas oportunas y proporcionadas para su eliminación o, en caso de no serlo, comunicar estos hechos de forma inmediata a la administración competente, de acuerdo con lo establecido en las leyes administrativas.
@@ -1824,7 +1824,7 @@ Artículo 69. Medidas de protección frente a la violencia en el ámbito familia
 3. Existiendo una sentencia condenatoria por un delito de violencia doméstica, una orden de protección o cualquier otra resolución judicial que acuerde una medida cautelar en favor de la víctima, esta podrá solicitar la reordenación de su tiempo de trabajo, la movilidad geográfica y el cambio de centro de trabajo a sus empleadores, que deberán atender la solicitud en la medida de sus posibilidades organizativas.
 
 ## Ficha `sub_div_054` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:d16383227352 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:d16383227352 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 70. Personas LGTBI menores de edad.
 1. Las Administraciones públicas, en el ámbito de sus competencias, adoptarán las medidas necesarias para garantizar a las personas LGTBI menores de edad el libre desarrollo de la personalidad y la integridad física, conforme a su orientación e identidad sexual, expresión de género o características sexuales, así como las condiciones materiales y afectivas que les permitan vivir dignamente y alcanzar el máximo bienestar, valorando y considerando como primordial el interés superior de la persona menor de edad en todas las acciones y decisiones que le conciernan.
@@ -1858,7 +1858,7 @@ b) Al honor, intimidad personal y familiar y a la propia imagen, sin injerencias
 2. Al inscribir el nacimiento de las personas intersexuales, en el caso de que el parte facultativo indicara la condición intersexual de la persona recién nacida, las personas progenitoras, de común acuerdo, podrán solicitar que la mención del sexo figure en blanco por el plazo máximo de un año. Transcurrido el plazo máximo de un año, la mención del sexo será obligatoria y su inscripción habrá de ser solicitada por las personas progenitoras.
 
 ## Ficha `sub_div_055` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:1bf7e80f0c3f · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:1bf7e80f0c3f · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 75. Personas LGTBI en situación de sinhogarismo.
 1. Los poderes públicos adoptarán las medidas necesarias para la prevención del sinhogarismo entre personas LGTBI. Estas medidas tendrán como foco la detección precoz para prevenir situaciones de sinhogarismo que puedan sufrir las personas LGTBI, con especial atención a aquellas más jóvenes. Para ello, promoverán la cooperación de los ministerios y administraciones competentes para la búsqueda de soluciones y para la detección precoz del sinhogarismo en personas LGTBI.
@@ -1883,7 +1883,7 @@ Artículo 78. Plazo de resolución.
 El plazo máximo en que deberá notificarse la resolución del procedimiento sancionador será de seis meses.
 
 ## Ficha `sub_div_056` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:e588f169f697 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:e588f169f697 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 79. Infracciones.
 1. Las infracciones en materia de igualdad de trato y no discriminación por razón de orientación e identidad sexual, expresión de género o características sexuales se califican como leves, graves y muy graves, en atención a la naturaleza de la obligación incumplida.
@@ -1907,7 +1907,7 @@ h) La vulneración de la prohibición de prácticas de modificación genital en 
 i) La victimización secundaria, entendida como el incumplimiento por parte de las Administraciones públicas de las obligaciones de atención previstas en esta ley que den lugar a un nuevo daño psicológico para la víctima.
 
 ## Ficha `sub_div_057` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:66e55ac818b2 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T13:32:34.667434 -->
+<!-- hash:66e55ac818b2 · fuente: BOE legislación consolidada BOE-A-2023-5366 · ingesta: 2026-12-13T23:50:11.269153 -->
 
 Artículo 80. Sanciones y criterios de graduación.
 1. Las infracciones leves serán sancionadas con apercibimiento o con multa de 200 a 2.000 euros.

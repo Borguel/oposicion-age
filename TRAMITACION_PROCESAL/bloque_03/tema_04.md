@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 7
 
 ## Ficha `sub_div_001` — Epígrafe 1
-<!-- hash:51fad52bc64a · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_001 · ingesta: 2026-12-13T13:49:02.277871 -->
+<!-- hash:51fad52bc64a · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_001 · ingesta: 2026-12-13T22:55:05.903497 -->
 
 Epígrafe 1 — Principales funciones y utilidades
 
@@ -63,7 +63,7 @@ Los estilos son conjuntos de formatos predefinidos que se aplican a texto o pár
 Matiz: No confundir un estilo con un tema. Un tema es un conjunto de colores, fuentes y efectos que se aplican globalmente, mientras que un estilo es un formato específico para un elemento.
 
 ## Ficha `sub_div_002` — Epígrafe 1
-<!-- hash:cf7ee044c0b2 · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_002 · ingesta: 2026-12-13T13:49:02.277871 -->
+<!-- hash:cf7ee044c0b2 · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_002 · ingesta: 2026-12-13T22:55:05.903497 -->
 
 Recuerda: El estilo Normal es el predeterminado para el texto del cuerpo del documento. Se puede restablecer a los valores predeterminados de la plantilla.
 
@@ -106,7 +106,7 @@ Word 365 incluye numerosos atajos de teclado para agilizar el trabajo. Los más 
 Matiz: Algunos atajos pueden variar ligeramente según la configuración regional del teclado (por
 
 ## Ficha `sub_div_003` — Epígrafe 2
-<!-- hash:9977bfda29eb · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_003 · ingesta: 2026-12-13T13:49:02.277871 -->
+<!-- hash:9977bfda29eb · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_003 · ingesta: 2026-12-13T22:55:05.903497 -->
 
 Epígrafe 2 — Creación y estructuración del documento
 
@@ -169,7 +169,7 @@ Recuerda: Para eliminar una marca de agua, se va a Diseño > Marca de agua > Qui
 Ficha Disposición — configurar página
 
 ## Ficha `sub_div_004` — Epígrafe 2
-<!-- hash:3b52814bbfe7 · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_004 · ingesta: 2026-12-13T13:49:02.277871 -->
+<!-- hash:3b52814bbfe7 · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_004 · ingesta: 2026-12-13T22:55:05.903497 -->
 
 La ficha Disposición (anteriormente Diseño de página) contiene el grupo Configurar página, que permite ajustar los márgenes, la orientación, el tamaño del papel, las columnas, los saltos de página y sección, los números de línea y la guionización. Márgenes ofrece opciones predefinidas (Normal, Estrecho, Moderado, Ancho, etc.) y la opción de márgenes personalizados. Orientación permite elegir entre Vertical y Horizontal. Tamaño permite seleccionar el tamaño del papel (Carta, A4, Legal, etc.) o definir un tamaño personalizado. Columnas permite dividir el texto en varias columnas (una, dos, tres, etc.) con o sin línea separadora. Saltos permite insertar saltos de página, de columna y de sección (página siguiente, continuo, página par, página impar). Números de línea añade numeración a las líneas del documento. Guiones activa la separación silábica automática.
 
@@ -194,7 +194,7 @@ Matiz: La combinación de correspondencia no modifica el documento original; cre
 Recuerda: Para usar una lista de Excel como origen de datos, el archivo debe estar cerrado durante la combinación, y la primera fila debe contener los nombres de los campos.
 
 ## Ficha `sub_div_005` — Epígrafe 3-3
-<!-- hash:2d6e0c93999e · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_005 · ingesta: 2026-12-13T13:49:02.277871 -->
+<!-- hash:2d6e0c93999e · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_005 · ingesta: 2026-12-13T22:55:05.903497 -->
 
 Epígrafe 3 — Gestión, grabación, recuperación e impresión de ficheros
 
@@ -239,7 +239,7 @@ Matiz: La previsualización de impresión muestra exactamente cómo se verá el 
 Recuerda: Para imprimir solo la página actual, se selecciona "Página actual" en la sección de páginas. Para imprimir un intervalo, se escribe, por ejemplo, "1-5" o "1,3,5".
 
 ## Ficha `sub_div_006` — Epígrafe 4
-<!-- hash:addc8cbefff2 · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_006 · ingesta: 2026-12-13T13:49:02.277871 -->
+<!-- hash:addc8cbefff2 · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_006 · ingesta: 2026-12-13T22:55:05.903497 -->
 
 Epígrafe 4 — Personalización del entorno de trabajo
 
@@ -302,7 +302,7 @@ Recuerda: Para cerrar el Panel de navegación, se desmarca la casilla en la fich
 Plantillas y documentos maestros
 
 ## Ficha `sub_div_007` — Epígrafe 4
-<!-- hash:c6c9cf98776e · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_007 · ingesta: 2026-12-13T13:49:02.277871 -->
+<!-- hash:c6c9cf98776e · fuente: Copia de Temario AGE/bloque_06/tema_04/sub_div_007 · ingesta: 2026-12-13T22:55:05.903497 -->
 
 Las plantillas son archivos con extensión .dotx (o .dotm si contienen macros) que sirven como modelo para crear nuevos documentos. Al crear un documento desde Archivo > Nuevo, se pueden elegir plantillas predeterminadas (como "Informe profesional", "Currículum", "Carta") o buscar en línea. Las plantillas pueden contener texto, formato, estilos, encabezados, pies de página, y contenido predeterminado. La plantilla Normal.dotm es la plantilla predeterminada que se usa al crear un documento en blanco. Los documentos maestros son una característica avanzada (disponible en Vista de esquema) que permite dividir un documento largo en subdocumentos, cada uno almacenado en un archivo independiente. Esto facilita la colaboración y la gestión de documentos extensos como libros o tesis. Los subdocumentos se pueden expandir o contraer, y se pueden combinar en un solo documento maestro.
 

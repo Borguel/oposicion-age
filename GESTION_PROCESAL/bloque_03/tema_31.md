@@ -1,10 +1,147 @@
 # Régimen general de recursos en el proceso penal. Los recursos no devolutivos: Reforma y súplica. Recursos devolutivos: La apelación en el proceso ordinario y en el procedimiento abreviado; El recurso de queja contra la inadmisión de otro recurso y como sustitutivo de la apelación. El recurso de casación penal. La revisión penal. El recurso de rescisión de la sentencia dictada contra reos ausentes. Los recursos contra las resoluciones del Letrado de la Administración de Justicia.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_31`
-- Publicado: sí · fichas: 9
+- Publicado: sí · fichas: 12
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:0b1d7e1f49a2 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:40.775491 -->
+<!-- hash:b66defe2d8ae · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
+
+Artículo 211.
+Los recursos de reforma o de súplica contra las resoluciones de los Jueces y Tribunales se interpondrán en el plazo de los tres días siguientes a su notificación a los que sean parte en el juicio.
+En el mismo plazo se interpondrán los recursos de reposición y de revisión contra las resoluciones de los Secretarios judiciales.
+Se modifica por el art. 2.22 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 212.
+El recurso de apelación se entablará dentro de cinco días, a contar desde el siguiente al de la última notificación de la resolución judicial que fuere su objeto, hecha a los que expresa el art. anterior.
+La preparación del recurso de casación se hará dentro de los cinco días siguientes al de la última notificación de la sentencia o auto contra que se intente entablarlo.
+Se exceptúa el recurso de apelación contra la sentencia dictada en juicio sobre faltas. Para este recurso, el término será el primer día siguiente al en que se hubiere practicado la última notificación.
+
+Artículo 213.
+El recurso de queja para cuya interposición no señale término la Ley podrá interponerse en cualquier tiempo, mientras estuviese pendiente la causa.
+
+Artículo 214.
+Los Secretarios tendrán obligación de poner, sin la menor demora y bajo su responsabilidad, en conocimiento del Juez o Tribunal el vencimiento de los términos judiciales, consignándolo así por medio de diligencia.
+
+Artículo 215.
+Transcurrido el término señalado por la Ley o por el Juez o Tribunal, según los casos, se continuará de oficio el curso de los procedimientos en el estado en que se hallaren.
+Si el proceso estuviere en poder de alguna persona, se recogerá sin necesidad de providencia, bajo la responsabilidad del Secretario, con imposición de multa de 25 a 250 pesetas a quien diere lugar a la recogida, si no lo entregare en el acto o lo entregare sin despachar cuando estuviere obligado a formular algún dictamen o pretensión. En este segundo supuesto, se le señalará por el Juez o Tribunal un segundo término prudencial, y si, transcurrido, tampoco devolviese el proceso despachado, la persona a que se refiere este art. será procesada como culpable de desobediencia.
+También será procesado en este concepto el que, ni aun después de apremiado con la multa, devolviere el expediente.
+
+Artículo 216.
+Contra las resoluciones del Juez de Instrucción podrán ejercitarse los recursos de reforma, apelación y queja.
+
+Artículo 217.
+El recurso de reforma podrá interponerse contra todos los autos del Juez de Instrucción. El de apelación podrá interponerse únicamente en los casos determinados en la Ley, y se admitirá en ambos efectos tan sólo cuando la misma lo disponga expresamente.
+
+Artículo 218.
+El recurso de queja podrá interponerse contra todos los autos no apelables del Juez y contra las resoluciones en que se denegare la admisión de un recurso de apelación.
+
+Artículo 219.
+Los recursos de reforma y apelación se interpondrán ante el mismo Juez que hubiere dictado el auto.
+El de queja se producirá ante el Tribunal superior competente.
+
+Artículo 220.
+Será Juez competente para conocer del recurso de reforma el mismo ante quien se hubiese interpuesto, con arreglo al artículo anterior.
+Será Tribunal competente para conocer del recurso de apelación aquel a quien correspondiese el conocimiento de la causa en juicio oral.
+Este mismo será el competente para conocer de la apelación contra el auto de no admisión de una querella.
+Será Juez o Tribunal competente para conocer del recurso de queja el mismo ante quien se hubiese interpuesto, con arreglo al párrafo segundo del artículo 219.
+
+Artículo 221.
+Los recursos de reforma, apelación y queja se interpondrán siempre en escrito autorizado con firma de Letrado.
+
+Artículo 222.
+El recurso de apelación no podrá interponerse sino después de haberse ejercitado el de reforma; pero podrán interponerse ambos en un mismo escrito, en cuyo caso el de apelación se propondrá subsidiariamente, por si fuere desestimado el de reforma.
+El que interpusiere el recurso de reforma presentará con el escrito tantas copias del mismo cuantas sean las demás partes, a las cuales habrán de ser entregadas dichas copias.
+El Juez resolverá el recurso al segundo día de entregadas las copias, hubiesen o no presentado escrito las demás partes.
+
+Artículo 223.
+Interpuesto el recurso de apelación el Juez lo admitirá, en uno o en ambos efectos, según sea procedente.
+
+Artículo 224.
+Si se admitiere el recurso en ambos efectos, el Secretario judicial remitirá los autos originales al Tribunal que hubiere de conocer de la apelación, y emplazará a las partes para que se personen ante éste en el término de quince si el Tribunal fuere el Supremo o diez días, si fuere el Tribunal Superior de Justicia o la Audiencia.
+Se modifica por el art. 2.24 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:b6028488e0cb · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
+
+Artículo 225.
+Si el recurso no fuere admisible más que en un solo efecto, el Juez, en la misma resolución en que así lo declare en cumplimiento del artículo 223, mandará sacar testimonio del auto primeramente recurrido, de los escritos referentes al recurso de reforma, del auto apelado y de cuantos otros particulares considere necesario incluir, fijando el término dentro del cual ha de quedar expedido el testimonio, término que se contará desde la fecha siguiente a la de la resolución en que se fije.
+Dentro de los dos días siguientes al de serles notificada esta providencia, sin necesidad de ninguna otra, el Ministerio Fiscal y el apelante podrán pedir al Juez que sean incluidos en el testimonio los particulares que crean procede incluir, y el Juez acordará sobre lo solicitado, dentro del siguiente día, sin ulterior recurso, teniendo siempre presente el carácter reservado del sumario. Cuando varias partes solicitasen testimonio de un mismo particular, sólo se insertará éste una vez, y será desestimada la nueva inserción de los que ya haya acordado el Juez incluir.
+El término que, según lo expresado en el primer párrafo de este artículo ha de fijar el Juez para expedir el testimonio no excederá nunca de quince días, pudiendo ser prorrogado a instancia del actuario hasta este límite si se otorgase por menor tiempo; pero si antes de expirar los quince días el actuario exhibiera al Juez más de cien folios escritos del testimonio, sin que éste estuviera terminado, el Juez podrá acordar la prórroga por un término prudencial, que en ningún caso excederá de diez días. La exhibición de los folios escritos en número mayor de cien, antes de expirar el primer término, se hará constar mediante diligencia, que firmarán el Juez y el actuario, en el lugar al cual alcance el testimonio al ser exhibido, teniendo las partes derecho a que se les exhiba esta diligencia al serles notificada la providencia de prórroga.
+
+Artículo 226.
+Para el señalamiento de los particulares que hayan de testimoniarse no podrá darse vista al apelante de los autos que para él tuvieren carácter de reservados.
+
+Artículo 227.
+Puesto el testimonio, se emplazará a las partes para que, dentro del término fijado en el artículo 224, se personen en el Tribunal que hubiere de conocer del recurso.
+
+Artículo 228.
+Recibidos los autos en el Tribunal superior, si en el término del emplazamiento no se hubiere personado el apelante, el Secretario judicial mediante decreto declarará de oficio, desierto el recurso, comunicándolo inmediatamente por certificación al Juez, y devolviendo los autos originales si el recurso se hubiese admitido en ambos efectos. Contra este decreto cabrá recurso directo de revisión.
+En el mismo día en que sea recibido por el Tribunal superior el testimonio para sustanciar una apelación, o en el siguiente, el Secretario judicial acusará recibo al Juez instructor, que se unirá al sumario. Si el recibo no le fuere remitido, el Secretario judicial lo reclamará al Secretario del Tribunal a quien competa conocer de la apelación; y si aun así no lo recibiera, lo pondrá directamente en conocimiento del Secretario de Gobierno, a los efectos procedentes.
+Se modifica por el art. 2.25 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 229.
+Si el apelante se hubiese personado, el Secretario judicial le dará vista de los autos por término de tres días para instrucción.
+Después de él seguirá la vista, por igual término, a las demás partes personadas, y por último al Fiscal, si la causa fuese por delito de los que dan lugar a procedimiento de oficio, o de aquellos que puedan perseguirse previa denuncia de los interesados.
+Sin embargo, de lo dispuesto en los párrafos anteriores, no se dará vista a las partes de lo que fuese para ellas de carácter reservado, tal como lo hubiera acordado el Juez o Tribunal.
+Se modifica por el art. 2.26 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 230.
+Devueltos los autos por el Fiscal, o si éste no fuere parte en la causa, por la última de las personas a quien se hubiesen entregado, el Secretario judicial señalará día para la vista, en la que el Fiscal, si fuese parte, y los defensores de las demás, podrán informar lo que tuvieren por conveniente a su derecho.
+La vista se celebrará el día señalado, asistan o no las partes, sin que entre el día en que se haga el señalamiento y el de la vista medien más de diez días. Será obligatoria la asistencia del Ministerio Fiscal en todas las causas en que éste interviniere. Y no podrá acordarse la suspensión por motivo alguno, siendo rechazadas de plano, sin ulterior recurso, cuantas pretensiones de suspensión se formulen.
+El Secretario judicial competente cuidará, bajo su responsabilidad, de que el recurso sea sustanciado en el término más breve posible, sin que en caso alguno transcurran más de dos meses entre el día de ingreso en la Audiencia del testimonio para la apelación, o del sumario, en su caso y el del día de la vista.
+Se modifica por el art. 2.27 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 231.
+Las partes podrán presentar, antes del día de la vista, los documentos que tuvieren por conveniente en justificación de sus pretensiones.
+No será admisible otro medio de prueba.
+
+Artículo 232.
+Cuando fuere firme el auto dictado, el Secretario del Tribunal lo comunicará al Juez para su cumplimiento, devolviéndole el proceso si la apelación hubiese sido en ambos efectos.
+El Secretario del Tribunal que haya conocido de la apelación cuidará, bajo su responsabilidad, de que en ningún caso dejen de ser devueltos los autos al Juez instructor, o deje de comunicársele la resolución recaída dentro de los tres días siguientes al de ser firme ésta, cuando el sumario no haya sido aún terminado. El Secretario judicial competente acusará inmediatamente recibo, y si no lo hiciere le será éste reclamado por el Secretario del Tribunal, con el apercibimiento de que, de no hacerlo, pondrá los hechos en conocimiento del Secretario de Gobierno.
+Se modifica por el art. 2.28 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 233.
+Cuando se interpusiere el recurso de queja, el Tribunal ordenará al Juez que informe en el corto término que al efecto le señale.
+
+## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:342eb20ed86f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
+
+Artículo 234.
+Recibido dicho informe, el Secretario judicial lo pasará al Fiscal, si la causa fuere por delito en que tenga que intervenir, para que emita dictamen por escrito en el término de tres días.
+Se modifica por el art. 2.29 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 235.
+Con vista a este dictamen, si le hubiere, y del informe del Juez, el Tribunal resolverá lo que estime justo.
+El auto que se dicte no podrá afectar al estado que tuviere la causa cuando el recurso se haya interpuesto fuera del término ordinario de las apelaciones, sin perjuicio de lo que el Tribunal acuerde en su día cuando llegue a conocer de aquélla.
+
+Artículo 236.
+Contra los autos de los Tribunales de lo criminal podrá interponerse el recurso de súplica ante el mismo que los hubiese dictado y de apelación únicamente en aquellos casos expresamente previstos en la Ley.
+Se modifica por el art. 2.30 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 237.
+Se exceptúan aquellos contra los cuales se otorgue expresamente otro recurso en la Ley.
+
+Artículo 238.
+El recurso de súplica contra un auto de cualquier Tribunal se sustanciará por el procedimiento señalado para el recurso de reforma que se entable contra cualquier resolución de un Juez de instrucción.
+
+Artículo 238 bis.
+Contra todas las diligencias de ordenación dictadas por los Secretarios judiciales podrá ejercitarse ante ellos mismos recurso de reposición.
+También podrá interponerse recurso de reposición contra los decretos de los Secretarios judiciales, excepto en aquellos supuestos en que proceda la interposición directa de recurso de revisión por así preverlo expresamente la Ley.
+El recurso de reposición, que se interpondrá siempre por escrito autorizado con firma de Letrado y acompañado de tantas copias cuantas sean las demás partes personadas, expresará la infracción en que la resolución hubiere incurrido a juicio del recurrente y en ningún caso tendrá efectos suspensivos.
+Admitido a trámite el recurso de reposición, por el Secretario judicial se concederá al Ministerio Fiscal y a las demás partes personadas un plazo común de dos días para presentar por escrito sus alegaciones, transcurrido el cual resolverá sin más trámite.
+Contra el decreto del Secretario judicial que resuelva el recurso de reposición no cabrá interponer recurso alguno.
+Téngase en cuenta que el último párrafo ha sido declarado inconstitucional y nulo por Sentencia del TC 151/2020, de 22 de octubre. Ref. BOE-A-2020-14648
+Se declara la inconstitucionalidad y nulidad del último párrafo por Sentencia del TC 151/2020, de 22 de octubre. Ref. BOE-A-2020-14648 Se añade por el art. 2.31 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 238 ter.
+El recurso de revisión se interpondrá ante el Juez o Tribunal con competencia funcional en la fase del proceso en la que haya recaído el decreto del Secretario judicial que se impugna, mediante escrito en el que deberá citarse la infracción en que ésta hubiere incurrido, autorizado con firma de Letrado y del que deberán presentarse tantas copias cuantas sean las demás partes personadas.
+Admitido a trámite el recurso de revisión, por el Secretario judicial se concederá al Ministerio Fiscal y a las demás partes personadas un plazo común de dos días para que presenten sus alegaciones por escrito, transcurrido el cual el Juez o Tribunal resolverá sin más trámite. Contra el auto resolutorio del recurso de revisión no cabrá interponer recurso alguno.
+El régimen de recursos frente a las resoluciones de los Secretarios judiciales dictadas para la ejecución de los pronunciamientos civiles de la sentencia y para la realización de la medida cautelar real de embargo prevista en los artículos 589 y 615 de esta Ley, será el previsto en la Ley de Enjuiciamiento Civil.
+Se añade por el art. 2.31 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:0b1d7e1f49a2 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 846.
 Cuando el declarado rebelde en los casos de los artículos 840 y 841 se presente o sea habido, el Juez o Tribunal abrirá nuevamente la causa para continuarla según su estado.
@@ -46,8 +183,8 @@ Artículo 846 bis f)
 Dentro de los cinco días siguientes a la vista, deberá dictase sentencia, la cual, si estimase el recurso por algunos de los motivos a que se refieren las letras a) y d) del artículo 846 bis c), mandará devolver la causa a la Audiencia para celebración de nuevo juicio.
 En los demás supuestos dictará la resolución que corresponda.
 
-## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5b2c27e55727 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:40.775491 -->
+## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:5b2c27e55727 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 846 ter.
 1. Los autos que supongan la finalización del proceso por falta de jurisdicción o sobreseimiento libre y las sentencias dictadas por las Audiencias Provinciales o la Sala de lo Penal de la Audiencia Nacional en primera instancia son recurribles en apelación ante las Salas de lo Civil y Penal de los Tribunales Superiores de Justicia de su territorio y ante la Sala de Apelación de la Audiencia Nacional, respectivamente, que resolverán las apelaciones en sentencia.
@@ -84,8 +221,8 @@ El recurso de casación podrá interponerse por quebrantamiento de forma:
 4.º Cuando se desestime cualquier pregunta por capciosa, sugestiva o impertinente, no siéndolo en realidad, siempre que tuviese verdadera importancia para el resultado del juicio.
 5.º Cuando el Tribunal haya decidido no suspender el juicio para los procesados comparecidos, en el caso de no haber concurrido algún acusado, siempre que hubiere causa fundada que se oponga a juzgarles con independencia y no haya recaído declaración de rebeldía.
 
-## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:280eac90e034 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:40.775491 -->
+## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:280eac90e034 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 851.
 Podrá también interponerse el recurso de casación por la misma causa:
@@ -120,8 +257,8 @@ En dicho escrito se consignará la promesa solemne de constituir el depósito qu
 Si la parte que prepare el recurso hubiera sido declarada insolvente, total o parcial, o se le hubiera reconocido el derecho a la asistencia jurídica gratuita, pedirá al Tribunal que se haga constar expresamente esta circunstancia en la certificación de la sentencia que deberá librarse, y se obligará además a responder, si llegare a mejor fortuna, del importe del depósito que, según los casos, deba constituir.
 Se modifica el párrafo segundo por el art. 2.124 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
-## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5556be4137e6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:40.775491 -->
+## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:5556be4137e6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 858.
 El Tribunal, dentro de los tres días siguientes, sin oír a las partes, tendrá por preparado el recurso si la resolución reclamada es recurrible en casación y se han cumplido todos los requisitos exigidos en los artículos anteriores, y, en el caso contrario, lo denegará por auto motivado.
@@ -161,8 +298,8 @@ El desistimiento del recurso podrá hacerse en cualquier estado del procedimient
 Artículo 862.
 Si el recurrente se creyere agraviado por el auto denegatorio de que se habla en el artículo 858, podrá acudir en queja a la Sala Segunda del Tribunal Supremo, haciéndolo presente al Tribunal sentenciador, dentro de los dos días siguientes al de la notificación de dicho auto, a los efectos de lo dispuesto en el artículo 863.
 
-## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:b668fe1cba4f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:40.775491 -->
+## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:b668fe1cba4f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 863.
 El Tribunal dispondrá que se remita copia certificada del auto denegatorio a la Sala Segunda del Tribunal Supremo y mandará emplazar a las partes para que comparezcan ante la misma en los términos que previene el artículo 859, según los respectivos casos.
@@ -214,8 +351,8 @@ La falta de presentación de copias producirá la desestimación del escrito y, 
 La adhesión al recurso se interpondrá en la forma expresada en los párrafos anteriores de este artículo.
 Se deroga el párrafo quinto por la Ley 1/1996, de 10 de enero. Ref. BOE-A-1996-750.
 
-## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5fd484fe1549 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:40.775491 -->
+## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:5fd484fe1549 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 875.
 Cuando el recurrente fuese el acusador privado y el delito sea de los que pueden perseguirse de oficio, presentará su Procurador, con el escrito de interposición, el documento que acredite haber depositado 12.000 pesetas en el establecimiento público destinado al efecto, debiendo consignarse tantos depósitos como acusadores recurrentes haya, a no ser que todos ellos hubiesen comparecido bajo la misma representación.
@@ -263,8 +400,8 @@ Artículo 883.
 Formada la nota, se unirá al rollo, y pasarán los autos al Magistrado ponente para instrucción, por término de diez días.
 Previo informe del Ponente, la Sala dictará la resolución que proceda sobre la admisión o inadmisión del recurso.
 
-## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e889e0787538 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:40.775491 -->
+## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:e889e0787538 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 884.
 El recurso será inadmisible:
@@ -318,8 +455,8 @@ El Tribunal acordará en todo caso la vista cuando las circunstancias concurrent
 Artículo 893 bis b)
 Si la Sala hiciere uso de la facultad que le otorga el artículo anterior, dictará sentencia en los términos que prescriben los artículos 899 y 900.
 
-## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:d8ea3f4024e5 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:40.775491 -->
+## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:d8ea3f4024e5 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 894.
 Admitido el recurso y señalado día para la vista por el Secretario judicial, se verificará ésta en audiencia pública, con asistencia del Ministerio fiscal y de los defensores de las partes.
@@ -383,8 +520,8 @@ Contra la sentencia de casación y la que se dicte en virtud de la misma, no se 
 Artículo 905.
 Las sentencias en que se declare haber o no lugar al recurso de casación se publicarán en la «Colección Legislativa».
 
-## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:ef4beaa9e41a · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:40.775491 -->
+## Ficha `sub_div_012` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:ef4beaa9e41a · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 906.
 Si las sentencias de que se trata en el artículo anterior recayeren en causas seguidas por cualquiera de los delitos contra la libertad e indemnidad sexuales o contra el honor o concurriesen circunstancias especiales a juicio de la sala, se publicarán suprimiendo los nombres propios de las personas, los de los lugares y las circunstancias que puedan dar a conocer a los acusadores y a los acusados y a los Tribunales que hayan fallado el proceso.

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 13
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:ee70439df9e3 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:ee70439df9e3 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 649.
 Cuando se mande abrir el juicio oral, el Secretario judicial comunicará la causa al Fiscal, o al acusador privado si versa sobre delito que no pueda ser perseguido de oficio, para que en el término de cinco días califiquen por escrito los hechos.
@@ -40,7 +40,7 @@ El Secretario judicial, al dar traslado de la causa a las partes en cumplimiento
 Se modifica por el art. 2.82 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5c542f5c393c · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:5c542f5c393c · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 655.
 1. Al evacuar la representación del procesado el traslado de calificación, podrá manifestar su conformidad absoluta con aquella que más gravemente hubiere calificado, si hubiere más de una, y con la pena que se le pida; expresándose además por la asistencia letrada si esto, no obstante, conceptúa necesaria la continuación del juicio.
@@ -64,7 +64,7 @@ El Ministerio Fiscal y las partes manifestarán en sus respectivos escritos de c
 En las listas de peritos y testigos se expresarán sus nombres y apellidos, el apodo, si por él fueren conocidos, y su domicilio o residencia; manifestando además la parte que los presente si los peritos y testigos han de ser citados judicialmente o si se encarga de hacerles concurrir.
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:48ff7ed60d37 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:48ff7ed60d37 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 657.
 Cada parte presentará tantas copias de las listas de peritos y testigos cuantas sean las demás personadas en la causa, a cada una de las cuales se entregará una de dichas copias en el mismo día en que fueren presentadas.
@@ -131,7 +131,7 @@ Serán tan sólo objeto de artículos de previo pronunciamiento las cuestiones o
 5.ª La falta de autorización administrativa para procesar en los casos en que sea necesaria, con arreglo a la Constitución y a Leyes especiales.
 
 ## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:131552be0ae9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:131552be0ae9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 667.
 Las cuestiones expresadas en el artículo anterior podrán proponerse en el término de tres días, a contar desde el de la entrega de los autos para la calificación de los hechos.
@@ -189,7 +189,7 @@ Los debates del juicio oral serán públicos, bajo pena de nulidad, sin perjuici
 Se modifica por la disposición final 1.16 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera.
 
 ## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:c0bf96675cfc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:c0bf96675cfc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 681.
 1. El Juez o Tribunal podrá acordar, de oficio o a instancia de cualquiera de las partes, previa audiencia a las mismas, que todos o alguno de los actos o las sesiones del juicio se celebren a puerta cerrada, cuando así lo exijan razones de seguridad u orden público, o la adecuada protección de los derechos fundamentales de los intervinientes, en particular, el derecho a la intimidad de la víctima, el respeto debido a la misma o a su familia, o resulte necesario para evitar a las víctimas perjuicios relevantes que, de otro modo, podrían derivar del desarrollo ordinario del proceso. Sin embargo, el Juez o el Presidente del Tribunal podrán autorizar la presencia de personas que acrediten un especial interés en la causa. La anterior restricción, sin perjuicio de lo dispuesto en el artículo 707, no será aplicable al Ministerio Fiscal, a las personas lesionadas por el delito, a los procesados, al acusador privado, al actor civil y a los respectivos defensores.
@@ -226,7 +226,7 @@ Artículo 687.
 Cuando el acusado altere el orden con una conducta inconveniente y persista en ella a pesar de las advertencias del Presidente y del apercibimiento de hacerle abandonar el local, el Tribunal podrá decidir que sea expulsado por cierto tiempo o por toda la duración de las sesiones, continuando éstas en su ausencia.
 
 ## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e01f0cc75170 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:e01f0cc75170 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 688.
 En el día señalado para dar principio a las sesiones, el letrado o la letrada de la Administración de Justicia velará por que se encuentren en el local del Tribunal las piezas de convicción que se hubieren recogido, y el Presidente, en el momento oportuno, declarará abierta la sesión.
@@ -278,7 +278,7 @@ Si persistiere en su negativa, se le declarará confeso, y la causa se fallará 
 Lo mismo se hará cuando el procesado, después de haber confesado su responsabilidad criminal, se negare a contestar sobre la civil.
 
 ## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:574971ddcb74 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:574971ddcb74 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 701.
 Cuando el juicio deba continuar, por falta de conformidad de los acusados con la acusación, se procederá del modo siguiente: Se dará cuenta del hecho que haya motivado la formación del sumario y del día en que éste se comenzó a instruir, expresando además si el procesado está en prisión o en libertad provisional, con o sin fianza. Se dará lectura a los escritos de calificación y a las listas de peritos y testigos que se hubiesen presentado oportunamente, haciendo relación de las pruebas propuestas y admitidas. Acto continuo se pasará a la práctica de las diligencias de prueba y al examen de los testigos, empezando por la que hubiere ofrecido el Ministerio Fiscal, continuando con la propuesta por los demás actores, y por último con la de los procesados.
@@ -309,7 +309,7 @@ Artículo 706.
 Hallándose presente el testigo mayor de catorce años ante el Tribunal, el Presidente le recibirá juramento en la forma establecida en el artículo 434.
 
 ## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:1794ed412185 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:1794ed412185 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 707.
 Todos los testigos están obligados a declarar lo que supieren sobre lo que les fuere preguntado, con excepción de las personas expresadas en los artículos 416, 417 y 418, en sus respectivos casos.
@@ -359,7 +359,7 @@ Artículo 717.
 Las declaraciones de las Autoridades y funcionarios de Policía judicial tendrán el valor de declaraciones testificales, apreciables como éstas según las reglas del criterio racional.
 
 ## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:da137824a127 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:da137824a127 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 718.
 Cuando el testigo no hubiere comparecido por imposibilidad y el Tribunal considere de importancia su declaración para el éxito del juicio, el Presidente designará a uno de los individuos del mismo para que, constituyéndose en la residencia del testigo, si la tuviere en el lugar del juicio, puedan las partes hacerle las preguntas que consideren oportunas.
@@ -422,7 +422,7 @@ El Tribunal, de oficio o a instancia de parte, por razones de utilidad, segurida
 Se modifica por la disposición final 1.4 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236. Se añade por el art. 4.3 de la Ley Orgánica 13/2003, de 24 de octubre. Ref. BOE-A-2003-19748.
 
 ## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:fedcd2cb8c25 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:fedcd2cb8c25 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 732.
 Practicadas las diligencias de la prueba, las partes podrán modificar las conclusiones de los escritos de calificación.
@@ -471,7 +471,7 @@ El Secretario judicial notificará la sentencia por escrito a los ofendidos y pe
 Se añade el párrafo cuarto por el art. 2.94 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:c77eabba4a2d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:c77eabba4a2d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 743.
 1. El desarrollo de las sesiones del juicio oral y resto de actuaciones orales se documentarán conforme a lo preceptuado en los artículos 146 y 147 de la Ley de Enjuiciamiento Civil. La oficina judicial deberá asegurar la correcta incorporación de la grabación al expediente judicial electrónico. Si los sistemas no proveen expediente judicial electrónico, el letrado o letrada de la Administración de Justicia deberá custodiar el documento electrónico que sirva de soporte a la grabación.
@@ -490,7 +490,7 @@ Artículo 745.
 No obstante lo dispuesto en el artículo anterior, el Presidente del Tribunal podrá suspender la apertura de las sesiones cuando las partes, por motivos independientes de su voluntad, no tuvieren preparadas las pruebas ofrecidas en sus respectivos escritos.
 
 ## Ficha `sub_div_012` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:09013c36709e · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:09013c36709e · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 746.
 Procederá además la suspensión del juicio oral en los casos siguientes:
@@ -518,7 +518,7 @@ En los autos de suspensión que se dicten se fijará el tiempo de la suspensión
 Contra estos autos no se dará recurso alguno.
 
 ## Ficha `sub_div_013` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:a3425389f7b6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:12.649593 -->
+<!-- hash:a3425389f7b6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 749.
 Cuando por razón de los casos previstos en los números 4º y 5º del artículo 746 haya de prolongarse indefinidamente la suspensión del juicio, o por un tiempo demasiado largo, se declarará sin efecto la parte del juicio celebrada.

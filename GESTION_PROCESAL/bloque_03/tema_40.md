@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 6
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:c6da8cb12d24 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:05.579517 -->
+<!-- hash:c6da8cb12d24 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:57.255522 -->
 
 Artículo 103.
 1. La potestad de hacer ejecutar las sentencias y demás títulos ejecutivos adoptados en el proceso corresponde exclusivamente a los juzgados y tribunales de este orden jurisdiccional, y su ejercicio compete al que haya conocido del asunto en primera o única instancia.
@@ -29,7 +29,7 @@ Artículo 105.
 La declaración de concurrencia de alguna de las causas mencionadas en el párrafo anterior habrá de efectuarse dentro de los dos meses siguientes a la comunicación de la sentencia. El Juez o Tribunal a quien competa la ejecución señalará, por el trámite de los incidentes, la correspondiente indemnización y, si la causa alegada fuera la de peligro cierto de alteración grave del libre ejercicio de los derechos y libertades de los ciudadanos, apreciará, además, la concurrencia de dicho motivo.
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:afacf716ae43 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:05.579517 -->
+<!-- hash:afacf716ae43 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:57.255522 -->
 
 Artículo 106.
 1. Cuando la Administración fuere condenada al pago de cantidad líquida, el órgano encargado de su cumplimiento acordará el pago con cargo al crédito correspondiente de su presupuesto que tendrá siempre la consideración de ampliable. Si para el pago fuese necesario realizar una modificación presupuestaria, deberá concluirse el procedimiento correspondiente dentro de los tres meses siguientes al día de notificación de la resolución judicial.
@@ -63,7 +63,7 @@ c) Medios con que ha de llevarse a efecto y procedimiento a seguir.
 Se modifica el apartado 2 por el art. 14.48 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_003` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:b74c35619e15 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:05.579517 -->
+<!-- hash:b74c35619e15 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:57.255522 -->
 
 Artículo 110.
 1. En materia tributaria, de personal al servicio de la Administración pública y de unidad de mercado, los efectos de una sentencia firme que hubiera reconocido una situación jurídica individualizada a favor de una o varias personas podrán extenderse a otras, en ejecución de la sentencia, cuando concurran las siguientes circunstancias:
@@ -98,7 +98,7 @@ Artículo 113.
 2. Si no se hubiere fijado plazo para el cumplimiento de las obligaciones derivadas del acuerdo, la parte perjudicada podrá requerir a la otra su cumplimiento y transcurridos dos meses podrá proceder a instar su ejecución forzosa.
 
 ## Ficha `sub_div_004` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:dbb9eeb92dfe · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:05.579517 -->
+<!-- hash:dbb9eeb92dfe · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:57.255522 -->
 
 Artículo 128.
 1. Los plazos son improrrogables, y una vez transcurridos el Secretario judicial correspondiente tendrá por caducado el derecho y por perdido el trámite que hubiere dejado de utilizarse. No obstante, se admitirá el escrito que proceda, y producirá sus efectos legales, si se presentare dentro del día en que se notifique la resolución, salvo cuando se trate de plazos para preparar o interponer recursos.
@@ -132,7 +132,7 @@ Artículo 134.
 2. La suspensión de la vigencia de disposiciones de carácter general será publicada con arreglo a lo dispuesto en el artículo 107.2. Lo mismo se observará cuando la suspensión se refiera a un acto administrativo que afecte a una pluralidad indeterminada de personas.
 
 ## Ficha `sub_div_005` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:67917b422758 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:05.579517 -->
+<!-- hash:67917b422758 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:57.255522 -->
 
 Artículo 135.
 1. Cuando los interesados alegaran la concurrencia de circunstancias de especial urgencia en el caso, el juez o tribunal sin oír a la parte contraria, en el plazo de dos días podrá mediante auto:
@@ -158,7 +158,7 @@ Artículo 138.
 Se modifica el apartado 2 por el art. 14.65 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_006` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:e4e76ee860dd · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:05.579517 -->
+<!-- hash:e4e76ee860dd · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:57.255522 -->
 
 Artículo 139.
 1. En primera o única instancia, el órgano jurisdiccional, al dictar sentencia o al resolver por auto los recursos o incidentes que ante el mismo se promovieren, impondrá las costas a la parte que haya visto rechazadas todas sus pretensiones, salvo que aprecie y así lo razone, que el caso presentaba serias dudas de hecho o de derecho.

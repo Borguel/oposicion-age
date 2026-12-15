@@ -4,7 +4,45 @@
 - Publicado: sí · fichas: 5
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:62475da46cbc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:43.933618 -->
+<!-- hash:2797798f2efc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
+
+Artículo 239.
+En los autos o sentencias que pongan término a la causa o a cualquiera de los incidentes deberá resolverse sobre el pago de las costas procesales.
+
+Artículo 240.
+Esta resolución podrá consistir:
+1.º En declarar las costas de oficio.
+2.º En condenar a su pago a los procesados, señalando la parte proporcional de que cada uno de ellos deba responder, si fuesen varios.
+No se impondrán nunca las costas a los procesados que fueren absueltos.
+3.º En condenar a su pago al querellante particular o actor civil.
+Serán éstos condenados al pago de las costas cuando resultare de las actuaciones que han obrado con temeridad o mala fe.
+
+Artículo 241.
+Las costas consistirán:
+1.º En el reintegro del papel sellado empleado en la causa.
+2.º En el pago de los derechos de Arancel.
+3.º En el de los honorarios devengados por los Abogados y peritos.
+4.º En el de las indemnizaciones correspondientes a los testigos que las hubiesen reclamado, si fueren de abono, y en los demás gastos que se hubiesen ocasionado en la instrucción de la causa.
+
+Artículo 242.
+Cuando se declaren de oficio las costas no habrá lugar al pago de las cantidades a que se refiere los números 1 y 2 del artículo anterior.
+Los Procuradores y Abogados que hubiesen representado y defendido a cualquiera de las partes, y los Peritos y testigos que hubiesen declarado a su instancia, podrán exigir de aquélla, si no se le hubiere reconocido el derecho a la asistencia jurídica gratuita, el abono de los derechos, honorarios e indemnizaciones que les correspondieren, reclamándolos del Juez o Tribunal que conociese de la causa.
+Se procederá a su exacción por la vía de apremio si, presentadas las respectivas reclamaciones y hechas saber a las partes, no pagasen éstas en el término prudencial que el Secretario judicial señale, ni tacharen aquéllas de indebidas o excesivas. En este último caso se procederá con arreglo a lo dispuesto en la Ley de Enjuiciamiento Civil.
+El Secretario judicial que interviniere en la ejecución de la sentencia hará la tasación de las costas de que habla el número 1 y 2 del artículo anterior. Los honorarios de los Abogados y Peritos se acreditarán por minutas firmadas por los que los hubiesen devengado. Las indemnizaciones de los testigos se computarán por la cantidad que oportunamente se hubiese fijado en la causa. Los demás gastos serán regulados por el Secretario judicial, con vista de los justificantes.
+Se modifica por el art. 2.32 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 243.
+Hechas la tasación y regulación de costas, se dará vista al Ministerio fiscal y a la parte condenada al pago, para que manifiesten lo que tengan por conveniente en el término de tres días.
+
+Artículo 244.
+Transcurrido el plazo establecido en el artículo anterior sin haber sido impugnada la tasación de costas practicada, o tachadas de indebidas o excesivas alguna de las partidas de honorarios, se procederá con arreglo a lo dispuesto en la Ley de Enjuiciamiento Civil.
+Se modifica por el art. 2.33 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
+
+Artículo 245.
+Aprobadas o reformadas la tasación y regulación, se procederá a hacer efectivas las costas por la vía de apremio establecida en la Ley de Enjuiciamiento Civil con los bienes de los que hubiesen sido condenados a su pago.
+
+Artículo 246.
+Si los bienes del penado no fuesen bastantes para cubrir todas las responsabilidades pecuniarias, se procederá, para el orden y preferencia de pago, con arreglo a lo establecido en los artículos respectivos del Código Penal.
 
 Artículo 983.
 Todo procesado absuelto por la sentencia será puesto en libertad inmediatamente, a menos que el ejercicio de un recurso que produzca efectos suspensivos o la existencia de otros motivos legales hagan necesario el aplazamiento de la excarcelación, lo cual se ordenará por auto motivado.
@@ -28,14 +66,14 @@ Artículo 987.
 Cuando el Tribunal a quien corresponda la ejecución de la sentencia no pudiere practicar por sí mismo todas las diligencias necesarias, se dirigirá al órgano judicial competente del partido o demarcación en que deban tener efecto para que las practique.
 Se modifica por el art. 2.149 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
+## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
+<!-- hash:ea2816a7ba1f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
+
 Artículo 988.
 Cuando una sentencia sea firme, con arreglo a lo dispuesto en el artículo 141 de esta Ley, lo declarará así el Juez o el Tribunal que la hubiera dictado.
 Hecha esta declaración, se procederá a ejecutar la sentencia aunque el reo esté sometido a otra causa, en cuyo caso se le conducirá, cuando sea necesario, desde el establecimiento penal en que se halle cumpliendo la condena al lugar donde se esté instruyendo la causa pendiente.
 Cuando el culpable de varias infracciones penales haya sido condenado en distintos procesos por hechos que pudieron ser objeto de uno solo, conforme a lo previsto en el artículo 17 de esta Ley, el Juez o Tribunal que hubiera dictado la última sentencia, de oficio, a instancia del Ministerio Fiscal o del condenado, procederá a fijar el límite del cumplimiento de las penas impuestas conforme a lo dispuesto en el artículo 76 del Código Penal. Para ello, el Secretario judicial reclamará la hoja histórico-penal del Registro central de penados y rebeldes y testimonio de las sentencias condenatorias y previo dictamen del Ministerio Fiscal, cuando no sea el solicitante, el Juez o Tribunal dictará auto en el que se relacionarán todas las penas impuestas al reo, determinando el máximo de cumplimiento de las mismas. Contra tal auto podrán el Ministerio Fiscal y el condenado interponer recurso de casación por infracción de Ley.
 Se modifica el párrafo tercero por el art. 2.150 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
-
-## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:650927ed59a0 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:43.933618 -->
 
 Artículo 988 bis.
 1. El juez o tribunal dará traslado del auto de incoación de la ejecutoria a la representación de cada uno de los condenados para que, en el plazo de diez días, se pronuncien en un mismo escrito sobre las siguientes circunstancias:
@@ -58,7 +96,7 @@ Téngase en cuenta que este artículo, añadido por el art. 20.17 de la Ley Org�
 Se añade, con efectos desde el 3 de abril de 2025, por el art. 20.17 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e1173ddf32d9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:43.933618 -->
+<!-- hash:e1173ddf32d9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
 
 Artículo 989.
 1. Los pronunciamientos sobre responsabilidad civil serán susceptibles de ejecución provisional con arreglo a lo dispuesto en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
@@ -85,7 +123,7 @@ Artículo 992.
 Consignada la gravedad de la sospecha, el Comandante del presidio dará cuenta inmediatamente, con copia literal del expediente instruido, al Presidente del Tribunal sentenciador de que procedan los confinados, sin perjuicio de ponerlo en conocimiento de la Dirección General de Establecimientos Penales.
 
 ## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:715cce3d2800 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:52:43.933618 -->
+<!-- hash:715cce3d2800 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
 
 Artículo 993.
 El Presidente pasará el expediente a que se refiere el artículo anterior al Tribunal sentenciador, el cual, con preferencia, oirá al Fiscal y al acusador particular de la causa, si lo hubiere, y dándose intervención y audiencia al defensor del penado, o nombrándosele de oficio para este caso si no lo tuviese, acordará la instrucción más amplia y formal sobre los hechos y el estado físico y moral de los pacientes, por los mismos medios legales de prueba que se hubieran empleado si el incidente hubiese ocurrido durante el seguimiento de la causa, comisionando al efecto al Juez de instrucción del partido en que se hallen los confinados.
@@ -109,7 +147,7 @@ Artículo 999.
 Se añade por la disposición final 1.3 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#dfprimera.
 
 ## Ficha `sub_div_005` — Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria.
-<!-- hash:50fd4ab4f034 · fuente: BOE legislación consolidada BOE-A-1979-23708 · ingesta: 2026-12-13T13:52:43.933618 -->
+<!-- hash:50fd4ab4f034 · fuente: BOE legislación consolidada BOE-A-1979-23708 · ingesta: 2026-12-13T23:55:39.606665 -->
 
 Artículo setenta y seis
 Uno. El Juez de Vigilancia tendrá atribuciones para hacer cumplir la pena impuesta, resolver los recursos referentes a las modificaciones que pueda experimentar con arreglo a lo prescrito en las Leyes y Reglamentos, salvaguardar los derechos de los internos y corregir los abusos y desviaciones que en el cumplimiento de los preceptos del régimen penitenciario puedan producirse.

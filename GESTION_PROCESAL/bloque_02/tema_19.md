@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 19
 
 ## Ficha `sub_div_001` — Real Decreto 937/2003, de 18 de julio, de modernización de los archivos judiciales.
-<!-- hash:3ff228da78f8 · fuente: BOE legislación consolidada BOE-A-2003-15237 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:3ff228da78f8 · fuente: BOE legislación consolidada BOE-A-2003-15237 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 1. Objeto, conceptos y finalidad.
 1. Este real decreto tiene por objeto modernizar y regular la organización y el funcionamiento de los archivos judiciales así como el procedimiento a través del cual se efectúe el expurgo de la documentación judicial.
@@ -42,7 +42,7 @@ De conformidad con lo dispuesto en los artículos 287 y 473.3 de la Ley Orgánic
 Lo anterior se entiende sin perjuicio de la determinación del responsable del fichero o tratamiento que corresponda conforme a lo establecido en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal.
 
 ## Ficha `sub_div_002` — Real Decreto 937/2003, de 18 de julio, de modernización de los archivos judiciales.
-<!-- hash:75600e5d64a5 · fuente: BOE legislación consolidada BOE-A-2003-15237 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:75600e5d64a5 · fuente: BOE legislación consolidada BOE-A-2003-15237 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 7. Acceso a la documentación del Archivo Judicial de Gestión.
 1. Quienes hubiesen sido parte en los procesos judiciales o sean titulares de un interés legítimo, de conformidad con lo dispuesto en el artículo 235 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, podrán acceder a la documentación conservada en los Archivos Judiciales de Gestión, mediante las formas de exhibición, testimonio o certificación legalmente prevista, salvo cuando tenga carácter reservado.
@@ -78,7 +78,7 @@ En el caso de que el secretario judicial denegase el acceso a los documentos, el
 5. En todo caso, el acceso a la documentación estará sujeto a lo dispuesto en el artículo 7.2.
 
 ## Ficha `sub_div_003` — Real Decreto 937/2003, de 18 de julio, de modernización de los archivos judiciales.
-<!-- hash:4fc57099881d · fuente: BOE legislación consolidada BOE-A-2003-15237 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:4fc57099881d · fuente: BOE legislación consolidada BOE-A-2003-15237 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 13. Forma de remisión de documentos judiciales y relaciones documentales.
 1. La remisión de los documentos que se hallen en un Archivo Judicial de Gestión al correspondiente Archivo Judicial Territorial o al Archivo Judicial Central se formalizará periódicamente, como mínimo con carácter anual, en función del volumen de gestión de cada archivo, e irá acompañada necesariamente de una relación de los procedimientos o actuaciones judiciales en los que se integran, con arreglo a un modelo uniforme y obligatorio aprobado por la Administración pública competente.
@@ -108,7 +108,7 @@ Una vez comunicada la resolución sobre el transcurso de los plazos legales al A
 Dicha relación deberá tener el mismo contenido y cumplir los requisitos contemplados en el artículo 13, a los que se añadirá la expresión del archivo judicial en que se hallasen.
 
 ## Ficha `sub_div_004` — Real Decreto 937/2003, de 18 de julio, de modernización de los archivos judiciales.
-<!-- hash:84cd5dc8c39f · fuente: BOE legislación consolidada BOE-A-2003-15237 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:84cd5dc8c39f · fuente: BOE legislación consolidada BOE-A-2003-15237 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 16. Devolución de los documentos aportados al proceso.
 1. El presidente de la Junta de Expurgo acordará la publicación de las relaciones de expedientes judiciales en el «Boletín Oficial del Estado» o diario oficial de la comunidad autónoma, según el ámbito territorial del órgano judicial de los que procedan, y una referencia de aquélla en un diario de los de mayor difusión en el ámbito autonómico al objeto de que, en el plazo de dos meses, puedan los interesados recuperar aquellos documentos en su día aportados al proceso. En la publicación del anuncio se omitirá la reseña del objeto del proceso y la identificación de las partes.
@@ -147,7 +147,7 @@ La enajenación deberá reflejarse en un contrato escrito que contenga los requi
 El pliego de cláusulas administrativas particulares o el convenio contendrán las prohibiciones comprendidas en el apartado anterior.
 
 ## Ficha `sub_div_005` — Real Decreto 937/2003, de 18 de julio, de modernización de los archivos judiciales.
-<!-- hash:c4444f692178 · fuente: BOE legislación consolidada BOE-A-2003-15237 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:c4444f692178 · fuente: BOE legislación consolidada BOE-A-2003-15237 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 22. Traslado de los documentos.
 1. Una vez que se haya formalizado la transferencia documental a la Administración competente en materia de patrimonio histórico, el contrato de compra y venta, el convenio de colaboración con otra Administración pública o el contrato administrativo, se remitirá copia de éstos al secretario de la Junta de Expurgo.
@@ -155,7 +155,7 @@ Artículo 22. Traslado de los documentos.
 3. El secretario judicial responsable del archivo no autorizará el traslado de aquellos expedientes judiciales y gubernativos respecto de los cuales no se hubiesen cumplido los requisitos exigidos en el apartado anterior y en los apartados 2 y 3 del artículo 19.
 
 ## Ficha `sub_div_006` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
-<!-- hash:27eb006702ed · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:27eb006702ed · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 1. Objeto y ámbito de aplicación.
 El objeto del presente Real Decreto es:
@@ -180,7 +180,7 @@ i) Eliminación de documentos: Consiste en la destrucción física de unidades o
 j) Metadato: Se entiende por metadato cualquier descripción estandarizada de las características de un conjunto de datos. En el contexto del documento electrónico cualquier tipo de información en forma electrónica asociada a los documentos electrónicos, de carácter instrumental e independiente de su contenido, destinada al conocimiento inmediato y automatizable de alguna de sus características, con la finalidad de garantizar la disponibilidad, el acceso, la conservación y la interoperabilidad del propio documento.
 
 ## Ficha `sub_div_007` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
-<!-- hash:12e0ccb066e3 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:12e0ccb066e3 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 3. El Sistema Español de Archivos.
 1. El Sistema Español de Archivos previsto en el artículo 66 de la Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español, comprende el conjunto de órganos, centros, sistemas y medios que, mediante relaciones de cooperación y coordinación, actúan conjuntamente con la finalidad de desarrollar los servicios archivísticos para facilitar el acceso de los ciudadanos a los archivos públicos en los términos establecidos en la normativa general.
@@ -221,7 +221,7 @@ f) El impulso de la cooperación internacional.
 Se modifican los apartados 1 y 3 por la disposición final 2 del Real Decreto 323/2024, de 26 de marzo. Ref. BOE-A-2024-6087#df-2 Se modifican los apartados 1 y 3 por la disposición final 2 del Real Decreto 509/2020, de 5 de mayo, en la redacción dada por el art. 2.10 del Real Decreto 124/2022, de 15 de febrero. Ref. BOE-A-2022-2460 Se modifican los apartados 1 y 3 por la disposición final 2 del Real Decreto 509/2020, de 5 de mayo. Ref. BOE-A-2020-4860#df-2
 
 ## Ficha `sub_div_008` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
-<!-- hash:2221a312c91f · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:2221a312c91f · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 6. Definición.
 El Sistema de Archivos de la Administración General del Estado es el conjunto de sistemas archivísticos departamentales, órganos, archivos y centros de la Administración General del Estado y de sus organismos públicos, que actúan de manera coordinada con la finalidad de garantizar la correcta gestión de los fondos, colecciones, documentos y otras agrupaciones documentales producidos o reunidos en el ejercicio de sus competencias y facilitar el acceso de los ciudadanos a los mismos.
@@ -271,7 +271,7 @@ El Archivo General de la Administración, como archivo intermedio de la Administ
 7.º Llevar a cabo las transferencias preceptivas y periódicas de documentos al Archivo histórico, acompañadas de los correspondientes instrumentos de descripción elaborados.
 
 ## Ficha `sub_div_009` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
-<!-- hash:c40a8ad7a1aa · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:c40a8ad7a1aa · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 12. Archivos históricos.
 1. Los archivos históricos son las instituciones responsables de la custodia, conservación y tratamiento de los fondos pertenecientes al patrimonio histórico documental español que sean reflejo de la trayectoria de la administración estatal a lo largo de la historia o que en todo caso resulten altamente significativos por su valor histórico, su singular importancia o su proyección internacional. Son archivos históricos los de titularidad y gestión estatal adscritos al Ministerio de Cultura.
@@ -311,7 +311,7 @@ d) Hasta un máximo de cuatro vocales, nombrados por la Comisión a propuesta de
 6. La Comisión Superior Calificadora de Documentos Administrativos, regulada por el Real Decreto 1401/2007, de 29 octubre, se adscribe a la Comisión de Archivos de la Administración General del Estado como su órgano consultivo superior.
 
 ## Ficha `sub_div_010` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
-<!-- hash:97bc6e1d7b90 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:97bc6e1d7b90 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 14. Ciclo vital de los documentos.
 1. Con carácter general, los archivos integrados en el Sistema desarrollarán las siguientes funciones, en todas las fases del ciclo vital de los documentos:
@@ -353,7 +353,7 @@ b) Ceder, cuando así lo previera la convocatoria de ayudas, los derechos de rep
 c) Autorizar la difusión a través de Internet y de la plataforma institucional del Ministerio de Cultura de la información proporcionada como resultado de la realización de los proyectos subvencionados. La difusión de la información en ningún caso supondrá merma o menoscabo de los derechos de propiedad intelectual que puedan existir.
 
 ## Ficha `sub_div_011` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
-<!-- hash:4e4cde79f3e7 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:4e4cde79f3e7 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 19. Difusión de los documentos de archivo y de otros recursos culturales o informativos del Sistema español de archivos.
 El Ministerio de Cultura impulsará programas dinámicos encaminados a asegurar la difusión al conjunto de la sociedad, de los contenidos y de los servicios telemáticos y presenciales que ofrecen los centros de archivo del Sistema Español de Archivos, a través de:
@@ -391,7 +391,7 @@ Artículo 22. Documentos en formato electrónico transferidos al Archivo Interme
 Las decisiones organizativas y medidas técnicas previstas en este capítulo no supondrán para la documentación transferida al Archivo Intermedio de la Administración General del Estado por los distintos Ministerios y Organismos, obligaciones adicionales a las previstas en la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los servicios públicos, en los Esquemas Nacionales de Seguridad e Interoperabilidad y demás normativa de desarrollo.
 
 ## Ficha `sub_div_012` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
-<!-- hash:345668133316 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:345668133316 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 23. Derecho de acceso a documentos y archivos.
 1. Toda persona tiene derecho a acceder a los documentos conservados en los archivos incluidos en el ámbito de aplicación de esta norma, en los términos establecidos en el presente capítulo sin perjuicio de las exclusiones y limitaciones previstas en la Constitución y en las leyes.
@@ -422,7 +422,7 @@ Artículo 27. Solicitud de consulta de documentos de acceso restringido por razo
 2. Cuando la solicitud de consulta se refiera a documentos o series documentales que incorporen marcas de reserva o confidencialidad, el órgano competente para resolver remitirá la solicitud a su superior jerárquico o, según lo que establezcan las normas de organización de los respectivos Departamentos Ministeriales y entidades de Derecho Público, al órgano que realizó la declaración de reserva o confidencialidad, para que decidan sobre la concesión de autorización de la consulta.
 
 ## Ficha `sub_div_013` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
-<!-- hash:30cc5acbb93b · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:30cc5acbb93b · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 28. Solicitud de consulta de documentos de acceso restringido por contener datos personales.
 1. La solicitud de acceso a documentos que contengan datos personales referidos exclusivamente al propio solicitante se regirá por la normativa de protección de datos personales.
@@ -462,7 +462,7 @@ Artículo 32. Régimen de impugnaciones.
 Contra toda resolución, expresa o presunta, recaída en el procedimiento regulado en este Real Decreto podrán interponerse los recursos administrativos y contencioso-administrativos que resulten procedentes de conformidad con la legislación aplicable.
 
 ## Ficha `sub_div_014` — Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español.
-<!-- hash:73669ae03e0d · fuente: BOE legislación consolidada BOE-A-1985-12534 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:73669ae03e0d · fuente: BOE legislación consolidada BOE-A-1985-12534 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo cuarenta y ocho
 1. A los efectos de la presente Ley forma parte del Patrimonio Histórico Español el Patrimonio Documental y Bibliográfico, constituido por cuantos bienes, reunidos o no en Archivos y Bibliotecas, se declaren integrantes del mismo en este capítulo.
@@ -503,7 +503,7 @@ Artículo cincuenta y cinco
 3. En los demás casos la exclusión o eliminación deberá ser autorizada por la Administración competente a propuesta de sus propietarios o poseedores, mediante el procedimiento que se establecerá por vía reglamentaria.
 
 ## Ficha `sub_div_015` — Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español.
-<!-- hash:af2b3acee7a1 · fuente: BOE legislación consolidada BOE-A-1985-12534 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:af2b3acee7a1 · fuente: BOE legislación consolidada BOE-A-1985-12534 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo cincuenta y seis
 1. Los actos de disposición, exportación e importación de bienes constitutivos del Patrimonio Documental y Bibliográfico quedarán sometidos a las disposiciones contenidas en el artículo 5.º y títulos III y IV de la presente Ley que les sean de aplicación.
@@ -546,7 +546,7 @@ Artículo sesenta y cuatro
 Los edificios en que estén instalados Archivos, Bibliotecas y Museos de titularidad pública, así como los edificios o terrenos en que vayan a instalarse, podrán ser declarados de utilidad pública a los fines de su expropiación. Esta declaración podrá extenderse a los edificios o terrenos contiguos cuando así lo requieran razones de seguridad para la adecuada conservación de los inmuebles o de los bienes que contengan.
 
 ## Ficha `sub_div_016` — Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español.
-<!-- hash:7d5f7b6f120c · fuente: BOE legislación consolidada BOE-A-1985-12534 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:7d5f7b6f120c · fuente: BOE legislación consolidada BOE-A-1985-12534 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo sesenta y cinco
 1. Cada Departamento ministerial asegurará la coordinación del funcionamiento de todos los Archivos del Ministerio y de los Organismos a él vinculados para el mejor cumplimiento de lo preceptuado en la presente Ley y en los Reglamentos que se dicten para su aplicación.
@@ -556,7 +556,7 @@ Artículo sesenta y seis
 Constituyen los Sistemas Españoles de Archivos, de Bibliotecas y de Museos, respectivamente, los Archivos, Bibliotecas y Museos, así como los servicios de carácter técnico o docente directamente relacionados con los mismos, que se incorporen en virtud de lo que se disponga reglamentariamente.
 
 ## Ficha `sub_div_017` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:7c7c3ed09374 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:7c7c3ed09374 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 145. Fe pública judicial.
 1. Corresponde al Letrado de la Administración de Justicia, con exclusividad y plenitud, el ejercicio de la fe pública judicial en las actuaciones procesales.
@@ -569,7 +569,7 @@ Concretamente, el Letrado de la Administración de Justicia:
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.75 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_018` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:015d30b83dd4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:015d30b83dd4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 146. Documentación de las actuaciones.
 1. Las actuaciones procesales que no consistan en escritos y documentos se documentarán por medio de actas y diligencias.
@@ -583,7 +583,7 @@ Téngase en cuenta que esta actualización de los apartados 1 y 2, establecida p
 Se modifican los apartados 1 y 2 por el art. 103.20 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 3 por el art. único.14 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.76 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_019` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:86c74c2d09c3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:38:25.411015 -->
+<!-- hash:86c74c2d09c3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 147. Documentación de las actuaciones mediante sistemas de grabación y reproducción de la imagen y el sonido.
 Las actuaciones orales en vistas, audiencias y comparecencias celebradas ante los jueces o magistrados o, en su caso, ante los letrados de la Administración de Justicia, se registrarán en soporte apto para la grabación y reproducción del sonido y la imagen.

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 12
 
 ## Ficha `sub_div_001` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:626b66b82be2 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:626b66b82be2 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 53.
 El Tribunal Supremo, con sede en la villa de Madrid, es el órgano jurisdiccional superior en todos los órdenes, salvo lo dispuesto en materia de garantías Constitucionales. Tendrá jurisdicción en toda España y ningún otro podrá tener el título de Supremo.
@@ -44,7 +44,7 @@ Artículo 57.
 Se modifican los números 2 y 3 del apartado 1 y se añade un apartado 3 por la disposición final 2.2 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se añade el número 5 al apartado 1 por la disposición final 1.1. de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se añade el número 4 al apartado 1 por el artículo único.2 la Ley Orgánica 1/2014, de 13 de marzo. Ref. BOE-A-2014-2709. Se añade el apartado 2 y se numera el contenido existente como apartado 1 por el art. 1.2 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_002` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:0d3528f6fe9f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:0d3528f6fe9f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 58.
 La Sala de lo Contencioso-administrativo del Tribunal Supremo conocerá:
@@ -75,7 +75,7 @@ En las causas por delitos atribuidos a la Fiscalía Europea, se designará de en
 Se añade un párrafo segundo al apartado 2 por la disposición final 2.3 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se añade el número 6º al apartado 1 por la disposición adicional 1 de la Ley Orgánica 6/2002, de 27 de junio. Ref. BOE-A-2002-12756 Se añade el apartado 3 por el art. único.3 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712 Se añade el apartado 2 y se numera el contenido existente como apartado 1 por el art. 1.3 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:315e618c1d75 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:315e618c1d75 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 61 bis.
 1. Al servicio del Tribunal Supremo existirá un Gabinete Técnico, que asistirá a la Presidencia y a sus diferentes Salas en los procesos de admisión de los asuntos de que conozcan y mediante la elaboración de estudios e informes que se le soliciten. También prestará apoyo a las Salas especiales en el despacho de asuntos que les estén atribuidos.
@@ -120,7 +120,7 @@ Artículo 63.
 Se modifica por el art. único.5 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:fc6646b1e215 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:fc6646b1e215 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 64.
 1. La Audiencia Nacional estará integrada por las siguientes Salas:
@@ -138,7 +138,7 @@ Para la adscripción se valorarán la antigüedad en el escalafón y la especial
 Se añade por el art. único.7 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:5725a79de015 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:5725a79de015 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 65.
 La Sala de lo Penal de la Audiencia Nacional conocerá:
@@ -161,7 +161,7 @@ En todo caso, la Sala de lo penal de la Audiencia Nacional extenderá su compete
 Se modifican los puntos 1º, 5º y 6º por el art. 1.13 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la letra b) y se añade la g) por la disposición final 1.1 de la Ley Orgánica 14/2022, de 22 de diciembre. Ref. BOE-A-2022-21800#df Téngase en cuenta que esta modificación entra en vigor el día de su publicación, según establece la disposición final sexta de la citada Ley Orgánica. Se añade la letra f) al número 1 y se modifica el 5 por la disposición final 2.4 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se renumera el número 7 como 8 y se añade el 7 por la disposición final 1.2 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica el número 4º por el art. único.1 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se modifica la letra b) del número 1º por la disposición final 3 de la Ley Orgánica 5/2010, de 22 de junio. Ref. BOE-A-2010-9953. Se modifica el número 2º por el art. único.1 de la Ley Orgánica 2/2008, de 4 de diciembre. Ref. BOE-A-2008-19660. Se renumera el número 6º como 7º y se añade un nuevo número 6º por el art. 1.1 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614 Se modifica el número 4º por el art. único.1 de la Ley Orgánica 2/2003, de 14 de marzo. Ref. BOE-A-2003-5450 Se modifica el número 5º por el art. 3.1 de la Ley Orgánica 7/2000, de 22 de diciembre. Ref. BOE-A-2000-23659 Se modifica el inciso inicial del número 1º y el número 5º por el art. 1.4 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e33201382d4d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:e33201382d4d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 66.
 La Sala de lo Contencioso-Administrativo de la Audiencia Nacional conocerá:
@@ -196,7 +196,7 @@ Artículo 72.
 2. Se compondrá de un Presidente, que lo será también de su Sala de lo Civil y Penal, y tendrá la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo; de los Presidentes de Sala y de los Magistrados que determine la ley para cada una de las Salas y, en su caso, de las Secciones que puedan dentro de ellas crearse.
 
 ## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:f7ac0814255d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:f7ac0814255d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 73.
 1. La Sala de lo Civil y Penal del Tribunal Superior de Justicia conocerá, como Sala de lo Civil:
@@ -221,7 +221,7 @@ Los nombramientos para Magistrados de estas Secciones o Salas, a propuesta del C
 Se modifica el apartado 5 por el art. 1.15 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade un párrafo segundo al apartado 4 por la disposición final 2.5 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se añade la letra e) al apartado 3 por la disposición final 1.3 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica el apartado 6 por el art. único.20 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade la letra c) al apartado 1 por el art. único.1 de la Ley Orgánica 5/2011, de 20 de mayo. Ref. BOE-A-2011-8846. Se modifica por el art. único.8 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade la letra c) del apartado 3 y se reordena la anterior letra c) como d) por la disposición final 1.1 de la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095 Se renumera el apartado 4 como 5 y se añade un nuevo apartado 4 por el art. 1.5 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:d6b29082a326 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:d6b29082a326 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 74.
 1. Las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia conocerán, en única instancia, de los recursos que se deduzcan en relación con:
@@ -257,7 +257,7 @@ Artículo 77.
 2. El recusado no podrá formar parte de la Sala, produciéndose, en su caso, su sustitución con arreglo a lo previsto en esta ley.
 
 ## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:92c7fe893c02 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:92c7fe893c02 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 78.
 Cuando el número de asuntos procedentes de determinadas provincias u otras circunstancias lo requieran podrán crearse, con carácter excepcional, Salas de lo Contencioso-Administrativo o de lo Social con jurisdicción limitada a una o varias provincias de la misma Comunidad Autónoma, en cuya capital tendrán su sede. Dichas Salas estarán formadas, como mínimo, por su Presidente, y se completarán, en su caso, con Magistrados de la Audiencia Provincial de su sede.
@@ -279,7 +279,7 @@ Artículo 81.
 Se modifica el apartado 3 por el art. único.1 de la Ley Orgánica 8/2012, de 27 de diciembre. Ref. BOE-A-2012-15648. Se modifica por el art. único.10 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade el apartado 3 por el art. 3.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 ## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:040a48cd875b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:040a48cd875b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 82.
 
@@ -318,12 +318,12 @@ Para el conocimiento de los recursos contra resoluciones de las Secciones Civile
 2.º De las recusaciones de sus magistrados y magistradas, cuando la competencia no esté atribuida a la Sala especial existente a estos efectos en los Tribunales Superiores de Justicia.
 
 ## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:7ed564569393 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:7ed564569393 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Se modifica por el art. 1.18 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 2 a 4 por el art. único.2 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Téngase en cuenta que la modificación del apartado 2.3º, en relación con los recursos contra las resoluciones de la Oficina Española de Patentes y Marcas que pongan fin a la vía administrativa, entrará en vigor el día 14 de enero de 2023, según se establece en la disposición final 5 de la citada Ley Orgánica. Se modifica el párrafo 2 del número 2 y se añade el número 6 al apartado 1 por la disposición final 1.4 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica el apartado 2.2 por el art. único.21 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. 1.2 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se añade el párrafo 4º del apartado 1 y el último párrafo del apartado 4 por el art. 45 y 46 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica el apartado 4 por el art. 2.4 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812 Se modifica el párrafo 3º del apartado 1 por el art. 1.2 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614 Se modifica por el art. 1.6 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactado el apartado 5.b) conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:c30f379e4222 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:38.821363 -->
+<!-- hash:c30f379e4222 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 82 bis.
 1. El Consejo General del Poder Judicial, oída la Sala de Gobierno del Tribunal Superior de Justicia, podrá acordar que una o varias secciones de la misma Audiencia Provincial asuman el conocimiento de los recursos que se interpongan contra las resoluciones dictadas por los jueces, las juezas, los magistrados y las magistradas de las Secciones Civiles de los Tribunales de Instancia de la provincia sobre determinadas materias.

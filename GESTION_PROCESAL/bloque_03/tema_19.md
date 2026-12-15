@@ -1,10 +1,10 @@
 # El sistema procesal penal de la Ley de Enjuiciamiento Criminal: Principio del juez imparcial, separación de instrucción y enjuiciamiento. Principios del proceso penal. Competencia objetiva y funcional. Justicia restaurativa. Aforamientos y privilegios procesales. Inmunidad de jurisdicción. La competencia territorial. La inhibición de oficio y a instancia de parte; cuestiones de competencia territorial.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_19`
-- Publicado: sí · fichas: 12
+- Publicado: sí · fichas: 19
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:fc65c0f14d49 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:fc65c0f14d49 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 1º.
 Se aprueba el adjunto proyecto de Código de Enjuiciamiento Criminal redactado con arreglo a la autorización concedida al Gobierno por la Ley sancionada en 11 de febrero de 1881 y publicada en virtud del Real Decreto de 22 de junio de 1882.
@@ -67,7 +67,7 @@ Artículo 11.
 El conocimiento de las causas por delitos en que aparezcan a la vez culpables personas sujetas a la jurisdicción ordinaria y otras aforadas corresponderá a la ordinaria, salvo las excepciones consignadas expresamente en las Leyes respecto a la competencia de otra jurisdicción.
 
 ## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:733daac684e0 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:733daac684e0 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 12.
 Sin embargo de lo dispuesto en el art. anterior, la jurisdicción ordinaria será siempre competente para prevenir las causas por delitos que cometan los aforados.
@@ -82,7 +82,7 @@ En la instrucción de delitos cometidos a través de internet, del teléfono o d
 Se modifica por el art. 1.1 de la Ley Orgánica 1/2026, de 8 de abril. Ref. BOE-A-2026-7966#ap Se añade un párrafo segundo, con efectos desde el 7 de octubre de 2022, por la disposición final 1.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df Se modifica por el art. 1 de la Ley 27/2003, de 31 de julio. Ref. BOE-A-2003-15411. Se modifica por el art. 3.1 de la Ley Orgánica 14/1999, de 9 de junio. Ref. BOE-A-1999-12907.
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:ef37f942c505 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:ef37f942c505 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 14.
 
@@ -123,7 +123,7 @@ h) De la instrucción de los procesos para exigir responsabilidad penal por los 
 a) Homicidio, aborto, lesiones, lesiones al feto, cometidos contra niños, niñas, adolescentes.
 
 ## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:093bace197c5 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:093bace197c5 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 b) Delitos contra la libertad, delito de torturas y contra la integridad moral, delitos contra la intimidad, el derecho a la propia imagen y la inviolabilidad del domicilio, delitos contra la libertad, delitos contra el honor, delitos contra las relaciones familiares, o cualquier otro delito cometido con violencia o intimidación, cuando la víctima sea niño, niña o adolescente.
 
@@ -146,12 +146,12 @@ d) La emisión y la ejecución de los instrumentos de reconocimiento mutuo de re
 Téngase en cuenta que la actualización de este artículo, establecida por el art. 20.1 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de octubre de 2025, según determina su disposición final 38.3. Redacción anterior: "Fuera de los casos que expresa y limitadamente atribuyen la Constitución y las leyes a Jueces y Tribunales determinados, serán competentes: 1. Para el conocimiento y fallo de los juicios por delito leve, el Juez de Instrucción, salvo que la competencia corresponda al Juez de Violencia sobre la Mujer de conformidad con el número 5 de este artículo. 2. Para la instrucción de las causas, el Juez de Instrucción del partido en que el delito se hubiere cometido, o el Juez de Violencia sobre la Mujer, o el Juez Central de Instrucción respecto de los delitos que la Ley determine. 3. Para el conocimiento y fallo de las causas por delitos a los que la ley señale pena privativa de libertad de duración no superior a cinco años o pena de multa cualquiera que sea su cuantía, o cualesquiera otras de distinta naturaleza, bien sean únicas, conjuntas o alternativas, siempre que la duración de estas no exceda de diez años, así como por delitos leves, sean o no incidentales, imputables a los autores de estos delitos o a otras personas, cuando la comisión del delito leve o su prueba estuviesen relacionadas con aquellos, el Juez de lo Penal de la circunscripción donde el delito fue cometido, o el Juez de lo Penal correspondiente a la circunscripción del Juzgado de Violencia sobre la Mujer, en su caso, o el Juez Central de lo Penal en el ámbito que le es propio, sin perjuicio de la competencia del Juez de Instrucción de Guardia del lugar de comisión del delito para dictar sentencia de conformidad, del Juez de Violencia sobre la Mujer competente, en su caso, en los términos establecidos en el artículo 801, así como de los Juzgados de Instrucción competentes para dictar sentencia. No obstante, en los delitos comprendidos en el Título VIII del Libro II del Código Penal, a los solos efectos de determinar la competencia para el enjuiciamiento, se tendrán en cuenta únicamente las penas de prisión o de multa, correspondiendo al Juez de lo Penal de la circunscripción donde el delito fue cometido, o al Juez de lo Penal correspondiente a la circunscripción del Juzgado de Violencia sobre la Mujer, en su caso, el conocimiento y fallo de los delitos para los que la ley señale pena privativa de libertad de duración no superior a cinco años o pena de multa cualquiera que sea su cuantía. 4. Para el conocimiento y fallo de las causas en los demás casos la Audiencia Provincial de la circunscripción donde el delito se haya cometido, o la Audiencia Provincial correspondiente a la circunscripción del Juzgado de Violencia sobre la Mujer en su caso, o la Sala de lo Penal de la Audiencia Nacional. No obstante, en los supuestos de competencia de la Audiencia Provincial, si el delito fuere de los atribuidos al Tribunal de Jurado, el conocimiento y fallo corresponderá a éste. 5. Los Juzgados de Violencia sobre la Mujer serán competentes en las siguientes materias, en todo caso de conformidad con los procedimientos y recursos previstos en esta Ley: a) De la instrucción de los procesos para exigir responsabilidad penal por los delitos recogidos en los títulos del Código Penal relativos a homicidio, aborto, lesiones, lesiones al feto, delitos contra la libertad, delitos contra la integridad moral, contra la libertad e indemnidad sexuales o cualquier otro delito cometido con violencia o intimidación, siempre que se hubiesen cometido contra quien sea o haya sido su esposa, o mujer que esté o haya estado ligada al autor por análoga relación de afectividad, aun sin convivencia, así como de los cometidos sobre los descendientes, propios o de la esposa o conviviente, o sobre los menores o incapaces que con él convivan o que se hallen sujetos a la potestad, tutela, curatela, acogimiento o guarda de hecho de la esposa o conviviente, cuando también se haya producido un acto de violencia de género. b) De la instrucción de los procesos para exigir responsabilidad penal por cualquier delito contra los derechos y deberes familiares, cuando la víctima sea alguna de las personas señaladas como tales en la letra anterior. c) De la adopción de las correspondientes órdenes de protección a las víctimas, sin perjuicio de las competencias atribuidas al Juez de Guardia. d) Del conocimiento y fallo de los juicios por las infracciones tipificadas en el párrafo segundo del apartado 7 del artículo 171, párrafo segundo del apartado 3 del artículo 172 y en el apartado 4 del artículo 173 de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, cuando la víctima sea alguna de las personas señaladas como tales en la letra a) de este apartado."
 
 ## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:0ff2070426b4 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:0ff2070426b4 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Se modifica por el art. 20.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Téngase en cuenta que esta modificación entra en vigor el 3 de octubre de 2025, según establece su disposición final 38.3 Se modifica el apartado 3 por la disposición final 1 de la Ley Orgánica 4/2023, de 27 de abril. Ref. BOE-A-2023-10213#df Téngase en cuenta que esta modificación será de aplicación a los procesos en tramitación a la entrada en vigor de la citada ley orgánica salvo que ya se hubiere dictado auto de apertura de juicio oral, según establece la disposición transitoria 4 de la misma. Se modifica el apartado 3 por el art. único.1 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726. Se modifican los apartados 1 y 5.d) por la disposición final 2.1 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. Se modifica por el art. 58 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica el apartado 3 por la disposición adicional 3.2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se modifica el apartado 1 por el art. 3.2 de la Ley Orgánica 14/1999, de 9 de junio. Ref. BOE-A-1999-12907. Se modifican los apartados 1 y 3 por el art. único.1 y .2 de la Ley 36/1998, de 10 de noviembre. Ref. BOE-A-1998-25933. Téngase en cuenta para su aplicación la disposición transitoria única.
 
 ## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:750d8c5b5a43 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:750d8c5b5a43 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 14 bis.
 Cuando de acuerdo con lo dispuesto en el artículo anterior el conocimiento y fallo de una causa por delito dependa de la gravedad de la pena señalada a éste por la ley se atenderá en todo caso a la pena legalmente prevista para la persona física, aun cuando el procedimiento se dirija exclusivamente contra una persona jurídica.
@@ -194,7 +194,7 @@ La competencia de los Juzgados de Violencia sobre la Mujer se extenderá a la in
 Se añade por el art. 60 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760.
 
 ## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:0f7b2a97ffde · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:0f7b2a97ffde · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 18.
 1. Son Jueces y Tribunales competentes, por su orden, para conocer de las causas por delitos conexos:
@@ -248,7 +248,7 @@ Los autos que los Jueces municipales o de instrucción dicten inhibiéndose a fa
 Se modifica el párrafo tercero por el art. 2.4 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se añade el párrafo tercero y el anterior tercero pasa a ser el último párrafo por la disposición final 1.2.b) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538.
 
 ## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:f60af8218b19 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:f60af8218b19 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 26.
 El Ministerio Fiscal y las partes promoverán las competencias por inhibitoria o por declinatoria.
@@ -322,7 +322,7 @@ Artículo 41.
 Consentido o ejecutoriado el auto en que el Tribunal desista de la inhibitoria, lo comunicará en el término de veinticuatro horas al requerido de inhibición, remitiéndole al propio tiempo todo lo actuado para su unión a la causa.
 
 ## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5f295125b146 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:5f295125b146 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 42.
 Si el Tribunal requirente mantiene su competencia, lo comunicará en el término de veinticuatro horas al requerido de inhibición para que remita la causa al Tribunal a quien corresponda la resolución, haciéndolo él de lo actuado ante el mismo.
@@ -394,7 +394,7 @@ Artículo 62.
 La recusación no detendrá el curso de la causa. Exceptúase el caso en que el incidente de recusación no se hubiese decidido cuando sean citadas las partes para la vista de alguna cuestión o incidente o para la celebración del juicio oral.
 
 ## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:dae7dcb8bf77 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:dae7dcb8bf77 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 63.
 Instruirán los incidentes de recusación:
@@ -448,7 +448,7 @@ Artículo 72.
 En los juicios de faltas se propondrá la recusación en el mismo acto de la comparecencia.
 
 ## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:49be5d337fa6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:49be5d337fa6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 73.
 En vista de la recusación, si la causa alegada fuese de las expresadas en el artículo 54 y cierta, el Juez municipal se dará por recusado, pasando el conocimiento de la falta a su suplente.
@@ -529,7 +529,7 @@ Artículo 93.
 Es aplicable a los actuales Relatores y Escribanos de Cámara: 1.º, lo dispuesto en los artículos anteriores respecto a las recusaciones de los Secretarios de Sala, y 2.º, lo prevenido en los ar­tículos 90 y 91 referente al abono de derechos.
 
 ## Ficha `sub_div_012` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5b38253fbd48 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T13:51:52.864716 -->
+<!-- hash:5b38253fbd48 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 94.
 Los Asesores de los Jueces municipales cuando éstos desempeñen accidentalmente funciones de Jueces de instrucción, se excusarán si concurrieren en ellos algunas de las causas enumeradas en el artículo 54 de esta Ley.
@@ -555,3 +555,291 @@ Cuando los representantes del Ministerio Fiscal no se excusaren a pesar de compr
 Éste oirá al subordinado que hubiese sido objeto de la queja y, encontrándola fundada, decidirá su sustitución. Si no la encontrare fundada, podrá acordar que intervenga en el proceso. Contra esta determinación no se da recurso alguno.
 Los Fiscales de las Audiencias territoriales decidirán las quejas que se les dirijan contra los Fiscales de las Audiencias de lo cri­minal.
 Si fuere el Fiscal del Tribunal Supremo el que diera motivo a la queja, deberá ésta dirigirse al Ministro de Gracia y Justicia por conducto del Presidente del mismo Tribunal. El Ministro de Gracia y Justicia, oída la Sala de Gobierno del Tribunal Supremo si lo considera oportuno, resolverá lo que estime procedente.
+
+## Ficha `sub_div_013` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
+<!-- hash:d6b48c1fe98e · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+
+Artículo 1. Ámbito.
+Las disposiciones de esta Ley serán aplicables, sin perjuicio de lo dispuesto en el artículo 17, a las víctimas de delitos cometidos en España o que puedan ser perseguidos en España, con independencia de su nacionalidad, de si son mayores o menores de edad o de si disfrutan o no de residencia legal.
+
+Artículo 2. Ámbito subjetivo. Concepto general de víctima.
+Las disposiciones de esta Ley serán aplicables:
+a) Como víctima directa, a toda persona física que haya sufrido un daño o perjuicio sobre su propia persona o patrimonio, en especial lesiones físicas o psíquicas, daños emocionales o perjuicios económicos directamente causados por la comisión de un delito.
+b) Como víctima indirecta, en los casos de muerte o desaparición de una persona que haya sido causada directamente por un delito, salvo que se tratare de los responsables de los hechos:
+1.º A su cónyuge no separado legalmente o de hecho y a los hijos de la víctima o del cónyuge no separado legalmente o de hecho que en el momento de la muerte o desaparición de la víctima convivieran con ellos; a la persona que hasta el momento de la muerte o desaparición hubiera estado unida a ella por una análoga relación de afectividad y a los hijos de ésta que en el momento de la muerte o desaparición de la víctima convivieran con ella; a sus progenitores y parientes en línea recta o colateral dentro del tercer grado que se encontraren bajo su guarda y a las personas sujetas a su tutela o curatela o que se encontraren bajo su acogimiento familiar.
+2.º En caso de no existir los anteriores, a los demás parientes en línea recta y a sus hermanos, con preferencia, entre ellos, del que ostentara la representación legal de la víctima.
+Las disposiciones de esta Ley no serán aplicables a terceros que hubieran sufrido perjuicios derivados del delito.
+
+Artículo 3. Derechos de las víctimas.
+1. Toda víctima tiene derecho a la protección, información, apoyo, asistencia, atención y reparación, así como a la participación activa en el proceso penal y a recibir un trato respetuoso, profesional, individualizado y no discriminatorio desde su primer contacto con las autoridades o funcionarios, durante la actuación de los servicios de asistencia y apoyo a las víctimas y, en su caso, de justicia restaurativa, a lo largo de todo el proceso penal y por un período de tiempo adecuado después de su conclusión, con independencia de que se conozca o no la identidad del infractor y del resultado del proceso.
+En todo caso estará vedada la mediación y la conciliación en supuestos de violencia sexual y de violencia de género.
+2. El ejercicio de estos derechos se regirá por lo dispuesto en la presente Ley y en las disposiciones reglamentarias que la desarrollen, así como por lo dispuesto en la legislación especial y en las normas procesales que resulten de aplicación.
+Se modifica el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 12.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
+
+Artículo 4. Derecho a entender y ser entendida.
+Toda víctima tiene el derecho a entender y ser entendida en cualquier actuación que deba llevarse a cabo desde la interposición de una denuncia y durante el proceso penal, incluida la información previa a la interposición de una denuncia.
+A tal fin:
+a) Todas las comunicaciones con las víctimas, orales o escritas, se harán en un lenguaje claro, sencillo y accesible, de un modo que tenga en cuenta sus características personales y, especialmente, las necesidades de las personas con discapacidad sensorial, intelectual o mental o su minoría de edad. Si la víctima fuera menor o tuviera la capacidad judicialmente modificada, las comunicaciones se harán a su representante o a la persona que le asista.
+b) Se facilitará a la víctima, desde su primer contacto con las autoridades o con las Oficinas de Asistencia a las Víctimas, la asistencia o apoyos necesarios para que pueda hacerse entender ante ellas, lo que incluirá la interpretación en las lenguas de signos reconocidas legalmente y los medios de apoyo a la comunicación oral de personas sordas, con discapacidad auditiva y sordociegas.
+c) La víctima podrá estar acompañada de una persona de su elección desde el primer contacto con las autoridades y funcionarios.
+
+Artículo 5. Derecho a la información desde el primer contacto con las autoridades competentes.
+1. Toda víctima tiene derecho, desde el primer contacto con las autoridades y funcionarios, incluyendo el momento previo a la presentación de la denuncia, a recibir, de manera inmediata, información adaptada a sus circunstancias y condiciones personales y a la naturaleza del delito cometido y de los daños y perjuicios sufridos, sobre los siguientes extremos:
+a) Medidas de asistencia y apoyo disponibles, sean médicas, psicológicas o materiales, y procedimiento para obtenerlas. Dentro de estas últimas se incluirá, cuando resulte oportuno, información sobre las posibilidades de obtener un alojamiento alternativo.
+b) Derecho a denunciar y, en su caso, el procedimiento para interponer la denuncia y derecho a facilitar elementos de prueba a las autoridades encargadas de la investigación.
+c) Procedimiento para obtener asesoramiento y defensa jurídica y, en su caso, condiciones en las que pueda obtenerse gratuitamente.
+d) Posibilidad de solicitar medidas de protección y, en su caso, procedimiento para hacerlo.
+e) Indemnizaciones a las que pueda tener derecho y, en su caso, procedimiento para reclamarlas.
+f) Servicios de interpretación y traducción disponibles.
+g) Ayudas y servicios auxiliares para la comunicación disponibles.
+h) Procedimiento por medio del cual la víctima pueda ejercer sus derechos en el caso de que resida fuera de España.
+i) Recursos que puede interponer contra las resoluciones que considere contrarias a sus derechos.
+j) Datos de contacto de la autoridad encargada de la tramitación del procedimiento y cauces para comunicarse con ella.
+k) Servicios de justicia restaurativa disponibles, en los casos en que sea legalmente posible.
+l) Supuestos en los que pueda obtener el reembolso de los gastos judiciales y, en su caso, procedimiento para reclamarlo.
+m) a ser notificada de las resoluciones a las que se refiere el artículo 7. A estos efectos, la víctima podrá designar una dirección de correo electrónico o, en su defecto, una dirección postal o domicilio, al que serán remitidas las comunicaciones y notificaciones por la autoridad.
+2. Esta información será actualizada en cada fase del procedimiento, para garantizar a la víctima la posibilidad de ejercer sus derechos.
+Se modifica el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 12.2 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
+
+## Ficha `sub_div_014` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
+<!-- hash:6278ff964994 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+
+Artículo 6. Derechos de la víctima como denunciante.
+Toda víctima tiene, en el momento de presentar su denuncia, los siguientes derechos:
+a) A obtener una copia de la denuncia, debidamente certificada.
+b) A la asistencia lingüística gratuita y a la traducción escrita de la copia de la denuncia presentada, cuando no entienda o no hable ninguna de las lenguas que tengan carácter oficial en el lugar en el que se presenta la denuncia.
+
+Artículo 7. Derecho a recibir información sobre la causa penal.
+1. Toda víctima será informada de manera inmediata de la fecha, hora y lugar del juicio, así como del contenido de la acusación dirigida contra el infractor, y se le notificarán las siguientes resoluciones:
+a) La resolución por la que se acuerde no iniciar el procedimiento penal.
+b) La sentencia que ponga fin al procedimiento.
+c) Las resoluciones que acuerden la prisión o la posterior puesta en libertad del infractor, así como la posible fuga del mismo.
+d) Las resoluciones que acuerden la adopción de medidas cautelares personales o que modifiquen las ya acordadas, cuando hubieran tenido por objeto garantizar la seguridad de la víctima.
+e) Las resoluciones o decisiones de cualquier autoridad judicial o penitenciaria que afecten a sujetos condenados por delitos cometidos con violencia o intimidación y que supongan un riesgo para la seguridad de la víctima. En estos casos y a estos efectos, la Administración penitenciaria comunicará inmediatamente a la autoridad judicial la resolución adoptada para su notificación a la víctima afectada.
+f) Las resoluciones a que se refiere el artículo 13.
+Estas comunicaciones incluirán, al menos, la parte dispositiva de la resolución y un breve resumen del fundamento de la misma, y serán remitidas a su dirección de correo electrónico. Excepcionalmente, si la víctima no dispusiera de una dirección de correo electrónico, se remitirán por correo ordinario a la dirección que hubiera facilitado. En el caso de ciudadanos residentes fuera de la Unión Europea, si no se dispusiera de una dirección de correo electrónico o postal en la que realizar la comunicación, se remitirá a la oficina diplomática o consular española en el país de residencia para que la publique.
+Si la víctima se hubiera personado formalmente en el procedimiento, las resoluciones serán notificadas a su procurador y serán comunicadas a la víctima en la dirección de correo electrónico que haya facilitado, sin perjuicio de lo dispuesto en el apartado siguiente.
+2. Las víctimas podrán manifestar en cualquier momento su deseo de no ser informadas de las resoluciones a las que se refiere este artículo, quedando sin efecto la solicitud realizada.
+3. Cuando se trate de víctimas de delitos de violencia de género, les serán notificadas las resoluciones a las que se refieren las letras c) y d) del apartado 1, sin necesidad de que la víctima lo solicite, salvo en aquellos casos en los que manifieste su deseo de no recibir dichas notificaciones.
+4. Asimismo, se le facilitará, cuando lo solicite, información relativa a la situación en que se encuentra el procedimiento, salvo que ello pudiera perjudicar el correcto desarrollo de la causa.
+Se modifica el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 12.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
+
+Artículo 8. Período de reflexión en garantía de los derechos de la víctima.
+1. Los Abogados y Procuradores no podrán dirigirse a las víctimas directas o indirectas de catástrofes, calamidades públicas u otros sucesos que hubieran producido un número elevado de víctimas que cumplan los requisitos que se determinen reglamentariamente y que puedan constituir delito, para ofrecerles sus servicios profesionales hasta transcurridos 45 días desde el hecho.
+Esta prohibición quedará sin efecto en el caso de que la prestación de estos servicios profesionales haya sido solicitada expresamente por la víctima.
+2. El incumplimiento de esta prohibición dará lugar a responsabilidad disciplinaria por infracción muy grave, sin perjuicio de las demás responsabilidades que procedan.
+
+Artículo 9. Derecho a la traducción e interpretación.
+1. Toda víctima que no hable o no entienda el castellano o la lengua oficial que se utilice en la actuación de que se trate tendrá derecho:
+a) A ser asistida gratuitamente por un intérprete que hable una lengua que comprenda cuando se le reciba declaración en la fase de investigación por el Juez, el Fiscal o funcionarios de policía, o cuando intervenga como testigo en el juicio o en cualquier otra vista oral.
+Este derecho será también aplicable a las personas con limitaciones auditivas o de expresión oral.
+b) A la traducción gratuita de las resoluciones a las que se refieren el apartado 1 del artículo 7 y el artículo 12. La traducción incluirá un breve resumen del fundamento de la resolución adoptada, cuando la víctima así lo haya solicitado.
+c) A la traducción gratuita de aquella información que resulte esencial para el ejercicio de los derechos a que se refiere el Título II. Las víctimas podrán presentar una solicitud motivada para que se considere esencial un documento.
+d) A ser informada, en una lengua que comprenda, de la fecha, hora y lugar de celebración del juicio.
+2. La asistencia de intérprete se podrá prestar por medio de videoconferencia o cualquier medio de telecomunicación, salvo que el Juez o Tribunal, de oficio o a instancia de parte, acuerde la presencia física del intérprete para salvaguardar los derechos de la víctima.
+3. Excepcionalmente, la traducción escrita de documentos podrá ser sustituida por un resumen oral de su contenido en una lengua que comprenda, cuando de este modo también se garantice suficientemente la equidad del proceso.
+4. Cuando se trate de actuaciones policiales, la decisión de no facilitar interpretación o traducción a la víctima podrá ser recurrida ante el Juez de instrucción. Este recurso se entenderá interpuesto cuando la persona afectada por la decisión hubiera expresado su disconformidad en el momento de la denegación.
+5. La decisión judicial de no facilitar interpretación o traducción a la víctima podrá ser recurrida en apelación.
+
+## Ficha `sub_div_015` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
+<!-- hash:88652aff25f2 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+
+Artículo 10. Derecho de acceso a los servicios de asistencia y apoyo.
+Toda víctima tiene derecho a acceder, de forma gratuita y confidencial, en los términos que reglamentariamente se determine, a los servicios de asistencia y apoyo facilitados por las Administraciones públicas, así como a los que presten las Oficinas de Asistencia a las Víctimas. Este derecho podrá extenderse a los familiares de la víctima, en los términos que asimismo se establezcan reglamentariamente, cuando se trate de delitos que hayan causado perjuicios de especial gravedad.
+Las autoridades o funcionarios que entren en contacto con las víctimas deberán derivarlas a las Oficinas de Asistencia a las Víctimas cuando resulte necesario en atención a la gravedad del delito o en aquellos casos en los que la víctima lo solicite.
+Los hijos menores y los menores sujetos a tutela, guarda y custodia de las víctimas de violencia de género, de violencia sexual, o de personas víctimas de violencia doméstica tendrán derecho a las medidas de asistencia y protección previstas en los Títulos I y III de esta ley.
+Se modifica el párrafo tercero, con efectos desde el 7 de octubre de 2022, por la disposición final 12.4 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
+
+Artículo 11. Participación activa en el proceso penal.
+Toda víctima tiene derecho:
+a) A ejercer la acción penal y la acción civil conforme a lo dispuesto en la Ley de Enjuiciamiento Criminal, sin perjuicio de las excepciones que puedan existir.
+b) A comparecer ante las autoridades encargadas de la investigación para aportarles las fuentes de prueba y la información que estime relevante para el esclarecimiento de los hechos.
+
+Artículo 12. Comunicación y revisión del sobreseimiento de la investigación a instancia de la víctima.
+1. La resolución de sobreseimiento será comunicada, de conformidad con lo dispuesto en la Ley de Enjuiciamiento Criminal, a las víctimas directas del delito que hubieran denunciado los hechos, así como al resto de víctimas directas de cuya identidad y domicilio se tuviera conocimiento.
+En los casos de muerte o desaparición de una persona que haya sido causada directamente por un delito, se comunicará, conforme a lo dispuesto en la Ley de Enjuiciamiento Criminal, a las personas a que se refiere el apartado b) del artículo 2. En estos supuestos, el Juez o Tribunal podrá acordar, motivadamente, prescindir de la comunicación a todos los familiares cuando ya se haya dirigido con éxito a varios de ellos o cuando hayan resultado infructuosas cuantas gestiones se hubieren practicado para su localización.
+2. La víctima podrá recurrir la resolución de sobreseimiento conforme a lo dispuesto en la Ley de Enjuiciamiento Criminal, sin que sea necesario para ello que se haya personado anteriormente en el proceso.
+
+Artículo 13. Participación de la víctima en la ejecución.
+1. Las víctimas que hubieran solicitado, conforme a la letra m) del artículo 5.1, que les sean notificadas las resoluciones siguientes, podrán recurrirlas de acuerdo con lo establecido en la Ley de Enjuiciamiento Criminal, aunque no se hubieran mostrado parte en la causa:
+a) El auto por el que el Juez de Vigilancia Penitenciaria autoriza, conforme a lo previsto en el párrafo tercero del artículo 36.2 del Código Penal, la posible clasificación del penado en tercer grado antes de que se extinga la mitad de la condena, cuando la víctima lo fuera de alguno de los siguientes delitos:
+1.º Delitos de homicidio.
+2.º Delitos de aborto del artículo 144 del Código Penal.
+3.º Delitos de lesiones.
+4.º Delitos contra la libertad.
+5.º Delitos de tortura y contra la integridad moral.
+6.º Delitos contra la libertad e indemnidad sexual.
+7.º Delitos de robo cometidos con violencia o intimidación.
+8.º Delitos de terrorismo.
+9.º Delitos de trata de seres humanos.
+b) El auto por el que el Juez de Vigilancia Penitenciaria acuerde, conforme a lo previsto en el artículo 78.3 del Código Penal, que los beneficios penitenciarios, los permisos de salida, la clasificación en tercer grado y el cómputo de tiempo para la libertad condicional se refieran al límite de cumplimiento de condena, y no a la suma de las penas impuestas, cuando la víctima lo fuera de alguno de los delitos a que se refiere la letra a) de este apartado o de un delito cometido en el seno de un grupo u organización criminal.
+c) El auto por el que se conceda al penado la libertad condicional, cuando se trate de alguno de los delitos a que se refiere el párrafo segundo del artículo 36.2 del Código Penal o de alguno de los delitos a que se refiere la letra a) de este apartado, siempre que se hubiera impuesto una pena de más de cinco años de prisión.
+La víctima deberá anunciar al Secretario judicial competente su voluntad de recurrir dentro del plazo máximo de cinco días contados a partir del momento en que se hubiera notificado conforme a lo dispuesto en los párrafos segundo y tercero del artículo 7.1, e interponer el recurso dentro del plazo de quince días desde dicha notificación.
+Para el anuncio de la presentación del recurso no será necesaria la asistencia de abogado.
+2. Las víctimas estarán también legitimadas para:
+a) Interesar que se impongan al liberado condicional las medidas o reglas de conducta previstas por la ley que consideren necesarias para garantizar su seguridad, cuando aquél hubiera sido condenado por hechos de los que pueda derivarse razonablemente una situación de peligro para la víctima;
+b) Facilitar al Juez o Tribunal cualquier información que resulte relevante para resolver sobre la ejecución de la pena impuesta, las responsabilidades civiles derivadas del delito o el comiso que hubiera sido acordado.
+3. Antes de que el Juez de Vigilancia Penitenciaria tenga que dictar alguna de las resoluciones indicadas en el apartado 1 de este artículo, dará traslado a la víctima para que en el plazo de cinco días formule sus alegaciones, siempre que ésta hubiese efectuado la solicitud a que se refiere la letra m) del apartado 1 del artículo 5 de esta Ley.
+
+Artículo 14. Reembolso de gastos.
+La víctima que haya participado en el proceso tendrá derecho a obtener el reembolso de los gastos necesarios para el ejercicio de sus derechos y las costas procesales que se le hubieren causado con preferencia respecto del pago de los gastos que se hubieran causado al Estado, cuando se imponga en la sentencia de condena su pago y se hubiera condenado al acusado, a instancia de la víctima, por delitos por los que el Ministerio Fiscal no hubiera formulado acusación o tras haberse revocado la resolución de archivo por recurso interpuesto por la víctima.
+
+## Ficha `sub_div_016` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
+<!-- hash:9fd1492b530c · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+
+Artículo 15. Servicios de justicia restaurativa.
+1. Las víctimas podrán acceder a servicios de justicia restaurativa, en los términos que reglamentariamente se determinen, con la finalidad de obtener una adecuada reparación material y moral de los perjuicios derivados del delito, cuando se cumplan los siguientes requisitos:
+a) el infractor haya reconocido los hechos esenciales de los que deriva su responsabilidad;
+b) la víctima haya prestado su consentimiento, después de haber recibido información exhaustiva e imparcial sobre su contenido, sus posibles resultados y los procedimientos existentes para hacer efectivo su cumplimiento;
+c) el infractor haya prestado su consentimiento;
+d) el procedimiento de mediación no entrañe un riesgo para la seguridad de la víctima, ni exista el peligro de que su desarrollo pueda causar nuevos perjuicios materiales o morales para la víctima; y
+e) no esté prohibida por la ley para el delito cometido.
+2. Los debates desarrollados dentro del procedimiento de mediación serán confidenciales y no podrán ser difundidos sin el consentimiento de ambas partes. Los mediadores y otros profesionales que participen en el procedimiento de mediación, estarán sujetos a secreto profesional con relación a los hechos y manifestaciones de que hubieran tenido conocimiento en el ejercicio de su función.
+3. La víctima y el infractor podrán revocar su consentimiento para participar en el procedimiento de mediación en cualquier momento.
+
+Artículo 16. Justicia gratuita.
+Las víctimas podrán presentar sus solicitudes de reconocimiento del derecho a la asistencia jurídica gratuita ante el funcionario o autoridad que les facilite la información a la que se refiere la letra c) del artículo 5.1, que la trasladará, junto con la documentación aportada, al Colegio de Abogados correspondiente.
+La solicitud también podrá ser presentada ante las Oficinas de Asistencia a las Víctimas de la Administración de Justicia, que la remitirán al Colegio de Abogados que corresponda.
+
+Artículo 17. Víctimas de delitos cometidos en otros Estados miembros de la Unión Europea.
+Las víctimas residentes en España podrán presentar ante las autoridades españolas denuncias correspondientes a hechos delictivos que hubieran sido cometidos en el territorio de otros países de la Unión Europea.
+En el caso de que las autoridades españolas resuelvan no dar curso a la investigación por falta de jurisdicción, remitirán inmediatamente la denuncia presentada a las autoridades competentes del Estado en cuyo territorio se hubieran cometido los hechos y se lo comunicarán al denunciante por el procedimiento que hubiera designado conforme a lo previsto en la letra m) del artículo 5.1 de la presente Ley.
+
+Artículo 18. Devolución de bienes.
+Las víctimas tendrán derecho a obtener, de conformidad con lo dispuesto en la Ley de Enjuiciamiento Criminal, la devolución sin demora de los bienes restituibles de su propiedad que hubieran sido incautados en el proceso.
+La devolución podrá ser denegada cuando la conservación de los efectos por la autoridad resulte imprescindible para el correcto desarrollo del proceso penal y no sea suficiente con la imposición al propietario de una obligación de conservación de los efectos a disposición del Juez o Tribunal.
+Asimismo, la devolución de dichos efectos podrá denegarse, conforme a lo previsto en la legislación que sea de aplicación, cuando su conservación sea necesaria en un procedimiento de investigación técnica de un accidente.
+
+Artículo 19. Derecho de las víctimas a la protección.
+Las autoridades y funcionarios encargados de la investigación, persecución y enjuiciamiento de los delitos adoptarán las medidas necesarias, de acuerdo con lo establecido en la Ley de Enjuiciamiento Criminal, para garantizar la vida de la víctima y de sus familiares, su integridad física y psíquica, libertad, seguridad, libertad e indemnidad sexuales, así como para proteger adecuadamente su intimidad y su dignidad, particularmente cuando se les reciba declaración o deban testificar en juicio, y para evitar el riesgo de su victimización secundaria o reiterada.
+En el caso de las víctimas menores de edad, la Fiscalía velará especialmente por el cumplimiento de este derecho de protección, adoptando las medidas adecuadas a su interés superior cuando resulte necesario para impedir o reducir los perjuicios que para ellos puedan derivar del desarrollo del proceso.
+
+Artículo 20. Derecho a que se evite el contacto entre víctima e infractor.
+Las dependencias en las que se desarrollen los actos del procedimiento penal, incluida la fase de investigación, estarán dispuestas de modo que se evite el contacto directo entre las víctimas y sus familiares, de una parte, y el sospechoso de la infracción o acusado, de otra, con arreglo a la Ley de Enjuiciamiento Criminal y sin perjuicio de lo dispuesto en los artículos siguientes.
+
+Artículo 21. Protección de la víctima durante la investigación penal.
+Las autoridades y funcionarios encargados de la investigación penal velarán por que, en la medida que ello no perjudique la eficacia del proceso:
+a) Se reciba declaración a las víctimas, cuando resulte necesario, sin dilaciones injustificadas.
+b) Se reciba declaración a las víctimas el menor número de veces posible, y únicamente cuando resulte estrictamente necesario para los fines de la investigación penal.
+c) Las víctimas puedan estar acompañadas, además de por su representante procesal y en su caso el representante legal, por una persona de su elección, durante la práctica de aquellas diligencias en las que deban intervenir, salvo que motivadamente se resuelva lo contrario por el funcionario o autoridad encargado de la práctica de la diligencia para garantizar el correcto desarrollo de la misma.
+d) Los reconocimientos médicos de las víctimas solamente se lleven a cabo cuando resulten imprescindibles para los fines del proceso penal, y se reduzca al mínimo el número de los mismos.
+
+Artículo 22. Derecho a la protección de la intimidad.
+Los Jueces, Tribunales, Fiscales y las demás autoridades y funcionarios encargados de la investigación penal, así como todos aquellos que de cualquier modo intervengan o participen en el proceso, adoptarán, de acuerdo con lo dispuesto en la Ley, las medidas necesarias para proteger la intimidad de todas las víctimas y de sus familiares y, en particular, para impedir la difusión de cualquier información que pueda facilitar la identificación de las víctimas menores de edad o de víctimas con discapacidad necesitadas de especial protección.
+
+## Ficha `sub_div_017` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
+<!-- hash:0d97b0741460 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+
+Artículo 23. Evaluación individual de las víctimas a fin de determinar sus necesidades especiales de protección.
+1. La determinación de qué medidas de protección, reguladas en los artículos siguientes, deben ser adoptadas para evitar a la víctima perjuicios relevantes que, de otro modo, pudieran derivar del proceso, se realizará tras una valoración de sus circunstancias particulares.
+2. Esta valoración tendrá especialmente en consideración:
+a) Las características y circunstancias personales de la víctima y en particular:
+1.º Si se trata de una persona con discapacidad o si existe una relación de dependencia entre la víctima y el supuesto autor del delito.
+2.º Si se trata de víctimas menores de edad o de víctimas necesitadas de especial protección o en las que concurran factores de especial vulnerabilidad.
+b) La naturaleza del delito y la gravedad de los perjuicios causados a la víctima, así como el riesgo de reiteración del delito. A estos efectos, se valorarán especialmente las necesidades de protección de las víctimas de los siguientes delitos:
+1.º Delitos de terrorismo.
+2.º Delitos cometidos por una organización criminal.
+3.º Delitos cometidos sobre el cónyuge o sobre persona que esté o haya estado ligada al autor por una análoga relación de afectividad, aun sin convivencia, o sobre los descendientes, ascendientes o hermanos por naturaleza, adopción o afinidad, propios o del cónyuge o conviviente.
+4.º Delitos contra la libertad o indemnidad sexual.
+5.º Delitos de trata de seres humanos.
+6.º Delitos de desaparición forzada.
+7.º Delitos cometidos por motivos racistas, antisemitas u otros referentes a la ideología, religión o creencias, situación familiar, la pertenencia de sus miembros a una etnia, raza o nación, su origen nacional, su sexo, orientación o identidad sexual, enfermedad o discapacidad.
+c) Las circunstancias del delito, en particular si se trata de delitos violentos.
+3. A lo largo del proceso penal, la adopción de medidas de protección para víctimas menores de edad tendrá en cuenta su situación personal, necesidades inmediatas, edad, género, discapacidad y nivel de madurez, y respetará plenamente su integridad física, mental y moral.
+4. En el caso de víctimas de algún delito contra la libertad sexual se aplicarán en todo caso las medidas expresadas en los párrafos a), b), c) y d) del artículo 25.1.
+Se modifican los apartados 2.a) y 4, con efectos desde el 7 de octubre de 2022, por la disposición final 12.5 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
+
+Artículo 24. Competencia y procedimiento de evaluación.
+1. La valoración de las necesidades de la víctima y la determinación de las medidas de protección corresponden:
+a) Durante la fase de investigación del delito, al Juez de Instrucción o al de Violencia sobre la Mujer, sin perjuicio de la evaluación y resolución provisionales que deberán realizar y adoptar el Fiscal, en sus diligencias de investigación o en los procedimientos sometidos a la Ley Orgánica de Responsabilidad Penal de los Menores, o los funcionarios de policía que actúen en la fase inicial de las investigaciones.
+b) Durante la fase de enjuiciamiento, al Juez o Tribunal a los que correspondiera el conocimiento de la causa.
+La resolución que se adopte deberá ser motivada y reflejará cuáles son las circunstancias que han sido valoradas para su adopción.
+Se determinará reglamentariamente la tramitación, la constancia documental y la gestión de la valoración y sus modificaciones.
+2. La valoración de las necesidades de protección de la víctima incluirá siempre la de aquéllas que hayan sido manifestadas por ella con esa finalidad, así como la voluntad que hubiera expresado.
+La víctima podrá renunciar a las medidas de protección que hubieran sido acordadas de conformidad con los artículos 25 y 26.
+3. En el caso de las víctimas que sean menores de edad o personas con discapacidad necesitadas de especial protección, su evaluación tomará en consideración sus opiniones e intereses.
+4. Los servicios de asistencia a la víctima solamente podrán facilitar a terceros la información que hubieran recibido de la víctima con el consentimiento previo e informado de la misma. Fuera de esos casos, la información solamente podrá ser trasladada, en su caso, y con carácter reservado, a la autoridad que adopta la medida de protección.
+5. Cualquier modificación relevante de las circunstancias en que se hubiera basado la evaluación individual de las necesidades de protección de la víctima, determinará una actualización de la misma y, en su caso, la modificación de las medidas de protección que hubieran sido acordadas.
+
+## Ficha `sub_div_018` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
+<!-- hash:411eeb136927 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+
+Artículo 25. Medidas de protección.
+1. Durante la fase de investigación podrán ser adoptadas las siguientes medidas para la protección de las víctimas:
+a) Que se les reciba declaración en dependencias especialmente concebidas o adaptadas a tal fin.
+b) Que se les reciba declaración por profesionales que hayan recibido una formación especial para reducir o limitar perjuicios a la víctima, así como en perspectiva de género, o con su ayuda.
+c) Que todas las tomas de declaración a una misma víctima le sean realizadas por la misma persona, salvo que ello pueda perjudicar de forma relevante el desarrollo del proceso o deba tomarse la declaración directamente por un Juez o un Fiscal.
+d) Que la toma de declaración, cuando se trate de alguna de las víctimas a las que se refieren los números 3.º y 4.º de la letra b) del apartado 2 del artículo 23 y las víctimas de trata con fines de explotación sexual, se lleve a cabo por una persona que, además de cumplir los requisitos previstos en la letra b) de este apartado, sea del mismo sexo que la víctima, cuando esta así lo solicite, salvo que ello pueda perjudicar de forma relevante el desarrollo del proceso o deba tomarse la declaración directamente por un juez o fiscal.
+2. Durante la fase de enjuiciamiento podrán ser adoptadas, conforme a lo dispuesto en la Ley de Enjuiciamiento Criminal, las siguientes medidas para la protección de las víctimas:
+a) Medidas que eviten el contacto visual entre la víctima y el supuesto autor de los hechos, incluso durante la práctica de la prueba, para lo cual podrá hacerse uso de tecnologías de la comunicación.
+b) Medidas para garantizar que la víctima pueda ser oída sin estar presente en la sala de vistas, mediante la utilización de tecnologías de la comunicación adecuadas.
+c) Medidas para evitar que se formulen preguntas relativas a la vida privada de la víctima que no tengan relevancia con el hecho delictivo enjuiciado, salvo que el Juez o Tribunal consideren excepcionalmente que deben ser contestadas para valorar adecuadamente los hechos o la credibilidad de la declaración de la víctima.
+d) Celebración de la vista oral sin presencia de público. En estos casos, el Juez o el Presidente del Tribunal podrán autorizar, sin embargo, la presencia de personas que acrediten un especial interés en la causa.
+Las medidas a las que se refieren las letras a) y c) también podrán ser adoptadas durante la fase de investigación.
+3. Asimismo, también podrá acordarse, para la protección de las víctimas, la adopción de alguna o algunas de las medidas de protección a que se refiere el artículo 2 de la Ley Orgánica 19/1994, de 23 de diciembre, de protección a testigos y peritos en causas criminales.
+Se modifica el apartado 1.b) y d) con efectos desde el 7 de octubre de 2022, por la disposición final 12.6 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
+
+Artículo 26. Medidas de protección para menores, personas con discapacidad necesitadas de especial protección y víctimas de violencias sexuales.
+1. En el caso de las víctimas menores de edad, víctimas con discapacidad necesitadas de especial protección y víctimas de violencias sexuales, además de las medidas previstas en el artículo anterior se adoptarán, de acuerdo con lo dispuesto en la Ley de Enjuiciamiento Criminal, las medidas que resulten necesarias para evitar o limitar, en la medida de lo posible, que el desarrollo de la investigación o la celebración del juicio se conviertan en una nueva fuente de perjuicios para la víctima del delito. En particular, serán aplicables las siguientes:
+a) Las declaraciones recibidas durante la fase de investigación serán grabadas por medios audiovisuales y podrán ser reproducidas en el juicio en los casos y condiciones determinadas por la Ley de Enjuiciamiento Criminal.
+b) La declaración podrá recibirse por medio de personas expertas.
+2. El Fiscal recabará del Juez o Tribunal la designación de un defensor judicial de la víctima, para que la represente en la investigación y en el proceso penal, en los siguientes casos:
+a) Cuando valore que los representantes legales de la víctima menor de edad o con capacidad judicialmente modificada tienen con ella un conflicto de intereses, derivado o no del hecho investigado, que no permite confiar en una gestión adecuada de sus intereses en la investigación o en el proceso penal.
+b) Cuando el conflicto de intereses a que se refiere la letra a) de este apartado exista con uno de los progenitores y el otro no se encuentre en condiciones de ejercer adecuadamente sus funciones de representación y asistencia de la víctima menor o con capacidad judicialmente modificada.
+c) Cuando la víctima menor de edad o con capacidad judicialmente modificada no esté acompañada o se encuentre separada de quienes ejerzan la patria potestad o cargos tutelares.
+3. Cuando existan dudas sobre la edad de la víctima y no pueda ser determinada con certeza, se presumirá que se trata de una persona menor de edad, a los efectos de lo dispuesto en esta Ley.
+Se modifica la rúbrica y el apartado 1), con efectos desde el 7 de octubre de 2022, por la disposición final 12.7 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
+
+Artículo 27. Organización de las Oficinas de Asistencia a las Víctimas.
+1. El Gobierno y las Comunidades Autónomas que hayan asumido competencias en materia de Justicia organizarán, en el ámbito que les es propio, Oficinas de Asistencia a las Víctimas.
+2. El Ministerio de Justicia o las Comunidades Autónomas podrán celebrar convenios de colaboración con entidades públicas y privadas, sin ánimo de lucro, para prestar los servicios de asistencia y apoyo a que se refiere este Título.
+
+## Ficha `sub_div_019` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
+<!-- hash:c09e9a871eea · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+
+Artículo 28. Funciones de las Oficinas de Asistencia a las Víctimas.
+1. Las Oficinas de Asistencia a las Víctimas prestarán una asistencia que incluirá como mínimo:
+a) Información general sobre sus derechos y, en particular, sobre la posibilidad de acceder a un sistema público de indemnización.
+b) Información sobre los servicios especializados disponibles que puedan prestar asistencia a la víctima, a la vista de sus circunstancias personales y la naturaleza del delito de que pueda haber sido objeto.
+c) Apoyo emocional a la víctima.
+d) Asesoramiento sobre los derechos económicos relacionados con el proceso, en particular, el procedimiento para reclamar la indemnización de los daños y perjuicios sufridos y el derecho a acceder a la justicia gratuita.
+e) Asesoramiento sobre el riesgo y la forma de prevenir la victimización secundaria o reiterada, o la intimidación o represalias.
+f) Coordinación de los diferentes órganos, instituciones y entidades competentes para la prestación de servicios de apoyo a la víctima.
+g) Coordinación con Jueces, Tribunales y Ministerio Fiscal para la prestación de los servicios de apoyo a las víctimas.
+2. Las Oficinas de Asistencia a las Víctimas realizarán una valoración de sus circunstancias particulares, especialmente en lo relativo a las circunstancias a las que se refiere el apartado 2 del artículo 23, con la finalidad de determinar qué medidas de asistencia y apoyo deben ser prestadas a la víctima, entre las que se podrán incluir:
+a) La prestación de apoyo o asistencia psicológica.
+b) El acompañamiento a juicio.
+c) La información sobre los recursos psicosociales y asistenciales disponibles y, si la víctima lo solicita, derivación a los mismos.
+d) Las medidas especiales de apoyo que puedan resultar necesarias cuando se trate de una víctima con necesidades especiales de protección.
+e) La derivación a servicios de apoyo especializados.
+3. El acceso a los servicios de apoyo a las víctimas no se condicionará a la presentación previa de una denuncia.
+4. Los familiares de la víctima podrán acceder a los servicios de apoyo a las víctimas conforme a lo que se disponga reglamentariamente, cuando se trate de delitos que hayan causado perjuicios de especial gravedad.
+5. Las víctimas con discapacidad o con necesidades especiales de protección, así como en su caso sus familias, recibirán, directamente o mediante su derivación hacia servicios especializados, la asistencia y apoyo que resulten necesarios.
+
+Artículo 29. Funciones de apoyo a actuaciones de justicia restaurativa y de solución extraprocesal.
+Las Oficinas de Asistencia a las Víctimas prestarán, en los términos que reglamentariamente se determine, apoyo a los servicios de justicia restaurativa y demás procedimientos de solución extraprocesal que legalmente se establezcan.
+
+Artículo 30. Formación en los principios de protección de las víctimas.
+1. El Ministerio de Justicia, el Consejo General del Poder Judicial, la Fiscalía General del Estado y las Comunidades Autónomas, en el ámbito de sus respectivas competencias, asegurarán una formación general y específica, relativa a la protección de las víctimas en el proceso penal, en los cursos de formación de Jueces y Magistrados, Fiscales, Secretarios judiciales, Fuerzas y Cuerpos de Seguridad, médicos forenses, personal al servicio de la Administración de Justicia, personal de las Oficinas de Asistencia a las Víctimas y, en su caso, funcionarios de la Administración General del Estado o de las Comunidades Autónomas que desempeñen funciones en esta materia.
+En estos cursos de formación se prestará particular atención a las víctimas necesitadas de especial protección, a aquellas en las que concurran factores de especial vulnerabilidad y a las víctimas menores o con discapacidad.
+2. Los Colegios de Abogados y de Procuradores impulsarán la formación y sensibilización de sus colegiados en los principios de protección de las víctimas contenidos en esta Ley.
+
+Artículo 31. Protocolos de actuación.
+El Gobierno y las Comunidades Autónomas en el marco de sus competencias, con el fin de hacer más efectiva la protección de las víctimas y de sus derechos reconocidos por esta Ley, aprobarán los Protocolos que resulten necesarios para la protección de las víctimas.
+Asimismo, los Colegios profesionales que integren a aquellos que, en su actividad profesional, se relacionan y prestan servicios a las víctimas de delitos, promoverán igualmente la elaboración de Protocolos de actuación que orienten su actividad hacia la protección de las víctimas.
+
+Artículo 32. Cooperación con profesionales y evaluación de la atención a las víctimas.
+Los poderes públicos fomentarán la cooperación con los colectivos profesionales especializados en el trato, atención y protección a las víctimas.
+Se fomentará la participación de estos colectivos en los sistemas de evaluación del funcionamiento de las normas, medidas y demás instrumentos que se adopten para la protección y asistencia a las víctimas.
+
+Artículo 33. Cooperación internacional.
+Los poderes públicos promoverán la cooperación con otros Estados y especialmente con los Estados miembros de la Unión Europea en materia de derechos de las víctimas de delito, en particular mediante el intercambio de experiencias, fomento de información, remisión de información para facilitar la asistencia a las víctimas concretas por las autoridades de su lugar de residencia, concienciación, investigación y educación, cooperación con la sociedad civil, asistencia a redes sobre derecho de las víctimas y otras actividades relacionadas.
+
+Artículo 34. Sensibilización.
+Los poderes públicos fomentarán campañas de sensibilización social en favor de las víctimas, así como la autorregulación de los medios de comunicación social de titularidad pública y privada en orden a preservar la intimidad, la imagen, la dignidad y los demás derechos de las víctimas. Estos derechos deberán ser respetados por los medios de comunicación social.
+Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 12.8 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
+
+Artículo 35. Obligación de reembolso.
+1. La persona que se hubiera beneficiado de subvenciones o ayudas percibidas por su condición de víctima y que hubiera sido objeto de alguna de las medidas de protección reguladas en esta Ley, vendrá obligada a reembolsar las cantidades recibidas en dicho concepto y al abono de los gastos causados a la Administración por sus actuaciones de reconocimiento, información, protección y apoyo, así como por los servicios prestados con un incremento del interés legal del dinero aumentado en un cincuenta por ciento, si fuera condenada por denuncia falsa o simulación de delito.
+2. El procedimiento de liquidación de la anterior obligación de reembolso y la determinación de las cuantías que puedan corresponder a cada concepto se determinarán reglamentariamente.
+3. Esta disposición se aplicará sin perjuicio de lo previsto en la Ley de Asistencia Jurídica Gratuita.

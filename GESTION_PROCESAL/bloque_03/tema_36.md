@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 9
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:fce7759cb19b · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:53.309713 -->
+<!-- hash:fce7759cb19b · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:46.988719 -->
 
 Artículo 52.
 1. Recibido el expediente administrativo en soporte electrónico en el juzgado o tribunal y comprobados, y en su caso completados, los emplazamientos, por el letrado o letrada de la Administración de Justicia se acordará su incorporación a los autos en ese mismo soporte y su entrega al recurrente para que se deduzca la demanda en el plazo de veinte días, salvo que concurra alguno de los supuestos del artículo 51, en cuyo caso dará cuenta al tribunal para que resuelva lo que proceda. Cuando los recurrentes fuesen varios, y aunque no actuasen bajo una misma dirección, la demanda se formulará simultáneamente por todos ellos. La entrega del expediente a las partes se efectuará mediante su remisión por vía telemática al tiempo de notificar la resolución en que así se disponga o a través del punto de acceso electrónico al expediente judicial.
@@ -26,7 +26,7 @@ Téngase en cuenta que la modificación de este apartado 3, establecida por el a
 Se modifica el apartado 3 por el art. 102.10 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 14.15 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:dba78425ea8e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:53.309713 -->
+<!-- hash:dba78425ea8e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:46.988719 -->
 
 Artículo 55.
 1. Si las partes estimasen que el expediente administrativo no está completo, podrán solicitar, dentro del plazo para formular la demanda o la contestación, que se reclamen los antecedentes para completarlo. A estos efectos se entenderá que el expediente administrativo está integrado por los documentos y demás actuaciones que lo conforman según lo dispuesto en el artículo 70 de la Ley 39/2015, de 1 de octubre. Los documentos o elementos de prueba que formen parte de un expediente administrativo distinto no podrán solicitarse a través del trámite previsto en el presente artículo.
@@ -39,7 +39,7 @@ Téngase en cuenta que la modificación de los apartados 1 y 3, establecida por 
 Se modifican los apartados 1 y 3 por el art. 102.11 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 3 por el art. 14.16 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_003` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:f90d3e6224bc · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:53.309713 -->
+<!-- hash:f90d3e6224bc · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:46.988719 -->
 
 Artículo 56.
 1. En los escritos de demanda y de contestación se consignarán con la debida separación los hechos, los fundamentos de Derecho y las pretensiones que se deduzcan, en justificación de las cuales podrán alegarse cuantos motivos procedan, hayan sido o no planteados ante la Administración.
@@ -65,7 +65,7 @@ Artículo 58.
 2. Para hacer uso de este trámite la Administración demandada habrá de acompañar el expediente administrativo si no lo hubiera remitido antes.
 
 ## Ficha `sub_div_004` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:341665c410ff · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:53.309713 -->
+<!-- hash:341665c410ff · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:46.988719 -->
 
 Artículo 59.
 1. Del escrito formulando alegaciones previas el Secretario judicial dará traslado por cinco días al actor, el cual podrá subsanar el defecto, si procediera, en el plazo de diez días.
@@ -89,7 +89,7 @@ Téngase en cuenta que este apartado 8, añadido por el art. 102.13 del Real Dec
 Se añade el apartado 8 por el art. 102.13 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 7 por la disposición final 4.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-4 Se modifica el apartado 7 por la disposición final 3.2 de la Ley 15/2022, de 12 de julio. Ref. BOE-A-2022-11589#df-3 Se modifican los apartados 1, 2 y 4 por el art. 3.3 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifican los apartados 2 y 6 por el art. 14.20 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se añade el apartado 7 por la disposición adicional 6.2 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115.
 
 ## Ficha `sub_div_005` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:ba22272a940e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:53.309713 -->
+<!-- hash:ba22272a940e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:46.988719 -->
 
 Artículo 61.
 1. El Juez o Tribunal podrá acordar de oficio el recibimiento a prueba y disponer la práctica de cuantas estime pertinentes para la más acertada decisión del asunto.
@@ -107,7 +107,7 @@ Artículo 62.
 Se modifican los apartados 2 y 3 por el art. 14.22 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_006` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:8cd15a21335e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:53.309713 -->
+<!-- hash:8cd15a21335e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:46.988719 -->
 
 Artículo 63.
 1. Si se acordara la celebración de vista, el Secretario judicial señalará la fecha de la audiencia por riguroso orden de antigüedad de los asuntos, excepto los referentes a materias que por prescripción de la ley o por acuerdo motivado del órgano jurisdiccional, fundado en circunstancias excepcionales, deban tener preferencia, los cuales, estando conclusos, podrán ser antepuestos a los demás cuyo señalamiento aún no se hubiera hecho. En el señalamiento de las vistas el Secretario judicial atenderá asimismo a los criterios establecidos en el artículo 182 de la Ley de Enjuiciamiento Civil.
@@ -121,7 +121,7 @@ Téngase en cuenta que la modificación de los apartados 3 y 4, establecida por 
 Se modifican los apartados 3 y 4 por el art. 102.14 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 14.23 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_007` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:0b1b9a87e742 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:53.309713 -->
+<!-- hash:0b1b9a87e742 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:46.988719 -->
 
 Artículo 64.
 1. Cuando se acuerde el trámite de conclusiones, las partes presentarán unas alegaciones sucintas acerca de los hechos, la prueba practicada y los fundamentos jurídicos en que apoyen sus pretensiones.
@@ -177,7 +177,7 @@ Artículo 73.
 Las sentencias firmes que anulen un precepto de una disposición general no afectarán por sí mismas a la eficacia de las sentencias o actos administrativos firmes que lo hayan aplicado antes de que la anulación alcanzara efectos generales, salvo en el caso de que la anulación del precepto supusiera la exclusión o la reducción de las sanciones aún no ejecutadas completamente.
 
 ## Ficha `sub_div_008` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:31f515a91b80 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:53.309713 -->
+<!-- hash:31f515a91b80 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:46.988719 -->
 
 Artículo 74.
 1. El recurrente podrá desistir del recurso en cualquier momento anterior a la sentencia.
@@ -203,7 +203,7 @@ Téngase en cuenta que la modificación del apartado 2, establecida por el art. 
 Se modifica el apartado 2 por el art. 102.16 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 2 por el art. 14.25 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_009` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:66fda33690f9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:53.309713 -->
+<!-- hash:66fda33690f9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:46.988719 -->
 
 Artículo 77.
 1. En los procedimientos en primera o única instancia, el Juez o Tribunal, de oficio o a solicitud de parte, una vez formuladas la demanda y la contestación, podrá someter a la consideración de las partes el reconocimiento de hechos o documentos, así como la posibilidad de alcanzar un acuerdo que ponga fin a la controversia, cuando el juicio se promueva sobre materias susceptibles de transacción y, en particular, cuando verse sobre estimación de cantidad.

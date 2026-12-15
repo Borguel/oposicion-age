@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 7
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:07931ee19398 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:02.917828 -->
+<!-- hash:07931ee19398 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 114.
 1. El procedimiento de amparo judicial de las libertades y derechos, previsto en el artículo 53.2 de la Constitución española, se regirá, en el orden contencioso-administrativo, por lo dispuesto en este capítulo y, en lo no previsto en él, por las normas generales de la presente Ley.
@@ -35,7 +35,7 @@ Acordada la prosecución del procedimiento especial de este capítulo, el Secret
 Se modifica por el art. 14.54 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:4a7409d288a1 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:02.917828 -->
+<!-- hash:4a7409d288a1 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 119.
 Formalizada la demanda, el letrado o letrada de la Administración de Justicia dará traslado de la misma, con entrega del expediente administrativo, al Ministerio Fiscal y a las partes demandadas para que presenten sus alegaciones en el plazo común e improrrogable de ocho días y acompañen los documentos que estimen oportunos.
@@ -59,7 +59,7 @@ Téngase en cuenta que esta última modificación, establecida por el art. 102.2
 Se modifica el apartado 2 por el art. 102.28 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 2 por el art. 14.56 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_003` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:19c555b0a51e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:02.917828 -->
+<!-- hash:19c555b0a51e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 122 bis.
 1. El procedimiento para obtener la autorización judicial a que se refiere el artículo 8.2 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico, se iniciará con la solicitud de los órganos competentes en la que se expondrán las razones que justifican la petición acompañada de los documentos que sean procedentes a estos efectos. El Juzgado, en el plazo de 24 horas siguientes a la petición y, previa audiencia del Ministerio Fiscal, dictará resolución autorizando la solicitud efectuada siempre que no resulte afectado el artículo 18 apartados 1 y 3 de la Constitución.
@@ -70,7 +70,7 @@ Si de las alegaciones escritas efectuadas resultaran nuevos hechos de trascenden
 Se modifica el apartado 2 por la disposición final 10 del Real Decreto-ley 17/2020, de 5 de mayo. Ref. BOE-A-2020-4832, en la redacción dada por el art. 11.9 de la Ley 14/2021, de 11 de octubre. Ref. BOE-A-2021-16477#ad-2 Se añade por la disposición final 43.7 de la Ley 2/2011, de 4 de marzo. Ref. BOE-A-2011-4117.
 
 ## Ficha `sub_div_004` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:ac7fadcc0f3d · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:02.917828 -->
+<!-- hash:ac7fadcc0f3d · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 122 ter. Procedimiento de autorización judicial de conformidad de una decisión de la Comisión Europea en materia de transferencia internacional de datos.
 1. El procedimiento para obtener la autorización judicial a que se refiere la disposición adicional quinta de la Ley Orgánica de Protección de Datos Personales y Garantía de los Derechos Digitales, se iniciará con la solicitud de la autoridad de protección de datos dirigida al Tribunal competente para que se pronuncie acerca de la conformidad de una decisión de la Comisión Europea en materia de transferencia internacional de datos con el Derecho de la Unión Europea. La solicitud irá acompañada de copia del expediente que se encontrase pendiente de resolución ante la autoridad de protección de datos.
@@ -107,7 +107,7 @@ Artículo 125.
 Se modifican los apartados 2 y 3 por el art. 14.58 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_005` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:5017849b442e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:02.917828 -->
+<!-- hash:5017849b442e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 126.
 1. La sentencia estimará o desestimará parcial o totalmente la cuestión, salvo que faltare algún requisito procesal insubsanable, caso en que la declarará inadmisible.
@@ -134,7 +134,7 @@ Artículo 127 bis.
 Se añade por la disposición final 1.3 de la Ley 20/2013, de 9 de diciembre. Ref. BOE-A-2013-12888. Redactado conforme a la corrección de errores publicada en BOE núm. 85, de 8 de abril de 2014. Ref. BOE-A-2014-3716.
 
 ## Ficha `sub_div_006` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:d4f585de7202 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:02.917828 -->
+<!-- hash:d4f585de7202 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 127 ter.
 1. En el mismo día de la interposición del recurso por la Comisión Nacional de los Mercados y la Competencia en garantía de la unidad de mercado o en el siguiente, el Secretario judicial requerirá con carácter urgente al órgano administrativo correspondiente, acompañando copia del escrito de interposición, para que en el plazo máximo de cinco días a contar desde la recepción del requerimiento remita el expediente acompañado de los informes y datos que se soliciten en el recurso, con apercibimiento de cuanto se establece en el artículo 48.
@@ -165,7 +165,7 @@ Artículo 127 quáter.
 Se modifican los apartados 1 y 2 por el art. 7.2 de la Ley 18/2022, de 28 de septiembre. Ref. BOE-A-2022-15818#a7 Se declara inconstitucional y nulo el apartado 2, únicamente en su aplicación a actos o disposiciones de las Comunidades Autónomas, por Sentencia del TC 79/2017, de 22 de junio de 2017. Ref. BOE-A-2017-8464 Se añade por la disposición final 1.3 de la Ley 20/2013, de 9 de diciembre. Ref. BOE-A-2013-12888.
 
 ## Ficha `sub_div_007` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:afa8db3b709c · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:53:02.917828 -->
+<!-- hash:afa8db3b709c · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 127 quinquies.
 1. El procedimiento para la declaración judicial de extinción de un partido político se regirá por lo dispuesto en el artículo 78, con las siguientes especialidades:

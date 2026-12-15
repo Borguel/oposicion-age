@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 21
 
 ## Ficha `sub_div_001` — Constitución Española.
-<!-- hash:4c55c8e3fd4f · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:4c55c8e3fd4f · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 1
 1. España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político.
@@ -72,7 +72,7 @@ Artículo 16
 3. Ninguna confesión tendrá carácter estatal. Los poderes públicos tendrán en cuenta las creencias religiosas de la sociedad española y mantendrán las consiguientes relaciones de cooperación con la Iglesia Católica y las demás confesiones.
 
 ## Ficha `sub_div_002` — Constitución Española.
-<!-- hash:292442256e28 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:292442256e28 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 17
 1. Toda persona tiene derecho a la libertad y a la seguridad. Nadie puede ser privado de su libertad, sino con la observancia de lo establecido en este artículo y en los casos y en la forma previstos en la ley.
@@ -130,7 +130,7 @@ Artículo 26
 Se prohíben los Tribunales de Honor en el ámbito de la Administración civil y de las organizaciones profesionales.
 
 ## Ficha `sub_div_003` — Constitución Española.
-<!-- hash:43911b632756 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:43911b632756 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 27
 1. Todos tienen el derecho a la educación. Se reconoce la libertad de enseñanza.
@@ -197,7 +197,7 @@ Artículo 39
 4. Los niños gozarán de la protección prevista en los acuerdos internacionales que velan por sus derechos.
 
 ## Ficha `sub_div_004` — Constitución Española.
-<!-- hash:8fc416410cff · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:8fc416410cff · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 40
 1. Los poderes públicos promoverán las condiciones favorables para el progreso social y económico y para una distribución de la renta regional y personal más equitativa, en el marco de una política de estabilidad económica. De manera especial realizarán una política orientada al pleno empleo.
@@ -257,7 +257,7 @@ Artículo 54
 Una ley orgánica regulará la institución del Defensor del Pueblo, como alto comisionado de las Cortes Generales, designado por éstas para la defensa de los derechos comprendidos en este Título, a cuyo efecto podrá supervisar la actividad de la Administración, dando cuenta a las Cortes Generales.
 
 ## Ficha `sub_div_005` — Constitución Española.
-<!-- hash:4478a47d8895 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:4478a47d8895 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 55
 1. Los derechos reconocidos en los artículos 17, 18, apartados 2 y 3, artículos 19, 20, apartados 1, a) y d), y 5, artículos 21, 28, apartado 2, y artículo 37, apartado 2, podrán ser suspendidos cuando se acuerde la declaración del estado de excepción o de sitio en los términos previstos en la Constitución. Se exceptúa de lo establecido anteriormente el apartado 3 del artículo 17 para el supuesto de declaración de estado de excepción.
@@ -313,7 +313,7 @@ Artículo 63
 3. Al Rey corresponde, previa autorización de las Cortes Generales, declarar la guerra y hacer la paz.
 
 ## Ficha `sub_div_006` — Constitución Española.
-<!-- hash:58f2181e6a96 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:58f2181e6a96 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 64
 1. Los actos del Rey serán refrendados por el Presidente del Gobierno y, en su caso, por los Ministros competentes. La propuesta y el nombramiento del Presidente del Gobierno, y la disolución prevista en el artículo 99, serán refrendados por el Presidente del Congreso.
@@ -373,7 +373,7 @@ Artículo 72
 3. Los Presidentes de las Cámaras ejercen en nombre de las mismas todos los poderes administrativos y facultades de policía en el interior de sus respectivas sedes.
 
 ## Ficha `sub_div_007` — Constitución Española.
-<!-- hash:8d5b8db62eb6 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:8d5b8db62eb6 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 73
 1. Las Cámaras se reunirán anualmente en dos períodos ordinarios de sesiones: el primero, de septiembre a diciembre, y el segundo, de febrero a junio.
@@ -434,7 +434,7 @@ Artículo 85
 Las disposiciones del Gobierno que contengan legislación delegada recibirán el título de Decretos Legislativos.
 
 ## Ficha `sub_div_008` — Constitución Española.
-<!-- hash:5369477b32c9 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:5369477b32c9 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 86
 1. En caso de extraordinaria y urgente necesidad, el Gobierno podrá dictar disposiciones legislativas provisionales que tomarán la forma de Decretos-leyes y que no podrán afectar al ordenamiento de las instituciones básicas del Estado, a los derechos, deberes y libertades de los ciudadanos regulados en el Título I, al régimen de las Comunidades Autónomas ni al Derecho electoral general.
@@ -496,7 +496,7 @@ Artículo 98
 4. La ley regulará el estatuto e incompatibilidades de los miembros del Gobierno.
 
 ## Ficha `sub_div_009` — Constitución Española.
-<!-- hash:fcedd179b928 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:fcedd179b928 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 99
 1. Después de cada renovación del Congreso de los Diputados, y en los demás supuestos constitucionales en que así proceda, el Rey, previa consulta con los representantes designados por los Grupos políticos con representación parlamentaria, y a través del Presidente del Congreso, propondrá un candidato a la Presidencia del Gobierno.
@@ -567,7 +567,7 @@ Artículo 114
 2. Si el Congreso adopta una moción de censura, el Gobierno presentará su dimisión al Rey y el candidato incluido en aquélla se entenderá investido de la confianza de la Cámara a los efectos previstos en el artículo 99. El Rey le nombrará Presidente del Gobierno.
 
 ## Ficha `sub_div_010` — Constitución Española.
-<!-- hash:3fa63618b2ba · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:3fa63618b2ba · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 115
 1. El Presidente del Gobierno, previa deliberación del Consejo de Ministros, y bajo su exclusiva responsabilidad, podrá proponer la disolución del Congreso, del Senado o de las Cortes Generales, que será decretada por el Rey. El decreto de disolución fijará la fecha de las elecciones.
@@ -621,7 +621,7 @@ Artículo 124
 4. El Fiscal General del Estado será nombrado por el Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial.
 
 ## Ficha `sub_div_011` — Constitución Española.
-<!-- hash:37c7f368a57f · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:37c7f368a57f · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 125
 Los ciudadanos podrán ejercer la acción popular y participar en la Administración de Justicia mediante la institución del Jurado, en la forma y con respecto a aquellos procesos penales que la ley determine, así como en los Tribunales consuetudinarios y tradicionales.
@@ -670,7 +670,7 @@ Artículo 134
 7. La Ley de Presupuestos no puede crear tributos. Podrá modificarlos cuando una ley tributaria sustantiva así lo prevea.
 
 ## Ficha `sub_div_012` — Constitución Española.
-<!-- hash:3d6bf5c1610b · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:3d6bf5c1610b · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 135
 1. Todas las Administraciones Públicas adecuarán sus actuaciones al principio de estabilidad presupuestaria.
@@ -719,7 +719,7 @@ Artículo 142
 Las Haciendas locales deberán disponer de los medios suficientes para el desempeño de las funciones que la ley atribuye a las Corporaciones respectivas y se nutrirán fundamentalmente de tributos propios y de participación en los del Estado y de las Comunidades Autónomas.
 
 ## Ficha `sub_div_013` — Constitución Española.
-<!-- hash:a6cecf30ffba · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:a6cecf30ffba · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 143
 1. En el ejercicio del derecho a la autonomía reconocido en el artículo 2 de la Constitución, las provincias limítrofes con características históricas, culturales y económicas comunes, los territorios insulares y las provincias con entidad regional histórica podrán acceder a su autogobierno y constituirse en Comunidades Autónomas con arreglo a lo previsto en este Título y en los respectivos Estatutos.
@@ -775,7 +775,7 @@ Artículo 148
 2. Transcurridos cinco años, y mediante la reforma de sus Estatutos, las Comunidades Autónomas podrán ampliar sucesivamente sus competencias dentro del marco establecido en el artículo 149.
 
 ## Ficha `sub_div_014` — Constitución Española.
-<!-- hash:1b677d0bd47a · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:1b677d0bd47a · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 149
 1. El Estado tiene competencia exclusiva sobre las siguientes materias:
@@ -815,7 +815,7 @@ Artículo 149
 3. Las materias no atribuidas expresamente al Estado por esta Constitución podrán corresponder a las Comunidades Autónomas, en virtud de sus respectivos Estatutos. La competencia sobre las materias que no se hayan asumido por los Estatutos de Autonomía corresponderá al Estado, cuyas normas prevalecerán, en caso de conflicto, sobre las de las Comunidades Autónomas en todo lo que no esté atribuido a la exclusiva competencia de éstas. El derecho estatal será, en todo caso, supletorio del derecho de las Comunidades Autónomas.
 
 ## Ficha `sub_div_015` — Constitución Española.
-<!-- hash:9946953a20a5 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:9946953a20a5 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 150
 1. Las Cortes Generales, en materias de competencia estatal, podrán atribuir a todas o a alguna de las Comunidades Autónomas la facultad de dictar, para sí mismas, normas legislativas en el marco de los principios, bases y directrices fijados por una ley estatal. Sin perjuicio de la competencia de los Tribunales, en cada ley marco se establecerá la modalidad del control de las Cortes Generales sobre estas normas legislativas de las Comunidades Autónomas.
@@ -850,7 +850,7 @@ Artículo 154
 Un Delegado nombrado por el Gobierno dirigirá la Administración del Estado en el territorio de la Comunidad Autónoma y la coordinará, cuando proceda, con la administración propia de la Comunidad.
 
 ## Ficha `sub_div_016` — Constitución Española.
-<!-- hash:8ac9863a41c8 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:8ac9863a41c8 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 155
 1. Si una Comunidad Autónoma no cumpliere las obligaciones que la Constitución u otras leyes le impongan, o actuare de forma que atente gravemente al interés general de España, el Gobierno, previo requerimiento al Presidente de la Comunidad Autónoma y, en el caso de no ser atendido, con la aprobación por mayoría absoluta del Senado, podrá adoptar las medidas necesarias para obligar a aquélla al cumplimiento forzoso de dichas obligaciones o para la protección del mencionado interés general.
@@ -907,7 +907,7 @@ Artículo 164
 2. Salvo que en el fallo se disponga otra cosa, subsistirá la vigencia de la ley en la parte no afectada por la inconstitucionalidad.
 
 ## Ficha `sub_div_017` — Constitución Española.
-<!-- hash:0280cd19aaa1 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:0280cd19aaa1 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo 165
 Una ley orgánica regulará el funcionamiento del Tribunal Constitucional, el estatuto de sus miembros, el procedimiento ante el mismo y las condiciones para el ejercicio de las acciones.
@@ -929,7 +929,7 @@ Artículo 169
 No podrá iniciarse la reforma constitucional en tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116.
 
 ## Ficha `sub_div_018` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.
-<!-- hash:1a76fe22cdc2 · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:1a76fe22cdc2 · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo primero
 Uno. El Tribunal Constitucional, como intérprete supremo de la Constitución, es independiente de los demás órganos constitucionales y está sometido sólo a la Constitución y a la presente Ley Orgánica.
@@ -983,7 +983,7 @@ Téngase en cuenta para su aplicación la disposición transitoria primera de la
 Se modifica por el art. único.3 de la Ley Orgánica 6/2007, de 24 de mayo. Ref. BOE-A-2007-10483. Téngase en cuenta la disposición transitoria 1 en cuanto a la aplicación del apartado 2.
 
 ## Ficha `sub_div_019` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.
-<!-- hash:4ecd0d2b9d39 · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:4ecd0d2b9d39 · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo noveno
 Uno. El Tribunal en Pleno elige de entre sus miembros por votación secreta a su Presidente y propone al Rey su nombramiento.
@@ -1028,7 +1028,7 @@ El Tribunal en Pleno puede adoptar acuerdos cuando estén presentes, al menos, d
 El Acuerdo del Pleno del Tribunal Constitucional de 20 de enero de 2005 Ref. BOE-A-2005-1252, establece: «La sustitución de Magistrados, a los efectos previstos en el artículo 14 de la Ley Orgánica 2/1979, se hará conforme a las siguientes reglas: 1.ª Sustitución en las Salas. Si no hubiere Magistrados suficientes para formar Sala, ésta se integrará con Magistrados miembros de la otra Sala, por orden de menor antigüedad y, si ésta fuere igual, de menor edad. 2.ª Sustitución en las Secciones. Si no hubiere Magistrados suficientes para formar Sección, ésta se integrará con Magistrados miembros de la Sala correspondiente, o, en su defecto, de la otra Sala, siempre conforme al orden establecido en la regla anterior. El presente Acuerdo entrará en vigor el mismo día de su publicación en el “Boletín Oficial del Estado”.».
 
 ## Ficha `sub_div_020` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.
-<!-- hash:d7011a232c7f · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:d7011a232c7f · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo quince
 El Presidente del Tribunal Constitucional ejerce la representación del Tribunal, convoca y preside el Tribunal en Pleno y convoca las Salas; adopta las medidas precisas para el funcionamiento del Tribunal, de las Salas y de las Secciones; comunica a las Cámaras, al Gobierno o al Consejo General del Poder Judicial, en cada caso, las vacantes; nombra a los letrados, convoca los concursos para cubrir las plazas de funcionarios y los puestos de personal laboral, y ejerce las potestades administrativas sobre el personal del Tribunal.
@@ -1047,7 +1047,7 @@ Los cuatro primeros apartados de este artículo están redactados de conformidad
 Se modifica el apartado 1 por el art. 2 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#as Téngase en cuenta que esta modificación no será de aplicación hasta que proceda la próxima renovación o nombramiento de magistrados y magistradas del Tribunal Constitucional tras la entrada en vigor de la citada Ley Orgánica, según establece su disposición transitoria 2.1. Se añade el apartado 5 por el art. 2 de la Ley Orgánica 8/2010, de 4 de noviembre. Ref. BOE-A-2010-16973. Se añade el párrafo segundo del apartado 1 y los apartados 3 y 4, y se modifica el apartado 2 por el art. único.6 y 7 de la Ley Orgánica 6/2007, de 24 de mayo. Ref. BOE-A-2007-10483.
 
 ## Ficha `sub_div_021` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.
-<!-- hash:4d9c5d3859dd · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-13T13:45:05.057002 -->
+<!-- hash:4d9c5d3859dd · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-13T23:05:17.299622 -->
 
 Artículo diecisiete
 Uno. Antes de los cuatro meses previos a la fecha de expiración de los nombramientos, el Presidente del Tribunal solicitará de los Presidentes de los órganos que han de hacer las propuestas para la designación de los nuevos Magistrados, que inicien el procedimiento para ello.

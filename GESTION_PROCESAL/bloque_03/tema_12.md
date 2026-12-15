@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 31
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:09d013ab042a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:09d013ab042a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 634. Entrega directa al ejecutante.
 1. El letrado o letrada de la Administración de Justicia responsable de la ejecución entregará directamente al ejecutante, por su valor nominal, los bienes embargados que sean:
@@ -28,7 +28,7 @@ A falta de disposiciones especiales, la realización se hará a través de subas
 Téngase en cuenta que esta actualización, establecida por el art. 103.112 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:4ade8e57face · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:4ade8e57face · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 635. Acciones y otras formas de participación sociales. 1. Si los bienes embargados fueren acciones, obligaciones u otros valores admitidos a negociación en mercado secundario, el Letrado de la Administración de Justicia ordenará que se enajenen con arreglo a las leyes que rigen estos mercados. Lo mismo se hará si el bien embargado cotiza en cualquier mercado reglado o puede acceder a un mercado con precio oficial. 2. Si lo embargado fueren acciones o participaciones societarias de cualquier clase, que no coticen en Bolsa, la realización se hará atendiendo a las disposiciones estatutarias y legales sobre enajenación de las acciones o participaciones y, en especial, a los derechos de adquisición preferente. A falta de disposiciones especiales, la realización se hará a través de notario o corredor de comercio colegiado."
 Se modifica por el art. 103.112 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.268 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
@@ -49,7 +49,7 @@ Artículo 638. Nombramiento de perito tasador, recusación e intervención de ej
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.270 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d7abb89ce599 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:d7abb89ce599 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 639. Actuación del perito designado e intervención de las partes y de los acreedores posteriores en la tasación.
 1. El nombramiento se notificará al perito designado, quien en el siguiente día lo aceptará, si no concurre causa de abstención que se lo impida. La aceptación podrá ser comunicada telemáticamente al órgano judicial encargado de la ejecución.
@@ -62,7 +62,7 @@ Artículo 639. Actuación del perito designado e intervención de las partes y d
 Se modifica por el art. 103.113 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y 4 por el art. 15.271 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:87048454a810 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:87048454a810 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 640. Convenio de realización aprobado por el letrado o la letrada de la Administración de Justicia.
 1. El ejecutante, el ejecutado y quien acredite interés directo en la ejecución podrán convenir el modo de realización más eficaz de los bienes hipotecados, pignorados o embargados, frente a los que se dirige la ejecución, incluida la realización por persona o entidad especializada.
@@ -80,7 +80,7 @@ Artículo 643. Preparación de la subasta. Bienes embargados sin valor relevante
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:049b41739c1c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:049b41739c1c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 644. Convocatoria de la subasta.
 Una vez fijado el justiprecio de los bienes muebles embargados, el letrado o letrada de la Administración de Justicia, mediante decreto, acordará la convocatoria de la subasta. En este decreto se informará al ejecutado de que el plazo para pagar el resto del precio ofrecido y el traslado previsto por los artículos 650 y 670 para que el ejecutado pueda presentar a otra persona que mejore el precio resultante de la subasta, comenzará a contar desde la fecha de su cierre, sin necesidad de notificación personal. También se le informará de que, en el plazo de diez días desde la notificación del decreto, puede comunicar al tribunal su deseo de facilitar el mejor desarrollo de la subasta, pudiendo consentir la inspección del bien por los interesados. A tal efecto deberá facilitar, dentro de ese plazo, sus datos de contacto, así como fotografías y cuanta información disponga respecto al estado actual del bien y su situación posesoria. Si así lo hiciera, y se tratara de la subasta de un inmueble, podrá beneficiarse de una reducción de la deuda que puede alcanzar hasta un 2 por ciento del importe por el que se adjudicara, conforme prevé el artículo 669.3.
@@ -97,7 +97,7 @@ Además, a instancia del ejecutante o del ejecutado y si el Letrado o letrada de
 Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 22.56 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 1.4 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifica el apartado 1 por el art. 15.276 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:97130a6ef3c4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:97130a6ef3c4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 646. Contenido del anuncio y de la publicidad de la subasta.
 1. El anuncio de la subasta en el “Boletín Oficial Estado” contendrá exclusivamente la fecha del mismo, la Oficina judicial ante la que se sigue el procedimiento de ejecución, su número de identificación y clase, así como la dirección electrónica que corresponda a la subasta en el Portal de Subastas.
@@ -107,7 +107,7 @@ En el edicto y en el Portal de Subastas se hará constar que se entenderá que t
 Se modifica el apartado 2, con efectos de 3 de abril de 2025, por el art. 22.57 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 1.5 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero.
 
 ## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2a66b78a9f23 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:2a66b78a9f23 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 647. Requisitos para pujar. Ejecutante licitador.
 1. Para tomar parte en la subasta los licitadores deberán cumplir los siguientes requisitos:
@@ -125,7 +125,7 @@ Si no efectuara el pago en el plazo de diez días, se declarará la quiebra de l
 Se modifica, con efectos de 3 de abril de 2025, por el art. 22.58 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican el número 3.º del apartado 1 y el apartado 3 por el art. 1.6 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifica el apartado 1 por el art. 7.6 de la Ley 1/2013, de 14 de mayo. Ref. BOE-A-2013-5073. Téngase en cuenta el régimen transitorio en los procesos de ejecución regulado en la Disposición transitoria 4 de la citada Ley. Se modifica el apartado 3 por el art. 15.277 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:3ad5013ee20a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:3ad5013ee20a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 648. Subasta electrónica.
 La subasta electrónica se realizará con sujeción a las siguientes reglas:
@@ -138,7 +138,7 @@ La subasta electrónica se realizará con sujeción a las siguientes reglas:
 Se modifican las reglas 2ª, 3ª, 4ª y 6ª, con efectos de 3 de abril de 2025, por el art. 22.59 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. único.66 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 1.7 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero.
 
 ## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:ce39ff1af42d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:ce39ff1af42d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 649. Desarrollo y terminación de la subasta. Aprobación del remate».
 1. La subasta admitirá posturas que tendrán carácter secreto, durante el plazo improrrogable de veinte días naturales desde su apertura. La subasta no podrá finalizar en sábados, domingos ni en los días de fiesta nacional. Tampoco podrá finalizar en los días que median entre el 24 de diciembre y el 6 de enero, ambos inclusive, ni en el mes de agosto. En el caso de que el letrado de la Administración de Justicia tenga conocimiento de la declaración de concurso del deudor, suspenderá mediante decreto la ejecución y procederá a dejar sin efecto la subasta, aunque ésta ya se hubiera iniciado. Tal circunstancia se comunicará inmediatamente al Portal de Subastas.
@@ -150,7 +150,7 @@ Además, el Portal de Subastas comunicará a la Oficina judicial las incidencias
 Se modifica, con efectos de 3 de abril de 2025, por el art. 22.60 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. único.67 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 1.8 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifica el apartado 2 por el art. 15.278 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:bbb298f009a2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:bbb298f009a2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 650. Aprobación del remate. Pago. Adjudicación de bienes.
 
@@ -179,12 +179,12 @@ Si no hubiera habido mejora, o ésta finalmente no se hubiera llevado a efecto, 
 6. Consignada, cuando proceda, en la cuenta de depósitos y consignaciones, la diferencia entre lo depositado y el precio total del remate, se ordenará al Portal de Subastas la devolución de los depósitos de los postores que han reservado postura. También se ordenará la devolución de esos depósitos cuando el mejor postor haya sido el ejecutante, cuando la persona presentada por el ejecutado para mejorar postura haya ingresado el depósito requerido para ello, o cuando por cualquier otra causa hubiera quedado sin efecto la subasta con posterioridad a su celebración.
 
 ## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fc52ec2079fb · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:fc52ec2079fb · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Se modifica, con efectos de 3 de abril de 2025, por el art. 22.61 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 1.9 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifican los apartados 1 y 4 y se añade el apartado 6 por el art. 15.279 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_012` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:5a924e691bc7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:5a924e691bc7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 651. Subasta sin postores.
 Si en el acto de la subasta no hubiere ningún postor, el letrado o letrada de la Administración de Justicia procederá al alzamiento del embargo, a instancia del ejecutado.
@@ -205,7 +205,7 @@ Artículo 653. Quiebra de la subasta.
 Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 22.64 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se suprime el apartado 3 por el art. 1.11 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifican los apartados 2 y 3 por el art. 15.282 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_013` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:e2a98d8e553f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:e2a98d8e553f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 654. Pago al ejecutante, destino del remanente, imputación de pagos y certificación de deuda pendiente en caso de insuficiencia de la ejecución.
 1. El precio del remate se entregará al ejecutante a cuenta de la cantidad por la que se hubiere despachado ejecución y, si sobrepasare dicha cantidad, se retendrá el remanente a disposición del tribunal, hasta que se efectúe la liquidación de lo que, finalmente, se deba al ejecutante y del importe de las costas de la ejecución.
@@ -219,7 +219,7 @@ Artículo 655. Ámbito de aplicación de esta sección y aplicación supletoria 
 Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 22.66 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4
 
 ## Ficha `sub_div_014` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:49c0b08dd540 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:49c0b08dd540 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 656. Certificación de dominio y cargas.
 1. Cuando el objeto de la subasta esté comprendido en el ámbito de esta Sección, el Letrado de la Administración de Justicia responsable de la ejecución librará mandamiento al registrador a cuyo cargo se encuentre el Registro de que se trate para que remita al juzgado certificación en la que consten los siguientes extremos:
@@ -232,7 +232,7 @@ En todo caso, la certificación se expedirá en formato electrónico y dispondr�
 Se modifica el apartado 2 y se añade el 4, con efectos de 3 de abril de 2025, por el art. 22.67 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 1 por el art. único.68 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 1.12 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifica el apartado 1 y se añade el apartado 3 por el art. 15.283 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_015` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2e20e286722c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:2e20e286722c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 657. Información de cargas extinguidas o aminoradas.
 1. El letrado o letrada de la Administración de Justicia responsable de la ejecución se dirigirá de oficio a los acreedores registrales cuyos créditos sean preferentes o de igual rango al que sirvió para el despacho de la ejecución y al ejecutado para que informen sobre la subsistencia actual del crédito garantizado y su actual cuantía. Aquéllos a quienes se reclame esta información deberán indicar con la mayor precisión si el crédito subsiste o se ha extinguido por cualquier causa y, en caso de subsistir, qué cantidad resta pendiente de pago, la fecha de vencimiento y, en su caso, los plazos y condiciones en que el pago deba efectuarse. Si el crédito estuviera vencido y no pagado, se informará también de los intereses moratorios vencidos y de la cantidad a la que asciendan los intereses que se devenguen por cada día de retraso. Cuando la preferencia resulte de una anotación de embargo anterior, se expresarán la cantidad pendiente de pago por principal e intereses vencidos a la fecha en que se produzca la información, así como la cantidad a que asciendan los intereses moratorios que se devenguen por cada día que transcurra sin que se efectúe el pago al acreedor y la previsión de costas. En el supuesto de que el crédito hubiera sido satisfecho íntegramente en virtud de subrogación de acreedor, se deberá identificar al pagador. En este caso, el nuevo acreedor será quien deba informar del estado actual de su crédito.
@@ -253,7 +253,7 @@ Artículo 659. Titulares de derechos posteriormente inscritos.
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y 3 por el art. 15.286 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_016` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:086ad56d2bcc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:086ad56d2bcc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 660. Forma de practicarse las comunicaciones.
 1. Las comunicaciones a que se refieren los artículos 657 y 659 se practicarán en el domicilio que conste en el Registro, por correo con acuse de recibo o por otro medio fehaciente.
@@ -277,7 +277,7 @@ Artículo 662. Tercer poseedor.
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.289 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_017` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:6b36f5b581f9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:6b36f5b581f9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 663. Presentación de la titulación de los inmuebles embargados.
 1. En la misma resolución en que se mande expedir certificación de dominio y cargas de los bienes inmuebles embargados, el Letrado de la Administración de Justicia podrá, mediante diligencia de ordenación, de oficio o a instancia de parte, requerir al ejecutado para que en el plazo de diez días presente los títulos de propiedad de que disponga, si el bien está inscrito en el Registro.
@@ -305,7 +305,7 @@ Artículo 667. Convocatoria, anuncio y publicidad de la subasta.
 Se modifica la rúbrica y el apartado 1, con efectos de 3 de abril de 2025, por el art. 22.69 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 1.16 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero.
 
 ## Ficha `sub_div_018` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:0cf6cc29ee1e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:0cf6cc29ee1e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 668. Contenido del anuncio y publicidad de la subasta.
 1. El contenido del anuncio de la subasta y su publicidad se realizará con arreglo a lo previsto en el artículo 646.
@@ -323,7 +323,7 @@ El letrado o letrada de la Administración de Justicia está facultado para elev
 Se modifican los apartados 1 y 4, con efectos de 3 de abril de 2025, por el art. 22.71 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 1.18 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifica el apartado 1 por la disposición final 3 del Real Decreto-ley 7/2013, de 28 de junio. Ref. BOE-A-2013-7062. Se modifica el apartado 1 por el art. 2.1 del Real Decreto-Ley 8/2011, de 1 de julio. Ref. BOE-A-2011-11641.
 
 ## Ficha `sub_div_019` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:b2ee4de70909 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:b2ee4de70909 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 670. Aprobación del remate. Pago. Adjudicación de los bienes al acreedor.
 
@@ -350,7 +350,7 @@ Si no hubiera habido mejora, o ésta finalmente no se hubiera llevado a efecto, 
 5. Quien resulte adjudicatario del bien inmueble conforme a lo previsto en los apartados anteriores habrá de aceptar la subsistencia de las cargas o gravámenes anteriores, si los hubiere y subrogarse en la responsabilidad derivada de ellos.
 
 ## Ficha `sub_div_020` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:487fe793f079 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:487fe793f079 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 6. Cuando se le reclame para constituir la hipoteca a que se refiere el número 12.º del artículo 107 de la Ley Hipotecaria, el letrado o letrada de la Administración de Justicia expedirá inmediatamente testimonio del decreto de aprobación del remate, aun antes de haberse pagado el precio, haciendo constar la finalidad para la que se expide. La solicitud suspenderá el plazo para pagar el precio del remate, que se reanudará una vez entregado el testimonio al solicitante.
 
@@ -361,7 +361,7 @@ Si no hubiera habido mejora, o ésta finalmente no se hubiera llevado a efecto, 
 Se modifica, con efectos de 3 de abril de 2025, por el art. 22.72 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 7 por el art. 1.19 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifica el apartado 1 por el art. 7.9 de la Ley 1/2013, de 14 de mayo. Ref. BOE-A-2013-5073. Téngase en cuenta el régimen transitorio en los procesos de ejecución regulado en la Disposición transitoria 4 de la citada Ley. Se modifica el segundo párrafo del apartado 4 por el art. 2.2 del Real Decreto-Ley 8/2011, de 1 de julio. Ref. BOE-A-2011-11641. Se modifican los apartados 1, 4 y 6 y se añade el apartado 8 por el art. 15.294 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_021` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:ea2c61a7ed6b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:ea2c61a7ed6b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 671. Subasta sin ningún postor.
 Si en la subasta no hubiere ningún postor, el letrado o letrada de la Administración de Justicia, a instancia del ejecutado, procederá al alzamiento del embargo.
@@ -383,7 +383,7 @@ El testimonio expresará, en su caso, que el rematante ha obtenido crédito para
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 1.20 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifica por el art. 15.297 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_022` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:012ca78d6253 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:012ca78d6253 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 674. Cancelación de cargas.
 A instancia del adquirente, se expedirá, en su caso, mandamiento de cancelación de la anotación o inscripción del gravamen que haya originado el remate o la adjudicación.
@@ -412,7 +412,7 @@ Artículo 677. Forma de la administración.
 La administración para pago se atendrá a lo que pactaren ejecutante y ejecutado; en ausencia de pacto, se entenderá que los bienes han de ser administrados según la costumbre del país.
 
 ## Ficha `sub_div_023` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a9a2c47f32f1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:a9a2c47f32f1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 678. Rendición de cuentas.
 1. Salvo que otra cosa acuerden el Letrado de la Administración de Justicia responsable de la ejecución o las partes, el acreedor rendirá cuentas anualmente de la administración para pago al Letrado de la Administración de Justicia. De las cuentas presentadas por el acreedor se dará vista al ejecutado, por plazo de quince días. Si éste formulare alegaciones, se dará traslado de las mismas al ejecutante para que, por plazo de nueve días, manifieste si está o no conforme con ellas.
@@ -437,7 +437,7 @@ En los casos indicados en las letras c) y d) del referido artículo, la acción 
 Se modifica el apartado 2 por la disposición final 2.1 de la Ley 14/2014, de 24 de julio. Ref. BOE-A-2014-7877.
 
 ## Ficha `sub_div_024` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8d129834c677 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:8d129834c677 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 682. Ámbito del presente capítulo.
 1. Las normas del presente Capítulo sólo serán aplicables cuando la ejecución se dirija exclusivamente contra bienes pignorados o hipotecados en garantía de la deuda por la que se proceda.
@@ -462,7 +462,7 @@ En todo caso, será necesario acreditar la notificación fehaciente al acreedor.
 Se modifica por el art. 1.23 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero.
 
 ## Ficha `sub_div_025` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:0751bf24ebc1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:0751bf24ebc1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 684. Competencia.
 1. Para conocer de los procedimientos a que se refiere el presente capítulo será competente:
@@ -485,7 +485,7 @@ La cantidad reclamada en ésta será la que servirá de base para despachar ejec
 Se modifica el apartado 2 por el art. 5.1 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a5 Se deja sin efecto la modificación del apartado 2 por Resolución de 2 de octubre de 2026 que publica el Acuerdo del Congreso de los Diputados por el que se deroga el Real Decreto-ley 26/2026, de 29 de septiembre. Ref. BOE-A-2026-20526 Se modifica el apartado 2 por el art. 5.1 del Real Decreto-ley 26/2026, de 29 de septiembre. Ref. BOE-A-2026-20266#a5 Se declara inconstitucional y nulo por conexión, el inciso destacado del apartado 2, en la redacción dada por la disposición final 5.8 de la Ley 12/2023, de 24 de mayo, que se indica en el fundamento jurídico 7, por Sentencia del TC 26/2025, de 29 de enero. Ref. BOE-A-2025-4079 Se modifica el apartado 2 por la disposición final 5.8 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade el apartado 5 por el art. 1.24 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifica el apartado 3 por la disposición final 2.2 de la Ley 14/2014, de 24 de julio. Ref. BOE-A-2014-7877.
 
 ## Ficha `sub_div_026` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:1d5e3cf725d5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:1d5e3cf725d5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 686. Requerimiento de pago.
 1. En el auto por el que se autorice y despache la ejecución se mandará requerir de pago al deudor y, en su caso, al hipotecante no deudor o al tercer poseedor contra quienes se hubiere dirigido la demanda, en el domicilio que resulte vigente en el Registro.
@@ -505,7 +505,7 @@ Los vehículos depositados se precintarán y no podrán ser utilizados, salvo qu
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.305 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_027` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:66bb11c83a74 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:66bb11c83a74 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 688. Certificación de dominio y cargas. Sobreseimiento de la ejecución en caso de inexistencia o cancelación de la hipoteca.
 1. Cuando la ejecución se siga sobre bienes hipotecados, se reclamará del Registrador certificación en la que consten los extremos a que se refiere el apartado 1 del artículo 656, así como inserción literal de la inscripción de hipoteca que se haya de ejecutar, expresándose que la hipoteca en favor del ejecutante se halla subsistente y sin cancelar o, en su caso, la cancelación o modificaciones que aparecieren en el Registro. En todo caso, será de aplicación lo dispuesto en el apartado 3 del artículo 656.
@@ -529,7 +529,7 @@ Tratándose de inmuebles desocupados, el administrador será puesto, con caráct
 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2, 3 y 4 por el art. 15.307 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_028` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:3c9f62145d3d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:3c9f62145d3d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 691. Convocatoria de la subasta de bienes hipotecados. Anuncio y publicidad de la convocatoria.
 1. Cumplido lo dispuesto en los artículos anteriores y transcurridos veinte días desde que tuvieron lugar el requerimiento de pago y las notificaciones antes expresadas, se procederá a instancia del actor, del deudor o del tercer poseedor, a la subasta de la finca o bien hipotecado.
@@ -548,7 +548,7 @@ Lo dispuesto en este apartado y en el anterior se entiende sin perjuicio del des
 3. En el mandamiento que se expida para la cancelación de la hipoteca que garantizaba el crédito del ejecutante y, en su caso, de las inscripciones y anotaciones posteriores, se expresará, además de lo dispuesto en el artículo 674, que se hicieron las notificaciones a que se refiere el artículo 689.
 
 ## Ficha `sub_div_029` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:c1314b615c06 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:c1314b615c06 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 693. Reclamación limitada a parte del capital o de los intereses cuyo pago deba hacerse en plazos diferentes. Vencimiento anticipado de deudas a plazos.
 1. Lo dispuesto en este Capítulo será aplicable al caso en que deje de pagarse una parte del capital del crédito o los intereses, cuyo pago deba hacerse en plazos, si vencieren al menos tres plazos mensuales sin cumplir el deudor su obligación de pago o un número de cuotas tal que suponga que el deudor ha incumplido su obligación por un plazo al menos equivalente a tres meses. Así se hará constar por el Notario en la escritura de constitución y por el Registrador en el asiento correspondiente. Si para el pago de alguno de los plazos del capital o de los intereses fuere necesario enajenar el bien hipotecado, y aún quedaren por vencer otros plazos de la obligación, se verificará la venta y se transferirá la finca al comprador con la hipoteca correspondiente a la parte del crédito que no estuviere satisfecha.
@@ -566,7 +566,7 @@ Artículo 694. Realización de los bienes pignorados.
 El valor de los bienes para la subasta será el fijado en la escritura o póliza de constitución de la prenda y, si no se hubiese señalado, el importe total de la reclamación por principal, intereses y costas.
 
 ## Ficha `sub_div_030` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:0bdf53a4ecc8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:0bdf53a4ecc8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 695. Oposición a la ejecución.
 1. En los procedimientos a que se refiere este Capítulo sólo se admitirá la oposición del ejecutado cuando se funde en las siguientes causas:
@@ -584,7 +584,7 @@ Fuera de estos casos, los autos que decidan la oposición a que se refiere este 
 Se modifica el apartado 3 por el art. 103.115 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 4 por la disposición final 3 de la Ley 9/2015, de 25 de mayo. Ref. BOE-A-2015-5744#dftercera. Téngase en cuenta el régimen transitorio en los procesos de ejecución regulado en la disposición transitoria 4 de la citada Ley. Se modifica el apartado 4 por la disposición final 3 del Real Decreto-ley 11/2014, de 5 de septiembre. Ref. BOE-A-2014-9133. Téngase en cuenta el régimen transitorio en los procesos de ejecución regulado en la disposición transitoria 4 del citado Real Decreto-ley. Se modifica el apartado 2 por la disposición final 4.2 de la Ley 8/2013, de 26 de junio. Ref. BOE-A-2013-6938. Se modifica por el art. 7.14 de la Ley 1/2013, de 14 de mayo. Ref. BOE-A-2013-5073. Téngase en cuenta el régimen transitorio en los procesos de ejecución regulado en la disposición transitoria 4 de la citada Ley. Se modifica el apartado 2 por el art. 15.310 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_031` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:365fae883833 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T13:51:29.236544 -->
+<!-- hash:365fae883833 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
 
 Artículo 696. Tercerías de dominio.
 1. Para que pueda admitirse la tercería de dominio en los procedimientos a que se refiere este capítulo, deberá acompañarse a la demanda título de propiedad de fecha fehaciente anterior a la de constitución de la garantía. Si se tratare de bienes cuyo dominio fuere susceptible de inscripción en algún Registro, dicho título habrá de estar inscrito a favor del tercerista o de su causante con fecha anterior a la de inscripción de la garantía, lo que se acreditará mediante certificación registral expresiva de la inscripción del título del tercerista o de su causante y certificación de no aparecer extinguido ni cancelado en el Registro el asiento de dominio correspondiente.

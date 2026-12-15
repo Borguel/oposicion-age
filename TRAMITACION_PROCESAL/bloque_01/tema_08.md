@@ -1,10 +1,10 @@
 # De los Tribunales de Instancia y del Tribunal Central de Instancia. Examen de la organización y competencia de los Tribunales de Instancia: Sección Única, Secciones Civil, De Instrucción, De Familia, Infancia y Capacidad, De lo Mercantil, De Violencia sobre la Mujer, De Violencia contra la Infancia y la Adolescencia, De lo Penal, De Menores, De Vigilancia Penitenciaria, De lo Contencioso-Administrativo y De lo Social. La Sección de lo Mercantil del Tribunal de Instancia de Alicante: Tribunal de Marca de la Unión Europea. Los jueces o juezas de Paz, Oficina de Justicia en el Municipio, las Agrupaciones de Oficinas de Justicia: Organización y competencias, elección del Juez o Jueza de Paz, la Secretaría de las Oficinas de Justicia.
 
 - Oposición: **TRAMITACION_PROCESAL** · bloque: `bloque_01` (Organización del Estado y de la Administración de Justicia) · tema: `tema_08`
-- Publicado: sí · fichas: 17
+- Publicado: sí · fichas: 18
 
 ## Ficha `sub_div_001` — Reglamento 3/1995 de los Jueces de Paz (CGPJ). Título I: nombramiento (arts. 1 a 12)
-<!-- hash:09d9d7de4139 · fuente: Acuerdo de 7 de junio de 1995 del Pleno del Consejo General del Poder Judicial (BOE núm. 166, de 13-07-1995, BOE-A-1995-17001), Anexo III, con la corrección de errores BOE-A-1996-3685 (art. 23). Texto del articulado transcrito del BOE. · ingesta: 2026-12-13T13:45:42.066997 -->
+<!-- hash:09d9d7de4139 · fuente: Acuerdo de 7 de junio de 1995 del Pleno del Consejo General del Poder Judicial (BOE núm. 166, de 13-07-1995, BOE-A-1995-17001), Anexo III, con la corrección de errores BOE-A-1996-3685 (art. 23). Texto del articulado transcrito del BOE. · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Reglamento 3/1995, de 7 de junio, de los Jueces de Paz (Consejo General del Poder Judicial)
 
@@ -59,7 +59,7 @@ Artículo 12.
 Contra los acuerdos de nombramiento de Jueces de Paz cabe recurso ordinario o de revisión, en su caso, ante el Pleno del Consejo General del Poder Judicial en los plazos y por los motivos y formas que establece la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
 
 ## Ficha `sub_div_002` — Reglamento 3/1995 de los Jueces de Paz (CGPJ). Títulos II a IV: régimen del cargo (arts. 13 a 32)
-<!-- hash:86df0a36f460 · fuente: Acuerdo de 7 de junio de 1995 del Pleno del Consejo General del Poder Judicial (BOE núm. 166, de 13-07-1995, BOE-A-1995-17001), Anexo III, con la corrección de errores BOE-A-1996-3685 (art. 23). Texto del articulado transcrito del BOE. · ingesta: 2026-12-13T13:45:42.066997 -->
+<!-- hash:86df0a36f460 · fuente: Acuerdo de 7 de junio de 1995 del Pleno del Consejo General del Poder Judicial (BOE núm. 166, de 13-07-1995, BOE-A-1995-17001), Anexo III, con la corrección de errores BOE-A-1996-3685 (art. 23). Texto del articulado transcrito del BOE. · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Reglamento 3/1995, de 7 de junio, de los Jueces de Paz (Consejo General del Poder Judicial)
 
@@ -149,7 +149,66 @@ Artículo 32.
 Los Jueces de Paz están sujetos a responsabilidad disciplinaria en los casos y con las garantías establecidas en la Ley Orgánica del Poder Judicial, en lo que les sea aplicable.
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2a9c905c6443 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+<!-- hash:2af9af1979c4 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+
+Artículo 26.
+Los Tribunales a los que se atribuye el ejercicio de la potestad jurisdiccional son los siguientes:
+a) Jueces y juezas de paz.
+b) Tribunales de Instancia.
+c) Audiencias Provinciales.
+d) Tribunales Superiores de Justicia.
+e) Tribunal Central de Instancia.
+f) Audiencia Nacional.
+g) Tribunal Supremo.
+Se modifica por el art. 1.9 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el párrafo segundo por la disposición adicional 10.1 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica por el art. 2.1 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812 Se modifica el inciso segundo por el art. 1.1 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
+
+Artículo 27.
+1. Cuando las Salas de los Tribunales se dividan en Secciones y hubiere dos o más, se designarán por numeración ordinal.
+2. Las plazas judiciales que integran los Tribunales de Instancia y el Tribunal Central de Instancia se designarán por numeración cardinal dentro de la misma Sección.
+Se modifica por el art. 1.10 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
+
+Artículo 29.
+1. La planta de los tribunales se establecerá por ley. Será revisada con base en la evolución de las cargas de trabajo, población y otros parámetros que se consideren relevantes, al menos, cada cinco años, previo informe del Consejo General del Poder Judicial, para adaptarla a las nuevas necesidades.
+2. La revisión de la planta de los tribunales podrá ser instada por las comunidades autónomas con competencia en materia de Justicia para adaptarla a las necesidades de su ámbito territorial.
+Se modifica por el art. 1.11 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.2 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
+
+Artículo 30.
+El Estado se organiza territorialmente, a efectos judiciales, en Municipios, Partidos, Provincias y Comunidades Autónomas.
+
+Artículo 31.
+El municipio se corresponde con la demarcación administrativa del mismo nombre.
+
+Artículo 32.
+1. El partido es la unidad territorial integrada por uno o más municipios limítrofes, pertenecientes a una misma provincia.
+2. La modificación de partidos se realizará, en su caso, en función del número de asuntos, de las características de la población, medios de comunicación y comarcas naturales.
+3. El partido podrá coincidir con la demarcación provincial.
+
+Artículo 33.
+La provincia se ajustará a los límites territoriales de la demarcación administrativa del mismo nombre.
+
+Artículo 34.
+La Comunidad Autónoma será el ámbito territorial de los Tribunales Superiores de Justicia.
+
+Artículo 35.
+1. La demarcación judicial, que determinará la circunscripción territorial de los órganos judiciales, se establecerá por ley o, en los casos expresamente contemplados en esta norma, por real decreto.
+2. A tal fin, las Comunidades Autónomas participarán en la organización de la demarcación judicial de sus territorios respectivos, remitiendo al Gobierno, a solicitud de éste, una propuesta de la misma en la que fijarán los partidos judiciales.
+3. El Ministerio de Justicia, vistas las propuestas de las Comunidades Autónomas, redactará la correspondiente disposición normativa, que será informada por el Consejo General del Poder Judicial en el plazo de dos meses.
+4. Emitidos los precitados informes, el Gobierno procederá a la tramitación del oportuno proyecto normativo.
+5. La demarcación judicial será revisada cada cinco años o antes si las circunstancias lo aconsejan, mediante ley elaborada conforme al procedimiento anteriormente establecido.
+6. Las Comunidades Autónomas, previo informe del Consejo General del Poder Judicial, determinarán, por ley, la capitalidad de los partidos judiciales.
+Se modifica por el art. único.14 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica el apartado 6 por el art. 9.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
+
+Artículo 36.
+La creación de las Secciones de las Audiencias y Tribunales y de plazas judiciales, siempre que no suponga alteración de la demarcación judicial, corresponderá al Gobierno, oídos preceptivamente la comunidad autónoma afectada y el Consejo General del Poder Judicial.
+Se modifica por el art. 1.12 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
+
+Artículo 37.
+1. Corresponde al Ministerio de Justicia o al órgano competente de la comunidad autónoma con competencias en materia de justicia proveer a los juzgados y tribunales de los medios precisos para el desarrollo de su función con independencia y eficacia.
+2. A tal efecto, el Consejo General del Poder Judicial remitirá anualmente al Ministerio de Justicia o al órgano competente de la comunidad autónoma con competencias en materia de justicia una relación circunstanciada de las necesidades que estime existentes.
+Se modifica por el art. único.3 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se declara la inconstitucionalidad y nulidad del apartado 4 por Sentencia del TC 56/1990, de 29 de marzo. Ref. BOE-T-1990-10080
+
+## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:2a9c905c6443 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 84.
 1. Habrá un Tribunal de Instancia en cada partido judicial, con sede en su capital, de la que tomará su nombre.
@@ -183,8 +242,8 @@ Estas Secciones conocerán, en el orden civil:
 5.º De las solicitudes de reconocimiento y ejecución de sentencias y demás resoluciones judiciales extranjeras y de la ejecución de laudos o resoluciones arbitrales extranjeros, a no ser que, con arreglo a lo acordado en los tratados y otras normas internacionales, corresponda su conocimiento a otra Sección o Tribunal.
 Se modifica por el art. 1.22 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se suprime el apartado 6 por el art. único.4 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Se añade el apartado 6 por el art. único.22 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica el apartado 5 por el art. único.2 de la Ley Orgánica 5/2011, de 20 de mayo. Ref. BOE-A-2011-8846. Se modifica por el art. único.11 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:1971af01578c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:1971af01578c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 86.
 1. Cuando se estime conveniente, en función de la carga de trabajo, se creará en el Tribunal de Instancia una Sección de Familia, Infancia y Capacidad, que extenderá su jurisdicción a todo el partido judicial.
@@ -212,8 +271,8 @@ Artículo 86 ter.
 (Suprimido)
 Se suprime por el art. 1.24 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.7 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Se modifican los apartados 1 y 2 por el art. único.23 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifican los apartados 1.4º y 3 y se deroga el 2.g) por el art. único.3 y disposición derogatoria de la Ley Orgánica 5/2011, de 20 de mayo. Ref. BOE-A-2011-8846. Se modifica la letra f) del apartado 2 y se añade el apartado 3 por la disposición final 1.1 y 2 de la Ley Orgánica 13/2007, de 19 de noviembre. Ref. BOE-A-2007-19879. Se modifica la letra g) del apartado 2 por el art. 1 de la Ley Orgánica 20/2003, de 23 de diciembre. Ref. BOE-A-2003-23645. Se añade por el art. 2.7 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812
 
-## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:31f31c47ed6e · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:31f31c47ed6e · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 87.
 
@@ -259,8 +318,8 @@ b) Cuando el deudor o la deudora sea persona natural, la jurisdicción del juez 
 
 2.ª La disolución y liquidación de la sociedad o comunidad conyugal de la persona concursada.
 
-## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:56db114a8ce3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:56db114a8ce3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 c) Cuando el deudor sea persona jurídica, la jurisdicción del juez o de la jueza del concurso será exclusiva y excluyente en las siguientes materias:
 
@@ -284,20 +343,20 @@ e) La jurisdicción del juez o jueza del concurso se extiende a todas las cuesti
 
 A los solos efectos de la competencia específica a que se refiere el párrafo anterior, dicha Sección se denominará Tribunal de Marca de la Unión Europea y tendrá también competencia exclusiva para conocer de aquellas demandas civiles en las que se ejerciten acumuladas acciones relativas a marcas de la Unión y a marcas nacionales o internacionales idénticas o similares; y de aquellas en las que existiera cualquier otra conexión entre las acciones ejercitadas si al menos una de ellas estuviera basada en un registro o solicitud de marca de la Unión.
 
-## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8b597e5b581c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:8b597e5b581c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Se modifica por el art. 1.25 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade el apartado 3 por el art. único.1 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifica la letra b) y se añade la h) al apartado 1 por la disposición final 1.5 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica la letra g) del apartado 1 por el art. único.2 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se modifica el apartado 2 por la disposición adicional 4 de la Ley Orgánica 2/2009, de 11 de diciembre. Ref. BOE-A-2009-19949. Se añade la letra g) del apartado 1 por el art. único de la Ley Orgánica 5/2006, de 5 de junio. Ref. BOE-A-2006-9957. Se modifica el apartado 1 por la disposición adicional 10.3 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se añade el párrafo segundo al apartado 1.a) por el art. 2.1 de la Ley Orgánica 8/2002, de 24 de octubre. Ref. BOE-A-2002-20822 Se suprime el apartado 2 por el art. único.6 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712 Se modifica el apartado 1 por el art. 2.2 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactada la letra c) del apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
-## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:85ec455c7698 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:85ec455c7698 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 87 ter.
 (Suprimido)
 Se suprime por el art. 1.26 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade la letra h) al apartado 2 por el art. 1 de la Ley Orgánica 2/2022, de 21 de marzo. Ref. BOE-A-2022-4516#ap Se añade el apartado 6 por el art. único.2 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifican las letras a) y d) y se añade la g) al apartado 1 por el art. único.25 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade la letra f) al apartado 1 por el art. único.3 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se añade la letra e) del apartado 1 por la disposición final 1 de la Ley Orgánica 3/2005, de 8 de julio. Ref. BOE-A-2005-11863. Se añade por el art. 44 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760.
 
-## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:956c2efbc917 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:956c2efbc917 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 88.
 1. Con carácter general, en los Tribunales de Instancia, las Secciones de Instrucción o las Secciones Únicas extenderán su jurisdicción a un partido judicial.
@@ -320,8 +379,8 @@ El Consejo General del Poder Judicial, antes de adoptar decisión alguna sobre l
 6. El reparto de asuntos entre las diferentes Secciones se realizará por el letrado o la letrada directores del Servicio Común General del Tribunal de Instancia con mayor número de habitantes de entre los que componen la agrupación. El Presidente o la Presidenta del Tribunal de Instancia de ese partido judicial con mayor número de habitantes resolverá, con carácter gubernativo, las cuestiones que se planteen y corregirá las irregularidades que puedan producirse, adoptando las medidas necesarias y promoviendo, en su caso, la exigencia de las responsabilidades que procedan.
 Se modifica por el art. 1.27 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añaden los párrafos segundo y tercero por la disposición final 2.6 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se modifica por el art. único.4 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se modifica por el art. único de la Ley Orgánica 6/2010, de 27 de julio. Ref. BOE-A-2010-12133. Se modifica por el art. único.2 de la Ley Orgánica 2/2003, de 14 de marzo. Ref. BOE-A-2003-5450 Se modifica por el art. 2.3 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
-## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:353a8289918c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:353a8289918c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 89.
 
@@ -381,8 +440,8 @@ a) Que se trate de un proceso civil que tenga por objeto alguna de las materias 
 
 b) Que alguna de las partes del proceso civil sea víctima de actos de violencia de género, en los términos a que hace referencia el apartado 5. a), o de actos de violencia sexual, en los términos a que hace referencia el apartado 5.h) del presente artículo.
 
-## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:c89879b669fc · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:c89879b669fc · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 c) Que alguna de las partes del proceso civil sea imputado como autor, inductor o cooperador necesario en la realización de actos de violencia de género o de violencia sexual.
 
@@ -406,8 +465,8 @@ Igualmente, permitirá establecer un registro estadístico de las menores vícti
 
 Téngase en cuenta que la atribución de competencias en materia de violencia sexual a los Juzgados de Violencia sobre la Mujer prevista en este artículo, actualizado por el art. 1.28 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#a1, entrará en vigor el 3 de octubre de 2025, según establece su disposición final 38.3. Redacción anterior: "
 
-## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:bd5b0a185fe3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:bd5b0a185fe3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 89. La Ley de planta y demarcación puede establecer, como órganos distintos, en aquellos partidos en que fuere conveniente, los Juzgados de Primera Instancia y los Juzgados de Instrucción."
 Se modifica por el art. 1.28 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Téngase en cuenta que la atribución de competencias en materia de violencia sexual a los Juzgados de Violencia sobre la Mujer, prevista en este artículo, entrará en vigor el 3 de octubre de 2025, según establece la disposición final 38.3 de la citada Ley Orgánica.
@@ -431,8 +490,8 @@ d) La emisión y la ejecución de los instrumentos de reconocimiento mutuo de re
 7. En caso de que los hechos objeto de instrucción por la Sección de Violencia contra la Infancia y Adolescencia también pudieran ser conocidos por la Sección de Violencia sobre la Mujer, la competencia le corresponderá en todo caso a la última.
 Se modifica por el art. 1.29 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 2 y 3 por la disposición final 1.6 y 7 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica el apartado 4 por el art. único.5 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se añade el apartado 4 por el art. único de la Ley Orgánica 3/2010, de 10 de marzo. Ref. BOE-A-2010-4046. Se añade el último párrafo de los apartados 2 y 3 por el art. único.2 y 3 de la Ley Orgánica 2/2008, de 4 de diciembre. Ref. BOE-A-2008-19660. Se añade el párrafo segundo del apartado 2 por la disposición adicional 10.3 bis de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se añade por el art. 2.4 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
-## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:1edd67b8e7ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:1edd67b8e7ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 90.
 1. Con carácter general, en el Tribunal de Instancia, con sede en la capital de cada provincia y con jurisdicción en toda ella, existirá una Sección de lo Penal.
@@ -456,8 +515,8 @@ Artículo 92.
 5. El juez, jueza, magistrado o magistrada destinado o destinada en una Sección de Vigilancia Penitenciaria podrá compatibilizar las funciones propias de esta Sección con las de otras Secciones del orden jurisdiccional penal del mismo Tribunal de Instancia.
 Se modifica por el art. 1.32 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
-## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:3bdd0a09cc2d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:3bdd0a09cc2d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 93.
 1. Con carácter general, en el Tribunal de Instancia con sede en la capital de cada provincia, y con jurisdicción en toda ella, existirá una Sección de lo Contencioso-Administrativo.
@@ -475,8 +534,8 @@ Asimismo, las Secciones de lo Social podrán excepcionalmente extender su jurisd
 3. Las Secciones de lo Social conocerán, en primera o única instancia, de los procesos sobre materias propias de este orden jurisdiccional que no estén atribuidos a otros órganos del mismo.
 Se modifica por el art. 1.34 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 1 y 4 por el art. único.6 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se renumera el apartado 4 como 5 y se añade un nuevo apartado 4 por el art. 1.3 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614
 
-## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:5d3ba0576855 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:5d3ba0576855 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 95.
 En la Villa de Madrid y con jurisdicción en todo el territorio nacional existirá un Tribunal Central de Instancia, que contará con las siguientes Secciones:
@@ -491,8 +550,8 @@ Corresponde también a la Sección de lo Contencioso-Administrativo autorizar, m
 Corresponde a la Sección de lo Contencioso-Administrativo autorizar, mediante auto, el requerimiento de información por parte de la Agencia Española de Protección de Datos y otras autoridades administrativas independientes de ámbito estatal a los operadores que presten servicios de comunicaciones electrónicas disponibles al público y de los prestadores de servicios de la sociedad de la información, cuando ello sea necesario de acuerdo con la legislación específica.
 Se modifica por el art. 1.35 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
-## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:65036362da69 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:65036362da69 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 96.
 1. El Consejo General del Poder Judicial podrá acordar, previo informe de las Salas de Gobierno y de las Administraciones con competencias en materia de Justicia, que en aquellas circunscripciones donde exista más de una plaza judicial de la misma Sección, una o varias de las personas destinadas en ellas asuman con carácter exclusivo el conocimiento de determinadas clases de asuntos o de las ejecuciones propias del orden jurisdiccional de que se trate, sin perjuicio de las labores de apoyo que puedan prestar los servicios comunes que al efecto se constituyan.
@@ -516,8 +575,8 @@ Artículo 100.
 2. En el orden penal, conocerán en primera instancia de los procesos por delito leve que les atribuya la ley. Podrán intervenir, igualmente, en actuaciones penales de prevención, o por delegación, y en aquellas otras que señalen las leyes.
 Se modifica el apartado 2 por el art. 1.40 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 1 por el art. único.3 de la Ley Orgánica 8/2011, de 21 de julio. Ref. BOE-A-2011-12627. Se modifica el apartado 2 por el art. 2.5 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
-## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:77fd17137ba3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:45:42.066997 -->
+## Ficha `sub_div_018` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:77fd17137ba3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 101.
 1. Los Jueces de Paz y sus sustitutos serán nombrados para un periodo de cuatro años por la Sala de Gobierno del Tribunal Superior de Justicia correspondiente. El nombramiento recaerá en las personas elegidas por el respectivo Ayuntamiento.

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 8
 
 ## Ficha `sub_div_001` — Epígrafe 1
-<!-- hash:65f8454b5c24 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_001 · ingesta: 2026-12-13T13:49:08.183133 -->
+<!-- hash:65f8454b5c24 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_001 · ingesta: 2026-12-13T22:55:08.034973 -->
 
 Epígrafe 1 — Correo electrónico: Outlook 365. Conceptos elementales y funcionamiento. El entorno de trabajo
 
@@ -51,7 +51,7 @@ Matiz: No confundir el campo CC (Copia Carbón) con CCO (Copia Carbón Oculta). 
 Recuerda: Un correo tiene encabezado (De, Para, Asunto, etc.) y cuerpo (texto plano o HTML), además de adjuntos MIME.
 
 ## Ficha `sub_div_002` — Epígrafe 1
-<!-- hash:ce699064bc54 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_002 · ingesta: 2026-12-13T13:49:08.183133 -->
+<!-- hash:ce699064bc54 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_002 · ingesta: 2026-12-13T22:55:08.034973 -->
 
 Tipos de cuenta en Outlook 365
 Outlook 365 permite configurar varios tipos de cuenta, cada uno con características específicas. Los principales son:
@@ -109,7 +109,7 @@ Matiz: No confundir la bandeja de entrada prioritaria con las reglas de mensaje.
 Recuerda: La bandeja de entrada prioritaria tiene dos pestañas: Prioritaria y Otros, y se entrena moviendo mensajes manualmente.
 
 ## Ficha `sub_div_003` — Epígrafe 1
-<!-- hash:4a0a883dada6 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_003 · ingesta: 2026-12-13T13:49:08.183133 -->
+<!-- hash:4a0a883dada6 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_003 · ingesta: 2026-12-13T22:55:08.034973 -->
 
 El panel de lectura
 El panel de lectura (Reading Pane) es una ventana que muestra el contenido del mensaje seleccionado sin necesidad de abrirlo en una ventana independiente. Se puede configurar desde Vista > Panel de lectura, con tres opciones: Derecha (aparece a la derecha del panel de navegación), Abajo (debajo de la lista de mensajes) y Desactivado (oculto). El panel de lectura permite previsualizar el cuerpo del mensaje, los adjuntos (con opción de abrirlos o guardarlos), y las opciones de respuesta rápida (Responder, Reenviar, Eliminar). También muestra información del encabezado (remitente, destinatarios, fecha). En Outlook 365, el panel de lectura incluye la funcionalidad de Respuestas sugeridas (Suggested Replies) para mensajes breves, y la vista previa de imágenes y vínculos. Es posible marcar mensajes como leídos o no leídos desde el panel, y usar la tecla de espacio para desplazarse. La configuración del panel de lectura se ajusta en Archivo > Opciones > Correo > Panel de lectura.
@@ -133,7 +133,7 @@ Matiz: No confundir el formato condicional con las reglas de mensaje. El formato
 Recuerda: Las vistas personalizan la presentación de los elementos, y el formato condicional aplica colores y estilos automáticos según condiciones definidas por el usuario.
 
 ## Ficha `sub_div_004` — Epígrafe 2
-<!-- hash:fefc671a7d80 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_004 · ingesta: 2026-12-13T13:49:08.183133 -->
+<!-- hash:fefc671a7d80 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_004 · ingesta: 2026-12-13T22:55:08.034973 -->
 
 Epígrafe 2 — Enviar, recibir, responder y reenviar mensajes. Creación de mensajes
 
@@ -189,7 +189,7 @@ Matiz: No confundir la Bandeja de salida con Elementos enviados. La Bandeja de s
 Recuerda: El envío se realiza con Ctrl+Enter, y los mensajes pendientes están en la Bandeja de salida.
 
 ## Ficha `sub_div_005` — Epígrafe 2
-<!-- hash:8e9c2ecd5ad6 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_005 · ingesta: 2026-12-13T13:49:08.183133 -->
+<!-- hash:8e9c2ecd5ad6 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_005 · ingesta: 2026-12-13T22:55:08.034973 -->
 
 La ficha Inicio: grupos y comandos destacados
 La ficha Inicio en el módulo Correo de Outlook 365 contiene los siguientes grupos y comandos destacados:
@@ -268,7 +268,7 @@ Matiz: No confundir la búsqueda instantánea con la búsqueda avanzada. La bús
 Recuerda: La búsqueda se activa con Ctrl+E, y se pueden usar filtros por remitente, fecha, categoría, etc.
 
 ## Ficha `sub_div_006` — Epígrafe 2
-<!-- hash:560a77110c1b · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_006 · ingesta: 2026-12-13T13:49:08.183133 -->
+<!-- hash:560a77110c1b · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_006 · ingesta: 2026-12-13T22:55:08.034973 -->
 
 Conversaciones
 La vista de conversaciones (Conversation View) agrupa los mensajes relacionados (original, respuestas y reenvíos) en un solo hilo, facilitando el seguimiento de discusiones. Se activa desde Vista > Mostrar como conversaciones. Al activarla, los mensajes se agrupan por asunto, y se muestra el número de mensajes en el hilo. Se puede expandir o contraer el hilo para ver los mensajes individuales. Las conversaciones se ordenan por el mensaje más reciente. Outlook 365 permite ignorar una conversación (Ignorar), lo que mueve todos los mensajes actuales y futuros del hilo a Elementos eliminados. También se puede limpiar la conversación (Limpiar), que elimina los mensajes redundantes (por ejemplo, respuestas que ya no aportan información). La vista de conversaciones se puede desactivar para ver los mensajes de forma individual.
@@ -300,7 +300,7 @@ Matiz: No confundir el filtro de correo no deseado con las reglas de mensaje. El
 Recuerda: El filtro de correo no deseado se configura desde Inicio > Correo no deseado > Opciones, y permite listas seguras y bloqueadas.
 
 ## Ficha `sub_div_007` — Epígrafe 3
-<!-- hash:8d3c9550e4ad · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_007 · ingesta: 2026-12-13T13:49:08.183133 -->
+<!-- hash:8d3c9550e4ad · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_007 · ingesta: 2026-12-13T22:55:08.034973 -->
 
 Epígrafe 3 — Reglas de mensaje. Libreta de direcciones
 
@@ -369,7 +369,7 @@ Matiz: No confundir el delegado de acceso con el permiso de compartir carpetas. 
 Recuerda: El delegado de acceso se configura desde Archivo > Información > Configuración de la cuenta > Delegar acceso, y permite gestionar el buzón de otro usuario.
 
 ## Ficha `sub_div_008` — Epígrafe 3
-<!-- hash:61e7b8e26475 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_008 · ingesta: 2026-12-13T13:49:08.183133 -->
+<!-- hash:61e7b8e26475 · fuente: Copia de Temario AGE/bloque_06/tema_07/sub_div_008 · ingesta: 2026-12-13T22:55:08.034973 -->
 
 La libreta de direcciones
 La libreta de direcciones (Address Book) en Outlook 365 es un directorio que almacena direcciones de correo electrónico y otra información de contacto. Se accede desde Inicio > Buscar > Libreta de direcciones (Ctrl+Mayús+B). Contiene varias listas de direcciones:

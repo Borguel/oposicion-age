@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 17
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:adfa5d89090b · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:adfa5d89090b · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 79.
 1. Contra las providencias y los autos no susceptibles de apelación o casación podrá interponerse recurso de reposición, sin perjuicio del cual se llevará a efecto la resolución impugnada, salvo que el órgano jurisdiccional, de oficio o a instancia de parte, acuerde lo contrario.
@@ -42,7 +42,7 @@ Artículo 82.
 El recurso de apelación podrá interponerse por quienes, según esta Ley, se hallen legitimados como parte demandante o demandada.
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:de5e536e57dc · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:de5e536e57dc · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 83.
 1. El recurso de apelación contra las sentencias es admisible en ambos efectos, salvo en los casos en que la presente Ley disponga otra cosa.
@@ -58,7 +58,7 @@ Las partes favorecidas por la sentencia podrán instar su ejecución provisional
 Se modifica el apartado 4 por el art. 14.30 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_003` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:e6d2fcbb42e3 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:e6d2fcbb42e3 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 85.
 1. El recurso de apelación se interpondrá ante el Juzgado que hubiere dictado la sentencia que se apele, dentro de los quince días siguientes al de su notificación, mediante escrito razonado que deberá contener las alegaciones en que se fundamente el recurso. Transcurrido el plazo de quince días sin haberse interpuesto el recurso de apelación, el Secretario judicial declarará la firmeza de la sentencia.
@@ -76,7 +76,7 @@ Celebrada la vista o presentadas las conclusiones, el Secretario judicial declar
 Se modifican los apartados 3 y 4 por el art. 102.20 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican los apartados 1, 2, 4, 5 y 8 por el art. 14.31 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_004` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:7045df2e82a7 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:7045df2e82a7 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 86.
 1. Las sentencias dictadas en única instancia por los Juzgados de lo Contencioso-administrativo y las dictadas en única instancia o en apelación por la Sala de lo Contencioso-administrativo de la Audiencia Nacional y por las Salas de lo Contencioso-administrativo de los Tribunales Superiores de Justicia serán susceptibles de recurso de casación ante la Sala de lo Contencioso-administrativo del Tribunal Supremo.
@@ -90,7 +90,7 @@ Téngase en cuenta que esta última actualización establecida por la disposici�
 Se modifica por la disposición final 3.1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera. Se modifica el apartado 2.b) por el art. 3.6 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica la letra b) del apartado 2 por el art. 14.32 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_005` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:8051c6bbecd3 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:8051c6bbecd3 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 87.
 1. También son susceptibles de recurso de casación los siguientes autos dictados por la Sala de lo Contencioso-administrativo de la Audiencia Nacional y por las Salas de lo Contencioso-administrativo de los Tribunales Superiores de Justicia, con la misma excepción e igual límite dispuestos en los apartados 2 y 3 del artículo anterior:
@@ -122,7 +122,7 @@ Artículo 87 ter.
 Se añade por el art. 15.3 del Real Decreto-ley 8/2021, de 4 de mayo. Ref. BOE-A-2021-7351#a1-7
 
 ## Ficha `sub_div_006` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:464f00400e8d · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:464f00400e8d · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 88.
 1. El recurso de casación podrá ser admitido a trámite cuando, invocada una concreta infracción del ordenamiento jurídico, tanto procesal como sustantiva, o de la jurisprudencia, la Sala de lo Contencioso-Administrativo del Tribunal Supremo estime que el recurso presenta interés casacional objetivo para la formación de jurisprudencia.
@@ -147,7 +147,7 @@ No obstante, en los supuestos referidos en las letras a), d) y e) el recurso pod
 Se modifica la letra b) del apartado 3 por el art. 224.3 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-36 Esta modificación entra en vigor el 29 de julio de 2023, según establece la disposición final 9 del citado Real Decreto-ley. Se modifica por la disposición final 3.1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera.
 
 ## Ficha `sub_div_007` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:ab5f2ec981bc · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:ab5f2ec981bc · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 89.
 1. El recurso de casación se preparará ante la Sala de instancia en el plazo de treinta días, contados desde el siguiente al de la notificación de la resolución que se recurre, estando legitimados para ello quienes hayan sido parte en el proceso, o debieran haberlo sido.
@@ -166,7 +166,7 @@ Téngase en cuenta que esta actualización del apartado 5, establecida por el ar
 Se modifica el apartado 5 por el art. 224.4 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-36 Esta modificación entra en vigor el 29 de julio de 2023, según establece la disposición final 9 del citado Real Decreto-ley. Se modifica por la disposición final 3.1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera. Se modifica el apartado 4 por el art. 14.33 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_008` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:d1a5d551175b · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:d1a5d551175b · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 90.
 1. Recibidos los autos originales y el expediente administrativo, la Sección de la Sala de lo Contencioso-administrativo del Tribunal Supremo a que se refiere el apartado siguiente podrá acordar, excepcionalmente y sólo si las características del asunto lo aconsejan, oír a las partes personadas por plazo común de veinte días acerca de si el recurso presenta interés casacional objetivo para la formación de jurisprudencia.
@@ -187,7 +187,7 @@ d) carencia en el recurso de interés casacional objetivo para la formación de 
 Se modifica el apartado 1 y la letra a) del apartado 3 por el art. 224.5 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-36 Esta modificación entra en vigor el 29 de julio de 2023, según establece la disposición final 9 del citado Real Decreto-ley. Se modifica por la disposición final 3.1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera. Se modifica por el art.14.34 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_009` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:6bc7ae46b0d2 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:6bc7ae46b0d2 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 91.
 1. La preparación del recurso de casación no impedirá la ejecución provisional de la sentencia recurrida.
@@ -199,7 +199,7 @@ Téngase en cuenta que esta última actualización establecida por la disposici�
 Se modifica por la disposición final 3.1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera. Se modifican los apartados 3 y 4 por el art. 14.35 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_010` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:7fd40d95dcc4 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:7fd40d95dcc4 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 92.
 1. Admitido el recurso, el letrado de la Administración de Justicia de la Sección de Admisión de la Sala de lo Contencioso-administrativo del Tribunal Supremo dictará diligencia de ordenación en la que dispondrá remitir las actuaciones a la Sección de dicha Sala competente para su tramitación y decisión y en la que hará saber a la parte recurrente que dispone de un plazo de treinta días, a contar desde la notificación de aquélla, para presentar en la Secretaría de esa Sección competente el escrito de interposición del recurso de casación. Durante este plazo, las actuaciones procesales y el expediente administrativo estarán de manifiesto en la Oficina judicial o por medios electrónicos.
@@ -216,7 +216,7 @@ Téngase en cuenta que la modificación de los apartados 1 y 5, establecida por 
 Se modifican los apartados 1 y 5 por el art. 102.21 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por la disposición final 3.1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera. Se modifican los apartados 2 y 4 por el art. 14.36 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_011` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:db13f92bf248 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:db13f92bf248 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 93.
 1. La sentencia fijará la interpretación de aquellas normas estatales o la que tenga por establecida o clara de las de la Unión Europea sobre las que, en el auto de admisión a trámite, se consideró necesario el pronunciamiento del Tribunal Supremo. Y, con arreglo a ella y a las restantes normas que fueran aplicables, resolverá las cuestiones y pretensiones deducidas en el proceso, anulando la sentencia o auto recurrido, en todo o en parte, o confirmándolos. Podrá asimismo, cuando justifique su necesidad, ordenar la retroacción de actuaciones a un momento determinado del procedimiento de instancia para que siga el curso ordenado por la ley hasta su culminación.
@@ -227,7 +227,7 @@ Téngase en cuenta que esta última actualización establecida por la disposici�
 Se modifica por la disposición final 3.1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera. Se modifica el apartado 1 por el art. 14.37 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_012` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:e9066a5c198f · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:e9066a5c198f · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 94.
 1. Cuando por la Sección de admisión de la Sala de lo Contencioso-administrativo del Tribunal Supremo se constate la existencia de un gran número de recursos que susciten una cuestión jurídica sustancialmente igual, podrá acordar la admisión de uno o varios de ellos, cuando cumplan las exigencias impuestas en el artículo 89.2 y presenten interés casacional objetivo, para su tramitación y resolución preferente, suspendiendo el trámite de admisión de los demás hasta que se dicte sentencia en el primero o primeros.
@@ -244,7 +244,7 @@ Téngase en cuenta que este artículo suprimido por la disposición final 3.1 de
 Se suprime por la disposición final 3.1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera.
 
 ## Ficha `sub_div_013` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:e9f72273460f · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:e9f72273460f · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 96.
 (Suprimido)
@@ -257,7 +257,7 @@ Téngase en cuenta que este artículo suprimido por la disposición final 3.2 de
 Se suprime por la disposición final 3.2 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera. Se modifican los apartados 2 a 4 y 6 por el art. 14.40 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_014` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:90b99e9a65dd · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:90b99e9a65dd · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 98.
 (Suprimido)
@@ -270,7 +270,7 @@ Téngase en cuenta que este artículo suprimido por la disposición final 3.2 de
 Se suprime por la disposición final 3.2 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera. Se modifica el apartado 2 por el art. 3.8 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 2 por el art. 14.41 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_015` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:5850f9cf3cad · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:5850f9cf3cad · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 100.
 (Suprimido)
@@ -283,7 +283,7 @@ Téngase en cuenta que este artículo suprimido por la disposición final 3.2 de
 Se suprime por la disposición final 3.2 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera.
 
 ## Ficha `sub_div_016` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:9b68c033c804 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:9b68c033c804 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 102.
 1. Habrá lugar a la revisión de una sentencia firme:
@@ -298,7 +298,7 @@ Téngase en cuenta que esta última actualización establecida por la disposici�
 Se modifica por la disposición final 3.3 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dftercera. Se modifican los apartados 2 y 3 por el art. 14.44 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_017` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:ac35d24d252f · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T13:52:58.224474 -->
+<!-- hash:ac35d24d252f · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:50.747415 -->
 
 Artículo 102 bis.
 1. Contra las diligencias de ordenación y decretos no definitivos del Secretario judicial cabrá recurso de reposición ante el Secretario que dictó la resolución recurrida, excepto en los casos en que la Ley prevea recurso directo de revisión.

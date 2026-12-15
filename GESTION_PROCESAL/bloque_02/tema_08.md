@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 28
 
 ## Ficha `sub_div_001` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:67b8578afc8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:67b8578afc8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 470.
 1. Este Libro tiene por objeto la determinación del estatuto jurídico, de conformidad con lo previsto en el artículo 122 de la Constitución Española, de los funcionarios que integran los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa, de Auxilio Judicial y de Ayudantes de Laboratorio del Instituto Nacional de Toxicología y Ciencias Forenses.
@@ -34,7 +34,7 @@ Artículo 474.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 18.2 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 ## Ficha `sub_div_002` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8aa433aa0854 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:8aa433aa0854 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 475.
 Los cuerpos de funcionarios a que se refiere el artículo anterior se clasificarán en:
@@ -52,7 +52,7 @@ El Cuerpo de Ayudantes de Laboratorio del Instituto Nacional de Toxicología y C
 Se modifica el tercer párrafo de la letra b) por el art. único.83 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Téngase en cuenta la disposición transitoria 7 de la citada Ley orgánica en cuanto a la dilación del requisito de especialidad en Medicina Forense. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ee0c0ba5cc7a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:ee0c0ba5cc7a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 476.
 1. Corresponde al Cuerpo de Gestión Procesal y Administrativa colaborar en la actividad procesal de nivel superior, así como la realización de tareas procesales propias.
@@ -72,7 +72,7 @@ k) Realizar todas aquellas funciones que legal o reglamentariamente se establezc
 Se modifican las letras g), h) e i) del apartado 1 por el art. 1.93 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.84 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade el apartado 5 por el art. 7.3 de la Ley Orgánica 9/2000, de 22 de diciembre. Ref. BOE-A-2000-23661
 
 ## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8f91f6d0b963 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:8f91f6d0b963 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 477.
 Corresponde con carácter general al Cuerpo de Tramitación Procesal y Administrativa la realización de cuantas actividades tengan carácter de apoyo a la gestión procesal, según el nivel de especialización del puesto desempeñado, bajo el principio de jerarquía y de conformidad con lo establecido en las relaciones de puestos de trabajo.
@@ -101,7 +101,7 @@ i) La realización de todas aquellas funciones que legal o reglamentariamente se
 Se modifica la letra i) por el art. 1.95 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2b8a055eaf8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:2b8a055eaf8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 479.
 1. Los Institutos de Medicina Legal y Ciencias Forenses son órganos técnicos adscritos al Ministerio de Justicia, o en su caso a aquellas Comunidades Autónomas con competencia en la materia, cuya misión principal es auxiliar a la Administración de Justicia en el ámbito de su disciplina científica y técnica.
@@ -123,7 +123,7 @@ f) La realización de funciones de investigación y colaboración que deriven de
 Se modifica por el art. único.86 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Téngase en cuenta la disposición transitoria 6 de la citada Ley orgánica para los casos en que no estén constituidos los Institutos de Medicina Legal y Ciencias Forenses. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:3699a32c1776 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:3699a32c1776 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 480.
 1. El Instituto Nacional de Toxicología y Ciencias Forenses es un órgano técnico adscrito al Ministerio de Justicia, cuya misión principal es auxiliar a la Administración de Justicia y contribuir a la unidad de criterio científico, a la calidad de la pericia analítica y al desarrollo de las ciencias forenses. Además, desarrollará las siguientes funciones:
@@ -148,7 +148,7 @@ Prestarán servicio, en los supuestos y condiciones que se establezcan en las re
 Se modifican los apartados 3 y 4 por la disposición final 4.5 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-4 Se modifica por el art. único.87 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 2 por el art. 6.2 de la Ley Orgánica 5/1997, de 4 de diciembre. Ref. BOE-A-1997-26034
 
 ## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ad1f5b4e8dec · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:ad1f5b4e8dec · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 481.
 1. En el Ministerio de Justicia existirá un Registro Central de personal funcionario al servicio de la Administración de Justicia, en el que se inscribirá a todo el personal funcionario de los Cuerpos al servicio de la Administración de Justicia y en el que se anotarán preceptivamente todos los actos que afecten a la vida administrativa de los mismos.
@@ -172,7 +172,7 @@ Artículo 482.
 Se modifica el apartado 3 por el art. único.32 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica el apartado 5 por el art. único.89 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 2.2 de la Ley Orgánica 8/2002, de 24 de octubre. Ref. BOE-A-2002-20822 Se modifica el apartado 1 por el art. 6.3 de la Ley Orgánica 5/1997, de 4 de diciembre. Ref. BOE-A-1997-26034
 
 ## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:c6f1ff582895 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:c6f1ff582895 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 483.
 1. De acuerdo con los principios contenidos en el artículo 103.1 de la Constitución Española, el personal funcionario de carrera será seleccionado con criterios de objetividad y con arreglo a los principios de igualdad, mérito, capacidad y también de publicidad.
@@ -200,7 +200,7 @@ La calificación obtenida servirá para fijar el orden de prelación. No obstant
 Se modifica el apartado 1 por el art. único.90 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:89ff4efd9305 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:89ff4efd9305 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 486.
 1. La elaboración de los temarios y de las bases de convocatoria por las que han de regirse los procesos selectivos para ingreso en los cuerpos de funcionarios a que se refiere este libro, se encomendará a una Comisión de Selección de Personal, que estará formada por:
@@ -228,7 +228,7 @@ Los puestos de trabajo que se oferten a los funcionarios de nuevo ingreso deber�
 Se modifica el apartado 3 por el art. único.35 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ad5a947df5d3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:ad5a947df5d3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 489.
 1. El Ministerio de Justicia o, en su caso, los órganos competentes de las Comunidades Autónomas que hayan recibido los traspasos de medios personales para el funcionamiento de la Administración de Justicia, podrán nombrar funcionarios interinos por necesidades del servicio, cuando no sea posible, con la urgencia exigida por las circunstancias, la prestación por funcionario de carrera y siempre que concurra alguna de las siguientes circunstancias:
@@ -254,7 +254,7 @@ d) Cualquier otra función de consulta o participación que reglamentariamente p
 Se añade por el art. único.37 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987
 
 ## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:dfe497f49f29 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:dfe497f49f29 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 490.
 1. Se garantiza la promoción interna, mediante el ascenso desde un cuerpo para cuyo ingreso se ha exigido determinada titulación a otro cuerpo para cuyo acceso se exige la titulación inmediata superior o, en el caso de los cuerpos especiales, mediante la posibilidad de acceder a las diferentes especialidades de un mismo cuerpo.
@@ -286,7 +286,7 @@ c) Por incapacidad permanente para el servicio.
 Se modifica por el art. 1.97 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:a0be26eed870 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:a0be26eed870 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 493.
 Podrán ser rehabilitados mediante el procedimiento que reglamentariamente se establezca:
@@ -329,7 +329,7 @@ f) De reunión.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:369bccf10f65 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:369bccf10f65 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 497.
 Los funcionarios de la Administración de Justicia están obligados a:
@@ -367,7 +367,7 @@ b) Por lo que se refiere a Cuerpos Generales:
 Se modifica la letra b) del apartado 3 por el art. único.94 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 2.4 de la Ley Orgánica 7/1992, de 20 de noviembre. Ref. BOE-A-1992-25817
 
 ## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e9e939d80899 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:e9e939d80899 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 499.
 1. La abstención del funcionario se comunicará por escrito motivado a quien sea competente para dictar la resolución que ponga término al pleito o causa en la respectiva instancia. En caso de ser estimada la abstención, será reemplazado en el proceso por quien legalmente deba sustituirle. De ser desestimada, habrá de continuar actuando en el asunto.
@@ -392,7 +392,7 @@ Los horarios que se establezcan deberán respetar en todo caso el horario de aud
 Se modifica el apartado 4 por el art. único.95 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 2.6 de la Ley Orgánica 7/1992, de 20 de noviembre. Ref. BOE-A-1992-25817
 
 ## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:f9dfe9e97298 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:f9dfe9e97298 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 501.
 1. El Consejo General del Poder Judicial, oídos el Ministerio de Justicia y las comunidades autónomas con competencias asumidas, así como los Colegios de Abogados y Procuradores de cada demarcación, determinará los órganos jurisdiccionales y otros servicios de la Administración de Justicia que han de permanecer en servicio de guardia, así como los horarios y las condiciones en que se realizará el mismo.
@@ -410,7 +410,7 @@ Artículo 503.
 Se modifica el apartado 1 por el art. 1.99 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 1 por el art. único.39 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Véase la disposición transitoria segunda de la citada Ley Orgánica. Se modifica por el art. único.26 de la Ley Orgánica 8/2012, de 27 de diciembre. Ref. BOE-A-2012-15648. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 21.4 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Se deroga el apartado 2 por la disposición derogatoria única de la Ley Orgánica 7/1992, de 20 de noviembre. Ref. BOE-A-1992-25817
 
 ## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:90db60982032 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:90db60982032 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 504.
 1. Por razón de matrimonio, los funcionarios tendrán derecho a una licencia de quince días de duración y se concederá con plenitud de derechos económicos.
@@ -441,7 +441,7 @@ Artículo 505.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:1860ffa3b6ff · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:1860ffa3b6ff · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 506.
 Los funcionarios de carrera de los cuerpos a los que se refiere este libro, pueden hallarse en alguna de las siguientes situaciones administrativas:
@@ -480,7 +480,7 @@ Artículo 508.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_018` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:12928ed29d39 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:12928ed29d39 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 509.
 1. Los funcionarios tendrán derecho a un período de excedencia no superior a tres años para atender al cuidado de cada hijo, tanto cuando sea por naturaleza como por adopción o acogimiento permanente o preadoptivo, a contar desde la fecha de nacimiento o, en su caso, de la resolución judicial o administrativa. La concesión de la excedencia estará condicionada a la previa declaración de no desempeñar otra actividad que impida o menoscabe el cuidado del hijo.
@@ -516,7 +516,7 @@ Artículo 513.
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_019` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ef38d6a4657b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:ef38d6a4657b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 514.
 1. Los funcionarios procedentes de situaciones administrativas con derecho a reserva de puesto de trabajo se reincorporarán al servicio activo en la forma y condiciones que se determinen por la autoridad competente para su concesión.
@@ -556,7 +556,7 @@ Artículo 518.
 Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_020` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:9a4fb59784ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:9a4fb59784ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 519.
 1. La cuantía de las retribuciones básicas será igual para cada uno de los cuerpos, con independencia del lugar de prestación de los servicios o del puesto que se desempeñe, y vendrán determinadas en la Ley de Presupuestos Generales del Estado para cada año, en función de la especialidad de los Cuerpos al servicio de la Administración de Justicia.
@@ -578,7 +578,7 @@ Artículo 520.
 Se modifica el apartado 1 por el art. 1.100 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. 1 de la Ley Orgánica 6/2021, de 28 de abril. Ref. BOE-A-2021-6944#ap Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_021` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:d0f988c8c9ae · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:d0f988c8c9ae · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 521.
 1. La ordenación del personal funcionario de los Cuerpos a que se refieren los libros V y VI y su integración en las distintas unidades u oficinas se realizará a través de las relaciones de puestos de trabajo que se aprueben y que, en todo caso, serán públicas.
@@ -624,7 +624,7 @@ En las relaciones de puestos de trabajo de las Oficinas de Registro Civil se ide
 Se modifica por el art. 1.101 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la letra A) del apartado 3 y la referencia a los "Secretarios judiciales" del apartado 2 por el art. único.99 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se suprime un inciso del apartado 3.A) por el art. único.5 de la Ley Orgánica 8/2011. de 21 de julio. Ref. BOE-A-2011-12627. Se modifica el apartado 2 y la letra A) del apartado 3 por el art. 1.18 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644.
 
 ## Ficha `sub_div_022` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:bdf0d6bff707 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:bdf0d6bff707 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 522.
 1. El Ministerio de Justicia elaborará y aprobará, previa negociación con las organizaciones sindicales más representativas, las relaciones de puestos de trabajo en que se ordenen los puestos de trabajo de las oficinas y unidades previstas en el artículo 520.1, correspondientes a su respectivo ámbito de actuación. La aprobación de las relaciones de puestos de trabajo se realizará mediante resolución de la persona titular del centro directivo que tenga atribuida esta competencia.
@@ -655,7 +655,7 @@ Serán competentes para la provisión de los puestos de trabajo ubicados en sus 
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_023` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:f0c755402293 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:f0c755402293 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 526.
 1. El concurso consiste en la comprobación y valoración de los méritos que puedan alegarse, de acuerdo con las bases de la convocatoria y conforme al baremo que se establezca en la misma.
@@ -686,7 +686,7 @@ También podrán ser adscritos provisionalmente a un puesto de trabajo correspon
 Se modifica el párrafo primero del apartado 2 y la referencia a los "Secretarios judiciales" por el art. único.100 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_024` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:4accbd57b1c0 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:4accbd57b1c0 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 528.
 1. Redistribución de efectivos.
@@ -715,7 +715,7 @@ En las convocatorias para puestos de trabajo de las comunidades autónomas con c
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_025` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:b0422777697d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:b0422777697d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 531.
 1. La provisión de puestos genéricos vacantes se efectuará mediante concursos de traslados, que serán convocados y resueltos en sus ámbitos respectivos por el Ministerio de Justicia y por las comunidades autónomas que hayan recibido los traspasos de medios personales y en los que podrán participar todos los funcionarios que reúnan los requisitos exigidos, cualquiera que sea el territorio en que se encuentren destinados.
@@ -753,7 +753,7 @@ Sólo podrá recaer sanción penal y disciplinaria sobre los mismos hechos, cuan
 Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_026` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:843fbfcbe795 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:843fbfcbe795 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 535.
 El procedimiento disciplinario que se establezca en desarrollo de esta ley orgánica deberá garantizar al funcionario expedientado, además de los reconocidos por el artículo 35 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, los siguientes derechos:
@@ -766,7 +766,7 @@ El procedimiento disciplinario que se establezca en desarrollo de esta ley orgá
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_027` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:5f64d0f919ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:5f64d0f919ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 536.
 Las faltas podrán ser muy graves, graves y leves.
@@ -825,7 +825,7 @@ En el Reglamento General de Régimen Disciplinario de los funcionarios al servic
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_028` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:338abd3f954f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:37:25.573451 -->
+<!-- hash:338abd3f954f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:53.471472 -->
 
 Artículo 538.
 Las sanciones que se pueden imponer a los funcionarios por las faltas cometidas en el ejercicio de su cargo son:

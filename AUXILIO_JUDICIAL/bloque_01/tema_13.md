@@ -1,10 +1,241 @@
 # Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción interna. Adquisición y pérdida de la condición de funcionario. La rehabilitación. Derechos, deberes e incompatibilidades. Jornada y horarios. Vacaciones, permisos y licencias.
 
 - Oposición: **AUXILIO_JUDICIAL** · bloque: `bloque_01` (Organización del Estado y de la Administración de Justicia) · tema: `tema_13`
-- Publicado: sí · fichas: 45
+- Publicado: sí · fichas: 69
 
-## Ficha `sub_div_001` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:67b8578afc8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_001` — Resolución de 14-04-2026 sobre jornada y horarios (AGE). Preámbulo
+<!-- hash:533d746ec282 · fuente: Resolución de 14-04-2026 de la Secretaría de Estado de Función Pública (BOE núm. 92, 15-04-2026, BOE-A-2026-8287), texto consolidado íntegro · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Resolución de 14 de abril de 2026, de la Secretaría de Estado de Función Pública, por la que se dictan instrucciones sobre jornada y horarios de trabajo del personal al servicio de la Administración General del Estado y sus organismos públicos. Ministerio para la Transformación Digital y de la Función Pública «BOE» núm. 92, de 15 de abril de 2026
+
+Las Administraciones Públicas son competentes para establecer la ordenación del tiempo de trabajo del personal a su servicio, de acuerdo con lo establecido en los artículos 47 y 51 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre (TREBEP, en adelante). Esta competencia debe ser ejercida respetando, a su vez, lo establecido en el artículo 37.1.m) del mismo texto legal, que señala como materias objeto de negociación las referidas a calendario laboral, horarios, jornadas y permisos. La jornada general de trabajo en el Sector Público quedó establecida en la disposición adicional septuagésima primera de la Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para 2012, fijando que la misma no podrá ser inferior a treinta y siete horas y media semanales de trabajo efectivo de promedio en cómputo anual. Por su parte, la redacción dada por la Ley de Presupuestos Generales del Estado para el ejercicio 2023 a la disposición adicional centésima cuadragésima cuarta de la Ley 6/2018, de 3 de julio, de Presupuestos Generales del Estado para el año 2018, en su apartado Dos, superó definitivamente esta limitación, al establecer que cada Administración Pública podrá establecer en sus calendarios laborales, previa negociación colectiva, otras jornadas ordinarias de trabajo distintas de la establecida con carácter general, o un reparto anual de la jornada en atención a las particularidades de cada función, tarea y ámbito sectorial, atendiendo en especial al tipo de jornada o a las jornadas a turnos, nocturnas o especialmente penosas, siempre y cuando en el ejercicio presupuestario anterior se hubieran cumplido los objetivos de estabilidad presupuestaria, deuda pública y la regla de gasto. Lo anterior no podrá afectar al cumplimiento por cada Administración del objetivo de que la temporalidad en el empleo público no supere el 8 % de las plazas de naturaleza estructural en cada uno de sus ámbitos. Tras la eliminación de las limitaciones que recogía la disposición adicional centésima cuadragésima cuarta de la Ley de Presupuestos Generales del Estado para 2018, se habilitó a cada Administración a establecer, previa negociación colectiva en la mesa u órgano que corresponda, una jornada ordinaria de 35 horas semanales para el personal a su servicio y al de su sector público institucional. Así, tras el Acuerdo de 27 de marzo de la Mesa General de Negociación de la Administración General del Estado, se determina el compromiso de la implementación ágil de la jornada ordinaria de 35 horas semanales, reforzando así las condiciones de trabajo del personal empleado público y contribuyendo a la mejor de la organización del trabajo. La implementación de esta medida se realizará garantizando en todo momento la adecuada prestación y continuidad de los servicios públicos, la atención a la ciudadanía, mediante las adaptaciones organizativas que resulten necesarias. Se prevé igualmente que la implementación de la jornada ordinaria de 35 horas lo sea únicamente para la Administración del Estado, a fin de no perturbar el carácter supletorio de la jornada general que dispone la disposición adicional centésima cuadragésima cuarta de la Ley de Presupuestos Generales del Estado para el año 2018, en tanto que por dichas entidades se apruebe una regulación de su jornada y horario de trabajo, previo acuerdo de negociación colectiva, ocho años después de su entrada en vigor. Además, se modifican las instrucciones de jornada y horarios a fin de adaptarlas, en lo relativo a las medidas para la conciliación de la vida familiar y laboral, a lo dispuesto en el artículo 47.2 del TREBEP, añadido por el Real Decreto-ley 2/2024, de 21 de mayo de acuerdo con el artículo 9 de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo, artículo que regula las fórmulas de trabajo flexible por conciliación y para personas cuidadoras. En el ámbito de las instrucciones de jornada y horarios, el apartado 8 ya recoge varias medidas para la conciliación de la vida familiar y laboral, entre las cuales constan medidas de flexibilidad horaria. En concreto, en el apartado 8.1 de esta resolución, se recoge la flexibilidad horaria de una hora en el horario fijo de jornada para empleados o empleadas públicos que tengan a su cargo personas mayores, hijos o hijas menores de 12 años, personas sujetas a tutela o acogimiento menores de 12 años o personas con discapacidad, así como quien tenga a su cargo directo a familiares con enfermedad grave hasta el segundo grado de consanguinidad o afinidad. La principal novedad que recoge la Directiva con respecto de lo previsto en las medidas de flexibilidad horaria ya recogidas en las instrucciones de jornada y horarios es la figura de la persona cuidadora, que se refiere, tal y como establece la definición recogida en su artículo 3.1.d), a aquella persona «que dispensa cuidados o presta ayuda a un familiar o a una persona que viva en el mismo hogar que el trabajador y que necesite asistencia o cuidados importantes por un motivo médico grave, conforme a lo definido por cada Estado miembro». Desde la modificación del artículo 47 del TREBEP, que establece un mandato a las Administraciones Públicas para que adopten medidas de flexibilización horaria para garantizar la conciliación de los cuidadores, se ha venido efectuando una interpretación integradora y finalista de estos preceptos, de conformidad con el artículo 3.1 del Código Civil, que impone interpretar las normas conforme a su espíritu y finalidad. Dicha interpretación ha llevado a la aplicación extensiva de la medida de flexibilidad de una hora que recoge el apartado 8.1 de la resolución a las personas cuidadoras, novedad incluida en el artículo 9 de la Directiva. De este modo, la finalidad de esta resolución es recoger dicho criterio interpretativo en las instrucciones de jornada y horarios de la Administración General del Estado, con una redacción análoga a la prevista en el artículo 34.8 del Estatuto de los Trabajadores, que regula la misma figura, dotando de una mayor seguridad jurídica a la regulación en esta materia. Así, se incluye previsión expresa de que tendrán el derecho a la misma flexibilidad aquellas personas que tengan necesidades de cuidado respecto de otras personas dependientes cuando, en este último caso, convivan en el mismo domicilio, y que por razones de edad, accidente o enfermedad no puedan valerse por sí mismos, debiendo justificar las circunstancias en las que fundamenta su petición. En consecuencia, y a fin de darle mayor cohesión al texto, se hace necesaria la aprobación de una nueva resolución que sustituya a la de 28 de febrero de 2019 de la Secretaría de Estado de Administraciones Públicas, por la que se dictan instrucciones sobre jornada y horarios de trabajo del personal al servicio de la Administración General del Estado y sus organismos públicos. Igualmente, se clarifica y ordena el ámbito de aplicación a fin de asegurar la certidumbre de la aplicación en las entidades integrantes del sector público administrativo evitando el uso de conceptos jurídicos indeterminados. Igualmente, se establece la particularidad de determinados centros de trabajo, en lugar de una exclusión de plano, la necesidad de adaptación de los dispuesto en estas instrucciones, a fin de asegurar la coherencia en su ámbito de aplicación. Por tanto, en ejercicio de las competencias atribuidas por el artículo 8 del Real Decreto 210/2024, de 27 de febrero, por el que se establece la estructura orgánica básica del Ministerio para la Transformación Digital y de la Función Pública, previo acuerdo de la Mesa General de Negociación de la Administración General del Estado, y con el informe preceptivo de la Comisión Superior de Personal, de acuerdo con lo dispuesto en el artículo 2 del Real Decreto 349/2001, de 4 de abril, Esta Secretaría de Estado ha resuelto:
+
+## Ficha `sub_div_002` — Resolución de 14-04-2026 sobre jornada y horarios (AGE). 1. Ámbito de aplicación a 4. Jornada en régimen de especial ded
+<!-- hash:b9dd7c8ebc9b · fuente: Resolución de 14-04-2026 de la Secretaría de Estado de Función Pública (BOE núm. 92, 15-04-2026, BOE-A-2026-8287), texto consolidado íntegro · ingesta: 2026-12-13T23:08:31.019018 -->
+
+1. Ámbito de aplicación.
+
+1.1 Las instrucciones contenidas en esta resolución son de aplicación a todos los empleados y empleadas públicos al servicio de:
+
+– La Administración General del Estado.
+
+– Las entidades gestoras y servicios comunes de la Seguridad Social.
+
+– Los organismos autónomos, agencias y demás entidades de derecho público con personalidad jurídica propia, vinculadas o dependientes de la Administración General del Estado a las que, con arreglo a su normativa reguladora o a su norma convencional aplicable, les resulten aplicables estas instrucciones.
+
+1.2 Las normas contenidas en la presente resolución no se aplicarán al personal militar de las Fuerzas Armadas, ni al personal de las Fuerzas y Cuerpos de Seguridad del Estado.
+
+1.3 Para el personal de las entidades citadas en el apartado 1.1 destinado en instituciones y establecimientos penitenciarios o en instituciones y establecimientos sanitarios; el personal que preste servicios en centros docentes o de apoyo a la docencia, así como para aquél en que la naturaleza singular de su trabajo lo requiera, lo dispuesto en estas instrucciones deberá adaptarse a las regulaciones específicas que procedan, determinadas conforme a los mecanismos y ámbitos de negociación derivados del TREBEP, y que serán preceptivamente comunicadas a la Secretaría de Estado de Función Pública.
+
+2. Normas sobre calendario laboral.
+
+2.1 El calendario laboral es el instrumento técnico a través del cual se realiza la distribución de la jornada y la fijación de los horarios, de acuerdo con lo establecido en esta resolución y previa negociación con la representación de los empleados y empleadas públicos, en el marco de los ámbitos de negociación derivados del TREBEP, del Convenio Único para el personal laboral al servicio de la Administración General del Estado o de otros convenios colectivos incluidos en el ámbito de esta instrucción. En aquello no previsto en el correspondiente calendario laboral, o en defecto del mismo, serán de directa aplicación las presentes instrucciones.
+
+2.2 Las personas titulares de las Subsecretarías, así como los órganos competentes en materia de recursos humanos de los demás organismos y entidades públicos, respetando lo establecido en las presentes normas y previa negociación sindical, aprobarán antes del día 28 de febrero de cada año los calendarios laborales correspondientes a sus respectivos ámbitos y con aplicación para todos los servicios y unidades bajo su dependencia orgánica.
+
+2.3 Las personas titulares de las Delegaciones del Gobierno en las Comunidades Autónomas aprobarán, anualmente y antes de la fecha indicada, el calendario laboral aplicable a los servicios integrados en las Delegaciones y Subdelegaciones del Gobierno y a las unidades administrativas y servicios periféricos ubicados en dependencias comunes o edificios de servicios múltiples de todo su ámbito territorial, previa comunicación y audiencia a los correspondientes órganos de representación de los empleados y empleadas públicos. Las personas titulares de las Subdelegaciones del Gobierno aprobarán la jornada de trabajo aplicable a los servicios periféricos de su correspondiente provincia con motivo de las festividades de dicho ámbito territorial, las cuales no podrán superar un máximo de cinco días anuales en la misma localidad. De dicha jornada de trabajo se informará a la Secretaría de Estado de Función Pública a través de la Dirección General de Gobernanza Pública para su conocimiento y seguimiento, dentro del mes siguiente a su aprobación. Las funciones anteriormente asignadas a las personas titulares de las Delegaciones y Subdelegaciones de Gobierno serán ejercidas con respecto al personal de la Administración Militar por la persona titular de la Subsecretaría del Ministerio de Defensa.
+
+2.4 El calendario laboral habrá de respetar, en todo caso:
+
+a) La duración de la jornada general, establecida en 35 horas semanales, sin que pueda menoscabarse el cómputo anual de la misma con ocasión de la jornada intensiva de verano, de la jornada establecida con motivo de festividades o del disfrute de la bolsa de horas de libre disposición a la que alude el apartado 8.8 de esta resolución.
+
+b) El horario fijo de presencia.
+
+c) El número de fiestas laborales, de carácter retribuido y no recuperable, que no podrán exceder de lo establecido por la normativa en vigor.
+
+d) El horario de apertura y cierre de los edificios públicos establecidos por el órgano competente.
+
+e) La acomodación del horario a las necesidades del servicio y a las funciones del centro.
+
+2.5 Los calendarios laborales serán públicos a fin de asegurar su general conocimiento, tanto por parte de los empleados y empleadas públicos y de su representación legal y sindical, como de la ciudadanía interesada.
+
+2.6 Los calendarios laborales serán remitidos a la Secretaría de Estado de Función Pública a través de la Dirección General de Gobernanza Pública para su conocimiento y seguimiento, dentro del mes siguiente a su aprobación.
+
+3. Jornada general y horarios.
+
+3.1 La duración de la jornada general será de 35 horas semanales de trabajo efectivo de promedio en cómputo anual, equivalente a mil quinientas treinta y tres (1533) horas anuales.
+
+3.2 La distribución de la jornada semanal se realizará:
+
+a) Jornada de mañana. El horario fijo de presencia en el puesto de trabajo será de 9:00 a 14 horas de lunes a viernes. El tiempo restante hasta completar la jornada semanal se realizará en horario flexible, entre las 7:00 y las 9:00 de lunes a viernes y entre las 14:00 y las 18:00 de lunes a jueves, así como entre las 14:30 y las 15:30 horas los viernes.
+
+b) Jornada de mañana y tarde. El horario fijo de presencia en el puesto de trabajo será de 9:00 a 16:30 horas, de lunes a jueves, con una interrupción para la comida que no computará como trabajo efectivo y que será como mínimo de media hora, y de 9:00 a 14:30 los viernes, sin perjuicio del horario aplicable al personal destinado en oficinas de apertura ininterrumpida al público que cuenta con regulación especial. El resto de la jornada, hasta completar las treinta y cinco horas o las treinta y siete horas y media semanales, según el régimen de dedicación, se realizará en horario flexible entre las 7:00 y las 9:00 horas, de lunes a viernes, y entre las 16:30 y las 18:00 horas, de lunes a jueves, así como entre las 14:30 y las 15:30 horas los viernes.
+
+c) Jornada de tarde. El horario fijo de presencia en el puesto de trabajo será de 15:00 a 20 horas, de lunes a viernes. El tiempo restante hasta completar la jornada semanal se realizará en horario flexible, entre las 13:00 y las 15:00 horas, así como entre las 20:00 y las 22:00 horas.
+
+d) Los calendarios laborales podrán establecer otros límites horarios máximos y mínimos que permitan completar el número de horas adicionales necesarias para alcanzar la duración total de la jornada en todas sus modalidades. Asimismo, atendiendo a los horarios de apertura al público de determinadas oficinas y servicios públicos, podrán establecer otros límites horarios para la presencia obligada del personal.
+
+3.3 Durante la jornada de trabajo se podrá disfrutar de una pausa por un periodo de 30 minutos, que se computará como trabajo efectivo. Esta interrupción no podrá afectar a la prestación de los servicios que preferentemente podrá efectuarse entre las 10:00 y las 12:30 horas, en el caso de las jornadas de mañana, mañana y tarde y especial dedicación; y entre las 16:30 y las 19:00 horas, en el caso de la jornada de tarde.
+
+3.4 Las personas titulares de las Subsecretarías de los departamentos ministeriales y las personas responsables de los demás órganos competentes de las entidades señaladas en el punto 1 de esta resolución podrán establecer otros horarios de apertura y de cierre de los edificios públicos, que tendrán la debida publicidad para general conocimiento.
+
+4. Jornada en régimen de especial dedicación.
+
+La duración de la jornada del personal que desempeñe puestos de trabajo considerados de especial dedicación será de 37 horas y media semanales, sin perjuicio del aumento de horario que excepcionalmente sea preciso por necesidades del servicio. Cada departamento ministerial y organismo o ente público determinará en función de la naturaleza y características del servicio aquellos puestos de trabajo que deban prestarse en régimen de especial dedicación.
+
+## Ficha `sub_div_003` — Resolución de 14-04-2026 sobre jornada y horarios (AGE). 5. Jornada reducida por interés particular a 7. Jornada intensi
+<!-- hash:776837a06604 · fuente: Resolución de 14-04-2026 de la Secretaría de Estado de Función Pública (BOE núm. 92, 15-04-2026, BOE-A-2026-8287), texto consolidado íntegro · ingesta: 2026-12-13T23:08:31.019018 -->
+
+5. Jornada reducida por interés particular.
+
+5.1 En aquellos casos en que resulte compatible con la naturaleza del puesto desempeñado y con las funciones del centro de trabajo, el personal que ocupe puestos de trabajo cuyo nivel de complemento de destino sea igual o inferior al 28 podrá solicitar al órgano competente el reconocimiento de una jornada reducida, ininterrumpida, de las 9:00 a las 14:00 horas, de lunes a viernes, percibiendo el 75 % de sus retribuciones.
+
+5.2 No podrá reconocerse esta reducción de jornada al personal que desempeñe puestos de trabajo considerados de especial dedicación, salvo que se autorice el previo pase al régimen de dedicación ordinaria con la consiguiente exclusión, en su caso, del complemento de productividad que se percibiera por aquel régimen.
+
+5.3 Esta modalidad de jornada reducida será incompatible con otras reducciones de jornada previstas en la normativa vigente, pero sí será compatible con las medidas de flexibilidad horaria que prevea la correspondiente normativa.
+
+5.4 No se podrá conceder el pase a jornada ordinaria desde la jornada reducida por interés particular en periodos del año tales como vacaciones, festivos o jornadas especiales, salvo casos excepcionalmente valorados y justificados por los órganos competentes en materia de recursos humanos.
+
+6. Jornadas y horarios especiales.
+
+6.1 De acuerdo con lo dispuesto en el artículo 30.8 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en las oficinas de información y atención al público y en las de asistencia en materia de registros que se determinen en el calendario laboral correspondiente, el horario de apertura será ininterrumpido de 9:00 a 17:30 horas, de lunes a viernes, y de 9:00 a 14:00 horas los sábados, salvo que el calendario laboral, en atención a la naturaleza particular de los servicios prestados en cada ámbito, determine otros horarios. El personal que preste servicios en dichas oficinas deberá cumplir el horario establecido en el apartado 3.2, con las adaptaciones indispensables para la cobertura del servicio en la tarde de los viernes y en la mañana de los sábados.
+
+6.2 Aquellas otras jornadas y horarios especiales que, excepcionalmente y por interés del servicio, deban realizarse en determinadas funciones o centros de trabajo, previa negociación con la representación de los empleados o empleadas públicos en el ámbito correspondiente, se someterán a la autorización de la Secretaría de Estado de Función Pública.
+
+6.3 Las jornadas y horarios especiales actualmente existentes y autorizados se respetarán en las mismas condiciones en todo aquello que no contradiga la presente resolución.
+
+7. Jornada intensiva de verano.
+
+7.1 Durante el período comprendido entre el 16 de junio y el 15 de septiembre, ambos inclusive, se podrá establecer una jornada intensiva de trabajo, a razón de seis horas y media continuadas de trabajo, a desarrollar entre las 8:00 y las 15:00 horas, de lunes a viernes. En el caso de los empleados y empleadas que realicen jornada solo de tarde deberán realizar seis horas y media continuadas de trabajo, entre las 14:30 y las 21:30 horas, de lunes a viernes. Por motivos de conciliación de la vida familiar y laboral, los empleados y empleadas públicos con descendientes o personas sujetas a su tutela o acogimiento de hasta 12 años de edad, siempre que convivan con el solicitante y dependan de este, estando a su cargo, podrán acogerse a esta modalidad de jornada intensiva desde el 1 de junio y hasta el 30 de septiembre. Este derecho podrá ejercerse también en el año en que el menor cumpla la edad de 12 años. Igualmente, podrán acogerse a esta modalidad de jornada intensiva, desde el 1 de junio hasta el 30 de septiembre, los empleados y empleadas públicos que tengan a su cargo personas que tengan reconocida una discapacidad igual o superior al 33 %, siempre que convivan con el solicitante y dependan de este.
+
+7.2 En las oficinas que adopten la modalidad de jornada continuada de mañana y tarde, la jornada intensiva de verano podrá desarrollarse entre las 8:00 y las 15:00 horas, de lunes a viernes.
+
+7.3 Salvo que los calendarios laborales establezcan otras modalidades, el personal que preste servicios en régimen de especial dedicación, además del cumplimiento horario establecido en el punto 2 de este apartado, deberá realizar durante este período cinco horas adicionales a la semana, de las cuales un mínimo de dos horas y media se desarrollarán hasta las 18:00 horas, de lunes a jueves.
+
+7.4 De acuerdo con lo dispuesto en el artículo 30.8 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo Común de las Administraciones Públicas, en las oficinas de información y atención al público y en las de asistencia en materia de registros reguladas en el apartado 6.1, la jornada intensiva de verano deberá asegurar la apertura al público en horario de 8:00 a 15:00 horas, de lunes a viernes, y de 9:00 a 14:00 horas, los sábados, salvo que el calendario laboral, en atención a la naturaleza particular de los servicios prestados en cada ámbito, determine otros horarios.
+
+7.5 La adaptación horaria producida con ocasión de la jornada de verano se recuperará en la forma que establezca el correspondiente calendario laboral, respetando en todo caso la duración de la jornada en cómputo anual.
+
+## Ficha `sub_div_004` — Resolución de 14-04-2026 sobre jornada y horarios (AGE). 8. Medidas para la conciliación de la vida familiar y laboral
+<!-- hash:59d2772698bc · fuente: Resolución de 14-04-2026 de la Secretaría de Estado de Función Pública (BOE núm. 92, 15-04-2026, BOE-A-2026-8287), texto consolidado íntegro · ingesta: 2026-12-13T23:08:31.019018 -->
+
+8. Medidas para la conciliación de la vida familiar y laboral.
+
+Se podrán adoptar medidas para la conciliación de la vida familiar y laboral, en el marco de las necesidades del servicio, en los siguientes supuestos:
+
+8.1 Los empleados o empleadas públicos que tengan a su cargo personas mayores, hijos o hijas menores de 12 años, personas sujetas a tutela o acogimiento menores de 12 años o personas con discapacidad, así como quien tenga a su cargo directo a familiares con enfermedad grave hasta el segundo grado de consanguinidad o afinidad, tendrán derecho a flexibilizar en una hora diaria el horario fijo de jornada que tengan establecido. Este derecho podrá ejercerse también en el año en que el menor cumpla la edad de 12 años. Asimismo, tendrán ese derecho aquellas que tengan necesidades de cuidado respecto de otras personas dependientes cuando, en este último caso, convivan en el mismo domicilio, y que por razones de edad, accidente o enfermedad no puedan valerse por sí mismos, debiendo justificar las circunstancias en las que fundamenta su petición.
+
+8.2 Los empleados o empleadas públicos que tengan a su cargo personas con discapacidad hasta el primer grado de consanguinidad o afinidad, podrán disponer de dos horas de flexibilidad horaria diaria sobre el horario fijo que corresponda, a fin de conciliar los horarios de los centros educativos ordinarios de integración y de educación especial, de los centros de habilitación y rehabilitación, de los servicios sociales y centros ocupacionales, así como otros centros específicos donde la persona con discapacidad reciba atención, con los horarios de los propios puestos de trabajo.
+
+8.3 Cuando las medidas de flexibilidad horaria reconocidas en los dos apartados anteriores se refieran a descendientes o personas sujetas a tutela o acogimiento menores de 12 años, si hubiera más de un titular de este derecho por el mismo sujeto causante, se podrá instar su ejercicio simultáneo. No obstante, en el supuesto de que ambos progenitores presten servicios en el mismo órgano o entidad, se podrá limitar su ejercicio simultáneo por razones fundadas en el correcto funcionamiento del servicio.
+
+8.4 Excepcionalmente, los órganos competentes en materia de recursos humanos podrán autorizar, con carácter personal y temporal, la modificación del horario fijo en un máximo de dos horas por motivos directamente relacionados con la conciliación de la vida personal, familiar y laboral, y en los casos de familias monoparentales.
+
+8.5 Los empleados o empleadas públicos tendrán derecho a ausentarse del trabajo para someterse a técnicas de fecundación o reproducción asistida por el tiempo necesario para su realización y previa justificación de la necesidad de su realización dentro de la jornada de trabajo.
+
+8.6 Los empleados o empleadas públicos que tengan hijos o hijas con discapacidad tendrán derecho a ausentarse del trabajo por el tiempo indispensable para asistir a reuniones de coordinación de su centro educativo, ordinario de integración o de educación especial, donde reciba atención, tratamiento o para acompañarlo si ha de recibir apoyo adicional en el ámbito sanitario o social.
+
+8.7 Los empleados o empleadas públicos que se reincorporen al servicio efectivo a la finalización de un tratamiento de radioterapia o quimioterapia, podrán solicitar una adaptación progresiva de su jornada de trabajo ordinaria. La Administración podrá conceder esta adaptación cuando la misma coadyuve a la plena recuperación funcional de la persona o evite situaciones de especial dificultad o penosidad en el desempeño de su trabajo. Esta adaptación podrá extenderse hasta un mes desde el alta médica y podrá afectar hasta un 25 % de la duración de la jornada diaria, preferentemente en la parte flexible de la misma, considerándose como tiempo de trabajo efectivo. La solicitud irá acompañada de la documentación que aporte la persona interesada para acreditar la existencia de esta situación, y la Administración deberá resolver sobre la misma en un plazo de tres días, sin perjuicio de que, para comprobar la procedencia de esta adaptación, la Administración podrá recabar los informes del Servicio de Prevención de Riesgos Laborales o de cualesquiera otros órganos que considere oportuno sobre el tratamiento recibido o las actividades de rehabilitación que le hayan sido prescritas. El plazo al que se refiere el párrafo anterior podrá ampliarse en un mes más cuando el empleado o la empleada público justifique la persistencia en su estado de salud de las circunstancias derivadas del tratamiento de radioterapia o quimioterapia. Con carácter excepcional, y en los mismos términos indicados, esta adaptación de jornada podrá solicitarse en procesos de recuperación de otros tratamientos de especial gravedad, debiendo en este supuesto analizarse las circunstancias concurrentes en cada caso.
+
+8.8 Los empleados o empleadas públicos podrán disponer de una bolsa de horas de hasta un 5 % de la jornada anual de cada empleado o empleada, para los casos de cuidado de hijos o hijas menores de edad y menores sujetos a tutela o acogimiento; y para la atención de personas mayores y personas con discapacidad hasta el primer grado de consanguinidad o afinidad. La utilización de las horas tendrá carácter recuperable en un plazo máximo de 3 meses a contar desde el día siguiente a aquel en que se haga uso de la bolsa de horas, debiendo cumplir con el total de la jornada anual correspondiente. Las horas recuperadas no se volverán a incorporar en ningún caso al saldo de horas por utilizar de la bolsa total de horas de que se dispone durante ese año natural. Para la justificación del uso de la bolsa de horas será necesaria, en todo caso, una declaración responsable de los empleados o empleadas públicos. Las horas podrán acumularse en jornadas completas siempre que exista una razón justificada para ello, considerando las peculiaridades de la prestación del servicio público. Los calendarios laborales podrán establecer los límites y condiciones de acumulación de estas horas sin alcanzar jornadas completas siempre que sea compatible con la organización del trabajo, así como las adaptaciones que pudieran ser necesarias para las peculiaridades de determinados ámbitos o colectivos.
+
+## Ficha `sub_div_005` — Resolución de 14-04-2026 sobre jornada y horarios (AGE). 9. Vacaciones y permisos a 10. Tiempo para la formación
+<!-- hash:226e956c7468 · fuente: Resolución de 14-04-2026 de la Secretaría de Estado de Función Pública (BOE núm. 92, 15-04-2026, BOE-A-2026-8287), texto consolidado íntegro · ingesta: 2026-12-13T23:08:31.019018 -->
+
+9. Vacaciones y permisos.
+
+9.1 Cada año natural las vacaciones retribuidas tendrán una duración de veintidós días hábiles anuales por año completo de servicios, o de los días que correspondan proporcionalmente si el tiempo de servicio durante el año fue menor. A estos efectos los sábados se considerarán inhábiles, sin perjuicio de las adaptaciones que se establezcan para los horarios especiales. Para el cálculo del período anual de vacaciones, las ausencias motivadas por enfermedad o accidente, así como las derivadas del disfrute de los permisos regulados en los artículos 48 y 49 del TREBEP, o de la licencia a que se refiere el artículo 72 del texto articulado de la Ley de Funcionarios Civiles del Estado, aprobado por el Decreto 315/1964, de 7 de febrero, tendrán, en todo caso y a estos efectos, la consideración de tiempo de servicio. En el supuesto de haber completado los años de antigüedad en la Administración que se indican a continuación, se tendrá derecho al disfrute de los siguientes días de vacaciones anuales:
+
+– Quince años de servicio: Veintitrés días hábiles.
+
+– Veinte años de servicio: Veinticuatro días hábiles.
+
+– Veinticinco años de servicio: Veinticinco días hábiles.
+
+– Treinta o más años de servicio: Veintiséis días hábiles.
+
+Dichos días se podrán disfrutar desde el día siguiente al de cumplimiento de los correspondientes años de servicio.
+
+9.2 En ningún caso, la distribución anual de la jornada puede alterar el número de días de vacaciones o de fiestas laborales de carácter retribuido y no recuperable.
+
+9.3 Las vacaciones se disfrutarán, previa autorización y siempre que resulte compatible con las necesidades del servicio, dentro del año natural y hasta el 31 de enero del año siguiente, en periodos mínimos de cinco días hábiles consecutivos. Sin perjuicio de lo anterior, y siempre que las necesidades del servicio lo permitan, de los días de vacaciones previstos en el apartado 9.1 de esta resolución, se podrá solicitar el disfrute independiente de hasta cinco días hábiles por año natural.
+
+9.4 Al menos, la mitad de la totalidad de los días de vacaciones anuales deberán ser disfrutadas entre los días 16 de junio y 15 de septiembre, salvo que el calendario laboral, en atención a la naturaleza particular de los servicios prestados en cada ámbito, determine otros períodos.
+
+9.5 Cuando el disfrute de los permisos de maternidad, paternidad y lactancia acumulada, o las situaciones de incapacidad temporal, riesgo durante la lactancia o riesgo durante el embarazo impidan iniciar el disfrute de las vacaciones dentro del año natural al que correspondan, o una vez iniciado el periodo vacacional sobreviniera una de dichas situaciones, el periodo vacacional se podrá disfrutar aunque haya terminado el año natural a que correspondan y siempre que no hayan transcurrido más de dieciocho meses a partir del final del año en que se hayan originado. El periodo de vacaciones, una vez iniciado su disfrute, no se verá interrumpido si durante el mismo sobreviene algún permiso o licencia diferente de los enumerados en el párrafo anterior.
+
+9.6 Cuando se prevea el cierre de las instalaciones debido a la inactividad estacional de determinados servicios públicos, los períodos de disfrute de las vacaciones coincidirán en la franja temporal de cierre.
+
+9.7 A lo largo de cada año los empleados o empleadas públicos tendrán derecho a disfrutar de seis días de permiso por asuntos particulares, sin perjuicio de la concesión de los restantes permisos y licencias establecidos en la normativa vigente. Asimismo, los empleados o empleadas públicos tendrán derecho a disfrutar de dos días adicionales de permiso por asuntos particulares desde el día siguiente al del cumplimiento del sexto trienio, incrementándose, como máximo, en un día adicional por cada trienio cumplido a partir del octavo. Los días de permiso por asuntos particulares no podrán acumularse a los períodos de vacaciones anuales. El personal podrá distribuir dichos días a su conveniencia, previa autorización de sus superiores y respetando siempre las necesidades del servicio. Cuando por estas razones no sea posible disfrutar del mencionado permiso antes de finalizar el mes de diciembre, podrá concederse hasta el 31 de enero siguiente. Sin perjuicio de lo anterior, y siempre que las necesidades del servicio lo permitan, los días de permiso por asuntos particulares así como, en su caso, los días de permiso previstos en el apartado siguiente, podrán acumularse a los días de vacaciones que se disfruten de forma independiente.
+
+9.8 Los días 24 y 31 de diciembre permanecerán cerradas las oficinas públicas, a excepción de los servicios de información, registro general y todos aquellos contemplados en el apartado 1.3 de esta resolución. Los calendarios laborales incorporarán dos días de permiso, de similar naturaleza a los días por asuntos particulares, cuando los días 24 y 31 de diciembre coincidan en festivo, sábado o día no laborable. Asimismo, los calendarios laborales incorporarán cada año natural, y como máximo, un día de permiso cuando alguna o algunas festividades laborales de ámbito nacional de carácter retribuido, no recuperable y no sustituible por las Comunidades Autónomas, coincidan con sábado en dicho año. Este permiso, atendiendo a las necesidades del servicio, podrá disfrutarse individualmente o acumularse tanto a los días de vacaciones que se disfruten de forma independiente como a los días por asuntos particulares del año correspondiente. Asimismo, este permiso deberá ser tenido en cuenta en la aprobación de los calendarios laborales correspondientes.
+
+9.9 Los empleados o empleadas públicos que se presenten a procesos electorales, así como los que sean nombrados Presidentes, Presidentas o Vocales en las mesas electorales, tendrán derecho a los permisos previstos en las normas y resoluciones correspondientes en los términos que allí se prevean.
+
+9.10 Los órganos competentes para la concesión de vacaciones y permisos procurarán que los empleados o empleadas públicos con hijos o hijas menores de 12 años tengan preferencia para la elección del disfrute tanto de las vacaciones, como del permiso por asuntos particulares, durante los períodos no lectivos de los hijos o hijas.
+
+10. Tiempo para la formación.
+
+10.1 El tiempo destinado a la realización de cursos de formación dirigidos a la capacitación profesional o a la adaptación a las exigencias de los puestos de trabajo, programados por los diferentes promotores previstos en los correspondientes Acuerdos de Formación para el empleo, así como los organizados por los distintos órganos de la Administración General del Estado, se considerará tiempo de trabajo a todos los efectos, cuando los cursos se celebren dentro del horario de trabajo y así lo permitan las necesidades del servicio. El periodo de tiempo de asistencia a estos cursos de formación será computado a efectos del permiso retribuido de formación previsto para el personal laboral en el artículo 23.3 del TREBEP. La Administración podrá determinar la asistencia obligatoria a aquellas actividades formativas necesarias para el buen desempeño de las tareas propias del puesto de trabajo, en cuyo caso su duración se considerará como tiempo de trabajo a todos los efectos.
+
+10.2 Para facilitar la formación y el desarrollo profesional se concederán permisos en los siguientes supuestos:
+
+a) Permiso retribuido, por el tiempo indispensable y suficiente, para concurrir a exámenes finales y demás pruebas definitivas de aptitud para la obtención de un título académico o profesional reconocido durante los días de su celebración.
+
+b) Permiso, percibiendo sólo retribuciones básicas, con un límite máximo de cuarenta horas al año, para la asistencia a cursos de perfeccionamiento profesional distintos a los contemplados en el número 1 de este apartado y cuyo contenido esté directamente relacionado con el puesto de trabajo o la carrera profesional-administrativa, previo informe favorable del superior jerárquico.
+
+c) Permiso no retribuido, de una duración máxima de tres meses al año, para la asistencia a otros cursos de perfeccionamiento profesional, siempre que la gestión del servicio y la organización del trabajo lo permitan, previo informe favorable del superior jerárquico.
+
+Los períodos de disfrute de los permisos a que se refieren las letras b) y c) anteriores no podrán acumularse a otros tipos de permisos y licencias.
+
+## Ficha `sub_div_006` — Resolución de 14-04-2026 sobre jornada y horarios (AGE). 11. Justificación de ausencias a 15. Aplicación
+<!-- hash:4f5930f7e278 · fuente: Resolución de 14-04-2026 de la Secretaría de Estado de Función Pública (BOE núm. 92, 15-04-2026, BOE-A-2026-8287), texto consolidado íntegro · ingesta: 2026-12-13T23:08:31.019018 -->
+
+11. Justificación de ausencias.
+
+11.1 Los empleados o empleadas públicos deberán registrar en el sistema de control horario de su centro de trabajo todas las entradas y salidas correspondientes a su modalidad de jornada.
+
+11.2 Igualmente, las ausencias, las faltas de puntualidad y de permanencia del personal en su puesto de trabajo, cualquiera que sea su causa, deberán ser registradas por los empleados o empleadas públicos que incurran en ellas en el sistema de control horario que debe existir en cada centro. Estas ausencias requerirán el aviso inmediato a la persona responsable de la unidad correspondiente y su ulterior justificación acreditativa. Dicha justificación se trasladará, de forma inmediata, al órgano competente en materia de recursos humanos.
+
+11.3 En los supuestos de ausencia parcial al puesto de trabajo como consecuencia de la asistencia a consulta, prueba o tratamiento médicos, dicho periodo de tiempo se considerará como de trabajo efectivo siempre que la ausencia se limite al tiempo necesario y se justifique documentalmente su asistencia y la hora de la cita.
+
+11.4 En los casos de ausencia durante la totalidad de la jornada diaria por causa de enfermedad o accidente sin que se haya expedido parte médico de baja, deberá darse aviso de esta circunstancia al superior jerárquico de manera inmediata y comportará, en su caso, la reducción de retribuciones prevista en la regulación aplicable a las ausencias al trabajo por causa de enfermedad o accidente que no dé lugar a una situación de incapacidad temporal. En todo caso, una vez reincorporado el empleado o empleada a su puesto, deberá justificar de manera inmediata la concurrencia de la causa de enfermedad.
+
+11.5 En el supuesto de incapacidad temporal, riesgo durante el embarazo y riesgo durante la lactancia natural, el parte médico acreditativo de la baja deberá remitirse al órgano competente en materia de recursos humanos, no más tarde del cuarto día desde que se haya iniciado esta situación. El mencionado parte deberá acreditar la ausencia de cada una de las fechas en que la situación de incapacidad temporal, riesgo durante el embarazo y riesgo durante la lactancia natural se haya producido, cualquiera que sea su duración.
+
+11.6 Los sucesivos partes médicos de confirmación de la baja inicial, así como los informes médicos de ratificación, deberán presentarse al órgano competente en materia de recursos humanos correspondiente, como máximo al tercer día hábil siguiente a su expedición.
+
+11.7 Una vez expedido parte médico de alta, la incorporación al puesto de trabajo ha de ser el primer día hábil siguiente a su expedición, aportando en ese momento el citado parte al órgano competente en materia de recursos humanos.
+
+11.8 En caso de incumplirse la obligación de presentación de los justificantes de ausencia previstos en este epígrafe o del parte médico de baja en los términos y plazos establecidos en el régimen de Seguridad Social aplicable, se estará a lo dispuesto en el apartado 12.2 de esta resolución, relativo a las ausencias injustificadas, y en virtud del cual se procederá a aplicar la correspondiente deducción proporcional de haberes.
+
+12. Control y seguimiento de la jornada y horario de trabajo.
+
+12.1 Los responsables de las unidades administrativas exigirán la justificación oportuna de todas las ausencias y no autorizarán dentro de la jornada laboral aquellas ausencias para asuntos que puedan realizarse fuera de la jornada de trabajo, salvo las que correspondan al cumplimiento de un deber inexcusable. En el resto de los casos, aún debidamente justificados, y sin perjuicio de lo establecido en el apartado 8.8 de la presente resolución, el tiempo de ausencia será recuperado dentro de las franjas de horario flexible durante la misma semana en que la ausencia se produzca o, como máximo, en la semana siguiente.
+
+12.2 La parte de jornada no realizada sin causa justificada dará lugar a la deducción proporcional de haberes, dentro de los 3 meses siguientes a la ausencia, de acuerdo con lo establecido en el artículo 36 de la Ley 31/1991, de 30 de diciembre, modificado por el artículo 102.2 de la Ley 13/1996, de 30 de diciembre, sin perjuicio de las medidas disciplinarias que pudieran, además, en su caso adoptarse.
+
+12.3 Las personas titulares de las Subsecretarías de los Departamentos ministeriales, a través de las Inspecciones de Servicios departamentales, así como los demás órganos competentes de las entidades señaladas en el apartado 1 de esta resolución, promoverán programas de cumplimiento de la jornada de trabajo debida y de control del absentismo, adoptando las medidas necesarias para la corrección de incumplimientos e infracciones. Asimismo, deberán remitir trimestralmente a la Secretaría de Estado de Función Pública información sistemática sobre el cumplimiento de jornadas y horarios de trabajo y sobre los niveles de absentismo, de acuerdo con los criterios que se determinen por la Comisión Coordinadora de las Inspecciones Generales de Servicios de los Departamentos ministeriales y con el procedimiento que establezca la Dirección General de Gobernanza Pública.
+
+12.4 Por su parte, las Inspecciones de Servicios u otros órganos de control, realizarán mensualmente seguimiento tanto de las ausencias no justificadas como de la realización de las correspondientes deducciones proporcionales de haberes.
+
+13. Necesidades del servicio.
+
+Las necesidades del servicio deberán ser sometidas a los criterios de oportunidad y proporcionalidad, y su aplicación se hará siempre de forma justificada y motivada.
+
+14. Cómputo de permisos.
+
+14.1 El régimen de funcionamiento de los centros de trabajo de la Administración General del Estado y de sus Organismos Públicos, vinculados o dependientes, la organización del tiempo de trabajo, y la jornada y horarios del personal a su servicio, se regirán por su regulación específica sin que resulten de aplicación, a estos efectos, las previsiones sobre días hábiles o inhábiles para el cómputo de plazos en los procedimientos administrativos contenidas en la Ley 39/2015, de 1 de octubre. La consideración de día hábil o inhábil a los efectos del cumplimiento de las distintas jornadas y horarios en la Administración General del Estado y en sus Organismos Públicos, vinculados o dependientes, estará determinada por su propia regulación, contenida en la presente resolución, así como en los calendarios laborales u otros instrumentos que en desarrollo y aplicación de aquella se aprueben.
+
+14.2 Para el cómputo de los permisos cuya duración esté establecida en días hábiles, se atenderá al régimen de jornada y horario que corresponda al titular del permiso. En este sentido, los sábados, los domingos o los días declarados festivos, computarán únicamente cuando los mismos formen parte de la jornada y horario que corresponda realizar al titular del permiso.
+
+14.3 Para el disfrute de los permisos cuya duración esté fijada en días, cuando la norma que los regule no señale que son hábiles, se entenderá que son días naturales, incluyéndose en su cómputo tanto los días hábiles como los días inhábiles. En los permisos cuya duración esté fijada en semanas o meses, se entenderá que son días naturales, incluyéndose en su cómputo tanto los días hábiles como los días inhábiles.
+
+15. Aplicación.
+
+Esta resolución resultará de aplicación el día siguiente al de su publicación en el «Boletín Oficial del Estado». Los departamentos, organismos y entidades del apartado 1.1 de estas instrucciones, en aplicación de la jornada general prevista en la nueva redacción de estas instrucciones tendrán un plazo de un mes para realizar las adaptaciones necesarias en los calendarios correspondientes, así como en los sistemas de control horario. En los supuestos previstos en el apartado 6 de las instrucciones, y en especial para asegurar la prestación de servicios de atención a la ciudadanía y de organización del trabajo con turnicidad, deberán llevarse a cabo las adaptaciones indispensables para la cobertura del servicio. La jornada general prevista en la nueva redacción de estas instrucciones no será de aplicación a las entidades locales ni otras administraciones, que se regirán de manera supletoria por la jornada general prevista por la disposición adicional centésima cuadragésima cuarta de la Ley 6/2018, de 3 de julio, de Presupuestos Generales del Estado para el año 2018.
+
+## Ficha `sub_div_007` — Resolución de 14-04-2026 sobre jornada y horarios (AGE). 16. Pérdida de efectos
+<!-- hash:9c7769be457f · fuente: Resolución de 14-04-2026 de la Secretaría de Estado de Función Pública (BOE núm. 92, 15-04-2026, BOE-A-2026-8287), texto consolidado íntegro · ingesta: 2026-12-13T23:08:31.019018 -->
+
+16. Pérdida de efectos.
+
+A partir de la entrada en vigor de esta resolución, queda sin efecto la Resolución de 28 de febrero de 2019, de la Secretaría de Estado de Administraciones Públicas, por la que se dictan instrucciones sobre jornada y horarios de trabajo del personal al servicio de la Administración General del Estado y sus organismos públicos, así como aquellas resoluciones que con posterioridad modificaron la misma así como aquellas otras normas de igual o inferior rango que contradigan lo establecido en esta resolución. Los calendarios laborales aprobados con anterioridad continuarán siendo de aplicación en cuanto no se oponga a lo establecido en esta resolución. Madrid, 14 de abril de 2026.–La Secretaria de Estado de Función Pública, Consuelo Sánchez Naranjo.
+
+Este documento es de carácter informativo y no tiene valor jurídico.
+
+## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:67b8578afc8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 470.
 1. Este Libro tiene por objeto la determinación del estatuto jurídico, de conformidad con lo previsto en el artículo 122 de la Constitución Española, de los funcionarios que integran los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa, de Auxilio Judicial y de Ayudantes de Laboratorio del Instituto Nacional de Toxicología y Ciencias Forenses.
@@ -33,8 +264,8 @@ Artículo 474.
 4. El personal laboral se regirá por las disposiciones legales y reglamentarias, por el convenio colectivo que les sea de aplicación y por las estipulaciones de su contrato de trabajo.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 18.2 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
-## Ficha `sub_div_002` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8aa433aa0854 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:8aa433aa0854 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 475.
 Los cuerpos de funcionarios a que se refiere el artículo anterior se clasificarán en:
@@ -51,8 +282,8 @@ El Cuerpo de Técnicos Especialistas del Instituto Nacional de Toxicología y Ci
 El Cuerpo de Ayudantes de Laboratorio del Instituto Nacional de Toxicología y Ciencias Forenses. Para el acceso a este cuerpo se exigirá estar en posesión del título de Técnico en Formación Profesional o equivalente de las familias profesionales que se determinen en las bases de las convocatorias de los procesos selectivos, de conformidad con el contenido de los puestos de trabajo que se oferten.
 Se modifica el tercer párrafo de la letra b) por el art. único.83 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Téngase en cuenta la disposición transitoria 7 de la citada Ley orgánica en cuanto a la dilación del requisito de especialidad en Medicina Forense. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ee0c0ba5cc7a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:ee0c0ba5cc7a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 476.
 1. Corresponde al Cuerpo de Gestión Procesal y Administrativa colaborar en la actividad procesal de nivel superior, así como la realización de tareas procesales propias.
@@ -71,8 +302,8 @@ k) Realizar todas aquellas funciones que legal o reglamentariamente se establezc
 2. Los funcionarios del Cuerpo de Gestión Procesal y Administrativa podrán ser nombrados Letrados de la Administración de Justicia sustitutos, siempre que se reúnan los requisitos de titulación y demás exigidos, y conforme al procedimiento y con la retribución que reglamentariamente se establezca.
 Se modifican las letras g), h) e i) del apartado 1 por el art. 1.93 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.84 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade el apartado 5 por el art. 7.3 de la Ley Orgánica 9/2000, de 22 de diciembre. Ref. BOE-A-2000-23661
 
-## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8f91f6d0b963 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:8f91f6d0b963 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 477.
 Corresponde con carácter general al Cuerpo de Tramitación Procesal y Administrativa la realización de cuantas actividades tengan carácter de apoyo a la gestión procesal, según el nivel de especialización del puesto desempeñado, bajo el principio de jerarquía y de conformidad con lo establecido en las relaciones de puestos de trabajo.
@@ -100,8 +331,8 @@ h) La posibilidad de ocupar puestos de las unidades administrativas, siempre que
 i) La realización de todas aquellas funciones que legal o reglamentariamente se establezcan y de cualesquiera otras funciones de naturaleza análoga a todas las anteriores que, inherentes al puesto de trabajo que se desempeñe, sean encomendadas por los superiores jerárquicos, orgánicos o funcionales, en el ejercicio de sus competencias. Entre estas funciones se encuentra el auxilio a la gestión administrativa, y de gestión del personal y medios materiales, de la unidad de la Oficina judicial u Oficina de Justicia en el municipio en que se presten los servicios, siempre que dichas funciones estén contempladas expresamente en la descripción que la relación de puestos de trabajo efectúe del puesto de trabajo.
 Se modifica la letra i) por el art. 1.95 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2b8a055eaf8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:2b8a055eaf8a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 479.
 1. Los Institutos de Medicina Legal y Ciencias Forenses son órganos técnicos adscritos al Ministerio de Justicia, o en su caso a aquellas Comunidades Autónomas con competencia en la materia, cuya misión principal es auxiliar a la Administración de Justicia en el ámbito de su disciplina científica y técnica.
@@ -122,8 +353,8 @@ f) La realización de funciones de investigación y colaboración que deriven de
 7. Los médicos forenses estarán destinados en un Instituto de Medicina Legal y Ciencias Forenses o en el Instituto Nacional de Toxicología y Ciencias Forenses. Asimismo, en los Institutos de Medicina Legal y Ciencias Forenses estará destinado el personal funcionario que se determine en las relaciones de puestos de trabajo. También podrán prestar servicios en los citados Institutos los psicólogos, trabajadores sociales y resto de personal laboral que se determine.
 Se modifica por el art. único.86 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Téngase en cuenta la disposición transitoria 6 de la citada Ley orgánica para los casos en que no estén constituidos los Institutos de Medicina Legal y Ciencias Forenses. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:3699a32c1776 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:3699a32c1776 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 480.
 1. El Instituto Nacional de Toxicología y Ciencias Forenses es un órgano técnico adscrito al Ministerio de Justicia, cuya misión principal es auxiliar a la Administración de Justicia y contribuir a la unidad de criterio científico, a la calidad de la pericia analítica y al desarrollo de las ciencias forenses. Además, desarrollará las siguientes funciones:
@@ -147,8 +378,8 @@ Prestarán servicio, en los supuestos y condiciones que se establezcan en las re
 6. Los funcionarios de los Cuerpos Especiales del Instituto Nacional de Toxicología y Ciencias Forenses dependerán jerárquicamente del Director de este Instituto o, en su caso, del Director del Instituto de Medicina Legal y Ciencias Forenses en que presten servicios.
 Se modifican los apartados 3 y 4 por la disposición final 4.5 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-4 Se modifica por el art. único.87 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 2 por el art. 6.2 de la Ley Orgánica 5/1997, de 4 de diciembre. Ref. BOE-A-1997-26034
 
-## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ad1f5b4e8dec · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:ad1f5b4e8dec · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 481.
 1. En el Ministerio de Justicia existirá un Registro Central de personal funcionario al servicio de la Administración de Justicia, en el que se inscribirá a todo el personal funcionario de los Cuerpos al servicio de la Administración de Justicia y en el que se anotarán preceptivamente todos los actos que afecten a la vida administrativa de los mismos.
@@ -171,8 +402,8 @@ Artículo 482.
 5. En las ofertas de empleo público se reservará un cupo no inferior al siete por ciento de las vacantes para ser cubiertas entre personas con discapacidad, consideradas como tales las definidas en el apartado 2 del artículo 4 del Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de Derechos de las Personas con Discapacidad y de su Inclusión Social, siempre que superen las pruebas selectivas y que acrediten el grado de discapacidad y la compatibilidad para el desempeño de las funciones y tareas correspondientes en la forma que se determine reglamentariamente.
 Se modifica el apartado 3 por el art. único.32 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica el apartado 5 por el art. único.89 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 2.2 de la Ley Orgánica 8/2002, de 24 de octubre. Ref. BOE-A-2002-20822 Se modifica el apartado 1 por el art. 6.3 de la Ley Orgánica 5/1997, de 4 de diciembre. Ref. BOE-A-1997-26034
 
-## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:c6f1ff582895 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:c6f1ff582895 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 483.
 1. De acuerdo con los principios contenidos en el artículo 103.1 de la Constitución Española, el personal funcionario de carrera será seleccionado con criterios de objetividad y con arreglo a los principios de igualdad, mérito, capacidad y también de publicidad.
@@ -199,8 +430,8 @@ La calificación obtenida servirá para fijar el orden de prelación. No obstant
 3. El curso selectivo o en su caso el periodo de prácticas, podrán desarrollarse en los centros, institutos o servicios de formación dependientes de las comunidades autónomas, o en las Oficinas judiciales ubicadas en el ámbito territorial de las mismas.
 Se modifica el apartado 1 por el art. único.90 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
-## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:89ff4efd9305 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:89ff4efd9305 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 486.
 1. La elaboración de los temarios y de las bases de convocatoria por las que han de regirse los procesos selectivos para ingreso en los cuerpos de funcionarios a que se refiere este libro, se encomendará a una Comisión de Selección de Personal, que estará formada por:
@@ -227,8 +458,8 @@ Los puestos de trabajo que se oferten a los funcionarios de nuevo ingreso deber�
 4. Para adquirir la condición de funcionario de carrera se deberá tomar posesión del destino adjudicado en el plazo que reglamentariamente se establezca.
 Se modifica el apartado 3 por el art. único.35 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ad5a947df5d3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:ad5a947df5d3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 489.
 1. El Ministerio de Justicia o, en su caso, los órganos competentes de las Comunidades Autónomas que hayan recibido los traspasos de medios personales para el funcionamiento de la Administración de Justicia, podrán nombrar funcionarios interinos por necesidades del servicio, cuando no sea posible, con la urgencia exigida por las circunstancias, la prestación por funcionario de carrera y siempre que concurra alguna de las siguientes circunstancias:
@@ -253,8 +484,8 @@ d) Cualquier otra función de consulta o participación que reglamentariamente p
 4. La Comisión de Recursos Humanos de la Administración de Justicia elaborará sus propias normas de organización y funcionamiento en el marco de lo previsto en la presente Ley Orgánica y en su desarrollo reglamentario.
 Se añade por el art. único.37 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987
 
-## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:dfe497f49f29 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_018` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:dfe497f49f29 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 490.
 1. Se garantiza la promoción interna, mediante el ascenso desde un cuerpo para cuyo ingreso se ha exigido determinada titulación a otro cuerpo para cuyo acceso se exige la titulación inmediata superior o, en el caso de los cuerpos especiales, mediante la posibilidad de acceder a las diferentes especialidades de un mismo cuerpo.
@@ -285,8 +516,8 @@ c) Por incapacidad permanente para el servicio.
 5. Procederá asimismo la jubilación del funcionario cuando éste padezca incapacidad permanente para el ejercicio de las funciones propias de su cuerpo. Será preceptiva la instrucción del oportuno expediente de incapacidad.
 Se modifica por el art. 1.97 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:a0be26eed870 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_019` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:a0be26eed870 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 493.
 Podrán ser rehabilitados mediante el procedimiento que reglamentariamente se establezca:
@@ -328,8 +559,8 @@ e) A la negociación colectiva, a la participación en la determinación de las 
 f) De reunión.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:369bccf10f65 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_020` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:369bccf10f65 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 497.
 Los funcionarios de la Administración de Justicia están obligados a:
@@ -366,8 +597,8 @@ b) Por lo que se refiere a Cuerpos Generales:
 6.º El ejercicio de funciones periciales privadas ante los Tribunales y Juzgados.
 Se modifica la letra b) del apartado 3 por el art. único.94 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 2.4 de la Ley Orgánica 7/1992, de 20 de noviembre. Ref. BOE-A-1992-25817
 
-## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e9e939d80899 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_021` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:e9e939d80899 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 499.
 1. La abstención del funcionario se comunicará por escrito motivado a quien sea competente para dictar la resolución que ponga término al pleito o causa en la respectiva instancia. En caso de ser estimada la abstención, será reemplazado en el proceso por quien legalmente deba sustituirle. De ser desestimada, habrá de continuar actuando en el asunto.
@@ -391,8 +622,8 @@ Los horarios que se establezcan deberán respetar en todo caso el horario de aud
 6. El incumplimiento de la jornada dará lugar al descuento automático de las retribuciones correspondientes al tiempo no trabajado, calculado en la forma establecida por la normativa de aplicación. A estos efectos, se considera trabajo efectivo el prestado dentro del horario establecido en la forma que se determine, teniendo en cuenta las compensaciones horarias que procedan y el que corresponda a permisos retribuidos, así como los créditos de horas retribuidas por funciones sindicales.
 Se modifica el apartado 4 por el art. único.95 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica por el art. 2.6 de la Ley Orgánica 7/1992, de 20 de noviembre. Ref. BOE-A-1992-25817
 
-## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:f9dfe9e97298 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_022` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:f9dfe9e97298 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 501.
 1. El Consejo General del Poder Judicial, oídos el Ministerio de Justicia y las comunidades autónomas con competencias asumidas, así como los Colegios de Abogados y Procuradores de cada demarcación, determinará los órganos jurisdiccionales y otros servicios de la Administración de Justicia que han de permanecer en servicio de guardia, así como los horarios y las condiciones en que se realizará el mismo.
@@ -409,8 +640,8 @@ Artículo 503.
 2. El disfrute de estos permisos tendrá los mismos derechos económicos que los funcionarios de la Administración General del Estado.
 Se modifica el apartado 1 por el art. 1.99 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 1 por el art. único.39 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Véase la disposición transitoria segunda de la citada Ley Orgánica. Se modifica por el art. único.26 de la Ley Orgánica 8/2012, de 27 de diciembre. Ref. BOE-A-2012-15648. Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 21.4 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Se deroga el apartado 2 por la disposición derogatoria única de la Ley Orgánica 7/1992, de 20 de noviembre. Ref. BOE-A-1992-25817
 
-## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:90db60982032 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_023` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:90db60982032 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 504.
 1. Por razón de matrimonio, los funcionarios tendrán derecho a una licencia de quince días de duración y se concederá con plenitud de derechos económicos.
@@ -440,8 +671,8 @@ Artículo 505.
 2. Así mismo les corresponde el control de la incapacidad temporal del personal funcionario al servicio de la Administración de Justicia, pudiendo solicitar el asesoramiento facultativo que en su caso estime necesario, a cuyo fin podrán establecer sistemas de colaboración con aquellos organismos públicos o entidades que en sus respectivos ámbitos asumen la inspección, evaluación y seguimiento del control de la incapacidad temporal del régimen general de la seguridad social y de los regímenes especiales.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:1860ffa3b6ff · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_024` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:1860ffa3b6ff · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 506.
 Los funcionarios de carrera de los cuerpos a los que se refiere este libro, pueden hallarse en alguna de las siguientes situaciones administrativas:
@@ -479,8 +710,8 @@ Artículo 508.
 5. En ningún caso podrán asesorar pericialmente a órganos jurisdiccionales mientras permanezcan en esta situación.
 Se modifica por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_018` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:12928ed29d39 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_025` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:12928ed29d39 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 509.
 1. Los funcionarios tendrán derecho a un período de excedencia no superior a tres años para atender al cuidado de cada hijo, tanto cuando sea por naturaleza como por adopción o acogimiento permanente o preadoptivo, a contar desde la fecha de nacimiento o, en su caso, de la resolución judicial o administrativa. La concesión de la excedencia estará condicionada a la previa declaración de no desempeñar otra actividad que impida o menoscabe el cuidado del hijo.
@@ -515,8 +746,8 @@ Artículo 513.
 2. En el supuesto de que la nueva situación conlleve el derecho a la reserva de un puesto de trabajo, los funcionarios podrán participar en convocatorias de concurso para la provisión de puestos de trabajo, permaneciendo en la situación que corresponda y reservándoseles un puesto de igual nivel y similares retribuciones a las del puesto obtenido y en el mismo municipio.
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_019` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ef38d6a4657b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_026` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:ef38d6a4657b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 514.
 1. Los funcionarios procedentes de situaciones administrativas con derecho a reserva de puesto de trabajo se reincorporarán al servicio activo en la forma y condiciones que se determinen por la autoridad competente para su concesión.
@@ -555,8 +786,8 @@ Artículo 518.
 2. Si las prácticas se realizasen desempeñando un puesto de trabajo, la cuantía correspondiente a la retribución complementaria del mismo será abonada por el Ministerio de Justicia o las comunidades autónomas con competencias asumidas, en cuyo ámbito territorial esté el puesto que se desempeña.
 Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_020` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:9a4fb59784ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_027` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:9a4fb59784ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 519.
 1. La cuantía de las retribuciones básicas será igual para cada uno de los cuerpos, con independencia del lugar de prestación de los servicios o del puesto que se desempeñe, y vendrán determinadas en la Ley de Presupuestos Generales del Estado para cada año, en función de la especialidad de los Cuerpos al servicio de la Administración de Justicia.
@@ -577,8 +808,8 @@ Artículo 520.
 3. También podrán acceder a puestos de trabajo de otras Administraciones públicas en tanto las relaciones de puestos de trabajo contengan expresa previsión al efecto. Les será de aplicación, mientras se mantengan en dichos puestos, la legislación en materia de función pública de la Administración en que se encuentren destinados y permanecerán en servicio activo en su Administración de origen.
 Se modifica el apartado 1 por el art. 1.100 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. 1 de la Ley Orgánica 6/2021, de 28 de abril. Ref. BOE-A-2021-6944#ap Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_021` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:d0f988c8c9ae · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_028` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:d0f988c8c9ae · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 521.
 1. La ordenación del personal funcionario de los Cuerpos a que se refieren los libros V y VI y su integración en las distintas unidades u oficinas se realizará a través de las relaciones de puestos de trabajo que se aprueben y que, en todo caso, serán públicas.
@@ -623,8 +854,8 @@ En las relaciones de puestos de trabajo de las Oficinas de Registro Civil se ide
 5.º Aquellas otras condiciones que se consideren relevantes en el contenido del puesto o su desempeño.
 Se modifica por el art. 1.101 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la letra A) del apartado 3 y la referencia a los "Secretarios judiciales" del apartado 2 por el art. único.99 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se suprime un inciso del apartado 3.A) por el art. único.5 de la Ley Orgánica 8/2011. de 21 de julio. Ref. BOE-A-2011-12627. Se modifica el apartado 2 y la letra A) del apartado 3 por el art. 1.18 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644.
 
-## Ficha `sub_div_022` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:bdf0d6bff707 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_029` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:bdf0d6bff707 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 522.
 1. El Ministerio de Justicia elaborará y aprobará, previa negociación con las organizaciones sindicales más representativas, las relaciones de puestos de trabajo en que se ordenen los puestos de trabajo de las oficinas y unidades previstas en el artículo 520.1, correspondientes a su respectivo ámbito de actuación. La aprobación de las relaciones de puestos de trabajo se realizará mediante resolución de la persona titular del centro directivo que tenga atribuida esta competencia.
@@ -654,8 +885,8 @@ Artículo 525.
 Serán competentes para la provisión de los puestos de trabajo ubicados en sus respectivos ámbitos territoriales, el Ministerio de Justicia y las comunidades autónomas con competencias asumidas, en los supuestos, condiciones y conforme a los procedimientos que se establezcan en esta ley orgánica y en el Reglamento General de Ingreso, Provisión de Puestos de Trabajo y Promoción Profesional.
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_023` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:f0c755402293 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_030` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:f0c755402293 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 526.
 1. El concurso consiste en la comprobación y valoración de los méritos que puedan alegarse, de acuerdo con las bases de la convocatoria y conforme al baremo que se establezca en la misma.
@@ -685,8 +916,8 @@ En los anteriores supuestos, los funcionarios serán adscritos provisionalmente,
 También podrán ser adscritos provisionalmente a un puesto de trabajo correspondiente a su cuerpo, los funcionarios de carrera que reingresen al servicio activo desde situaciones que no comportaran reserva de puesto de trabajo. En este supuesto, la adscripción estará condicionada a las necesidades del servicio.
 Se modifica el párrafo primero del apartado 2 y la referencia a los "Secretarios judiciales" por el art. único.100 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_024` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:4accbd57b1c0 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_031` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:4accbd57b1c0 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 528.
 1. Redistribución de efectivos.
@@ -714,8 +945,8 @@ Artículo 530.
 En las convocatorias para puestos de trabajo de las comunidades autónomas con competencias asumidas cuya lengua propia tenga carácter oficial, se valorará como mérito el conocimiento oral y escrito de la misma. En determinados puestos, podrá considerarse requisito exigible para el acceso a los mismos, cuando de la naturaleza de las funciones a desempeñar se derive dicha exigencia y así se establezca en las relaciones de puestos de trabajo.
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_025` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:b0422777697d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_032` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:b0422777697d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 531.
 1. La provisión de puestos genéricos vacantes se efectuará mediante concursos de traslados, que serán convocados y resueltos en sus ámbitos respectivos por el Ministerio de Justicia y por las comunidades autónomas que hayan recibido los traspasos de medios personales y en los que podrán participar todos los funcionarios que reúnan los requisitos exigidos, cualquiera que sea el territorio en que se encuentren destinados.
@@ -752,8 +983,8 @@ Sólo podrá recaer sanción penal y disciplinaria sobre los mismos hechos, cuan
 7. Las sanciones disciplinarias serán anotadas en el registro de personal, con expresión de los hechos imputados. Dichas anotaciones serán canceladas por el transcurso de los plazos que se determinen reglamentariamente.
 Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_026` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:843fbfcbe795 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_033` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:843fbfcbe795 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 535.
 El procedimiento disciplinario que se establezca en desarrollo de esta ley orgánica deberá garantizar al funcionario expedientado, además de los reconocidos por el artículo 35 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, los siguientes derechos:
@@ -765,8 +996,8 @@ El procedimiento disciplinario que se establezca en desarrollo de esta ley orgá
 6.º A poder actuar en el procedimiento asistido de letrado o de los representantes sindicales que determine.
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_027` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:5f64d0f919ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_034` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:5f64d0f919ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 536.
 Las faltas podrán ser muy graves, graves y leves.
@@ -824,8 +1055,8 @@ En el Reglamento General de Régimen Disciplinario de los funcionarios al servic
 4.º Reiteración o reincidencia.
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_028` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:338abd3f954f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_035` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+<!-- hash:338abd3f954f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 538.
 Las sanciones que se pueden imponer a los funcionarios por las faltas cometidas en el ejercicio de su cargo son:
@@ -855,8 +1086,8 @@ Artículo 540.
 4. Las sanciones impuestas prescribirán a los cuatro meses en el caso de las faltas leves; al año, en los casos de faltas graves y a los dos años, en los casos de faltas muy graves. El plazo de prescripción se computará a partir del día siguiente a aquel en que adquiera firmeza la resolución en que se imponga.
 Se añade por el art. único.124 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
-## Ficha `sub_div_029` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:39f5a9d614e6 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_036` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:39f5a9d614e6 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo único. Aprobación del Reglamento de ingreso, provisión de puestos de trabajo y promoción profesional del personal funcionario al servicio de la Administración de Justicia.
 Se aprueba el Reglamento de ingreso, provisión de puestos de trabajo y promoción profesional del personal funcionario al servicio de la Administración de Justicia, cuyo texto se inserta a continuación.
@@ -893,8 +1124,8 @@ Artículo 8. Características de las pruebas selectivas.
 2. El contenido del temario, así como las pruebas a realizar, serán únicos para cada cuerpo en todo el territorio del Estado, salvo las pruebas que puedan establecerse para la acreditación del conocimiento de la lengua y del derecho propio de las comunidades autónomas que los posean, que tendrán carácter optativo y en ningún caso serán eliminatorias, teniéndose en cuenta la puntuación obtenida, conforme al baremo que se establezca, a los solos efectos de adjudicación de destino dentro de la comunidad autónoma correspondiente.
 Las pruebas optativas que se establezcan para evaluar los conocimientos de la lengua oficial propia o del derecho propio de las comunidades autónomas, así como las certificaciones que puedan acreditar dichos conocimientos, serán las que resulten de aplicación según la normativa en vigor en las comunidades autónomas que la tengan establecida. A este fin, la Comisión de Selección de Personal recabará de las Comunidades Autónomas dicha normativa y determinará la puntuación que deba otorgarse en las respectivas convocatorias.
 
-## Ficha `sub_div_030` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:d0d566036d9a · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_037` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:d0d566036d9a · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 9. Comisión de Selección de Personal.
 1. El Ministro de Justicia nombrará mediante orden una Comisión de Selección de Personal que estará formada por:
@@ -927,8 +1158,8 @@ Los Tribunales Delegados actuarán, en su ámbito territorial, por delegación d
 4. Los Tribunales Calificadores Únicos estarán compuestos por un número impar de vocales, no inferior a cinco, de los cuales uno será un magistrado-juez, fiscal, secretario judicial, o médico forense, en su caso, que asumirá la presidencia, y otro un funcionario de carrera del Ministerio de Justicia que actuará como secretario. El resto de los vocales, que serán igualmente funcionarios de carrera, se nombrarán atendiendo al principio de especialidad y de tal modo que la totalidad de los miembros del tribunal posean un nivel de titulación igual o superior al exigido para el ingreso en el cuerpo de que se trate. Los Tribunales Delegados tendrán idéntica composición, salvo por lo que se refiere a los funcionarios del Ministerio de Justicia, que, en este caso, serán funcionarios de la comunidad autónoma propuestos directamente por el órgano competente de ésta. En todo caso, dos de cada cinco vocales serán propuestos por el órgano competente de la comunidad autónoma.
 En la composición de los tribunales de pruebas selectivas, se promoverá la paridad entre mujeres y hombres.
 
-## Ficha `sub_div_031` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:86251fc4eaa4 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_038` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:86251fc4eaa4 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 13. Reglas adicionales sobre su composición y funcionamiento.
 1. Los tribunales no podrán estar formados mayoritariamente por funcionarios pertenecientes al mismo cuerpo objeto de la selección.
@@ -954,8 +1185,8 @@ Artículo 15. Resoluciones de los tribunales. Revisión e impugnación.
 2. Los actos que pongan fin a los procedimientos selectivos deberán ser motivados. La motivación de los actos de los tribunales dictados en virtud de discrecionalidad técnica en el desarrollo de su cometido de valoración, estará referida al cumplimiento de las normas reglamentarias y de las bases de la convocatoria.
 3. Contra las resoluciones de los tribunales y sus actos de trámite que impidan continuar el procedimiento o produzcan indefensión podrán interponerse los recursos que procedan ante la autoridad que los haya nombrado, de acuerdo con lo establecido en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
 
-## Ficha `sub_div_032` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:669388a51eab · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_039` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:669388a51eab · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 16. Convocatorias.
 1. Las pruebas selectivas se convocarán por el Ministerio de Justicia. Las plazas ubicadas en el territorio de una comunidad autónoma con traspasos recibidos se ofertarán por el ámbito territorial de la comunidad autónoma de que se trate, salvo renuncia expresa de la misma, en cuyo caso serán objeto de agrupación. Cuando el número de plazas o el mejor desarrollo de los procesos lo aconseje, se podrán agrupar las vacantes correspondientes a uno o varios territorios.
@@ -992,8 +1223,8 @@ Artículo 19. Discapacidades.
 2. Si en el desarrollo de los procesos selectivos se suscitaran dudas al Tribunal respecto de la capacidad del aspirante con discapacidad para el desempeño de las actividades habitualmente desarrolladas por los funcionarios del cuerpo al que se opta, sólo podrá recabar el correspondiente dictamen del órgano competente del Ministerio de Trabajo y Asuntos Sociales o, en su caso, de la comunidad autónoma correspondiente.
 En este supuesto, en tanto se emita el dictamen el aspirante podrá participar en el proceso selectivo, quedando en suspenso la resolución definitiva sobre su admisión o exclusión hasta la recepción del dictamen.
 
-## Ficha `sub_div_033` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:45f99abe4678 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_040` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:45f99abe4678 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 20. Listas de admitidos y excluidos.
 1. Expirado el plazo de presentación de solicitudes, la autoridad convocante dictará resolución, en el plazo que se establezca en la convocatoria, declarando aprobada la lista provisional de admitidos y excluidos. En dicha resolución se indicarán los lugares en que se encuentran expuestas al público las listas certificadas completas de aspirantes admitidos y excluidos, con indicación de la causa de exclusión, señalándose un plazo de diez días hábiles para su subsanación. La citada resolución deberá publicarse de forma simultánea en el «Boletín Oficial del Estado» y, en su caso, en los diarios oficiales de las comunidades autónomas con traspasos recibidos. Si dicha simultaneidad no fuese posible, los términos y plazos establecidos en la convocatoria se contarán, en todo caso, a partir de la publicación en el «Boletín Oficial del Estado».
@@ -1022,8 +1253,8 @@ Artículo 24. Periodo de prácticas o curso selectivo.
 5. Corresponde a los centros, institutos, servicios o responsables de la unidad o centro de destino correspondientes la evaluación del aprovechamiento de los aspirantes, que se graduará según se establezca en la respectiva convocatoria.
 6. Quienes no pudieran realizar o concluir el curso selectivo o periodo de prácticas por causa de fuerza mayor, cesarán en su condición de funcionarios en prácticas, pudiendo volver a ser nombrados como tales en el curso inmediatamente posterior que se convoque de la misma clase, conservando la puntuación obtenida en la oposición o concurso-oposición previos.
 
-## Ficha `sub_div_034` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:96572e67ba69 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_041` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:96572e67ba69 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 25. Derechos y deberes de los funcionarios en prácticas.
 1. Los funcionarios en prácticas tendrán derecho a percibir una retribución equivalente al sueldo y las pagas extraordinarias correspondientes al cuerpo al que accedan y, siempre que superen el curso o periodo de prácticas, al cómputo a efectos económicos del tiempo de permanencia en los centros, institutos o servicios de formación correspondientes, o en los centros de destino.
@@ -1048,8 +1279,8 @@ Los destinos adjudicados tendrán carácter definitivo equivalente a todos los e
 En este último supuesto, el destino adjudicado al funcionario de nuevo ingreso tendrá carácter provisional. Dicho funcionario deberá tomar parte en el primer concurso de traslados que se convoque en el que se oferten plazas del ámbito territorial en el que se encuentre destinado provisionalmente, garantizándosele el destino definitivo en el ámbito por el que participó en el proceso selectivo. De incumplir esta obligación, se le adjudicará con carácter definitivo cualquiera de las plazas no adjudicadas en todo el territorio nacional.
 3. Los puestos de trabajo no ocupados por los funcionarios de promoción interna a que se refiere el apartado 2 del artículo 29 de este reglamento, serán ofertados a los aspirantes que hayan superado el proceso selectivo por el turno libre.
 
-## Ficha `sub_div_035` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:35e3b1c1d18e · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_042` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:35e3b1c1d18e · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 29. Juramento o promesa y toma de posesión.
 1. La condición de funcionario de carrera se adquirirá con la toma de posesión del primer destino, que tendrá lugar en el plazo de veinte días naturales contados desde el día siguiente al de la publicación de su nombramiento en el «Boletín Oficial del Estado», previo juramento o promesa prestados en la forma siguiente: «Juro o prometo guardar y hacer guardar fielmente la Constitución y el resto del ordenamiento jurídico, lealtad a la Corona y cumplir los deberes de mi cargo frente a todos». Cuando la toma de posesión del puesto de trabajo se realice en las comunidades autónomas con lengua oficial propia, este juramento podrá efectuarse en dicha lengua.
@@ -1080,8 +1311,8 @@ Para participar en las pruebas de promoción interna, los funcionarios deberán 
 Artículo 34. Derechos de los funcionarios de promoción interna.
 Los funcionarios que accedan por promoción interna tendrán, en todo caso, preferencia sobre los aspirantes que no procedan de este turno para la elección de los puestos de trabajo vacantes ofertados. Los no ocupados de forma efectiva por los funcionarios de promoción interna, no se considerarán vacantes y se proveerán en la forma establecida en el artículo 28.3. de este reglamento.
 
-## Ficha `sub_div_036` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:f2207f487834 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_043` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:f2207f487834 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 35. Permiso retribuido para funcionarios que accedan a otros Cuerpos al servicio de la Administración de Justicia por promoción interna.
 Los funcionarios de carrera en servicio activo o situación asimilada que accedan a un nuevo cuerpo por el sistema de promoción interna, tendrán derecho a partir de la toma de posesión al permiso retribuido que establece la disposición adicional quinta del Real Decreto 364/1995, de 10 de marzo, o norma que en el futuro pudiere sustituirle para la Administración General del Estado.
@@ -1120,8 +1351,8 @@ d) Los equipos que se constituyan, cuando así lo establezca las relaciones de p
 3. La identificación de los puestos a que se refiere el apartado 1 de este artículo regirá para la asignación inicial de puesto al personal de la Administración de Justicia de nuevo ingreso, así como para su provisión temporal o definitiva conforme a lo previsto en la normativa vigente.
 Se modifica por la disposición final 1.2.3 del Real Decreto 530/2025, de 24 de junio. Ref. BOE-A-2025-12861#df Se añade por el art. único.2 del Real Decreto 748/2010, de 4 de junio. Ref. BOE-A-2010-9710.
 
-## Ficha `sub_div_037` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:ac4d5d2be1a5 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_044` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:ac4d5d2be1a5 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 40. Formas de provisión.
 1. La provisión de los puestos de trabajo se llevará a cabo por los procedimientos de concurso, que será el sistema ordinario, o de libre designación, de conformidad con lo que determinen las relaciones de puestos de trabajo y en atención a la naturaleza de las funciones a desempeñar.
@@ -1163,8 +1394,8 @@ Para el cómputo de los años se considerará como primer año el año natural e
 Artículo 47. Presentación de solicitudes de participación en concursos para puestos genéricos.
 Las solicitudes se dirigirán al órgano convocante en el plazo que se establezca en la convocatoria y contendrán, en caso de ser varios los puestos de trabajo solicitados, el orden de preferencia de éstos.
 
-## Ficha `sub_div_038` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:02883633d54b · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_045` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:02883633d54b · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 48. Méritos.
 1. La valoración de méritos para la adjudicación de los puestos de trabajo se hará de la forma siguiente:
@@ -1175,8 +1406,8 @@ c) Además de los méritos contemplados en los apartados anteriores, las bases d
 3. Los méritos se valorarán con referencia a la fecha de finalización del plazo de presentación de solicitudes.
 4. En caso de empate se acudirá a la mayor antigüedad en el cuerpo de que se trate y, de persistir el empate, al número de orden obtenido en el proceso selectivo de acceso a dicho cuerpo, incluido el idioma o derecho propios.
 
-## Ficha `sub_div_039` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:4975fbe10038 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_046` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:4975fbe10038 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 49. Convocatoria de concursos específicos para cubrir puestos de trabajo singularizados.
 1. Los puestos de trabajo singularizados que figuren como tales en las relaciones de puestos de trabajo, se cubrirán mediante convocatoria de concursos específicos, sin perjuicio de lo establecido en el artículo 56 de este reglamento en lo que se refiere a la provisión de puestos por el sistema de libre designación.
@@ -1207,8 +1438,8 @@ Artículo 51. Resolución.
 3. El plazo para la resolución de concursos específicos para la provisión de puestos singularizados será de tres meses, contados desde el día siguiente al de finalización de la presentación de solicitudes, salvo que la propia convocatoria establezca otro distinto, que nunca podrá ser superior a seis meses.
 4. La resolución de los concursos genéricos y específicos, que se publicará en el diario oficial de la comunidad autónoma correspondiente y en el «Boletín Oficial del Estado», se motivará con referencia al cumplimiento de las normas reglamentarias y de las bases de la convocatoria. En todo caso deberán quedar acreditadas en el procedimiento, como fundamentos de la resolución adoptada, la observancia del procedimiento debido y la valoración final de los méritos de los candidatos.
 
-## Ficha `sub_div_040` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:b090854aedc2 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_047` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:b090854aedc2 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 52. Toma de posesión.
 1. El plazo de toma de posesión en los concursos genéricos y específicos será de tres días si no implica cambio de localidad del funcionario; ocho días si implica cambio de localidad dentro de la Comunidad Autónoma y veinte días si implica cambio de comunidad autónoma, con excepción de la Comunidad Autónoma de Canarias, Comunidad Autónoma de las Illes Balears, Ciudad de Ceuta y Ciudad de Melilla, en que será de un mes tanto si el puesto de trabajo en las islas o en las ciudades es el de origen como si es el de destino. Cuando el adjudicatario de plaza obtenga con su toma de posesión el reingreso en el servicio activo el plazo será de veinte días. En los plazos indicados por días se considerarán en todo caso como naturales.
@@ -1251,8 +1482,8 @@ Artículo 60. Nombramientos.
 Artículo 61. Toma de posesión.
 El régimen de posesión del nuevo destino será el establecido en el artículo 52 de este reglamento.
 
-## Ficha `sub_div_041` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:844cbb05bbd8 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_048` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:844cbb05bbd8 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 62. Cese.
 1. Los funcionarios nombrados para puestos de trabajo de libre designación podrán ser cesados con carácter discrecional, mediante resolución en la que la motivación se referirá exclusivamente a la competencia para adoptarla. También podrán renunciar a dichos puestos de trabajo, mediante solicitud razonada en la que harán constar los motivos profesionales o personales para esta renuncia y siempre que hayan desempeñado el citado puesto al menos durante un año.
@@ -1282,8 +1513,8 @@ Artículo 66. Reordenación de efectivos.
 4. A efectos de determinación del puesto afectado por la reordenación, cuando exista más de uno de la misma naturaleza, se aplicará el criterio de voluntariedad por parte de los funcionarios que lo desempeñen y, de haber varios interesados, el de mayor antigüedad en el centro de destino, y en caso de empate el de mayor antigüedad en el cuerpo.
 5. El puesto de trabajo al que se acceda a través de reordenación tendrá carácter definitivo, iniciándose el cómputo del tiempo mínimo de permanencia para poder concursar desde la fecha de la resolución por la que se accedió por primera vez con carácter definitivo al centro de destino del que procedían si se trata de funcionarios de nuevo ingreso, o desde la fecha de la resolución de convocatoria, conforme a lo dispuesto en el artículo 46.1 de este reglamento.
 
-## Ficha `sub_div_042` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:be9e734960c9 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_049` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:be9e734960c9 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 67. Reasignación forzosa.
 1. Los puestos o plazas que no sean cubiertos mediante la reordenación de efectivos, serán posteriormente asignados mediante un proceso de reasignación forzosa. Se aplicará entre centros de destino diferentes, dentro del mismo municipio, a los funcionarios afectados por un proceso de reordenación que no hubiesen obtenido puesto a través de los procesos de movilidad voluntaria. No obstante, en este supuesto se ofrecerán los puestos no asignados en las fases anteriores a los funcionarios afectados y se adjudicarán según el orden de prelación que se establezca conforme a lo dispuesto en el artículo 66 de este reglamento. En caso de empate se resolverá por antigüedad en el cuerpo de que se trate.
@@ -1317,8 +1548,8 @@ Artículo 71. Reingreso de los declarados en situación de suspensión definitiv
 3. Si, en el plazo previsto en el apartado 1, el interesado no formulara solicitud de reingreso, será declarado en situación de excedencia voluntaria por interés particular, con efectos desde la fecha en que haya finalizado el período de suspensión.
 4. Los funcionarios suspensos que hayan sido adscritos con carácter provisional deberán participar en el primer concurso de traslado que se convoque, con objeto de obtener un puesto de trabajo. De no participar en este concurso o no obtener el puesto de trabajo solicitado, se les destinará, en su caso, con carácter definitivo a cualquiera de los no adjudicados a los otros concursantes, dentro del ámbito territorial correspondiente en que se encuentren adscritos.
 
-## Ficha `sub_div_043` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:75148b23c497 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_050` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:75148b23c497 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 72. Reingreso de los rehabilitados.
 1. El funcionario repuesto en su condición de tal en virtud de rehabilitación por la causa establecida en el ar-tículo 76.1 de este reglamento, deberá solicitar el reingreso al servicio activo en el plazo de diez días a partir de la notificación de la resolución de rehabilitación y, en tal caso, el Ministerio de Justicia o la comunidad autónoma con traspasos recibidos, lo incorporará con carácter definitivo a la primera vacante de su cuerpo que se produzca, en la localidad en que se encontraba destinado cuando se produjo la incapacidad permanente para el servicio. De no existir vacante en dicha localidad, se le adjudicará destino en la más próxima a ella.
@@ -1345,8 +1576,8 @@ Artículo 74. Sustituciones.
 6. El puesto de trabajo que deja temporalmente vacante el funcionario sustituto no podrá ser ocupado por otro sustituto.
 7. El funcionario sustituto cesará cuando se incorpore el titular del puesto o finalice la causa que motivó la sustitución.
 
-## Ficha `sub_div_044` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:0442442fb66f · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_051` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:0442442fb66f · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 75. Sustitución en las Oficinas de Justicia en los municipios, Agrupaciones de Oficinas de Justicia en los municipios.
 1. En las Oficinas de Justicia y en las agrupaciones de Oficinas de Justicia en los municipios en que preste servicio personal de la Administración de Justicia, en los casos de vacante, permisos, vacaciones o licencias, las sustituciones se realizarán con arreglo al siguiente orden:
@@ -1380,8 +1611,8 @@ Artículo 79. Instrucción.
 1. El órgano instructor del procedimiento comprobará el cumplimiento de los requisitos que facultan al interesado para solicitar la rehabilitación y, en el caso de que aquéllos no estuvieran suficientemente acreditados, le requerirá para que en el plazo máximo de diez días aporte los documentos y justificaciones correspondientes.
 2. En el supuesto de rehabilitación por desaparición de la causa que motivó la jubilación por incapacidad permanente, el órgano instructor del procedimiento se dirigirá a la unidad competente de la Administración General del Estado o de la comunidad autónoma, a los efectos de que por parte de dicha unidad se ordene el reconocimiento médico del funcionario y se emita nuevo dictamen médico que, en su caso, sirva de base para declarar su rehabilitación, procediéndose hasta la fase de elaboración de la propuesta de resolución de acuerdo con los trámites establecidos para la instrucción del procedimiento de jubilación por incapacidad.
 
-## Ficha `sub_div_045` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
-<!-- hash:4f82a02ec701 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T13:47:24.989871 -->
+## Ficha `sub_div_052` — Real Decreto 1451/2005, de 7 de diciembre, por el que se aprueba el Reglamento de Ingreso, Provisión de Puestos de Traba
+<!-- hash:4f82a02ec701 · fuente: BOE legislación consolidada BOE-A-2005-21264 · ingesta: 2026-12-13T23:08:31.019018 -->
 
 Artículo 80. Criterios para la formulación de la propuesta de resolución.
 1. En los supuestos de cambio de nacionalidad y jubilación por incapacidad permanente para el servicio, la acreditación suficiente de las causas objetivas que posibilitan la rehabilitación será determinante para que el órgano competente para la tramitación del procedimiento formule propuesta de resolución estimatoria de la solicitud del interesado.
@@ -1403,3 +1634,448 @@ Artículo 81. Terminación.
 4. La resolución adoptada pone fin a la vía administrativa y contra ella se podrá interponer el correspondiente recurso contencioso-administrativo.
 5. Si la resolución adoptada fuera desestimatoria, el interesado no podrá solicitar de nuevo la rehabilitación hasta que no varíen las circunstancias y requisitos exigidos y, en todo caso, en el supuesto de condenas a penas de inhabilitación o como consecuencia de separación del servicio por sanción disciplinaria, hasta el transcurso de dos años desde la resolución desestimatoria.
 6. El período transcurrido entre la pérdida de la condición de funcionario y la rehabilitación no será computable a efectos del reconocimiento y cálculo de una pensión posterior, cualquiera que fuese su causa. Tampoco será computable a efectos de ascensos, trienios y derechos pasivos que puedan corresponder según el régimen de Seguridad Social que sea de aplicación al funcionario.
+
+## Ficha `sub_div_053` — Resolución de 15 de septiembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por
+<!-- hash:8d84aa2ebf9e · fuente: BOE legislación consolidada BOE-A-2026-19524 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Primero. Ámbito de aplicación.
+La presente resolución será de aplicación al personal al servicio de la Administración de Justicia que se regula en el artículo 470 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+
+Segundo. Normas sobre el calendario laboral.
+1. La distribución de la jornada y la fijación de los horarios se determinará a través del calendario laboral que, con carácter anual, se aprobará por el órgano competente del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes y las Comunidades Autónomas con competencias asumidas, en sus respectivos ámbitos, previo informe del Consejo General del Poder Judicial y negociación con las organizaciones sindicales.
+2. El calendario laboral es el instrumento técnico a través del cual se realiza la distribución de la jornada y la fijación de los horarios del personal al servicio de la Administración de Justicia.
+3. Los órganos competentes del Ministerio y, en su caso, de las Comunidades Autónomas con competencias asumidas, aprobarán anualmente antes del 1 de enero de cada año sus calendarios laborales, que habrán de respetar las siguientes normas:
+a. El calendario laboral se determinará en función del número de horas anuales de trabajo efectivo y deberá expresar el horario de atención directa a los ciudadanos, el número de horas a realizar cada mes y el horario a realizar durante la jornada de verano.
+b. Podrán establecerse flexibilidades horarias a la entrada y salida del trabajo, garantizándose en todo caso un número de horas de obligada concurrencia continuada.
+c. Los horarios se supeditarán a las necesidades del servicio, respondiendo al criterio de facilitar la atención a los ciudadanos.
+d. La distribución anual de la jornada no podrá alterar el número de días de vacaciones que establezca la normativa en vigor.
+e. Los horarios que se establezcan, incluidos los referidos a festividades tradicionales, deberán respetar en todo caso el horario de audiencia pública, así como lo dispuesto en el artículo 135 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, con respecto a la presentación de escritos sometidos a término.
+f. Los órganos competentes del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes y, en su caso, de las Comunidades Autónomas con competencias asumidas en sus respectivos ámbitos, aprobarán la jornada de trabajo durante las festividades tradicionales, las cuales no podrán superar un máximo de cinco días anuales en la misma localidad.
+g. Asimismo, los respectivos órganos, dentro de su ámbito territorial, darán la publicidad necesaria a sus correspondientes calendarios, con la finalidad de asegurar su conocimiento, tanto por parte de los empleados públicos como de los ciudadanos interesados.
+
+Tercero. Duración de la jornada general de trabajo.
+La duración de la jornada de trabajo en la Administración de Justicia será de treinta y cinco horas semanales de trabajo efectivo de promedio en cómputo anual, equivalente a 1.512 horas anuales.
+
+Cuarto. Jornadas de régimen de dedicación especial.
+Los funcionarios que tengan un régimen de dedicación especial realizarán una jornada de trabajo máxima de treinta y siete horas y media semanales.
+El Ministerio de la Presidencia, Justicia y Relaciones con las Cortes y las Comunidades Autónomas con competencias asumidas en sus respectivos ámbitos territoriales, previo informe del Consejo General del Poder Judicial y negociación con las organizaciones sindicales distribuirán esta jornada y fijarán los horarios a realizar. Igualmente, corresponderá al Ministerio de la Presidencia, Justicia y Relaciones con las Cortes o, en su caso, a las Comunidades Autónomas con competencias asumidas, determinar qué servicios o puestos de trabajo dentro de la Relación de Puestos de Trabajo, deberán prestarse en régimen de dedicación especial, cuyas características habrán de ser negociadas con las organizaciones sindicales en sus respectivos ámbitos.
+
+Quinto. Servicio de guardia.
+La realización de los servicios de guardia se llevará a cabo de conformidad con lo dispuesto en la Resolución de la Secretaría de Estado de Justicia, de 5 de diciembre de 1996, por la se dictan instrucciones sobre jornada y horarios en el ámbito de la Administración de Justicia, en su redacción actual, siendo de aplicación el derecho de descanso en los mismos términos en que se halla regulado en dicha resolución y sin perjuicio de la regulación que, dentro de su ámbito competencial, pueda establecer el Consejo General del Poder Judicial.
+
+Sexto. Jornada reducida por interés particular.
+1. En aquellos supuestos en los cuales, de acuerdo con la normativa reguladora de esta situación, proceda el reconocimiento de una jornada reducida, ésta se entenderá que abarca el desempeño del trabajo efectivo ininterrumpido de cinco horas, de lunes a viernes, correspondiéndole la percepción a quien se halle en esta situación, del 75 % de las retribuciones que le corresponderían por el desempeño de la jornada completa.
+2. No podrá reconocerse esta reducción de jornada al personal que por la naturaleza y características del puesto de trabajo desempeñado deba prestar servicios en régimen de especial dedicación.
+3. Esta modalidad de jornada reducida será incompatible con las reducciones de jornada previstas en los artículos 48 y 49 de la Ley del Estatuto Básico del Empleado Público en relación con el artículo 30 de la Ley 30/1984, de 2 de agosto, y en la disposición adicional quinta del Real Decreto 365/1995, de 10 de marzo, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcionarios Civiles de la Administración General del Estado.
+
+## Ficha `sub_div_054` — Resolución de 15 de septiembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por
+<!-- hash:78819dc74a73 · fuente: BOE legislación consolidada BOE-A-2026-19524 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Séptimo. Compensaciones horarias.
+1. El cumplimiento del horario establecido no justificará la suspensión o interrupción de diligencias o actuaciones procesales urgentes e inaplazables, computándose estas horas de prolongación de jornada más allá del horario fijado, de la manera siguiente:
+a. Cada hora trabajada entre las diecisiete y las veintidós horas, de lunes a viernes, como dos horas efectivas, o la parte proporcional correspondiente.
+b. Cada hora trabajada a partir de las veintidós horas hasta las siete treinta horas del día siguiente, sábados, domingos y festivos, como dos horas y media efectivas o la parte proporcional correspondiente.
+2. Las anteriores compensaciones horarias no serán de aplicación durante la prestación del servicio de guardia, tampoco serán aplicables en los supuestos en que la prestación de servicios en las franjas horarias mencionadas sea consecuencia del cumplimiento de las jornadas u horarios especiales que tengan establecidos determinados puestos en las relaciones de puestos de trabajo, de acuerdos de prolongación de jornada retribuidas o, en su caso, de la realización voluntaria de la parte flexible del horario.
+3. En caso de que las anteriores circunstancias supusiesen un exceso de horas trabajadas sobre la jornada mensual a realizar, éstas se podrán compensar dentro del horario flexible del mes siguiente a aquél en que se produjera el exceso y, de no ser posible, se compensarán con días de permiso.
+4. El cómputo de las horas efectivamente trabajadas se realizará por meses naturales.
+
+Octavo. Jornada de verano.
+Durante el período comprendido entre el 16 de junio y el 15 de septiembre, ambos inclusive, se podrá establecer una jornada intensiva de trabajo de treinta y dos horas y media semanales, a realizar por los funcionarios con jornada general de trabajo.
+
+Noveno. Vigencia.
+Esta resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».
+
+## Ficha `sub_div_055` — Resolución de 5 de diciembre de 1996, de la Secretaría de Estado de Justicia, por la que se dictan instrucciones sobre j
+<!-- hash:178d55b21afa · fuente: BOE legislación consolidada BOE-A-1996-28064 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Primero. Ámbito de aplicación.
+La presente Resolución será aplicable al personal al servicio de la Administración de Justicia, regulado en el artículo 454 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
+
+Segundo. Normas generales sobre calendario laboral.
+La distribución de la jornada y la fijación de los horarios se realizará mediante el calendario laboral.
+La Dirección General de Relaciones con la Administración de Justicia elaborará dicho calendario laboral en diciembre de cada año para el año siguiente, previa negociación con las centrales sindicales firmantes del acuerdo de 18 de diciembre de 1995. En dicho calendario habrán de figurar:
+El número de horas a realizar cada mes y total anual.
+Las fiestas de ámbito nacional.
+Las fiestas de cada Comunidad Autónoma y las fiestas locales, que serán las publicadas en el «Boletín Oficial» de la Comunidad Autónoma por el órgano competente para su determinación.
+Los horarios especiales que estén en vigor cada año, así como relación de centros con horarios especiales.
+Los cinco días de jornada reducida por festividades laborales de los distintos partidos judiciales, que serán autorizadas por el Ministerio de Justicia o, en su caso, por la Comunidad Autónoma correspondiente a propuesta de las centrales sindicales.
+Jornada de verano.
+Los calendarios laborales de cada centro de trabajo serán públicos y contendrán los extremos referentes a la audiencia pública y al horario de atención directa a los ciudadanos.
+La Dirección General de Relaciones con la Administración de Justicia aprobará dicho calendario previa audiencia al Consejo General del Poder Judicial y a los órganos competentes de las Comunidades Autónomas que hayan recibido los traspasos en materia de medios personales para el funcionamiento de la Administración de Justicia.
+
+Tercero. Jornada de trabajo y horario generales.
+1. La jornada de trabajo en los Juzgados y Tribunales, sus Secretarías y Oficinas Judiciales será de treinta y siete horas treinta minutos semanales en cómputo mensual, según el calendario laboral vigente, salvo lo dispuesto para los horarios especiales que se establezcan.
+2. La parte principal de horario, llamado tiempo fijo, será de cinco horas treinta minutos diarios de obligada concurrencia, entre las ocho treinta y las catorce treinta horas, de lunes a viernes.
+3. La parte flexible de horario está constituida por la diferencia entre la parte fija del horario (cinco horas treinta minutos diarias) y la jornada obligada en cómputo mensual que se indicará en el calendario laboral anual en el que se fijen los cómputos mensuales de obligado cumplimiento a la vista de las fiestas correspondientes de cada mes.
+Esta parte flexible de horario se distribuirá, a criterio del empleado público, dentro de la franja horaria comprendida entre las siete treinta y las nueve horas y de las catorce treinta a las diecisiete horas, de lunes a viernes, y el sábado desde las nueve hasta las catorce horas. 4. Se podrá disfrutar de una pausa diaria en la jornada de trabajo por un período de treinta minutos, computable como trabajo efectivo. El Secretario judicial, en su calidad de jefe directo de personal, deberá velar para que el servicio de atención al público, así como las condiciones generales de funcionamiento de la Oficina Judicial, durante esta pausa quede debidamente garantizado, organizando con criterio de equidad, si fuera preciso, los turnos correspondientes.
+5. En aquellos casos en que resulte compatible con las funciones del puesto desempeñado y con las necesidades del servicio, los Secretarios, los Forenses, Oficiales, Auxiliares y Agentes judiciales de la Administración de Justicia, podrán voluntariamente hacer una jornada reducida, continuada e ininterrumpida, de las nueve a las catorce horas, de lunes a viernes, percibiendo un 75 por 100 del total de sus haberes, previa aprobación de la Dirección General de Relaciones con la Administración de Justicia o de los órganos competentes de las Comunidades Autónomas que hayan recibido los traspasos en materia de medios personales para el funcionamiento de la Administración de Justicia.
+6. Garantía del Servicio en sábados: Los Secretarios judiciales garantizarán con la suficiente antelación, y atendiendo en lo posible la petición de los funcionarios, la asistencia del personal mínimo adecuado para atender las diligencias de carácter urgente e inaplazable que pudieran plantearse con cargo a la parte flexible del horario de los empleados públicos de dicha oficina, computándose cada hora trabajada entre las nueve y las catorce horas como si fuera hora y media efectiva, y de las catorce horas en adelante, como dos horas efectivas.
+En cualquier caso deberá distribuirse con criterios de equidad entre los distintos componentes de la oficina la asistencia en sábado.
+
+Cuarto. Horario de atención al público y a los profesionales.
+Fijado el horario de audiencia pública en la forma determinada en el artículo 188 de la Ley Orgánica del Poder Judicial; el horario de atención al público y a los profesionales en las Secretaría y Oficinas Judiciales será de nueve a catorce horas, respetando en todo caso el horario fijado de audiencia pública y se dará a conocer de modo ostensible en la parte exterior de Juzgados y Tribunales.
+
+## Ficha `sub_div_056` — Resolución de 5 de diciembre de 1996, de la Secretaría de Estado de Justicia, por la que se dictan instrucciones sobre j
+<!-- hash:c80d8a7b583d · fuente: BOE legislación consolidada BOE-A-1996-28064 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Quinto. Cumplimiento del horario.
+1. Sin perjuicio de lo dispuesto en el punto tercero de esta Resolución, los Secretarios, Médicos Forenses, Oficiales, Auxiliares, Agentes, y el resto del personal al servicio de la Administración de Justicia, desempeñarán su actividad de acuerdo con las necesidades del servicio y, en todo caso, con sujeción al horario de trabajo establecido conforme dispone la Ley Orgánica del Poder Judicial y en los términos de esta resolución.
+2. El cómputo de las horas efectivamente trabajadas se realizará por meses naturales.
+3. Los permisos, licencias y bajas por causas justificadas computarán a razón de siete horas treinta minutos diarias.
+4. El cumplimiento del horario establecido no justificará la suspensión o interrupción de diligencias y actuaciones procesales urgentes e inaplazables, computándose estas horas de prolongación de jornada más allá del horario establecido anteriormente (con excepción del servicio de guardia) de la manera siguiente:
+a) Cada hora trabajada entre las diecisiete y las veintidós horas, de lunes a viernes, como una hora y media efectiva, o la parte proporcional correspondiente.
+b) Cada hora trabajada a partir de las veintidós horas hasta las siete treinta horas del día siguiente, domingos y festivos, y a partir de las catorce horas los sábados, como dos horas efectivas o la parte proporcional correspondiente.
+5. En caso de que las anteriores circunstancias supusiesen un exceso de horas trabajadas sobre la jornada mensual a realizar, éstas se podrán amortizar dentro del horario flexible del mes siguiente, de trabajo efectivo, a aquel en que se produjere el mismo, computándose cada hora excedida, como hora y media efectiva.
+Esta compensación será incompatible con las generadas según lo dispuesto en el punto anterior.
+
+Sexto. Horarios especiales.
+Por la peculiaridad del servicio o del órgano jurisdiccional: Cuando las peculiaridades de algunos servicios u órganos jurisdiccionales así lo aconsejen, la Dirección General de Relaciones con la Administración de Justicia podrá establecer horarios especiales, por propia iniciativa o por la de las Comunidades Autónomas que tengan competencia en materia de personal, previa negociación con las centrales sindicales más representativas, informe del Consejo General del Poder Judicial y, en su caso, de los Jefes de la Oficina Judicial o de órganos al servicio de la Administración de Justicia. La resolución en la que se aprueben tales horarios especiales establecerá, asimismo, el sistema de control de su cumplimiento y compensación horaria, sin perjuicio de la capacidad de propuesta en esta materia de aquellas Comunidades Autónomas que tengan competencia en la materia.
+
+## Ficha `sub_div_057` — Resolución de 5 de diciembre de 1996, de la Secretaría de Estado de Justicia, por la que se dictan instrucciones sobre j
+<!-- hash:498f753d50a6 · fuente: BOE legislación consolidada BOE-A-1996-28064 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Séptimo. Servicio de Guardia.
+1. Servicio de guardia en partidos judiciales que cuenten con 33 o más Juzgados de Instrucción:
+a) En los partidos judiciales que cuenten con más de treinta y tres o más Juzgados de Instrucción, el servicio de guardia ordinaria comenzará a las nueve horas, permaneciendo todos los funcionarios de forma ininterrumpida hasta las veintiuna horas, sin más ausencias que las obligadas por la necesidad de practicar diligencias en el exterior y las imprescindibles para realizar las comidas, sin que puedan sobrepasar de una hora y treinta minutos para la comida.
+A partir de las veintiuna horas, sólo permanecerán en el local judicial el secretario judicial y una dotación reducida de personal compuesta por un médico forense, un gestor procesal, un tramitador procesal y un auxiliar judicial del juzgado, que por las normas de reparto le corresponda permanecer hasta las nueve horas del día siguiente. Si bien, el titular del órgano podrá acordar, si resulta necesario, la ampliación de dicha dotación. El resto de personal del juzgado, así como el de los otros juzgados de guardia, cesará en la medida que concluyan sus actuaciones en los asuntos que hubieren recibido con anterioridad y estuviesen tramitando.
+Los funcionarios que hayan permanecido en el local judicial a partir de las veintiuna horas, no trabajarán el día de salida de la guardia, y si ésta coincidiera en sábado, el día de descanso se trasladaría al lunes.
+b) Los funcionarios del juzgado de instrucción constituido en servicio de guardia de enjuiciamiento de faltas, que permanezcan desde las nueve horas hasta las veintiuna horas, dispondrán de un máximo de una hora y treinta minutos para la comida.
+El resto de la plantilla que no esté incluida en este turno de guardia, realizará el horario general establecido para el ámbito de la Administración de Justicia.
+2. Servicio de guardia en partidos judiciales que cuenten con 13 o más juzgados de instrucción:
+a) La prestación del servicio de guardia ordinario, de cuarenta y ocho horas, en los partidos judiciales que cuenten con trece o más juzgados de instrucción, se realizará de la misma forma que la establecida en el apartado 1.a) de la presente resolución.
+b) Los funcionarios del juzgado de instrucción, constituido en servicio de guardia de enjuiciamiento de faltas, que permanezcan desde las nueve hasta las diecinueve horas, dispondrán de un máximo de una hora y treinta minutos, para la comida.
+El resto de la plantilla, que no esté incluida en este turno de guardia, realizará el horario general establecido para el ámbito de la Administración de Justicia.
+3. Servicio de guardia en partidos judiciales que cuenten con 10 o más juzgados de instrucción:
+a) La prestación del servicio de guardia ordinario, se realizará en la misma forma que la establecida en el apartado 1.a) de la presente resolución.
+b) La prestación del servicio de guardia, constituido para enjuiciamiento inmediato de faltas, se realizará en la misma forma que la establecida en el apartado 2.b) de esta resolución.
+4. Servicios de guardia en partidos judiciales que cuenten con 8 o más juzgados de instrucción:
+a) El servicio de guardia ordinaria que se prestará por un juzgado de instrucción, con periodicidad semanal, se realizará en régimen de jornada partida, actuando de nueve a catorce horas, en horario de mañana y de diecisiete a veinte horas en sesión de tarde, de lunes a sábado. Los domingos y festivos el juzgado en funciones de guardia prestará servicio de diez a catorce horas.
+Fuera del horario expresado, permanecerán en situación de continua localización, para atender puntualmente a cualquier incidencia propia del servicio de guardia que pudiera suscitarse.
+Los funcionarios de la plantilla que hayan realizado ese servicio de guardia, no trabajarán el día siguiente de la salida de guardia.
+El resto de la plantilla que no esté incluida en este turno de guardia, realizará el horario general establecido para el ámbito de la Administración de Justicia.
+b) La prestación del servicio de guardia de permanencia, para el enjuiciamiento inmediato de las faltas, se realizará en la misma forma que la establecida en el apartado 2.b) de esta resolución.
+5. Servicio de guardia en los Juzgados Centrales de Instrucción.
+La prestación del servicio de guardia de permanencia semanal, se realizará de la misma forma que la establecida en el apartado 4.a) de esta resolución, por un secretario judicial, un médico forense, un gestor procesal, dos tramitadores procesales y un auxiliar judicial.
+6. Servicio de guardia en los restantes partidos judiciales, en los que exista separación de jurisdicciones o que cuenten con cuatro o más juzgados de primera instancia e instrucción.
+La prestación del servicio de guardia, de ocho días, en estos partidos judiciales, se realizará en régimen de jornada partida, actuando de nueve a catorce horas, en horario de mañana, de lunes a sábado, y en turno rotatorio entre los funcionarios de guardia de lunes a sábado de diecisiete a veinte horas y domingo de diez a catorce horas.
+Asimismo, el horario de actuación del servicio de guardia del octavo día, que se dedicará al enjuiciamiento inmediato de las faltas, será de nueve a catorce horas, en horario de mañana y de diecisiete a veinte horas, en sesión de tarde.
+Fuera del horario expresado, permanecerán en situación de continua localización, para atender puntualmente a cualquier incidencia propia del servicio de guardia que pudiera suscitarse.
+El funcionario a quien hubiera correspondido realizar la guardia en domingo tendrá derecho a descansar el día posterior a la guardia, para garantizar el derecho al descanso de 35 horas semanales.
+El resto de la plantilla que no esté incluida en este turno de guardia, realizará el horario general establecido para el ámbito de la Administración de Justicia.
+7. El servicio de guardia en partidos judiciales que cuenten con dos o tres juzgados de primera instancia e instrucción.
+La prestación del servicio de guardia, de ocho días de disponibilidad, en estos partidos judiciales, se prestará durante la jornada ordinaria de trabajo, del juzgado que se encuentre en turno, sin que la misma experimente alteración alguna.
+Fuera de esta jornada, el personal de guardia permanecerá en situación de disponibilidad y en condiciones de continua localización, para atender puntualmente a cualesquiera incidencias propias del servicio de guardia que pudieran suscitarse, en cuyo caso se incorporarán al mismo de forma inmediata. No obstante, el horario de actuación de estos funcionarios en servicio de guardia, durante el octavo día, será de nueve a catorce horas, en horario de mañana, y de diecisiete a veinte horas, en sesión de tarde.
+El resto de la plantilla que no esté incluida en este turno de guardia, realizará el horario general establecido para el ámbito de la Administración de Justicia.
+8. El servicio de guardia en los partidos judiciales que cuenten con un único Juzgado de Primera Instancia e Instrucción.
+En aquellos partidos judiciales en que exista un único juzgado de primera instancia e instrucción el servicio de guardia se prestará de forma continua durante la jornada ordinaria de trabajo sin que l
+
+## Ficha `sub_div_058` — Resolución de 5 de diciembre de 1996, de la Secretaría de Estado de Justicia, por la que se dictan instrucciones sobre j
+<!-- hash:1b480d297cb5 · fuente: BOE legislación consolidada BOE-A-1996-28064 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+a misma experimente alteración alguna.
+Fuera de la jornada establecida el personal de guardia que por turno les corresponda permanecerán en situación de disponibilidad y continua localización para atender puntualmente a cualesquiera incidencia propia del servicio de guardia que pudiera suscitarse, en cuyo caso se incorporarán al mismo de forma inmediata.
+9. Servicios de guardia en poblaciones con cuatro o más juzgados de menores:
+a) El servicio de guardia se prestará con periodicidad semanal y para la prestación de este servicio fuera de la jornada ordinaria el personal de guardia que por turno les corresponda permanecerá en situación de disponibilidad y en condiciones de continua localización para atender puntualmente a cualesquiera incidencias propias del servicio de guardia que pudiesen suscitarse, en cuyo caso se incorporarán de forma inmediata.
+b) En el caso de que el servicio de guardia sea de permanencia de tres días de los juzgados de menores, el personal de guardia que por turno les corresponda la realizará en régimen de presencia de nueve a veintiuna horas y a partir las veintiuna horas hasta las nueve horas del día siguiente, estarán en situación de disponibilidad y en condiciones de continua localización, para atender puntualmente a cualesquiera incidencias propias del servicio de guardia que pudieren suscitarse, en cuyo caso se incorporarán de forma inmediata.
+Los funcionarios a los que les corresponda el turno de guardia, dispondrán de un máximo de una hora y treinta minutos, para la comida.
+El resto de la plantilla que no esté incluido en este turno de guardia realizará el horario general establecido para el ámbito de la Administración de Justicia.
+10. Servicio especial de guardia de veinticuatro horas para atender cualquier incidencia derivada de la Ley Orgánica Reguladora de la Responsabilidad Penal de los Menores.
+Para la atención de cualquier incidencia que exija, de acuerdo con lo previsto en la Ley Orgánica reguladora de la Responsabilidad Penal de los Menores, la intervención del Ministerio Fiscal, se establecerá una guardia de veinticuatro horas en las capitales de las provincias de Barcelona, Madrid, Valencia y Sevilla.
+La prestación de dicho servicio por el personal de guardia, que por turno le corresponda, será de presencia desde las nueve hasta las veintiuna horas, disponiendo de un máximo de una hora y treinta minutos para la comida. A partir de las veintiuna horas y si el fiscal de guardia lo considera conveniente, podrá dejar una dotación reducida de personal hasta las nueve horas del día siguiente, permaneciendo el resto en situación de disponibilidad y en condiciones de continua localización, para atender puntualmente a cualesquiera incidencias propias del servicio de guardia, que pudieran suscitarse, en cuyo caso se incorporarán al servicio de forma inmediata.
+Los funcionarios que hayan permanecido en el local de la fiscalía a partir de las veintiuna horas, no trabajarán el día de salida de la guardia, y si ésta coincidiera en sábado, el día de descanso se trasladaría al lunes.
+11. Servicio especial de guardia semanal de permanencia y disponibilidad, para atender cualquier incidencia que se derive de la Ley Orgánica Reguladora de la Responsabilidad Penal de los Menores.
+Para la atención de cualquier incidencia que exija, de acuerdo con lo previsto en la Ley Orgánica Reguladora de la Responsabilidad Penal de los Menores, la intervención del Ministerio Fiscal se establecerá:
+a) Un servicio de guardia de permanencia, con periodicidad semanal, en régimen de jornada partida, de nueve a catorce horas y de diecisiete a veinte horas, de lunes a sábado, así como los domingos y festivos de diez a catorce horas, permaneciendo fuera de los expresados márgenes horarios en situación de disponibilidad y en condiciones de continua localización, a realizar por el personal de guardia que por turno le corresponda, en las fiscalías de las siguientes capitales de provincia:
+Zaragoza, Ceuta, Melilla, Santa Cruz de Tenerife, Las Palmas de Gran Canaria, Murcia, Málaga, Cádiz y Granada.
+La prestación de este servicio de guardia, se realizará en la misma forma que las establecidas en el apartado 4.a) de esta resolución.
+b) Un servicio de guardia de disponibilidad con periodicidad semanal y en condiciones de continua localización, a realizar por el personal de guardia que por turno le corresponda en las Fiscalías del resto de capitales de provincia y en la Fiscalía de la Audiencia Nacional.
+La prestación de este servicio de guardia se realizará en la misma forma que las establecidas en el apartado 8 de esta resolución.
+12. Guardia semanal de disponibilidad en la Fiscalía de la Audiencia Nacional y Fiscalía Especial para la Represión del Tráfico Ilegal de Drogas.
+En el ámbito de la Audiencia Nacional y Fiscalía Especial para la Represión del Tráfico Ilegal de Drogas, se establecerá un servicio de guardia de disponibilidad, de periodicidad semanal, en la Fiscalía de la Audiencia Nacional y en la Fiscalía Especial para la Represión del Tráfico Ilegal de Drogas, para la atención de cualquier incidencia que pudiera presentarse fuera de la jornada de trabajo establecida legalmente.
+La prestación de este servicio de guardia, por el personal que por turno le corresponda, se llevará a cabo de la misma forma que las establecidas en el apartado 8 de esta resolución.
+13. Guardias de permanencia los domingos y días festivos en los registros civiles únicos.
+Este servicio de guardia se prestará por un gestor procesal de los destinados en los registros civiles únicos, en horario de mañana de diez a catorce horas.
+Cuando la guardia se realice en domingo, el gestor procesal que la haya realizado, no trabajará al día siguiente de la salida de la guardia.
+14. Guardias de los médicos forenses.
+Sin perjuicio de lo establecido en los apartados anteriores, las guardias de los médicos forenses destinados en los institutos de medicina legal podrán ser acordadas, por resolución de la Dirección General de Relaciones con la Administración de Justicia o el órgano correspondiente de la comunidad autónoma competente, conforme a los siguientes parámetros:
+– Guardia ordinaria de veinticuatro horas. Se presta de nueve horas de la mañana a nueve horas del día siguiente, de las que serán de permanencia de nueve a veintiuna horas y el resto de disponibilidad.
+– Guardia de permanencia para el enjuiciamiento inmediato de faltas. Se presta de nueve a veintiuna horas en régimen de permanencia.
+– Guardia de permanencia de ocho días, con horario de permanencia de ocho a quince horas de lunes a viernes y el resto de disponibilidad.
+La prestación del servicio de guardia se podrá fraccionar en periodos inferiores a ocho días, si las necesidades del servicio lo permiten, en este caso las retribuciones se prorratearán por días.
+– Guardia de permanencia semanal, con horario de permanencia de nueve a quince horas de lunes a viernes y el resto de disponibilidad.
+La prestación del servicio de guardia se podrá fraccionar en periodos inferiores a siete días, si las necesidades del servicio lo permiten y, en este caso, las retribuciones se prorratearán por días.
+– Guardia de disponibilidad de ocho días, que se pr
+
+## Ficha `sub_div_059` — Resolución de 5 de diciembre de 1996, de la Secretaría de Estado de Justicia, por la que se dictan instrucciones sobre j
+<!-- hash:aa18d62e596a · fuente: BOE legislación consolidada BOE-A-1996-28064 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+estará en la jornada ordinaria de trabajo y el resto de disponibilidad.
+– Guardia disponibilidad semanal con horario de permanencia de nueve a catorce horas de lunes a viernes y el resto de disponibilidad.
+Las normas establecidas en los apartados anteriores podrán adaptarse a cada instituto de medicina legal, en función del tamaño y organización del mismo, siempre que se garantice el cumplimiento de las normas comunes del apartado 16, para atender las necesidades del servicio.
+Tienen derecho a gozar del día de descanso obligatorio y remunerado posterior a la guardia los médicos forenses que la hayan realizado bajo el régimen de guardia de veinticuatro horas.
+Los médicos forenses que hayan realizado los servicios de guardia de permanencia y disponibilidad semanal o de ocho días, no trabajarán al día siguiente al de la salida de guardia. En los casos en los que las funciones médico-forenses obligatorias, derivadas del servicio de guardia, impidan el disfrute de la jornada de descanso al día siguiente de su finalización, y con la finalidad de garantizar la correcta prestación del servicio en el instituto de medicina legal, esta se podrá disfrutar en los diez días laborables siguientes a la conclusión de la misma.
+La posibilidad de este aplazamiento en el disfrute de la jornada de descanso durante los diez días siguientes solo será factible sí la guardia de disponibilidad permite el derecho al descanso semanal de treinta y cinco horas ininterrumpidas computando un periodo de referencia de dos semanas, y un descanso diario de once horas ininterrumpidas. En caso contrario, y para las situaciones excepcionales en las que la guardia no permita el citado descanso, el médico forense deberá disfrutar de una jornada de descanso inmediatamente posterior a la finalización de todas las actuaciones derivadas de la guardia.
+En el supuesto de que el médico forense se viera obligado a realizar una salida durante una guardia de disponibilidad, que le impidiera disfrutar durante la jornada de guardia de once horas de descanso ininterrumpido, una vez terminada la actuación, tendrá derecho a disfrutar de ese descanso, demorándose el comienzo de su siguiente jornada en el tiempo necesario para garantizar el descanso efectivo de once horas ininterrumpidas desde el final de la actuación.
+Los médicos forenses que realicen guardias con horario de permanencia de nueve a veintiuna horas dispondrán de un máximo de una hora y treinta minutos para la comida.
+15. Guardias del Instituto Nacional de Toxicología y Ciencias Forenses:
+a) En los Departamentos de Madrid, Barcelona y Sevilla del Instituto de Toxicología se prestará un servicio de guardia de permanencia semanal.
+La prestación de este servicio por el personal facultativo, ayudantes de laboratorio o técnicos especialistas de laboratorio que por turno les corresponda, se realizará en régimen de jornada partida, actuando de nueve a catorce horas, en horario de mañana y de diecisiete a veinte horas, en sesión de tarde, de lunes a sábado. Los domingos y festivos el horario será de diez a catorce horas.
+Los funcionarios que hayan realizado este servicio de guardia, no trabajarán al día siguiente de la salida de guardia.
+b) En la delegación de Tenerife, se prestará un servicio de guardia de disponibilidad semanal en condiciones de continua localización.
+El Director General de Relaciones con la Administración de Justicia, podrá acordar, si lo considera conveniente, que en los departamentos de Madrid, Barcelona y Sevilla, el servicio de guardia se realice también en régimen de disponibilidad.
+Este servicio de guardia se prestará por el personal facultativo, ayudante de laboratorio o técnicos especialistas que por turno les corresponda, de la misma forma que la establecida en el apartado 8 de esta resolución.
+16. Normas comunes:
+a) Debe considerarse como tiempo trabajado el tiempo de guardia con presencia física desempeñado en el lugar de trabajo, bien sea la oficina o donde se realice la actuación derivada de la guardia.
+En el caso de guardias de disponibilidad se computará como tiempo de trabajo el lapso de tiempo que se dedique a una intervención efectiva en respuesta a una llamada de asistencia, contando esa intervención desde la llamada para la prestación del servicio de guardia que efectúa el personal funcionario, hasta su regreso al punto de origen en el que se encontraba el trabajador en el momento de ser requerido para tal actuación.
+A todos los efectos, se entiende por permanencia la presencia física en la oficina o en el lugar donde se realiza el trabajo, y por disponibilidad la condición de continua localización.
+b) La aplicación de las normas establecidas en la presente Resolución deberá garantizar que, en todo caso, el personal al servicio de Administración de Justicia disfruta de un descanso diario de once horas ininterrumpidas en cada jornada de veinticuatro horas, así como de un descanso semanal de treinta y cinco horas ininterrumpidas, teniendo en cuenta un periodo de referencia de dos semanas. En los supuestos excepcionales en que dichas horas de descanso no se puedan disfrutar por necesidades del servicio derivadas de la guardia, se reconocerá un descanso compensatorio que suceda inmediatamente al tiempo de trabajo que se compensa.
+c) Los funcionarios destinados en los órganos y servicios de la Administración de Justicia, así como en las fiscalías, sujetos al régimen de servicio de guardias, se turnarán, de forma rotatoria, entre todo el personal que compone la plantilla.
+d) Durante el tiempo utilizado para la comida, en las guardias que se realicen de forma ininterrumpida, el servicio quedará debidamente atendido.
+e) Al término del servicio de guardia ordinaria, los funcionarios que lo hubieren prestado podrán dejar de asistir a la oficina el propio día de conclusión de la guardia o dentro de los tres días laborables siguientes en los mismos supuestos reconocidos a los Letrados de la Administración de Justicia.
+f) Los funcionarios que asistan a la guardia en situación de permanencia semanal o de disponibilidad y hubieran rebasado el horario de trabajo en cómputo semanal, el exceso de horas trabajadas se compensará, dentro del horario flexible, garantizándose siempre los periodos de descanso semanal y diario en los términos señalados en el apartado b) de este artículo. En todo caso, la duración media del trabajo, incluidas las horas de trabajo de la guardia o las horas extraordinarias, no excederá de cuarenta y ocho horas, por cada período de siete días, en cómputo semestral.
+g) En aquellas localidades, en las que existan servicios comunes u otros órganos que presten apoyo al servicio de guardia, el Director General de Relaciones con la Administración de Justicia, o en su caso los órganos competentes de las Comunidades Autónomas, que les hayan sido transferidas las competencias de medios personales de la Administración de Justicia, podrán acordar la incorporación de este personal al servicio de guardia.
+Estos funcionarios prestarán el servicio de guardia de la misma forma y con las mismas compensaciones, según el tipo de guardia previsto en esta resolución.
+Se modifica la letra e) del apartado 16 por el art. único de la Resolución
+
+## Ficha `sub_div_060` — Resolución de 5 de diciembre de 1996, de la Secretaría de Estado de Justicia, por la que se dictan instrucciones sobre j
+<!-- hash:3b7a76602860 · fuente: BOE legislación consolidada BOE-A-1996-28064 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+de 5 de marzo de 2025. Ref. BOE-A-2025-5406 Se modifica por el art. único de la Resolución de 2 de julio de 2014. Ref. BOE-A-2014-7289. Se modifica el apartado 6 por el art. único de la Resolución de 14 de junio de 2013. Ref. BOE-A-2013-7095. Se modifica por el art. único de la Resolución de 4 de junio de 2003. Ref. BOE-A-2003-12098.
+
+## Ficha `sub_div_061` — Resolución de 5 de diciembre de 1996, de la Secretaría de Estado de Justicia, por la que se dictan instrucciones sobre j
+<!-- hash:97ed6a9420bb · fuente: BOE legislación consolidada BOE-A-1996-28064 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Octavo. Jornada de verano.
+Durante el período comprendido entre el 1 de julio y el 15 de septiembre, la Dirección General de Relaciones con la Administración de Justicia establecerá una jornada intensiva de trabajo que podrá ser de treinta y cinco horas semanales en cómputo mensual. La jornada establecida se podrá realizar entre las siete treinta horas y las quince treinta horas, de lunes a viernes, siendo la parte fija u obligatoria entre las ocho treinta y catorce treinta. Respecto al horario en sábados se estará a lo dispuesto en el apartado tercero, punto 6.
+
+Noveno. Control del cumplimiento del horario.
+El control interno de cumplimiento del horario en cada Secretaría y Oficina Judicial corresponderá al Secretario judicial.
+La Dirección General de Relaciones con la Administración de Justicia, en su caso, a propuesta de las Comunidades Autónomas con competencias asumidas en materia de personal, previa comunicación con las centrales sindicales, dictará las instrucciones precisas para el control de cumplimiento del horario, para el uso de los medios mecanizados de control horario y para la justificación de incidencias tanto en las oficinas donde esté instalado el control mecánico como en las que aún no se hubiera procedido a su instalación.
+En ningún caso se admitirán otros medios de control mecanizados que no sean los autorizados por la Dirección General de Relaciones con la Administración de Justicia o, en su caso, la Comunidad Autónoma con competencias en materia de personal.
+En aquellas sedes donde estuviesen instalados medios mecánicos de control del horario, los Secretarios judiciales, antes del día 5 del mes siguiente remitirán a la correspondiente Gerencia Territorial de Justicia, o a los órganos competentes de las Comunidades Autónomas, la justificación, si la hubiere, de las ausencias detectadas por el sistema mecánico de control, según la norma que fije la instrucción de la Dirección General de Relaciones con la Administración de Justicia sobre «Sistema de control del horario de trabajo en la Administración de Justicia».
+Mensualmente los Gerentes territoriales del Ministerio de Justicia, o el órgano competente de las Comunidades Autónomas con competencias en materia de personal, remitirán a los Secretarios judiciales los listados resultantes de cumplimiento del horario.
+
+Décimo. Incumplimiento del horario de trabajo.
+La deducción proporcional de haberes procederá en los supuestos en que exista una diferencia, en cómputo mensual, entre la jornada reglamentaria y la efectivamente realizada, salvo justificación, tal como prescribe el artículo 56.2 de la Ley 42/1994, de 30 de diciembre («Boletín Oficial del Estado» del 31), que modifica la Ley 17/1980, de Retribuciones del Personal al Servicio de la Administración de Justicia.
+El incumplimiento injustificado y reiterado del horario dará lugar a la incoación de expediente disciplinario, según determinen los respectivos reglamentos (Reglamento Orgánico de los Cuerpos de Oficiales, Auxiliares y Agentes de la Administración de Justicia, aprobado por Real Decreto 249/1996, de 16 de febrero («Boletín Oficial del Estado» de 1 de marzo) y Reglamento Orgánico del Cuerpo de Secretarios Judiciales, aprobado por Real Decreto 429/1988, de 29 de abril, y Reglamento Orgánico de Forenses, aprobado por Real Decreto 296/1996, de 23 de febrero («Boletín Oficial del Estado» de 1 de marzo), y demás normas de aplicación supletoria.
+Sin perjuicio de lo anterior, antes de proceder a descontar los haberes correspondientes a los incumplimientos del horario que pudieran producirse, se dará opción al trabajador afectado para que pueda recuperar el tiempo no trabajado en el mes siguiente al incumplimiento, sin que dicha opción afecte a la responsabilidad disciplinaria en que se hubiera incurrido por incumplimiento del horario.
+
+Undécimo. Vacaciones, permisos y licencias.
+1. El personal al servicio de la Administración de Justicia que hubiese trabajado, en servicio activo, durante un año, tendrá derecho a disfrutar de una vacación anual de un mes o a los días que en proporción les correspondan si el tiempo de servicio fuera menor. A estos efectos el año de servicio será el año judicial y, por tanto, se computará de septiembre a septiembre.
+Esta vacación se concederá a petición del interesado, preferentemente durante los meses de julio, agosto y septiembre, siempre y cuando el servicio quede debidamente garantizado.
+Los Secretarios judiciales participarán a la Sala de Gobierno, a las Comunidades Autónomas con competencias asumidas en materia de personal o a las Gerencias Territoriales correspondientes, los turnos de permanencia durante el mes de agosto y los funcionarios que han de prestar servicios durante tal mes, así como la autorización de vacaciones durante otros meses o períodos.
+En cualquier caso la atribución de los turnos de vacaciones deberá realizarse con criterios de equidad entre los distintos componentes de las oficinas.
+2. A lo largo del año, el personal al servicio de la Administración de Justicia, tendrá derecho a disfrutar nueve días de permiso por asuntos particulares, sin perjuicio de la concesión de los restantes permisos y licencias establecidos en la normativa vigente.
+Tales días, no podrán acumularse, en ningún caso, a los períodos de vacaciones anuales. Los Secretarios judiciales, con la supervisión de los Jueces, Magistrados o Presidentes, autorizarán los días de disfrute de los mismos, salvo que concurran necesidades objetivas del servicio. Cuando por estas razones no sea posible disfrutar el mencionado permiso total o parcialmente antes de finalizar el mes de diciembre, se disfrutarán en el mes de enero del año siguiente.
+
+## Ficha `sub_div_062` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:8d32ceb6bb9f · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Artículo 47. Jornada de trabajo de los funcionarios públicos.
+1. Las Administraciones Públicas establecerán la jornada general y las especiales de trabajo de sus funcionarios públicos. La jornada de trabajo podrá ser a tiempo completo o a tiempo parcial.
+2. Las Administraciones Públicas adoptarán medidas de flexibilización horaria para garantizar la conciliación de la vida familiar y laboral de los empleados públicos que tengan a su cargo a hijos e hijas menores de doce años, así como de los empleados públicos que tengan necesidades de cuidado respecto de los hijos e hijas mayores de doce años, el cónyuge o pareja de hecho, familiares por consanguinidad hasta el segundo grado, así como de otras personas que convivan en el mismo domicilio, y que por razones de edad, accidente o enfermedad no puedan valerse por sí mismos.
+Se modifica por el art. 3 del Real Decreto-ley 2/2024, de 21 de mayo. Ref. BOE-A-2024-10235#at Se deja sin efecto la modificación por Resolución de 10 de enero de 2024 que publica el Acuerdo del Congreso de los Diputados por el que se deroga el Real Decreto-ley 7/2023, de 19 de diciembre. Ref. BOE-A-2024-664 Se modifica por el art. 3 del Real Decreto-ley 7/2023, de 19 de diciembre. Ref. BOE-A-2023-25759#at
+
+Artículo 47 bis. Teletrabajo.
+1. Se considera teletrabajo aquella modalidad de prestación de servicios a distancia en la que el contenido competencial del puesto de trabajo puede desarrollarse, siempre que las necesidades del servicio lo permitan, fuera de las dependencias de la Administración, mediante el uso de tecnologías de la información y comunicación.
+2. La prestación del servicio mediante teletrabajo habrá de ser expresamente autorizada y será compatible con la modalidad presencial. En todo caso, tendrá carácter voluntario y reversible salvo en supuestos excepcionales debidamente justificados. Se realizará en los términos de las normas que se dicten en desarrollo de este Estatuto, que serán objeto de negociación colectiva en el ámbito correspondiente y contemplarán criterios objetivos en el acceso a esta modalidad de prestación de servicio.
+El teletrabajo deberá contribuir a una mejor organización del trabajo a través de la identificación de objetivos y la evaluación de su cumplimiento.
+3. El personal que preste sus servicios mediante teletrabajo tendrá los mismos deberes y derechos, individuales y colectivos, recogidos en el presente Estatuto que el resto del personal que preste sus servicios en modalidad presencial, incluyendo la normativa de prevención de riesgos laborales que resulte aplicable, salvo aquellos que sean inherentes a la realización de la prestación del servicio de manera presencial.
+4. La Administración proporcionará y mantendrá a las personas que trabajen en esta modalidad, los medios tecnológicos necesarios para su actividad.
+5. El personal laboral al servicio de las Administraciones Públicas se regirá, en materia de teletrabajo, por lo previsto en el presente Estatuto y por sus normas de desarrollo.
+Se añade por el art. 1 del Real Decreto-ley 29/2020, de 29 de septiembre. Ref. BOE-A-2020-11415#a1
+
+## Ficha `sub_div_063` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:0a817c842dfa · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Artículo 48. Permisos de los funcionarios públicos.
+
+Los funcionarios públicos tendrán los siguientes permisos:
+
+a) Por accidente o enfermedad graves, hospitalización o intervención quirúrgica sin hospitalización que precise de reposo domiciliario del cónyuge, pareja de hecho o parientes hasta el primer grado por consanguinidad o afinidad, así como de cualquier otra persona distinta de las anteriores que conviva con el funcionario o funcionaria en el mismo domicilio y que requiera el cuidado efectivo de aquella, cinco días hábiles.
+
+Cuando se trate de accidente o enfermedad graves, hospitalización o intervención quirúrgica sin hospitalización que precise de reposo domiciliario, de un familiar dentro del segundo grado de consanguinidad o afinidad, el permiso será de cuatro días hábiles.
+
+a bis) Por fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad, diez días hábiles. En el caso de fallecimiento de familiar de primer grado de afinidad o de segundo grado de consanguinidad o afinidad, el permiso será de tres días hábiles cuando se produzca en la misma localidad y de cinco días hábiles cuando sea en distinta localidad.
+
+El ejercicio del permiso por fallecimiento podrá iniciarse a voluntad del personal funcionario en cualquier momento dentro de las cuatro semanas posteriores a la fecha del fallecimiento.
+
+El disfrute de este permiso se podrá realizar también de forma discontinua, siempre que las necesidades del servicio lo permitan, iniciándolo dentro del mismo periodo de referencia de cuatro semanas, a contar desde la fecha del fallecimiento.
+
+b) Por traslado de domicilio sin cambio de residencia, un día.
+
+c) Para realizar funciones sindicales o de representación del personal, en los términos que se determine.
+
+d) Para concurrir a exámenes finales y demás pruebas definitivas de aptitud, durante los días de su celebración.
+
+e) Por el tiempo indispensable para la realización de exámenes prenatales y técnicas de preparación al parto por las funcionarias embarazadas y, en los casos de adopción o acogimiento, o guarda con fines de adopción, para la asistencia a las preceptivas sesiones de información y preparación y para la realización de los preceptivos informes psicológicos y sociales previos a la declaración de idoneidad, que deban realizarse dentro de la jornada de trabajo.
+
+A efectos de lo dispuesto en este apartado, el término de funcionarias embarazadas incluye también a las personas funcionarias trans gestantes.
+
+f) Por lactancia de un hijo menor de doce meses tendrán derecho a una hora de ausencia del trabajo que podrá dividir en dos fracciones. Este derecho podrá sustituirse por una reducción de la jornada normal en media hora al inicio y al final de la jornada, o en una hora al inicio o al final de la jornada, con la misma finalidad.
+
+El permiso contemplado en este apartado constituye un derecho individual de los funcionarios, sin que pueda transferirse su ejercicio al otro progenitor, adoptante, guardador o acogedor.
+
+Se podrá solicitar la sustitución del tiempo de lactancia por un permiso retribuido que acumule en jornadas completas el tiempo correspondiente. Esta modalidad se podrá disfrutar únicamente una vez finalizados los periodos previstos en los ordinales 1.º y 2.º de las letras a) y b) del apartado 1 del artículo 49, incluidas, en su caso, sus ampliaciones.
+
+Este permiso se incrementará proporcionalmente en los casos de parto, adopción, guarda con fines de adopción o acogimiento múltiple.
+
+g) Por nacimiento de hijos prematuros o que por cualquier otra causa deban permanecer hospitalizados a continuación del parto, la funcionaria o el funcionario tendrá derecho a ausentarse del trabajo durante un máximo de dos horas diarias percibiendo las retribuciones íntegras.
+
+Asimismo, tendrán derecho a reducir su jornada de trabajo hasta un máximo de dos horas, con la disminución proporcional de sus retribuciones.
+
+h) Por razones de guarda legal, cuando el funcionario tenga el cuidado directo de algún menor de doce años, de persona mayor que requiera especial dedicación, o de una persona con discapacidad que no desempeñe actividad retribuida, tendrá derecho a la reducción de su jornada de trabajo, con la disminución de sus retribuciones que corresponda.
+
+Tendrá el mismo derecho el funcionario que precise encargarse del cuidado directo del cónyuge o pareja de hecho, o de un familiar hasta el segundo grado de consanguinidad o afinidad, incluido el familiar consanguíneo de la pareja de hecho, que por razones de edad, accidente o enfermedad no pueda valerse por sí mismo y que no desempeñe actividad retribuida, así como por requerir cuidados paliativos.
+
+i) Por ser preciso atender el cuidado de un familiar de primer grado, el funcionario tendrá derecho a solicitar una reducción de hasta el cincuenta por ciento de la jornada laboral, con carácter retribuido, por razones de enfermedad muy grave, y por el plazo máximo de un mes.
+
+Si hubiera más de un titular de este derecho por el mismo hecho causante, el tiempo de disfrute de esta reducción se podrá prorratear entre los mismos, respetando en todo caso, el plazo máximo de un mes.
+
+j) Por tiempo indispensable para el cumplimiento de un deber inexcusable de carácter público o personal y por deberes relacionados con la conciliación de la vida familiar y laboral.
+
+k) Por asuntos particulares, seis días al año.
+
+l) Por matrimonio o registro o constitución formalizada por documento público de pareja de hecho, quince días.
+
+m) Por el tiempo indispensable para la realización de los actos preparatorios de la donación de órganos o tejidos siempre que deban tener lugar dentro de la jornada de trabajo.
+
+n) El día en el que se practique o autoadministre la prestación de ayuda para morir en los términos establecidos en la Ley Orgánica 3/2021, de 24 de marzo, de regulación de la eutanasia, siempre que la persona funcionaria haya sido designada por esta para acompañarla en dicho momento.
+
+## Ficha `sub_div_064` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:01081a3f255e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Se modifica por el art. 2.1 del Real Decreto-ley 42/2026, de 24 de noviembre. Ref. BOE-A-2026-24700 Se añade la letra m) por el art. 3 de la Ley 6/2024, de 20 de diciembre Ref. BOE-A-2024-26693 Téngase en cuenta que esta actualización entra en vigor el 3 de marzo de 2025, según determina la disposición final 4 de la citada Ley. Se modifican las letras a) y l) por el art. 128.1 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a1-40 Redactado conforme a la corrección de errores publicada en el BOE núm. 156, de 1 de julio de 2023. Ref. BOE-A-2023-15274 Se añade un segundo párrafo a la letra e) por la disposición final 16.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se modifican las letras a) y f) por la disposición final 37.1 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-38 Se modifica la letra f) por el art. 3.2 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a3
+
+## Ficha `sub_div_065` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:50e038b14b38 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Artículo 49. Permisos por motivos de conciliación de la vida personal, familiar y laboral, por razón de violencia de género o de violencia sexual y para las víctimas del terrorismo y sus familiares directos.
+
+1. En todo caso se concederán los siguientes permisos con las correspondientes condiciones mínimas:
+
+a) Permiso por nacimiento, que comprende el parto y el cuidado de menor: la madre biológica y el progenitor diferente de la madre biológica tendrán derecho cada uno a un permiso de una duración de veinte semanas, que se disfrutarán de acuerdo con lo establecido en el presente artículo.
+
+En el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso será de treinta y cuatro semanas.
+
+En los casos de parto prematuro y en aquellos en que, por cualquier otra causa, el neonato deba permanecer hospitalizado a continuación del parto, este permiso se ampliará en tantos días como el neonato se encuentre hospitalizado, con un máximo de trece semanas adicionales.
+
+En el supuesto de fallecimiento del hijo o hija, el periodo de duración del permiso no se verá reducido, salvo que, una vez finalizadas las seis semanas de descanso obligatorio, se solicite la reincorporación al puesto de trabajo.
+
+El permiso de cada uno de los progenitores por nacimiento se distribuye de la siguiente manera:
+
+1.º Descanso obligatorio: seis semanas ininterrumpidas inmediatamente posteriores al parto, que serán obligatorias y habrán de disfrutarse a jornada completa.
+
+2.º Descanso acumulado o interrumpido: once semanas, veintidós en el caso de monoparentalidad, que podrán distribuirse a voluntad de cada progenitor, en períodos semanales a disfrutar de forma acumulada o interrumpida y ejercitarse desde la finalización del descanso obligatorio posterior al parto hasta que el hijo o la hija cumpla doce meses.
+
+3.º Cuidado del menor: tres semanas, seis en el caso de monoparentalidad, para el cuidado del menor, que podrán distribuirse a voluntad de cada progenitor, en períodos semanales de forma acumulada o interrumpida hasta que el hijo o la hija cumpla los ocho años.
+
+Este permiso, constituye un derecho individual de cada progenitor sin que pueda transferirse su ejercicio.
+
+A efectos de lo dispuesto en este apartado, el término de madre biológica incluye también a las personas trans gestantes.
+
+b) Permiso por adopción, por guarda con fines de adopción, o acogimiento, tanto temporal como permanente: tendrá una duración de veinte semanas para cada adoptante, guardador o acogedor, que se disfrutarán de acuerdo con lo establecido en el presente artículo.
+
+En el supuesto de monoparentalidad, por existir una única persona adoptante, guardadora o acogedora, el permiso será de treinta y cuatro semanas.
+
+En el supuesto de fallecimiento del menor, el periodo de duración del permiso no se verá reducido, salvo que, una vez finalizadas las seis semanas de descanso obligatorio, se solicite la reincorporación al puesto de trabajo.
+
+El permiso de cada uno de los adoptantes, guardadores o acogedores por el cuidado de menor se distribuye de la siguiente manera:
+
+1.º Descanso obligatorio: seis semanas ininterrumpidas inmediatamente posteriores a la resolución judicial por la que se constituye la adopción o bien de la decisión administrativa de guarda con fines de adopción o de acogimiento, que serán obligatorias y habrán de disfrutarse a jornada completa.
+
+2.º Descanso acumulado o interrumpido: once semanas, veintidós en el caso de monoparentalidad, que podrán distribuirse a voluntad de aquellos, en períodos semanales a disfrutar de forma acumulada o interrumpida y ejercitarse desde la finalización del descanso obligatorio posterior al hecho causante dentro de los doce meses a contar desde la resolución judicial por la que se constituye la adopción o bien de la decisión administrativa de guarda con fines de adopción o de acogimiento.
+
+3.º Cuidado del menor: tres semanas, seis en el caso de monoparentalidad, para el cuidado del menor, que podrán distribuirse a voluntad de los adoptantes, guardadores con fines de adopción o acogedores temporales o permanentes, en períodos semanales de forma acumulada o interrumpida hasta que el menor cumpla los ocho años.
+
+En ningún caso un mismo menor podrá dar derecho a varios periodos de disfrute de este permiso.
+
+Este permiso constituye un derecho individual de las personas adoptantes, guardadoras o acogedoras, sin que pueda transferirse su ejercicio.
+
+Si fuera necesario el desplazamiento previo de los adoptantes, guardadores o acogedores al país de origen del adoptado, en los casos de adopción o acogimiento internacional, se tendrá derecho, además, a un permiso de hasta dos meses de duración, percibiendo durante este periodo exclusivamente las retribuciones básicas.
+
+Con independencia del permiso de hasta dos meses previsto en el párrafo anterior y para el supuesto contemplado en dicho párrafo, el permiso por adopción, guarda con fines de adopción o acogimiento, tanto temporal como permanente, podrá iniciarse hasta cuatro semanas antes de la resolución judicial por la que se constituya la adopción o la decisión administrativa o judicial de acogimiento.
+
+Los supuestos de adopción, guarda con fines de adopción o acogimiento, tanto temporal como permanente, previstos en este artículo serán los que así se establezcan en el Código Civil o en las leyes civiles de las comunidades autónomas que los regulen, debiendo tener el acogimiento temporal una duración no inferior a un año.
+
+c) Permiso parental para el cuidado de hijo, hija o menor acogido por tiempo superior a un año, hasta el momento en que el menor cumpla ocho años: no tendrá carácter retribuido y tendrá una duración no superior a ocho semanas, continuas o discontinuas, podrá disfrutarse a tiempo completo, o en régimen de jornada a tiempo parcial, cuando las necesidades del servicio lo permitan y conforme a los términos que reglamentariamente se establezcan.
+
+Este permiso constituye un derecho individual de las personas progenitoras, adoptantes o acogedoras, hombres o mujeres, sin que pueda transferirse su ejercicio.
+
+Cuando las necesidades del servicio lo permitan, corresponderá a la persona progenitora, adoptante o acogedora especificar la fecha de inicio y fin del disfrute o, en su caso, de los períodos de disfrute, debiendo comunicarlo a la Administración con una antelación de quince días y realizándose por semanas completas.
+
+Cuando concurran en ambas personas progenitoras, adoptantes, o acogedoras, por el mismo sujeto y hecho causante, las circunstancias necesarias para tener derecho a este permiso en los que el disfrute del permiso parental en el período solicitado altere seriamente el correcto funcionamiento de la unidad de la administración en la que ambas presten servicios, esta podrá aplazar la concesión del permiso por un período razonable, justificándolo por escrito y después de haber ofrecido una alternativa de disfrute más flexible.
+
+## Ficha `sub_div_066` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:f4844536cd66 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+d) Permiso por razón de violencia de género o de violencia sexual sobre la mujer funcionaria: las faltas de asistencia de las funcionarias víctimas de violencia de género o de violencia sexual, totales o parciales, tendrán la consideración de justificadas por el tiempo y en las condiciones en que así lo determinen los servicios sociales de atención o de salud según proceda.
+
+Asimismo, las funcionarias víctimas de violencia sobre la mujer o de violencia sexual, para hacer efectiva su protección o su derecho de asistencia social integral, tendrán derecho a la reducción de la jornada con disminución proporcional de la retribución, o la reordenación del tiempo de trabajo, a través de la adaptación del horario, de la aplicación del horario flexible o de otras formas de ordenación del tiempo de trabajo que sean aplicables, en los términos que para estos supuestos establezca el plan de igualdad de aplicación o, en su defecto, la Administración pública competente en cada caso.
+
+En el supuesto enunciado en el párrafo anterior, la funcionaria pública mantendrá sus retribuciones íntegras cuando reduzca su jornada en un tercio o menos.
+
+e) Permiso por cuidado de hijo menor, afectado por cáncer u otra enfermedad grave: el funcionario tendrá derecho, siempre que ambas personas progenitoras, adoptantes, guardadoras con fines de adopción o acogedoras de carácter permanente trabajen, o cuando exista una única persona progenitora en el supuesto de monoparentalidad, a una reducción de la jornada de trabajo de al menos la mitad de la duración de aquélla, percibiendo las retribuciones íntegras con cargo a los presupuestos del órgano o entidad donde venga prestando sus servicios, para el cuidado, durante la hospitalización o tratamiento continuado, del hijo o hija menor de edad, afectado por cáncer o por cualquier otra enfermedad grave que requiera cuidado directo, continuo y permanente acreditado por el informe del servicio público de salud u órgano administrativo sanitario de la comunidad autónoma o, en su caso, de la entidad sanitaria concertada correspondiente y, como máximo, hasta que el hijo o persona que hubiere sido objeto de acogimiento permanente o guarda con fines de adopción cumpla los 23 años. A estos efectos, el mero cumplimiento de los 18 años del hijo o del menor sujeto a acogimiento permanente o a guarda con fines de adopción, no será causa de extinción de la reducción de la jornada, si se mantiene la necesidad de cuidado directo, continuo y permanente.
+
+No obstante, cumplidos los 18 años, se podrá reconocer el derecho a la reducción de jornada hasta que la persona a su cargo cumpla los 23 años en los supuestos en que el padecimiento del cáncer o enfermedad grave haya sido diagnosticado antes de alcanzar la mayoría de edad, siempre que en el momento de la solicitud se acrediten los requisitos establecidos en los párrafos anteriores, salvo la edad.
+
+Asimismo, se mantendrá el derecho a esta reducción de jornada hasta que la persona a su cargo cumpla 26 años si, antes de alcanzar los 23 años, acreditara, además, un grado de discapacidad igual o superior al 65 por ciento.
+
+Cuando concurran en ambas personas progenitoras, adoptantes, guardadoras con fines de adopción o acogedoras de carácter permanente, por el mismo sujeto y hecho causante, las circunstancias necesarias para tener derecho a este permiso o, en su caso, puedan tener la condición de beneficiarias de la prestación establecida para este fin en el Régimen de la Seguridad Social que les sea de aplicación, el funcionario o funcionaria tendrá derecho a la percepción de las retribuciones íntegras durante el tiempo que dure la reducción de su jornada de trabajo, siempre que la otra persona progenitora, adoptante o guardadora con fines de adopción o acogedora de carácter permanente, sin perjuicio del derecho a la reducción de jornada que le corresponda, no cobre sus retribuciones íntegras en virtud de este permiso o como beneficiaria de la prestación establecida para este fin en el Régimen de la Seguridad Social que le sea de aplicación. En caso contrario, sólo se tendrá derecho a la reducción de jornada, con la consiguiente reducción de retribuciones.
+
+No obstante lo anterior, excepcionalmente cuando la persona a cargo se encuentre en situación de gran discapacidad o tenga reconocido el grado III de dependencia que requiera cuidados directos, continuos y permanentes, el derecho a la reducción de jornada podrá prorrogarse más allá de los límites de edad previstos, mientras persista la necesidad de cuidado debidamente acreditada y se mantenga la convivencia con la persona beneficiaria del permiso.
+
+Asimismo, en estos supuestos de especial intensidad asistencial, ambos progenitores, adoptantes, guardadores con fines de adopción o acogedores de carácter permanente, excepcionalmente podrán compartir el porcentaje de reducción de jornada hasta el máximo de 100% entre las dos personas titulares del permiso, de forma simultánea y proporcional al tiempo de reducción asumido por cada uno de ellos, con independencia de su estado civil, con el fin de favorecer la corresponsabilidad en el cuidado sin verse obligados a renunciar ninguno de ellos a su actividad laboral.
+
+Cuando en una misma unidad familiar exista más de una persona a cargo que cumpla los requisitos previstos para generar este derecho, podrá reconocerse el permiso a ambas personas progenitoras, adoptantes, guardadoras con fines de adopción o acogedoras de carácter permanente, siempre que cada una cumpla individualmente los requisitos exigidos y el permiso se refiera al cuidado de personas distintas.
+
+Asimismo, en el supuesto de que ambos presten servicios en el mismo órgano o entidad, ésta podrá limitar su ejercicio simultáneo por razones fundadas en el correcto funcionamiento del servicio.
+
+Cuando la persona enferma contraiga matrimonio o constituya una pareja de hecho, tendrá derecho al permiso quien sea su cónyuge o pareja de hecho, siempre que acredite las condiciones para ser beneficiario.
+
+En los casos de nulidad, separación, divorcio del matrimonio o extinción de la pareja de hecho, así como cuando se acredite ser víctima de violencia de género, este derecho será reconocido a la persona funcionaria progenitora, adoptante, guardadora o acogedora que conviva con la persona enferma, siempre que se cumplan el resto de los requisitos exigidos. Si ambas personas progenitoras, adoptantes, guardadoras o acogedoras tuvieran derecho al permiso, este podrá ser reconocido a favor de la persona determinada de común acuerdo. A falta de acuerdo y de previsión judicial expresa, se atribuirá el disfrute del permiso a aquella a quien se conceda la custodia del menor y, si esta fuese compartida, a quien la tenga asumida en el periodo correspondiente.
+
+Reglamentariamente se establecerán las condiciones y supuestos en los que esta reducción de jornada se podrá acumular en jornadas completas.
+
+## Ficha `sub_div_067` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:e6e88124c98c · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+f) Para hacer efectivo su derecho a la protección y a la asistencia social integral, los funcionarios que hayan sufrido daños físicos o psíquicos como consecuencia de la actividad terrorista, su cónyuge o persona con análoga relación de afectividad, y los hijos de los heridos y fallecidos, siempre que ostenten la condición de funcionarios y de víctimas del terrorismo de acuerdo con la legislación vigente, así como los funcionarios amenazados en los términos del artículo 5 de la Ley 29/2011, de 22 de septiembre, de Reconocimiento y Protección Integral a las Víctimas del Terrorismo, previo reconocimiento del Ministerio del Interior o de sentencia judicial firme, tendrán derecho a la reducción de la jornada con disminución proporcional de la retribución, o a la reordenación del tiempo de trabajo, a través de la adaptación del horario, de la aplicación del horario flexible o de otras formas de ordenación del tiempo de trabajo que sean aplicables, en los términos que establezca la Administración competente en cada caso.
+
+Dichas medidas serán adoptadas y mantenidas en el tiempo en tanto que resulten necesarias para la protección y asistencia social integral de la persona a la que se concede, ya sea por razón de las secuelas provocadas por la acción terrorista, ya sea por la amenaza a la que se encuentra sometida, en los términos previstos reglamentariamente.
+
+2. El permiso por nacimiento, y por adopción, por guarda con fines de adopción, o acogimiento, tanto temporal como permanente, además de lo dispuesto en las letras a) y b) del apartado anterior, se disfrutarán conforme a las siguientes reglas.
+
+1.ª En el supuesto de discapacidad del hijo o hija en el nacimiento, adopción, en situación de guarda con fines de adopción o de acogimiento, el permiso a que se refieren las letras a) y b) del apartado 1 tendrá una duración adicional de dos semanas, una para cada una de las personas progenitoras, adoptantes, acogedores o guardadores. Igual ampliación procederá en el supuesto de nacimiento, adopción, guarda con fines de adopción o acogimiento múltiple por cada hijo o hija distinta del primero. En caso de haber una única persona progenitora, adoptante, acogedora o guardadora, esta podrá disfrutar de las ampliaciones completas previstas en este apartado para el caso de familias con dos personas progenitoras, adoptantes, acogedoras o guardadoras.
+
+2.ª Las seis semanas de descanso obligatorio previstas en el ordinal 1.º de las letras a) y b) del apartado 1 deberán disfrutarse ininterrumpidas tras el hecho causante y a jornada completa.
+
+Las semanas de descanso acumulado o interrumpido, así como las semanas de cuidado del menor previstas en los ordinales 2.º y 3.º de dichas letras podrán disfrutarse a jornada completa o a tiempo parcial, cuando las necesidades del servicio lo permitan, y en los términos que reglamentariamente se determinen, conforme a las reglas establecidas en el presente artículo.
+
+3.ª En el caso del disfrute interrumpido del permiso previsto en los ordinales 2.º y 3.º de las letras a) y b) del apartado 1, se requerirá, para cada período de disfrute, un preaviso de al menos quince días y se realizará por semanas completas.
+
+4.ª En el caso de las semanas de cuidado del menor a que se refiere el ordinal 3.º de las letras a) y b) del apartado 1, cuando concurran en ambas personas progenitoras, adoptantes, acogedoras o guardadoras, por el mismo sujeto y hecho causante, y el período solicitado altere seriamente el correcto funcionamiento de la unidad de la administración en la que ambas presten servicios, esta podrá aplazar la concesión del permiso por un período razonable, justificándolo por escrito y después de haber ofrecido una alternativa de disfrute más flexible.
+
+5.ª Durante el disfrute de este permiso, una vez finalizado el período de descanso obligatorio, se podrá participar en los cursos de formación que convoque la Administración.
+
+6.ª En caso de fallecimiento de uno de los progenitores, adoptantes, acogedores o guardadores, el otro progenitor, adoptante, acogedor o guardador podrá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso.
+
+7.ª El tiempo transcurrido durante el disfrute de estos permisos se computará como de servicio efectivo a todos los efectos, garantizándose la plenitud de derechos económicos de las personas funcionarias que disfruten de estos permisos durante todo el periodo de duración del permiso, y, en su caso, durante los periodos posteriores al disfrute de este, si de acuerdo con la normativa aplicable, el derecho a percibir algún concepto retributivo se determina en función del periodo de disfrute del permiso.
+
+8.ª Los funcionarios que hayan hecho uso del permiso por nacimiento, adopción, guarda con fines de adopción o acogimiento, tanto temporal como permanente, tendrán derecho, una vez finalizado el periodo de permiso, a reintegrarse a su puesto de trabajo en términos y condiciones que no les resulten menos favorables al disfrute del permiso, así como a beneficiarse de cualquier mejora en las condiciones de trabajo a las que hubieran podido tener derecho durante su ausencia.
+
+## Ficha `sub_div_068` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:4dc2ac840494 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Se modifica por el art. 2.2 del Real Decreto-ley 42/2026, de 24 de noviembre. Ref. BOE-A-2026-24700 Se modifica la letra e) por la disposición final 11 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#df-11 Se modifican las letras a), b), c) y g) por el art. 2.2 del Real Decreto-ley 9/2025, de 29 de julio. Ref. BOE-A-2025-15741 Téngase en cuenta la disposición transitoria única del citado Real Decreto-ley en cuanto a la aplicación a hechos causantes anteriores a la entrada en vigor y a la forma de solicitud. Se modifica la letra d) por la disposición final 10.1 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-10 Se añade la letra g) por el art. 128.2 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a1-40 Se modifica la letra e) por la disposición final 4 del Real Decreto-ley 2/2023, de 16 de marzo. Ref. BOE-A-2023-6967#df-4 Téngase en cuenta, para la reducción de jornada extinguida por cumplir 23 años, lo dispuesto en la disposición transitoria 5 del citado Real Decreto-ley. Ref. BOE-A-2023-6967#dt-5 Se modifican las letras a), c) y d) por la disposición final 16.3 a 5 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se modifica la rúbrica y la letra d), con efectos desde el 7 de octubre de 2022, por la disposición final 15.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-15 Se modifica la letra e) por la disposición final 26 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653 Redactada conforme a la corrección de errores publicada en BOE núm. 125, de 26 de mayo de 2022. Ref. BOE-A-2022-8562 Se modifican los apartados b) y c) por la disposición final 37.2 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-38 Se modifican los apartados a) a d), con efectos de 1 de abril de 2019, por el art. 3.3 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a3 Téngase en cuenta que la modificación del apartado c) se aplicará paulatinamente en la forma establecida por la disposición transitoria novena de la presente norma, añadida por el art. 3.4 del citado Real Decreto-ley 6/2019. Se modifica el primer párrafo de la letra c) por la disposición final 38.3 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-39 Redactada la letra e) conforme a la corrección de errores publicada en BOE núm. 278, de 20 de noviembre de 2015. Ref. BOE-A-2015-12525.
+
+## Ficha `sub_div_069` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
+<!-- hash:e91c678eb4a3 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:08:31.019018 -->
+
+Artículo 50. Vacaciones de los funcionarios públicos.
+1. Los funcionarios públicos tendrán derecho a disfrutar, durante cada año natural, de unas vacaciones retribuidas de veintidós días hábiles, o de los días que correspondan proporcionalmente si el tiempo de servicio durante el año fue menor.
+A los efectos de lo previsto en el presente artículo, no se considerarán como días hábiles los sábados, sin perjuicio de las adaptaciones que se establezcan para los horarios especiales.
+2. Cuando las situaciones de permiso de maternidad, incapacidad temporal, riesgo durante la lactancia o riesgo durante el embarazo impidan iniciar el disfrute de las vacaciones dentro del año natural al que correspondan, o una vez iniciado el periodo vacacional sobreviniera una de dichas situaciones, el periodo vacacional se podrá disfrutar aunque haya terminado el año natural a que correspondan y siempre que no hayan transcurrido más de dieciocho meses a partir del final del año en que se hayan originado.
+3. El período de vacaciones anuales retribuidas de los funcionarios públicos no puede ser sustituido por una cuantía económica. En los casos de renuncia voluntaria deberá garantizarse en todo caso el disfrute de las vacaciones devengadas.
+No obstante lo anterior, en los casos de conclusión de la relación de servicios de los funcionarios públicos por causas ajenas a la voluntad de estos, tendrán derecho a solicitar el abono de una compensación económica por las vacaciones devengadas y no disfrutadas; y en particular, en los casos de jubilación por incapacidad permanente o por fallecimiento, hasta un máximo de dieciocho meses.
+Se añade el apartado 3 por la disposición final 37.3 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-38
