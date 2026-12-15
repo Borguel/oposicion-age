@@ -56,3 +56,102 @@
   font-style: italic;
   margin: 8px 0 16px;
 }
+
+
+/* Tarjeta de segmento (/blog/): toda la tarjeta es pulsable gracias a un
+   enlace estirado sobre el título; los atajos por oposición quedan por
+   encima (z-index) para seguir siendo pulsables por separado. */
+.blog-card--segmento {
+  position: relative;
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+.blog-card--segmento:hover,
+.blog-card--segmento:focus-within {
+  border-color: var(--age-primary);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+.blog-card-enlace {
+  text-decoration: none;
+  color: inherit;
+}
+.blog-card-enlace::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.blog-card-enlace:focus-visible {
+  outline: none;
+}
+.blog-card--segmento:focus-within {
+  outline: 2px solid var(--age-primary);
+  outline-offset: 2px;
+}
+.blog-card-atajos {
+  margin-top: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Fila de oposiciones al principio de cada blog de segmento. */
+.blog-opos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 16px 0 8px;
+}
+.blog-opos-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border: 1px solid var(--age-border);
+  border-radius: 14px;
+  background: var(--age-card);
+  color: var(--age-ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.blog-opos-tile:hover,
+.blog-opos-tile:focus-visible {
+  border-color: var(--age-primary);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+.blog-opos-nivel {
+  align-self: flex-start;
+  background: var(--age-primary-soft);
+  color: var(--age-primary-dark, var(--age-ink));
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.blog-opos-nombre {
+  font-size: 17px;
+  font-weight: 700;
+}
+.blog-opos-desc {
+  font-size: 13.5px;
+  color: var(--age-ink-soft);
+  line-height: 1.45;
+}
+.blog-opos-ir {
+  margin-top: auto;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--age-primary-dark, var(--age-primary));
+}
+
+/* .guia-wrap pinta todos los enlaces con el color de marca: las tarjetas
+   (título del segmento y tarjetas de oposición) conservan el texto oscuro. */
+.guia-wrap a.blog-card-enlace,
+.guia-wrap a.blog-opos-tile {
+  color: var(--age-ink);
+  text-decoration: none;
+}
+.guia-wrap a.blog-opos-tile .blog-opos-nivel { color: var(--age-primary-dark, var(--age-ink)); }
+.guia-wrap a.blog-opos-tile .blog-opos-desc { color: var(--age-ink-soft); }
+.guia-wrap a.blog-opos-tile .blog-opos-ir { color: var(--age-primary-dark, var(--age-primary)); }
+.blog-card-atajos a { text-decoration: none; }

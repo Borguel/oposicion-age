@@ -246,3 +246,15 @@ def test_las_paginas_de_justicia_cargan_iconos_y_menu():
     for r in _paginas():
         t = open(r, encoding="utf-8").read()
         assert "/assets/auth.js" in t and "/assets/iconos-pagina.js" in t, r
+
+
+def test_el_selector_del_blog_tiene_tarjetas_pulsables_y_los_segmentos_muestran_sus_oposiciones():
+    selector = open(os.path.join(FRONT, "blog", "index.html"), encoding="utf-8").read()
+    assert selector.count('class="blog-card-enlace') == 2
+    assert 'href="/blog/administracion-del-estado/"' in selector and 'href="/blog/justicia/"' in selector
+    for segmento in ("justicia", "administracion-del-estado"):
+        t = open(os.path.join(FRONT, "blog", segmento, "index.html"), encoding="utf-8").read()
+        tarjetas = re.findall(r'data-filtro-enlace="([A-Z]+)"', t)
+        assert len(tarjetas) == 3, segmento
+        for clave in tarjetas:  # cada tarjeta de oposición apunta a un filtro que existe
+            assert f'data-filtro-oposicion="{clave}"' in t, (segmento, clave)

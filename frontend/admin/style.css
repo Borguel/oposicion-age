@@ -187,7 +187,8 @@
 }
 .admin-header h1 { font-size: 1.5rem; line-height: 1.15; margin: 0; flex: 1 1 auto; }
 .admin-header-op { display: flex; align-items: center; gap: 10px; }
-.admin-header-op label { font-size: 12px; font-weight: 700; color: var(--age-ink-soft); text-transform: uppercase; letter-spacing: 0.03em; }
+.admin-header-op label,
+.admin-header-op-lbl { font-size: 12px; font-weight: 700; color: var(--age-ink-soft); text-transform: uppercase; letter-spacing: 0.03em; }
 
 /* Selector de oposición: nativo pero sin cromado del SO (appearance: none +
    chevron propio en SVG) para que combine con el resto de controles age-*. */
@@ -211,6 +212,41 @@
   cursor: pointer;
   transition: border-color 0.15s var(--age-ease), box-shadow 0.15s var(--age-ease);
 }
+/* Selector de oposición en grupos plegables (Administración del Estado /
+   Justicia / Otras): un botón con el mismo aspecto que el antiguo desplegable
+   y un panel debajo. */
+.admin-oppicker { position: relative; }
+.admin-oppicker-btn { text-align: left; max-width: 230px; min-width: 170px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.admin-oppicker-btn.sin-elegir { color: var(--age-ink-soft); border-color: var(--age-primary); }
+.admin-oppicker-panel {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 60;
+  width: 280px; max-width: calc(100vw - 32px);
+  background: var(--age-card); border: 1.5px solid var(--age-border); border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16); padding: 6px;
+}
+.admin-oppicker-panel[hidden] { display: none; }
+.admin-opgrupo { border-radius: 12px; }
+.admin-opgrupo + .admin-opgrupo { margin-top: 2px; }
+.admin-opgrupo summary {
+  list-style: none; cursor: pointer; padding: 10px 12px; border-radius: 12px;
+  font-size: 13.5px; font-weight: 700; color: var(--age-ink);
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.admin-opgrupo summary::-webkit-details-marker { display: none; }
+.admin-opgrupo summary::after { content: "›"; font-size: 18px; line-height: 1; transition: transform 0.15s var(--age-ease); }
+.admin-opgrupo[open] summary::after { transform: rotate(90deg); }
+.admin-opgrupo summary:hover, .admin-opgrupo summary:focus-visible { background: var(--age-primary-soft); outline: none; }
+.admin-opgrupo-items { display: flex; flex-direction: column; padding: 2px 6px 8px 14px; gap: 2px; }
+.admin-opitem {
+  text-align: left; border: 0; background: transparent; cursor: pointer;
+  font: inherit; font-size: 13.5px; color: var(--age-ink); padding: 9px 12px; border-radius: 10px;
+}
+.admin-opitem:hover, .admin-opitem:focus-visible { background: var(--age-primary-soft); outline: none; }
+.admin-opitem.activo { font-weight: 700; background: var(--age-primary-soft); }
+.admin-elegir-opo { max-width: 460px; }
+.admin-elegir-opo h3 { margin: 0 0 4px; }
+.admin-opgrupos { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+.admin-opgrupos .admin-opgrupo { border: 1px solid var(--age-border); }
 .admin-oposicion:hover { border-color: var(--age-primary); }
 .admin-oposicion:focus-visible {
   outline: none;
@@ -989,6 +1025,9 @@ tr.sis-opt .sis-punto { background: #d9a300; }
 @media (max-width: 560px) {
   .admin-header-op { width: 100%; justify-content: space-between; }
   .admin-oposicion { max-width: none; flex: 1; }
+  .admin-oppicker { flex: 1; }
+  .admin-oppicker-btn { max-width: none; width: 100%; }
+  .admin-oppicker-panel { width: 100%; }
   .admin-filtros .age-input { max-width: none; flex-basis: 100%; }
   .admin-filtros .age-btn { flex: 1 1 auto; }
   .admin-hero-grid { grid-template-columns: 1fr; }

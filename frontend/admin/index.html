@@ -85,13 +85,14 @@
         </button>
         <h1 id="admin-titulo">Dashboard</h1>
         <div class="admin-header-op">
-          <label for="admin-oposicion">Gestionando</label>
-          <select id="admin-oposicion" class="age-input admin-oposicion" aria-label="Oposición que se gestiona">
-            <option value="AGE">AGE</option>
-            <option value="GACE">GACE</option>
-            <option value="AUXILIAR">Auxiliar</option>
-            <option value="METRO">Metro</option>
-          </select>
+          <span class="admin-header-op-lbl" id="admin-oposicion-lbl">Gestionando</span>
+          <input type="hidden" id="admin-oposicion" value="" />
+          <div class="admin-oppicker" id="admin-oppicker">
+            <button type="button" class="admin-oposicion admin-oppicker-btn sin-elegir" id="admin-oppicker-btn" aria-haspopup="true" aria-expanded="false" aria-controls="admin-oppicker-panel" aria-labelledby="admin-oposicion-lbl admin-oppicker-txt">
+              <span id="admin-oppicker-txt">Elegir oposición</span>
+            </button>
+            <div class="admin-oppicker-panel" id="admin-oppicker-panel" hidden></div>
+          </div>
         </div>
       </header>
 

@@ -242,3 +242,19 @@ def test_las_oposiciones_de_justicia_son_publicas_y_metro_sigue_oculta(client, d
     from oposiciones import OPOSICIONES
     for oid in ("AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"):
         assert not OPOSICIONES[oid].get("oculta")
+
+
+def test_un_admin_ve_todas_las_oposiciones_incluidas_las_ocultas_y_las_no_activadas(client, db, usuario_autenticado):
+    usuario_autenticado(admin=True, email_verified=True)
+    sembrar_usuario_activo(db, "u1", plan="premium", oposicion="AGE")
+    datos = client.get("/oposiciones-disponibles", headers={"Authorization": "Bearer x"}).get_json()
+    ids = {o["id"] for o in datos["oposiciones"]}
+    assert ids == {"AGE", "GACE", "AUXILIAR", "METRO", "AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"}
+    assert datos["alguna_activada"] is True
+
+
+def test_un_usuario_normal_con_solo_age_no_ve_justicia_ni_metro(client, db, usuario_autenticado):
+    usuario_autenticado(email_verified=True)
+    sembrar_usuario_activo(db, "u1", plan="premium", oposicion="AGE")
+    ids = {o["id"] for o in client.get("/oposiciones-disponibles", headers={"Authorization": "Bearer x"}).get_json()["oposiciones"]}
+    assert ids == {"AGE"}

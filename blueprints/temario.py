@@ -55,7 +55,12 @@ def _oposiciones_visibles_para_la_peticion():
     identidad = obtener_identidad_desde_token(request)
     if not identidad:
         return publicas, False
-    uid = identidad[0]
+    uid, _email, es_admin = identidad
+    if es_admin:
+        # El administrador ve TODAS (incluida Metro, oculta, y las que no
+        # haya activado): para probar y dar soporte. Sus herramientas ya no
+        # piden plan (requiere_plan), solo faltaba poder elegirlas.
+        return set(OPOSICIONES), True
     doc = db.collection("usuarios").document(uid).get()
     activadas = set((doc.to_dict() or {}).get("suscripciones", {}).keys()) if doc.exists else set()
     activadas_publicas = activadas & publicas

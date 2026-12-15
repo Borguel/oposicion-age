@@ -35,8 +35,102 @@ function escapeHtml(texto) {
   return div.innerHTML;
 }
 
+// Oposiciones que se pueden gestionar, agrupadas como en el resto de la web
+// (Administración del Estado / Justicia). El admin las ve TODAS, también las
+// ocultas (Metro). Única fuente para el selector de la cabecera y para los
+// filtros y formularios que listan oposiciones.
+const OPOSICIONES_ADMIN = [
+  { grupo: "Administración del Estado", items: [["AGE", "Administrativo (AGE)"], ["GACE", "GACE"], ["AUXILIAR", "Auxiliar"]] },
+  { grupo: "Justicia", items: [["GESTION_PROCESAL", "Gestión Procesal"], ["TRAMITACION_PROCESAL", "Tramitación Procesal"], ["AUXILIO_JUDICIAL", "Auxilio Judicial"]] },
+  { grupo: "Otras", items: [["METRO", "Metro de Madrid"]] },
+];
+const ETIQUETA_OPOSICION_ADMIN = Object.fromEntries(OPOSICIONES_ADMIN.flatMap((g) => g.items));
+
+function opcionesOposicionHtml() {
+  return OPOSICIONES_ADMIN.flatMap((g) => g.items).map(([id, nombre]) => `<option value="${id}">${nombre}</option>`).join("");
+}
+
+// Sin oposición por defecto: hasta que el admin elige una, devuelve "" y los
+// paneles que dependen de ella piden que se elija (ver pedirOposicion).
 function oposicionActual() {
-  return document.getElementById("admin-oposicion")?.value || "AGE";
+  return document.getElementById("admin-oposicion")?.value || "";
+}
+
+const PESTANAS_CON_OPOSICION = { temario: "el temario", preguntas: "las preguntas", analitica: "la analítica" };
+
+// Grupos plegables (Administración del Estado / Justicia / Otras): se abre uno
+// y dentro se elige la oposición. Lo usan el selector de la cabecera y el
+// aviso «elige una oposición».
+function gruposOposicionHtml() {
+  const actual = oposicionActual();
+  return OPOSICIONES_ADMIN.map((g) => `
+    <details class="admin-opgrupo" ${g.items.some(([id]) => id === actual) ? "open" : ""}>
+      <summary>${escapeHtml(g.grupo)}</summary>
+      <div class="admin-opgrupo-items">
+        ${g.items.map(([id, nombre]) => `<button type="button" class="admin-opitem ${id === actual ? "activo" : ""}" data-admin-op="${id}">${escapeHtml(nombre)}</button>`).join("")}
+      </div>
+    </details>`).join("");
+}
+
+function elegirOposicionAdmin(id) {
+  const input = document.getElementById("admin-oposicion");
+  if (!input || input.value === id) { cerrarSelectorOposicion(); return; }
+  input.value = id;
+  actualizarTextoSelectorOposicion();
+  cerrarSelectorOposicion();
+  input.dispatchEvent(new Event("change"));
+}
+
+function actualizarTextoSelectorOposicion() {
+  const txt = document.getElementById("admin-oppicker-txt");
+  const id = oposicionActual();
+  if (txt) txt.textContent = id ? (ETIQUETA_OPOSICION_ADMIN[id] || id) : "Elegir oposición";
+  document.getElementById("admin-oppicker-btn")?.classList.toggle("sin-elegir", !id);
+}
+
+function cerrarSelectorOposicion() {
+  const panel = document.getElementById("admin-oppicker-panel");
+  const btn = document.getElementById("admin-oppicker-btn");
+  if (panel) panel.hidden = true;
+  btn?.setAttribute("aria-expanded", "false");
+}
+
+function alternarSelectorOposicion() {
+  const panel = document.getElementById("admin-oppicker-panel");
+  const btn = document.getElementById("admin-oppicker-btn");
+  if (!panel || !btn) return;
+  const abrir = panel.hidden;
+  if (abrir) panel.innerHTML = gruposOposicionHtml();
+  panel.hidden = !abrir;
+  btn.setAttribute("aria-expanded", String(abrir));
+}
+
+function iniciarSelectorOposicion() {
+  actualizarTextoSelectorOposicion();
+  document.getElementById("admin-oppicker-btn")?.addEventListener("click", alternarSelectorOposicion);
+  document.addEventListener("click", (e) => {
+    const item = e.target.closest?.("[data-admin-op]");
+    if (item) { elegirOposicionAdmin(item.dataset.adminOp); return; }
+    if (!e.target.closest?.("#admin-oppicker")) cerrarSelectorOposicion();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { cerrarSelectorOposicion(); }
+  });
+}
+
+// Si la pestaña depende de la oposición y aún no hay ninguna elegida, pinta
+// el aviso (con los mismos grupos plegables) y devuelve true.
+function pedirOposicion(pestana) {
+  if (!(pestana in PESTANAS_CON_OPOSICION) || oposicionActual()) return false;
+  const panel = document.getElementById(`panel-${pestana}`);
+  if (!panel) return false;
+  panel.innerHTML = `
+    <div class="age-card admin-elegir-opo">
+      <h3>Elige una oposición</h3>
+      <p class="admin-reporte-meta">Para ver ${PESTANAS_CON_OPOSICION[pestana]} elige primero la oposición. Pulsa un grupo para ver las que contiene.</p>
+      <div class="admin-opgrupos">${gruposOposicionHtml()}</div>
+    </div>`;
+  return true;
 }
 
 function fechaCorta(valor) {
@@ -378,6 +472,7 @@ function activarPestana(nombre) {
   const titulo = document.getElementById("admin-titulo");
   if (titulo) titulo.textContent = TITULO_POR_PESTANA[nombre] || nombre;
   cerrarSidebar();
+  if (pedirOposicion(nombre)) return;
   RENDERS[nombre]();
 }
 
@@ -1459,9 +1554,9 @@ const CATALOGO_OPOSICIONES_PLANES = [
   { id: "GACE", nombre: "GACE — Gestión de la Administración Civil" },
   { id: "AUXILIAR", nombre: "Auxiliar Administrativo del Estado" },
   { id: "METRO", nombre: "Metro de Madrid (oculta)" },
-  { id: "AUXILIO_JUDICIAL", nombre: "Auxilio Judicial — Justicia C2 (oculta)" },
-  { id: "TRAMITACION_PROCESAL", nombre: "Tramitación Procesal — Justicia C1 (oculta)" },
-  { id: "GESTION_PROCESAL", nombre: "Gestión Procesal — Justicia A2 (oculta)" },
+  { id: "AUXILIO_JUDICIAL", nombre: "Auxilio Judicial — Justicia C2" },
+  { id: "TRAMITACION_PROCESAL", nombre: "Tramitación Procesal — Justicia C1" },
+  { id: "GESTION_PROCESAL", nombre: "Gestión Procesal — Justicia A2" },
 ];
 
 const ESTADO_SUSCRIPCION_LABEL = {
@@ -1502,7 +1597,7 @@ async function renderIngresos() {
         <option value="regalo_temporal">Regalados (temporal)</option>
       </select>
       <select id="i-plan" class="age-input" aria-label="Filtrar por plan"><option value="">Todos los planes</option><option value="basico">Básico</option><option value="premium">Premium</option></select>
-      <select id="i-oposicion" class="age-input" aria-label="Filtrar por oposición"><option value="">Todas las oposiciones</option><option value="AGE">AGE</option><option value="GACE">GACE</option><option value="AUXILIAR">Auxiliar</option></select>
+      <select id="i-oposicion" class="age-input" aria-label="Filtrar por oposición"><option value="">Todas las oposiciones</option>${opcionesOposicionHtml()}</select>
       <button class="age-btn age-btn-primary admin-filtros-btn" id="i-aplicar">Buscar</button>
       <button class="age-btn age-btn-outline admin-filtros-btn" id="i-csv">${icono("descargar", 15)} CSV</button>
     </div>
@@ -2437,9 +2532,7 @@ async function renderCalidadIA() {
         <label style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;">Oposición
           <select id="ia-oposicion" class="age-input" style="max-width:160px;">
             <option value="todas">Todas</option>
-            <option value="AGE">AGE</option>
-            <option value="GACE">GACE</option>
-            <option value="AUXILIAR">Auxiliar</option>
+            ${opcionesOposicionHtml()}
           </select>
         </label>
         <input type="search" id="ia-buscar" class="age-input" placeholder="Buscar por tema o motivo…" style="flex:1;min-width:200px;" aria-label="Buscar por tema o motivo">
@@ -2605,7 +2698,7 @@ function _formCamposAvisoHtml(prefix, v = {}) {
   // vez -- se publica una sola vez y llega a las páginas/usuarios de
   // todas las marcadas.
   const oposicionesMarcadas = v.oposiciones || (v.oposicion ? [v.oposicion] : []);
-  const checkboxesOposicion = [["AGE", "AGE"], ["GACE", "GACE"], ["AUXILIAR", "Auxiliar"]]
+  const checkboxesOposicion = OPOSICIONES_ADMIN.filter((g) => g.grupo !== "Otras").flatMap((g) => g.items)
     .map(([val, etiqueta]) => `
         <label class="avf-checkbox">
           <input type="checkbox" class="${prefix}-oposicion" value="${val}" ${oposicionesMarcadas.includes(val) ? "checked" : ""} />
@@ -3531,7 +3624,12 @@ document.addEventListener("DOMContentLoaded", async () => {
     b.addEventListener("click", () => activarPestana(ultimaPestanaPorGrupo[grupoId] || visibles[0]));
   });
 
-  document.getElementById("admin-oposicion").addEventListener("change", () => { temaSeleccionado = null; RENDERS[pestanaActual](); });
+  iniciarSelectorOposicion();
+  document.getElementById("admin-oposicion").addEventListener("change", () => {
+    temaSeleccionado = null;
+    if (pedirOposicion(pestanaActual)) return;
+    RENDERS[pestanaActual]();
+  });
   activarPestana(primeraPestanaVisible || "dashboard");
   marcarContenidoListo();
 });

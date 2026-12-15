@@ -2727,3 +2727,17 @@ def test_el_listado_de_avisos_indica_si_la_fecha_esta_confirmada(client, db):
     with _como():
         avisos = {a["id"]: a for a in client.get("/admin/api/avisos-oficiales?estado=pendiente", headers=_AUTH).get_json()["avisos"]}
     assert avisos["web"]["fecha_confirmada"] is False and avisos["viejo"]["fecha_confirmada"] is True
+
+
+def test_el_panel_admin_gestiona_el_temario_y_el_resumen_de_las_oposiciones_de_justicia(client, db):
+    for coleccion in ("Temario Gestión Procesal", "Temario Tramitación Procesal", "Temario Auxilio Judicial"):
+        db.sembrar((coleccion, "bloque_01"), {"titulo": "Bloque 1"})
+        db.sembrar((coleccion, "bloque_01", "temas", "tema_01"), {"titulo": "Tema 1"})
+        db.sembrar((coleccion, "bloque_01", "temas", "tema_01", "subbloques", "sub_1"), {"texto": "Texto", "titulo": "T"})
+    with _como():
+        for op in ("GESTION_PROCESAL", "TRAMITACION_PROCESAL", "AUXILIO_JUDICIAL"):
+            r = client.get(f"/admin/api/temario/{op}", headers=_AUTH)
+            assert r.status_code == 200, op
+            assert r.get_json()["bloques"], op
+            assert client.get(f"/admin/api/resumen?oposicion={op}", headers=_AUTH).status_code == 200, op
+            assert client.get(f"/admin/api/banco-preguntas?oposicion={op}", headers=_AUTH).status_code == 200, op

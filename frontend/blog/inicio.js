@@ -21,10 +21,24 @@
     });
   });
 
-  // Enlace directo a una oposición: /blog/justicia/#AUXILIO abre el listado ya filtrado.
-  const deseada = decodeURIComponent((window.location.hash || "").replace(/^#/, ""));
-  if (deseada) {
+  // Enlace directo a una oposición: /blog/justicia/#AUXILIO abre el listado ya filtrado
+  // (al cargar, y también al pulsar una tarjeta de oposición de la misma página).
+  function aplicarHash() {
+    const deseada = decodeURIComponent((window.location.hash || "").replace(/^#/, ""));
+    if (!deseada) return false;
     const boton = Array.from(botones).find((b) => b.dataset.filtroOposicion === deseada);
     if (boton) boton.click();
+    return !!boton;
   }
+  aplicarHash();
+  window.addEventListener("hashchange", () => {
+    if (aplicarHash()) {
+      const lista = document.getElementById("blog-lista");
+      if (lista) lista.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
+  // Pulsar dos veces la misma tarjeta no cambia el hash: se aplica igualmente.
+  document.querySelectorAll("[data-filtro-enlace]").forEach((a) => a.addEventListener("click", () => {
+    if (window.location.hash === "#" + a.dataset.filtroEnlace) setTimeout(() => { aplicarHash(); const l = document.getElementById("blog-lista"); if (l) l.scrollIntoView({ behavior: "smooth", block: "start" }); }, 0);
+  }));
 })();

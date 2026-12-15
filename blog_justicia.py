@@ -630,6 +630,11 @@ def registro():
 # ---------------------------------------------------------------------------
 # Selector y listados
 # ---------------------------------------------------------------------------
+_DESC_TILE = {
+    "auxilio-judicial": "Programa oficial de 26 temas. Convocatoria, plazas, examen, sueldo y plan de estudio.",
+    "tramitacion-procesal": "Programa oficial de 37 temas, con ofimática. Convocatoria, plazas, examen, sueldo y plan de estudio.",
+    "gestion-procesal": "Programa oficial de 68 temas. Convocatoria, plazas, examen, sueldo y plan de estudio.",
+}
 ETIQUETA = {"GESTION": "Gestión Procesal", "TRAMITACION": "Tramitación", "AUXILIO": "Auxilio Judicial"}
 
 
@@ -646,6 +651,32 @@ def _guia_tarjetas():
         cu = CUERPOS[s]
         out += tarjeta(f"/borrador-oposiciones/{s}/", CLAVES[s], cu["corto"], "Guía completa", f"Oposición {cu['nombre']} ({cu['grupo']})", cu["descripcion"])
     return out
+
+
+def _tarjeta_segmento(href, badge, titulo, desc, filtros):
+    """Tarjeta de /blog/: TODA la tarjeta lleva al segmento (enlace estirado sobre el título) y, encima, los
+    accesos directos a cada oposición."""
+    botones = "".join(f'\n          <a class="guia-avisos-filtro-btn" href="{href}#{k}">{n}</a>' for k, n in filtros)
+    return (f'      <div class="age-option-card blog-card blog-card--segmento">\n'
+            f'        <div class="blog-card-meta"><span class="blog-card-badge">{e(badge)}</span><span class="blog-card-tipo">{len(filtros)} oposiciones</span></div>\n'
+            f'        <a class="blog-card-enlace age-option-title" href="{href}">{e(titulo)}</a>\n'
+            f'        <span class="age-option-desc">{e(desc)}</span>\n'
+            f'        <span class="guia-avisos-filtro blog-card-atajos">{botones}\n'
+            f'          <a class="guia-avisos-filtro-btn" href="{href}">Ver todo</a>\n'
+            f'        </span>\n      </div>\n')
+
+
+def _opos_tiles(items):
+    """Fila de tarjetas de oposición al principio de la página de un segmento: cada una filtra el listado de abajo
+    (mismo mecanismo que los botones: /blog/inicio.js)."""
+    out = '    <div class="blog-opos" role="list" aria-label="Oposiciones de este blog">\n'
+    for clave, nombre, nivel, desc in items:
+        out += (f'      <a class="blog-opos-tile" role="listitem" href="#{clave}" data-filtro-enlace="{clave}">\n'
+                f'        <span class="blog-opos-nivel">{e(nivel)}</span>\n'
+                f'        <span class="blog-opos-nombre">{e(nombre)}</span>\n'
+                f'        <span class="blog-opos-desc">{e(desc)}</span>\n'
+                f'        <span class="blog-opos-ir">Ver su blog →</span>\n      </a>\n')
+    return out + '    </div>\n'
 
 
 def listado_justicia():
@@ -669,6 +700,7 @@ def listado_justicia():
     <p class="guia-intro">Un blog por cada oposición de Justicia, con la información oficial de las bases: convocatoria, plazas, examen, plan de estudio y novedades. Elige tu oposición para ver solo lo tuyo.</p>
 '''
     h += g.AVISO_BORRADOR
+    h += _opos_tiles([(CLAVES[s], CUERPOS[s]["corto"], f"Justicia {CUERPOS[s]['grupo']}", _DESC_TILE[s]) for s in ("auxilio-judicial", "tramitacion-procesal", "gestion-procesal")])
     h += f'    <div class="guia-avisos-filtro" role="group" aria-label="Filtrar por oposición">\n{botones}    </div>\n'
     h += f'    <div class="blog-grid" id="blog-lista">\n{tarjetas}    </div>\n'
     h += '    <p class="blog-vacio" id="blog-filtro-vacio" hidden>Todavía no hay artículos publicados para esta oposición.</p>\n'
@@ -706,26 +738,14 @@ def selector():
 '''
     h += g.AVISO_BORRADOR
     h += '    <div class="blog-grid">\n'
-    h += ('      <div class="age-option-card blog-card" style="cursor:default">\n'
-          '        <div class="blog-card-meta"><span class="blog-card-badge">Administración del Estado</span><span class="blog-card-tipo">3 oposiciones</span></div>\n'
-          '        <span class="age-option-title">Administración General del Estado</span>\n'
-          '        <span class="age-option-desc">Auxiliar Administrativo (C2), Administrativo (C1) y Gestión de la Administración Civil del Estado (A2).</span>\n'
-          '        <span class="guia-avisos-filtro" style="margin-top:8px">\n'
-          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/administracion-del-estado/#AUXILIAR">Auxiliar</a>\n'
-          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/administracion-del-estado/#AGE">Administrativo</a>\n'
-          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/administracion-del-estado/#GACE">GACE</a>\n'
-          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/administracion-del-estado/">Ver todo</a>\n'
-          '        </span>\n      </div>\n')
-    h += ('      <div class="age-option-card blog-card" style="cursor:default">\n'
-          '        <div class="blog-card-meta"><span class="blog-card-badge">Justicia</span><span class="blog-card-tipo">3 oposiciones</span></div>\n'
-          '        <span class="age-option-title">Administración de Justicia</span>\n'
-          '        <span class="age-option-desc">Auxilio Judicial (C2), Tramitación Procesal (C1) y Gestión Procesal (A2): los tres cuerpos generales de Justicia.</span>\n'
-          '        <span class="guia-avisos-filtro" style="margin-top:8px">\n'
-          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/justicia/#AUXILIO">Auxilio Judicial</a>\n'
-          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/justicia/#TRAMITACION">Tramitación</a>\n'
-          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/justicia/#GESTION">Gestión</a>\n'
-          '          <a class="guia-avisos-filtro-btn" href="/borrador-oposiciones/blog/justicia/">Ver todo</a>\n'
-          '        </span>\n      </div>\n')
+    h += _tarjeta_segmento(
+        "/borrador-oposiciones/blog/administracion-del-estado/", "Administración del Estado", "Administración General del Estado",
+        "Auxiliar Administrativo (C2), Administrativo (C1) y Gestión de la Administración Civil del Estado (A2).",
+        [("AUXILIAR", "Auxiliar"), ("AGE", "Administrativo"), ("GACE", "GACE")])
+    h += _tarjeta_segmento(
+        "/borrador-oposiciones/blog/justicia/", "Justicia", "Administración de Justicia",
+        "Auxilio Judicial (C2), Tramitación Procesal (C1) y Gestión Procesal (A2): los tres cuerpos generales de Justicia.",
+        [("AUXILIO", "Auxilio Judicial"), ("TRAMITACION", "Tramitación"), ("GESTION", "Gestión")])
     h += '    </div>\n  </div>\n  <script type="module" src="/assets/auth.js"></script>\n  <script type="module" src="/assets/iconos-pagina.js"></script>\n</body>\n</html>\n'
     return h
 
