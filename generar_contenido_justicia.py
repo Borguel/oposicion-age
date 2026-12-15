@@ -214,7 +214,11 @@ def breadcrumb(items):
 
 AVISO_BORRADOR = ""  # las páginas ya son públicas (14-12-2026); se mantiene el nombre por compatibilidad
 
+# Sin estos scripts la barra superior (<nav class="age-nav">) se queda vacía:
+# auth.js pinta el menú y la cuenta; iconos-pagina.js, los iconos data-icon.
 PIE = """  </div>
+  <script type="module" src="/assets/auth.js"></script>
+  <script type="module" src="/assets/iconos-pagina.js"></script>
 </body>
 </html>
 """

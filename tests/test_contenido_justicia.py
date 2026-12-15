@@ -226,3 +226,23 @@ def test_los_datos_de_notas_de_corte_son_coherentes():
     for c in cal.values():
         assert len(c["tabla"]["filas"]) == 6
         assert 10 <= min(m for _c, m in x.duraciones(c)) and max(m for _c, m in x.duraciones(c)) <= 36
+
+
+def test_todas_las_paginas_con_barra_superior_cargan_el_script_que_la_pinta():
+    """Sin auth.js la barra (<nav class="age-nav">) queda vacía y se pierde el menú
+    (pasó con las páginas de Justicia el 14-12-2026). Las páginas del panel admin
+    llevan su propio script."""
+    sin_menu = []
+    for raiz, _, ficheros in os.walk(FRONT):
+        if "index.html" not in ficheros or os.path.relpath(raiz, FRONT).startswith(("admin", "node_modules")):
+            continue
+        t = open(os.path.join(raiz, "index.html"), encoding="utf-8").read()
+        if 'class="age-nav"' in t and "/assets/auth.js" not in t:
+            sin_menu.append(os.path.relpath(raiz, FRONT))
+    assert not sin_menu, sin_menu
+
+
+def test_las_paginas_de_justicia_cargan_iconos_y_menu():
+    for r in _paginas():
+        t = open(r, encoding="utf-8").read()
+        assert "/assets/auth.js" in t and "/assets/iconos-pagina.js" in t, r
