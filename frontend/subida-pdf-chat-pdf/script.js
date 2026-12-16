@@ -125,7 +125,7 @@ async function subirPdfChat(formData) {
     });
     mostrarTyping(false);
     if (response.status === 403) {
-      mostrarFalloDeCarga(['Esta herramienta requiere el plan Básico o superior. Ve a ', enlacePlanes(), ' para activarlo.']);
+      mostrarFalloDeCarga(['Esta herramienta es del plan Premium. Ve a ', enlacePlanes(), ' para activarlo.']);
       return;
     }
     if (response.status === 429) {
@@ -200,7 +200,7 @@ async function enviarMensajePdf() {
   mostrarTyping(false);
 
   if (respuesta.status === 403) {
-    agregarMensaje('bot', ['Esta herramienta requiere el plan Básico o superior. Ve a ', enlacePlanes(), ' para activarlo.']);
+    agregarMensaje('bot', ['Esta herramienta es del plan Premium. Ve a ', enlacePlanes(), ' para activarlo.']);
     pdfSendBtn.disabled = false;
     return;
   }

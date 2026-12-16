@@ -289,7 +289,21 @@ body {
 
 .plan-feature-no::before {
   content: "✕" !important;
-  color: var(--age-ink-faint) !important;
+  color: var(--age-danger) !important;
+  font-weight: 800;
+}
+
+.plan-feature-tachado {
+  text-decoration: line-through;
+  text-decoration-color: var(--age-ink-faint);
+}
+
+.plan-feature-solo {
+  display: block;
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--age-ink-soft);
 }
 
 .btn-plan {
