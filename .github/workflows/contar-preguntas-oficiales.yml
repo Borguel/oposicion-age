@@ -1,0 +1,26 @@
+name: Contar preguntas oficiales (solo lectura)
+
+# Cuenta las preguntas de exámenes oficiales activas por oposición para las cifras públicas de la web
+# (frontend/assets/datos-preguntas.json). No escribe nada en Firestore ni usa DeepSeek.
+on:
+  workflow_dispatch:
+
+jobs:
+  contar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Contar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+        run: python contar_preguntas_oficiales.py
