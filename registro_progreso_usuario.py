@@ -102,6 +102,20 @@ def registrar_actividad_racha(db, usuario_id):
 
     ejecutar_en_transaccion(db, _actualizar)
 
+_REFRESCO_ULTIMA_VISITA = timedelta(hours=1)
+
+
+def _visita_por_renovar(ultima_visita, ahora=None):
+    """¿Hay que volver a guardar la última visita? Sí si falta, no se entiende, o tiene más de una hora."""
+    if not ultima_visita:
+        return True
+    try:
+        anterior = datetime.fromisoformat(str(ultima_visita).replace("Z", "+00:00")).replace(tzinfo=None)
+    except (ValueError, TypeError):
+        return True
+    return (ahora or datetime.utcnow()) - anterior >= _REFRESCO_ULTIMA_VISITA
+
+
 def inicializar_estadisticas_usuario(db, usuario_id, email=None, email_verificado=True):
     """Crea el documento usuarios/{uid} la primera vez que se ve a este
     usuario (se llama en cada petición autenticada, ver
@@ -133,8 +147,13 @@ def inicializar_estadisticas_usuario(db, usuario_id, email=None, email_verificad
     def _crear_si_no_existe(transaction):
         snap = doc_ref.get(transaction=transaction)
         if snap.exists:
+            # Última visita (para /widget-stats): se guarda como mucho una vez por hora y usuario, con la propia
+            # lectura de existencia que ya se hace en cada petición autenticada (sin lecturas extra).
+            if _visita_por_renovar((snap.to_dict() or {}).get("ultima_visita")):
+                transaction.update(doc_ref, {"ultima_visita": datetime.utcnow().isoformat()})
             return False
         transaction.set(doc_ref, {
+            "ultima_visita": datetime.utcnow().isoformat(),
             # Estadísticas de tests/esquemas del temario oficial, UNA POR
             # OPOSICIÓN (un usuario que estudia AGE y GACE a la vez quiere ver
             # su progreso de cada una por separado):

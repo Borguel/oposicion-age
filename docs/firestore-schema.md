@@ -49,6 +49,7 @@ estadisticas: {
   }
 }
 ultima_actividad: ISO 8601   # de cualquier tipo de actividad, no depende de la oposición
+ultima_visita: ISO 8601       # última entrada (cualquier petición autenticada); se renueva como mucho cada hora. La usa GET /widget-stats (activos_7d)
 ```
 
 Herramientas sobre PDF propio -- **globales, no dependen de ninguna

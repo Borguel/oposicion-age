@@ -197,6 +197,7 @@ from blueprints.tareas_programadas import bp as tareas_programadas_bp
 from blueprints.admin import bp as admin_bp
 from blueprints.auth_publico import bp as auth_publico_bp
 from blueprints.avisos_suscripcion import bp as avisos_suscripcion_bp
+from blueprints.widget_stats import bp as widget_stats_bp
 
 app.register_blueprint(temario_bp)
 app.register_blueprint(test_ia_bp)
@@ -208,6 +209,7 @@ app.register_blueprint(tareas_programadas_bp)
 app.register_blueprint(admin_bp)
 app.register_blueprint(auth_publico_bp)
 app.register_blueprint(avisos_suscripcion_bp)
+app.register_blueprint(widget_stats_bp)
 
 # /recuperar-contrasena es pública (nadie ha iniciado sesión todavía) y
 # siempre responde igual exista o no el correo, así que el único freno ante
