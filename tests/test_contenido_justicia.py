@@ -258,3 +258,16 @@ def test_el_selector_del_blog_tiene_tarjetas_pulsables_y_los_segmentos_muestran_
         assert len(tarjetas) == 3, segmento
         for clave in tarjetas:  # cada tarjeta de oposición apunta a un filtro que existe
             assert f'data-filtro-oposicion="{clave}"' in t, (segmento, clave)
+
+
+def test_toda_pagina_con_cuenta_atras_del_plazo_carga_plazo_js_y_lleva_texto_fijo():
+    """El bloque data-plazo-hasta necesita assets/plazo.js y un texto fijo con la fecha (para buscadores y sin JS)."""
+    faltan = []
+    for raiz, _, ficheros in os.walk(FRONT):
+        if "index.html" not in ficheros:
+            continue
+        t = open(os.path.join(raiz, "index.html"), encoding="utf-8").read()
+        if "data-plazo-hasta" in t:
+            if "/assets/plazo.js" not in t or "29 de diciembre de 2026" not in t:
+                faltan.append(os.path.relpath(raiz, FRONT))
+    assert not faltan, faltan

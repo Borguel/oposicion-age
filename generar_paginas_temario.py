@@ -163,7 +163,9 @@ def _aviso_convocatoria(cfg):
     if cfg.get("aviso_justicia"):
         texto = _AVISO_JUSTICIA.format(plazas=cfg["convocatoria"][0], url=cfg["convocatoria"][1])
         return f'<div class="guia-aviso-fuente">\n      <span data-icon="informacion" data-icon-size="16"></span>\n      <span>{texto}</span>\n    </div>'
-    return (f'<div class="guia-aviso-fuente" data-visible-hasta="2026-12-29">\n      <span data-icon="informacion" data-icon-size="16"></span>\n'
+    return (f'<div class="plazo-cuenta" data-plazo-hasta="2026-12-29" data-plazo-etiqueta="Plazo de inscripción abierto: {cfg["corto"]} ({cfg["subgrupo"]})" '
+            f'data-plazo-enlace="/blog/como-inscribirse-oposicion-estado/">Plazo de inscripción abierto hasta el 29 de diciembre de 2026 (convocatoria publicada en el BOE de 26 de noviembre de 2026).</div>\n    '
+            f'<div class="guia-aviso-fuente" data-visible-hasta="2026-12-29">\n      <span data-icon="informacion" data-icon-size="16"></span>\n'
             f'      <span><strong>Convocatoria abierta:</strong> el BOE del 26 de noviembre de 2026 publicó {cfg["convocatoria"][0]} y el plazo de inscripción sigue abierto hasta finales de diciembre. '
             f'<a href="{cfg["convocatoria"][1]}">Requisitos, examen y cómo inscribirte</a>.</span>\n    </div>')
 
@@ -298,6 +300,7 @@ def html_pagina(slug, cfg, bloques, hoy):
   <script type="module" src="/assets/iconos-pagina.js"></script>
   <script type="module" src="/assets/avisame.js"></script>
   <script src="/assets/caducidad.js" defer></script>
+  <script src="/assets/plazo.js" defer></script>
 </body>
 </html>
 """

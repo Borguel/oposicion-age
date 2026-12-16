@@ -2778,3 +2778,58 @@ html:not(.auth-listo) .age-auth-loader {
     border-top-color: var(--age-border, #e6e8ec);
   }
 }
+
+/* ---------- Cuenta atrás del plazo de inscripción (assets/plazo.js) ---------- */
+.plazo-cuenta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin: 16px 0;
+  padding: 14px 18px;
+  background: var(--age-primary-soft);
+  border: 1.5px solid var(--age-primary);
+  border-radius: var(--age-radius-lg, 16px);
+  color: var(--age-ink);
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+.plazo-cuenta-numero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 96px;
+}
+.plazo-cuenta-numero strong {
+  font-size: 28px;
+  line-height: 1;
+  font-weight: 800;
+  color: var(--age-primary-dark, var(--age-ink));
+}
+.plazo-cuenta-numero span {
+  font-size: 12px;
+  color: var(--age-ink-soft);
+}
+.plazo-cuenta-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 220px;
+}
+.plazo-cuenta-acciones {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+.plazo-cuenta-enlace { font-weight: 700; }
+.plazo-cuenta--ultimo { border-color: var(--age-danger); }
+.plazo-cuenta--ultimo .plazo-cuenta-numero strong { color: var(--age-danger); }
+@media (max-width: 560px) {
+  .plazo-cuenta { padding: 12px 14px; }
+  .plazo-cuenta-acciones { width: 100%; }
+  .plazo-cuenta-acciones .age-btn { flex: 1 1 100%; text-align: center; justify-content: center; }
+}
+.home-section.home-plazo { padding-top: 24px; padding-bottom: 0; }
+.plazo-planes { max-width: 800px; margin: 0 auto 24px; }
+.plazo-cuenta a.plazo-cuenta-enlace { color: var(--age-primary-dark, var(--age-ink)); text-decoration: underline; }
