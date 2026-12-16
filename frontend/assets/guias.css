@@ -326,3 +326,10 @@
 @media (max-width: 600px) {
   .guia-bloque { flex-wrap: wrap; }
 }
+
+/* Aviso que no debe pasar desapercibido (p. ej. incapacidad permanente y cupo). */
+.guia-aviso-fuente--importante {
+  background: var(--age-warning-bg, #fff3d6);
+  border-color: var(--age-warning, #9c6608);
+  border-left-width: 4px;
+}
