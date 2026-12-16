@@ -1330,24 +1330,54 @@ function inyectarFooter() {
     <a href="/terminos/">Términos y condiciones</a>
     <a href="/privacidad/">Privacidad</a>
     <a href="/cookies/">Cookies</a>
+    <button type="button" class="age-footer-cookies" id="age-footer-cookies">Gestionar cookies</button>
   `;
   document.body.appendChild(footer);
+  document.getElementById("age-footer-cookies").addEventListener("click", () => inyectarBannerCookies(true));
 }
 
-function inyectarBannerCookies() {
-  if (localStorage.getItem(CLAVE_COOKIES_ACEPTADAS) === "1") return;
+// Decisión de cookies: "1" = acepta la analítica, "0" = la rechaza (solo queda lo técnico necesario). Sin decisión
+// (clave ausente) se muestra el aviso. Rechazar es tan fácil como aceptar (criterio AEPD): mismo peso visual.
+function leerDecisionCookies() {
+  try { return localStorage.getItem(CLAVE_COOKIES_ACEPTADAS); } catch (e) { return null; }
+}
+
+function guardarDecisionCookies(aceptaAnalitica) {
+  try { localStorage.setItem(CLAVE_COOKIES_ACEPTADAS, aceptaAnalitica ? "1" : "0"); } catch (e) { /* sin almacenamiento: se vuelve a preguntar */ }
+  window.dispatchEvent(new Event(aceptaAnalitica ? "age-cookies-aceptadas" : "age-cookies-rechazadas"));
+}
+
+function inyectarBannerCookies(forzar = false) {
+  const decision = leerDecisionCookies();
+  if (!forzar && (decision === "1" || decision === "0")) return;
   if (document.querySelector(".age-cookies-banner")) return;
 
   const banner = document.createElement("div");
   banner.className = "age-cookies-banner";
+  banner.setAttribute("role", "dialog");
+  banner.setAttribute("aria-label", "Preferencias de cookies");
   banner.innerHTML = `
     <p>
-      Usamos almacenamiento técnico necesario para que puedas iniciar sesión y usar la web
-      (por ejemplo, para recordar tu sesión y la oposición que estás estudiando), y analítica
-      propia para entender el uso de la web y mejorarla. No usamos cookies de publicidad.
-      Más información en nuestra <a href="/cookies/">Política de Cookies</a>.
+      Usamos almacenamiento técnico necesario para que funcione la web (sesión y oposición que estudias) y, solo si
+      lo aceptas, analítica propia para mejorarla. No usamos cookies de publicidad.
+      <a href="/cookies/">Política de Cookies</a>.
     </p>
-    <button type="button" class="age-btn age-btn-primary" id="age-cookies-aceptar">Aceptar</button>
+    <div class="age-cookies-acciones">
+      <button type="button" class="age-cookies-btn" id="age-cookies-rechazar">Rechazar</button>
+      <button type="button" class="age-cookies-btn" id="age-cookies-configurar" aria-expanded="false" aria-controls="age-cookies-panel">Configurar</button>
+      <button type="button" class="age-cookies-btn" id="age-cookies-aceptar">Aceptar</button>
+    </div>
+    <div class="age-cookies-panel" id="age-cookies-panel" hidden>
+      <div class="age-cookies-opcion">
+        <div><strong>Necesarias</strong><span>Sesión, oposición actual y seguridad. Siempre activas.</span></div>
+        <input type="checkbox" checked disabled aria-label="Cookies necesarias (siempre activas)" />
+      </div>
+      <label class="age-cookies-opcion" for="age-cookies-analitica">
+        <div><strong>Analítica de uso</strong><span>Qué páginas y funciones usas, para mejorar la web (PostHog). Desactivada si no la aceptas.</span></div>
+        <input type="checkbox" id="age-cookies-analitica" />
+      </label>
+      <button type="button" class="age-cookies-btn age-cookies-guardar" id="age-cookies-guardar">Guardar mi elección</button>
+    </div>
   `;
   document.body.appendChild(banner);
 
@@ -1366,14 +1396,29 @@ function inyectarBannerCookies() {
   ajustarEspacio();
   window.addEventListener("resize", ajustarEspacio);
 
-  document.getElementById("age-cookies-aceptar").addEventListener("click", () => {
-    localStorage.setItem(CLAVE_COOKIES_ACEPTADAS, "1");
+  const cerrar = (aceptaAnalitica) => {
+    guardarDecisionCookies(aceptaAnalitica);
     banner.remove();
     document.body.style.paddingBottom = "";
     document.documentElement.style.setProperty("--age-cookie-banner-height", "0px");
     window.removeEventListener("resize", ajustarEspacio);
-    window.dispatchEvent(new Event("age-cookies-aceptadas"));
+  };
+
+  const panel = banner.querySelector("#age-cookies-panel");
+  const botonConfigurar = banner.querySelector("#age-cookies-configurar");
+  const casillaAnalitica = banner.querySelector("#age-cookies-analitica");
+  casillaAnalitica.checked = decision === "1";
+
+  banner.querySelector("#age-cookies-aceptar").addEventListener("click", () => cerrar(true));
+  banner.querySelector("#age-cookies-rechazar").addEventListener("click", () => cerrar(false));
+  botonConfigurar.addEventListener("click", () => {
+    panel.hidden = !panel.hidden;
+    botonConfigurar.setAttribute("aria-expanded", String(!panel.hidden));
+    ajustarEspacio();
+    if (!panel.hidden) panel.scrollIntoView({ block: "nearest" });
   });
+  banner.querySelector("#age-cookies-guardar").addEventListener("click", () => cerrar(casillaAnalitica.checked));
+  banner.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) botonConfigurar.click(); });
 }
 
 // Footer y banner de cookies no dependen de Firebase en absoluto -- se

@@ -1231,6 +1231,7 @@ body {
 }
 
 /* ---------- Aviso de cookies ---------- */
+/* Aceptar, Rechazar y Configurar tienen EXACTAMENTE el mismo aspecto (criterio AEPD: rechazar tan fácil como aceptar). */
 .age-cookies-banner {
   position: fixed;
   left: 0;
@@ -1240,9 +1241,11 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 18px;
+  gap: 12px 24px;
   flex-wrap: wrap;
-  padding: 16px 24px;
+  padding: 14px 24px;
+  max-height: 80vh;
+  overflow-y: auto;
   background: var(--age-navy);
   box-shadow: 0 -6px 24px rgba(20, 24, 34, 0.18);
 }
@@ -1261,30 +1264,88 @@ body {
   text-decoration: underline;
 }
 
-.age-cookies-banner .age-btn {
+.age-cookies-acciones {
+  display: flex;
+  gap: 10px;
   flex-shrink: 0;
 }
 
+.age-cookies-btn {
+  font-family: var(--age-font);
+  font-size: 14px;
+  font-weight: 700;
+  min-height: 44px;
+  padding: 10px 22px;
+  border-radius: var(--age-radius-pill, 999px);
+  border: 1.5px solid #fff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.age-cookies-btn:hover,
+.age-cookies-btn:focus-visible {
+  background: #fff;
+  color: var(--age-navy);
+  outline: none;
+}
+
+.age-cookies-panel {
+  flex-basis: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.08);
+}
+.age-cookies-panel[hidden] { display: none; }
+.age-cookies-opcion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: #fff;
+  font-family: var(--age-font);
+  font-size: 13px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.age-cookies-opcion strong { display: block; }
+.age-cookies-opcion span { color: rgba(255, 255, 255, 0.75); }
+.age-cookies-opcion input { width: 22px; height: 22px; flex-shrink: 0; accent-color: var(--age-primary); }
+.age-cookies-guardar { align-self: flex-end; }
+
+.age-footer-cookies {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--age-ink-soft);
+  cursor: pointer;
+}
+.age-footer-cookies:hover { color: var(--age-primary-dark); text-decoration: underline; }
+
 @media (max-width: 640px) {
-  /* padding/gap más ajustados y botón de ancho propio (no "stretch") en
-     vez de una fila entera solo para él -- el aviso llegaba a ocupar
-     hasta ~35% del alto de un móvil pequeño (20/08/2026, auditoría UX).
-     El texto en sí no se toca: acortarlo es una decisión de contenido
-     legal, no de layout. */
+  /* Compacto: texto corto y los tres botones en UNA fila, para que el aviso ocupe poco del alto del móvil. */
   .age-cookies-banner {
     flex-direction: column;
-    align-items: center;
+    align-items: stretch;
     text-align: center;
-    padding: 12px 18px;
-    gap: 10px;
+    padding: 10px 14px;
+    gap: 8px;
   }
   .age-cookies-banner p {
-    font-size: 12.5px;
+    font-size: 12px;
     line-height: 1.4;
   }
-  .age-cookies-banner .age-btn {
-    align-self: center;
-    padding: 10px 28px;
+  .age-cookies-acciones { width: 100%; gap: 8px; }
+  .age-cookies-acciones .age-cookies-btn {
+    flex: 1 1 0;
+    padding: 8px 6px;
+    font-size: 13px;
   }
 }
 

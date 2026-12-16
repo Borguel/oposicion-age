@@ -16,6 +16,7 @@ const POSTHOG_HOST = "https://us.i.posthog.com";
 
 export const CLAVE_COOKIES_ACEPTADAS = "age_cookies_aceptadas";
 const EVENTO_COOKIES_ACEPTADAS = "age-cookies-aceptadas";
+const EVENTO_COOKIES_RECHAZADAS = "age-cookies-rechazadas";
 
 let cargando = false;
 
@@ -50,11 +51,19 @@ function cargarPostHog(auth) {
 export function iniciarAnalitica(auth, onAuthStateChanged) {
   if (!POSTHOG_API_KEY) return;
 
-  if (localStorage.getItem(CLAVE_COOKIES_ACEPTADAS) === "1") {
-    cargarPostHog(auth);
-  } else {
-    window.addEventListener(EVENTO_COOKIES_ACEPTADAS, () => cargarPostHog(auth), { once: true });
-  }
+  // Decisión guardada: "1" = acepta la analítica, "0" = la rechaza (nada se carga). Se puede cambiar más tarde desde
+  // «Gestionar cookies» en el pie: aceptar carga/reactiva PostHog; rechazar lo desactiva al momento.
+  if (localStorage.getItem(CLAVE_COOKIES_ACEPTADAS) === "1") cargarPostHog(auth);
+  window.addEventListener(EVENTO_COOKIES_ACEPTADAS, () => {
+    if (window.posthog && window.posthog.__loaded) {
+      if (window.posthog.opt_in_capturing) window.posthog.opt_in_capturing();
+    } else {
+      cargarPostHog(auth);
+    }
+  });
+  window.addEventListener(EVENTO_COOKIES_RECHAZADAS, () => {
+    if (window.posthog && window.posthog.__loaded && window.posthog.opt_out_capturing) window.posthog.opt_out_capturing();
+  });
 
   onAuthStateChanged(auth, (usuario) => {
     if (!window.posthog || !window.posthog.__loaded) return;
