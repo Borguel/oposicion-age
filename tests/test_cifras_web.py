@@ -28,13 +28,11 @@ def test_los_datos_tienen_fecha_y_las_seis_oposiciones_publicas():
     assert all(isinstance(v, int) and v > 0 for v in d["oposiciones"].values())
 
 
-def test_la_home_muestra_el_total_y_el_desglose_del_fichero_de_datos():
+def test_la_home_muestra_el_total_del_fichero_de_datos_sin_desglose():
     d = _datos()["oposiciones"]
     home = _leer("index.html")
     assert f">{_n(sum(d.values()))}<" in home
-    for clave, etiqueta in (("AGE", "Administrativo"), ("GACE", "GACE"), ("AUXILIAR", "Auxiliar"), ("GESTION_PROCESAL", "Gestión Procesal"),
-                            ("TRAMITACION_PROCESAL", "Tramitación Procesal"), ("AUXILIO_JUDICIAL", "Auxilio Judicial")):
-        assert f"{etiqueta} {_n(d[clave])}" in home, clave
+    assert "home-prueba-social-desglose" not in home
 
 
 def test_las_guias_del_estado_citan_su_cifra():
