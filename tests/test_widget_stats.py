@@ -224,3 +224,20 @@ def test_las_imagenes_del_panda_se_sirven_como_webp_con_cache(client, nombre):
     assert r.mimetype == "image/webp"
     assert r.data[:4] == b"RIFF" and r.data[8:12] == b"WEBP"
     assert "max-age=86400" in r.headers["Cache-Control"]
+
+
+VIDEOS = ["panda-alerta.webm", "panda-aviso.webm", "panda-dormido.webm", "panda-registro.webm", "panda-reposo.webm"]
+
+
+@pytest.mark.parametrize("nombre", VIDEOS)
+def test_los_videos_del_panda_se_sirven_como_webm(client, nombre):
+    r = client.get(f"/static/panda/{nombre}")
+    assert r.status_code == 200
+    assert r.mimetype == "video/webm"
+    assert r.data[:4] == b"\x1a\x45\xdf\xa3"  # cabecera EBML de WebM
+    assert "max-age=86400" in r.headers["Cache-Control"]
+
+
+def test_el_avatar_del_panda_se_sirve_como_webp(client):
+    r = client.get("/static/panda/panda-avatar.webp")
+    assert r.status_code == 200 and r.mimetype == "image/webp"
