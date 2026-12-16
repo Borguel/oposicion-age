@@ -12,6 +12,25 @@ document.querySelectorAll("[data-icon]").forEach((el) => {
 const mensajeCheckout = document.getElementById("mensaje-checkout");
 const selectorOposicion = document.getElementById("selector-oposicion");
 const ctaPrueba = document.getElementById("cta-prueba");
+const avisoOposicion = document.getElementById("aviso-oposicion");
+const planElegido = document.getElementById("plan-elegido");
+const NOMBRE_PLAN = { basico: "Básico", premium: "Premium" };
+
+// Pulsar «Elegir plan» sin haber elegido oposición debe verse: aviso junto al selector, scroll hasta él, resaltado
+// y foco (antes solo saltaba un aviso flotante que muchos navegadores no enseñaban).
+function avisarFaltaOposicion() {
+  avisoOposicion.hidden = false;
+  selectorOposicion.style.display = "";
+  const caja = selectorOposicion.closest(".selector-oposicion-planes");
+  caja.classList.add("selector-oposicion-falta");
+  caja.scrollIntoView({ behavior: "smooth", block: "center" });
+  selectorOposicion.focus({ preventScroll: true });
+  setTimeout(() => caja.classList.remove("selector-oposicion-falta"), 2500);
+}
+
+function ocultarAvisoOposicion() {
+  avisoOposicion.hidden = true;
+}
 
 const CONFIANZA = [
   { icono: "candado", texto: "Pago cifrado y seguro" },
@@ -125,6 +144,7 @@ function inicializarSelectorOposicion() {
   selectorOposicion.value = oposicionUrl && OPOSICIONES.some((o) => o.id === oposicionUrl) ? oposicionUrl : "";
   actualizarEtiquetaOposicion();
   selectorOposicion.addEventListener("change", () => {
+    if (selectorOposicion.value) ocultarAvisoOposicion();
     if (selectorOposicion.value) establecerOposicionActual(selectorOposicion.value);
     actualizarEtiquetaOposicion();
     marcarPlanActual();
@@ -160,7 +180,7 @@ function mostrarCtaPrueba(modo, nombreOposicion) {
         <strong>Empieza gratis: 7 días de Premium sin tarjeta.</strong>
         <span>Crea tu cuenta y accede de inmediato a todas las herramientas. Sin compromiso.</span>
       </div>
-      <a class="btn-plan btn-plan-primary" href="/login/?next=/planes/">Crear cuenta gratis</a>
+      <a class="btn-plan btn-plan-primary" href="/login/?modo=registro&next=/planes/">Crear cuenta gratis</a>
     `;
     return;
   }
@@ -222,50 +242,77 @@ async function marcarPlanActual() {
   });
 }
 
+async function elegirPlan(plan, boton) {
+  const oposicion = selectorOposicion.value;
+  if (!oposicion) {
+    avisarFaltaOposicion();
+    return;
+  }
+  const usuario = await esperarUsuario();
+  if (!usuario) {
+    // Se conserva lo elegido: tras crear la cuenta se vuelve aquí con el plan y la oposición ya marcados.
+    const vuelta = `/planes/?plan=${encodeURIComponent(plan)}&oposicion=${encodeURIComponent(oposicion)}`;
+    window.location.href = `/login/?modo=registro&next=${encodeURIComponent(vuelta)}`;
+    return;
+  }
+  const textoOriginal = boton.textContent;
+  boton.disabled = true;
+  boton.textContent = "Redirigiendo al pago seguro…";
+  try {
+    const token = await idToken();
+    const res = await fetch(`${BACKEND_URL}/crear-sesion-checkout`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${token}`
+      },
+      body: JSON.stringify({ plan, oposicion })
+    });
+    const datos = await res.json();
+    if (!res.ok || !datos.url) {
+      throw new Error(datos.error || "No se pudo iniciar el pago");
+    }
+    window.location.href = datos.url;
+  } catch (error) {
+    mostrarErrorGlobal(error.message || "No se pudo iniciar el pago. Inténtalo de nuevo.");
+    // marcarPlanActual() en vez de un texto fijo -- si esto era un cambio
+    // de plan (no una alta nueva) el botón debe volver a "Cambiar a X",
+    // no a "Elegir X" como si nunca hubiera tenido ningún plan.
+    await marcarPlanActual();
+    boton.disabled = false;
+    if (boton.id === "plan-elegido-continuar") boton.textContent = textoOriginal;
+  }
+}
+
 document.querySelectorAll("[data-plan-btn]").forEach((boton) => {
-  boton.addEventListener("click", async () => {
-    const plan = boton.dataset.planBtn;
-    const oposicion = selectorOposicion.value;
-    if (!oposicion) {
-      mostrarErrorGlobal("Elige primero la oposición para la que quieres estudiar.");
-      selectorOposicion.style.display = "";
-      selectorOposicion.focus();
-      return;
-    }
-    const usuario = await esperarUsuario();
-    if (!usuario) {
-      window.location.href = "/login/?next=/planes/";
-      return;
-    }
-    boton.disabled = true;
-    boton.textContent = "Redirigiendo al pago seguro…";
-    try {
-      const token = await idToken();
-      const res = await fetch(`${BACKEND_URL}/crear-sesion-checkout`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: `Bearer ${token}`
-        },
-        body: JSON.stringify({ plan, oposicion })
-      });
-      const datos = await res.json();
-      if (!res.ok || !datos.url) {
-        throw new Error(datos.error || "No se pudo iniciar el pago");
-      }
-      window.location.href = datos.url;
-    } catch (error) {
-      mostrarErrorGlobal(error.message || "No se pudo iniciar el pago. Inténtalo de nuevo.");
-      // marcarPlanActual() en vez de un texto fijo -- si esto era un cambio
-      // de plan (no una alta nueva) el botón debe volver a "Cambiar a X",
-      // no a "Elegir X" como si nunca hubiera tenido ningún plan.
-      await marcarPlanActual();
-    }
-  });
+  boton.addEventListener("click", () => elegirPlan(boton.dataset.planBtn, boton));
 });
+
+// Plan elegido antes de registrarse (?plan=premium&oposicion=GACE): se muestra resumen y un botón para continuar al
+// pago con un clic. Nunca se cobra ni se redirige al pago solo.
+function mostrarPlanElegido() {
+  const params = new URLSearchParams(window.location.search);
+  const plan = params.get("plan");
+  const oposicion = selectorOposicion.value;
+  if (!Object.hasOwn(NOMBRE_PLAN, plan) || !oposicion) return;
+  const nombreOposicion = (OPOSICIONES.find((o) => o.id === oposicion) || {}).nombre || oposicion;
+  planElegido.textContent = "";
+  const texto = document.createElement("span");
+  texto.textContent = `Has elegido el plan ${NOMBRE_PLAN[plan]} para ${nombreOposicion}.`;
+  const boton = document.createElement("button");
+  boton.type = "button";
+  boton.id = "plan-elegido-continuar";
+  boton.className = "btn-plan btn-plan-primary";
+  boton.textContent = "Continuar al pago seguro";
+  boton.addEventListener("click", () => elegirPlan(plan, boton));
+  planElegido.append(texto, boton);
+  planElegido.hidden = false;
+  document.querySelector(`[data-plan-btn="${plan}"]`)?.closest(".plan-card")?.classList.add("plan-card-elegido");
+}
 
 renderizarConfianza();
 inicializarSelectorOposicion();
 mostrarMensajeCheckout();
+mostrarPlanElegido();
 marcarPlanActual();
 aplicarDescuentoVisual();

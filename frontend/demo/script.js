@@ -168,7 +168,7 @@ function mostrarResultados() {
     <h2>${icono("destellos", 20)} ¿Qué tal ha ido?</h2>
     <p>Esto es solo una muestra de 5 preguntas. Con una cuenta gratis tienes tests ilimitados sobre todo el temario, herramientas de IA para tus propios apuntes y estadísticas de tu progreso — y empiezas con 7 días de Premium sin tarjeta.</p>
     <div class="demo-registro-ctas">
-      <a href="/login/?next=/zona-opositor/" class="age-btn age-btn-primary">Crear cuenta gratis</a>
+      <a href="/login/?modo=registro&next=/zona-opositor/" class="age-btn age-btn-primary">Crear cuenta gratis</a>
       <a href="/planes/" class="age-btn age-btn-outline">Ver planes</a>
     </div>
     <button type="button" class="demo-btn-link" id="btn-demo-repetir">Probar con otras 5 preguntas</button>

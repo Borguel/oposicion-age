@@ -388,7 +388,7 @@ def guia(slug):
           '      <li><strong>Tests por tema</strong> generados a partir de la propia ley, con explicación de cada opción.</li>\n'
           '      <li><strong>Test Oficial</strong> con las preguntas reales de convocatorias anteriores.</li>\n'
           '      <li><strong>Vigilancia del BOE</strong>: te avisamos si cambia una norma de tu temario.</li>\n    </ul>\n')
-    h += '    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/">Empezar gratis</a> <a class="age-btn age-btn-outline" href="/planes/">Ver planes</a></div>\n'
+    h += '    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/?modo=registro">Empezar gratis</a> <a class="age-btn age-btn-outline" href="/planes/">Ver planes</a></div>\n'
     return h + PIE
 
 
@@ -405,7 +405,7 @@ def articulo(slug, titulo, descripcion, etiqueta, intro, cuerpo_html):
     <p class="guia-intro">{intro}</p>
 '''
     h += AVISO_BORRADOR + cuerpo_html
-    h += '    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/">Empezar gratis</a> <a class="age-btn age-btn-outline" href="/borrador-oposiciones/">Ver las oposiciones</a></div>\n'
+    h += '    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/?modo=registro">Empezar gratis</a> <a class="age-btn age-btn-outline" href="/borrador-oposiciones/">Ver las oposiciones</a></div>\n'
     return h + PIE
 
 

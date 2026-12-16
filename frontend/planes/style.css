@@ -564,3 +564,48 @@ body {
   color: var(--age-ink-soft);
   line-height: 1.6;
 }
+
+/* Aviso visible cuando se pulsa un plan sin haber elegido oposición */
+.aviso-oposicion {
+  max-width: 800px;
+  margin: -8px auto 16px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--age-danger-bg);
+  border: 1.5px solid var(--age-danger);
+  color: var(--age-ink);
+  font-weight: 600;
+  font-size: 14px;
+}
+.aviso-oposicion[hidden], .plan-elegido[hidden] { display: none; }
+.selector-oposicion-falta {
+  outline: 3px solid var(--age-danger);
+  outline-offset: 4px;
+  border-radius: 14px;
+  animation: planes-sacudida 0.4s ease;
+}
+@keyframes planes-sacudida {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+@media (prefers-reduced-motion: reduce) { .selector-oposicion-falta { animation: none; } }
+
+/* Plan elegido antes de crear la cuenta (?plan=…&oposicion=…) */
+.plan-elegido {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  justify-content: space-between;
+  max-width: 800px;
+  margin: 0 auto 20px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--age-primary-soft);
+  border: 1.5px solid var(--age-primary);
+  font-weight: 600;
+}
+.plan-elegido .btn-plan { margin-top: 0; width: auto; }
+.plan-card-elegido { outline: 3px solid var(--age-primary); outline-offset: 3px; }
+a.btn-plan { text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }

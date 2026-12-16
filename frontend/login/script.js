@@ -2,6 +2,8 @@ import { signIn, signUp, signInWithGoogle, idToken, recuperarContrasena, credenc
 import { BACKEND_URL } from "/assets/firebase-config.js";
 import { activarAccesibilidadModal } from "/assets/modal-accesible.js";
 
+const tituloLogin = document.getElementById("login-titulo");
+const subtituloLogin = document.getElementById("login-subtitulo");
 const tabLogin = document.getElementById("tab-login");
 const tabSignup = document.getElementById("tab-signup");
 const form = document.getElementById("form-auth");
@@ -43,6 +45,10 @@ function cambiarModo(nuevoModo) {
   tabLogin.classList.toggle("active", modo === "login");
   tabSignup.classList.toggle("active", esAlta);
   btnSubmit.textContent = modo === "login" ? "Iniciar sesión" : "Crear cuenta";
+  // Título contextual: quien llega desde un botón de «empezar gratis» debe leer «Crea tu cuenta gratis».
+  tituloLogin.textContent = esAlta ? "Crea tu cuenta gratis" : "Accede a tu cuenta";
+  subtituloLogin.style.display = esAlta ? "block" : "none";
+  document.title = esAlta ? "Crear cuenta gratis · Domina tu Opo" : document.title.replace(/^Crear cuenta gratis · /, "");
   mensajeError.style.display = "none";
 
   // Nombre, apellidos y repetir contraseña solo se piden al dar de alta una
@@ -76,7 +82,8 @@ tabSignup.addEventListener("click", () => cambiarModo("signup"));
 
 // Sincroniza el estado inicial (sobre todo el atributo required de los
 // campos de alta, que si no quedan bloqueando el login en silencio).
-cambiarModo("login");
+// Los botones de «empezar gratis» enlazan a /login/?modo=registro: ahí debe abrir en «Crear cuenta».
+cambiarModo(new URLSearchParams(window.location.search).get("modo") === "registro" ? "signup" : "login");
 
 function siguienteDestino() {
   const params = new URLSearchParams(window.location.search);
@@ -88,6 +95,13 @@ function siguienteDestino() {
   // un sitio de phishing externo (open redirect).
   if (next && next.startsWith("/") && !next.startsWith("//")) return next;
   return "/zona-opositor/";
+}
+
+// Con Google se va a Zona opositor (decisión del dueño), salvo si el usuario venía de elegir un plan en /planes/:
+// ahí se le devuelve a ese plan con su oposición ya elegida.
+function destinoTrasGoogle() {
+  const destino = siguienteDestino();
+  return destino.startsWith("/planes/") ? destino : "/zona-opositor/";
 }
 
 async function guardarPerfilBasico(nombre, apellidos) {
@@ -208,7 +222,7 @@ btnGoogle.addEventListener("click", async () => {
     // Al iniciar sesión con Google se va directo a "Zona opositor" en vez
     // de a siguienteDestino(), a petición explícita (a diferencia del login
     // por email/contraseña, que sí respeta a dónde quería volver el usuario).
-    window.location.href = "/zona-opositor/";
+    window.location.href = destinoTrasGoogle();
   } catch (error) {
     if (error.code === "auth/account-exists-with-different-credential") {
       // Este correo ya tiene cuenta por contraseña: en vez de dejar al

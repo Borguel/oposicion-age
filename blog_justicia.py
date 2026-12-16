@@ -92,7 +92,7 @@ def articulo_faq(slug, titulo, descripcion, etiqueta, intro, cuerpo_html, faqs=(
         h += h2("informacion", "Preguntas frecuentes")
         for q, a in faqs:
             h += f"    <h3>{e(q)}</h3>\n    <p>{a}</p>\n"
-    h += (f'    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/">Empezar gratis</a> '
+    h += (f'    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/?modo=registro">Empezar gratis</a> '
           f'<a class="age-btn age-btn-outline" href="{cta_href}">Ver las oposiciones</a></div>\n')
     return h + g.PIE
 
