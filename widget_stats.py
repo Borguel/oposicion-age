@@ -1,8 +1,10 @@
-"""Cifras públicas y anónimas para el widget (GET /widget-stats): registrados, activos en 7 días y de pago.
+"""Estado y cifras públicas y anónimas para el widget del panda (GET /widget-stats).
 
-Solo se devuelven tres enteros: ningún uid, correo ni dato personal sale de aquí. El cálculo recorre una vez la colección
-`usuarios` (el endpoint lo cachea una hora, ver blueprints/widget_stats.py).
+Solo se devuelven cuatro valores: `estado` (una palabra de una lista cerrada) y tres enteros. Ningún uid, correo ni dato
+personal sale de aquí. El cálculo recorre una vez la colección `usuarios` más tres recuentos de pendientes (el endpoint lo
+cachea cinco minutos, ver blueprints/widget_stats.py).
 
+Cifras:
 - registrados: documentos de `usuarios` (incluye cuentas de prueba y la del admin).
 - activos_7d: registrados hace MÁS de un día cuya última entrada fue en los últimos 7 días. La última entrada es la mayor
   entre `ultima_visita` (se guarda desde registro_progreso_usuario.inicializar_estadisticas_usuario, como mucho cada hora)
@@ -10,15 +12,32 @@ Solo se devuelven tres enteros: ningún uid, correo ni dato personal sale de aqu
 - de_pago: usuarios con al menos una suscripción de pago REAL y activa en Stripe (plan básico/premium,
   `stripe_subscription_id` y estado `active`), contados una sola vez aunque paguen varias oposiciones. No cuenta la prueba
   gratuita de la app (no pasa por Stripe), ni planes concedidos a mano desde el admin, ni las cuentas admin.
+
+Estado, por prioridad (gana el primero que se cumple):
+- alerta: hay reportes de usuarios, mensajes de soporte o avisos oficiales pendientes de revisar.
+- suscripcion: una suscripción de pago real (como en de_pago) se actualizó en las últimas 24 h (`plan_updated_at`): también
+  se activa con renovaciones o cambios de plan, no solo con altas nuevas.
+- registro: alguna cuenta creada en las últimas 24 h.
+- visita: alguna entrada (`ultima_visita`) en la última hora.
+- dormido: de 00:00 a 07:00 hora de España y nada de lo anterior.
+- reposo: el resto.
 """
 import logging
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 from firebase_admin import auth as firebase_auth
 
 logger = logging.getLogger(__name__)
 
 PLANES_DE_PAGO = ("basico", "premium")
+
+ESTADOS = ("reposo", "visita", "registro", "suscripcion", "alerta", "dormido")
+VENTANA_SUSCRIPCION = timedelta(hours=24)
+VENTANA_REGISTRO = timedelta(hours=24)
+VENTANA_VISITA = timedelta(hours=1)
+HORAS_DORMIDO = (0, 7)  # [inicio, fin) en hora de España
+ZONA_ESPANA = ZoneInfo("Europe/Madrid")
 
 
 def _fecha(valor):
@@ -38,27 +57,69 @@ def _es_cuenta_admin(uid):
         return False
 
 
-def _tiene_pago_real(datos):
+def _suscripciones_de_pago_reales(datos):
     for sub in (datos.get("suscripciones") or {}).values():
         sub = sub or {}
         if (sub.get("plan") in PLANES_DE_PAGO and sub.get("stripe_subscription_id")
                 and sub.get("subscription_status") == "active"):
+            yield sub
+
+
+def _tiene_pago_real(datos):
+    return any(True for _ in _suscripciones_de_pago_reales(datos))
+
+
+def _hay_pendientes(db):
+    """¿Hay algo pendiente de revisar en el panel admin? Mismas bandejas que cuenta blueprints/admin.py:resumen."""
+    for _ in db.collection("mensajes_soporte").where("estado", "==", "pendiente").stream():
+        return True
+    for _ in db.collection("avisos_oficiales").where("estado", "==", "pendiente").stream():
+        return True
+    for doc in db.collection("errores_generacion").where("fuente", "==", "usuario_admin").stream():
+        if (doc.to_dict() or {}).get("estado", "pendiente") == "pendiente":
             return True
     return False
 
 
+def _es_de_noche(ahora):
+    hora = ahora.replace(tzinfo=timezone.utc).astimezone(ZONA_ESPANA).hour
+    return HORAS_DORMIDO[0] <= hora < HORAS_DORMIDO[1]
+
+
 def calcular(db, ahora=None):
+    """{"estado", "registrados", "activos_7d", "de_pago"}; `ahora` es una hora UTC sin zona."""
     ahora = ahora or datetime.utcnow()
     limite_alta = ahora - timedelta(days=1)
     limite_visita = ahora - timedelta(days=7)
     registrados = activos = de_pago = 0
+    hay_suscripcion = hay_registro = hay_visita = False
     for doc in db.collection("usuarios").stream():
         datos = doc.to_dict() or {}
         registrados += 1
         alta = _fecha(datos.get("fecha_creacion"))
-        entradas = [f for f in (_fecha(datos.get("ultima_visita")), _fecha(datos.get("ultima_actividad"))) if f]
+        visita = _fecha(datos.get("ultima_visita"))
+        entradas = [f for f in (visita, _fecha(datos.get("ultima_actividad"))) if f]
         if alta and alta < limite_alta and entradas and max(entradas) >= limite_visita:
             activos += 1
-        if _tiene_pago_real(datos) and not _es_cuenta_admin(doc.id):
+        if alta and ahora - alta < VENTANA_REGISTRO:
+            hay_registro = True
+        if visita and ahora - visita < VENTANA_VISITA:
+            hay_visita = True
+        pagos = list(_suscripciones_de_pago_reales(datos))
+        if pagos and not _es_cuenta_admin(doc.id):
             de_pago += 1
-    return {"registrados": registrados, "activos_7d": activos, "de_pago": de_pago}
+            if any((f := _fecha(sub.get("plan_updated_at"))) and ahora - f < VENTANA_SUSCRIPCION for sub in pagos):
+                hay_suscripcion = True
+    if _hay_pendientes(db):
+        estado = "alerta"
+    elif hay_suscripcion:
+        estado = "suscripcion"
+    elif hay_registro:
+        estado = "registro"
+    elif hay_visita:
+        estado = "visita"
+    elif _es_de_noche(ahora):
+        estado = "dormido"
+    else:
+        estado = "reposo"
+    return {"estado": estado, "registrados": registrados, "activos_7d": activos, "de_pago": de_pago}

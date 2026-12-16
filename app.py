@@ -88,6 +88,14 @@ Talisman(
     frame_options="DENY",
 )
 
+# Imágenes del panda del widget (static/panda/): cambian muy rara vez, así que el navegador puede guardarlas un día.
+@app.after_request
+def _cache_imagenes_panda(respuesta):
+    if request.path.startswith("/static/panda/") and respuesta.status_code == 200:
+        respuesta.headers["Cache-Control"] = "public, max-age=86400"
+    return respuesta
+
+
 # Límite de peticiones por IP para tráfico que no pasa por el control de
 # cuota de IA de limites_uso.py (que solo cubre a usuarios ya logueados):
 # sobre todo /health, que no exige autenticación y hace una lectura real a

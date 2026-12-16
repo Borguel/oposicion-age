@@ -1,4 +1,4 @@
-"""GET /widget-stats: tres cifras anónimas con caché de una hora, y guardado de la última visita."""
+"""GET /widget-stats: estado del panda y tres cifras anónimas con caché de cinco minutos; guardado de la última visita; imágenes."""
 from datetime import datetime, timedelta
 from unittest.mock import MagicMock, patch
 
@@ -41,7 +41,8 @@ def test_calcular_cuenta_registrados_activos_y_de_pago(db, monkeypatch):
     sembrar(db)
     monkeypatch.setattr(widget_stats, "_es_cuenta_admin", lambda uid: uid == "admin")
     r = widget_stats.calcular(db)
-    assert r == {"registrados": 8,
+    assert r == {"estado": "registro",  # «nuevo» se creó hace 12 h
+                 "registrados": 8,
                  # activo (visita hace 2 d), antiguo (solo ultima_actividad hace 3 d), prueba (visita hace 1 d, alta hace 5 d)
                  "activos_7d": 3,
                  # «activo» cuenta una sola vez aunque pague dos oposiciones; no cuentan trialing, sin Stripe ni admin
@@ -55,21 +56,22 @@ def test_registrado_hace_menos_de_un_dia_no_cuenta_como_activo(db):
     assert widget_stats.calcular(db)["activos_7d"] == 1
 
 
-def test_la_ruta_devuelve_solo_las_tres_cifras_enteras(client, db):
+def test_la_ruta_devuelve_solo_el_estado_y_las_tres_cifras(client, db):
     sembrar(db)
     r = client.get("/widget-stats")
     assert r.status_code == 200
     cuerpo = r.get_json()
-    assert set(cuerpo) == {"registrados", "activos_7d", "de_pago"}
-    assert all(isinstance(v, int) for v in cuerpo.values())
-    assert "max-age=3600" in r.headers["Cache-Control"]
+    assert set(cuerpo) == {"estado", "registrados", "activos_7d", "de_pago"}
+    assert cuerpo["estado"] in widget_stats.ESTADOS
+    assert all(isinstance(cuerpo[k], int) for k in ("registrados", "activos_7d", "de_pago"))
+    assert "max-age=300" in r.headers["Cache-Control"]
     # nada personal en la respuesta
     texto = r.get_data(as_text=True)
-    for dato in ("activo", "admin", "@", "uid", "email"):
-        assert dato not in texto.replace("activos_7d", "")
+    for dato in ("inactivo", "antiguo", "prueba", "regalado", "admin", "@", "uid", "email"):
+        assert dato not in texto
 
 
-def test_la_ruta_cachea_una_hora_y_se_recalcula_al_limpiar_la_cache(client, db):
+def test_la_ruta_cachea_cinco_minutos_y_se_recalcula_al_limpiar_la_cache(client, db):
     from utils import _limpiar_cache_temario
     db.sembrar(("usuarios", "a"), {"fecha_creacion": hace(days=10), "ultima_visita": hace(days=1)})
     assert client.get("/widget-stats").get_json()["registrados"] == 1
@@ -124,3 +126,101 @@ def test_visita_por_renovar():
     assert _visita_por_renovar(None) and _visita_por_renovar("basura")
     assert not _visita_por_renovar(hace(minutes=10))
     assert _visita_por_renovar(hace(hours=1, minutes=1))
+
+
+# ---- estado ----
+def estado(db, ahora=None):
+    return widget_stats.calcular(db, ahora)["estado"]
+
+
+DIA = datetime(2026, 12, 16, 11, 0)  # 12:00 en España (CET)
+
+
+def haceA(ahora, **kw):
+    return (ahora - timedelta(**kw)).isoformat()
+
+
+def test_estado_reposo_de_dia_sin_nada(db):
+    db.sembrar(("usuarios", "u"), {"fecha_creacion": haceA(DIA, days=9), "ultima_visita": haceA(DIA, hours=5)})
+    assert estado(db, DIA) == "reposo"
+
+
+def test_estado_visita_si_alguien_ha_entrado_en_la_ultima_hora(db):
+    db.sembrar(("usuarios", "u"), {"fecha_creacion": haceA(DIA, days=9), "ultima_visita": haceA(DIA, minutes=20)})
+    assert estado(db, DIA) == "visita"
+
+
+def test_estado_registro_si_hay_una_cuenta_de_las_ultimas_24_horas(db):
+    db.sembrar(("usuarios", "u"), {"fecha_creacion": haceA(DIA, hours=20), "ultima_visita": haceA(DIA, minutes=5)})
+    assert estado(db, DIA) == "registro"  # gana a visita
+    db.reset()
+    db.sembrar(("usuarios", "u"), {"fecha_creacion": haceA(DIA, hours=25)})
+    assert estado(db, DIA) == "reposo"
+
+
+def test_estado_suscripcion_si_se_actualizo_un_pago_real_en_24_horas(db):
+    reciente = {**sub(), "plan_updated_at": haceA(DIA, hours=3)}
+    db.sembrar(("usuarios", "u"), {"fecha_creacion": haceA(DIA, hours=20), "suscripciones": {"AGE": reciente}})
+    assert estado(db, DIA) == "suscripcion"  # gana a registro
+    db.reset()
+    antigua = {**sub(), "plan_updated_at": haceA(DIA, days=3)}
+    db.sembrar(("usuarios", "u"), {"fecha_creacion": haceA(DIA, days=9), "suscripciones": {"AGE": antigua}})
+    assert estado(db, DIA) == "reposo"
+
+
+def test_estado_suscripcion_no_cuenta_cuentas_admin_ni_planes_sin_stripe(db, monkeypatch):
+    monkeypatch.setattr(widget_stats, "_es_cuenta_admin", lambda uid: uid == "admin")
+    db.sembrar(("usuarios", "admin"), {"fecha_creacion": haceA(DIA, days=90),
+                                       "suscripciones": {"AGE": {**sub(), "plan_updated_at": haceA(DIA, hours=1)}}})
+    db.sembrar(("usuarios", "regalo"), {"fecha_creacion": haceA(DIA, days=90),
+                                        "suscripciones": {"AGE": {**sub(stripe=None), "plan_updated_at": haceA(DIA, hours=1)}}})
+    assert estado(db, DIA) == "reposo"
+
+
+@pytest.mark.parametrize("coleccion,datos", [
+    ("mensajes_soporte", {"estado": "pendiente"}),
+    ("avisos_oficiales", {"estado": "pendiente"}),
+    ("errores_generacion", {"fuente": "usuario_admin"}),  # sin estado = pendiente, como en el panel admin
+])
+def test_estado_alerta_gana_a_todo_si_hay_pendientes(db, coleccion, datos):
+    db.sembrar(("usuarios", "u"), {"fecha_creacion": haceA(DIA, hours=2), "ultima_visita": haceA(DIA, minutes=1),
+                                   "suscripciones": {"AGE": {**sub(), "plan_updated_at": haceA(DIA, hours=1)}}})
+    db.sembrar((coleccion, "x"), datos)
+    assert estado(db, DIA) == "alerta"
+
+
+def test_estado_alerta_no_salta_con_asuntos_ya_resueltos(db):
+    db.sembrar(("mensajes_soporte", "x"), {"estado": "resuelto"})
+    db.sembrar(("errores_generacion", "y"), {"fuente": "usuario_admin", "estado": "revisado"})
+    db.sembrar(("errores_generacion", "z"), {"fuente": "otra", "estado": "pendiente"})
+    assert estado(db, DIA) == "reposo"
+
+
+def test_estado_dormido_de_noche_en_espana_y_solo_si_no_hay_nada_mas(db):
+    noche = datetime(2026, 12, 16, 1, 30)  # 02:30 en España (CET)
+    assert estado(db, noche) == "dormido"
+    # justo antes de las 7:00 y a las 7:00 (hora española)
+    assert estado(db, datetime(2026, 12, 16, 5, 59)) == "dormido"
+    assert estado(db, datetime(2026, 12, 16, 6, 0)) == "reposo"
+    db.sembrar(("usuarios", "u"), {"fecha_creacion": haceA(noche, days=9), "ultima_visita": haceA(noche, minutes=10)})
+    assert estado(db, noche) == "visita"
+
+
+def test_dormido_respeta_el_horario_de_verano(db):
+    # 14-07-2026 22:30 UTC = 00:30 en España (CEST): ya es de noche; a las 23:30 UTC del invierno sería 00:30 CET también
+    assert estado(db, datetime(2026, 7, 14, 22, 30)) == "dormido"
+    assert estado(db, datetime(2026, 7, 14, 21, 30)) == "reposo"  # 23:30 en España
+
+
+# ---- imágenes del panda ----
+PANDAS = ["panda-alerta-poster.webp", "panda-aviso-poster.webp", "panda-dormido-poster.webp",
+          "panda-registro-poster.webp", "panda-reposo-poster.webp"]
+
+
+@pytest.mark.parametrize("nombre", PANDAS)
+def test_las_imagenes_del_panda_se_sirven_como_webp_con_cache(client, nombre):
+    r = client.get(f"/static/panda/{nombre}")
+    assert r.status_code == 200
+    assert r.mimetype == "image/webp"
+    assert r.data[:4] == b"RIFF" and r.data[8:12] == b"WEBP"
+    assert "max-age=86400" in r.headers["Cache-Control"]
