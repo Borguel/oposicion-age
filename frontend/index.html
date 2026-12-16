@@ -534,7 +534,7 @@
       margin: 0 auto;
       padding: 36px 20px 0;
       gap: 20px;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: 1fr;
       justify-items: center;
     }
 
@@ -564,6 +564,16 @@
     }
     :root[data-theme="dark"] .home-prueba-social-item strong {
       color: var(--age-primary-dark);
+    }
+
+    .home-prueba-social-desglose {
+      grid-column: 1 / -1;
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: var(--age-ink-soft);
     }
 
     .home-prueba-social-item span {
@@ -1234,13 +1244,15 @@
 
   <div class="home-prueba-social" id="home-prueba-social">
     <div class="home-prueba-social-item">
-      <strong class="home-prueba-social-num">+1.655</strong>
-      <span>preguntas oficiales disponibles</span>
+      <strong class="home-prueba-social-num">4.903</strong>
+      <span>preguntas de exámenes oficiales, a 16 de diciembre de 2026</span>
     </div>
-    <div class="home-prueba-social-item">
-      <strong class="home-prueba-social-num">+12.223</strong>
-      <span>preguntas generadas por opositores</span>
-    </div>
+    <p class="home-prueba-social-desglose">
+      Administrativo 506 · GACE 1.214 · Auxiliar 474 ·
+      Gestión Procesal 1.048 · Tramitación Procesal 626 ·
+      Auxilio Judicial 1.035.
+      Fuente: exámenes publicados por el INAP y el Ministerio de Justicia; solo se cuentan las preguntas activas.
+    </p>
   </div>
 
   <section class="home-section">

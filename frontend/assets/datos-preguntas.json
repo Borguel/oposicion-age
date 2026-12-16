@@ -1,0 +1,12 @@
+{
+ "fecha": "2026-12-16",
+ "fuente": "Recuento en la base de datos de la plataforma: preguntas de exámenes oficiales publicados por el INAP y el Ministerio de Justicia, activas (sin anuladas ni desactivadas). Se obtiene con contar_preguntas_oficiales.py.",
+ "oposiciones": {
+  "AGE": 506,
+  "GACE": 1214,
+  "AUXILIAR": 474,
+  "GESTION_PROCESAL": 1048,
+  "TRAMITACION_PROCESAL": 626,
+  "AUXILIO_JUDICIAL": 1035
+ }
+}
