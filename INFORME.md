@@ -1,6 +1,6 @@
 # Informe de coherencia del temario
 
-_Generado: 2026-12-16T17:27 UTC_ · 269 temas · 9055 fichas · **459 hallazgos**
+_Generado: 2026-12-17T13:35 UTC_ · 269 temas · 9055 fichas · **459 hallazgos**
 
 ## Temas sin fichas (0)
 
