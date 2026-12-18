@@ -1,0 +1,28 @@
+name: Texto vigente de artículos del BOE (solo lectura)
+
+# Imprime en el log el texto consolidado de artículos concretos de normas del BOE, para contrastar
+# a mano las preguntas de «A revisar». No escribe nada, no usa IA (no cuesta nada).
+on:
+  workflow_dispatch:
+    inputs:
+      articulos:
+        description: "Pares ID_BOE:artículos separados por espacios (p. ej. BOE-A-2000-323:815,451-454)"
+        required: true
+        default: "BOE-A-2000-323:815"
+
+jobs:
+  volcar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Volcar artículos
+        env:
+          ARTICULOS: ${{ github.event.inputs.articulos }}
+        run: python volcar_articulos_boe.py $ARTICULOS
