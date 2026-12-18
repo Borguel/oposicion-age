@@ -1,0 +1,43 @@
+name: Aplicar la revisión de preguntas de «A revisar» (Justicia)
+
+# Aplica las decisiones revisadas a mano (datos_examenes/justicia/revision_a_revisar_<cuerpo>.json): publicar,
+# descartar o mantener cada pregunta. No usa IA (no cuesta nada). Nunca borra preguntas.
+#   preview -> cuenta lo que haría, sin escribir.
+#   subir   -> escribe en Firestore (solo con el visto bueno del dueño, tras ver la vista previa).
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "Qué hacer"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - subir
+      cuerpo:
+        description: "Cuerpo"
+        required: true
+        default: "gestion"
+        type: choice
+        options:
+          - gestion
+          - auxilio
+          - tramitacion
+
+jobs:
+  aplicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Aplicar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+        run: python aplicar_revision_a_revisar.py "${{ github.event.inputs.cuerpo }}" ${{ github.event.inputs.accion == 'subir' && '--subir' || '' }}

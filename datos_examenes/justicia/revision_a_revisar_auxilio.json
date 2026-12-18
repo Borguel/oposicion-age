@@ -1,0 +1,248 @@
+{
+ "fecha": "18-12-2026",
+ "fuente": "Texto consolidado del BOE (volcar_articulos_boe.py); decisiones revisadas a mano, sin IA",
+ "decisiones": {
+  "aux_jus11642017_ord_1_002": {
+   "accion": "publicar",
+   "explicacion": "A) Correcta: el artículo 232.2 LOPJ dispone que los LAJ velarán por que se publique en un lugar visible, el primer día hábil de cada semana, la relación de señalamientos del órgano judicial con fecha y hora, tipo de actuación y número de procedimiento. B) Incorrecta: no es mensual. C) Incorrecta: la publicidad es obligatoria y semanal. D) Incorrecta: la ley sí obliga a hacerla pública.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LOPJ, art. 232.2.",
+   "pregunta_inicio": "Conforme a la Ley Orgánica del Poder Judicial la relación de señalamie",
+   "respuesta_original": "A"
+  },
+  "aux_jus11642017_ord_1_008": {
+   "accion": "mantener",
+   "nota": "Las cuestiones de competencia entre Juzgados de Menores cambian con la LO 1/2025; el texto cargado no permite comprobar el órgano competente.",
+   "pregunta_inicio": "De las cuestiones de competencia entre Juzgados de Menores de distinta",
+   "respuesta_original": "D"
+  },
+  "aux_jus11642017_ord_1_013": {
+   "accion": "mantener",
+   "nota": "«Juez de Primera Instancia»: la LO 1/2025 crea las Secciones de Familia, Infancia y Capacidad en los Tribunales de Instancia; hay que reformular y no se ha comprobado el artículo de la LO 1/1996.",
+   "pregunta_inicio": "La autorización judicial para acordar el ingreso de un menor en los ce",
+   "respuesta_original": "D"
+  },
+  "aux_jus11642017_ord_1_035": {
+   "accion": "mantener",
+   "nota": "No hay texto de la normativa de servicios mínimos en huelga de Justicia en el temario para comprobar la respuesta.",
+   "pregunta_inicio": "No se considera personal mínimo para atender a los servicios esenciale",
+   "respuesta_original": "A"
+  },
+  "aux_jus11642017_ord_1_037": {
+   "accion": "mantener",
+   "nota": "Falta el artículo que fija la composición del Tribunal Calificador Único (RD 1451/2005 y reformas): no se ha podido comprobar el número de vocales.",
+   "pregunta_inicio": "El Tribunal Calificador Único de los procesos selectivos para ingreso ",
+   "respuesta_original": "D"
+  },
+  "aux_jus11642017_ord_1_041": {
+   "accion": "mantener",
+   "nota": "Pregunta mal formulada («ninguna es correcta»): hay que comprobar el artículo 12 del Estatuto Orgánico del Ministerio Fiscal, que no se ha podido consultar, y reformular.",
+   "pregunta_inicio": "No son órganos del Ministerio Fiscal:",
+   "respuesta_original": "D"
+  },
+  "aux_jus11642017_ord_1_058": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: el umbral es de seis meses, no de tres. B) Correcta: el artículo 967.1 LECrim (LO 13/2015) manda aplicar las reglas generales de defensa y representación cuando la pena de multa tenga un límite máximo de al menos seis meses. C) Incorrecta: no se refiere a treinta días de trabajos en beneficio de la comunidad. D) Incorrecta: tampoco a cinco meses.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LECrim, art. 967.1.",
+   "opciones": {
+    "B": "En los que lleven aparejada pena de multa cuyo límite máximo sea al menos de seis meses."
+   },
+   "pregunta_inicio": "En el procedimiento para enjuiciamiento de los delitos leves se aplica",
+   "respuesta_original": "B"
+  },
+  "aux_jus11642017_ord_1_060": {
+   "accion": "mantener",
+   "nota": "En el proceso por aceptación de decreto, la LO 1/2025 sustituye el Juzgado de Instrucción por la Sección de Instrucción del Tribunal de Instancia: hay que reformular y no se ha comprobado el artículo de la LECrim.",
+   "pregunta_inicio": "En el proceso de aceptación de Decreto, ¿Qué órgano es el competente p",
+   "respuesta_original": "A"
+  },
+  "aux_jus11642017_ord_1_064": {
+   "accion": "mantener",
+   "nota": "Falta el artículo de la LOPJ sobre señalamiento de vistas por los Presidentes de Sala y Sección: no se ha podido comprobar.",
+   "pregunta_inicio": "Corresponderá el señalamiento de las vistas o trámite equivalente y el",
+   "respuesta_original": "A"
+  },
+  "aux_jus11642017_ord_1_075": {
+   "accion": "mantener",
+   "nota": "Ambigua con el texto vigente: el artículo 1.2 de la LOTJ no incluye ni los delitos de incendio ni los delitos contra el honor, por lo que dos respuestas (C y D) serían correctas.",
+   "pregunta_inicio": "El Tribunal del Jurado, como institución para la participación de los ",
+   "respuesta_original": "D"
+  },
+  "aux_jus11642017_ord_1_086": {
+   "accion": "mantener",
+   "nota": "LO 1/2025: la ejecución de sentencias por delitos graves o menos graves ya no corresponde a «Juzgados de lo Penal» sino a Secciones de lo Penal de los Tribunales de Instancia; hay que reformular.",
+   "pregunta_inicio": "¿Quién es el órgano competente para conocer de la ejecución de las sen",
+   "respuesta_original": "A"
+  },
+  "aux_jus11642017_ord_1_094": {
+   "accion": "mantener",
+   "nota": "LO 1/2025: la competencia exclusiva sobre marca de la UE se atribuye a la Sección de lo Mercantil del Tribunal de Instancia de Alicante; hay que reformular y no se ha comprobado el artículo.",
+   "pregunta_inicio": "De que localidad es el Juzgado de lo Mercantil que tiene competencia p",
+   "respuesta_original": "A"
+  },
+  "aux_jus11642017_ord_1_095": {
+   "accion": "mantener",
+   "nota": "El texto cargado no recoge el artículo sobre la Estadística Judicial (el RD 1184/2006 no figura en el programa oficial).",
+   "pregunta_inicio": "La Estadística Judicial constituye un instrumento básico al servicio d",
+   "respuesta_original": "B"
+  },
+  "aux_jus13272022estabilizacin_inc_1_029": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: no se trata de que no pueda efectuarse la entrega. B) Incorrecta: omite el efecto de la comunicación; la entrega en el lugar de trabajo no ocasional produce todos sus efectos. C) Correcta: el artículo 161.3 LEC dispone que, en ausencia del destinatario en su lugar de trabajo no ocasional, se entrega a persona que manifieste conocerle, con la advertencia de que la copia queda a su disposición en la oficina judicial, produciendo todos sus efectos la comunicación y quedando constancia en la diligencia. D) Incorrecta: no se entrega al superior jerárquico.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LEC, art. 161.3.",
+   "pregunta_inicio": "Según la Ley de Enjuiciamiento Civil, si la comunicación se dirigiere ",
+   "respuesta_original": "C"
+  },
+  "aux_jus13272022estabilizacin_inc_1_075": {
+   "accion": "descartar",
+   "nota": "Cita el artículo 87 quater.2 de la LOPJ, que está derogado: la pregunta no se puede publicar.",
+   "pregunta_inicio": "Dispone el artículo 87 quater.2 de la Ley Orgánica del Poder Judicial,",
+   "respuesta_original": "C"
+  },
+  "aux_jus13272022estabilizacin_inc_1_076": {
+   "accion": "mantener",
+   "nota": "El artículo 94.5 de la LOPJ cambia con la LO 1/2025 (Secciones de Vigilancia Penitenciaria): el texto cargado no permite comprobar la compatibilidad.",
+   "pregunta_inicio": "Según el artículo 94.5 de la Ley Orgánica del Poder Judicial, el cargo",
+   "respuesta_original": "D"
+  },
+  "aux_jus13272022estabilizacin_ord_1_013": {
+   "accion": "publicar",
+   "explicacion": "A) Correcta: el artículo 229.3 LOPJ (reformado por la LO 1/2025) permite que estas actuaciones, entre ellas los careos que enumera el apartado 2, se realicen por videoconferencia u otro sistema equivalente, asegurando la contradicción de las partes y el derecho de defensa, de conformidad con lo que dispongan las leyes procesales. B) Incorrecta: no depende de que lo acuerden el Fiscal y las partes. C) Incorrecta: tampoco solo del Fiscal. D) Incorrecta: los careos sí pueden hacerse por videoconferencia.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LOPJ, art. 229.2 y 3.",
+   "pregunta_inicio": "Podrán realizarse a través de videoconferencia según lo dispuesto en e",
+   "respuesta_original": "A"
+  },
+  "aux_jus13272022estabilizacin_ord_1_023": {
+   "accion": "mantener",
+   "nota": "El Reglamento Orgánico del Cuerpo de LAJ (RD 1608/2005) no se ha podido consultar: no se puede comprobar quién designa a los Letrados de las Juntas de Expurgo.",
+   "pregunta_inicio": "Según lo dispuesto en el artículo 21 del Real Decreto 1608/2005, de 30",
+   "respuesta_original": "A"
+  },
+  "aux_jus13272022estabilizacin_ord_1_056": {
+   "accion": "mantener",
+   "nota": "Ambigua con el texto vigente: el artículo 208.2 LEC dice que los decretos y los autos serán siempre motivados con antecedentes y fundamentos separados y numerados, pero para las sentencias el artículo 209 impone una estructura equivalente, de modo que A y B son defendibles.",
+   "pregunta_inicio": "Según la Ley de Enjuiciamiento Civil, ¿qué resoluciones serán siempre ",
+   "respuesta_original": "B"
+  },
+  "aux_jus13272022estabilizacin_ord_1_069": {
+   "accion": "mantener",
+   "nota": "Competencia de la Sala de lo Penal de la Audiencia Nacional y de los Juzgados Centrales de lo Penal en contrabando: el artículo correspondiente no se ha podido consultar.",
+   "pregunta_inicio": "De los delitos de contrabando de material de defensa, de otros materia",
+   "respuesta_original": "A"
+  },
+  "aux_jus13272022estabilizacin_ord_1_073": {
+   "accion": "mantener",
+   "nota": "LO 1/2025: el enunciado habla de «Juzgados de lo Mercantil con sede en Alicante»; hay que reformular con la LOPJ vigente y no se ha comprobado el artículo.",
+   "pregunta_inicio": "Para conocer en primera instancia con jurisdicción en todo el territor",
+   "respuesta_original": "A"
+  },
+  "aux_jus602020_inc_1_009": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: el artículo 74.1.c) LOPJ se refiere a las instituciones autonómicas análogas al Tribunal de Cuentas, no a los órganos del propio Tribunal de Cuentas. B) Correcta: el artículo 74.1.e) atribuye a las Salas de lo Contencioso-Administrativo de los TSJ, en única instancia, las resoluciones dictadas en alzada por el Tribunal Económico-Administrativo Central en materia de tributos cedidos. C) Incorrecta: la recusación de esas autoridades no corresponde a estas Salas. D) Incorrecta: las cuestiones de competencia entre Juzgados Centrales no se atribuyen a los TSJ.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LOPJ, art. 74.1.",
+   "pregunta_inicio": "Las Salas de lo Contencioso-administrativo de los Tribunales Superiore",
+   "respuesta_original": "B"
+  },
+  "aux_jus602020_inc_1_014": {
+   "accion": "publicar",
+   "explicacion": "A) Es la correcta: el artículo 37.1 del EBEP incluye entre las materias negociables los criterios generales de acción social (letra i); los «criterios especiales» de acción social no aparecen entre las materias de negociación. B) Sí es objeto de negociación: la determinación y aplicación de las retribuciones complementarias (art. 37.1.b). C) Sí: la aplicación del incremento de retribuciones fijado en la Ley de Presupuestos (art. 37.1.a). D) Sí: las que se establezcan en la normativa de prevención de riesgos laborales (art. 37.1.j).",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: TREBEP, art. 37.1.",
+   "pregunta_inicio": "De acuerdo con el artículo 37 del Estatuto Básico del Empleado Público",
+   "respuesta_original": "A"
+  },
+  "aux_jus602020_inc_1_021": {
+   "accion": "mantener",
+   "nota": "El artículo de la Ley 20/2011 sobre actuación de los funcionarios del Registro Civil en asuntos de parientes no se ha localizado en el texto cargado.",
+   "pregunta_inicio": "Los funcionarios del Registro Civil podrán extender asientos o expedir",
+   "respuesta_original": "D"
+  },
+  "aux_jus602020_inc_1_030": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: no corresponde al Presidente de la Sala Segunda. B) Incorrecta: no corresponde a un Letrado del Gabinete Técnico. C) Incorrecta: no es el magistrado más antiguo y más moderno de cada Sala. D) Correcta: el artículo 61 ter LOPJ dice que la superior dirección del Gabinete Técnico será ejercida por el Presidente del Tribunal Supremo o, en caso de delegación, por el Vicepresidente.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LOPJ, art. 61 ter.",
+   "pregunta_inicio": "Dispone el artículo 61 ter de la Ley Orgánica del Poder Judicial que l",
+   "respuesta_original": "D"
+  },
+  "aux_jus602020_inc_1_035": {
+   "accion": "mantener",
+   "nota": "El artículo 463 de la LOPJ cargado no contiene la enumeración de islas de las opciones: no se puede comprobar cuál es la correcta.",
+   "pregunta_inicio": "Habrá un Secretario Coordinador:",
+   "respuesta_original": "D"
+  },
+  "aux_jus602020_inc_1_036": {
+   "accion": "mantener",
+   "nota": "La Orden JUS/615/2012 fue sustituida: la jornada general es hoy la del personal de la AGE; hay que reformular o descartar con la resolución vigente de jornada.",
+   "pregunta_inicio": "De acuerdo con la Orden JUS/615/2012, de 1 de marzo, la duración mínim",
+   "respuesta_original": "D"
+  },
+  "aux_jus602020_inc_1_044": {
+   "accion": "mantener",
+   "nota": "El artículo 56 de la LRJS cargado regula las comunicaciones fuera de la oficina judicial y no contiene el plazo de notificación de las resoluciones: no se puede comprobar.",
+   "pregunta_inicio": "En el orden jurisdiccional social las resoluciones procesales se notif",
+   "respuesta_original": "B"
+  },
+  "aux_jus602020_inc_1_045": {
+   "accion": "publicar",
+   "explicacion": "A) Correcta (no es la incorrecta): el artículo 135.1 LEC permite presentar escritos en formato electrónico todos los días del año durante las veinticuatro horas. B) Correcta (no es la incorrecta): se emite automáticamente recibo con número de registro, fecha y hora (art. 135.1). C) Correcta (no es la incorrecta): se presentan en papel cuando no haya obligación de usar medios telemáticos ni se haya optado por ellos (art. 135.4). D) Es la incorrecta: el artículo 135.5 permite presentar los escritos sujetos a plazo hasta las quince horas del día hábil siguiente al vencimiento, no hasta las veinticuatro horas.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LEC, art. 135.",
+   "pregunta_inicio": "Con referencia a la presentación de escritos en los procesos civiles, ",
+   "respuesta_original": "D"
+  },
+  "aux_jus602020_inc_1_046": {
+   "accion": "publicar",
+   "explicacion": "A) Correcta (no es la incorrecta): en los casos excepcionales en que el LAJ está presente extiende acta sucinta (art. 147 LEC). B) Es la incorrecta: el artículo 147 dice que los medios tecnológicos garantizarán la autenticidad e integridad de lo grabado y que el LAJ hará uso de la firma electrónica u otro sistema de seguridad; no que no la precise. C) Correcta (no es la incorrecta): las vistas grabadas no podrán transcribirse salvo que una ley lo determine. D) Correcta (no es la incorrecta): el LAJ custodia el documento electrónico que sirva de soporte y las partes pueden pedir, a su costa, copia o acceso electrónico a las grabaciones.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LEC, art. 147.",
+   "pregunta_inicio": "Con relación a la documentación de las actuaciones mediante sistemas d",
+   "respuesta_original": "B"
+  },
+  "aux_jus602020_inc_1_063": {
+   "accion": "mantener",
+   "nota": "El texto cargado del RD 937/2003 no recoge el plazo de audiencia previo a la destrucción de autos: no se ha podido comprobar.",
+   "pregunta_inicio": "Previamente a la destrucción de autos y expedientes judiciales, ¿por c",
+   "respuesta_original": "B"
+  },
+  "aux_jus602020_inc_1_066": {
+   "accion": "mantener",
+   "nota": "El artículo 507 de la LOPJ vigente distingue según perciban o no retribuciones periódicas los miembros de asambleas legislativas autonómicas; con el texto cargado no se puede asegurar la opción A.",
+   "pregunta_inicio": "No se considerarán en servicio activo, los funcionarios que, de confor",
+   "respuesta_original": "A"
+  },
+  "aux_jus602020_inc_1_083": {
+   "accion": "mantener",
+   "nota": "El artículo 74 de la LOPJ cambia con la LO 1/2025 y la reforma del recurso de casación contencioso-administrativo: la opción A (casación) no se localiza en el texto cargado.",
+   "pregunta_inicio": "Según la Ley Orgánica del Poder Judicial, las Salas de lo Contencioso-",
+   "respuesta_original": "A"
+  },
+  "aux_jus602020_inc_1_084": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: no corresponde al Juzgado de Instrucción. B) Incorrecta: no existe competencia del Juzgado Central de lo Penal. C) Incorrecta: no corresponde al Juzgado de Vigilancia Penitenciaria. D) Correcta: los artículos 174.2 y 180 de la Ley 23/2014 atribuyen el reconocimiento y la ejecución de estas sanciones pecuniarias al Juez de lo Penal. Con la LO 1/2025 los juzgados pasan a integrarse como secciones en los Tribunales de Instancia, pero la ley de reconocimiento mutuo sigue hablando del Juez de lo Penal.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: Ley 23/2014, arts. 174.2 y 180.",
+   "pregunta_inicio": "¿A quién corresponde el reconocimiento y ejecución de las resoluciones",
+   "respuesta_original": "D"
+  },
+  "aux_jus602020_inc_1_085": {
+   "accion": "mantener",
+   "nota": "El texto del artículo 456.6 de la LOPJ cargado no permite distinguir entre las opciones A y B.",
+   "pregunta_inicio": "De conformidad con el artículo 456.6 de la Ley Orgánica del Poder Judi",
+   "respuesta_original": "B"
+  },
+  "aux_jus602020_inc_1_088": {
+   "accion": "mantener",
+   "nota": "El artículo 521 de la LOPJ fue reformado (Oficinas de Justicia en los municipios): el enunciado menciona Juzgados de Paz y plantillas que ya no existen; hay que reformular.",
+   "pregunta_inicio": "Según el artículo 521 de la Ley Orgánica del Poder Judicial, no se con",
+   "respuesta_original": "D"
+  },
+  "aux_jus602020_inc_1_093": {
+   "accion": "publicar",
+   "explicacion": "A) Es la correcta: la prevaricación no figura en el listado de delitos del artículo 1.2 de la LOTJ, por lo que no es competencia del Jurado. B) Sí es competencia del Jurado: cohecho (arts. 419 a 426 CP), art. 1.2.f). C) Sí: malversación de caudales públicos (arts. 432 a 434), art. 1.2.h). D) Sí: infidelidad en la custodia de presos (art. 471), art. 1.2.k).",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: Ley Orgánica 5/1995 del Jurado, art. 1.2.",
+   "pregunta_inicio": "El Tribunal del Jurado no será competente para el conocimiento y fallo",
+   "respuesta_original": "A"
+  },
+  "aux_jus602020_inc_1_104": {
+   "accion": "mantener",
+   "nota": "LO 1/2025: el «Juzgado de Violencia sobre la Mujer» se transforma en Sección de Violencia sobre la Mujer del Tribunal de Instancia; hay que reformular.",
+   "pregunta_inicio": "¿Qué órgano judicial tiene competencia en el orden civil y penal?",
+   "respuesta_original": "C"
+  }
+ }
+}

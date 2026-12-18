@@ -1,0 +1,185 @@
+{
+ "fecha": "18-12-2026",
+ "fuente": "Texto consolidado del BOE (volcar_articulos_boe.py); decisiones revisadas a mano, sin IA",
+ "decisiones": {
+  "ges_jus11652017_inc_1_005": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: los juzgados de instrucción no son la autoridad de ejecución de estas resoluciones. B) Correcta: el artículo 174.2 de la Ley 23/2014 atribuye el reconocimiento y la ejecución de las resoluciones que exijan el pago de una sanción pecuniaria al Juez de lo Penal (del lugar de residencia del condenado o, subsidiariamente, donde tenga bienes o ingresos); lo reitera el artículo 180. Los antiguos juzgados pasan a ser secciones de los Tribunales de Instancia (art. 84 LOPJ, LO 1/2025), pero la Ley 23/2014 sigue hablando del Juez de lo Penal. C) Incorrecta: las Audiencias Provinciales no ejecutan estas resoluciones. D) Incorrecta: tampoco corresponde a los Tribunales Superiores de Justicia.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: Ley 23/2014, arts. 174.2 y 180.",
+   "pregunta_inicio": "El reconocimiento y ejecución de las resoluciones que impongan sancion",
+   "respuesta_original": "B"
+  },
+  "ges_jus11652017_inc_1_013": {
+   "accion": "descartar",
+   "nota": "Obsoleta: el artículo 815.3 de la LEC vigente (reformado por la Ley 42/2015 y el RDL 6/2023) ya no prevé audiencia de 5 días ni auto apelable ante una cláusula abusiva; el juez, tras dar cuenta el LAJ, puede plantear mediante auto una propuesta de requerimiento de pago por el importe sin la cláusula, que el demandante acepta o rechaza en diez días.",
+   "pregunta_inicio": "En el procedimiento monitorio, cuando la reclamación de la deuda se fu",
+   "respuesta_original": "B"
+  },
+  "ges_jus11652017_inc_1_020": {
+   "accion": "publicar",
+   "explicacion": "A) Se atribuye al LAJ: el artículo 71 de la Ley 15/2015 dice que el Secretario judicial (hoy Letrado de la Administración de Justicia) dicta el decreto de declaración legal de ausencia. B) Se atribuye al LAJ: el artículo 74 establece que el decreto que declara el fallecimiento lo dicta el Secretario judicial. C) Se atribuye al LAJ: el artículo 91.4 reserva al Secretario judicial la resolución de los supuestos de renuncia del albacea o prórroga del plazo del albaceazgo. D) Es la respuesta correcta: en la exhibición de libros, documentos y soportes contables el artículo 114 dispone que el Juez resuelve mediante auto tras la comparecencia (el competente es el Juzgado de lo Mercantil, art. 113).",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: Ley 15/2015, arts. 71, 74, 91.4, 113 y 114.",
+   "pregunta_inicio": "De los siguientes expedientes de jurisdicción voluntaria, ¿En cuál de ",
+   "respuesta_original": "D"
+  },
+  "ges_jus11652017_inc_1_088": {
+   "accion": "mantener",
+   "nota": "El artículo 510 de la LOPJ remite al régimen de la Administración General del Estado y el artículo 89.2 del EBEP deja los periodos mínimos de permanencia a las leyes de función pública: falta el texto reglamentario que fije el plazo (no verificable con las normas cargadas).",
+   "pregunta_inicio": "Señale cuál es el periodo mínimo de permanencia en situación de excede",
+   "respuesta_original": "C"
+  },
+  "ges_jus11652017_inc_1_090": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: el artículo 183 LEC no atribuye al LAJ imponer la multa. B) Incorrecta: no hay traslado de tres días a la parte contraria y la multa máxima es de seiscientos euros, no mil. C) Incorrecta: no es el LAJ quien impone la multa y la cuantía máxima no es de mil euros. D) Correcta: el artículo 183.3 bis LEC (RDL 6/2023) dice que, si el abogado o el litigante han podido proceder con dilación injustificada o sin fundamento, el LAJ da cuenta al Juez o Tribunal, quien podrá imponerles multa de hasta seiscientos euros, sin perjuicio de lo que resuelva sobre el nuevo señalamiento.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LEC, art. 183.3 bis.",
+   "pregunta_inicio": "Según el artículo 183 de la Ley de Enjuiciamiento Civil, cuando el Let",
+   "respuesta_original": "D"
+  },
+  "ges_jus11652017_inc_1_093": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: la Sala de lo Penal de la Audiencia Nacional no ejecuta las órdenes europeas de detención. B) Correcta: el artículo 35.2 de la Ley 23/2014 establece que la autoridad judicial competente para ejecutar una orden europea de detención y entrega es el Juez Central de Instrucción de la Audiencia Nacional (el Juez Central de Menores si la orden se refiere a un menor). C) Incorrecta: no es el Juez de Instrucción del lugar de la detención. D) Incorrecta: tampoco la Audiencia Provincial.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: Ley 23/2014, art. 35.2.",
+   "pregunta_inicio": "La autoridad judicial competente para ejecutar una orden europea de de",
+   "respuesta_original": "B"
+  },
+  "ges_jus11652017_inc_1_101": {
+   "accion": "mantener",
+   "nota": "El texto del artículo 77 de la LJCA vigente (apartados 1 a 4) no fija ningún plazo de ejecución del acuerdo de mediación: el plazo de la respuesta oficial no se puede comprobar con las normas cargadas.",
+   "pregunta_inicio": "(Pregunta de reserva nº 1) En los supuestos en los que una controversi",
+   "respuesta_original": "C"
+  },
+  "ges_jus11652017_inc_1_102": {
+   "accion": "mantener",
+   "nota": "La Ley Orgánica 3/2013 de protección de la salud del deportista no está en el temario ni se ha podido consultar su artículo 40: no se puede comprobar el apartado.",
+   "pregunta_inicio": "(Pregunta de reserva nº 2) Tendrán legitimación para recurrir ante el ",
+   "respuesta_original": "D"
+  },
+  "ges_jus11652017_ord_1_009": {
+   "accion": "mantener",
+   "nota": "Enunciado sobre varios órganos (Juzgados de lo Contencioso, de Violencia sobre la Mujer, de lo Penal, de Primera Instancia) que la LO 1/2025 integra en los Tribunales de Instancia; la opción D y las demás requieren reformularse con la LOPJ vigente y no se ha comprobado cada opción.",
+   "pregunta_inicio": "Señale la respuesta incorrecta:",
+   "respuesta_original": "C"
+  },
+  "ges_jus11652017_ord_1_016": {
+   "accion": "mantener",
+   "nota": "El texto cargado del artículo 438 de la LOPJ (reformado por la LO 1/2025) no recoge cómo se estructuran los servicios comunes procesales: no se puede comprobar «secciones y equipos».",
+   "pregunta_inicio": "Según el artículo 438 de la LOPJ, en razón de la actividad concreta qu",
+   "respuesta_original": "D"
+  },
+  "ges_jus11652017_ord_1_055": {
+   "accion": "mantener",
+   "nota": "La redacción vigente de la LOPJ sobre pérdida de la condición de funcionario no se ha cargado: no se puede comprobar el umbral de «tres años».",
+   "pregunta_inicio": "La condición de funcionario al servicio de la Administración de Justic",
+   "respuesta_original": "C"
+  },
+  "ges_jus11652017_ord_1_064": {
+   "accion": "mantener",
+   "nota": "No hay texto vigente del régimen de retribuciones en incapacidad temporal de los funcionarios de Justicia con el que comprobar los porcentajes.",
+   "pregunta_inicio": "Señale el porcentaje de las retribuciones tanto básicas como complemen",
+   "respuesta_original": "D"
+  },
+  "ges_jus11652017_ord_1_091": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: el Ministerio de Justicia no habilita días inhábiles. B) Incorrecta: tampoco el Consejo de Ministros. C) Incorrecta: tampoco la Sala de Gobierno del TSJ. D) Correcta: el artículo 182.1 LOPJ dice que el Consejo General del Poder Judicial, mediante reglamento, podrá habilitar los días inhábiles a efectos de actuaciones judiciales en los casos no previstos expresamente por las leyes.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LOPJ, art. 182.1.",
+   "pregunta_inicio": "Según el artículo 182 de la LOPJ, podrá habilitar los días declarados ",
+   "respuesta_original": "D"
+  },
+  "ges_jus11652017_ord_1_102": {
+   "accion": "mantener",
+   "nota": "El texto de la Carta cargado en el temario da el 22 de abril de 2002 y la plantilla oficial el 16: no coinciden y no se ha podido consultar la fuente primaria.",
+   "pregunta_inicio": "La Carta de Derechos de los Ciudadanos ante la Justicia fue aprobada p",
+   "respuesta_original": "A"
+  },
+  "ges_jus12542022_inc_1_011": {
+   "accion": "publicar",
+   "explicacion": "A) Es órgano técnico: la Secretaría General figura en el artículo 611.4 LOPJ. B) Es órgano técnico: la Escuela Judicial. C) Es órgano técnico: el Centro de Documentación Judicial. D) Es la correcta: el artículo 611.4 enumera como órganos técnicos del CGPJ la Secretaría General, el Servicio de Inspección, el Gabinete Técnico, la Escuela Judicial, el Centro de Documentación Judicial y la Oficina de Comunicación; el Gabinete de la Presidencia no figura entre ellos.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LOPJ, art. 611.4.",
+   "pregunta_inicio": "De acuerdo con el artículo 611 de la Ley Orgánica 6/1985, de 1 de juli",
+   "respuesta_original": "D"
+  },
+  "ges_jus12542022_ord_1_010": {
+   "accion": "mantener",
+   "nota": "El texto cargado no permite comprobar el artículo de la LEC sobre remisión de oficios y mandamientos tras el RDL 6/2023.",
+   "pregunta_inicio": "En el proceso civil, la remisión de oficios y mandamientos se efectuar",
+   "respuesta_original": "C"
+  },
+  "ges_jus12542022_ord_1_052": {
+   "accion": "mantener",
+   "nota": "Competencia en propiedad intelectual e industrial: la LOPJ vigente sustituye los Juzgados de lo Mercantil por Secciones de lo Mercantil de los Tribunales de Instancia; falta el artículo concreto para reformular con seguridad.",
+   "pregunta_inicio": "De las cuestiones que sean de la competencia del orden jurisdiccional ",
+   "respuesta_original": "B"
+  },
+  "ges_jus12542022_ord_1_053": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: la Fiscalía Europea no tramita estos expedientes. B) Incorrecta: no corresponde al Juzgado de Instrucción del partido judicial de la detención. C) Incorrecta: no existe competencia del Juzgado Central de lo Penal. D) Correcta: el artículo 35.2 de la Ley 23/2014 atribuye la ejecución de la orden europea de detención y entrega al Juez Central de Instrucción de la Audiencia Nacional (los Juzgados Centrales de Instrucción).",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: Ley 23/2014, art. 35.2.",
+   "pregunta_inicio": "Los expedientes de ejecución de las órdenes europeas de detención y en",
+   "respuesta_original": "D"
+  },
+  "ges_jus12542022_ord_1_062": {
+   "accion": "mantener",
+   "nota": "Ambigua con el texto vigente: el artículo 11.1 LJCA contiene el supuesto de la opción B (resoluciones del Tribunal Administrativo Central de Recursos Contractuales, con la salvedad del art. 10.1.k) y no contiene el supuesto de la opción D (autorización del art. 122 ter a instancia de la Agencia de Protección de Datos).",
+   "pregunta_inicio": "Conforme a lo dispuesto en el artículo 11 de la LJCA, la Sala de lo Co",
+   "respuesta_original": "D"
+  },
+  "ges_jus12542022_ord_1_076": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: no es sentencia. B) Incorrecta: ni sentencia ni cinco días. C) Incorrecta: el plazo es de tres días naturales, no cinco. D) Correcta: el artículo 122 quater LJCA dice que la tramitación de las autorizaciones o ratificaciones a que se refieren los artículos 8.6, 10.8 y 11.1.i) tendrá siempre carácter preferente y deberá resolverse por auto en un plazo máximo de tres días naturales.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LJCA, art. 122 quater.",
+   "pregunta_inicio": "En el supuesto de la tramitación de las autorizaciones o ratificacione",
+   "respuesta_original": "D"
+  },
+  "ges_jus12542022_ord_1_091": {
+   "accion": "publicar",
+   "explicacion": "A) Es la correcta: los incendios forestales ya no figuran entre los delitos del Tribunal del Jurado; la letra e) del artículo 1.2 LOTJ (incendios forestales) se suprimió por la LO 1/2015. B) Sí es competencia del Jurado: infidelidad en la custodia de documentos (arts. 413 a 415 CP), art. 1.2.e) vigente. C) Sí: omisión del deber de socorro (arts. 195 y 196), art. 1.2.c). D) Sí: infidelidad en la custodia de presos (art. 471), art. 1.2.k).",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: Ley Orgánica 5/1995 del Jurado, art. 1.2.",
+   "pregunta_inicio": "¿De cuál de los siguientes delitos no es competente el Tribunal del Ju",
+   "respuesta_original": "A"
+  },
+  "ges_jus12542022_ord_1_092": {
+   "accion": "publicar",
+   "explicacion": "A) Incorrecta: no se ha suprimido el recurso de anulación contra sentencias dictadas en ausencia. B) Incorrecta: cabe haya sido o no apelada. C) Incorrecta: por la misma razón. D) Correcta: el artículo 793.2 LECrim establece que la sentencia dictada en ausencia, haya sido o no apelada, es susceptible de ser recurrida en anulación por el condenado, en el mismo plazo y con iguales requisitos y efectos que el recurso de apelación.",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LECrim, art. 793.2.",
+   "pregunta_inicio": "Son susceptibles de ser recurridas en anulación las sentencias penales",
+   "respuesta_original": "D"
+  },
+  "ges_jus12542022_ord_1_093": {
+   "accion": "publicar",
+   "explicacion": "A) Es otro motivo de revisión distinto (dos sentencias firmes sobre el mismo hecho y encausado, art. 954.1.c). B) Es la correcta: el artículo 954.1.a) LECrim dice que no será exigible la sentencia condenatoria cuando el proceso penal iniciado a tal fin sea archivado por prescripción, rebeldía, fallecimiento del encausado u otra causa que no suponga una valoración de fondo. C) Es otro motivo de revisión (condena por prevaricación a un juez interviniente, art. 954.1.b). D) Es otro motivo de revisión (nuevos hechos o pruebas que habrían determinado la absolución o una condena menos grave, art. 954.1.d).",
+   "nota": "Revisada a mano el 18-12-2026 contra el texto consolidado del BOE: LECrim, art. 954.1.",
+   "pregunta_inicio": "¿En cuál de los siguientes casos no es exigible la sentencia condenato",
+   "respuesta_original": "B"
+  },
+  "ges_jus13272022estabilizacin_inc_1_008": {
+   "accion": "mantener",
+   "nota": "Depende del artículo 11 de la LJCA y de la disposición adicional quinta de la LOPDGDD: el texto cargado no permite comprobar qué órgano formula la solicitud en cada supuesto.",
+   "pregunta_inicio": "¿Cuál de los siguientes cometidos no es competencia de la Sala Contenc",
+   "respuesta_original": "B"
+  },
+  "ges_jus13272022estabilizacin_inc_1_011": {
+   "accion": "mantener",
+   "nota": "La Ley 38/1988 de Demarcación y de Planta Judicial no se ha podido consultar y la LO 1/2025 reordena el régimen: no se puede comprobar el artículo 49.1.",
+   "pregunta_inicio": "De acuerdo con el artículo 49.1 de la Ley 38/1988, de 28 de diciembre,",
+   "respuesta_original": "A"
+  },
+  "ges_jus11652017_ord_1_017": {
+   "accion": "publicar",
+   "opciones": {
+    "B": "Un Plan Estatal de Sensibilización y Prevención de la Violencia de Género."
+   },
+   "explicacion": "A) Incorrecta: la ley no prevé planes territoriales autonómicos. B) Correcta: el artículo 3.1 de la LO 1/2004 dispone que el Gobierno del Estado pondrá en marcha un Plan Estatal de Sensibilización y Prevención de la Violencia de Género, con carácter permanente (la plantilla oficial de 2017 lo llamaba «Plan Nacional»; la ley vigente dice «Estatal»). C) Incorrecta: no prevé planes supramunicipales. D) Incorrecta: no prevé programas de ayudas y subvenciones públicas europeas.",
+   "nota": "Reformulada el 18-12-2026: solo cambia la denominación de la opción B («Plan Nacional» → «Plan Estatal»), según el texto consolidado del BOE, LO 1/2004, art. 3.1.",
+   "pregunta_inicio": "Según el artículo 3.1 de Ley Orgánica 1/2004, de medidas de protección",
+   "respuesta_original": "B"
+  },
+  "ges_jus11652017_ord_1_103": {
+   "accion": "publicar",
+   "respuesta_correcta": "A",
+   "explicacion": "A) Correcta: tras el RDL 6/2023, el artículo 454 bis.1 LEC dice que cabe recurso de revisión ante el tribunal contra el decreto resolutivo de la reposición (antes no cabía recurso). B) Incorrecta: la súplica no es el recurso contra el decreto del LAJ. C) Incorrecta: la respuesta oficial de 2017 («no cabrá recurso») refleja la redacción anterior, hoy superada. D) Incorrecta: el recurso de queja no procede contra este decreto.",
+   "nota": "Reformulada el 18-12-2026: la respuesta oficial de 2017 era «C» (sin recurso); con el artículo 454 bis.1 LEC vigente (RDL 6/2023, texto consolidado del BOE) la correcta es «A».",
+   "pregunta_inicio": "Contra el Decreto del Letrado de la Administración de Justicia que res",
+   "respuesta_original": "C"
+  }
+ }
+}

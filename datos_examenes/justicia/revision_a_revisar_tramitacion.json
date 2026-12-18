@@ -1,0 +1,24 @@
+{
+ "fecha": "18-12-2026",
+ "fuente": "Texto consolidado del BOE (volcar_articulos_boe.py); decisiones revisadas a mano, sin IA",
+ "decisiones": {
+  "tra_pjc15492025_inc_1_018": {
+   "accion": "mantener",
+   "nota": "Confirmada con el artículo 81 de la LOPJ vigente, pero procede de la plantilla provisional de las incidencias de PJC/1549/2025: la definitiva se publicó el 03-12-2026 y hay que compararla antes de publicar.",
+   "pregunta_inicio": "Las Audiencias Provinciales se compondrán de:",
+   "respuesta_original": "B"
+  },
+  "tra_pjc15492025_inc_1_062": {
+   "accion": "mantener",
+   "nota": "Confirmada con el artículo 976 de la LECrim vigente, pero procede de la plantilla provisional de las incidencias de PJC/1549/2025: la definitiva se publicó el 03-12-2026 y hay que compararla antes de publicar.",
+   "pregunta_inicio": "Frente a la Sentencia dictada por el Juzgado de lo Penal en el procedi",
+   "respuesta_original": "A"
+  },
+  "tra_pjc642024_inc_1_023": {
+   "accion": "descartar",
+   "nota": "Cita el artículo 87 ter.2 de la LOPJ, que fue suprimido por la LO 1/2025: la pregunta no se puede publicar tal cual.",
+   "pregunta_inicio": "Según el artículo 87 ter.2 de la Ley Orgánica del Poder Judicial, los ",
+   "respuesta_original": "C"
+  }
+ }
+}
