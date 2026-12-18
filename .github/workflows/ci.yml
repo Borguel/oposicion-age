@@ -99,11 +99,16 @@ jobs:
           )
           for nombre in "${!paginas[@]}"; do
             ruta="${paginas[$nombre]}"
-            npx --yes lighthouse@13.4.1 "http://localhost:8123${ruta}" \
-              --output=json --output-path="lighthouse-reports/${nombre}.json" \
-              --chrome-flags="--headless=new --no-sandbox" \
-              --only-categories=performance,accessibility,best-practices,seo \
-              --quiet
+            # Hasta 3 intentos: un 404 puntual del registro de npm (versión recién
+            # publicada de una dependencia) ya tumbó este job una vez, sin que fallara la web.
+            for intento in 1 2 3; do
+              npx --yes lighthouse@13.4.1 "http://localhost:8123${ruta}" \
+                --output=json --output-path="lighthouse-reports/${nombre}.json" \
+                --chrome-flags="--headless=new --no-sandbox" \
+                --only-categories=performance,accessibility,best-practices,seo \
+                --quiet && break
+              sleep 20
+            done
             node -e "
               const r = require('./lighthouse-reports/${nombre}.json');
               const s = (k) => Math.round(r.categories[k].score * 100);
