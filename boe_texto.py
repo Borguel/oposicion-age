@@ -191,3 +191,20 @@ def descargar(boe_id, articulos=None, desde=None, hasta=None):
                 continue
             bloques.append((i, t, texto))
     return titulo, bloques, omitidos, derogados
+
+
+# Notas de legislación consolidada que el BOE incrusta al final de cada artículo («Se modifica el apartado 2 por el art. 128.1 del Real
+# Decreto-ley 6/2023... Ref. BOE-A-2023-25758#a1-40 Téngase en cuenta...»): historia legislativa, no texto de la norma. Si se dejan en el
+# temario, la IA genera preguntas sobre «qué norma modificó el apartado 2 del artículo X» que no sirven para estudiar ni se piden en examen.
+_VERBOS_NOTA = r"(?:modifica|modifican|a[ñn]ade|a[ñn]aden|suprime|suprimen|deroga|derogan|da nueva redacci[oó]n|renumera|introduce|declara|incluye|corrige|rectifica)"
+_NOTA_CONSOLIDADA = re.compile(
+    rf"^(?:Ref\.\s*BOE-|T[ée]ngase en cuenta|Se\s+{_VERBOS_NOTA}\b.*\b(?:por\s+(?:el|la|los|las)\s+(?:art|disposici|Real|Ley|Orden|Resoluci)|Ref\.\s*BOE-))",
+    re.I)
+
+
+def quitar_notas_consolidadas(texto):
+    """Quita las líneas de historia legislativa que el BOE añade a cada artículo del texto consolidado. Solo toca líneas
+    que EMPIEZAN como una de esas notas, así que el articulado no se ve afectado."""
+    lineas = [ln for ln in (texto or "").split("\n") if not _NOTA_CONSOLIDADA.match(ln.strip())]
+    return "\n".join(lineas).strip()
+

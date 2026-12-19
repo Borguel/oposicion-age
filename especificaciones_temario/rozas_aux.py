@@ -35,7 +35,8 @@ LOPJ = ("BOE-A-1985-12666", "Ley Orgánica 6/1985", "Poder Judicial")
 
 
 def f(base, articulos="todos", **kw):
-    return {"boe_id": base[0], "norma": base[1], "guarda_titulo": base[2], "articulos": articulos, **kw}
+    # limpiar_notas: sin las notas de «historia legislativa» del BOE (si no, salen preguntas sobre qué norma modificó qué artículo).
+    return {"boe_id": base[0], "norma": base[1], "guarda_titulo": base[2], "articulos": articulos, "limpiar_notas": True, **kw}
 
 
 TEMAS = {
@@ -46,12 +47,12 @@ TEMAS = {
     "bloque_01/tema_02": {
         "titulo": "La Corona. Las Cortes Generales: composición, atribuciones y funcionamiento. Órganos dependientes de las Cortes Generales: El Tribunal de Cuentas y el Defensor del Pueblo. El Poder Judicial.",
         "propias": [],
-        "fuentes": [f(CE, [(56, 96), (117, 127), 136]), f(DEFENSOR), f(LOPJ, [(1, 37)])],
+        "fuentes": [f(CE, [(56, 96), (117, 127), 136]), f(DEFENSOR), f(LOPJ, [(1, 12)])],
     },
     "bloque_01/tema_03": {
         "titulo": "La Organización territorial del Estado en la Constitución. Principios generales. La Administración Local. Comunidades autónomas y Estatutos de Autonomía. Especial referencia a la Comunidad de Madrid: instituciones de Gobierno y competencias en el Estatuto.",
         "propias": [],
-        "fuentes": [f(CE, [(137, 158)]), f(ESTATUTO_MADRID)],
+        "fuentes": [f(CE, [(137, 158)]), f(ESTATUTO_MADRID, [(1, 44)])],
     },
     "bloque_02/tema_01": {
         "titulo": "La Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local. El Municipio. Territorio y población. Organización.",
@@ -63,7 +64,7 @@ TEMAS = {
     },
     "bloque_02/tema_03": {
         "titulo": "Ordenanzas y reglamentos de las Entidades Locales. Clases de normas locales. Procedimiento de elaboración y aprobación. Límites de la potestad reglamentaria local. Incumplimiento o infracción de las ordenanzas. Bandos. El reglamento orgánico.",
-        "propias": [], "fuentes": [f(LBRL, [4, 49, 55, 56, 70, (121, 123), (139, 141)])],
+        "propias": [], "fuentes": [f(LBRL, [4, 49, 55, 56, 70, (121, 123), (139, 141)], sin=["70 ter"])],
     },
     "bloque_03/tema_01": {
         "titulo": "La Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas: Objeto y Ámbito de aplicación. La capacidad de obrar y concepto de interesado. Identificación y firma de los interesados.",

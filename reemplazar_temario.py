@@ -76,7 +76,11 @@ def construir_fichas(tema_spec, descargar=boe_texto.descargar, dividir=None, lee
             faltan = sorted(pedidos - encontrados - derogados_n)
             if faltan:
                 raise ValueError(f"{f['norma']}: faltan los artículos {faltan}.")
+        if f.get("sin"):  # artículos que no entran en el tema aunque compartan número (p. ej. «70 ter» dentro del «70»)
+            bloques = [b for b in bloques if not any(s.lower() in b[1].lower() for s in f["sin"])]
         texto = "\n\n".join(t for _, _, t in bloques)
+        if f.get("limpiar_notas"):
+            texto = boe_texto.quitar_notas_consolidadas(texto)
         for sb in dividir(texto):
             fichas.append({"titulo": titulo.strip()[:120], "texto": sb["texto"], "fuente": f"BOE legislación consolidada {f['boe_id']}"})
         informe["fuentes"].append({"norma": f["norma"], "boe_id": f["boe_id"], "articulos": len(bloques),
