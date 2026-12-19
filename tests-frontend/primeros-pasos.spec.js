@@ -89,6 +89,16 @@ test.describe("Zona opositor: tarjeta «Tu primer test»", () => {
     await expect(page.locator("#zona-primer-test")).toBeHidden();
   });
 
+  test("sin la tarjeta, «Lo tuyo» queda debajo de la cabecera oscura (no en negro sobre fondo oscuro)", async ({ page }) => {
+    await preparar(page, [{ id: "t1", estado: "finalizado" }]);
+    await page.goto("/zona-opositor/");
+    await expect(page.locator("#zona-oposicion-nombre")).not.toHaveText("—");
+    await page.waitForTimeout(800);
+    const hero = await page.locator(".zona-hero").boundingBox();
+    const titulo = await page.locator(".zona-accesos h2").first().boundingBox();
+    expect(titulo.y).toBeGreaterThanOrEqual(hero.y + hero.height - 1);
+  });
+
   test("no aparece si ya hay un test terminado", async ({ page }) => {
     await preparar(page, [{ id: "t1", estado: "finalizado" }]);
     await page.goto("/zona-opositor/");

@@ -558,7 +558,7 @@ async function renderPrimerTest() {
   if (completado.test) return;
   const opActual = oposicionesDisponibles.find((o) => o.id === obtenerOposicionActual());
   fijarTexto("primer-test-oposicion", opActual ? (opActual.siglas || opActual.nombre) : "tu oposición");
-  tarjeta.style.display = "";
+  tarjeta.hidden = false;
 
   const botonOtraCosa = document.getElementById("primer-test-otra-cosa");
   const alternativas = document.getElementById("primer-test-alternativas");
@@ -569,7 +569,7 @@ async function renderPrimerTest() {
   };
   document.getElementById("primer-test-ahora-no").onclick = () => {
     localStorage.setItem(CLAVE_PRIMER_TEST_OMITIDO, "1");
-    tarjeta.style.display = "none";
+    tarjeta.hidden = true;
   };
 }
 
@@ -722,7 +722,7 @@ function resetSeccionesOposicion() {
   const onboarding = document.getElementById("zona-onboarding");
   if (onboarding) onboarding.style.display = "none";
   const primerTest = document.getElementById("zona-primer-test");
-  if (primerTest) primerTest.style.display = "none";
+  if (primerTest) primerTest.hidden = true;
 }
 
 async function cargarDatosOposicion() {

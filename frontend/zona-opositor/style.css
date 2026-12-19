@@ -216,8 +216,16 @@ body {
    muy pegado a la parte que tienen arriba") -- el título necesitaba más
    aire respecto al degradado de la cabecera, no solo dejar de solaparse
    con él. */
-.zona-wrap > .zona-accesos:first-child {
+.zona-wrap > .zona-accesos:first-of-type {
   padding-top: 96px;
+}
+
+/* La tarjeta «Tu primer test» (un <aside>, no cuenta para :first-of-type de las <section>) asoma sobre la cabecera como
+   cualquier .age-card; mientras está visible ya hace de primer elemento, así que «Lo tuyo» no necesita el espacio extra.
+   Antes iba como <section> con style="display:none": al ser el primer hijo anulaba la regla de arriba y el título «Lo tuyo»
+   quedaba en negro sobre el degradado oscuro. */
+.zona-wrap > #zona-primer-test:not([hidden]) + .zona-accesos {
+  padding-top: 0;
 }
 
 .zona-racha-card {
@@ -867,21 +875,25 @@ body {
 /* ── Tarjeta «Tu primer test» (solo mientras no hay ningún test terminado) ── */
 .primer-test-card {
   padding: 22px 26px;
-  background: var(--age-primary-soft);
-  border: 1px solid var(--age-primary-light);
+  /* Fondo opaco: la tarjeta asoma sobre la cabecera oscura y con un tinte translúcido se veía negra en modo oscuro. */
+  background: var(--age-card);
+  border: 1px solid var(--age-primary);
+  box-shadow: var(--age-shadow);
 }
-.primer-test-card h2 { margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; }
-.primer-test-texto { margin: 0 0 16px; color: var(--age-ink); line-height: 1.5; }
+.primer-test-card[hidden] { display: none; }
+.primer-test-card h2 { margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; color: var(--age-ink); }
+.primer-test-texto { margin: 0 0 16px; color: var(--age-ink-soft); line-height: 1.5; }
+.primer-test-texto strong { color: var(--age-ink); }
 .primer-test-acciones { display: flex; flex-wrap: wrap; gap: 10px; }
 .primer-test-acciones .age-btn { flex: 1 1 220px; text-align: center; justify-content: center; }
-.primer-test-alternativas { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--age-primary-light); }
+.primer-test-alternativas { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--age-border); }
 .primer-test-alternativas[hidden] { display: none; }
-.primer-test-alternativas p { margin: 0 0 10px; font-weight: 600; }
+.primer-test-alternativas p { margin: 0 0 10px; font-weight: 600; color: var(--age-ink); }
 .primer-test-alt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px; margin-bottom: 12px; }
 .primer-test-alt-grid a {
   display: block;
   padding: 10px 14px;
-  background: var(--age-card);
+  background: var(--age-bg);
   border: 1px solid var(--age-border);
   border-radius: var(--age-radius-sm);
   color: var(--age-ink);
