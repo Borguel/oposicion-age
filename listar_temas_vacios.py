@@ -15,7 +15,10 @@ Variables de entorno necesarias:
 import json
 import os
 
-COLECCIONES = ["Temario AGE", "Temario GACE", "Temario Auxiliar"]
+from oposiciones import OPOSICIONES
+
+# Todas las oposiciones del catálogo (Estado, Metro y las tres de Justicia), no solo las tres primeras.
+COLECCIONES = [d["coleccion_temario"] for d in OPOSICIONES.values()]
 
 
 def conectar_firestore():
@@ -35,12 +38,15 @@ def conectar_firestore():
 def main():
     db = conectar_firestore()
     algun_vacio = False
+    resumen = []
 
     for coleccion in COLECCIONES:
         print(f"\n=== {coleccion} ===")
+        n_temas = n_vacios = 0
         bloques = list(db.collection(coleccion).stream())
         if not bloques:
             print("  (la colección no existe o está vacía)")
+            resumen.append((coleccion, 0, 0))
             continue
         for bloque in sorted(bloques, key=lambda b: b.id):
             bloque_titulo = (bloque.to_dict() or {}).get("titulo", bloque.id)
@@ -57,11 +63,18 @@ def main():
                 )
                 con_texto = [s for s in subbloques if (s.to_dict() or {}).get("texto", "").strip()]
                 marca = ""
+                n_temas += 1
                 if not con_texto:
+                    n_vacios += 1
                     marca = "  ⚠️  VACÍO"
                     algun_vacio = True
                 print(f"    {tema.id}: {len(con_texto)} subbloques con texto (de {len(subbloques)} documentos){marca} -- {tema_titulo[:80]}")
 
+        resumen.append((coleccion, n_temas, n_vacios))
+
+    print("\nRESUMEN (colección: temas con documento / de ellos vacíos)")
+    for coleccion, n_temas, n_vacios in resumen:
+        print(f"  RESUMEN {coleccion}: {n_temas} temas, {n_vacios} vacíos")
     print("\n" + ("⚠️  Hay temas vacíos (ver arriba)." if algun_vacio else "✅ Todos los temas tienen algún subbloque con contenido."))
 
 
