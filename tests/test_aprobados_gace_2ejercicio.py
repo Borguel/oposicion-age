@@ -110,3 +110,10 @@ def test_nota_de_corte_ya_no_dice_que_el_segundo_ejercicio_esta_pendiente():
     assert "pendiente de que se publique su resultado" not in texto
     assert "todavía pendiente de resultado" not in texto
     assert "pendiente de publicar" not in texto
+
+
+def test_aviso_incapacidad_cita_nota_oficial_y_plazo_de_subsanacion():
+    guia = _leer("blog", "como-inscribirse-oposicion-estado", "index.html")
+    assert "NOTAINFORMATIVAINCAPACIDADPERMANENTE_WX5U8972T7_154AB89SD658.pdf" in guia
+    assert 'href="https://www.inap.es/es/node/1037"' in guia
+    assert "diez días hábiles" in guia and "base 5.2" in guia and "base 4.14" in guia
