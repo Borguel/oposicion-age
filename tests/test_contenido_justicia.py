@@ -300,3 +300,18 @@ def test_el_articulo_de_notas_de_auxilio_enlaza_a_lo_oficial_y_no_publica_datos_
             c = a.get(cupo)
             if c and c.get("corte") is not None:
                 assert c["aptos_ambos"] >= max(5, c["plazas"])
+
+
+def test_las_novedades_se_destacan_en_el_selector_el_listado_y_la_guia_del_cuerpo():
+    """Lo último (p. ej. las notas de Auxilio) no puede quedar enterrado entre decenas de tarjetas."""
+    for n in g.NOVEDADES:
+        url = f'href="/blog/{n["slug"]}/"'
+        assert os.path.exists(os.path.join(FRONT, "blog", n["slug"], "index.html"))
+        for pagina in ("blog/index.html", "blog/justicia/index.html"):
+            t = open(os.path.join(FRONT, *pagina.split("/")), encoding="utf-8").read()
+            assert url in t and "blog-novedad" in t, pagina
+        # en el listado, la novedad es la primera tarjeta de artículo (tras las guías de los cuerpos)
+        listado = open(os.path.join(FRONT, "blog", "justicia", "index.html"), encoding="utf-8").read()
+        assert "Nuevo · " in listado
+        guia = open(os.path.join(FRONT, f"oposicion-{n['guia']}", "index.html"), encoding="utf-8").read()
+        assert url in guia

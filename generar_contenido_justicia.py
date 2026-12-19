@@ -214,6 +214,16 @@ def breadcrumb(items):
 
 AVISO_BORRADOR = ""  # las páginas ya son públicas (14-12-2026); se mantiene el nombre por compatibilidad
 
+# Novedades destacadas (arriba de /blog/, /blog/justicia/ y de la guía del cuerpo): lo último y más buscado, para que no quede
+# enterrado entre decenas de tarjetas. La más reciente va primero. «guia» = slug del cuerpo cuya guía la muestra.
+NOVEDADES = [
+    {"slug": "notas-auxilio-judicial-pjc-1549-2025-resultados-y-nota-de-corte", "cuerpo": "AUXILIO", "guia": "auxilio-judicial",
+     "fecha": "18-12-2026", "etiqueta": "Resultados",
+     "titulo": "Notas de Auxilio Judicial 2026: aptos, no aptos y nota de corte orientativa",
+     "resumen": "El Tribunal ha publicado las notas de los ejercicios 1 y 2: 1.365 aptos en el primero y 1.057 que superan los dos. Cifras, tramos, aspirantes por plaza, "
+                "nota de corte orientativa por ámbito y enlaces a las listas oficiales."},
+]
+
 # Sin estos scripts la barra superior (<nav class="age-nav">) se queda vacía:
 # auth.js pinta el menú y la cuenta; iconos-pagina.js, los iconos data-icon.
 PIE = """  </div>
@@ -351,6 +361,9 @@ def guia(slug):
     </p>
 '''
     h += AVISO_BORRADOR
+    for n in NOVEDADES:
+        if n["guia"] == slug:
+            h += aviso(f'<strong>Novedad ({n["fecha"]}):</strong> {e(n["resumen"])} <a href="/borrador-oposiciones/blog/{n["slug"]}/">{e(n["titulo"])} →</a>')
     h += h2("edificio", "Qué es esta oposición")
     h += f"    <p>El Cuerpo de <strong>{e(cu['nombre'])}</strong> (grupo <strong>{cu['grupo']}</strong>) es uno de los tres cuerpos generales de la Administración de Justicia, junto con los otros dos niveles. {e(cu['cuerpo_texto'])}</p>\n"
     h += h2("lista", "Requisitos para presentarte")

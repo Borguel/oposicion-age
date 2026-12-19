@@ -684,13 +684,30 @@ def _opos_tiles(items):
     return out + '    </div>\n'
 
 
+def bloque_novedades(titulo_seccion="Novedades"):
+    """Franja destacada con las novedades (g.NOVEDADES), con enlace directo al artículo."""
+    if not g.NOVEDADES:
+        return ""
+    h = f'    <section class="blog-novedades" aria-label="{e(titulo_seccion)}">\n'
+    for n in g.NOVEDADES:
+        h += (f'      <a class="blog-novedad" href="/borrador-oposiciones/blog/{n["slug"]}/">\n'
+              f'        <span class="blog-novedad-etiqueta">Nuevo · {e(n["fecha"])} · {e(ETIQUETA[n["cuerpo"]])}</span>\n'
+              f'        <span class="blog-novedad-titulo">{e(n["titulo"])}</span>\n'
+              f'        <span class="blog-novedad-resumen">{e(n["resumen"])}</span>\n'
+              f'        <span class="blog-novedad-cta">Leer el artículo →</span>\n      </a>\n')
+    return h + "    </section>\n"
+
+
 def listado_justicia():
     tarjetas = _guia_tarjetas()
-    for a in registro():
+    nuevas = {n["slug"] for n in g.NOVEDADES}
+    arts = sorted(registro(), key=lambda a: a["slug"] not in nuevas)  # las novedades, primero en la cuadrícula
+    for a in arts:
         ops = a["cuerpos"]
         general = len(ops.split()) > 1
         badge = "General" if general else ETIQUETA[ops]
-        tarjetas += tarjeta(f"/borrador-oposiciones/blog/{a['slug']}/", ops + (" GENERAL" if general else ""), badge, a["tipo"], a["titulo"], a["desc"], general)
+        tipo = f"Nuevo · {a['tipo']}" if a["slug"] in nuevas else a["tipo"]
+        tarjetas += tarjeta(f"/borrador-oposiciones/blog/{a['slug']}/", ops + (" GENERAL" if general else ""), badge, tipo, a["titulo"], a["desc"], general)
     botones = '      <button type="button" class="guia-avisos-filtro-btn is-activo" data-filtro-oposicion="">Todos</button>\n'
     for k, nombre in ETIQUETA.items():
         botones += f'      <button type="button" class="guia-avisos-filtro-btn" data-filtro-oposicion="{k}">{nombre}</button>\n'
@@ -705,6 +722,7 @@ def listado_justicia():
     <p class="guia-intro">Un blog por cada oposición de Justicia, con la información oficial de las bases: convocatoria, plazas, examen, plan de estudio y novedades. Elige tu oposición para ver solo lo tuyo.</p>
 '''
     h += g.AVISO_BORRADOR
+    h += bloque_novedades()
     h += _opos_tiles([(CLAVES[s], CUERPOS[s]["corto"], f"Justicia {CUERPOS[s]['grupo']}", _DESC_TILE[s]) for s in ("auxilio-judicial", "tramitacion-procesal", "gestion-procesal")])
     h += f'    <div class="guia-avisos-filtro" role="group" aria-label="Filtrar por oposición">\n{botones}    </div>\n'
     h += f'    <div class="blog-grid" id="blog-lista">\n{tarjetas}    </div>\n'
@@ -742,6 +760,7 @@ def selector():
     <p class="guia-intro">Cada oposición tiene su propio blog. Elige primero tu área y después tu oposición: guías, convocatorias, exámenes resueltos, planes de estudio y novedades oficiales.</p>
 '''
     h += g.AVISO_BORRADOR
+    h += bloque_novedades("Última hora")
     h += '    <div class="blog-grid">\n'
     h += _tarjeta_segmento(
         "/borrador-oposiciones/blog/administracion-del-estado/", "Administración del Estado", "Administración General del Estado",
