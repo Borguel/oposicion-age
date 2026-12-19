@@ -134,7 +134,7 @@ def _conectar():
 def main(dias=90):
     from firebase_admin import auth as firebase_auth
 
-    from registro_progreso_usuario import es_dominio_email_desechable
+    from dominios_desechables import es_dominio_email_desechable
     db = _conectar()
     ahora = datetime.utcnow()
     desde = ahora - timedelta(days=dias)
