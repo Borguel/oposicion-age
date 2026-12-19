@@ -37,6 +37,25 @@ body {
   color: var(--age-success);
 }
 
+.mensaje-checkout-gracias {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 22px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+.mensaje-checkout-gracias .mensaje-checkout-titulo {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.mensaje-checkout-gracias .mensaje-checkout-nota {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
 .mensaje-checkout.error {
   background: var(--age-danger-bg);
   color: var(--age-danger);

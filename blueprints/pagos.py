@@ -545,7 +545,7 @@ def webhook_stripe():
             oposicion = _sget(metadata, "oposicion") or OPOSICION_POR_DEFECTO
             subscription_id = _sget(objeto, "subscription")
             if uid and subscription_id:
-                subscription = stripe.Subscription.retrieve(subscription_id)
+                subscription = stripe.Subscription.retrieve(subscription_id, expand=["latest_invoice"])
                 # El plan viaja en la metadata de la propia sesión (puesta
                 # ahí al crear el checkout) -- se prefiere sobre el price_id
                 # porque, desde que cada sesión genera su Price al vuelo (ver
@@ -612,6 +612,7 @@ def webhook_stripe():
                     importe=formatear_importe(_sget(precio_stripe, "unit_amount"), moneda),
                     primer_pago=formatear_importe(_sget(objeto, "amount_total"), _sget(objeto, "currency", moneda)),
                     proximo_cobro=formatear_fecha_larga(periodo_fin),
+                    recibo_url=_sget(_sget(subscription, "latest_invoice", {}), "hosted_invoice_url"),
                 )
         elif tipo == "customer.subscription.updated":
             customer_id = _sget(objeto, "customer")

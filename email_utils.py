@@ -327,7 +327,7 @@ _INCLUYE_PLAN = {
 
 
 def enviar_email_pago_confirmado(destinatario, oposicion_nombre, plan, nombre="", *, importe=None, primer_pago=None,
-                                 proximo_cobro=None):
+                                 proximo_cobro=None, recibo_url=None):
     """Confirmación de que un pago/alta de suscripción se ha completado (ver
     checkout.session.completed en blueprints/pagos.py) -- cubre tanto un
     alta nueva como un cambio de plan para una oposición ya activa (ambos
@@ -337,7 +337,9 @@ def enviar_email_pago_confirmado(destinatario, oposicion_nombre, plan, nombre=""
     Además de dar las gracias, recoge la información de la suscripción recurrente:
     importe mensual (IVA incluido), primer pago si fue distinto (descuento), fecha del próximo
     cobro y cómo cancelar. `importe` y `primer_pago` ya vienen formateados («4,99 €»);
-    `proximo_cobro` como fecha legible («19 de enero de 2027»). Si alguno falta, esa fila se omite."""
+    `proximo_cobro` como fecha legible («19 de enero de 2027»). `recibo_url` es el enlace al recibo/factura
+    alojado por Stripe (hosted_invoice_url): así el cliente tiene su justificante aunque Stripe no envíe
+    sus propios recibos por correo. Si alguno falta, esa fila o botón se omite."""
     frontend_url = os.getenv("FRONTEND_URL", "http://localhost:8080")
     primer_nombre = escape(nombre.split()[0]) if nombre else ""
     saludo = f"Hola{f' {primer_nombre}' if primer_nombre else ''}"
@@ -354,6 +356,7 @@ def enviar_email_pago_confirmado(destinatario, oposicion_nombre, plan, nombre=""
             "importe": importe or "",
             "primer_pago": primer_pago or "",
             "proximo_cobro": proximo_cobro or "",
+            "recibo_url": recibo_url or "",
         })
         return
 
@@ -378,6 +381,10 @@ def enviar_email_pago_confirmado(destinatario, oposicion_nombre, plan, nombre=""
     bloque_incluye = (f'<p style="margin:18px 0 6px;"><strong>Lo que incluye tu plan {plan_nombre}:</strong></p>'
                       f'<ul style="margin:0; padding-left:20px;">{incluye}</ul>') if incluye else ""
 
+    bloque_recibo = (f'<p style="margin:14px 0 0;">🧾 <strong>Tu recibo de pago</strong> está disponible en '
+                     f'<a href="{escape(recibo_url, quote=True)}" style="color:{_COLOR_NAVY};">este enlace</a> '
+                     f'(puedes guardarlo o descargarlo en PDF).</p>') if recibo_url else ""
+
     texto_cobro = (f"El día <strong>{proximo_cobro}</strong> se te cobrará la cuota del mes siguiente"
                    f"{f' ({importe}, IVA incluido)' if importe else ''}, y lo mismo cada mes en esa misma fecha, "
                    "hasta que canceles. ") if proximo_cobro else (
@@ -395,6 +402,7 @@ def enviar_email_pago_confirmado(destinatario, oposicion_nombre, plan, nombre=""
       {resumen}
       {bloque_incluye}
       {_boton("Empezar a estudiar", f"{frontend_url}/mi-cuenta/")}
+      {bloque_recibo}
       <p style="margin:22px 0 6px;"><strong>Cómo se cobra y cómo cancelar</strong></p>
       <p style="margin:0;">{texto_cobro}Puedes <strong>cancelar cuando quieras</strong> desde
       <a href="{frontend_url}/mi-cuenta/" style="color:{_COLOR_NAVY};">Mi cuenta</a>, sin llamar ni escribir a nadie:

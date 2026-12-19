@@ -39,9 +39,30 @@ function mostrarMensajeCheckout() {
   if (params.get("checkout") !== "success") return;
   const elemento = document.getElementById("mensaje-checkout");
   if (!elemento) return;
-  elemento.textContent = "¡Pago completado! Puede tardar unos segundos en activarse tu nuevo plan.";
-  elemento.className = "mensaje-checkout ok";
-  elemento.style.display = "block";
+  elemento.innerHTML = `
+    <strong class="mensaje-checkout-titulo">¡Muchas gracias por suscribirte! 🎉</strong>
+    <span class="mensaje-checkout-texto">Tu pago se ha completado y ya estás un paso más cerca de tu plaza. Opositar es una
+    carrera de fondo: cada día cuenta, y desde hoy tú pones las ganas y nosotros las herramientas. ¡Mucho ánimo! 💪</span>
+    <span class="mensaje-checkout-nota">Tu plan puede tardar unos segundos en activarse; si todavía no lo ves, se actualizará solo
+    o puedes recargar la página. Te hemos enviado un correo con el resumen de tu suscripción.</span>`;
+  elemento.className = "mensaje-checkout ok mensaje-checkout-gracias";
+  elemento.style.display = "flex";
+}
+
+// Tras pagar, el webhook de Stripe puede tardar unos segundos en activar el plan: se vuelve a pedir el perfil
+// un par de veces para que aparezca sin tener que recargar a mano.
+function refrescarTrasCheckout() {
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("checkout") !== "success") return;
+  [5000, 12000].forEach((espera) => {
+    setTimeout(async () => {
+      try {
+        const { suscripciones } = await obtenerPlan(true);
+        suscripcionesActuales = suscripciones || {};
+        renderizarOposiciones();
+      } catch (error) { /* si falla se queda lo que ya había en pantalla */ }
+    }, espera);
+  });
 }
 
 function formatearFecha(iso) {
@@ -292,6 +313,7 @@ async function iniciar() {
   const { nombre, apellidos, telefono, direccion, suscripciones } = await obtenerPlan(true);
   suscripcionesActuales = suscripciones || {};
   renderizarOposiciones();
+  refrescarTrasCheckout();
 
   fijarTexto("resumen-nombre", nombre || "—");
   fijarTexto("resumen-apellidos", apellidos || "—");

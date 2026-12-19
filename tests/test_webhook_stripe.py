@@ -144,6 +144,7 @@ def test_webhook_checkout_completado_envia_email_de_pago_confirmado(client, db):
         "status": "active",
         "items": {"data": [{"price": {"id": PRICE_PREMIUM, "unit_amount": 999, "currency": "eur"}}]},
         "current_period_end": 1893456000,
+        "latest_invoice": {"id": "in_1", "hosted_invoice_url": "https://invoice.stripe.com/i/acct_x/live_abc"},
     }
     evento["data"]["object"]["amount_total"] = 999
     evento["data"]["object"]["currency"] = "eur"
@@ -159,6 +160,7 @@ def test_webhook_checkout_completado_envia_email_de_pago_confirmado(client, db):
     kw = mock_email.call_args.kwargs
     assert kw["importe"] == "9,99 €" and kw["primer_pago"] == "9,99 €"
     assert kw["proximo_cobro"] == "1 de enero de 2030"
+    assert kw["recibo_url"] == "https://invoice.stripe.com/i/acct_x/live_abc"
 
 
 def test_webhook_checkout_completado_cancela_la_suscripcion_anterior_al_cambiar_de_plan(client, db):

@@ -606,3 +606,24 @@ def test_pago_confirmado_con_plantilla_de_brevo_pasa_los_datos_nuevos(monkeypatc
         email_utils.enviar_email_pago_confirmado("u@example.com", "GACE", "basico", importe="4,99 €", proximo_cobro="1 de febrero de 2027")
     params = mock_post.call_args.kwargs["json"]["params"]
     assert params["importe"] == "4,99 €" and params["proximo_cobro"] == "1 de febrero de 2027"
+
+
+def test_pago_confirmado_incluye_el_enlace_al_recibo_si_lo_hay(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.delenv("BREVO_TEMPLATE_PAGO_CONFIRMADO", raising=False)
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_pago_confirmado("u@example.com", "AGE", "basico", importe="4,99 €",
+                                                 recibo_url="https://invoice.stripe.com/i/acct_x/live_abc?s=ap")
+    html = mock_post.call_args.kwargs["json"]["htmlContent"]
+    assert "Tu recibo de pago" in html and "https://invoice.stripe.com/i/acct_x/live_abc?s=ap" in html
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_pago_confirmado("u@example.com", "AGE", "basico")
+    assert "Tu recibo de pago" not in mock_post.call_args.kwargs["json"]["htmlContent"]
+
+
+def test_pago_confirmado_con_plantilla_de_brevo_pasa_el_recibo(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.setenv("BREVO_TEMPLATE_PAGO_CONFIRMADO", "16")
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_pago_confirmado("u@example.com", "AGE", "basico", recibo_url="https://x/r")
+    assert mock_post.call_args.kwargs["json"]["params"]["recibo_url"] == "https://x/r"

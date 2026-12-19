@@ -6,6 +6,7 @@ function authStub(usuario) {
   return `
 export const auth = {};
 export async function signIn() {}
+export async function signOut() {}
 export async function signUp() {}
 export async function signInWithGoogle() { return {}; }
 export async function recuperarContrasena() {}
@@ -115,4 +116,16 @@ test("los precios de /planes/ indican IVA incluido", async ({ page }) => {
   await page.goto("/planes/");
   await expect(page.locator("#plan-precio-basico")).toContainText("IVA incluido");
   await expect(page.locator("#plan-precio-premium")).toContainText("IVA incluido");
+});
+
+test("al volver del pago, Mi cuenta da las gracias con un mensaje motivador y avisa de la activación", async ({ page }) => {
+  await preparar(page, true);
+  await page.route("**/mi-perfil*", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify({ plan: "basico", suscripciones: {} }) }));
+  await page.goto("/mi-cuenta/?checkout=success&oposicion=GACE");
+  const caja = page.locator("#mensaje-checkout");
+  await expect(caja).toBeVisible();
+  await expect(caja).toContainText("Muchas gracias por suscribirte");
+  await expect(caja).toContainText("Mucho ánimo");
+  await expect(caja).toContainText("unos segundos en activarse");
+  await expect(caja).toContainText("correo con el resumen");
 });
