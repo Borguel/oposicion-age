@@ -66,6 +66,7 @@ OPOSICIONES = {
         "simulacro_oficial": None,
         "oculta": True,
         "penalizacion_fallo": 0.4,
+        "num_opciones": 3,  # el examen real tiene 3 respuestas por pregunta: ver utils.reducir_opciones_pregunta
     },
     # --- Cuerpos Generales de la Administración de Justicia (turno libre) ---------------------
     # Programa oficial: Orden PJC/1549/2025 (BOE 30-12-2025), Anexo VI. PÚBLICAS desde el 14-12-2026
@@ -110,6 +111,12 @@ def penalizacion_fallo(oposicion):
     """Fracción de acierto que resta cada fallo en la oposición (por defecto, un tercio)."""
     datos = OPOSICIONES.get(oposicion) or {}
     return datos.get("penalizacion_fallo", PENALIZACION_FALLO_POR_DEFECTO)
+
+
+def num_opciones(oposicion):
+    """Respuestas por pregunta del examen real (4 por defecto; 3 en Las Rozas)."""
+    datos = OPOSICIONES.get(oposicion) or {}
+    return datos.get("num_opciones", 4)
 
 
 def oposicion_valida(oposicion):

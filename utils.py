@@ -785,7 +785,8 @@ def parsear_explicacion_por_opcion(explicacion):
         if not m:
             return None  # forma inesperada: no arriesgar a corromper el texto
         segmentos[m.group(1)] = m.group(2)
-    if set(segmentos) != set(_LETRAS_OPCION):
+    # Tests de 4 opciones (A-D) o de 3 (A-C, p. ej. Las Rozas: ver oposiciones.num_opciones).
+    if set(segmentos) not in (set(_LETRAS_OPCION), set(_LETRAS_OPCION[:3])):
         return None
     return segmentos
 
@@ -801,7 +802,7 @@ def _remapear_explicacion_por_letra(explicacion, mapa_original_a_nueva):
     if segmentos is None:
         return explicacion  # no sigue el formato esperado: se deja tal cual
     inversa = {nueva: original for original, nueva in mapa_original_a_nueva.items()}
-    return " ".join(f"{letra}) {segmentos[inversa[letra]]}" for letra in _LETRAS_OPCION)
+    return " ".join(f"{letra}) {segmentos[inversa[letra]]}" for letra in _LETRAS_OPCION[:len(mapa_original_a_nueva)])
 
 
 def barajar_opciones_pregunta(pregunta):
@@ -816,15 +817,41 @@ def barajar_opciones_pregunta(pregunta):
     generadores de test con IA (temario oficial, PDF subido, test
     "inteligente")."""
     opciones = pregunta.get("opciones")
-    if not isinstance(opciones, dict) or set(opciones.keys()) != set(_LETRAS_OPCION):
-        return pregunta  # forma inesperada: no arriesgar a corromper la pregunta
+    if not isinstance(opciones, dict):
+        return pregunta
+    # 4 opciones (A-D) o 3 (A-C, ver reducir_opciones_pregunta); otra forma: no arriesgar a corromper la pregunta
+    letras = next((_LETRAS_OPCION[:n] for n in (4, 3) if set(opciones.keys()) == set(_LETRAS_OPCION[:n])), None)
+    if letras is None:
+        return pregunta
     correcta_original = pregunta.get("respuesta_correcta")
-    permutacion = list(_LETRAS_OPCION)
+    permutacion = list(letras)
     random.shuffle(permutacion)
-    mapa_original_a_nueva = {permutacion[i]: _LETRAS_OPCION[i] for i in range(4)}
-    pregunta["opciones"] = {_LETRAS_OPCION[i]: opciones[permutacion[i]] for i in range(4)}
+    mapa_original_a_nueva = {permutacion[i]: letras[i] for i in range(len(letras))}
+    pregunta["opciones"] = {letras[i]: opciones[permutacion[i]] for i in range(len(letras))}
     if correcta_original in mapa_original_a_nueva:
         pregunta["respuesta_correcta"] = mapa_original_a_nueva[correcta_original]
     pregunta["explicacion"] = _remapear_explicacion_por_letra(pregunta.get("explicacion"), mapa_original_a_nueva)
+    return pregunta
+
+
+def reducir_opciones_pregunta(pregunta, num_opciones=3):
+    """Convierte una pregunta de 4 opciones en una de `num_opciones` (3) quitando UNA opción incorrecta al azar, para
+    oposiciones cuyo examen real tiene tres respuestas por pregunta (p. ej. Las Rozas, base 8.2). Se reescriben las
+    letras, la respuesta correcta y la explicación («A) ... B) ... C) ... D) ...») sin la opción quitada. Si la
+    pregunta no tiene la forma esperada (4 opciones y explicación troceable por letra) se deja TAL CUAL: nunca se
+    arriesga a dejar una pregunta incoherente. Se aplica ANTES de barajar."""
+    opciones = pregunta.get("opciones")
+    if num_opciones != 3 or not isinstance(opciones, dict) or set(opciones.keys()) != set(_LETRAS_OPCION):
+        return pregunta
+    correcta = pregunta.get("respuesta_correcta")
+    segmentos = parsear_explicacion_por_opcion(pregunta.get("explicacion"))
+    if correcta not in opciones or segmentos is None or set(segmentos) != set(_LETRAS_OPCION):
+        return pregunta
+    quitar = random.choice([letra for letra in _LETRAS_OPCION if letra != correcta])
+    restantes = [letra for letra in _LETRAS_OPCION if letra != quitar]
+    mapa = dict(zip(restantes, _LETRAS_OPCION[:3]))
+    pregunta["opciones"] = {mapa[letra]: opciones[letra] for letra in restantes}
+    pregunta["respuesta_correcta"] = mapa[correcta]
+    pregunta["explicacion"] = " ".join(f"{mapa[letra]}) {segmentos[letra]}" for letra in restantes)
     return pregunta
 

@@ -38,10 +38,10 @@ from deepseek_utils import call_deepseek_api
 from utils import (
     obtener_subbloques_individuales, repartir_cupos_por_tema,
     repartir_cupos_por_tema_realista, calcular_pesos_reales_por_bloque,
-    barajar_opciones_pregunta, limpiar_cache_preguntas_banco_ia,
+    barajar_opciones_pregunta, reducir_opciones_pregunta, limpiar_cache_preguntas_banco_ia,
 )
 from validador_preguntas import validar_pregunta
-from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO
+from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, num_opciones
 from banco_preguntas_ia import guardar_pregunta_generada
 from errores_generacion import registrar_error_generacion
 
@@ -671,6 +671,9 @@ def _verificar_y_aceptar_pregunta(pregunta_candidata, anclas, tema_id, tipo_preg
         {"norma": a.get("norma"), "articulo": a.get("articulo"), "ficha": a.get("etiqueta_subbloque")}
         for a in anclas
     ]
+    # Oposiciones cuyo examen tiene 3 respuestas por pregunta (Las Rozas): se quita UNA opción incorrecta ya verificada.
+    if num_opciones(oposicion) == 3:
+        pregunta_candidata = reducir_opciones_pregunta(pregunta_candidata, 3)
     return barajar_opciones_pregunta(pregunta_candidata)
 
 
