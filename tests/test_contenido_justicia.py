@@ -23,7 +23,7 @@ def _paginas():
 
 def test_todas_las_paginas_de_justicia_son_publicas_e_indexables():
     rutas = list(_paginas())
-    assert len(rutas) == 44
+    assert len(rutas) == 45
     for r in rutas:
         t = open(r, encoding="utf-8").read()
         assert "noindex" not in t, r
@@ -271,3 +271,32 @@ def test_toda_pagina_con_cuenta_atras_del_plazo_carga_plazo_js_y_lleva_texto_fij
             if "/assets/plazo.js" not in t or "29 de diciembre de 2026" not in t:
                 faltan.append(os.path.relpath(raiz, FRONT))
     assert not faltan, faltan
+
+
+def test_el_articulo_de_notas_de_auxilio_enlaza_a_lo_oficial_y_no_publica_datos_personales():
+    """Las notas de PJC/1549/2025 se resumen en cifras agregadas: ningún nombre, DNI ni justificante en la web."""
+    import blog_justicia_extra as x
+
+    r = x.resultados_auxilio()
+    slug, html_ = x.blog_notas_auxilio()
+    assert slug == x.SLUG_NOTAS_AUXILIO
+    # cifras coherentes entre sí y con los recuentos por ámbito
+    assert r["aptos_ambos"] <= r["aptos2"] <= r["aptos1"] <= r["calificados1"]
+    assert r["aptos1"] + r["no_aptos1"] == r["calificados1"] and r["aptos2"] + r["no_aptos2"] == r["calificados2"]
+    ambitos = r["ambitos"]
+    assert sum((a.get("general") or {}).get("aptos1", 0) + (a.get("reserva") or {}).get("aptos1", 0) for a in ambitos) == r["aptos1"]
+    assert sum((a.get("general") or {}).get("aptos2", 0) + (a.get("reserva") or {}).get("aptos2", 0) for a in ambitos) == r["aptos2"]
+    # enlaces a los documentos oficiales (solo redirige) y a la página del proceso
+    assert "https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/auxilio-judicial-pjc15492025" in html_
+    assert len(r["documentos"]["listas"]) == 13 and all(d["ej1"].startswith("https://www.mjusticia.gob.es/") for d in r["documentos"]["listas"])
+    assert html_.count("mjusticia.gob.es/documents/") >= 20
+    # sin datos de personas: ni DNI parcial (***1234**), ni justificantes de inscripción, ni apellidos de ejemplo
+    assert "***" not in html_ and not re.search(r"\b7900\d{10,}\b", html_)
+    texto_datos = json.dumps(r, ensure_ascii=False)
+    assert "***" not in texto_datos and not re.search(r"\b7900\d{10,}\b", texto_datos)
+    # sin corte publicado donde hay menos de cinco aptos en los dos ejercicios o menos aptos que plazas
+    for a in ambitos:
+        for cupo in ("general", "reserva"):
+            c = a.get(cupo)
+            if c and c.get("corte") is not None:
+                assert c["aptos_ambos"] >= max(5, c["plazas"])

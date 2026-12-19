@@ -10,7 +10,7 @@
     "examen": "03-10-2026 (incidencias 19-11-2026)",
     "presentados": null,
     "aprobados": null,
-    "estado": "en curso: a 14-12-2026 solo se han publicado las plantillas (provisional 06-10-2026, definitiva 29-10-2026); no hay notas ni lista de aprobados",
+    "estado": "en curso: a 19-12-2026 solo se han publicado las plantillas (ordinario: provisional 06-10-2026, definitiva 29-10-2026; incidencias: definitiva 04-12-2026); no hay notas ni lista de aprobados",
     "tabla": null,
     "minimos": "Primer ejercicio 30/60, segundo 7,5/15, tercero 12,5/25 (fijados en la Orden, anexo III)",
     "lista": null,
@@ -558,7 +558,7 @@
     "examen": "03-10-2026 (incidencias 19-11-2026)",
     "presentados": null,
     "aprobados": null,
-    "estado": "en curso: plantillas definitivas del ordinario publicadas el 26-10-2026; la definitiva de incidencias aún no estaba publicada a 14-12-2026; sin notas ni lista de aprobados",
+    "estado": "en curso: plantillas definitivas del ordinario publicadas el 26-10-2026; la definitiva de incidencias aún no estaba publicada a 19-12-2026; sin notas ni lista de aprobados",
     "tabla": null,
     "minimos": "Primer ejercicio 30/60, segundo 10/20, tercero 10/20 (fijados en la Orden, anexo IV)",
     "lista": null,
@@ -1077,18 +1077,335 @@
     "escala": "100",
     "plazas": "425 (382 + 43)",
     "examen": "03-10-2026 (incidencias 19-11-2026)",
-    "presentados": null,
+    "presentados": "7.609 calificados en el primer ejercicio (1.365 aptos y 6.244 no aptos). contado sobre las listas oficiales del Tribunal",
     "aprobados": null,
-    "estado": "en curso: plantillas definitivas publicadas (ordinario 29-10-2026; incidencias 11-12-2026); sin notas ni lista de aprobados a 14-12-2026",
+    "estado": "en curso: publicadas las notas y las relaciones de aptos y no aptos de los ejercicios 1 y 2 (acuerdo del Tribunal de 18-12-2026) y las plantillas definitivas (ordinario 29-10-2026; incidencias 11-12-2026); falta la relación de aprobados con la nota final",
     "tabla": null,
     "minimos": "Primer ejercicio 30/60, segundo 20/40 (fijados en la Orden, anexo V)",
-    "lista": null,
+    "lista": "Notas de los ejercicios 1 y 2: acuerdo de 18-12-2026. Lista final de aprobados: pendiente",
     "fuentes": [
      [
       "Orden PJC/1549/2025 (BOE-A-2025-27053)",
       "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf"
+     ],
+     [
+      "Página oficial del proceso (Ministerio de Justicia)",
+      "https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/auxilio-judicial-pjc15492025"
      ]
-    ]
+    ],
+    "resultados": {
+     "fecha": "18-12-2026",
+     "pagina": "https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/auxilio-judicial-pjc15492025",
+     "calificados1": 7609,
+     "aptos1": 1365,
+     "no_aptos1": 6244,
+     "calificados2": 1365,
+     "aptos2": 1057,
+     "no_aptos2": 308,
+     "aptos_ambos": 1057,
+     "ej1": {
+      "minima": 30.0,
+      "mediana": 36.9,
+      "media": 37.62,
+      "maxima": 60.0,
+      "tramos": {
+       "30-35": 530,
+       "35-40": 404,
+       "40-45": 275,
+       "45-50": 128,
+       "50-60": 28
+      }
+     },
+     "ej2": {
+      "minima": 20.0,
+      "mediana": 25.75,
+      "media": 26.25,
+      "maxima": 40.0,
+      "tramos": {
+       "20-25": 440,
+       "25-30": 406,
+       "30-35": 186,
+       "35-40": 25
+      }
+     },
+     "total": {
+      "minima": 50.0,
+      "mediana": 63.9,
+      "media": 64.87,
+      "maxima": 98.75,
+      "tramos": {
+       "50-60": 333,
+       "60-70": 447,
+       "70-80": 227,
+       "80-90": 44,
+       "90-100": 6
+      }
+     },
+     "ambitos": [
+      {
+       "ambito": "Andalucía",
+       "general": {
+        "aptos1": 323,
+        "aptos2": 254,
+        "aptos_ambos": 254,
+        "plazas": 47,
+        "corte": 74.8
+       },
+       "reserva": {
+        "aptos1": 9,
+        "aptos2": 4,
+        "aptos_ambos": 4,
+        "plazas": 5,
+        "corte": null
+       }
+      },
+      {
+       "ambito": "Aragón",
+       "general": {
+        "aptos1": 60,
+        "aptos2": 48,
+        "aptos_ambos": 48,
+        "plazas": 28,
+        "corte": 61.95
+       },
+       "reserva": {
+        "aptos1": 4,
+        "aptos2": 1,
+        "aptos_ambos": 1,
+        "plazas": 3,
+        "corte": null
+       }
+      },
+      {
+       "ambito": "Asturias",
+       "general": {
+        "aptos1": 27,
+        "aptos2": 18,
+        "aptos_ambos": 18,
+        "plazas": 8,
+        "corte": 65.1
+       },
+       "reserva": {
+        "aptos1": 2,
+        "aptos2": 2,
+        "aptos_ambos": 2,
+        "plazas": 1,
+        "corte": null
+       }
+      },
+      {
+       "ambito": "Canarias",
+       "general": {
+        "aptos1": 72,
+        "aptos2": 52,
+        "aptos_ambos": 52,
+        "plazas": 26,
+        "corte": 64.4
+       },
+       "reserva": {
+        "aptos1": 4,
+        "aptos2": 4,
+        "aptos_ambos": 4,
+        "plazas": 3,
+        "corte": null
+       }
+      },
+      {
+       "ambito": "Cantabria",
+       "general": {
+        "aptos1": 4,
+        "aptos2": 1,
+        "aptos_ambos": 1,
+        "plazas": 1,
+        "corte": null
+       }
+      },
+      {
+       "ambito": "Cataluña",
+       "general": {
+        "aptos1": 30,
+        "aptos2": 22,
+        "aptos_ambos": 22,
+        "plazas": 10,
+        "corte": 60.3
+       },
+       "reserva": {
+        "aptos1": 1,
+        "aptos2": 0,
+        "aptos_ambos": 0,
+        "plazas": 2,
+        "corte": null
+       }
+      },
+      {
+       "ambito": "Comunidad Valenciana",
+       "general": {
+        "aptos1": 113,
+        "aptos2": 92,
+        "aptos_ambos": 92,
+        "plazas": 27,
+        "corte": 66.5
+       },
+       "reserva": {
+        "aptos1": 1,
+        "aptos2": 0,
+        "aptos_ambos": 0,
+        "plazas": 3,
+        "corte": null
+       }
+      },
+      {
+       "ambito": "Galicia",
+       "general": {
+        "aptos1": 116,
+        "aptos2": 94,
+        "aptos_ambos": 94,
+        "plazas": 23,
+        "corte": 72.55
+       }
+      },
+      {
+       "ambito": "La Rioja",
+       "general": {
+        "aptos1": 16,
+        "aptos2": 12,
+        "aptos_ambos": 12,
+        "plazas": 8,
+        "corte": 64.7
+       }
+      },
+      {
+       "ambito": "Madrid",
+       "general": {
+        "aptos1": 217,
+        "aptos2": 171,
+        "aptos_ambos": 171,
+        "plazas": 88,
+        "corte": 62.7
+       },
+       "reserva": {
+        "aptos1": 5,
+        "aptos2": 4,
+        "aptos_ambos": 4,
+        "plazas": 10,
+        "corte": null
+       }
+      },
+      {
+       "ambito": "Ministerio de Justicia",
+       "general": {
+        "aptos1": 260,
+        "aptos2": 197,
+        "aptos_ambos": 197,
+        "plazas": 81,
+        "corte": 66.25
+       },
+       "reserva": {
+        "aptos1": 5,
+        "aptos2": 3,
+        "aptos_ambos": 3,
+        "plazas": 9,
+        "corte": null
+       }
+      },
+      {
+       "ambito": "Navarra",
+       "general": {
+        "aptos1": 47,
+        "aptos2": 37,
+        "aptos_ambos": 37,
+        "plazas": 22,
+        "corte": 64.9
+       }
+      },
+      {
+       "ambito": "País Vasco",
+       "general": {
+        "aptos1": 49,
+        "aptos2": 41,
+        "aptos_ambos": 41,
+        "plazas": 13,
+        "corte": 65.8
+       }
+      }
+     ],
+     "documentos": {
+      "acuerdo_notas": "https://www.mjusticia.gob.es/documents/696939/2853628/ACUERDO+RELACI%C3%93N+DE+APTOS+Y+NO+APTOS+1%C2%BA+Y+2%C2%BA+EJERCICIO_AuxJud1549.pdf/fe3adf13-4c14-7bf0-e737-f933d34e9433",
+      "no_aptos1": "https://www.mjusticia.gob.es/documents/696939/2853628/NO+APTOS+-+EJERCICIO+1_AuxJud1549.pdf/cd25a692-e227-06be-db85-0b1f09e5aa53",
+      "no_aptos2": "https://www.mjusticia.gob.es/documents/696939/2853628/NO+APTOS+-+EJERCICIO+2_AuxJud1549.pdf/12db8636-b9af-a6c7-162b-b9c663bb180c",
+      "acuerdo_plantillas_definitivas": "https://www.mjusticia.gob.es/documents/696939/2211793/Acuerdo+del+TCU+Auxilio+Judicial-+plantilla+definitiva+-+examen+19+de+noviembre+de+2026.pdf/9ea7611e-04be-d656-67c1-974aa5d44be7",
+      "plantilla_def_ej1": "https://www.mjusticia.gob.es/documents/696939/2211793/PLANTILLA+DEFINITIVA+DE+RESPUESTAS+-+PRIMER+EJERCICIO+-+INCIDENCIAS+AUXJUD1549.pdf/ea55e2ce-2260-6872-3203-a4e8df03f81b",
+      "plantilla_def_ej2": "https://www.mjusticia.gob.es/documents/696939/2211793/PLANTILLA+DEFINITIVA+DE+RESPUESTAS+-+SEGUNDO+EJERCICIO+-++INCIDENCIAS+AUXJUD1549.pdf/29980a74-be59-ef50-2adc-7d7320e8c977",
+      "listas": [
+       {
+        "ambito": "Andalucía",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/ANDALUC%C3%8DA+-+EJERCICIO+1_AuxJud1549.pdf/7db684ca-79d8-902a-c413-19efe66608e3",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/ANDALUC%C3%8DA+-+EJERCICIO+2_AuxJud1549.pdf/43c6e89d-7ae4-f11b-d3b3-b9312ce45191"
+       },
+       {
+        "ambito": "Aragón",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/ARAG%C3%93N+-+EJERCICIO+1_AuxJud1549.pdf/381e63f7-1c45-961f-3878-184931dde625",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/ARAG%C3%93N+-+EJERCICIO+2_AuxJud1549.pdf/e11a29da-5b06-8d24-525a-c2e5d5a90d76"
+       },
+       {
+        "ambito": "Asturias",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/ASTURIAS+-+EJERCICIO+1_AuxJud1549.pdf/2373a5fa-1878-6dd5-9705-a437d9b9b0aa",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/ASTURIAS+-+EJERCICIO+2_AuxJud1549.pdf/498c2fba-2e81-0066-83f9-f61defc7446d"
+       },
+       {
+        "ambito": "Canarias",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/CANARIAS+-+EJERCICIO+1_AuxJud1549.pdf/69ebb999-d9c4-3cd5-e685-ef30eeda2d47",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/CANARIAS+-+EJERCICIO+2_AuxJud1549.pdf/2b1e0a4a-cf6f-f778-8936-22882caee52e"
+       },
+       {
+        "ambito": "Cantabria",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/CANTABRIA+-+EJERCICIO+1_AuxJud1549.pdf/8552985e-1a5b-afd3-1933-54784923d074",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/CANTABRIA+-+EJERCICIO+2_AuxJud1549.pdf/dce01b27-8948-94cd-c6f1-1f894b005165"
+       },
+       {
+        "ambito": "Cataluña",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/CATALU%C3%91A+-+EJERCICIO+1_AuxJud1549.pdf/a7b43b02-47f9-7f47-ff06-941445dcb7d5",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/CATALU%C3%91A+-+EJERCICIO+2_AuxJud1549.pdf/cfd7c851-7c6f-646b-f9c6-4ce1fd4bbaf4"
+       },
+       {
+        "ambito": "Comunidad Valenciana",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/COMUNIDAD+VALENCIANA+-+EJERCICIO+1_AuxJud1549.pdf/b14874f0-363a-a8d5-d5c5-600dba16424b",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/COMUNIDAD+VALENCIANA+-+EJERCICIO+2_AuxJud1549.pdf/60af61e2-7f67-37c9-9967-e4b118ec9e73"
+       },
+       {
+        "ambito": "Galicia",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/GALICIA+-+EJERCICIO+1_AuxJud1549.pdf/2e053d97-8d10-c6ca-0d89-424c0898ecf0",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/GALICIA+-+EJERCICIO+2_AuxJud1549.pdf/c364b12a-f38d-31f8-90c0-60f429ac4ac4"
+       },
+       {
+        "ambito": "La Rioja",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/LA+RIOJA+-+EJERCICIO+1_AuxJud1549.pdf/9f728f70-8372-6ba1-317e-3fd124efe7e4",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/LA+RIOJA+-+EJERCICIO+2_AuxJud1549.pdf/5dae2c5a-907d-b9fa-4a6e-54ed2318f4b2"
+       },
+       {
+        "ambito": "Madrid",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/MADRID+-+EJERCICIO+1_AuxJud1549.pdf/3e24366e-3944-9515-8a4b-b7f916454406",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/MADRID+-+EJERCICIO+2_AuxJud1549.pdf/940abe55-4e28-b1a2-5444-bb199f13ad10"
+       },
+       {
+        "ambito": "Ministerio de Justicia",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/MINISTERIO+-+EJERCICIO+1_AuxJud1549.pdf/9357f929-9942-0a6c-5d28-407f71cea5cf",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/MINISTERIO+-+EJERCICIO+2_AuxJud1549.pdf/457710cb-4273-3912-e72b-ec346c2f28fc"
+       },
+       {
+        "ambito": "Navarra",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/NAVARRA+-+EJERCICIO+1_AuxJud1549.pdf/db09a49c-27bf-eb2b-7325-1c23917e7f25",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/NAVARRA+-+EJERCICIO+2_AuxJud1549.pdf/f8e77bcf-0586-e17d-265e-7b5939a311d0"
+       },
+       {
+        "ambito": "País Vasco",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2853628/PA%C3%8DS+VASCO+-+EJERCICIO+1_AuxJud1549.pdf/ad4dc127-ecc1-79a5-82c9-fce229eb2638",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2853628/PA%C3%8DS+VASCO+-+EJERCICIO+2_AuxJud1549.pdf/bfadf9c6-90e8-2954-f507-c4e920d6c909"
+       }
+      ]
+     },
+     "metodo": "Recuentos y estadísticas propias sobre las listas oficiales (relaciones de aptos por ámbito y listados anonimizados de no aptos); no se reproduce ningún nombre, DNI ni justificante. La nota de corte orientativa es una estimación propia."
+    }
    },
    {
     "clave": "PJC/1437/2024",

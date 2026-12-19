@@ -135,7 +135,10 @@ def blog_convocatoria(slug):
         "<strong>Solicitud:</strong> solo electrónica (modelo 790 en el servicio IPS, con certificado digital), en 20 días hábiles desde el día siguiente a la publicación en el BOE (30-12-2025).",
         f"<strong>Examen:</strong> {n_ej} ejercicios eliminatorios el mismo día; el primero es un test de 100 preguntas en 100 minutos.",
         "<strong>Importante:</strong> solo puedes concurrir por <strong>un ámbito territorial</strong> y no se puede cambiar después de presentar la solicitud.",
-        "<strong>Estado:</strong> examen ordinario celebrado el 03-10-2026; a 14-12-2026 solo se han publicado las plantillas.",
+        ("<strong>Estado:</strong> examen ordinario celebrado el 03-10-2026; el 18-12-2026 el Tribunal publicó las notas de los ejercicios 1 y 2 "
+         f'(<a href="/borrador-oposiciones/blog/notas-auxilio-judicial-pjc-1549-2025-resultados-y-nota-de-corte/">ver resultados →</a>); falta la lista de aprobados.'
+         if slug == "auxilio-judicial" else
+         "<strong>Estado:</strong> examen ordinario celebrado el 03-10-2026; a 19-12-2026 solo se han publicado las plantillas."),
     ])
     import blog_justicia_extra as x  # import tardío
     fila = next(f for f in x.cargar("calendario.json")["cuerpos"][{"GESTION": "gestion", "TRAMITACION": "tramitacion", "AUXILIO": "auxilio"}[CLAVES[slug]]]["tabla"]["filas"] if "1549" in f[0])
@@ -143,8 +146,10 @@ def blog_convocatoria(slug):
     h += x.tabla_md(["Hito", "Fecha"], [
         ("Publicación en el BOE", "30-12-2025"), ("Fin del plazo de solicitudes", fila[2]), ("Primer ejercicio (examen ordinario)", fila[3]),
         ("Plantilla provisional", fila[4]), ("Plantilla definitiva", fila[5]), ("Examen de incidencias", "19-11-2026"),
-        ("Lista de aprobados", "Pendiente: a 14-12-2026 no se han publicado notas ni lista de aprobados")])
-    h += aviso("Fechas de los acuerdos del Tribunal Calificador Único y de la convocatoria (BOE-A-2025-27053), leídas el 14-12-2026. "
+        ("Notas de los ejercicios", "Publicadas el 18-12-2026 (aptos y no aptos de los ejercicios 1 y 2)" if slug == "auxilio-judicial"
+         else "Pendiente: a 19-12-2026 no se han publicado notas"),
+        ("Lista de aprobados", "Pendiente: a 19-12-2026 no se ha publicado la lista de aprobados con la nota final")])
+    h += aviso("Fechas de los acuerdos del Tribunal Calificador Único y de la convocatoria (BOE-A-2025-27053), leídas el 19-12-2026. "
                f'<a href="/borrador-oposiciones/blog/{x.slug_calendario(slug)}/">Calendario de las seis últimas convocatorias →</a>')
     h += h2("calendario", "Qué es esta convocatoria")
     h += (f'    <p>La <strong>{CITA_BASES}</strong>, convoca conjuntamente los procesos selectivos de acceso libre a los cuerpos de Gestión Procesal y Administrativa ({BASES["gestion-procesal"]["plazas"]} plazas), '
