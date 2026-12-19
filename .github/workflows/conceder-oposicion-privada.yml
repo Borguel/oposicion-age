@@ -1,0 +1,41 @@
+name: Conceder acceso a una oposición privada (Las Rozas, Metro)
+
+# Da acceso permanente (plan Premium, sin Stripe) a cuentas ya registradas a una oposición OCULTA. Hace lo mismo que el panel admin pero
+# por lotes. Escribe solo suscripciones.<oposición> de esas cuentas. Ejecuta primero «preview» (no escribe nada) y luego «aplicar».
+on:
+  workflow_dispatch:
+    inputs:
+      oposicion:
+        description: "Oposición privada (AUXILIAR_ROZAS, METRO)"
+        required: true
+        default: "AUXILIAR_ROZAS"
+      emails:
+        description: "Correos de las cuentas, separados por comas"
+        required: true
+      accion:
+        description: "preview o aplicar"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - aplicar
+
+jobs:
+  conceder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Conceder
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          OPOSICION: ${{ github.event.inputs.oposicion }}
+          EMAILS: ${{ github.event.inputs.emails }}
+          ACCION: ${{ github.event.inputs.accion }}
+        run: python conceder_oposicion_privada.py "$OPOSICION" "$EMAILS" $([ "$ACCION" = "aplicar" ] && echo --aplicar)

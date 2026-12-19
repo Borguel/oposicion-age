@@ -1,7 +1,7 @@
 import { idToken, esperarUsuario, marcarContenidoListo } from "/assets/auth.js";
 import { obtenerPlan } from "/assets/plan.js";
 import { BACKEND_URL } from "/assets/firebase-config.js";
-import { OPOSICIONES, obtenerOposicionActual, establecerOposicionActual, obtenerOposicionesVisiblesConDetalleToken, activarOposicion } from "/assets/oposicion.js";
+import { OPOSICIONES, esOposicionOculta, obtenerOposicionActual, establecerOposicionActual, obtenerOposicionesVisiblesConDetalleToken, activarOposicion } from "/assets/oposicion.js";
 import { icono } from "/assets/icons.js";
 import { fijarTexto, fijarHTML } from "/assets/dom.js";
 import { mostrarErrorGlobal } from "/assets/notificaciones.js";
@@ -551,6 +551,8 @@ const CLAVE_PRIMER_TEST_OMITIDO = "age_primer_test_omitido";
 async function renderPrimerTest() {
   const tarjeta = document.getElementById("zona-primer-test");
   if (!tarjeta || localStorage.getItem(CLAVE_PRIMER_TEST_OMITIDO) === "1") return;
+  // Las oposiciones privadas (Metro, Las Rozas) no tienen exámenes oficiales cargados: el primer test guiado llevaría a un callejón sin salida.
+  if (esOposicionOculta(obtenerOposicionActual())) return;
   const token = await idToken();
   const completado = await comprobarPasosOnboarding(token);
   if (completado.test) return;

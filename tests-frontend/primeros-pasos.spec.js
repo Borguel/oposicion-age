@@ -79,6 +79,16 @@ test.describe("Zona opositor: tarjeta «Tu primer test»", () => {
     await expect(tarjeta).toBeHidden();
   });
 
+  test("no aparece en una oposición privada (Las Rozas): no tiene exámenes oficiales y llevaría a un callejón sin salida", async ({ page }) => {
+    await preparar(page, []);
+    await page.route("**/oposiciones-disponibles*", (r) => r.fulfill(json({ alguna_activada: true, oposiciones: [{ id: "AUXILIAR_ROZAS" }] })));
+    await page.addInitScript(() => localStorage.setItem("age_oposicion_actual", "AUXILIAR_ROZAS"));
+    await page.goto("/zona-opositor/");
+    await expect(page.locator("#zona-oposicion-nombre")).toContainText("Las Rozas");
+    await page.waitForTimeout(800);
+    await expect(page.locator("#zona-primer-test")).toBeHidden();
+  });
+
   test("no aparece si ya hay un test terminado", async ({ page }) => {
     await preparar(page, [{ id: "t1", estado: "finalizado" }]);
     await page.goto("/zona-opositor/");

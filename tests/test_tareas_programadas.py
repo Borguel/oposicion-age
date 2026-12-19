@@ -652,3 +652,16 @@ def test_primeros_dias_ya_enviado_hoy_no_repite(client, db):
     resp, mock_email = _lanzar_primeros_dias(client)
     assert "ya enviado" in resp.get_json()["mensaje"].lower()
     mock_email.assert_not_called()
+
+
+def test_primeros_pasos_no_llega_a_cuentas_que_solo_tienen_oposiciones_privadas(db):
+    from datetime import date, timedelta
+
+    ayer = (date.today() - timedelta(days=1)).isoformat() + "T10:00:00"
+    db.sembrar(("usuarios", "p1"), {"email": "p1@x.com", "fecha_creacion": ayer, "suscripciones": {"AUXILIAR_ROZAS": {"plan": "gratis"}}})
+    db.sembrar(("usuarios", "p2"), {"email": "p2@x.com", "fecha_creacion": ayer, "suscripciones": {"AGE": {"plan": "gratis"}}})
+    from blueprints import tareas_programadas as tp
+
+    with patch("blueprints.tareas_programadas.enviar_email_primeros_pasos") as mock_email:
+        enviados = [tp._recordatorio_primeros_dias_usuario(db.collection("usuarios").document(uid).get(), date.today()) for uid in ("p1", "p2")]
+    assert enviados == [False, True] and mock_email.call_count == 1

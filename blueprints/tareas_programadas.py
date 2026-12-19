@@ -397,6 +397,9 @@ def _recordatorio_primeros_dias_usuario(doc, hoy):
     suscripciones = datos.get("suscripciones") or {}
     if not email or not suscripciones or tiene_plan_de_pago_activo(datos):
         return False
+    # Cuentas que solo tienen oposiciones privadas (Metro, Las Rozas): no son usuarios del embudo público.
+    if all((OPOSICIONES.get(op) or {}).get("oculta") for op in suscripciones):
+        return False
     try:
         dias = (hoy - datetime.fromisoformat(datos.get("fecha_creacion") or "").date()).days
     except ValueError:

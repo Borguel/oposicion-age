@@ -28,6 +28,12 @@ const OPOSICIONES_OCULTAS = [
 
 const CATALOGO_COMPLETO = [...OPOSICIONES, ...OPOSICIONES_OCULTAS];
 
+// ¿Es una oposición privada (oculta)? Las privadas no tienen los extras pensados para el público (primer test guiado,
+// exámenes oficiales, correos de bienvenida...), así que esas piezas se saltan en ellas.
+export function esOposicionOculta(id) {
+  return OPOSICIONES_OCULTAS.some((o) => o.id === id);
+}
+
 // Fracción del valor de un acierto que resta cada fallo en el examen real
 // (debe reflejar oposiciones.penalizacion_fallo del backend; hay un test que
 // lo comprueba). Un tercio en AGE/GACE/Auxiliar/Metro; un cuarto en los
