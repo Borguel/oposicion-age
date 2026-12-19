@@ -60,8 +60,10 @@ Pendiente conocido del extractor: Tramitación JUS/1166/2017 ordinario ej1 (#104
    del monitorio con cláusulas abusivas, art. 815.3 LEC) y **41 siguen en «A revisar»** con el motivo detallado (falta la norma o el artículo, órganos que la LO 1/2025 sustituye, o pregunta ambigua).
    Dos publicadas cambian algo del examen oficial y guardan el original: Gestión «Plan Nacional» → «Plan Estatal» (LO 1/2004, art. 3.1) y Gestión, recurso contra el decreto que resuelve la
    reposición (art. 454 bis.1 LEC, RDL 6/2023): la respuesta pasa de C a A (`respuesta_original`). **Pendiente (corregido el 19-12-2026)**: 219 preguntas siguen en «A revisar» por plantilla PROVISIONAL: **128 de Tramitación PJC/1549/2025 (incidencias, ejercicios 1-3)**,
-   cuya plantilla definitiva se publicó el 03-12-2026 (en los datos solo está la provisional y su acuerdo del 24-11-2026), y **91 de Gestión JUS/1165/2017 (incidencias)**, de las que
-   solo hay plantilla provisional. Para cargarlas hace falta el PDF de la plantilla definitiva de incidencias (y el acuerdo, si anula preguntas); ver el procedimiento en «Cómo se cargan los exámenes».
+   cuya plantilla DEFINITIVA de incidencias **aún no está publicada** (a 19-12-2026 solo existe la provisional y su acuerdo del 24-11-2026; la web del Ministerio se vigila a diario; la definitiva
+   del 03-12-2026 que consta en el calendario es la del examen ordinario, ya cargada), y **91 de Gestión JUS/1165/2017 (incidencias, examen del 05-05-2018)**, para las que el Tribunal **nunca publicó plantilla definitiva**
+   (solo la provisional del 08-05-2018; comprobado en el seguimiento oficial del proceso): se quedan en «A revisar» con la provisional, salvo decisión expresa del dueño de publicarlas tras revisión de vigencia.
+   Cuando salga la definitiva de Tramitación hace falta el PDF de la plantilla y el acuerdo del Tribunal (puede anular preguntas); ver «Cómo se cargan los exámenes».
    Texto histórico de este punto:
    **Revisar las preguntas de «A revisar»** (panel admin → Preguntas): obsoletas por la Ley Orgánica 1/2025 dudosas, preguntas
    sobre normas que el temario aún no incluye (p. ej. Plan de Transparencia Judicial, Instrucción 2/2003 del CGPJ) y
