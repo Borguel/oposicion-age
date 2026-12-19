@@ -53,7 +53,16 @@ Pendiente conocido del extractor: Tramitación JUS/1166/2017 ordinario ej1 (#104
    Quedan **20 sin redactar** porque no pude respaldarlas con seguridad (admin → filtro «explicación por revisar»; `volcar_pendientes` las lista)
    y **2 enviadas a «A revisar»**: Tramitación PJC/1437/2024 incid. nº 7 (posible doble respuesta correcta; RD 1044/2018) y Gestión PJC/64/2024 ord. nº 19
    (la LO 2/2024 de paridad puede haber cambiado la respuesta).
-4. **Revisar las preguntas de «A revisar»** (panel admin → Preguntas): obsoletas por la Ley Orgánica 1/2025 dudosas, preguntas
+4. **Revisión de las preguntas de «A revisar» (HECHA el 19-12-2026)**: se revisaron 68 (Gestión 27, Auxilio 38, Tramitación 3) contra el texto consolidado
+   del BOE (herramienta de solo lectura `volcar_articulos_boe.py` + workflow «Texto vigente de artículos del BOE»; decisiones en
+   `datos_examenes/justicia/revision_a_revisar_<cuerpo>.json`; se aplican con el workflow «Aplicar la revisión de preguntas de A revisar», preview y subir).
+   **Resultado verificado en Firestore: 24 publicadas** (con explicación A/B/C/D que cita el artículo), **3 descartadas** (citan artículos suprimidos: LOPJ 87 ter y 87 quater, y el régimen
+   del monitorio con cláusulas abusivas, art. 815.3 LEC) y **41 siguen en «A revisar»** con el motivo detallado (falta la norma o el artículo, órganos que la LO 1/2025 sustituye, o pregunta ambigua).
+   Dos publicadas cambian algo del examen oficial y guardan el original: Gestión «Plan Nacional» → «Plan Estatal» (LO 1/2004, art. 3.1) y Gestión, recurso contra el decreto que resuelve la
+   reposición (art. 454 bis.1 LEC, RDL 6/2023): la respuesta pasa de C a A (`respuesta_original`). **Pendiente**: hay 219 preguntas de las incidencias de PJC/1549/2025 en «A revisar»
+   por plantilla PROVISIONAL; la definitiva se publicó el 03-12-2026: hay que cargarla, comparar y publicar.
+   Texto histórico de este punto:
+   **Revisar las preguntas de «A revisar»** (panel admin → Preguntas): obsoletas por la Ley Orgánica 1/2025 dudosas, preguntas
    sobre normas que el temario aún no incluye (p. ej. Plan de Transparencia Judicial, Instrucción 2/2003 del CGPJ) y
    preguntas con explicación mínima («explicación por revisar»).
 5. **Lote 2 de documentos: HECHO (13-12-2026)**: Plan de Transparencia Judicial (cargado como texto propio, no tiene artículos), jornada y horarios, RDL 17/1977, Reglamento del
