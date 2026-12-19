@@ -9,6 +9,7 @@ import hashlib
 import hmac
 import json
 import time
+import stripe
 from unittest.mock import patch
 
 import generacion_control
@@ -205,6 +206,36 @@ def test_webhook_checkout_completado_cancela_la_suscripcion_anterior_al_cambiar_
     suscripcion = db.leer(("usuarios", "u1"))["suscripciones"]["AGE"]
     assert suscripcion["plan"] == "premium"
     assert suscripcion["stripe_subscription_id"] == "sub_nuevo"
+
+
+def test_webhook_cambio_de_plan_con_suscripcion_anterior_ya_inexistente_no_es_un_error(client, db, caplog):
+    # La anterior ya no existe en Stripe (cancelada a mano): se activa la
+    # nueva igualmente y se registra solo un warning, no un error (Sentry).
+    import logging
+    db.sembrar(("usuarios", "u1"), {
+        "email": "u1@x.com",
+        "suscripciones": {"AGE": {"plan": "basico", "stripe_subscription_id": "sub_viejo", "subscription_status": "active"}},
+    })
+    evento = {
+        "id": "evt_checkout_cambio_inexistente",
+        "object": "event",
+        "type": "checkout.session.completed",
+        "data": {"object": {
+            "object": "checkout.session", "client_reference_id": "u1", "customer": "cus_test_1",
+            "subscription": "sub_nuevo", "metadata": {"uid": "u1", "plan": "premium", "oposicion": "AGE"},
+        }},
+    }
+    mock_subscription = {"status": "active", "items": {"data": [{"price": {"id": PRICE_PREMIUM}}]}, "current_period_end": 1893456000}
+    error = stripe.InvalidRequestError("No such subscription: 'sub_viejo'", "id", code="resource_missing")
+    with patch("blueprints.pagos.stripe.Subscription.retrieve", return_value=mock_subscription), \
+         patch("blueprints.pagos.stripe.Subscription.delete", side_effect=error), \
+         caplog.at_level(logging.WARNING):
+        resp = _post_evento(client, evento)
+
+    assert resp.status_code == 200
+    assert not [r for r in caplog.records if r.levelno >= logging.ERROR and "suscripción anterior" in r.getMessage()]
+    assert any("ya no existe en Stripe" in r.getMessage() for r in caplog.records)
+    assert db.leer(("usuarios", "u1"))["suscripciones"]["AGE"]["stripe_subscription_id"] == "sub_nuevo"
 
 
 def test_webhook_checkout_completado_primera_alta_no_cancela_nada(client, db):

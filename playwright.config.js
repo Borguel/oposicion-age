@@ -12,8 +12,12 @@ module.exports = defineConfig({
   },
   use: {
     baseURL: "http://localhost:8123",
-    launchOptions: process.env.PLAYWRIGHT_CHROMIUM_PATH
-      ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_PATH }
-      : {},
+    // Los tests nunca deben llegar al backend real (producción): una petición sin mock
+    // (con "fake-token") llenaba los logs de Render de avisos. Con esta regla el navegador
+    // no resuelve ese host; las rutas simuladas con page.route() siguen funcionando.
+    launchOptions: {
+      args: ["--host-resolver-rules=MAP oposicion-age.onrender.com ~NOTFOUND"],
+      ...(process.env.PLAYWRIGHT_CHROMIUM_PATH ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_PATH } : {}),
+    },
   },
 });

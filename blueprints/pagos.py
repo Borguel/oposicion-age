@@ -588,6 +588,21 @@ def webhook_stripe():
                         # cliente, que Stripe aplica automáticamente a su
                         # próxima factura) en vez de dejarlo pendiente.
                         stripe.Subscription.delete(sub_anterior_id, prorate=True, invoice_now=True)
+                    except stripe.InvalidRequestError as e:
+                        if getattr(e, "code", None) == "resource_missing":
+                            # Ya no existe en Stripe (cancelada a mano desde
+                            # el panel, o ya finalizada): es justo el
+                            # resultado que se buscaba, no un fallo -- como
+                            # error llenaba Sentry de ruido.
+                            logger.warning(
+                                "La suscripción anterior %s de uid=%s ya no existe en Stripe (cambio de plan en %s)",
+                                sub_anterior_id, uid, oposicion,
+                            )
+                        else:
+                            logger.exception(
+                                "No se pudo cancelar la suscripción anterior %s de uid=%s al cambiar de plan en %s",
+                                sub_anterior_id, uid, oposicion,
+                            )
                     except Exception:
                         logger.exception(
                             "No se pudo cancelar la suscripción anterior %s de uid=%s al cambiar de plan en %s",
