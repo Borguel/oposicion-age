@@ -1,0 +1,29 @@
+name: Análisis del embudo de activación (solo lectura)
+
+# Cuenta, sin datos personales, cuánta gente verifica el correo, activa una oposición, hace tests y vuelve.
+# Solo lee Firestore y Firebase Auth. No usa IA (no cuesta nada).
+on:
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Usuarios registrados en los últimos N días"
+        required: true
+        default: "90"
+
+jobs:
+  embudo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Analizar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          DIAS: ${{ github.event.inputs.dias }}
+        run: python analisis_embudo.py "$DIAS"
