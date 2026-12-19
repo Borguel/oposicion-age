@@ -21,6 +21,7 @@ import logging
 import os
 from datetime import datetime, timedelta
 
+import stripe
 from flask import Blueprint, Response, g, jsonify, request
 from firebase_admin import auth as firebase_auth, firestore
 
@@ -2541,8 +2542,47 @@ def usuarios_bloqueo(uid):
         firebase_auth.update_user(uid, disabled=bloquear)
     except Exception:
         return jsonify({"error": "Usuario no encontrado en Firebase Auth"}), 404
-    _registrar_auditoria("usuario_bloquear" if bloquear else "usuario_desbloquear", uid)
-    return jsonify({"mensaje": "Acceso bloqueado" if bloquear else "Acceso restaurado", "bloqueado": bloquear})
+    if not bloquear:
+        _registrar_auditoria("usuario_desbloquear", uid)
+        return jsonify({"mensaje": "Acceso restaurado", "bloqueado": False})
+    canceladas, con_error = _cancelar_suscripciones_de_pago(uid)
+    _registrar_auditoria("usuario_bloquear", uid, f"suscripciones canceladas: {canceladas}, con error: {con_error}")
+    mensaje = "Acceso bloqueado"
+    if canceladas:
+        mensaje += f" y {canceladas} suscripción{'es' if canceladas != 1 else ''} de pago cancelada{'s' if canceladas != 1 else ''}"
+    if con_error:
+        mensaje += f". OJO: no se pudo cancelar {con_error} en Stripe; cancélala a mano en el panel de Stripe"
+    return jsonify({"mensaje": mensaje, "bloqueado": True,
+                    "suscripciones_canceladas": canceladas, "suscripciones_con_error": con_error})
+
+
+def _cancelar_suscripciones_de_pago(uid):
+    """Al bloquear a un usuario hay que dejar de cobrarle: cancela de inmediato (sin reembolso) en Stripe cada
+    suscripción de pago que tenga. Es "best effort": un fallo de Stripe no deshace el bloqueo, se avisa al dueño por
+    correo y en la respuesta. El webhook customer.subscription.deleted pone la oposición en gratis y avisa al usuario.
+    Devuelve (canceladas, con_error)."""
+    from email_utils import enviar_email_alerta_cancelacion_stripe_fallida
+    usuario = db.collection("usuarios").document(uid).get().to_dict() or {}
+    canceladas = con_error = 0
+    for datos in (usuario.get("suscripciones") or {}).values():
+        subscription_id = (datos or {}).get("stripe_subscription_id")
+        if not subscription_id or (datos.get("plan") or "gratis") == "gratis" or datos.get("subscription_status") == "canceled":
+            continue
+        try:
+            stripe.Subscription.delete(subscription_id)
+            canceladas += 1
+        except stripe.InvalidRequestError as e:
+            if getattr(e, "code", None) == "resource_missing":  # ya no existe en Stripe: nada que cobrar
+                canceladas += 1
+                continue
+            con_error += 1
+            logger.exception("Error cancelando la suscripción %s al bloquear a %s", subscription_id, uid)
+            enviar_email_alerta_cancelacion_stripe_fallida(os.getenv("ADMIN_ALERT_EMAIL") or os.getenv("BREVO_FROM_EMAIL"), uid, subscription_id)
+        except Exception:
+            con_error += 1
+            logger.exception("Error cancelando la suscripción %s al bloquear a %s", subscription_id, uid)
+            enviar_email_alerta_cancelacion_stripe_fallida(os.getenv("ADMIN_ALERT_EMAIL") or os.getenv("BREVO_FROM_EMAIL"), uid, subscription_id)
+    return canceladas, con_error
 
 
 @bp.route("/admin/api/usuarios/<uid>", methods=["DELETE"])

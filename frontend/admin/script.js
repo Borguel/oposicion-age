@@ -2335,7 +2335,7 @@ function wireFichaVista(vista, u) {
     });
     document.getElementById("up-bloqueo")?.addEventListener("click", async () => {
       const bloquear = !u.bloqueado;
-      if (!(await confirmarAdmin(bloquear ? "¿Bloquear el acceso de este usuario? No podrá iniciar sesión." : "¿Restaurar el acceso de este usuario?", { peligro: bloquear, textoAceptar: bloquear ? "Bloquear" : "Restaurar" }))) return;
+      if (!(await confirmarAdmin(bloquear ? "¿Bloquear el acceso de este usuario? No podrá iniciar sesión y se cancelarán de inmediato sus suscripciones de pago, sin reembolso (recibirá un correo de aviso). Para devolverle el dinero, hazlo después desde Stripe." : "¿Restaurar el acceso de este usuario? Sus suscripciones canceladas no se recuperan: tendría que volver a suscribirse.", { peligro: bloquear, textoAceptar: bloquear ? "Bloquear" : "Restaurar" }))) return;
       const r = await api("PATCH", `/admin/api/usuarios/${u.uid}/bloqueo`, { bloqueado: bloquear });
       if (r) { toast(r.mensaje || "Hecho."); u.bloqueado = bloquear; abrirUsuario(u.uid); }
     });

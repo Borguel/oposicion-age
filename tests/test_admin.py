@@ -2741,3 +2741,56 @@ def test_el_panel_admin_gestiona_el_temario_y_el_resumen_de_las_oposiciones_de_j
             assert r.get_json()["bloques"], op
             assert client.get(f"/admin/api/resumen?oposicion={op}", headers=_AUTH).status_code == 200, op
             assert client.get(f"/admin/api/banco-preguntas?oposicion={op}", headers=_AUTH).status_code == 200, op
+
+
+def _bloquear(client, uid="u1"):
+    return client.patch(f"/admin/api/usuarios/{uid}/bloqueo", json={"bloqueado": True}, headers=_AUTH)
+
+
+def test_bloquear_cancela_solo_las_suscripciones_de_pago_activas(client, db):
+    db.sembrar(("usuarios", "u1"), {"suscripciones": {
+        "AGE": {"plan": "premium", "stripe_subscription_id": "sub_age", "subscription_status": "active"},
+        "GACE": {"plan": "gratis"},
+        "AUXILIAR": {"plan": "basico", "stripe_subscription_id": "sub_vieja", "subscription_status": "canceled"},
+    }})
+    with _como(admin=True), patch("blueprints.admin.firebase_auth.update_user"), \
+         patch("blueprints.admin.stripe.Subscription.delete") as mock_delete:
+        r = _bloquear(client)
+    assert r.status_code == 200
+    mock_delete.assert_called_once_with("sub_age")
+    datos = r.get_json()
+    assert datos["suscripciones_canceladas"] == 1 and datos["suscripciones_con_error"] == 0
+    assert "1 suscripción de pago cancelada" in datos["mensaje"]
+
+
+def test_bloquear_sin_suscripciones_no_llama_a_stripe(client, db):
+    db.sembrar(("usuarios", "u1"), {"suscripciones": {}})
+    with _como(admin=True), patch("blueprints.admin.firebase_auth.update_user"), \
+         patch("blueprints.admin.stripe.Subscription.delete") as mock_delete:
+        r = _bloquear(client)
+    assert r.status_code == 200 and r.get_json()["mensaje"] == "Acceso bloqueado"
+    mock_delete.assert_not_called()
+
+
+def test_bloquear_si_stripe_falla_mantiene_el_bloqueo_y_avisa(client, db):
+    db.sembrar(("usuarios", "u1"), {"suscripciones": {
+        "AGE": {"plan": "premium", "stripe_subscription_id": "sub_age", "subscription_status": "active"}}})
+    with _como(admin=True), patch("blueprints.admin.firebase_auth.update_user") as mock_update, \
+         patch("blueprints.admin.stripe.Subscription.delete", side_effect=RuntimeError("stripe caído")), \
+         patch("email_utils.enviar_email_alerta_cancelacion_stripe_fallida") as mock_alerta:
+        r = _bloquear(client)
+    assert r.status_code == 200
+    mock_update.assert_called_once()
+    datos = r.get_json()
+    assert datos["bloqueado"] is True and datos["suscripciones_con_error"] == 1 and "OJO" in datos["mensaje"]
+    mock_alerta.assert_called_once()
+
+
+def test_desbloquear_no_toca_stripe(client, db):
+    db.sembrar(("usuarios", "u1"), {"suscripciones": {
+        "AGE": {"plan": "premium", "stripe_subscription_id": "sub_age", "subscription_status": "active"}}})
+    with _como(admin=True), patch("blueprints.admin.firebase_auth.update_user"), \
+         patch("blueprints.admin.stripe.Subscription.delete") as mock_delete:
+        r = client.patch("/admin/api/usuarios/u1/bloqueo", json={"bloqueado": False}, headers=_AUTH)
+    assert r.status_code == 200 and r.get_json()["mensaje"] == "Acceso restaurado"
+    mock_delete.assert_not_called()
