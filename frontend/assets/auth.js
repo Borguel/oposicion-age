@@ -1445,3 +1445,18 @@ if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("/sw.js").catch(() => {});
   });
 }
+
+// «Ver planes» contextual (avisos de límite o de prueba terminada, herramientas...): se abre /planes/ con la
+// oposición en la que está el usuario ya marcada, para que «Elegir Básico/Premium» no le obligue a volver a
+// elegirla. Solo botones (clase age-btn / btn) y solo si ya hay una oposición actual guardada; los enlaces de
+// menú y pie («Planes», «Planes y precios») no se tocan, y un enlace con ?oposicion= explícito (p. ej. el de
+// cada tarjeta de «Mi cuenta») tampoco. data-sin-oposicion desactiva el comportamiento en un enlace concreto.
+document.addEventListener("click", (evento) => {
+  const enlace = evento.target.closest && evento.target.closest('a[href="/planes/"]');
+  if (!enlace || enlace.hasAttribute("data-sin-oposicion")) return;
+  if (!enlace.classList.contains("age-btn") && !enlace.classList.contains("btn")) return;
+  let guardada = null;
+  try { guardada = localStorage.getItem("age_oposicion_actual"); } catch { return; }
+  if (!guardada || !OPOSICIONES.some((o) => o.id === guardada)) return;
+  enlace.setAttribute("href", `/planes/?oposicion=${encodeURIComponent(guardada)}`);
+}, true);

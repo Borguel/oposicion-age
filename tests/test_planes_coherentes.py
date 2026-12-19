@@ -51,3 +51,23 @@ def test_la_home_no_promete_pdf_ni_tutor_en_basico():
     home = _leer("frontend", "index.html")
     bloque = home[home.index('<div class="pricing-teaser-card">'):home.index('<div class="pricing-teaser-card destacado">')]
     assert "PDF" not in bloque and "Tutor" not in bloque
+
+
+def test_los_precios_se_muestran_con_iva_incluido_en_planes_home_y_terminos():
+    planes = _leer("frontend", "planes", "index.html")
+    assert planes.count("/mes · IVA incluido") == 2
+    assert "IVA incl." in planes[planes.index('id="tabla-precio-basico"'):planes.index('id="tabla-precio-basico"') + 80]
+    assert "IVA incl." in planes[planes.index('id="tabla-precio-premium"'):planes.index('id="tabla-precio-premium"') + 80]
+    assert _leer("frontend", "index.html").count("/mes · IVA incluido</span>") == 2
+    assert _leer("frontend", "terminos", "index.html").count("IVA incluido") == 2
+    # el descuento visual de /planes reescribe el precio: debe conservar la leyenda
+    js = _leer("frontend", "planes", "script.js")
+    assert js.count("IVA incl") == 2
+
+
+def test_ver_planes_de_mi_cuenta_lleva_la_oposicion_de_su_tarjeta():
+    js = _leer("frontend", "mi-cuenta", "script.js")
+    assert 'href="/planes/"' not in js
+    assert js.count('href="/planes/?oposicion=${op.id}"') == 2
+    # «Contratar otra oposición» sí debe pedir elegirla
+    assert "data-sin-oposicion" in _leer("frontend", "mi-cuenta", "index.html")

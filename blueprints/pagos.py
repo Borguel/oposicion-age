@@ -217,11 +217,15 @@ def crear_sesion_checkout():
                     "unit_amount": precio_base["unit_amount"],
                     "recurring": {"interval": precio_base["recurring"]["interval"]},
                     "product_data": {"name": nombre_producto},
+                    # Los importes de la web (4,99 € / 9,99 €) ya llevan el IVA incluido.
+                    "tax_behavior": "inclusive",
                 },
                 "quantity": 1,
             }],
             success_url=f"{FRONTEND_URL}/mi-cuenta/?checkout=success&oposicion={oposicion}",
             cancel_url=f"{FRONTEND_URL}/planes/?checkout=cancel&oposicion={oposicion}",
+            custom_text={"submit": {"message": "Precio con IVA incluido. Se renueva cada mes hasta que canceles "
+                                               "desde «Mi cuenta»; seguirás con acceso hasta el final del periodo pagado."}},
             client_reference_id=g.uid,
             metadata={"uid": g.uid, "plan": plan, "oposicion": oposicion},
             subscription_data={"metadata": {"uid": g.uid, "plan": plan, "oposicion": oposicion}}

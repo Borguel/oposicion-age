@@ -129,7 +129,7 @@ function renderizarOposiciones() {
       const dias = Math.max(0, Math.ceil((new Date(sub.prueba_fin) - new Date()) / (1000 * 60 * 60 * 24)));
       accionesHtml = `<div class="cuenta-oposicion-baja-info cuenta-oposicion-baja-info-aviso">
         <span class="cuenta-oposicion-baja-texto">Te ${dias === 1 ? "queda 1 día" : `quedan ${dias} días`} de prueba gratuita, hasta el ${formatearFecha(sub.prueba_fin)}.</span>
-        <a href="/planes/" class="age-btn age-btn-outline">Ver planes</a>
+        <a href="/planes/?oposicion=${op.id}" class="age-btn age-btn-outline">Ver planes</a>
       </div>`;
     } else {
       // Prueba terminada: dos motivos muy distintos pueden llevar aquí --
@@ -145,7 +145,7 @@ function renderizarOposiciones() {
         : `Tu prueba gratuita terminó el ${formatearFecha(sub.prueba_fin)}. Elige un plan para volver a acceder a esta oposición.`;
       accionesHtml = `<div class="cuenta-oposicion-baja-info cuenta-oposicion-baja-info-aviso">
         <span class="cuenta-oposicion-baja-texto">${texto}</span>
-        <a href="/planes/" class="age-btn age-btn-primary">Ver planes</a>
+        <a href="/planes/?oposicion=${op.id}" class="age-btn age-btn-primary">Ver planes</a>
       </div>`;
     }
 

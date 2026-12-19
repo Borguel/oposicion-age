@@ -94,3 +94,25 @@ test("un plan inválido en la URL se ignora", async ({ page }) => {
   await page.goto("/planes/?plan=oro&oposicion=GACE");
   await expect(page.locator("#plan-elegido")).toBeHidden();
 });
+
+test("/planes/?oposicion=GACE llega con GACE marcada y «Elegir Básico» paga esa oposición sin pedir elegir", async ({ page }) => {
+  await preparar(page, true);
+  let cuerpo = null;
+  await page.route("**/crear-sesion-checkout", (r) => {
+    cuerpo = JSON.parse(r.request().postData() || "{}");
+    return r.fulfill({ contentType: "application/json", body: JSON.stringify({ url: "/planes/?pago=simulado" }) });
+  });
+  await page.goto("/planes/?oposicion=GACE");
+  await expect(page.locator("#selector-oposicion")).toHaveValue("GACE");
+  await expect(page.locator("#selector-oposicion-actual")).toContainText("GACE");
+  await expect(page.locator("#aviso-oposicion")).toBeHidden();
+  await page.locator('[data-plan-btn="basico"]').click();
+  await expect.poll(() => cuerpo).toEqual({ plan: "basico", oposicion: "GACE" });
+});
+
+test("los precios de /planes/ indican IVA incluido", async ({ page }) => {
+  await preparar(page, false);
+  await page.goto("/planes/");
+  await expect(page.locator("#plan-precio-basico")).toContainText("IVA incluido");
+  await expect(page.locator("#plan-precio-premium")).toContainText("IVA incluido");
+});

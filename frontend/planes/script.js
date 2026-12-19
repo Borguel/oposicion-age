@@ -83,7 +83,7 @@ async function aplicarDescuentoVisual() {
   if (!precioBase) return;
   const precioFinal = (precioBase * (1 - promo.descuento_pct / 100)).toFixed(2).replace(".", ",");
   const precioBaseTexto = precioBase.toFixed(2).replace(".", ",");
-  elemento.innerHTML = `<span class="plan-precio-original">${precioBaseTexto} €</span>${precioFinal} €<span class="plan-precio-periodo">/mes</span>`;
+  elemento.innerHTML = `<span class="plan-precio-original">${precioBaseTexto} €</span>${precioFinal} €<span class="plan-precio-periodo">/mes · IVA incluido</span>`;
   if (promo.duracion_texto) {
     const duracion = document.createElement("span");
     duracion.className = "plan-precio-duracion";
@@ -93,7 +93,7 @@ async function aplicarDescuentoVisual() {
   // Mismo precio con descuento en la tabla comparativa de abajo -- sin
   // tachado ahí (la celda ya es compacta), solo el precio real.
   const celdaTabla = document.getElementById(`tabla-precio-${promo.plan}`);
-  if (celdaTabla) celdaTabla.textContent = `${precioFinal} €/mes`;
+  if (celdaTabla) celdaTabla.textContent = `${precioFinal} €/mes · IVA incl.`;
 }
 
 // El selector de oposición NO viene preseleccionado por defecto (17/08/2026,

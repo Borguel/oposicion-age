@@ -91,10 +91,12 @@ def test_crear_sesion_checkout_crea_customer_nuevo_y_guarda_su_id(client, db, us
                 "unit_amount": 999,
                 "recurring": {"interval": "month"},
                 "product_data": {"name": "Domina tu Opo — Plan Básico (AGE)"},
+                "tax_behavior": "inclusive",
             },
             "quantity": 1,
         }
     ]
+    assert "IVA incluido" in kwargs["custom_text"]["submit"]["message"]
     assert kwargs["client_reference_id"] == "u1"
     assert kwargs["metadata"] == {"uid": "u1", "plan": "basico", "oposicion": "AGE"}
     assert kwargs["subscription_data"] == {
@@ -131,6 +133,7 @@ def test_crear_sesion_checkout_reusa_customer_existente(client, db, usuario_aute
                 "unit_amount": 1999,
                 "recurring": {"interval": "month"},
                 "product_data": {"name": "Domina tu Opo — Plan Premium (AGE)"},
+                "tax_behavior": "inclusive",
             },
             "quantity": 1,
         }
