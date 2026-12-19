@@ -1,0 +1,55 @@
+import limpiar_notas_temario as ln
+
+NOTA = "Se modifica el apartado 2 por el art. 128.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-40"
+TEXTO = ("Artículo 5. Los plazos señalados por días se contarán a partir del día siguiente a la notificación del acto, "
+         "excluyéndose del cómputo los sábados, los domingos y los declarados festivos.\n" + NOTA + "\nTéngase en cuenta lo dispuesto.")
+
+
+class _Ref:
+    def __init__(self, store, clave): self.store, self.clave = store, clave
+    def update(self, d): self.store[self.clave].update(d)
+    def set(self, d): self.store[self.clave] = d
+class _Doc:
+    def __init__(self, ref, datos, id_): self.reference, self._d, self.id = ref, datos, id_
+    def to_dict(self): return self._d
+
+
+def test_analiza_y_quita_solo_las_notas():
+    limpio, quitadas = ln.analizar_texto(TEXTO)
+    assert "Ref. BOE" not in limpio and "Téngase" not in limpio and limpio.startswith("Artículo 5.") and "sábados" in limpio
+    assert len(quitadas) == 2
+
+
+def test_texto_sin_notas_no_cambia():
+    limpio, quitadas = ln.analizar_texto("Artículo 1. Texto normal.")
+    assert quitadas == [] and limpio == "Artículo 1. Texto normal."
+
+
+def test_guarda_de_seguridad():
+    assert ln.es_seguro(TEXTO, ln.analizar_texto(TEXTO)[0])
+    assert not ln.es_seguro(NOTA * 3, "")
+    assert not ln.es_seguro("a" * 100, "a" * 10)
+
+
+def test_procesar_preview_no_escribe_y_aplicar_hace_copia(monkeypatch):
+    store = {"f1": {"titulo": "t", "texto": TEXTO}, "f2": {"titulo": "u", "texto": "Artículo 2. Sin notas en esta ficha de ejemplo."},
+             "f3": {"titulo": "v", "texto": NOTA}}
+    copias = {}
+    fichas = [("b", "t", _Doc(_Ref(store, k), dict(v), k)) for k, v in store.items()]
+    monkeypatch.setattr(ln, "recorrer", lambda db, col: [(b, t, d.reference, d.id, d.to_dict()) for b, t, d in fichas])
+
+    class DB:
+        def collection(self, _n):
+            outer = self
+            class C:
+                def document(self, i):
+                    class D:
+                        def set(_s, datos): copias[i] = datos
+                    return D()
+            return C()
+    informe = ln.procesar(DB(), "Temario X", aplicar=False)
+    assert informe["fichas"] == 3 and informe["afectadas"] == 1 and len(informe["omitidas_por_seguridad"]) == 1
+    assert "Ref. BOE" in store["f1"]["texto"] and not copias
+    ln.procesar(DB(), "Temario X", aplicar=True)
+    assert "Ref. BOE" not in store["f1"]["texto"] and len(copias) == 1
+    assert store["f3"]["texto"] == NOTA  # la ficha que quedaría vacía no se toca
