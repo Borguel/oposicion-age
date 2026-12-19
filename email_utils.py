@@ -849,7 +849,7 @@ def enviar_email_aviso_oficial(destinatario, titulo, tipo_legible, url_boe, url_
         f'<a href="{enlace_baja}" style="color:{_COLOR_INK_SOFT};">Darme de baja</a>.'
     ) if enlace_baja else ""
     enlace_inap = (
-        f'<p style="margin:14px 0 0; font-size:13.5px;"><a href="{url_inap}" style="color:{_COLOR_INK_SOFT};">Ver también en INAP →</a></p>'
+        f'<p style="margin:14px 0 0; font-size:13.5px;"><a href="{url_inap}" style="color:{_COLOR_INK_SOFT};">{"Ver también en INAP →" if "inap.es" in url_inap else "Ver la publicación oficial →"}</a></p>'
         if url_inap else ""
     )
     cuerpo = f"""
@@ -1118,7 +1118,7 @@ def enviar_email_alerta_mensaje_soporte(destinatario, email_usuario, mensaje):
             asunto=f"✉️ Nuevo mensaje de soporte de {email_usuario or '(sin email)'}", html=html)
 
 
-def enviar_email_alerta_avisos_oficiales_pendientes(destinatario, total, total_boe, total_inap):
+def enviar_email_alerta_avisos_oficiales_pendientes(destinatario, total, total_boe, total_inap, total_justicia=0):
     """Aviso interno (no es un email de marca para un usuario) de que la
     vigilancia diaria del BOE/INAP ha dejado avisos oficiales nuevos en
     estado "pendiente" -- ver vigilancia_boe.py (detectar_avisos_oficiales +
@@ -1130,17 +1130,19 @@ def enviar_email_alerta_avisos_oficiales_pendientes(destinatario, total, total_b
     a entrar a diario, eso podía tardar días y llegar tarde para publicarlo."""
     plural = total != 1
     aviso_texto = f"{total} aviso{'s' if plural else ''} oficial{'es' if plural else ''} nuevo{'s' if plural else ''}"
-    desglose = f" ({total_boe} del BOE, {total_inap} vía búsqueda INAP)" if total_boe and total_inap else ""
+    partes = [(total_boe, "del BOE"), (total_inap, "vía búsqueda INAP"), (total_justicia, "de la web del Ministerio de Justicia")]
+    partes = [f"{n} {texto}" for n, texto in partes if n]
+    desglose = f" ({', '.join(partes)})" if len(partes) > 1 else ""
 
     template_id = os.getenv("BREVO_TEMPLATE_AVISOS_PENDIENTES")
     if template_id:
         _enviar(destinatario, "avisos oficiales pendientes", template_id=template_id, datos={
-            "total": total, "total_boe": total_boe, "total_inap": total_inap,
+            "total": total, "total_boe": total_boe, "total_inap": total_inap, "total_justicia": total_justicia,
         })
         return
 
     cuerpo = f"""
-      <p style="margin:0;">La vigilancia diaria del BOE/INAP ha detectado <strong>{aviso_texto}</strong>{desglose},
+      <p style="margin:0;">La vigilancia diaria (BOE, INAP y web del Ministerio de Justicia) ha detectado <strong>{aviso_texto}</strong>{desglose},
       en estado pendiente de revisión.</p>
       <p>Revísalo{'s' if plural else ''} desde el panel de administración (Reportes → Avisos oficiales)
       para publicarlo{'s' if plural else ''} o descartarlo{'s' if plural else ''}.</p>

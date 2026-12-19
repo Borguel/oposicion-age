@@ -34,6 +34,7 @@ from vigilancia_boe import (
     detectar_cambios_leyes_vigiladas,
     verificar_bloque_temas_referenciados,
 )
+from vigilancia_justicia_web import detectar_avisos_justicia_web
 from blueprints.pagos import reconciliar_suscripciones_con_stripe
 from exportar_temario import generar_export
 from suscriptores_avisos import limpiar_pendientes as limpiar_pendientes_avisos
@@ -518,13 +519,18 @@ def vigilar_boe():
     # una búsqueda web real -- ver vigilancia_boe.py::detectar_avisos_inap
     # para el control de coste (unas pocas consultas fijas al día).
     avisos_inap_creados = detectar_avisos_inap(db)
-    total_avisos = avisos_creados + avisos_inap_creados
+    # Lo que más buscan los opositores (notas, plantillas, listas de aptos...) sale solo en la web de cada proceso del
+    # Ministerio de Justicia, no en el BOE: se lee directamente (sin IA) -- ver vigilancia_justicia_web.py.
+    avisos_justicia_creados = detectar_avisos_justicia_web(db)
+    total_avisos = avisos_creados + avisos_inap_creados + avisos_justicia_creados
     if total_avisos > 0:
         # Sin este aviso, un aviso nuevo se quedaba esperando en Firestore
         # hasta que alguien abriera el panel de admin por su cuenta -- ver
         # email_utils.enviar_email_alerta_avisos_oficiales_pendientes.
         destinatario = os.getenv("ADMIN_ALERT_EMAIL") or os.getenv("BREVO_FROM_EMAIL", "dominatuopo@gmail.com")
-        enviar_email_alerta_avisos_oficiales_pendientes(destinatario, total_avisos, avisos_creados, avisos_inap_creados)
+        enviar_email_alerta_avisos_oficiales_pendientes(
+            destinatario, total_avisos, avisos_creados, avisos_inap_creados,
+            **({"total_justicia": avisos_justicia_creados} if avisos_justicia_creados else {}))
     cambios_propuestos = detectar_cambios_leyes_vigiladas(db)
     # Chequeo de salud, no de vigilancia -- barato (solo lee Firestore, sin
     # llamadas al BOE ni a DeepSeek) así que se hace en cada ciclo diario.
@@ -534,11 +540,11 @@ def vigilar_boe():
     limpiar_pendientes_avisos(db)
 
     logger.info(
-        "Vigilancia BOE: %s avisos oficiales nuevos (%s vía búsqueda INAP), %s propuestas de cambio de temario, %s temas referenciados que ya no existen",
-        avisos_creados + avisos_inap_creados, avisos_inap_creados, cambios_propuestos, len(temas_faltantes),
+        "Vigilancia BOE: %s avisos oficiales nuevos (%s vía búsqueda INAP, %s de la web de Justicia), %s propuestas de cambio de temario, %s temas referenciados que ya no existen",
+        total_avisos, avisos_inap_creados, avisos_justicia_creados, cambios_propuestos, len(temas_faltantes),
     )
     return jsonify({
-        "avisos_creados": avisos_creados + avisos_inap_creados,
+        "avisos_creados": total_avisos,
         "cambios_propuestos": cambios_propuestos,
         "temas_faltantes": len(temas_faltantes),
     })

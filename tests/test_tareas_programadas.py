@@ -470,6 +470,7 @@ def test_vigilar_boe_llama_a_las_tres_comprobaciones_y_devuelve_los_totales(clie
     with patch.dict(os.environ, {"CRON_SECRET_KEY": "secreta"}), \
          patch("blueprints.tareas_programadas.detectar_avisos_oficiales", return_value=2) as mock_avisos, \
          patch("blueprints.tareas_programadas.detectar_avisos_inap", return_value=0) as mock_avisos_inap, \
+         patch("blueprints.tareas_programadas.detectar_avisos_justicia_web", return_value=0), \
          patch("blueprints.tareas_programadas.detectar_cambios_leyes_vigiladas", return_value=1) as mock_cambios, \
          patch("blueprints.tareas_programadas.verificar_bloque_temas_referenciados", return_value=[{"oposicion": "AGE", "bloque_id": "bloque_01", "tema_id": "tema_01"}]) as mock_salud, \
          patch("blueprints.tareas_programadas.enviar_email_alerta_avisos_oficiales_pendientes") as mock_alerta:
@@ -487,6 +488,7 @@ def test_vigilar_boe_sin_avisos_nuevos_no_manda_alerta(client, db):
     with patch.dict(os.environ, {"CRON_SECRET_KEY": "secreta"}), \
          patch("blueprints.tareas_programadas.detectar_avisos_oficiales", return_value=0), \
          patch("blueprints.tareas_programadas.detectar_avisos_inap", return_value=0), \
+         patch("blueprints.tareas_programadas.detectar_avisos_justicia_web", return_value=0), \
          patch("blueprints.tareas_programadas.detectar_cambios_leyes_vigiladas", return_value=0), \
          patch("blueprints.tareas_programadas.verificar_bloque_temas_referenciados", return_value=[]), \
          patch("blueprints.tareas_programadas.enviar_email_alerta_avisos_oficiales_pendientes") as mock_alerta:
@@ -499,6 +501,7 @@ def test_vigilar_boe_usa_admin_alert_email_si_esta_configurado(client, db):
     with patch.dict(os.environ, {"CRON_SECRET_KEY": "secreta", "ADMIN_ALERT_EMAIL": "borja@example.com"}), \
          patch("blueprints.tareas_programadas.detectar_avisos_oficiales", return_value=1), \
          patch("blueprints.tareas_programadas.detectar_avisos_inap", return_value=2), \
+         patch("blueprints.tareas_programadas.detectar_avisos_justicia_web", return_value=0), \
          patch("blueprints.tareas_programadas.detectar_cambios_leyes_vigiladas", return_value=0), \
          patch("blueprints.tareas_programadas.verificar_bloque_temas_referenciados", return_value=[]), \
          patch("blueprints.tareas_programadas.enviar_email_alerta_avisos_oficiales_pendientes") as mock_alerta:

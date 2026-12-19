@@ -103,3 +103,11 @@ Pendiente conocido del extractor: Tramitación JUS/1166/2017 ordinario ej1 (#104
 - La **nota de corte orientativa** es una estimación propia (puesto N entre quienes superan ambos ejercicios en cada ámbito y cupo general); no incluye reserva de discapacidad,
   llamamientos ni puntuación de lenguas. Hay que sustituirla por la oficial cuando se publique la relación de aprobados.
 
+## Vigilancia de la web del Ministerio de Justicia (19-12-2026)
+Hasta hoy, `vigilar-boe` solo miraba el BOE y una búsqueda web por INAP: las notas, plantillas y listas de aptos de los procesos de Justicia (que solo salen en la
+web del Ministerio) no generaban ningún aviso. Nuevo `vigilancia_justicia_web.py`, llamado desde `/tareas/vigilar-boe` (cron diario 10:30 UTC, sin IA ni coste):
+lee las páginas de los procesos PJC/1549/2025 (Auxilio, Tramitación, Gestión) y de promoción interna PJC/1550/2025 y PJC/1572/2025, y los índices de acceso libre y
+promoción interna (aparece una página nueva de Gestión/Tramitación/Auxilio = aviso de convocatoria). Cada publicación nueva crea un aviso **pendiente** (nunca se publica solo) y
+llega el correo de «avisos pendientes» al dueño. Primera ejecución: avisa de lo publicado en los últimos 21 días y marca el resto como visto. Si la web cambia de formato o no se
+puede leer, queda en los problemas de ejecución de la vigilancia (aparece en el estado de salud del panel admin).
+
