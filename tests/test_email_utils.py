@@ -551,3 +551,58 @@ def test_un_4xx_de_brevo_no_se_reintenta_pero_si_se_registra_como_error(monkeypa
     assert mock_post.call_count == 1
     mock_sleep.assert_not_called()
     assert any(r.levelname == "ERROR" for r in caplog.records)
+
+
+def test_pago_confirmado_completo_con_importe_iva_fecha_y_como_cancelar(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.setenv("FRONTEND_URL", "https://dominatuopo.com")
+    monkeypatch.delenv("BREVO_TEMPLATE_PAGO_CONFIRMADO", raising=False)
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_pago_confirmado(
+            "u@example.com", "GACE", "premium", nombre="Ana López",
+            importe="9,99 €", primer_pago="9,99 €", proximo_cobro="19 de enero de 2027")
+    html = mock_post.call_args.kwargs["json"]["htmlContent"]
+    assert "Hola Ana" in html and "López" not in html  # solo el primer nombre
+    assert "muchas gracias por confiar" in html.lower()
+    assert "9,99 € al mes (IVA incluido)" in html
+    assert "19 de enero de 2027" in html
+    assert "cada mes" in html and "cancelar cuando quieras" in html
+    assert "/mi-cuenta/" in html and "/terminos/" in html
+    assert "Tu Tutor" in html  # lo que incluye Premium
+    assert "Primer pago" not in html  # sin descuento no se repite el importe
+
+
+def test_pago_confirmado_muestra_el_primer_pago_si_hubo_descuento(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.delenv("BREVO_TEMPLATE_PAGO_CONFIRMADO", raising=False)
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_pago_confirmado("u@example.com", "AGE", "basico", importe="4,99 €", primer_pago="2,49 €")
+    html = mock_post.call_args.kwargs["json"]["htmlContent"]
+    assert "Primer pago" in html and "2,49 €" in html and "Tu Tutor" not in html
+
+
+def test_pago_confirmado_sin_datos_de_stripe_omite_las_filas_pero_sigue_siendo_valido(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.delenv("BREVO_TEMPLATE_PAGO_CONFIRMADO", raising=False)
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_pago_confirmado("u@example.com", "AGE", "basico")
+    html = mock_post.call_args.kwargs["json"]["htmlContent"]
+    assert "Próximo cobro" not in html and "al mes (IVA incluido)" not in html
+    assert "Renovación" in html and "cancelar cuando quieras" in html
+
+
+def test_formateo_de_importes_y_fechas():
+    assert email_utils.formatear_importe(499) == "4,99 €"
+    assert email_utils.formatear_importe(100000) == "1.000,00 €"
+    assert email_utils.formatear_importe(None) is None
+    assert email_utils.formatear_fecha_larga(1893456000) == "1 de enero de 2030"
+    assert email_utils.formatear_fecha_larga(None) is None
+
+
+def test_pago_confirmado_con_plantilla_de_brevo_pasa_los_datos_nuevos(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.setenv("BREVO_TEMPLATE_PAGO_CONFIRMADO", "16")
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_pago_confirmado("u@example.com", "GACE", "basico", importe="4,99 €", proximo_cobro="1 de febrero de 2027")
+    params = mock_post.call_args.kwargs["json"]["params"]
+    assert params["importe"] == "4,99 €" and params["proximo_cobro"] == "1 de febrero de 2027"

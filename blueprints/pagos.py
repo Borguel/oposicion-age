@@ -18,6 +18,8 @@ from email_utils import (
     enviar_email_alerta_mensaje_soporte,
     enviar_email_cancelacion_suscripcion,
     enviar_email_pago_confirmado,
+    formatear_fecha_larga,
+    formatear_importe,
     enviar_email_pago_fallido,
     enviar_email_reactivacion_suscripcion,
 )
@@ -596,7 +598,17 @@ def webhook_stripe():
                 usuario = db.collection("usuarios").document(uid).get().to_dict() or {}
                 sincronizar_contacto_marketing(usuario.get("email"), oposicion=oposicion, estado="activo")
                 oposicion_nombre = OPOSICIONES.get(oposicion, {}).get("nombre", oposicion)
-                enviar_email_pago_confirmado(usuario.get("email"), oposicion_nombre, plan)
+                # Datos de la suscripción recurrente para el correo (importe mensual, primer pago si hubo
+                # descuento y fecha del próximo cobro); si Stripe no los trae, el correo omite esas filas.
+                precio_stripe = _sget(_sget(_sget(subscription, "items", {}), "data", [{}])[0], "price", {}) or {}
+                moneda = _sget(precio_stripe, "currency", "eur")
+                enviar_email_pago_confirmado(
+                    usuario.get("email"), oposicion_nombre, plan,
+                    nombre=(usuario.get("nombre") or ""),
+                    importe=formatear_importe(_sget(precio_stripe, "unit_amount"), moneda),
+                    primer_pago=formatear_importe(_sget(objeto, "amount_total"), _sget(objeto, "currency", moneda)),
+                    proximo_cobro=formatear_fecha_larga(periodo_fin),
+                )
         elif tipo == "customer.subscription.updated":
             customer_id = _sget(objeto, "customer")
             # La oposición viaja en la metadata de la propia Subscription

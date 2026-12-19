@@ -290,15 +290,59 @@ def enviar_email_password_cambiada(destinatario, nombre=""):
 _NOMBRE_PLAN = {"basico": "Básico", "premium": "Premium"}
 
 
-def enviar_email_pago_confirmado(destinatario, oposicion_nombre, plan, nombre=""):
+_MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+          "noviembre", "diciembre")
+
+
+def formatear_importe(centimos, moneda="eur"):
+    """4999 -> '49,99 €' (coma decimal y símbolo detrás, como se escribe en España). None si no hay importe."""
+    if centimos is None:
+        return None
+    simbolo = "€" if (moneda or "eur").lower() == "eur" else (moneda or "").upper()
+    return f"{centimos / 100:,.2f}".replace(",", "_").replace(".", ",").replace("_", ".") + f" {simbolo}"
+
+
+def formatear_fecha_larga(marca_tiempo):
+    """Marca de tiempo UNIX (UTC) -> '19 de enero de 2027'. None si no hay fecha."""
+    if not marca_tiempo:
+        return None
+    from datetime import datetime, timezone
+    d = datetime.fromtimestamp(marca_tiempo, tz=timezone.utc)
+    return f"{d.day} de {_MESES[d.month - 1]} de {d.year}"
+
+
+_INCLUYE_PLAN = {
+    "basico": [
+        "Test Oficial con preguntas de exámenes reales (hasta 50 al día)",
+        "Test Personalizado con IA (hasta 50 al día y 400 al mes)",
+        "Análisis de rendimiento con IA (hasta 20 usos al mes)",
+        "Estadísticas de tu progreso",
+    ],
+    "premium": [
+        "Todo lo del plan Básico, ilimitado",
+        "Herramientas sobre tus propios PDF: resumen, esquema, tarjetas y test (hasta 20 documentos al mes) y chat con tus PDF",
+        "Tu Tutor: resuelve tus dudas del temario por chat, en cualquier momento",
+    ],
+}
+
+
+def enviar_email_pago_confirmado(destinatario, oposicion_nombre, plan, nombre="", *, importe=None, primer_pago=None,
+                                 proximo_cobro=None):
     """Confirmación de que un pago/alta de suscripción se ha completado (ver
     checkout.session.completed en blueprints/pagos.py) -- cubre tanto un
     alta nueva como un cambio de plan para una oposición ya activa (ambos
     pasan por un Checkout nuevo, ver el comentario sobre sub_anterior_id en
-    ese mismo webhook)."""
+    ese mismo webhook).
+
+    Además de dar las gracias, recoge la información de la suscripción recurrente:
+    importe mensual (IVA incluido), primer pago si fue distinto (descuento), fecha del próximo
+    cobro y cómo cancelar. `importe` y `primer_pago` ya vienen formateados («4,99 €»);
+    `proximo_cobro` como fecha legible («19 de enero de 2027»). Si alguno falta, esa fila se omite."""
     frontend_url = os.getenv("FRONTEND_URL", "http://localhost:8080")
-    saludo = f"Hola{f' {escape(nombre)}' if nombre else ''}"
+    primer_nombre = escape(nombre.split()[0]) if nombre else ""
+    saludo = f"Hola{f' {primer_nombre}' if primer_nombre else ''}"
     plan_nombre = _NOMBRE_PLAN.get(plan, plan)
+    solo_primer_pago = bool(primer_pago and primer_pago != importe)
 
     template_id = os.getenv("BREVO_TEMPLATE_PAGO_CONFIRMADO")
     if template_id:
@@ -307,18 +351,60 @@ def enviar_email_pago_confirmado(destinatario, oposicion_nombre, plan, nombre=""
             "oposicion_nombre": oposicion_nombre,
             "plan_nombre": plan_nombre,
             "frontend_url": frontend_url,
+            "importe": importe or "",
+            "primer_pago": primer_pago or "",
+            "proximo_cobro": proximo_cobro or "",
         })
         return
 
+    def fila(etiqueta, valor):
+        return (f'<tr><td style="padding:8px 0; color:{_COLOR_INK_SOFT}; width:42%; vertical-align:top;">{etiqueta}</td>'
+                f'<td style="padding:8px 0; font-weight:700; color:{_COLOR_NAVY};">{valor}</td></tr>')
+
+    filas = [fila("Oposición", escape(oposicion_nombre)), fila("Plan", plan_nombre)]
+    if importe:
+        filas.append(fila("Importe", f"{importe} al mes (IVA incluido)"))
+    if solo_primer_pago:
+        filas.append(fila("Primer pago", f"{primer_pago} (con tu descuento)"))
+    filas.append(fila("Renovación", "Automática, cada mes"))
+    if proximo_cobro:
+        filas.append(fila("Próximo cobro", proximo_cobro))
+    filas.append(fila("Forma de pago", "La tarjeta con la que has pagado"))
+    resumen = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+               f'style="margin:18px 0; border-top:1px solid #e6e8ee; border-bottom:1px solid #e6e8ee; font-size:14px;">'
+               f'{"".join(filas)}</table>')
+
+    incluye = "".join(f'<li style="margin:4px 0;">{item}</li>' for item in _INCLUYE_PLAN.get(plan, []))
+    bloque_incluye = (f'<p style="margin:18px 0 6px;"><strong>Lo que incluye tu plan {plan_nombre}:</strong></p>'
+                      f'<ul style="margin:0; padding-left:20px;">{incluye}</ul>') if incluye else ""
+
+    texto_cobro = (f"El día <strong>{proximo_cobro}</strong> se te cobrará la cuota del mes siguiente"
+                   f"{f' ({importe}, IVA incluido)' if importe else ''}, y lo mismo cada mes en esa misma fecha, "
+                   "hasta que canceles. ") if proximo_cobro else (
+                   "La cuota se cobrará cada mes en la misma fecha, hasta que canceles. ")
+
     cuerpo = f"""
-      <p style="margin:0;">{saludo}, confirmamos tu suscripción al plan <strong>{plan_nombre}</strong>
-      para <strong>{oposicion_nombre}</strong>.</p>
-      <p>Ya tienes acceso completo: tests ilimitados del temario oficial, Tu Tutor IA y las
-      herramientas de PDF, según lo que incluya tu plan.</p>
-      {_boton("Ir a mi cuenta", f"{frontend_url}/mi-cuenta/")}
+      <p style="margin:0;">{saludo}: <strong>muchas gracias por confiar en nosotros.</strong> Que prepares
+      <strong>{escape(oposicion_nombre)}</strong> con Domina tu Opo nos hace mucha ilusión, y nos
+      tomamos en serio ayudarte a llegar lejos.</p>
+      <p>Opositar es una carrera de fondo, y lo que marca la diferencia no es estudiar mucho un día, sino
+      <strong>estudiar un poco todos los días</strong>. Desde hoy tienes todo preparado para que cada rato
+      cuente: practica con exámenes reales, repasa tus fallos y mide tu progreso semana a semana. Tú pones las ganas;
+      nosotros, las herramientas. ¡Mucho ánimo, vas por buen camino! 💪</p>
+      <p style="margin:20px 0 0;"><strong>Resumen de tu suscripción</strong></p>
+      {resumen}
+      {bloque_incluye}
+      {_boton("Empezar a estudiar", f"{frontend_url}/mi-cuenta/")}
+      <p style="margin:22px 0 6px;"><strong>Cómo se cobra y cómo cancelar</strong></p>
+      <p style="margin:0;">{texto_cobro}Puedes <strong>cancelar cuando quieras</strong> desde
+      <a href="{frontend_url}/mi-cuenta/" style="color:{_COLOR_NAVY};">Mi cuenta</a>, sin llamar ni escribir a nadie:
+      seguirás con acceso hasta el final del periodo que ya has pagado y no se te cobrará de nuevo. Todos los
+      importes incluyen IVA. Tienes los detalles en nuestros
+      <a href="{frontend_url}/terminos/" style="color:{_COLOR_NAVY};">Términos de uso</a>.</p>
+      {_aviso("¿Alguna duda con tu suscripción o con el pago? Escríbenos desde «Mi cuenta» (apartado de contacto) y te ayudamos.")}
     """
-    html = _plantilla_html("¡Suscripción confirmada!", cuerpo, emoji="✅")
-    _enviar(destinatario, "suscripción confirmada", asunto=f"Confirmación de tu suscripción a {oposicion_nombre}", html=html)
+    html = _plantilla_html("¡Gracias por suscribirte!", cuerpo, emoji="🎉")
+    _enviar(destinatario, "suscripción confirmada", asunto=f"¡Gracias! Tu suscripción a {oposicion_nombre} está activa", html=html)
 
 
 _PARRAFO_POR_MOTIVO_BAJA = {

@@ -142,9 +142,11 @@ def test_webhook_checkout_completado_envia_email_de_pago_confirmado(client, db):
     }
     mock_subscription = {
         "status": "active",
-        "items": {"data": [{"price": {"id": PRICE_PREMIUM}}]},
+        "items": {"data": [{"price": {"id": PRICE_PREMIUM, "unit_amount": 999, "currency": "eur"}}]},
         "current_period_end": 1893456000,
     }
+    evento["data"]["object"]["amount_total"] = 999
+    evento["data"]["object"]["currency"] = "eur"
     with patch("blueprints.pagos.stripe.Subscription.retrieve", return_value=mock_subscription), \
          patch("blueprints.pagos.enviar_email_pago_confirmado") as mock_email:
         resp = _post_evento(client, evento)
@@ -154,6 +156,9 @@ def test_webhook_checkout_completado_envia_email_de_pago_confirmado(client, db):
     args = mock_email.call_args.args
     assert args[1] == "Cuerpo General Administrativo del Estado (AGE, C1)"
     assert args[2] == "premium"
+    kw = mock_email.call_args.kwargs
+    assert kw["importe"] == "9,99 €" and kw["primer_pago"] == "9,99 €"
+    assert kw["proximo_cobro"] == "1 de enero de 2030"
 
 
 def test_webhook_checkout_completado_cancela_la_suscripcion_anterior_al_cambiar_de_plan(client, db):
