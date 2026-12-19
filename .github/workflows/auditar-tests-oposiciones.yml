@@ -1,0 +1,50 @@
+name: Auditar la calidad de los tests de cada oposición (solo lectura)
+
+# Genera con el flujo real (DeepSeek, deepseek-v4-flash) un test pequeño por oposición y lo analiza. No escribe en Firestore ni en el
+# banco de preguntas. Coste aproximado: unos céntimos por oposición. Solo en hora barata de DeepSeek (ver tarifa_deepseek.py).
+on:
+  workflow_dispatch:
+    inputs:
+      forzar_hora_cara:
+        description: "Lanzar aunque sea hora cara de DeepSeek (el doble de precio). Déjalo en false salvo urgencia."
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      preguntas:
+        description: "Preguntas por oposición"
+        required: true
+        default: "10"
+      oposiciones:
+        description: "Oposiciones separadas por comas (vacío = todas)"
+        required: false
+        default: ""
+
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Comprobar que es hora barata de DeepSeek
+        run: python3 tarifa_deepseek.py --exigir-barata ${{ github.event.inputs.forzar_hora_cara == 'true' && '--forzar' || '' }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Generar y analizar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          PREGUNTAS: ${{ github.event.inputs.preguntas }}
+          OPOSICIONES_AUDIT: ${{ github.event.inputs.oposiciones }}
+        run: python auditar_tests_oposiciones.py --preguntas "$PREGUNTAS" ${OPOSICIONES_AUDIT:+--oposiciones "$OPOSICIONES_AUDIT"}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: auditoria-tests-oposiciones
+          path: auditoria_tests_oposiciones.json
+          if-no-files-found: ignore
