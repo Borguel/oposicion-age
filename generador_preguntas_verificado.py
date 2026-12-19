@@ -672,8 +672,13 @@ def _verificar_y_aceptar_pregunta(pregunta_candidata, anclas, tema_id, tipo_preg
         for a in anclas
     ]
     # Oposiciones cuyo examen tiene 3 respuestas por pregunta (Las Rozas): se quita UNA opción incorrecta ya verificada.
+    # En Las Rozas todas las preguntas deben tener 3 opciones: si no se pudo reducir (formato inesperado) se descarta
+    # y se genera otra. En el resto de oposiciones no se toca nada: 4 opciones, como siempre.
     if num_opciones(oposicion) == 3:
         pregunta_candidata = reducir_opciones_pregunta(pregunta_candidata, 3)
+        if len(pregunta_candidata.get("opciones") or {}) != 3:
+            return None
+        return barajar_opciones_pregunta(pregunta_candidata, 3)
     return barajar_opciones_pregunta(pregunta_candidata)
 
 

@@ -119,12 +119,15 @@ def test_parsear_explicacion_por_opcion_bien_formada():
 
 
 def test_parsear_explicacion_por_opcion_devuelve_none_si_falta_una_letra():
-    assert parsear_explicacion_por_opcion("A) es correcta. B) es incorrecta. D) es incorrecta.") is None
-    assert parsear_explicacion_por_opcion("A) es correcta. B) es incorrecta.") is None
+    explicacion = "A) es correcta. B) es incorrecta. C) es incorrecta."
+    assert parsear_explicacion_por_opcion(explicacion) is None  # por defecto (4 opciones) sigue siendo inválida
+    assert parsear_explicacion_por_opcion("A) es correcta. B) es incorrecta. D) es incorrecta.", 3) is None
 
 
-def test_parsear_explicacion_por_opcion_acepta_tres_opciones_de_las_oposiciones_con_examen_de_tres_respuestas():
-    assert set(parsear_explicacion_por_opcion("A) es correcta. B) es incorrecta. C) es incorrecta.")) == {"A", "B", "C"}
+def test_parsear_explicacion_por_opcion_solo_acepta_tres_letras_si_se_piden_expresamente():
+    explicacion = "A) es correcta. B) es incorrecta. C) es incorrecta."
+    assert set(parsear_explicacion_por_opcion(explicacion, 3)) == {"A", "B", "C"}
+    assert parsear_explicacion_por_opcion(explicacion + " D) otra.", 3) is None
 
 
 def test_parsear_explicacion_por_opcion_devuelve_none_sin_prefijo_de_letra():

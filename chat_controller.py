@@ -10,7 +10,7 @@ from firebase_admin import firestore
 logger = logging.getLogger(__name__)
 from utils import buscar_pregunta_oficial, buscar_pregunta_banco_ia, calcular_resultado_test, obtener_catalogo_temas, obtener_contexto_por_temas_exactos, obtener_datos_convocatoria, obtener_resumen_temario, parsear_explicacion_por_opcion
 from deepseek_utils import call_deepseek_api, call_deepseek_api_stream
-from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, coleccion_temario
+from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, coleccion_temario, num_opciones
 
 # Modelo de DeepSeek para Tu Tutor, configurable sin redeploy de código: por
 # defecto el mismo "deepseek-v4-flash" que usa el resto de la app, pero se
@@ -439,7 +439,7 @@ _INSTRUCCION_PLAN = (
 _LETRAS_OPCION_TUTOR = ["A", "B", "C", "D"]
 
 
-def _bloque_explicar_fallo(contexto_pagina):
+def _bloque_explicar_fallo(contexto_pagina, oposicion=None):
     """Bloque autoritativo para \"¿por qué he fallado esta?\": la pantalla de
     resultados manda la respuesta correcta, la explicación y (si la hay) la
     opción que marcó el usuario. Sirve para CUALQUIER test (también los
@@ -460,7 +460,7 @@ def _bloque_explicar_fallo(contexto_pagina):
         return None
     explicacion = str(contexto_pagina.get("explicacion") or "").strip()
     marcada = str(contexto_pagina.get("respuesta_usuario") or "").upper()
-    segmentos = parsear_explicacion_por_opcion(explicacion) if explicacion else None
+    segmentos = parsear_explicacion_por_opcion(explicacion, num_opciones(oposicion)) if explicacion else None
 
     partes = [
         "El usuario está viendo una pregunta de test y quiere que se la expliques. "
@@ -893,7 +893,7 @@ def _texto_pregunta_en_pantalla(contexto_pagina):
     return "\n".join(lineas) if len(lineas) > 1 or enunciado else None
 
 
-def _bloque_respuesta_verificada(pregunta, fuente_descripcion):
+def _bloque_respuesta_verificada(pregunta, fuente_descripcion, oposicion=None):
     """Mensaje de sistema con la respuesta YA CORREGIDA de una pregunta (de
     examen oficial o del banco de Test Personalizado ya verificado), para
     que el tutor la dé como correcta con seguridad en vez de razonarla desde
@@ -907,7 +907,7 @@ def _bloque_respuesta_verificada(pregunta, fuente_descripcion):
     correcta cuando se puede trocear por letra."""
     letra = (pregunta.get("respuesta_correcta") or "").upper()
     explicacion = (pregunta.get("explicacion") or "").strip()
-    segmentos = parsear_explicacion_por_opcion(explicacion) if explicacion else None
+    segmentos = parsear_explicacion_por_opcion(explicacion, num_opciones(oposicion)) if explicacion else None
 
     partes = [
         "DATO VERIFICADO: la pregunta que plantea el usuario coincide con una pregunta de "
@@ -1090,7 +1090,7 @@ def _preparar_contexto(mensaje, db, usuario_id, chat_id, coleccion, oposicion, c
     #  - Desde un test EN CURSO: solo enunciado+opciones -> "¿cuál es la
     #    correcta?" sobre la que tiene delante.
     pregunta_en_pantalla = _texto_pregunta_en_pantalla(contexto_pagina)
-    explicar_fallo = _bloque_explicar_fallo(contexto_pagina) if isinstance(contexto_pagina, dict) else None
+    explicar_fallo = _bloque_explicar_fallo(contexto_pagina, oposicion) if isinstance(contexto_pagina, dict) else None
 
     if pregunta_en_pantalla and explicar_fallo:
         mensajes.append({"role": "system", "content": explicar_fallo + "\n\nPREGUNTA:\n" + pregunta_en_pantalla})
@@ -1127,13 +1127,13 @@ def _preparar_contexto(mensaje, db, usuario_id, chat_id, coleccion, oposicion, c
         if pregunta_oficial:
             examen = (pregunta_oficial.get("examen") or "").strip()
             fuente = f"examen oficial {examen}" if examen else "examen oficial"
-            mensajes.append({"role": "system", "content": _bloque_respuesta_verificada(pregunta_oficial, fuente)})
+            mensajes.append({"role": "system", "content": _bloque_respuesta_verificada(pregunta_oficial, fuente, oposicion)})
         else:
             pregunta_banco_ia = buscar_pregunta_banco_ia(db, oposicion, texto_para_banco)
             if pregunta_banco_ia:
                 mensajes.append({
                     "role": "system",
-                    "content": _bloque_respuesta_verificada(pregunta_banco_ia, "Test Personalizado ya verificada"),
+                    "content": _bloque_respuesta_verificada(pregunta_banco_ia, "Test Personalizado ya verificada", oposicion),
                 })
 
     # Una pregunta de test pegada es autocontenida: NO se le mete el historial

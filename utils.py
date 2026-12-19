@@ -769,7 +769,7 @@ def obtener_titulos_temas_reales(db, coleccion, lista_codigos):
 _LETRAS_OPCION = ["A", "B", "C", "D"]
 
 
-def parsear_explicacion_por_opcion(explicacion):
+def parsear_explicacion_por_opcion(explicacion, num_opciones=4):
     """Parsea una explicación con el patrón "A) ... B) ... C) ... D) ..." en
     un dict {letra: texto}. Devuelve None si el texto no sigue ese formato
     exacto (nunca arriesga a inventar/cortar mal un segmento) -- usado tanto
@@ -785,8 +785,10 @@ def parsear_explicacion_por_opcion(explicacion):
         if not m:
             return None  # forma inesperada: no arriesgar a corromper el texto
         segmentos[m.group(1)] = m.group(2)
-    # Tests de 4 opciones (A-D) o de 3 (A-C, p. ej. Las Rozas: ver oposiciones.num_opciones).
-    if set(segmentos) not in (set(_LETRAS_OPCION), set(_LETRAS_OPCION[:3])):
+    # Estricto: tienen que estar EXACTAMENTE las letras de `num_opciones` (4 por defecto). Solo las oposiciones cuyo
+    # examen real tiene 3 respuestas (Las Rozas, ver oposiciones.num_opciones) lo piden con 3; en el resto, una
+    # explicación con 3 letras sigue siendo inválida.
+    if set(segmentos) != set(_LETRAS_OPCION[:num_opciones]):
         return None
     return segmentos
 
@@ -798,14 +800,14 @@ def _remapear_explicacion_por_letra(explicacion, mapa_original_a_nueva):
     esos prefijos de letra para que sigan señalando a la opción correcta --
     si no, tras barajar, la explicación podría decir "B) es correcta" sobre
     una opción que ahora es la C."""
-    segmentos = parsear_explicacion_por_opcion(explicacion)
+    segmentos = parsear_explicacion_por_opcion(explicacion, len(mapa_original_a_nueva))
     if segmentos is None:
         return explicacion  # no sigue el formato esperado: se deja tal cual
     inversa = {nueva: original for original, nueva in mapa_original_a_nueva.items()}
     return " ".join(f"{letra}) {segmentos[inversa[letra]]}" for letra in _LETRAS_OPCION[:len(mapa_original_a_nueva)])
 
 
-def barajar_opciones_pregunta(pregunta):
+def barajar_opciones_pregunta(pregunta, num_opciones=4):
     """Los LLM tienden a poner la respuesta correcta en la opción A con
     mucha más frecuencia de la que correspondería al azar (sesgo de
     posición ya documentado en generación con IA) -- sin este barajado, un
@@ -819,9 +821,10 @@ def barajar_opciones_pregunta(pregunta):
     opciones = pregunta.get("opciones")
     if not isinstance(opciones, dict):
         return pregunta
-    # 4 opciones (A-D) o 3 (A-C, ver reducir_opciones_pregunta); otra forma: no arriesgar a corromper la pregunta
-    letras = next((_LETRAS_OPCION[:n] for n in (4, 3) if set(opciones.keys()) == set(_LETRAS_OPCION[:n])), None)
-    if letras is None:
+    # Solo las `num_opciones` esperadas (4 por defecto; 3 en Las Rozas, ver reducir_opciones_pregunta): otra forma,
+    # no arriesgar a corromper la pregunta.
+    letras = _LETRAS_OPCION[:num_opciones]
+    if set(opciones.keys()) != set(letras):
         return pregunta
     correcta_original = pregunta.get("respuesta_correcta")
     permutacion = list(letras)
