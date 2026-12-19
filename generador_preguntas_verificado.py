@@ -44,6 +44,7 @@ from validador_preguntas import validar_pregunta
 from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, num_opciones
 from banco_preguntas_ia import guardar_pregunta_generada
 from errores_generacion import registrar_error_generacion
+import boe_texto
 
 logger = logging.getLogger(__name__)
 
@@ -239,6 +240,42 @@ def _extraer_articulos(texto):
     return fragmentos
 
 
+_BODY_SIN_CONTENIDO = re.compile(r"\b(?:suprimid[oa]s?|derogad[oa]s?|anulad[oa]s?|sin contenido)\b", re.I)
+
+# Defectos de enunciado que se descartan SIN gastar la llamada de verificación (auditoría de tests, 12-2026):
+# remisiones a «el artículo anterior/siguiente» o «el texto» (la pregunta no se entiende sola) y preguntas sobre la historia
+# legislativa (qué norma modificó un artículo) que no sirven para estudiar. Si el texto fuente es correcto, DeepSeek vuelve a
+# intentarlo con otro artículo.
+_DEFECTO_REMISION = re.compile(
+    r"\bart[íi]culos?\s+(?:anterior|siguiente|precedente)\b|\b(?:apartado|p[áa]rrafo|n[úu]mero|punto)\s+(?:anterior|siguiente|precedente)\b"
+    r"|\b(?:el|este|dicho|del)\s+(?:texto|fragmento)\b(?!\s+(?:refundido|articulado|[úu]nico|constitucional))", re.I)
+_DEFECTO_HISTORIA = re.compile(
+    r"modificaci[oó]n\s+operada|redacci[oó]n\s+dada|redactad[oa]s?\s+por|\bRef\.\s*BOE|se\s+deja\s+sin\s+contenido"
+    r"|t[ée]ngase\s+en\s+cuenta", re.I)
+
+
+def _defecto_enunciado(pregunta):
+    """Motivo (str) si el enunciado/opciones tienen un defecto que hace la pregunta inútil para estudiar, o None."""
+    opciones = pregunta.get("opciones") or {}
+    textos = [str(pregunta.get("pregunta", ""))] + [str(v) for v in (opciones.values() if isinstance(opciones, dict) else [])]
+    conjunto = " ".join(textos)
+    if _DEFECTO_REMISION.search(conjunto):
+        return "remision_al_texto"
+    if _DEFECTO_HISTORIA.search(conjunto):
+        return "historia_legislativa"
+    return None
+
+
+def _texto_ancla_util(texto):
+    """Texto de un artículo listo para generar preguntas: sin notas de historia legislativa del BOE, o None si queda un
+    resto sin contenido (artículo suprimido/derogado o vacío), del que no se debe preguntar."""
+    limpio = boe_texto.quitar_notas_consolidadas(texto)
+    cuerpo = _PATRON_ARTICULO.sub("", limpio, count=1).strip()
+    if len(cuerpo) < 12 or (len(cuerpo) < 300 and _BODY_SIN_CONTENIDO.search(cuerpo)):
+        return None
+    return limpio
+
+
 def _elegir_tipo_pregunta():
     return random.choice(list(_DESCRIPCION_TIPO_PREGUNTA.keys()))
 
@@ -262,10 +299,13 @@ def _elegir_ancla_legal(subbloques_tema, subbloques_ya_usados, necesita_dos):
         articulos = _extraer_articulos(sub["texto"])
         random.shuffle(articulos)
         for art in articulos:
+            texto_util = _texto_ancla_util(art["texto"])
+            if texto_util is None:
+                continue  # artículo suprimido/derogado o sin contenido
             anclas.append({
                 "norma": sub["titulo"],
                 "articulo": art["articulo"],
-                "texto_legal": art["texto"],
+                "texto_legal": texto_util,
                 "etiqueta_subbloque": sub["etiqueta"],
             })
         if len(anclas) >= (2 if necesita_dos else 1):
@@ -344,7 +384,15 @@ def _prompt_generacion_normativo(anclas, tipo_pregunta, oposicion):
         "\"LPAC\"). Esto incluye también el tipo de norma delante del número: nunca \"LO 3/2007\" ni "
         "\"RD 203/2021\", sino \"Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de "
         "mujeres y hombres\" o \"Real Decreto 203/2021\" enteros, tal como aparecen en TEXTO LEGAL.\n"
-        f"7. Tipo de pregunta a construir: {descripcion_tipo}\n\n"
+        f"7. Tipo de pregunta a construir: {descripcion_tipo}\n"
+        "8. Enunciado autónomo y útil para estudiar: la pregunta debe entenderse SIN tener delante el texto (nunca \"el "
+        "artículo anterior/siguiente\", \"el apartado anterior\", \"el texto\"), decir la norma y la materia concreta "
+        "por la que se pregunta (nunca vaga: \"¿qué mayoría se exige?\" sin decir para qué acto) y versar sobre el "
+        "contenido VIGENTE que un opositor debe saber. Nunca preguntes por la historia legislativa (qué norma modificó "
+        "un artículo, desde qué fecha, si está derogado o suprimido) ni por remisiones o disposiciones transitorias "
+        "marginales. La opción correcta no debe ser claramente la más larga ni la única con matices; en la explicación "
+        "de cada opción incorrecta di QUÉ establece realmente el texto, no solo que \"el precepto no lo menciona\".\n"
+        "\n"
         "Antes de responder, comprueba internamente: ¿existe una única respuesta correcta? ¿podría "
         "defenderse otra opción como correcta? ¿todos los datos coinciden EXACTAMENTE con el texto "
         "legal? Si tienes cualquier duda, ajusta la pregunta antes de responder.\n\n"
@@ -414,7 +462,11 @@ def _prompt_generacion_lote_normativo(especificaciones, oposicion):
         "6. Nunca abrevies el nombre de la norma con siglas (CE, TREBEP, LPAC, LRJSP, LOTC, LOPJ, LGP, "
         "LJCA...) ni con \"art.\" en vez de \"artículo\" -- escribe siempre el nombre entero tal como "
         "aparece en su TEXTO LEGAL, incluido el tipo de norma delante del número (nunca \"LO 3/2007\", "
-        "sino \"Ley Orgánica 3/2007...\" entera).\n\n"
+        "sino \"Ley Orgánica 3/2007...\" entera).\n"
+        "7. Cada enunciado debe entenderse SIN el texto delante (nunca \"el artículo anterior/siguiente\", \"el texto\"), "
+        "decir la norma y la materia concreta, y versar sobre contenido VIGENTE: nunca preguntes por la historia "
+        "legislativa (qué norma modificó un artículo, fechas de efectos, si está derogado o suprimido). La opción "
+        "correcta no debe ser claramente la más larga y en cada incorrecta explica QUÉ establece realmente el texto.\n\n"
         "Antes de responder, comprueba internamente PARA CADA PREGUNTA: ¿existe una única respuesta "
         "correcta? ¿todos los datos coinciden EXACTAMENTE con SU PROPIO texto legal, sin mezclar con los "
         "demás del lote? Si tienes cualquier duda, ajusta esa pregunta antes de responder.\n\n"
@@ -586,6 +638,9 @@ def _verificar_y_aceptar_pregunta(pregunta_candidata, anclas, tema_id, tipo_preg
         ya_existe = clave_dedup in preguntas_ya_aceptadas
     if ya_existe:
         return None  # demasiado parecida a una ya aceptada -- se descarta y se reintenta
+
+    if _defecto_enunciado(pregunta_candidata):
+        return None  # remisión a «el artículo anterior» o historia legislativa: se descarta sin gastar la verificación
 
     system_ver, user_ver = _prompt_verificacion(pregunta_candidata, anclas)
     verificacion_raw = call_deepseek_api(
