@@ -22,7 +22,8 @@ export const OPOSICIONES = [
 // selector de quien ya tenga acceso concedido, ver
 // obtenerOposicionesVisiblesDelUsuario más abajo.
 const OPOSICIONES_OCULTAS = [
-  { id: "METRO", nombre: "Agente de Movilidad (Metro de Madrid)", siglas: "Metro" }
+  { id: "METRO", nombre: "Agente de Movilidad (Metro de Madrid)", siglas: "Metro" },
+  { id: "AUXILIAR_ROZAS", nombre: "Auxiliar Administrativo (Ayuntamiento de Las Rozas)", siglas: "Las Rozas" }
 ];
 
 const CATALOGO_COMPLETO = [...OPOSICIONES, ...OPOSICIONES_OCULTAS];
@@ -33,6 +34,7 @@ const CATALOGO_COMPLETO = [...OPOSICIONES, ...OPOSICIONES_OCULTAS];
 // cuerpos de Justicia (0,15 sobre 0,60 por acierto, Orden PJC/1549/2025).
 const PENALIZACION_POR_DEFECTO = 1 / 3;
 const PENALIZACION_FALLO = {
+  AUXILIAR_ROZAS: 0.4, // +0,25 por acierto y −0,10 por error (bases LI-01/2024, base 8.2)
   AUXILIO_JUDICIAL: 0.25,
   TRAMITACION_PROCESAL: 0.25,
   GESTION_PROCESAL: 0.25

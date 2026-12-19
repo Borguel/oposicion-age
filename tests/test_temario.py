@@ -249,7 +249,7 @@ def test_un_admin_ve_todas_las_oposiciones_incluidas_las_ocultas_y_las_no_activa
     sembrar_usuario_activo(db, "u1", plan="premium", oposicion="AGE")
     datos = client.get("/oposiciones-disponibles", headers={"Authorization": "Bearer x"}).get_json()
     ids = {o["id"] for o in datos["oposiciones"]}
-    assert ids == {"AGE", "GACE", "AUXILIAR", "METRO", "AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"}
+    assert ids == {"AGE", "GACE", "AUXILIAR", "METRO", "AUXILIAR_ROZAS", "AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"}
     assert datos["alguna_activada"] is True
 
 

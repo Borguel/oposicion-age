@@ -354,7 +354,7 @@ def test_el_catalogo_del_frontend_coincide_con_las_penalizaciones_del_backend():
     bloque = re.search(r"const PENALIZACION_FALLO = \{(.*?)\};", js, re.S).group(1)
     en_js = {k: float(v) for k, v in re.findall(r"(\w+):\s*([\d.]+)", bloque)}
     en_py = {o: penalizacion_fallo(o) for o in OPOSICIONES if penalizacion_fallo(o) != 1 / 3}
-    assert en_js == en_py and set(en_py) == {"AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL"}
+    assert en_js == en_py and set(en_py) == {"AUXILIO_JUDICIAL", "TRAMITACION_PROCESAL", "GESTION_PROCESAL", "AUXILIAR_ROZAS"}
 
 
 def test_las_estadisticas_de_justicia_usan_su_penalizacion(db):
@@ -365,3 +365,14 @@ def test_las_estadisticas_de_justicia_usan_su_penalizacion(db):
     stats = db.leer(("usuarios", "u1"))["estadisticas"]["GESTION_PROCESAL"]
     assert stats["tests_aprobados"] == 1
     assert stats["puntuacion_media_test"] == 5.0
+
+
+def test_las_rozas_penaliza_cuatro_decimas_de_acierto_por_fallo():
+    """Bases LI-01/2024, base 8.2: +0,25 por acierto y −0,10 por error -> 0,4 aciertos por fallo; 10 de 20 puntos = 5 sobre 10."""
+    from oposiciones import penalizacion_fallo
+
+    assert penalizacion_fallo("AUXILIAR_ROZAS") == 0.4
+    # 50 aciertos, 25 fallos y 5 en blanco (80 preguntas): 50·0,25 − 25·0,10 = 10 puntos de 20 -> justo el aprobado
+    puntuacion, nota, resultado = calcular_resultado_test(50, 25, 5, "AUXILIAR_ROZAS")
+    assert (puntuacion, nota, resultado) == (40.0, 5.0, "aprobado")
+    assert 0.25 * 50 - 0.10 * 25 == 10.0

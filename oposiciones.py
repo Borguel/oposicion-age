@@ -55,6 +55,18 @@ OPOSICIONES = {
         # desde el panel admin (PATCH /admin/api/usuarios/<uid>/plan).
         "oculta": True,
     },
+    # Auxiliar Administrativo del Ayuntamiento de Las Rozas de Madrid (LI-01/2024, oposición libre, C2). Oposición
+    # PRIVADA (como Metro): solo para quien la tenga concedida desde el panel admin; no hay blog, guía, sitemap ni
+    # selector público. Temario: Anexo I de las bases (25 temas), ver especificaciones_temario/rozas_aux.py.
+    # 1.er ejercicio: test de 80 preguntas (tres opciones en el examen real), 80 minutos, +0,25 por acierto y −0,10
+    # por error (base 8.2) = penalización de 0,4 aciertos por fallo. Sin exámenes oficiales cargados: sin simulacro.
+    "AUXILIAR_ROZAS": {
+        "nombre": "Auxiliar Administrativo - Ayuntamiento de Las Rozas (C2)",
+        "coleccion_temario": "Temario Auxiliar Las Rozas",
+        "simulacro_oficial": None,
+        "oculta": True,
+        "penalizacion_fallo": 0.4,
+    },
     # --- Cuerpos Generales de la Administración de Justicia (turno libre) ---------------------
     # Programa oficial: Orden PJC/1549/2025 (BOE 30-12-2025), Anexo VI. PÚBLICAS desde el 14-12-2026
     # (antes ocultas, como METRO). Para volver a ocultarlas: añadir "oculta": True y mover la entrada de
