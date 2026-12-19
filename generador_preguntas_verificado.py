@@ -203,7 +203,9 @@ _DESCRIPCION_TIPO_PREGUNTA_DESCRIPTIVO = {
     ),
     "distincion_articulos": (
         "Pregunta que distingue entre dos conceptos o apartados relacionados: la respuesta correcta y "
-        "al menos un distractor deben basarse en el matiz que los diferencia."
+        "al menos un distractor deben basarse en el matiz que los diferencia. Una sola cuestión por "
+        "enunciado: nunca juntes en la misma pregunta dos cosas independientes (dos órganos distintos y dos plazos distintos "
+        "de artículos diferentes)."
     ),
 }
 

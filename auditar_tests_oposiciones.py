@@ -18,7 +18,7 @@ from oposiciones import OPOSICIONES, coleccion_temario, num_opciones
 SALIDA = "auditoria_tests_oposiciones.json"
 SENALES = {
     "historia_legislativa": r"\bmodific(?:ó|a|ó el|ado|ación)\b.*\b(?:art\.|artículo)|redactad[oa] por|\bRef\. BOE|disposición (?:final|transitoria|adicional) \d",
-    "refiere_al_texto": r"\b(?:el|según el|conforme al) (?:texto|fragmento|contenido|documento|apartado anterior)\b",
+    "refiere_al_texto": r"\b(?:el|según el|conforme al) (?:texto|fragmento|documento|apartado anterior)(?! refundido| articulado)\b",
     "todas_o_ninguna": r"\b(?:todas las anteriores|ninguna de las anteriores|a y b|b y c)\b",
 }
 
