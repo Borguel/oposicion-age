@@ -482,6 +482,45 @@ def enviar_email_cancelacion_suscripcion(destinatario, oposicion_nombre, fecha_f
     _enviar(destinatario, "cancelación de suscripción", asunto="Confirmación de baja de tu suscripción", html=html)
 
 
+def enviar_email_suscripcion_finalizada(destinatario, oposicion_nombre, nombre="", motivo=None, oposicion_id=None):
+    """La suscripción de pago se ha dado de baja de verdad (customer.subscription.deleted de Stripe): por una
+    cancelación inmediata (p. ej. hecha a mano desde el panel de Stripe), por el portal de facturación, por impago
+    o porque terminó el periodo de una baja programada. Complementa a enviar_email_cancelacion_suscripcion
+    (la baja *programada* desde la web), que no llega en estos casos. `motivo == "impago"` cambia la explicación."""
+    frontend_url = os.getenv("FRONTEND_URL", "http://localhost:8080")
+    saludo = f"Hola{f' {escape(nombre)}' if nombre else ''}"
+    enlace_planes = f"{frontend_url}/planes/" + (f"?oposicion={oposicion_id}" if oposicion_id else "")
+
+    template_id = os.getenv("BREVO_TEMPLATE_SUSCRIPCION_FINALIZADA")
+    if template_id:
+        _enviar(destinatario, "suscripción finalizada", template_id=template_id, datos={
+            "saludo": saludo,
+            "oposicion_nombre": oposicion_nombre,
+            "motivo": motivo or "",
+            "frontend_url": frontend_url,
+            "enlace_planes": enlace_planes,
+        })
+        return
+
+    if motivo == "impago":
+        explicacion = ("No hemos podido cobrar la cuota de tu suscripción, así que la hemos dado de baja. "
+                       "Si ha sido un problema con la tarjeta, puedes volver a suscribirte cuando quieras.")
+    else:
+        explicacion = "Tu suscripción de pago a esta oposición ha finalizado y ya no se te cobrará nada más."
+    cuerpo = f"""
+      <p style="margin:0;">{saludo}, te escribimos para confirmarte que tu suscripción a
+      <strong>{escape(oposicion_nombre)}</strong> ha finalizado.</p>
+      <p>{explicacion} Tu cuenta pasa al plan gratuito de esa oposición, y tu <strong>progreso, tus
+      estadísticas y tus datos se mantienen intactos</strong>.</p>
+      <p>Si ha sido un error o quieres volver, puedes suscribirte de nuevo en cualquier momento y recuperarás el
+      acceso completo al instante. Y si necesitas algo, escríbenos desde «Mi cuenta» y te ayudamos.</p>
+      {_boton("Ver planes", enlace_planes)}
+      {_aviso("Gracias por haber confiado en Domina tu Opo. ¡Mucho ánimo con tu preparación!")}
+    """
+    html = _plantilla_html("Tu suscripción ha finalizado", cuerpo, emoji="👋")
+    _enviar(destinatario, "suscripción finalizada", asunto=f"Tu suscripción a {oposicion_nombre} ha finalizado", html=html)
+
+
 def enviar_email_reactivacion_suscripcion(destinatario, oposicion_nombre, nombre=""):
     """Confirmación de que se ha deshecho una baja programada
     (/reactivar-suscripcion) -- la contrapartida de

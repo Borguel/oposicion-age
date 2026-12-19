@@ -627,3 +627,33 @@ def test_pago_confirmado_con_plantilla_de_brevo_pasa_el_recibo(monkeypatch):
     with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
         email_utils.enviar_email_pago_confirmado("u@example.com", "AGE", "basico", recibo_url="https://x/r")
     assert mock_post.call_args.kwargs["json"]["params"]["recibo_url"] == "https://x/r"
+
+
+def test_suscripcion_finalizada_explica_que_el_progreso_se_mantiene_y_enlaza_a_planes(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.setenv("FRONTEND_URL", "https://dominatuopo.com")
+    monkeypatch.delenv("BREVO_TEMPLATE_SUSCRIPCION_FINALIZADA", raising=False)
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_suscripcion_finalizada("u@example.com", "GACE", nombre="Ana", oposicion_id="GACE")
+    payload = mock_post.call_args.kwargs["json"]
+    html = payload["htmlContent"]
+    assert "ha finalizado" in payload["subject"] and "GACE" in payload["subject"]
+    assert "ya no se te cobrará" in html and "progreso" in html
+    assert "https://dominatuopo.com/planes/?oposicion=GACE" in html
+
+
+def test_suscripcion_finalizada_por_impago_cambia_la_explicacion(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.delenv("BREVO_TEMPLATE_SUSCRIPCION_FINALIZADA", raising=False)
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_suscripcion_finalizada("u@example.com", "AGE", motivo="impago")
+    assert "No hemos podido cobrar" in mock_post.call_args.kwargs["json"]["htmlContent"]
+
+
+def test_suscripcion_finalizada_usa_plantilla_de_brevo_si_esta_configurada(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.setenv("BREVO_TEMPLATE_SUSCRIPCION_FINALIZADA", "21")
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_suscripcion_finalizada("u@example.com", "AGE", oposicion_id="AGE")
+    payload = mock_post.call_args.kwargs["json"]
+    assert payload["templateId"] == 21 and payload["params"]["enlace_planes"].endswith("/planes/?oposicion=AGE")

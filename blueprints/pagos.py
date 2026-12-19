@@ -22,6 +22,7 @@ from email_utils import (
     formatear_importe,
     enviar_email_pago_fallido,
     enviar_email_reactivacion_suscripcion,
+    enviar_email_suscripcion_finalizada,
 )
 from marketing_utils import sincronizar_contacto as sincronizar_contacto_marketing
 from promociones import leer_promocion, promocion_vigente
@@ -270,7 +271,10 @@ def cancelar_suscripcion():
         return jsonify({"error": "No tienes ninguna suscripción activa para esta oposición"}), 400
 
     try:
-        subscription = stripe.Subscription.modify(subscription_id, cancel_at_period_end=True)
+        # baja_origen="web": el webhook customer.subscription.updated no manda un segundo correo de baja
+        # (el de esta ruta ya sale más abajo); una baja hecha desde Stripe o el portal no lleva esta marca.
+        subscription = stripe.Subscription.modify(
+            subscription_id, cancel_at_period_end=True, metadata={"baja_origen": "web"})
     except stripe.InvalidRequestError as e:
         if getattr(e, "code", None) != "resource_missing":
             logger.exception("Error cancelando suscripción de Stripe %s", subscription_id)
@@ -330,7 +334,7 @@ def reactivar_suscripcion():
         return jsonify({"error": "No tienes ninguna suscripción activa para esta oposición"}), 400
 
     try:
-        stripe.Subscription.modify(subscription_id, cancel_at_period_end=False)
+        stripe.Subscription.modify(subscription_id, cancel_at_period_end=False, metadata={"baja_origen": ""})
     except stripe.InvalidRequestError as e:
         if getattr(e, "code", None) != "resource_missing":
             logger.exception("Error reactivando suscripción de Stripe %s", subscription_id)
@@ -631,14 +635,28 @@ def webhook_stripe():
                     price_id = objeto["items"]["data"][0]["price"]["id"]
                     plan = PRECIO_A_PLAN.get(price_id, "gratis")
                 periodo_fin = _current_period_end(objeto)
+                datos_previos = docs[0].to_dict() or {}
+                baja_previa = bool(((datos_previos.get("suscripciones") or {}).get(oposicion) or {}).get("cancelar_al_final_periodo"))
+                cancela_ahora = bool(_sget(objeto, "cancel_at_period_end", False))
                 actualizar_suscripcion(
                     db, docs[0].id, oposicion,
                     plan=plan,
                     stripe_subscription_id=_sget(objeto, "id"),
                     subscription_status=_sget(objeto, "status"),
                     current_period_end=datetime.utcfromtimestamp(periodo_fin).isoformat() if periodo_fin else None,
-                    cancelar_al_final_periodo=_sget(objeto, "cancel_at_period_end", False)
+                    cancelar_al_final_periodo=cancela_ahora
                 )
+                # Baja programada desde fuera de la web (panel de Stripe o portal de facturación): el usuario no
+                # recibía ningún correo. Las bajas hechas desde «Mi cuenta» llevan metadata baja_origen="web" y ya
+                # tienen su propio correo; tampoco se repite si Firestore ya la tenía marcada.
+                if (cancela_ahora and not baja_previa and plan != "gratis"
+                        and _sget(metadata, "baja_origen") != "web" and datos_previos.get("email")):
+                    try:
+                        enviar_email_cancelacion_suscripcion(
+                            datos_previos["email"], OPOSICIONES.get(oposicion, {}).get("nombre", oposicion),
+                            fecha_fin=formatear_fecha_larga(periodo_fin), nombre=datos_previos.get("nombre") or "")
+                    except Exception:
+                        logger.exception("No se pudo enviar el correo de baja programada (webhook) a uid=%s", docs[0].id)
         elif tipo == "customer.subscription.deleted":
             customer_id = _sget(objeto, "customer")
             metadata = _sget(objeto, "metadata", {}) or {}
@@ -649,6 +667,18 @@ def webhook_stripe():
                 datos_tras_cancelar = db.collection("usuarios").document(docs[0].id).get().to_dict() or {}
                 email_usuario = datos_tras_cancelar.get("email")
                 sincronizar_contacto_marketing(email_usuario, oposicion=oposicion, estado="sin_suscripcion")
+                # Aviso al usuario de que su suscripción ha terminado, venga de donde venga (cancelación inmediata
+                # desde el panel de Stripe, portal, impago o fin de una baja programada).
+                if email_usuario:
+                    detalles = _sget(objeto, "cancellation_details", {}) or {}
+                    try:
+                        enviar_email_suscripcion_finalizada(
+                            email_usuario, OPOSICIONES.get(oposicion, {}).get("nombre", oposicion),
+                            nombre=datos_tras_cancelar.get("nombre") or "",
+                            motivo="impago" if _sget(detalles, "reason") == "payment_failed" else None,
+                            oposicion_id=oposicion)
+                    except Exception:
+                        logger.exception("No se pudo enviar el correo de suscripción finalizada a uid=%s", docs[0].id)
                 # Bug real (24/08/2026): Stripe puede borrar la suscripción
                 # en cualquier momento (no solo al final del periodo ya
                 # pagado -- también por una disputa/chargeback, por

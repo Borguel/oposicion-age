@@ -442,3 +442,77 @@ def test_webhook_subscription_deleted_sin_generaciones_en_curso_no_falla(client,
     evento = _evento(tipo="customer.subscription.deleted", customer="cus_test_6")
     resp = _post_evento(client, evento)
     assert resp.status_code == 200
+
+
+def _evento_sub(tipo, evt_id, **extra):
+    return {
+        "id": evt_id, "object": "event", "type": tipo,
+        "data": {"object": {
+            "object": "subscription", "id": "sub_x", "customer": "cus_mail", "status": "active",
+            "items": {"data": [{"price": {"id": PRICE_PREMIUM}, "current_period_end": 1893456000}]},
+            "metadata": {"oposicion": "AGE", "plan": "premium"}, **extra,
+        }},
+    }
+
+
+def _sembrar_usuario_mail(db, baja_previa=False):
+    db.sembrar(("usuarios", "umail"), {
+        "email": "umail@example.com", "nombre": "Ana", "stripe_customer_id": "cus_mail",
+        "suscripciones": {"AGE": {"plan": "premium", "subscription_status": "active", "cancelar_al_final_periodo": baja_previa}},
+    })
+
+
+def test_webhook_deleted_envia_correo_de_suscripcion_finalizada(client, db):
+    _sembrar_usuario_mail(db)
+    with patch("blueprints.pagos.enviar_email_suscripcion_finalizada") as mock_email:
+        resp = _post_evento(client, _evento_sub("customer.subscription.deleted", "evt_del_mail",
+                                                cancellation_details={"reason": "cancellation_requested"}))
+    assert resp.status_code == 200
+    mock_email.assert_called_once()
+    args, kw = mock_email.call_args
+    assert args[0] == "umail@example.com" and "AGE" in args[1]
+    assert kw["nombre"] == "Ana" and kw["motivo"] is None and kw["oposicion_id"] == "AGE"
+
+
+def test_webhook_deleted_por_impago_pasa_el_motivo(client, db):
+    _sembrar_usuario_mail(db)
+    with patch("blueprints.pagos.enviar_email_suscripcion_finalizada") as mock_email:
+        _post_evento(client, _evento_sub("customer.subscription.deleted", "evt_del_impago",
+                                         cancellation_details={"reason": "payment_failed"}))
+    assert mock_email.call_args.kwargs["motivo"] == "impago"
+
+
+def test_webhook_deleted_si_falla_el_correo_no_rompe_el_webhook(client, db):
+    _sembrar_usuario_mail(db)
+    with patch("blueprints.pagos.enviar_email_suscripcion_finalizada", side_effect=RuntimeError("brevo caído")):
+        resp = _post_evento(client, _evento_sub("customer.subscription.deleted", "evt_del_fallo"))
+    assert resp.status_code == 200
+    assert db.leer(("usuarios", "umail"))["suscripciones"]["AGE"]["plan"] == "gratis"
+
+
+def test_webhook_updated_baja_programada_desde_stripe_envia_correo_de_baja(client, db):
+    _sembrar_usuario_mail(db)
+    with patch("blueprints.pagos.enviar_email_cancelacion_suscripcion") as mock_email:
+        resp = _post_evento(client, _evento_sub("customer.subscription.updated", "evt_upd_baja", cancel_at_period_end=True))
+    assert resp.status_code == 200
+    mock_email.assert_called_once()
+    args, kw = mock_email.call_args
+    assert args[0] == "umail@example.com" and kw["fecha_fin"] == "1 de enero de 2030" and kw["nombre"] == "Ana"
+    assert db.leer(("usuarios", "umail"))["suscripciones"]["AGE"]["cancelar_al_final_periodo"] is True
+
+
+def test_webhook_updated_no_duplica_el_correo_de_una_baja_hecha_desde_la_web(client, db):
+    _sembrar_usuario_mail(db)
+    evento = _evento_sub("customer.subscription.updated", "evt_upd_web", cancel_at_period_end=True)
+    evento["data"]["object"]["metadata"]["baja_origen"] = "web"
+    with patch("blueprints.pagos.enviar_email_cancelacion_suscripcion") as mock_email:
+        _post_evento(client, evento)
+    mock_email.assert_not_called()
+
+
+def test_webhook_updated_no_repite_el_correo_si_la_baja_ya_estaba_marcada_ni_sin_baja(client, db):
+    _sembrar_usuario_mail(db, baja_previa=True)
+    with patch("blueprints.pagos.enviar_email_cancelacion_suscripcion") as mock_email:
+        _post_evento(client, _evento_sub("customer.subscription.updated", "evt_upd_ya", cancel_at_period_end=True))
+        _post_evento(client, _evento_sub("customer.subscription.updated", "evt_upd_sin", cancel_at_period_end=False))
+    mock_email.assert_not_called()

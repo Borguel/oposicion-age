@@ -523,7 +523,7 @@ def test_cancelar_suscripcion_programa_la_baja_y_guarda_el_motivo(client, db, us
             headers={"Authorization": "Bearer x"},
         )
     assert resp.status_code == 200
-    mock_modify.assert_called_once_with("sub_1", cancel_at_period_end=True)
+    mock_modify.assert_called_once_with("sub_1", cancel_at_period_end=True, metadata={"baja_origen": "web"})
     assert resp.get_json()["current_period_end"] == "2030-01-01T00:00:00"
 
     # La confirmación de baja se manda al momento (no se espera al
@@ -683,7 +683,7 @@ def test_reactivar_suscripcion_deshace_la_baja_programada(client, db, usuario_au
             headers={"Authorization": "Bearer x"},
         )
     assert resp.status_code == 200
-    mock_modify.assert_called_once_with("sub_1", cancel_at_period_end=False)
+    mock_modify.assert_called_once_with("sub_1", cancel_at_period_end=False, metadata={"baja_origen": ""})
     assert (
         db.leer(("usuarios", "u1"))["suscripciones"]["AGE"]["cancelar_al_final_periodo"]
         is False
