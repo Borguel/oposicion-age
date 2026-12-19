@@ -2894,3 +2894,56 @@ html:not(.auth-listo) .age-auth-loader {
 .home-section.home-plazo { padding-top: 24px; padding-bottom: 0; }
 .plazo-planes { max-width: 800px; margin: 0 auto 24px; }
 .plazo-cuenta a.plazo-cuenta-enlace { color: var(--age-primary-dark, var(--age-ink)); text-decoration: underline; }
+
+/* ── «Tu siguiente paso» al terminar un test (resultados-test.js) ── */
+.siguiente-paso-card {
+  background: var(--age-primary-soft);
+  border: 1px solid var(--age-primary-light);
+  border-radius: var(--age-radius-lg);
+  padding: 22px 26px;
+  margin-bottom: 24px;
+}
+.siguiente-paso-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--age-ink);
+}
+.siguiente-paso-mensaje { margin: 0 0 14px; color: var(--age-ink); line-height: 1.5; }
+.siguiente-paso-subtitulo { margin: 0 0 8px; font-weight: 700; color: var(--age-ink); }
+.siguiente-paso-temas { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 8px; }
+.siguiente-paso-temas li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  background: var(--age-card);
+  border: 1px solid var(--age-border);
+  border-radius: var(--age-radius-sm);
+  padding: 10px 14px;
+}
+.siguiente-paso-tema-nombre { font-weight: 600; color: var(--age-ink); }
+.siguiente-paso-tema-dato { color: var(--age-ink-soft); font-size: 0.9rem; }
+.siguiente-paso-acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.siguiente-paso-acciones .age-btn { flex: 1 1 200px; text-align: center; justify-content: center; }
+.siguiente-paso-secundario { margin: 0; font-size: 0.92rem; color: var(--age-ink-soft); }
+.siguiente-paso-secundario a { color: var(--age-ink); font-weight: 600; text-decoration: underline; }
+
+/* ── Aviso del primer test corto (?primer=1 en /test-oficial/) ── */
+.aviso-primer-test {
+  display: grid;
+  gap: 4px;
+  max-width: 900px;
+  margin: 0 auto 16px;
+  padding: 14px 18px;
+  background: var(--age-primary-soft);
+  border: 1px solid var(--age-primary-light);
+  border-radius: var(--age-radius-md);
+  color: var(--age-ink);
+}
+.aviso-primer-test[hidden] { display: none; }
+.aviso-primer-test-otras { font-size: 0.92rem; color: var(--age-ink-soft); }
+.aviso-primer-test-otras a { color: var(--age-ink); font-weight: 600; text-decoration: underline; }

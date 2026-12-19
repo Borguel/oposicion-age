@@ -657,3 +657,39 @@ def test_suscripcion_finalizada_usa_plantilla_de_brevo_si_esta_configurada(monke
         email_utils.enviar_email_suscripcion_finalizada("u@example.com", "AGE", oposicion_id="AGE")
     payload = mock_post.call_args.kwargs["json"]
     assert payload["templateId"] == 21 and payload["params"]["enlace_planes"].endswith("/planes/?oposicion=AGE")
+
+
+def test_bienvenida_pide_un_solo_paso_el_primer_test(monkeypatch):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.setenv("FRONTEND_URL", "https://dominatuopo.com")
+    monkeypatch.delenv("BREVO_TEMPLATE_BIENVENIDA", raising=False)
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_bienvenida("u@example.com")
+    html = mock_post.call_args.kwargs["json"]["htmlContent"]
+    assert "una cosa" in html and "primer test" in html and "10 preguntas" in html
+    assert "https://dominatuopo.com/zona-opositor/" in html
+
+
+import pytest
+
+
+@pytest.mark.parametrize("dia,hecho,enlace,frase", [
+    (1, False, "/test-oficial/?primer=1", "10 preguntas"),
+    (1, True, "/preguntas-falladas/", "primer test"),
+    (3, False, "/zona-opositor/", "tres formas"),
+    (3, True, "/preguntas-falladas/", "repasar lo que fallas"),
+])
+def test_primeros_pasos_cada_variante(monkeypatch, dia, hecho, enlace, frase):
+    monkeypatch.setenv("BREVO_API_KEY", "clave")
+    monkeypatch.setenv("FRONTEND_URL", "https://dominatuopo.com")
+    monkeypatch.delenv("BREVO_TEMPLATE_PRIMEROS_PASOS", raising=False)
+    with patch("email_utils.requests.post", return_value=_respuesta_ok()) as mock_post:
+        email_utils.enviar_email_primeros_pasos("u@example.com", dia, hecho, nombre="Ana", oposicion_nombre="GACE")
+    html = mock_post.call_args.kwargs["json"]["htmlContent"]
+    assert f"https://dominatuopo.com{enlace}" in html and frase in html and "Hola Ana" in html
+    assert "responder a este correo" in html  # forma de darse de baja de estos consejos
+
+
+def test_primeros_pasos_dia_no_valido_falla():
+    with pytest.raises(ValueError):
+        email_utils.enviar_email_primeros_pasos("u@example.com", 2, False)

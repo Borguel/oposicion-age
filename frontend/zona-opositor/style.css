@@ -863,3 +863,39 @@ body {
   --accent-soft: rgba(100, 116, 139, 0.22);
   --accent-dark: #cbd5e1;
 }
+
+/* ── Tarjeta «Tu primer test» (solo mientras no hay ningún test terminado) ── */
+.primer-test-card {
+  padding: 22px 26px;
+  background: var(--age-primary-soft);
+  border: 1px solid var(--age-primary-light);
+}
+.primer-test-card h2 { margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; }
+.primer-test-texto { margin: 0 0 16px; color: var(--age-ink); line-height: 1.5; }
+.primer-test-acciones { display: flex; flex-wrap: wrap; gap: 10px; }
+.primer-test-acciones .age-btn { flex: 1 1 220px; text-align: center; justify-content: center; }
+.primer-test-alternativas { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--age-primary-light); }
+.primer-test-alternativas[hidden] { display: none; }
+.primer-test-alternativas p { margin: 0 0 10px; font-weight: 600; }
+.primer-test-alt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px; margin-bottom: 12px; }
+.primer-test-alt-grid a {
+  display: block;
+  padding: 10px 14px;
+  background: var(--age-card);
+  border: 1px solid var(--age-border);
+  border-radius: var(--age-radius-sm);
+  color: var(--age-ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+.primer-test-alt-grid a:hover { border-color: var(--age-primary); }
+.primer-test-ahora-no {
+  background: none;
+  border: none;
+  padding: 6px 0;
+  color: var(--age-ink-soft);
+  text-decoration: underline;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.92rem;
+}

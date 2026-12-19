@@ -84,6 +84,28 @@
          sus documentos...) tenía que pasar por todo eso primero. Ahora es
          lo primero que se ve tras la cabecera; las tarjetas de estado van
          debajo, como contexto complementario en vez de barrera de entrada. -->
+    <!-- Primer test corto para quien aún no ha terminado ningún test (ver renderPrimerTest en script.js): un solo
+         paso claro y una salida visible por si prefiere hacer otra cosa. -->
+    <section class="age-card primer-test-card" id="zona-primer-test" style="display:none;">
+      <h2>Tu primer test: 10 preguntas, 2 minutos</h2>
+      <p class="primer-test-texto">Preguntas de exámenes oficiales de <strong id="primer-test-oposicion">tu oposición</strong>, sin cronómetro.
+        Al terminar te diremos qué temas repasar primero.</p>
+      <div class="primer-test-acciones">
+        <a class="age-btn age-btn-primary" href="/test-oficial/?primer=1" id="primer-test-empezar">Empezar mi primer test</a>
+        <button type="button" class="age-btn age-btn-outline" id="primer-test-otra-cosa" aria-expanded="false" aria-controls="primer-test-alternativas">Prefiero hacer otra cosa</button>
+      </div>
+      <div class="primer-test-alternativas" id="primer-test-alternativas" hidden>
+        <p>Sin problema, empieza por donde quieras:</p>
+        <div class="primer-test-alt-grid">
+          <a href="/test-generator/">Crear un test a mi manera</a>
+          <a href="/tu-tutor/">Preguntarle una duda a Tu Tutor</a>
+          <a href="/subida-pdf-pagina-principal/">Probar las herramientas con un PDF</a>
+          <a href="/estadisticas/">Ver mis estadísticas</a>
+        </div>
+        <button type="button" class="primer-test-ahora-no" id="primer-test-ahora-no">Ahora no, explorar por mi cuenta</button>
+      </div>
+    </section>
+
     <section class="zona-accesos">
       <h2>Lo tuyo</h2>
       <div class="age-option-grid zona-herramientas-grid">

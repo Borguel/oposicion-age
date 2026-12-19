@@ -14,6 +14,7 @@ from email_utils import (
     enviar_email_racha_en_riesgo,
     enviar_email_reengagement,
     enviar_email_prueba_terminando,
+    enviar_email_primeros_pasos,
     enviar_email_prueba_terminada,
     enviar_email_activar_oposicion,
     enviar_email_alerta_coste_ia,
@@ -52,6 +53,10 @@ UMBRALES_REENGAGEMENT = {3, 7, 14, 30}
 # activarla por su cuenta, pero sin dejar pasar toda la ventana de la
 # prueba gratuita sin insistir ni una vez.
 UMBRALES_ACTIVACION = {2, 6}
+
+# Días desde el registro de la secuencia de «primeros pasos» (día 1 y día 3; el del día 5 ya existe: es el aviso de
+# «tu prueba termina en 2 días», ver enviar_recordatorios_prueba). Dos variantes según haya hecho ya algún test.
+DIAS_PRIMEROS_PASOS = {1, 3}
 
 # Umbral mínimo (€) para que un pico de gasto en IA merezca una alerta --
 # evita ruido cuando el gasto total todavía es trivial (p. ej. pasar de
@@ -345,6 +350,63 @@ def _recordatorio_activacion_usuario(doc, hoy):
         return False
 
     enviar_email_activar_oposicion(email, nombre=datos.get("nombre") or "")
+    return True
+
+
+@bp.route("/tareas/recordatorios-primeros-dias", methods=["POST"])
+def enviar_recordatorios_primeros_dias():
+    """Secuencia de los primeros días tras el registro (día 1 y día 3), pensada para quien se registra, hace un
+    test (o ninguno) y no vuelve: invita a hacer el primer test corto si aún no lo ha hecho, o a repasar los fallos
+    si ya lo hizo. Solo cuentas con alguna oposición activada y sin plan de pago (quien paga ya está enganchado y
+    quien no ha elegido oposición recibe el aviso de activación)."""
+    if not _clave_cron_valida():
+        return jsonify({"error": "No autorizado"}), 401
+
+    ya_hecho, marcar_hecho, ya_enviado, marcar_enviado = _guardia_diaria("recordatorios_primeros_dias")
+    if ya_hecho:
+        return jsonify({"mensaje": "Ya enviado hoy"}), 200
+
+    hoy = date.today()
+    avisados = 0
+    errores = 0
+    for doc in db.collection("usuarios").stream():
+        if ya_enviado(doc.id):
+            continue
+        try:
+            enviado = _recordatorio_primeros_dias_usuario(doc, hoy)
+        except Exception:
+            errores += 1
+            logger.exception("Primeros días: fallo con el usuario %s", doc.id)
+            continue
+        if enviado:
+            avisados += 1
+            marcar_enviado(doc.id)
+
+    if errores:
+        return _respuesta_con_errores(errores, avisados=avisados)
+    marcar_hecho()
+    logger.info("Correos de primeros días enviados: %s", avisados)
+    return jsonify({"avisados": avisados})
+
+
+def _recordatorio_primeros_dias_usuario(doc, hoy):
+    """Envía el correo del día 1 o 3 si toca. True si se envió."""
+    datos = doc.to_dict() or {}
+    email = datos.get("email")
+    suscripciones = datos.get("suscripciones") or {}
+    if not email or not suscripciones or tiene_plan_de_pago_activo(datos):
+        return False
+    try:
+        dias = (hoy - datetime.fromisoformat(datos.get("fecha_creacion") or "").date()).days
+    except ValueError:
+        return False
+    if dias not in DIAS_PRIMEROS_PASOS:
+        return False
+    ha_hecho_test = any(True for _ in db.collection("usuarios").document(doc.id).collection("tests")
+                        .where("estado", "==", "finalizado").limit(1).stream())
+    oposicion = sorted(suscripciones)[0]
+    enviar_email_primeros_pasos(email, dias, ha_hecho_test, nombre=datos.get("nombre") or "",
+                                oposicion_nombre=OPOSICIONES.get(oposicion, {}).get("nombre"))
     return True
 
 

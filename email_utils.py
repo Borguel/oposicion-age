@@ -193,19 +193,17 @@ def enviar_email_bienvenida(destinatario, nombre=""):
         return
 
     cuerpo = f"""
-      <p style="margin:0;">{saludo}, gracias por registrarte.</p>
-      <p>Para empezar, elige tu oposición desde tu Zona Opositor: en cuanto la actives arrancan
-      tus <strong>{DURACION_PRUEBA_DIAS} días de acceso Premium gratis, sin tarjeta</strong> --
-      tests ilimitados del temario oficial, Tu Tutor IA y las herramientas de PDF (resúmenes,
-      esquemas, tarjetas de memoria y tests a partir de tus propios documentos).</p>
-      <p style="margin: 20px 0 8px; font-weight:700;">Para empezar con buen pie:</p>
+      <p style="margin:0;">{saludo}, <strong>¡bienvenido/a a Domina tu Opo!</strong> Nos alegra mucho tenerte aquí.</p>
+      <p>Hoy solo te pedimos <strong>una cosa</strong>: tu primer test. Te lleva dos minutos y es la mejor
+      forma de ver cómo funciona todo.</p>
       <ol style="margin:0 0 4px; padding-left:20px;">
-        <li style="margin-bottom:8px;">Elige tu oposición y activa tu prueba gratuita.</li>
-        <li style="margin-bottom:8px;">Haz tu primer test del temario oficial desde tu Zona Opositor.</li>
-        <li style="margin-bottom:8px;">Pregúntale a Tu Tutor cualquier duda del temario, como si fuera tu profesor particular.</li>
-        <li>Sube un PDF tuyo (apuntes, un tema suelto) y saca de él un resumen, un esquema o un test.</li>
+        <li style="margin-bottom:8px;"><strong>Elige tu oposición.</strong> Al activarla empiezan tus
+        <strong>{DURACION_PRUEBA_DIAS} días de acceso Premium gratis</strong>, sin tarjeta.</li>
+        <li style="margin-bottom:8px;"><strong>Haz tu primer test:</strong> 10 preguntas de exámenes oficiales, sin cronómetro.
+        Al terminar te decimos qué temas repasar.</li>
       </ol>
-      {_boton("Elegir mi oposición y empezar gratis", f"{frontend_url}/zona-opositor/")}
+      <p>Después tendrás tiempo de sobra para probar Tu Tutor o subir tus propios PDF.</p>
+      {_boton("Elegir mi oposición y hacer mi primer test", f"{frontend_url}/zona-opositor/")}
       {_aviso("Si no has creado tú esta cuenta, puedes ignorar este correo.")}
     """
     html = _plantilla_html("¡Bienvenido/a a Domina tu Opo!", cuerpo, emoji="🎉")
@@ -607,6 +605,69 @@ def enviar_email_racha_en_riesgo(destinatario, racha_actual, nombre=""):
     """
     html = _plantilla_html(f"Tu racha de {racha_dias_texto} está en juego", cuerpo, emoji="🔥")
     _enviar(destinatario, "racha en riesgo", asunto=f"No pierdas tu racha de {racha_dias_texto}", html=html)
+
+
+_PRIMEROS_PASOS = {
+    # (día desde el registro, ha hecho algún test) -> (título, asunto, emoji, párrafos, texto del botón, ruta del botón)
+    (1, False): (
+        "Tu primer test te lleva 2 minutos", "Tu primer test te lleva solo 2 minutos", "⏱️",
+        ["Ayer te registraste y todavía no has hecho tu primer test. Sabemos que empezar es lo más difícil, "
+         "así que lo hemos dejado muy corto: <strong>10 preguntas de exámenes oficiales, sin cronómetro</strong>.",
+         "Al terminar verás tu nota, qué has fallado y qué temas conviene repasar primero.",
+         "¿Prefieres otra cosa? Desde tu zona puedes crear un test de un tema concreto, preguntarle una duda a "
+         "Tu Tutor o subir un PDF tuyo. Tú decides."],
+        "Hacer mi primer test", "/test-oficial/?primer=1"),
+    (1, True): (
+        "Buen comienzo: hoy, 5 minutos más", "Ayer diste el primer paso: hoy, 5 minutos más", "🌱",
+        ["Ayer hiciste tu primer test, y eso es lo más difícil de todo. Ahora toca lo que de verdad "
+         "marca la diferencia: <strong>estudiar un poco todos los días</strong>.",
+         "Hoy te proponemos algo cortito: repasa las preguntas que fallaste y, si te queda tiempo, haz un test pequeño."],
+        "Repasar mis fallos", "/preguntas-falladas/"),
+    (3, False): (
+        "¿Te echamos una mano para empezar?", "¿Te echamos una mano para empezar?", "🤝",
+        ["Han pasado unos días y aún no has probado Domina tu Opo. Si no sabías por dónde empezar, "
+         "aquí tienes tres formas, de menos a más compromiso:",
+         "<strong>1.</strong> Un test de 10 preguntas oficiales (2 minutos).<br>"
+         "<strong>2.</strong> Preguntarle a Tu Tutor una duda de un tema.<br>"
+         "<strong>3.</strong> Elegir un tema concreto y hacer un test solo de ese tema.",
+         "Tu prueba gratuita sigue corriendo: aprovecharla no te cuesta nada."],
+        "Empezar ahora", "/zona-opositor/"),
+    (3, True): (
+        "Tus fallos son tu mejor profesor", "Tus fallos son tu mejor profesor", "🎯",
+        ["Llevas unos días con nosotros: ¡bien! Lo que más rinde ahora es <strong>repasar lo que fallas</strong>: "
+         "cada pregunta mal respondida es un punto que ya no se te escapará en el examen.",
+         "Dedícale 5 minutos hoy a tus preguntas falladas, con su explicación, y mañana notarás la diferencia."],
+        "Repasar mis fallos", "/preguntas-falladas/"),
+}
+
+
+def enviar_email_primeros_pasos(destinatario, dia, ha_hecho_test, nombre="", oposicion_nombre=None):
+    """Secuencia de los primeros días (día 1 y día 3 desde el registro; el del día 5 es enviar_email_prueba_terminando):
+    cada uno con dos variantes según el usuario haya hecho ya algún test o no. Ver
+    blueprints/tareas_programadas.py:enviar_recordatorios_primeros_dias."""
+    variante = _PRIMEROS_PASOS.get((dia, bool(ha_hecho_test)))
+    if not variante:
+        raise ValueError(f"Día de primeros pasos no válido: {dia}")
+    titulo, asunto, emoji, parrafos, texto_boton, ruta = variante
+    frontend_url = os.getenv("FRONTEND_URL", "http://localhost:8080")
+    saludo = f"Hola{f' {escape(nombre)}' if nombre else ''}"
+    de_oposicion = f" ({escape(oposicion_nombre)})" if oposicion_nombre else ""
+
+    template_id = os.getenv("BREVO_TEMPLATE_PRIMEROS_PASOS")
+    if template_id:
+        _enviar(destinatario, f"primeros pasos día {dia}", template_id=template_id, datos={
+            "saludo": saludo, "dia": dia, "ha_hecho_test": bool(ha_hecho_test), "titulo": titulo,
+            "oposicion_nombre": oposicion_nombre or "", "enlace": f"{frontend_url}{ruta}",
+            "frontend_url": frontend_url,
+        })
+        return
+
+    cuerpo = f'<p style="margin:0;">{saludo}{de_oposicion}:</p>' + "".join(f"<p>{p}</p>" for p in parrafos) + \
+        _boton(texto_boton, f"{frontend_url}{ruta}") + \
+        _aviso("Te escribimos porque te registraste en Domina tu Opo. Si no quieres recibir estos consejos, "
+               "puedes responder a este correo y dejaremos de enviártelos.")
+    html = _plantilla_html(titulo, cuerpo, emoji=emoji)
+    _enviar(destinatario, f"primeros pasos día {dia}", asunto=asunto, html=html)
 
 
 def enviar_email_prueba_terminando(destinatario, dias_restantes, nombre="", oposicion_nombre=None):

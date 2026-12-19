@@ -904,7 +904,8 @@ async function obtenerAuthHeaders() {
         preguntas,
         respuestasUsuario,
         listaTemas: listaTemasGlobal,
-        marcadasDuda
+        marcadasDuda,
+        siguientePaso: true
       });
       aciertos = ultimasEstadisticas.aciertos;
       fallos = ultimasEstadisticas.fallos;

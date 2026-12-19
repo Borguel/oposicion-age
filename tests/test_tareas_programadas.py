@@ -584,3 +584,68 @@ def test_activacion_tambien_aisla_el_fallo_de_un_usuario(client, db):
     assert resp.status_code == 500
     assert mock_envio.call_count == 2
     assert db.leer(("config", "cron_recordatorios_activacion_ultimo_envio"))["enviados"] == ["a2"]
+
+
+# ============================================================
+# /tareas/recordatorios-primeros-dias
+# ============================================================
+
+def _lanzar_primeros_dias(client):
+    with patch.dict(os.environ, {"CRON_SECRET_KEY": "secreta"}), \
+         patch("blueprints.tareas_programadas.enviar_email_primeros_pasos") as mock_email:
+        resp = client.post("/tareas/recordatorios-primeros-dias", headers={"X-Cron-Key": "secreta"})
+    return resp, mock_email
+
+
+def _usuario_primeros_dias(db, uid="u1", dias=1, subs=None, **extra):
+    db.sembrar(("usuarios", uid), {
+        "email": f"{uid}@example.com", "nombre": "Ana", "fecha_creacion": _registrado_hace(dias),
+        "suscripciones": {"GACE": {"plan": "gratis", "prueba_fin": "2027-01-01"}} if subs is None else subs, **extra})
+
+
+def test_primeros_dias_sin_clave_devuelve_401(client):
+    with patch.dict(os.environ, {}, clear=False):
+        os.environ.pop("CRON_SECRET_KEY", None)
+        resp = client.post("/tareas/recordatorios-primeros-dias", headers={"X-Cron-Key": "x"})
+    assert resp.status_code == 401
+
+
+def test_primeros_dias_dia_1_sin_ningun_test_invita_al_primer_test(client, db):
+    _usuario_primeros_dias(db, dias=1)
+    resp, mock_email = _lanzar_primeros_dias(client)
+    assert resp.get_json() == {"avisados": 1}
+    args, kw = mock_email.call_args
+    assert args == ("u1@example.com", 1, False) and kw["nombre"] == "Ana" and "GACE" in kw["oposicion_nombre"]
+
+
+def test_primeros_dias_dia_3_con_test_hecho_manda_la_variante_de_repasar_fallos(client, db):
+    _usuario_primeros_dias(db, dias=3)
+    db.sembrar(("usuarios", "u1", "tests", "t1"), {"estado": "finalizado", "fecha": _registrado_hace(2)})
+    resp, mock_email = _lanzar_primeros_dias(client)
+    assert resp.get_json() == {"avisados": 1}
+    assert mock_email.call_args.args == ("u1@example.com", 3, True)
+
+
+def test_primeros_dias_no_avisa_fuera_de_los_dias_ni_sin_oposicion_ni_a_quien_paga(client, db):
+    _usuario_primeros_dias(db, "u_dia2", dias=2)
+    _usuario_primeros_dias(db, "u_sin_op", dias=1, subs={})
+    _usuario_primeros_dias(db, "u_paga", dias=1, subs={"AGE": {
+        "plan": "premium", "stripe_subscription_id": "sub_1", "subscription_status": "active"}})
+    resp, mock_email = _lanzar_primeros_dias(client)
+    assert resp.get_json() == {"avisados": 0}
+    mock_email.assert_not_called()
+
+
+def test_primeros_dias_un_test_sin_terminar_no_cuenta_como_hecho(client, db):
+    _usuario_primeros_dias(db, dias=1)
+    db.sembrar(("usuarios", "u1", "tests", "t1"), {"estado": "en_progreso", "fecha": _registrado_hace(0)})
+    resp, mock_email = _lanzar_primeros_dias(client)
+    assert mock_email.call_args.args[2] is False
+
+
+def test_primeros_dias_ya_enviado_hoy_no_repite(client, db):
+    _usuario_primeros_dias(db, dias=1)
+    db.sembrar(("config", "cron_recordatorios_primeros_dias_ultimo_envio"), {"fecha": date.today().isoformat()})
+    resp, mock_email = _lanzar_primeros_dias(client)
+    assert "ya enviado" in resp.get_json()["mensaje"].lower()
+    mock_email.assert_not_called()

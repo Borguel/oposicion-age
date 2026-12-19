@@ -544,6 +544,33 @@ async function comprobarPasosOnboarding(token) {
   return completado;
 }
 
+const CLAVE_PRIMER_TEST_OMITIDO = "age_primer_test_omitido";
+
+// Tarjeta «Tu primer test»: solo mientras la oposición actual no tenga ningún test terminado y el usuario no la
+// haya descartado con «Ahora no». Siempre deja salir a otras acciones (otro test, Tu Tutor, PDF, estadísticas).
+async function renderPrimerTest() {
+  const tarjeta = document.getElementById("zona-primer-test");
+  if (!tarjeta || localStorage.getItem(CLAVE_PRIMER_TEST_OMITIDO) === "1") return;
+  const token = await idToken();
+  const completado = await comprobarPasosOnboarding(token);
+  if (completado.test) return;
+  const opActual = oposicionesDisponibles.find((o) => o.id === obtenerOposicionActual());
+  fijarTexto("primer-test-oposicion", opActual ? (opActual.siglas || opActual.nombre) : "tu oposición");
+  tarjeta.style.display = "";
+
+  const botonOtraCosa = document.getElementById("primer-test-otra-cosa");
+  const alternativas = document.getElementById("primer-test-alternativas");
+  botonOtraCosa.onclick = () => {
+    const abrir = alternativas.hidden;
+    alternativas.hidden = !abrir;
+    botonOtraCosa.setAttribute("aria-expanded", String(abrir));
+  };
+  document.getElementById("primer-test-ahora-no").onclick = () => {
+    localStorage.setItem(CLAVE_PRIMER_TEST_OMITIDO, "1");
+    tarjeta.style.display = "none";
+  };
+}
+
 async function renderOnboarding() {
   const tarjeta = document.getElementById("zona-onboarding");
   if (localStorage.getItem(CLAVE_ONBOARDING_CERRADO) === "1") return;
@@ -692,6 +719,8 @@ function resetSeccionesOposicion() {
   if (avisosOficiales) avisosOficiales.style.display = "none";
   const onboarding = document.getElementById("zona-onboarding");
   if (onboarding) onboarding.style.display = "none";
+  const primerTest = document.getElementById("zona-primer-test");
+  if (primerTest) primerTest.style.display = "none";
 }
 
 async function cargarDatosOposicion() {
@@ -705,6 +734,7 @@ async function cargarDatosOposicion() {
   cargarRepasoPendiente();
   cargarAvisosOficiales();
   inicializarCuentaAtras();
+  renderPrimerTest();
   renderOnboarding();
 
   const { nombre, plan } = await obtenerPlan(true);

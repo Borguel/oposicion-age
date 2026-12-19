@@ -196,7 +196,50 @@ function mensajeMotivacional(mejorRacha) {
  * `contenedor`. Devuelve las estadísticas calculadas por si la página
  * necesita guardarlas (p. ej. para mandarlas al backend).
  */
-export function renderizarResultadosTest({ contenedor, preguntas, respuestasUsuario, listaTemas = [], marcadasDuda = [] }) {
+/**
+ * Bloque «Tu siguiente paso» de la pantalla de resultados: dice qué temas han ido peor y ofrece acciones concretas
+ * (repasar fallos, repasar esos temas, otro test, preguntar a Tu Tutor, volver a la zona). Solo se pinta si la
+ * página que llama lo pide con `siguientePaso: true` (tests propios del usuario: oficial y personalizado).
+ */
+export function construirSiguientePasoHTML(stats, statsPorTema) {
+  const flojos = Object.entries(statsPorTema)
+    .filter(([id, s]) => id !== "desconocido" && s.fallos + s.blancos > 0)
+    .map(([id, s]) => ({ id, ...s, ratio: (s.fallos + s.blancos) / s.total }))
+    .sort((a, b) => b.ratio - a.ratio || b.total - a.total)
+    .slice(0, 3);
+  const perfecto = stats.fallos + stats.sinResponder === 0;
+  const mensaje = perfecto
+    ? "¡Test perfecto! Sigue así: cada día un poco te lleva más lejos que un día de golpe."
+    : stats.porcentaje >= 70
+      ? "¡Muy buen resultado! Para afianzarlo, repasa lo que has fallado mientras lo tienes fresco."
+      : "Buen comienzo: los fallos de hoy son los aciertos del día del examen. Repásalos ahora, que es cuando más se aprende.";
+  const listaFlojos = flojos.length ? `
+      <p class="siguiente-paso-subtitulo">Los temas que más conviene repasar:</p>
+      <ul class="siguiente-paso-temas">${flojos.map((f) => `
+        <li><span class="siguiente-paso-tema-nombre">${escaparHtml(acortarTitulo(quitarNumeracion(f.titulo), 70))}</span>
+        <span class="siguiente-paso-tema-dato">${f.aciertos} de ${f.total} correctas</span></li>`).join("")}
+      </ul>` : "";
+  const botonTemas = flojos.length
+    ? `<a class="age-btn age-btn-primary" href="/test-oficial/?temas=${flojos.map((f) => encodeURIComponent(f.id)).join(",")}">Hacer un test de esos temas</a>`
+    : "";
+  const botonFallos = perfecto ? "" : `<a class="age-btn ${flojos.length ? "age-btn-outline" : "age-btn-primary"}" href="/preguntas-falladas/">Repasar mis fallos</a>`;
+  return `
+    <section class="siguiente-paso-card" aria-labelledby="siguiente-paso-titulo">
+      <h3 id="siguiente-paso-titulo">${icono("diana", 18)} Tu siguiente paso</h3>
+      <p class="siguiente-paso-mensaje">${mensaje}</p>
+      ${listaFlojos}
+      <div class="siguiente-paso-acciones">
+        ${botonTemas}${botonFallos}
+        <a class="age-btn age-btn-outline" href="/test-generator/">Hacer otro test</a>
+      </div>
+      <p class="siguiente-paso-secundario">
+        ¿Prefieres otra cosa? <a href="/tu-tutor/">Pregúntale a Tu Tutor</a> ·
+        <a href="/estadisticas/">Mira tus estadísticas</a> · <a href="/zona-opositor/">Vuelve a tu zona</a>
+      </p>
+    </section>`;
+}
+
+export function renderizarResultadosTest({ contenedor, preguntas, respuestasUsuario, listaTemas = [], marcadasDuda = [], siguientePaso = false }) {
   const stats = calcularEstadisticas(preguntas, respuestasUsuario);
   const statsPorTema = agruparPorTema(preguntas, respuestasUsuario, listaTemas);
   const mejorRacha = calcularMejorRacha(preguntas, respuestasUsuario);
@@ -353,6 +396,7 @@ export function renderizarResultadosTest({ contenedor, preguntas, respuestasUsua
       </div>
       ${rachaHTML}
     </div>
+    ${siguientePaso ? construirSiguientePasoHTML(statsPrincipales, statsPorTema) : ""}
     <div class="analisis-ia-bloque">
       <button type="button" id="btn-analisis-ia" class="btn age-btn-outline">${icono("robot", 16)} Ver análisis de mi rendimiento con IA</button>
       <div id="analisis-ia-resultado"></div>

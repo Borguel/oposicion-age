@@ -694,7 +694,8 @@ async function obtenerAuthHeaders() {
         preguntas,
         respuestasUsuario,
         listaTemas: listaTemasGlobal,
-        marcadasDuda
+        marcadasDuda,
+        siguientePaso: true
       });
       aciertos = ultimasEstadisticas.aciertos;
       fallos = ultimasEstadisticas.fallos;
@@ -809,6 +810,17 @@ async function obtenerAuthHeaders() {
       }));
     }
 
+    // Primer test corto (?primer=1): 10 preguntas oficiales, sin cronómetro y de todos los temas, lanzado
+    // directamente para que quien acaba de registrarse empiece en un clic. El aviso de arriba ofrece salir a otra
+    // cosa (otro tipo de test o volver a la zona).
+    function iniciarPrimerTest() {
+      const aviso = document.getElementById("aviso-primer-test");
+      if (aviso) aviso.hidden = false;
+      document.getElementById("num_preguntas").value = 10;
+      document.getElementById("modo_cronometrado").checked = false;
+      document.getElementById("form-generar-test").requestSubmit();
+    }
+
     window.addEventListener("load", async () => {
       const { protegerPagina } = await import("/assets/plan.js");
       if (!(await protegerPagina("basico"))) {
@@ -845,6 +857,8 @@ async function obtenerAuthHeaders() {
       const resumeId = idDesdeUrlResume();
       if (resumeId) {
         await reanudarTest(resumeId);
+      } else if (new URLSearchParams(window.location.search).get("primer") === "1") {
+        iniciarPrimerTest();
       }
       marcarContenidoListo();
     });
