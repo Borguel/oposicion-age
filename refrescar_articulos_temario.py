@@ -14,6 +14,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 from datetime import datetime
 
 import auditar_cobertura_temario as aud
@@ -101,8 +102,10 @@ def planificar(temas, descargar_xml=None, buscar=None):
     descargar_xml = descargar_xml or aud._descargar_xml
     ids, xmls = {}, {}
     acciones, manuales = [], []
+    inicio = time.time()
     for t in temas:
         normas, _ = aud.agrupar_normas(t)
+        print(f"[{time.time() - inicio:6.0f}s] {t['op']}/{t['bloque']}/{t['tema']}: {len(normas)} normas, {len(t['fichas'])} fichas", flush=True)
         for titulo, fichas in normas.items():
             if titulo not in ids:
                 ids[titulo] = aud.resolver_boe_id(titulo, buscar)
