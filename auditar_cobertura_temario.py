@@ -489,6 +489,11 @@ def main():
     with open(args.salida + ".md", "w", encoding="utf-8") as f:
         f.write(informe_markdown(res))
     print(json.dumps(res["resumen"], ensure_ascii=False))
+    if os.environ.get("AUDITORIA_IMPRIMIR"):  # en Actions el artefacto no se puede bajar desde el sandbox: se deja todo en el registro
+        print("=====INFORME=====")
+        print(informe_markdown(res))
+        print("=====JSON=====")
+        print(json.dumps(res, ensure_ascii=False))
 
 
 if __name__ == "__main__":

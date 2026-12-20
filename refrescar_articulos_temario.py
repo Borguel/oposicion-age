@@ -181,8 +181,10 @@ def main():
     print(f"{len(acciones)} artículos a refrescar ({len(unicos)} distintos), {len(manuales)} para revisar a mano")
     with open("preview_refrescar_articulos_temario.json", "w", encoding="utf-8") as f:
         json.dump({"acciones": [_publico(a) for a in acciones], "manuales": manuales}, f, ensure_ascii=False, indent=1)
-    for a in acciones[:12]:
-        print(f"- {a['op']}/{a['bloque']}/{a['tema']}/{a['ficha']} {a['norma'][:40]} {a['precepto']} (c={a['contencion']})")
+    for a in acciones:
+        print(f"- {a['op']}/{a['bloque']}/{a['tema']}/{a['ficha']} {a['norma'][:60]} {a['precepto']} (c={a['contencion']})")
+    for m in manuales:
+        print(f"? {m['op']}/{m['bloque']}/{m['tema']} {m['norma'][:60]} {m.get('precepto') or m.get('preceptos')} -> {m['motivo']}")
     if args.aplicar:
         hechas, omitidas = aplicar_acciones(db, acciones)
         print(f"✅ {hechas} artículos refrescados; {len(omitidas)} omitidos: {omitidas[:5]}")
