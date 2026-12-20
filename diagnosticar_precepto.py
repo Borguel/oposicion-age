@@ -81,9 +81,19 @@ def main():
                 print(f"ficha siguiente ({fichas[i + 1]['id']}) empieza: {sig[:300]!r}")
                 print(f"  primera cabecera de precepto en la siguiente: {[(a, k2) for a, _, k2 in ref.segmentos(sig)][:2]}")
             if web:
+                # el precepto puede seguir en las fichas siguientes (tablas, apartados): se añade hasta la primera cabecera de otro precepto
+                cola = ""
+                if fin >= len(f["texto"].rstrip()):
+                    for g in fichas[i + 1:i + 6]:
+                        cortes = ref.segmentos(g["texto"])
+                        cola += "\n" + (g["texto"][:cortes[0][0]] if cortes else g["texto"])
+                        if cortes:
+                            break
+                    print(f"-- continuación en las fichas siguientes: {len(cola)} caracteres; empieza {cola.strip()[:120]!r}; termina {cola.strip()[-200:]!r}")
+                pg = aud.palabras(seg + cola)
                 pw = aud.palabras(web)
                 smw = difflib.SequenceMatcher(None, pw, pg, autojunk=False)
-                print(f"-- frente a la WEB: {len(pw)} palabras web, parecido {smw.ratio():.3f}")
+                print(f"-- frente a la WEB (con continuación): {len(pw)} palabras web, {len(pg)} guardadas, parecido {smw.ratio():.3f}")
                 n = 0
                 for tag, i1, i2, j1, j2 in smw.get_opcodes():
                     if tag == "equal":
