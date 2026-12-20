@@ -46,13 +46,35 @@ atención al público, documentos de Justicia) se revisa aparte (ver «Pendiente
   Los avisos «podría estar truncada» (≈250 fichas) son el corte por tamaño de las fichas (una frase puede seguir en la ficha siguiente) y los
   «formato manual» son viñetas legítimas del contenido propio (Carta de Derechos, Registro Civil): no son fallos.
 
-## Pendiente (lo que sigue sin revisar)
-1. Revisar a mano los 64 casos y las 14 fichas de GACE con muchas cabeceras (Claude lo hace cuando haya documentos de referencia).
-2. Depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
-3. Leer el contenido propio (ofimática, Agenda 2030, atención al público, Registro Civil, documentos de Justicia) y contrastar datos.
-4. Cotejar cada tema con el programa oficial (enunciado) para asegurar que no falta ninguna norma o epígrafe.
-5. Las Rozas: 2.º ejercicio (Word/Excel) lo investiga el dueño.
+## Segunda ronda (con los documentos oficiales aportados el 20-12-2026)
+**Programas oficiales (BOE-A-2026-24839 y BOE-A-2025-27053).** Comparados tema a tema: los 262 temas coinciden con los programas en número y orden
+(AGE 45, GACE 58, Auxiliar 28, Auxilio 26, Tramitación 37, Gestión 68). 37 enunciados tenían una redacción distinta de la oficial (8 de
+ofimática en AGE y 8 en Auxiliar, abreviados, y 21 de GACE): corregidos con el literal oficial (`backup_titulos_temas`).
+Los epígrafes oficiales de ofimática (incluidos Teams, OneDrive y reglas de Outlook) están cubiertos por el contenido.
 
-## Documentos que necesito (solo fuentes oficiales: BOE, EUR-Lex, CGPJ, ministerios, INAP; nunca academias)
-Ver el listado enviado al dueño en el chat: tratados y reglamentos UE consolidados, documentos del CGPJ, Orden DSA/819/2020, IV Convenio Único,
-Reglamentos del Congreso y del Senado, programas oficiales de cada oposición y fuentes oficiales para el contenido propio.
+**Normas del BOE aportadas (D).** Sin texto sobrante ni antiguo en ninguna. Corregido: el artículo 23 del Reglamento del Congreso (grupos
+parlamentarios) estaba con los requisitos anteriores a la reforma de julio de 2026 (ahora: 15 diputados; o 5 escaños y 15 % de los votos de las circunscripciones
+en que presentaron candidatura o 5 % de los emitidos en la Nación). RD 598/1985, RD 725/1989, RD 640/1987, Órdenes HFP/688/2017, HAP/1724/2015 y
+HFP/147/2022 y IV Convenio, al día. Solo faltan preámbulos y alguna disposición final (no se estudian).
+
+**CGPJ (C).** Instrucción 2/2003: 98 % idéntica al BOE; Instrucción 1/2018: completa (lo que falta es ruido de la página del BOE); Reglamento 3/1995: los
+32 artículos completos (falta solo la exposición de motivos); Plan de Transparencia Judicial: 99 % idéntico a BOE-A-2005-17951.
+
+**Contenido propio actualizado (E).** Gobierno Abierto: la ficha daba como vigente el IV Plan (2020-2024) y decía que el Foro de Gobierno Abierto
+lo regulaba la Orden DSA/819/2020 (que en realidad regula el Consejo de Desarrollo Sostenible). Reescrita con el V Plan 2025-2029 (vigente del 6-10-2025 al
+31-12-2029; 10 compromisos y 218 iniciativas) y el Real Decreto 371/2026 (que crea y regula el Foro y dejó sin efectos la Orden HFP/134/2018), que se añade
+como norma oficial. Agenda 2030: añadida la Estrategia de Desarrollo Sostenible 2030 (Revisada, febrero 2026; cuatro Retos País en lugar de ocho).
+GACE (temas 24 y 27) no tenía contenido propio sobre planes de acción de Gobierno Abierto ni Agenda 2030: añadido (`backup_actualizacion_fichas_propias`).
+
+**Refresco de artículos (2.ª pasada).** Además de los 185 anteriores, 36 artículos más puestos al día, incluidos 8 del RDLeg 1/2013 (discapacidad) reescritos por
+una reforma y el art. 23 del Reglamento del Congreso. Quedan unos 50 casos a mano (leyes que solo reforman otras, inclusión parcial, artículos partidos).
+
+## Pendiente (lo que sigue sin revisar)
+1. Textos de la UE (TUE, TFUE, RGPD, Reglamentos 1896/2006, 805/2004 y 1215/2012) y la Carta de Derechos de los Ciudadanos ante la Justicia: se tienen los enlaces
+   oficiales pero no los textos; hacen falta los PDF (o permitir el acceso a eur-lex.europa.eu) para cotejarlos.
+2. Revisar a mano los ~50 casos y las ~200 fichas que solo contienen notas de artículos derogados.
+3. Depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
+4. Lectura completa del contenido propio restante (ofimática ≈330.000 caracteres, atención al público, Registro Civil, documentos de Justicia): hasta ahora solo se
+   comprobó la cobertura de epígrafes y las versiones (Windows 11/Microsoft 365).
+5. Contrastar los datos del contenido propio de atención al público con la Carta de Servicios 2026-2029 y el RD 208/1996.
+6. Las Rozas: 2.º ejercicio (Word/Excel) lo investiga el dueño.
