@@ -1,0 +1,37 @@
+name: Reconstruir el TUE y el TFUE del temario con el texto consolidado oficial de EUR-Lex
+
+# Reescribe, con texto limpio y vigente de EUR-Lex, los artículos del TUE y del TFUE que ya tiene cada tema. Ejecuta primero preview (no escribe);
+# aplicar guarda cada ficha anterior en backup_reconstruccion_tratados_ue. Sin IA, sin coste.
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "preview o aplicar"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - aplicar
+      oposiciones:
+        description: "Opcional: claves separadas por comas (p. ej. AGE,GACE). Vacío = todas"
+        required: false
+        default: ""
+
+jobs:
+  reconstruir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Reconstruir
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          OPOS: ${{ github.event.inputs.oposiciones }}
+        run: python reconstruir_tratados_ue.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"}
