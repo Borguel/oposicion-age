@@ -320,6 +320,22 @@ def texto_para_comparar(fichas):
     return "\n".join(partes)
 
 
+def _sin_anotaciones(texto):
+    """Quita de un texto las anotaciones/notas (líneas «(*)…», «Téngase en cuenta…», etc.) igual que se hace con lo guardado, para comparar lo mismo con lo mismo."""
+    t = _NOTA_EN_LINEA.sub(" ", texto or "")
+    return "\n".join(ln for ln in t.split("\n") if not _ANOTACION.match(ln.strip()))
+
+
+def _shingles_por_parrafo(texto):
+    """Grupos de 4 palabras DENTRO de cada párrafo (los que cruzan de un párrafo a otro no cuentan: lo guardado puede llevar entre medias textos citados)."""
+    salida = set()
+    for ln in (texto or "").split("\n"):
+        pal = palabras(ln)
+        if len(pal) >= 4:
+            salida |= _shingles(pal)
+    return salida or _shingles(palabras(texto))
+
+
 def preceptos_guardados(fichas):
     """{etiqueta: texto} de lo guardado partiendo por las cabeceras «Artículo N.» (solo para saber QUÉ preceptos hay, no para comparar)."""
     texto = texto_para_comparar(fichas)
@@ -336,7 +352,8 @@ def preceptos_guardados(fichas):
     for i, (ini_, clave) in enumerate(cortes):
         fin_ = cortes[i + 1][0] if i + 1 < len(cortes) else len(texto)
         salida[clave] += texto[ini_:fin_] + "\n"
-    return dict(salida)
+    # una «cabecera» sin cuerpo (p. ej. «Disposición adicional primera.» dentro de una lista de citas) no es un precepto guardado
+    return {k: v for k, v in salida.items() if len(palabras(v)) >= 5}
 
 
 UMBRAL_AUSENTE = 0.5  # contención por debajo de la cual se considera que el precepto NO está en lo guardado (lo común entre preceptos da ~0,2-0,4)
@@ -353,10 +370,11 @@ def comparar_norma(texto_guardado, boe, etiquetas_guardadas=None):
     presentes, ausentes, alterados = [], [], []
     for k in sorted(boe, key=_clave_orden):
         v = boe[k]
-        pal = palabras(v["texto"])
+        texto_boe = _sin_anotaciones(v["texto"])
+        pal = palabras(texto_boe)
         if v["derogado"] or len(pal) < 4:
             continue
-        B = _shingles(pal)
+        B = _shingles_por_parrafo(texto_boe)
         todo_boe |= B
         c = len(B & S) / len(B)
         if etiquetas_guardadas is None:

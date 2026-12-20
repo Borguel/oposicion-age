@@ -130,3 +130,22 @@ def test_una_version_pendiente_sin_fecha_de_vigencia_no_es_el_texto_aplicable():
     <version fecha_publicacion="20260728" fecha_vigencia=""><blockquote><p>Téngase en cuenta que esta actualización entra en vigor en la XVI legislatura, según determina su disposición final.</p></blockquote><p>Artículo 23. Texto nuevo con el diez por ciento de los votos.</p></version>
     </bloque></texto></data></response>"""
     assert "quince por ciento" in a.preceptos_boe(xml, hoy="20261220")["art:23"]["texto"]
+
+
+def test_las_notas_del_boe_y_los_textos_citados_no_cuentan_como_alteracion():
+    boe = {"art:62": {"titulo": "Artículo 62", "derogado": False,
+                      "texto": "Artículo 62. Plazo.\nLas entidades presentarán la cuenta justificativa ante el órgano concedente dentro del plazo fijado.\n(*) La referencia debe entenderse hecha al apartado 4 del art. 20."},
+           "art:20": {"titulo": "Artículo 20", "derogado": False,
+                      "texto": "Artículo 20. Reforma.\nUno. Se modifica el artículo 14 que queda redactado como sigue:\nDos. Se modifica el artículo 266 que queda redactado como sigue:"}}
+    guardado = ("Artículo 62. Plazo.\nLas entidades presentarán la cuenta justificativa ante el órgano concedente dentro del plazo fijado.\n\n"
+                "Artículo 20. Reforma.\nUno. Se modifica el artículo 14 que queda redactado como sigue:\n« Artículo 14. Texto citado de la reforma por completo. »\n"
+                "Dos. Se modifica el artículo 266 que queda redactado como sigue:\n« Artículo 266. Otro texto citado. »")
+    r = a.comparar_norma(guardado, boe, None)
+    assert not r["alterados"], r["alterados"]
+
+
+def test_una_cabecera_sin_cuerpo_no_es_un_precepto_guardado():
+    fichas = [{"texto": "Disposición adicional primera.\nDisposición adicional segunda.\nDisposición adicional tercera.\n"
+                        "Artículo 5. Objeto.\nEste artículo tiene cuerpo suficiente para considerarse guardado en la ficha."}]
+    g = a.preceptos_guardados(fichas)
+    assert "art:5" in g and not any(k.startswith("disp:") for k in g)

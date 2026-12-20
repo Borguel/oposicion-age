@@ -96,9 +96,28 @@ una reforma y el art. 23 del Reglamento del Congreso. Quedan unos 50 casos a man
   Access (tipos «Autonumeración» y «Fecha y hora»; atajos en español; atajo del Generador). Aplicable en AGE, Auxiliar y Tramitación (`especificaciones_temario/correccion_ofimatica_2026.py`).
   Límite: las páginas de Microsoft no recogen todos los atajos del Office en español, así que quedan sin contrastar los más raros (p. ej. sangría francesa en Word, Ctrl+Mayús+W).
 
+## Quinta ronda: los 50 artículos «a mano» (21-12-2026)
+Revisados uno a uno. No eran 50 fallos iguales, y el análisis destapó dos defectos mayores:
+- **Regla de versión del BOE.** El BOE da varias versiones de cada artículo y no las ordena. Elegía la de mayor fecha de vigencia; eso falla cuando una norma posterior deja sin efecto
+  una versión ya programada (p. ej. RDLeg 8/2015 art. 279). Contrastado con el texto consolidado de la web del BOE en 121 bloques en que las reglas discrepaban: «la última
+  publicada que ya rige» acierta en 120 (la anterior fallaba en 50). Una versión sin fecha de vigencia cuya nota dice «entra en vigor en…» (reforma del Reglamento del Congreso de
+  julio de 2026, «en la XVI legislatura») no es aún el texto aplicable: el art. 23 guardado (15 diputados / 5 escaños y 15 %-5 %) sigue siendo el vigente.
+- **Refresco corregido (97 artículos).** Con la regla buena se pusieron al día artículos que seguían con redacción antigua («Secretario judicial», «los padres», «menor»): Ley
+  Orgánica del Tribunal del Jurado (≈20 arts.), LEC 781 y 688, LOPJ 567, LECrim 784, Ley 15/2015 art. 18, Ley 20/2011 arts. 59, 60 y 74, RDLeg 8/2015 arts. 248, 274, 275, 280 y 282,
+  Ley 38/2003 art. 62, etc. (`backup_refresco_articulos_temario`). RD 208/1996 art. 6 se deja como está para conservar su nota «(*)».
+- **Artículos cortados (60 completados).** En GACE (sobre todo) y en 2 de AGE había artículos y disposiciones cortados al final de una ficha cuya continuación no estaba en la ficha
+  siguiente (el texto cargado del PDF había quedado desplazado). `completar_articulos_truncados.py` los completa con el texto vigente del BOE y retira el trozo suelto de la
+  ficha donde estaba (50 casos localizados exactamente; 110 ediciones; `backup_completar_articulos_truncados`).
+  Avisos que se dejan: AGE RDLeg 8/2015 arts. 207 y 210 (tablas recolocadas) y RDLeg 8/2015 DT 7.ª/16.ª/18.ª (tablas): revisar a mano.
+- **Falsos positivos (texto correcto).** LO 1/2025 (arts. 1 y 20-24: son reformas y lo guardado incluye el texto citado entre comillas; el art. 4 guardado es de otra ley),
+  RD 887/2006 (disposiciones citadas en una lista), Ley 11/2022 DF 1.ª, expropiación arts. 40/89 (palabra partida en el borde de ficha) y las notas «(*)» del propio BOE.
+  El detector se afinó (notas y textos citados ya no cuentan como cambio; una cabecera sin cuerpo no es un precepto guardado). Alterados en la auditoría en vivo: de 76 a 44, casi
+  todos esos falsos positivos.
+- **Guiones blandos invisibles** (U+00AD, ≈545 en fichas heredadas): herramienta `limpiar_guiones_blandos_temario.py` (vista previa y copia).
+
 ## Pendiente (lo que sigue sin revisar)
 1. (Cerrado el 20-12) Textos de la UE y Carta de Derechos: cotejados y corregidos.
-2. Revisar a mano los ~50 casos y las ~200 fichas que solo contienen notas de artículos derogados.
+2. (Cerrado el 21-12) Los 50 casos a mano: corregidos o explicados (ver «Quinta ronda»). Quedan las ~200 fichas que solo contienen notas de artículos derogados y las tablas de RDLeg 8/2015.
 3. Depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
 4. Lectura completa del contenido propio restante (ofimática ≈330.000 caracteres, atención al público, Registro Civil, documentos de Justicia): hasta ahora solo se
    comprobó la cobertura de epígrafes y las versiones (Windows 11/Microsoft 365).
