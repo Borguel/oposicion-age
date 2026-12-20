@@ -44,9 +44,11 @@ def es_seguro(original, limpio):
 
 def recorrer(db, coleccion):
     """Genera (bloque_id, tema_id, ref_ficha, id_ficha, datos) de todas las fichas de una colección de temario."""
-    for bloque in db.collection(coleccion).stream():
-        for tema in bloque.reference.collection("temas").stream():
-            for ficha in tema.reference.collection("subbloques").stream():
+    # Cada nivel se lee ENTERO antes de recorrerlo: un stream de Firestore abierto mientras se escribe durante minutos acaba en
+    # DEADLINE_EXCEEDED (visto con GACE, 2.489 fichas).
+    for bloque in list(db.collection(coleccion).stream()):
+        for tema in list(bloque.reference.collection("temas").stream()):
+            for ficha in list(tema.reference.collection("subbloques").stream()):
                 yield bloque.id, tema.id, ficha.reference, ficha.id, ficha.to_dict() or {}
 
 

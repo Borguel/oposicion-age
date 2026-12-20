@@ -130,8 +130,8 @@ def cargar_desde_firestore(db, oposiciones=None):
     for op, datos in OPOSICIONES.items():
         if op in EXCLUIDAS or (oposiciones and op not in oposiciones):
             continue
-        for bloque in db.collection(datos["coleccion_temario"]).stream():
-            for tema in bloque.reference.collection("temas").stream():
+        for bloque in list(db.collection(datos["coleccion_temario"]).stream()):
+            for tema in list(bloque.reference.collection("temas").stream()):
                 fichas = [{"id": s.id, "titulo": (s.to_dict() or {}).get("titulo", ""), "texto": (s.to_dict() or {}).get("texto", "")}
                           for s in tema.reference.collection("subbloques").stream()]
                 fichas.sort(key=lambda x: x["id"])
