@@ -111,8 +111,13 @@ Revisados uno a uno. No eran 50 fallos iguales, y el análisis destapó dos defe
   Avisos que se dejan: AGE RDLeg 8/2015 arts. 207 y 210 (tablas recolocadas) y RDLeg 8/2015 DT 7.ª/16.ª/18.ª (tablas): revisar a mano.
 - **Falsos positivos (texto correcto).** LO 1/2025 (arts. 1 y 20-24: son reformas y lo guardado incluye el texto citado entre comillas; el art. 4 guardado es de otra ley),
   RD 887/2006 (disposiciones citadas en una lista), Ley 11/2022 DF 1.ª, expropiación arts. 40/89 (palabra partida en el borde de ficha) y las notas «(*)» del propio BOE.
-  El detector se afinó (notas y textos citados ya no cuentan como cambio; una cabecera sin cuerpo no es un precepto guardado). Alterados en la auditoría en vivo: de 76 a 8 (tras corregir y afinar el detector). De esos 8, 5 son falsos positivos conocidos
-  (LO 1/2025 art. 4 ×3, Ley 11/2022 DF 1.ª, expropiación 40/89) y 2 quedan para revisar a mano: RDLeg 2/2015 art. 11 (contrato formativo: redacción distinta y cortada) y RDLeg 8/2015 art. 144.
+  El detector se afinó (notas y textos citados ya no cuentan como cambio; una cabecera sin cuerpo no es un precepto guardado). Alterados en la auditoría en vivo: de 76 a 6, todos falsos positivos conocidos
+  (LO 1/2025 art. 4 ×3, Ley 11/2022 DF 1.ª, expropiación arts. 40/89).
+- **Los dos últimos casos a mano (cerrados).** RDLeg 8/2015 art. 144 (duración de la obligación de cotizar): estaba con la redacción de 2025 y el BOE tiene desde el 1-12-2026 la
+  del Real Decreto-ley 31/2026 (BOE-A-2026-21872, apartado 4 sin el texto sobre menstruación incapacitante e interrupción del embarazo): sustituido. RDLeg 2/2015 art. 11 (contrato
+  formativo): estaba cortado a la mitad («…quienes posean un») y con una cabecera del PDF partida en dos líneas que la limpieza no reconocía (ahora sí; 58 fichas de GACE más
+  limpias); completado con el texto vigente. Nota: la continuación original de ese artículo no estaba en ninguna ficha, y el principio de la ficha siguiente es un trozo ajeno de otro
+  artículo (RDLeg 2/2015 art. 12) que se deja donde está.
 - **Guiones blandos invisibles** (U+00AD): 76 en 76 fichas, quitados con `limpiar_guiones_blandos_temario.py` (`backup_limpieza_guiones_blandos_temario`).
 
 ## Pendiente (lo que sigue sin revisar)
