@@ -13,6 +13,10 @@ on:
         options:
           - preview
           - aplicar
+      forzar:
+        description: "Opcional: OP/bloque/tema/art:N (separados por comas) a sustituir por el texto vigente aunque no estén cortados"
+        required: false
+        default: "GACE/bloque_06/tema_08/art:144"
       oposiciones:
         description: "Opcional: claves separadas por comas (p. ej. AGE,GACE). Vacío = todas menos Metro"
         required: false
@@ -34,7 +38,8 @@ jobs:
         env:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
           OPOS: ${{ github.event.inputs.oposiciones }}
-        run: python completar_articulos_truncados.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"}
+          FORZAR: ${{ github.event.inputs.forzar }}
+        run: python completar_articulos_truncados.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"} ${FORZAR:+--forzar "$FORZAR"}
       - uses: actions/upload-artifact@v7
         if: always()
         with:

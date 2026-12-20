@@ -47,3 +47,19 @@ def test_no_aplica_si_el_texto_cambio_desde_la_vista_previa():
 def test_tras_completar_ya_no_hay_nada_que_hacer():
     fichas = _fichas(BOE["art:1"]["texto"] + "\n\n", "Artículo 2. Ámbito.\nSe aplica a todas las oficinas del territorio nacional.")
     assert c.planificar_norma(fichas, BOE, CTX)[0] == []
+
+
+def test_forzar_sustituye_un_articulo_reformado_dentro_de_una_ficha():
+    viejo = "Artículo 1. Objeto.\nEsta ley regula el procedimiento aplicable a todas las solicitudes presentadas ante la oficina antigua y establece los plazos máximos de resolución que deberán respetarse en cada caso concreto sin excepción alguna."
+    fichas = _fichas(viejo + "\n\nArtículo 2. Ámbito.\nSe aplica a todas las oficinas del territorio nacional.")
+    assert c.planificar_norma(fichas, BOE, CTX)[0] == []
+    acc, _ = c.planificar_norma(fichas, BOE, CTX, forzar={"AGE/b/t/art:1"})
+    assert len(acc) == 1
+    nuevo, n, _ = c.aplicar_texto(fichas[0]["texto"], c._ediciones(acc)[("AGE", "b", "t", "f0")])
+    assert "oficina competente" in nuevo and "antigua" not in nuevo and "Artículo 2. Ámbito" in nuevo
+
+
+def test_forzar_no_toca_un_texto_que_es_otro_articulo():
+    fichas = _fichas("Artículo 1. Otra cosa.\nTexto completamente distinto que no tiene nada que ver con el artículo vigente de la norma.")
+    acc, man = c.planificar_norma(fichas, BOE, CTX, forzar={"AGE/b/t/art:1"})
+    assert acc == [] and man

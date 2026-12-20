@@ -226,7 +226,7 @@ def quitar_notas_consolidadas(texto, conservar_efecto_pendiente=False):
 # Cabeceras y pies de página del PDF «Normativa para ingreso en el Cuerpo de Gestión…» (Código electrónico del BOE) que quedaron COLADOS
 # en mitad del texto de las fichas de GACE (y alguna de AGE/Auxiliar): «NORMATIVA PARA INGRESO EN EL CUERPO DE… / § 2 Constitución
 # Española / – 12 –». No son texto de la norma.
-_CABECERA_PDF = re.compile(r"[ \t]*NORMATIVA PARA INGRESO EN EL CUERPO DE GESTI[ÓO]N DE LA ADMINISTRACI[ÓO]N CIVIL DEL ESTADO[ \t]*")
+_CABECERA_PDF = re.compile(r"[ \t]*NORMATIVA\s+PARA\s+INGRESO\s+EN\s+EL\s+CUERPO\s+DE\s+GESTI[ÓO]N\s+DE\s+LA\s+ADMINISTRACI[ÓO]N\s+CIVIL\s+DEL\s+ESTADO[ \t]*")  # puede venir partida en varias líneas
 _LINEA_PARAGRAFO = re.compile(r"(?m)^[ \t]*§ \d+(?:[ \t]+[^\n]{0,160})?[ \t]*\n")
 _LINEA_PAGINA = re.compile(r"(?m)^[ \t]*[–-][ \t]?\d+[ \t]?[–-][ \t]*(?:\n|$)")
 

@@ -73,13 +73,23 @@ def _en_medio_de_otra_ficha(fichas, idx_origen, resto, n=8):
     return False
 
 
-def planificar_norma(fichas, boe, ctx):
-    """Acciones de UNA norma de un tema. Devuelve (acciones, manuales)."""
+def planificar_norma(fichas, boe, ctx, forzar=()):
+    """Acciones de UNA norma de un tema. Devuelve (acciones, manuales). `forzar`: claves «OP/bloque/tema/precepto» que se sustituyen por el texto
+    vigente aunque no sean un prefijo del BOE (artículo reformado que queda dentro de una sola ficha y que el refresco no pudo tocar)."""
     acciones, manuales = [], []
     for i, f in enumerate(fichas):
         texto = f["texto"]
         for ini, fin, clave in ref.segmentos(texto):
             if clave not in boe or boe[clave]["derogado"]:
+                continue
+            if f"{ctx['op']}/{ctx['bloque']}/{ctx['tema']}/{clave}" in forzar:
+                antes = texto[ini:fin]
+                if aud.similitud(boe[clave]["texto"], antes)[0] >= 0.8:  # es el mismo artículo (reformado), no otro
+                    acciones.append({**ctx, "ficha": f["id"], "precepto": clave, "hash_antes": ref._h(antes), "antes": antes.strip()[-200:],
+                                     "palabras_guardadas": len(aud.palabras(antes)), "palabras_boe": len(aud.palabras(boe[clave]["texto"])),
+                                     "_ini": ini, "_fin": fin, "_nuevo": boe[clave]["texto"].strip() + "\n\n", "retirar": None})
+                else:
+                    manuales.append({**ctx, "precepto": clave, "motivo": "forzado, pero el texto guardado se parece demasiado poco al vigente: revisar a mano"})
                 continue
             if not (fin >= len(texto.rstrip()) and i + 1 < len(fichas) and not ref._empieza_con_cabecera(fichas[i + 1]["texto"])):
                 continue
@@ -120,7 +130,7 @@ def planificar_norma(fichas, boe, ctx):
     return acciones, manuales
 
 
-def planificar(temas, descargar_xml=None, buscar=None):
+def planificar(temas, descargar_xml=None, buscar=None, forzar=()):
     descargar_xml = descargar_xml or aud._descargar_xml
     ids, xmls = {}, {}
     acciones, manuales = [], []
@@ -142,7 +152,7 @@ def planificar(temas, descargar_xml=None, buscar=None):
             if not xmls[boe_id]:
                 continue
             ctx = {"op": t["op"], "bloque": t["bloque"], "tema": t["tema"], "norma": titulo[:150], "boe_id": boe_id}
-            a, m = planificar_norma(fichas, xmls[boe_id], ctx)
+            a, m = planificar_norma(fichas, xmls[boe_id], ctx, forzar)
             acciones += a
             manuales += m
     return acciones, manuales
@@ -199,6 +209,7 @@ def main():
     ap.add_argument("--aplicar", action="store_true")
     ap.add_argument("--oposiciones", default="")
     ap.add_argument("--export", default="")
+    ap.add_argument("--forzar", default="", help="«OP/bloque/tema/art:N» separados por comas: sustituir por el texto vigente aunque no esté cortado")
     args = ap.parse_args()
     if not (args.preview or args.aplicar):
         sys.exit("Indica --preview o --aplicar.")
@@ -213,7 +224,7 @@ def main():
         if db is None:
             sys.exit("Sin credenciales de Firebase.")
         temas = aud.cargar_desde_firestore(db, ops)
-    acciones, manuales = planificar(temas)
+    acciones, manuales = planificar(temas, forzar={e.strip() for e in args.forzar.split(",") if e.strip()})
     print(f"{len(acciones)} artículos a completar, {sum(1 for a in acciones if a.get('retirar'))} con continuación desplazada que se retira, {len(manuales)} avisos")
     with open("preview_completar_articulos_truncados.json", "w", encoding="utf-8") as f:
         json.dump({"acciones": [_publico(a) for a in acciones], "manuales": manuales}, f, ensure_ascii=False, indent=1)
