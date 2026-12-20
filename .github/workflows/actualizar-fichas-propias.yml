@@ -1,0 +1,38 @@
+name: Actualizar fichas propias del temario (contenido original) y añadir normas del BOE
+
+# Aplica una especificación de especificaciones_temario/ (p. ej. actualizacion_gobierno_abierto_agenda2030): reemplaza fichas propias solo si su
+# texto no ha cambiado, crea fichas nuevas y añade normas del BOE por artículos. Ejecuta primero preview (no escribe); aplicar guarda el texto
+# anterior en backup_actualizacion_fichas_propias. Sin IA, sin coste.
+on:
+  workflow_dispatch:
+    inputs:
+      especificacion:
+        description: "Nombre de la especificación"
+        required: true
+        default: "actualizacion_gobierno_abierto_agenda2030"
+      accion:
+        description: "preview o aplicar"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - aplicar
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Actualizar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          ESPEC: ${{ github.event.inputs.especificacion }}
+        run: python actualizar_fichas_propias.py "$ESPEC" --${{ github.event.inputs.accion }}
