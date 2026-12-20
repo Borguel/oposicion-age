@@ -13,6 +13,10 @@ on:
         options:
           - preview
           - aplicar
+      excluir:
+        description: "Preceptos que no se tocan (BOE-A-xxxx:art:6, separados por comas)"
+        required: false
+        default: "BOE-A-1996-4997:art:6"
       oposiciones:
         description: "Opcional: claves separadas por comas (p. ej. AGE,GACE). Vacío = todas menos Metro"
         required: false
@@ -35,7 +39,8 @@ jobs:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
           OPOS: ${{ github.event.inputs.oposiciones }}
           REFRESCO_DETALLE: "1"
-        run: python refrescar_articulos_temario.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"}
+          EXCL: ${{ github.event.inputs.excluir }}
+        run: python refrescar_articulos_temario.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"} ${EXCL:+--excluir "$EXCL"}
       - uses: actions/upload-artifact@v7
         if: always()
         with:

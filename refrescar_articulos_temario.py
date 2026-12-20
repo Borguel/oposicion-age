@@ -180,6 +180,7 @@ def main():
     ap.add_argument("--aplicar", action="store_true")
     ap.add_argument("--oposiciones", default="")
     ap.add_argument("--export", default="")
+    ap.add_argument("--excluir", default="", help="preceptos que NO se tocan, «BOE-A-xxxx:art:6» separados por comas (p. ej. los que llevan una nota (*) propia)")
     args = ap.parse_args()
     if not (args.preview or args.aplicar):
         sys.exit("Indica --preview o --aplicar.")
@@ -195,6 +196,9 @@ def main():
             sys.exit("Sin credenciales de Firebase.")
         temas = aud.cargar_desde_firestore(db, ops)
     acciones, manuales = planificar(temas)
+    excluir = {e.strip() for e in args.excluir.split(",") if e.strip()}
+    if excluir:
+        acciones = [a for a in acciones if f"{a['boe_id']}:{a['precepto']}" not in excluir]
     unicos = {(a["boe_id"], a["precepto"]) for a in acciones}
     print(f"{len(acciones)} artículos a refrescar ({len(unicos)} distintos), {len(manuales)} para revisar a mano")
     with open("preview_refrescar_articulos_temario.json", "w", encoding="utf-8") as f:
