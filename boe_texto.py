@@ -221,3 +221,19 @@ def quitar_notas_consolidadas(texto, conservar_efecto_pendiente=False):
     se respetan las notas que avisan de una reforma aún no aplicable."""
     lineas = [ln for ln in (texto or "").split("\n") if not es_nota_consolidada(ln, conservar_efecto_pendiente)]
     return "\n".join(lineas).strip()
+
+
+# Cabeceras y pies de página del PDF «Normativa para ingreso en el Cuerpo de Gestión…» (Código electrónico del BOE) que quedaron COLADOS
+# en mitad del texto de las fichas de GACE (y alguna de AGE/Auxiliar): «NORMATIVA PARA INGRESO EN EL CUERPO DE… / § 2 Constitución
+# Española / – 12 –». No son texto de la norma.
+_CABECERA_PDF = re.compile(r"[ \t]*NORMATIVA PARA INGRESO EN EL CUERPO DE GESTI[ÓO]N DE LA ADMINISTRACI[ÓO]N CIVIL DEL ESTADO[ \t]*")
+_LINEA_PARAGRAFO = re.compile(r"(?m)^[ \t]*§ \d+(?:[ \t]+[^\n]{0,160})?[ \t]*\n")
+_LINEA_PAGINA = re.compile(r"(?m)^[ \t]*[–-][ \t]?\d+[ \t]?[–-][ \t]*(?:\n|$)")
+
+
+def quitar_cabeceras_pdf(texto):
+    """Quita cabeceras («NORMATIVA PARA INGRESO…», «§ N Título») y números de página («– 12 –») del PDF de origen."""
+    t = _CABECERA_PDF.sub(" ", texto or "")
+    t = _LINEA_PARAGRAFO.sub("", t)
+    t = _LINEA_PAGINA.sub("", t)
+    return re.sub(r"\n{3,}", "\n\n", t).strip()

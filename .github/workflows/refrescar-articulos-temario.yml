@@ -1,0 +1,42 @@
+name: Refrescar artículos desactualizados del temario con el texto vigente del BOE
+
+# Sustituye, ficha a ficha, los artículos cuyo texto guardado ya no coincide con el vigente del BOE. Ejecuta primero preview (no escribe);
+# aplicar guarda el texto anterior de cada ficha en backup_refresco_articulos_temario. Sin IA, sin coste.
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "preview o aplicar"
+        required: true
+        default: "preview"
+        type: choice
+        options:
+          - preview
+          - aplicar
+      oposiciones:
+        description: "Opcional: claves separadas por comas (p. ej. AGE,GACE). Vacío = todas menos Metro"
+        required: false
+        default: ""
+
+jobs:
+  refrescar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Refrescar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          OPOS: ${{ github.event.inputs.oposiciones }}
+        run: python refrescar_articulos_temario.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: preview-refrescar-articulos-temario
+          path: preview_refrescar_articulos_temario.json
+          if-no-files-found: ignore

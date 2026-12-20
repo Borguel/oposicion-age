@@ -1,0 +1,36 @@
+name: Auditar el temario guardado contra el BOE (solo lectura)
+
+# Compara, norma a norma y precepto a precepto, el temario guardado en Firestore con el texto consolidado VIGENTE del BOE y revisa la
+# higiene de cada ficha. No escribe nada. Sin IA, sin coste. Deja el informe como artefacto.
+on:
+  workflow_dispatch:
+    inputs:
+      oposiciones:
+        description: "Opcional: claves separadas por comas (p. ej. AGE,GACE). Vacío = todas menos Metro"
+        required: false
+        default: ""
+
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Auditar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          OPOS: ${{ github.event.inputs.oposiciones }}
+        run: python auditar_cobertura_temario.py --firestore ${OPOS:+--oposiciones "$OPOS"}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: auditoria-cobertura-temario
+          path: |
+            auditoria_cobertura_temario.json
+            auditoria_cobertura_temario.md
+          if-no-files-found: ignore
