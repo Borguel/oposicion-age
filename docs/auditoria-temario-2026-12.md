@@ -108,7 +108,7 @@ Revisados uno a uno. No eran 50 fallos iguales, y el análisis destapó dos defe
 - **Artículos cortados (60 completados).** En GACE (sobre todo) y en 2 de AGE había artículos y disposiciones cortados al final de una ficha cuya continuación no estaba en la ficha
   siguiente (el texto cargado del PDF había quedado desplazado). `completar_articulos_truncados.py` los completa con el texto vigente del BOE y retira el trozo suelto de la
   ficha donde estaba (50 casos localizados exactamente; 110 ediciones; `backup_completar_articulos_truncados`).
-  Avisos que se dejan: AGE RDLeg 8/2015 arts. 207 y 210 (tablas recolocadas) y RDLeg 8/2015 DT 7.ª/16.ª/18.ª (tablas): revisar a mano.
+  Las tablas de pensiones del RDLeg 8/2015 se revisaron después (sexta ronda).
 - **Falsos positivos (texto correcto).** LO 1/2025 (arts. 1 y 20-24: son reformas y lo guardado incluye el texto citado entre comillas; el art. 4 guardado es de otra ley),
   RD 887/2006 (disposiciones citadas en una lista), Ley 11/2022 DF 1.ª, expropiación arts. 40/89 (palabra partida en el borde de ficha) y las notas «(*)» del propio BOE.
   El detector se afinó (notas y textos citados ya no cuentan como cambio; una cabecera sin cuerpo no es un precepto guardado). Alterados en la auditoría en vivo: de 76 a 6, todos falsos positivos conocidos
@@ -120,9 +120,21 @@ Revisados uno a uno. No eran 50 fallos iguales, y el análisis destapó dos defe
   artículo (RDLeg 2/2015 art. 12) que se deja donde está.
 - **Guiones blandos invisibles** (U+00AD): 76 en 76 fichas, quitados con `limpiar_guiones_blandos_temario.py` (`backup_limpieza_guiones_blandos_temario`).
 
+## Sexta ronda: tablas de pensiones y errores de CI (21-12-2026)
+- **Tablas del RDLeg 8/2015.** El texto consolidado en XML de la API del BOE aplana las tablas y pierde las cifras (en el art. 207 solo salen los encabezados), así que no sirve para
+  comprobarlas. Se usó la página consolidada de la web del BOE (`boe_web.py`), que trae las filas con sus valores. Resultado: art. 207 (coeficientes de jubilación anticipada)
+  correcto al 100 % (la tabla está en la ficha siguiente); art. 210: tenía pegada una nota obsoleta con la redacción antigua de los apartados 2 y 3 (la reforma en vigor desde
+  el 1-4-2025) y ahora coincide al 100 %; DT 7.ª (edades de jubilación 2013-2027): la tabla estaba cortada en 2016 y con el año pegado al dato («201335 años»), restaurada entera;
+  DT 16.ª (empleados de hogar): su tabla de 2023 estaba desplazada a la ficha de otra disposición, devuelta a su sitio; DT 18.ª: coincide al 100 %. Copias en
+  `backup_completar_articulos_truncados` y `backup_actualizacion_fichas_propias`. Las fórmulas de la DT 18.ª son imágenes en el BOE y no se pueden guardar como texto.
+- **CI.** Hubo 7 ejecuciones fallidas del CI de GitHub el 20-12 (12:02-12:25 UTC) por UN test intermitente de `/resumir-pdf`: la respuesta SSE arranca un hilo de fondo y el test
+  paraba su parche antes de leerla; en un runner lento el hilo llamaba a la función real. Reproducido retrasando el hilo y arreglado de raíz (el cliente de pruebas de
+  `conftest.py` lee ahora la respuesta entera dentro de la llamada); la suite pasa también con el retraso artificial. Producción: sin errores en Render en 36 h; Sentry solo
+  tiene una incidencia de Stripe (webhook, «No such subscription», 1 evento, 19-12) que no se ha tocado.
+
 ## Pendiente (lo que sigue sin revisar)
 1. (Cerrado el 20-12) Textos de la UE y Carta de Derechos: cotejados y corregidos.
-2. (Cerrado el 21-12) Los 50 casos a mano: corregidos o explicados (ver «Quinta ronda»). Quedan las ~200 fichas que solo contienen notas de artículos derogados y las tablas de RDLeg 8/2015.
+2. (Cerrado el 21-12) Los 50 casos a mano: corregidos o explicados (ver «Quinta ronda»). Quedan las ~200 fichas que solo contienen notas de artículos derogados.
 3. Depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
 4. Lectura completa del contenido propio restante (ofimática ≈330.000 caracteres, atención al público, Registro Civil, documentos de Justicia): hasta ahora solo se
    comprobó la cobertura de epígrafes y las versiones (Windows 11/Microsoft 365).
