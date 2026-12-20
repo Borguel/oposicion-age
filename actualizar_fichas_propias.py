@@ -2,7 +2,7 @@
 `especificaciones_temario/` (p. ej. actualizacion_gobierno_abierto_agenda2030). Garantías: --preview no escribe; --aplicar guarda antes el texto
 anterior de cada ficha que cambia en `backup_actualizacion_fichas_propias`; una ficha solo se reemplaza si su texto actual coincide con
 el esperado (`hash_antes`), así nunca se pisa un cambio posterior; es idempotente (repetir no duplica).
-Operaciones: `reemplazar` (ficha entera, con hash_antes), `sustituir` (cambios puntuales viejo->nuevo; omite la ficha si falta el texto esperado), `crear`, `fuentes`.
+Operaciones: `reemplazar` (ficha entera, con hash_antes), `sustituir` (cambios puntuales viejo->nuevo; omite la ficha si falta el texto esperado), `recortar` (quita un tramo entre dos marcas), `crear`, `fuentes`.
 USO:  python actualizar_fichas_propias.py ESPEC --preview | --aplicar
 """
 import argparse
@@ -53,6 +53,22 @@ def planificar(op_spec, leer_ficha, construir_fichas=None):
         else:
             acciones.append({"tipo": "reemplazar", "ficha": fid, "titulo": None, "texto": texto, "antes": actual,
                              "n_cambios": sum(1 for v, _ in c["cambios"] if v in actual)})
+    for fid, c in (op_spec.get("recortar") or {}).items():
+        # quita el tramo que empieza en `desde` y llega hasta (sin incluir) `hasta`; ambos deben aparecer UNA sola vez y el tramo no puede pasar de `max`
+        actual = leer_ficha(fid)
+        if actual is None:
+            acciones.append({"tipo": "omitida", "ficha": fid, "motivo": "la ficha no existe"})
+        elif actual.count(c["desde"]) == 0 and actual.count(c["hasta"]) == 1:
+            acciones.append({"tipo": "sin_cambio", "ficha": fid})
+        elif actual.count(c["desde"]) != 1 or actual.count(c["hasta"]) != 1 or actual.index(c["desde"]) >= actual.index(c["hasta"]):
+            acciones.append({"tipo": "omitida", "ficha": fid, "motivo": "no se encuentran (una sola vez y en orden) los extremos del tramo a quitar"})
+        else:
+            i, j = actual.index(c["desde"]), actual.index(c["hasta"])
+            if j - i > c.get("max", 6000):
+                acciones.append({"tipo": "omitida", "ficha": fid, "motivo": f"el tramo a quitar tiene {j - i} caracteres, más del máximo previsto"})
+            else:
+                acciones.append({"tipo": "reemplazar", "ficha": fid, "titulo": None, "texto": (actual[:i] + actual[j:]).strip(), "antes": actual, "n_cambios": 1,
+                                 "quitado": actual[i:j][:300]})
     for fid, c in (op_spec.get("crear") or {}).items():
         actual = leer_ficha(fid)
         acciones.append({"tipo": "sin_cambio", "ficha": fid} if actual is not None and hash_texto(actual) == hash_texto(c["texto"])

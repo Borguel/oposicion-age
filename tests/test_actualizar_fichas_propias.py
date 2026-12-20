@@ -103,3 +103,18 @@ def test_ficha_carta_de_servicios_tiene_los_datos_oficiales():
     t = c.TEXTO_CARTA
     for dato in ("2026-2029", "quince minutos", "5 días hábiles", "060", "Francisco Gervás", "16.4", "art. 67"):
         assert dato in t
+
+
+def test_recortar_quita_solo_el_tramo_entre_las_marcas_y_es_idempotente():
+    op = {"recortar": {"f1": {"desde": "NOTA:", "hasta": "4. Apartado", "max": 100}}}
+    actual = "3. Apartado tres.\nNOTA: texto viejo que ya no vale.\n4. Apartado cuatro."
+    a = af.planificar(op, lambda f: actual)[0]
+    assert a["tipo"] == "reemplazar" and a["texto"] == "3. Apartado tres.\n4. Apartado cuatro." and a["titulo"] is None
+    assert af.planificar(op, lambda f: a["texto"])[0]["tipo"] == "sin_cambio"
+
+
+def test_recortar_no_actua_si_las_marcas_no_son_unicas_o_el_tramo_es_demasiado_largo():
+    op = {"recortar": {"f1": {"desde": "NOTA:", "hasta": "4.", "max": 10}}}
+    assert af.planificar(op, lambda f: "x NOTA: " + "y" * 50 + " 4. fin")[0]["tipo"] == "omitida"
+    assert af.planificar(op, lambda f: "NOTA: NOTA: a 4. fin")[0]["tipo"] == "omitida"
+    assert af.planificar(op, lambda f: None)[0]["tipo"] == "omitida"
