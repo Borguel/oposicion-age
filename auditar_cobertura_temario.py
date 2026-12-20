@@ -234,11 +234,22 @@ def _parrafos_vigentes(nodo):
             yield from _parrafos_vigentes(hijo)
 
 
+_PENDIENTE = re.compile(r"T[eé]ngase en cuenta.{0,400}?(?:entra(?:r[aá])? en vigor|tendr[aá] efectos|producir[aá] efectos)", re.S | re.I)
+
+
+def _pendiente(version):
+    """Versión SIN fecha de vigencia cuya nota dice que entra en vigor más adelante o con un hecho futuro (p. ej. la reforma del Reglamento del Congreso de
+    julio de 2026, que «entra en vigor en la XVI legislatura»): todavía no es el texto aplicable."""
+    if version.get("fecha_vigencia"):
+        return False
+    return bool(_PENDIENTE.search(" ".join("".join(version.itertext()).split())))
+
+
 def _version_vigente(versiones, hoy):
     """De las versiones de un bloque (el BOE NO las da ordenadas), la última PUBLICADA que ya esté en vigor. Contrastado el 20-12-2026 con el texto
     consolidado de la web del BOE en 121 bloques donde las reglas «mayor fecha de vigencia» y «última de la lista» discrepaban: acierta «última publicada»
     en 120 (la de mayor vigencia fallaba en 50: p. ej. una versión con vigencia 1-6-2024 que una norma posterior dejó sin efecto)."""
-    ya = [v for v in versiones if (v.get("fecha_vigencia") or "00000000") <= hoy]
+    ya = [v for v in versiones if (v.get("fecha_vigencia") or "00000000") <= hoy and not _pendiente(v)]
     return max(ya or versiones, key=lambda v: (v.get("fecha_publicacion") or "", v.get("fecha_vigencia") or ""))
 
 

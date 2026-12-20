@@ -121,3 +121,12 @@ def test_el_guion_blando_no_parte_las_palabras():
     xml = ('<texto><bloque id="a1" tipo="precepto" titulo="Artículo 1"><version fecha_vigencia="20200101">'
            '<p class="articulo">Artículo 1. Objeto</p><p>El presente artícu\u00adlo regula los plazos aplicables a todos los procedimientos.</p></version></bloque></texto>')
     assert "\u00ad" not in a.preceptos_boe(xml)["art:1"]["texto"]
+
+
+def test_una_version_pendiente_sin_fecha_de_vigencia_no_es_el_texto_aplicable():
+    # caso real (Reglamento del Congreso art. 23): la reforma de julio de 2026 entra en vigor en la XVI legislatura
+    xml = """<response><data><texto><bloque id="a1" tipo="precepto" titulo="Art 23">
+    <version fecha_publicacion="20250731" fecha_vigencia="20250731"><p>Artículo 23. Texto vigente con el quince por ciento de los votos.</p></version>
+    <version fecha_publicacion="20260728" fecha_vigencia=""><blockquote><p>Téngase en cuenta que esta actualización entra en vigor en la XVI legislatura, según determina su disposición final.</p></blockquote><p>Artículo 23. Texto nuevo con el diez por ciento de los votos.</p></version>
+    </bloque></texto></data></response>"""
+    assert "quince por ciento" in a.preceptos_boe(xml, hoy="20261220")["art:23"]["texto"]
