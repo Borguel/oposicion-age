@@ -10,6 +10,7 @@ Garantías: --preview no escribe (deja `preview_refrescar_articulos_temario.json
 USO:  python refrescar_articulos_temario.py --preview|--aplicar [--oposiciones AGE,GACE] [--export DIR]   (--export: solo preview)
 """
 import argparse
+import os
 import hashlib
 import json
 import re
@@ -105,7 +106,8 @@ def planificar_norma(fichas, boe, ctx):
         antes = f["texto"][ini:fin]
         despues = boe[clave]["texto"].strip() + "\n\n"
         acciones.append({**ctx, "ficha": f["id"], "precepto": clave, "contencion": d["contencion"], "hash_antes": _h(antes),
-                         "antes": antes.strip()[:400], "despues": despues.strip()[:400], "_ini": ini, "_fin": fin, "_nuevo": despues,
+                         "antes": antes.strip()[:400], "despues": despues.strip()[:400],
+                         "dif_boe": aud.fragmento_distinto(despues, antes, 150), "dif_guardado": aud.fragmento_distinto(antes, despues, 150), "_ini": ini, "_fin": fin, "_nuevo": despues,
                          "_ficha_idx": idx})
     return acciones, manuales
 
@@ -199,6 +201,8 @@ def main():
         json.dump({"acciones": [_publico(a) for a in acciones], "manuales": manuales}, f, ensure_ascii=False, indent=1)
     for a in acciones:
         print(f"- {a['op']}/{a['bloque']}/{a['tema']}/{a['ficha']} {a['norma'][:60]} {a['precepto']} (c={a['contencion']})")
+        if os.environ.get("REFRESCO_DETALLE"):
+            print(f"    BOE tiene y falta en lo guardado: {a.get('dif_boe')!r}\n    guardado tiene y no está en el BOE: {a.get('dif_guardado')!r}")
     for m in manuales:
         print(f"? {m['op']}/{m['bloque']}/{m['tema']} {m['norma'][:60]} {m.get('precepto') or m.get('preceptos')} -> {m['motivo']}")
     if args.aplicar:
