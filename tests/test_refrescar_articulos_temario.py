@@ -68,7 +68,7 @@ def test_inclusion_parcial_y_ley_modificativa_van_a_manual():
     assert not acciones and manuales and "parcial" in manuales[0]["motivo"]
     mod = XML.replace("Esta ley regula", "El artículo 3 queda redactado como sigue: Esta ley regula").replace("Los progenitores", "El apartado queda redactado como sigue: Los progenitores").replace("El plazo para", "El artículo queda redactado en los siguientes términos: El plazo para")
     a2, m2 = r.planificar([_tema()], descargar_xml=lambda i: mod, buscar=BUSCAR)
-    assert not a2 and m2 and "modificativa" in m2[0]["motivo"]
+    assert not a2 and m2 and "modificativo" in m2[0]["motivo"]
 
 
 def test_segmentos_no_confunde_citas_con_cabeceras():

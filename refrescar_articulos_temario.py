@@ -63,11 +63,6 @@ def planificar_norma(fichas, boe, ctx):
     texto = aud.texto_para_comparar(fichas)
     cmp_ = aud.comparar_norma(texto, boe, set(aud.preceptos_guardados(fichas)))
     acciones, manuales = [], []
-    if sum(1 for v in boe.values() if _MODIFICATIVA.search(v["texto"])) >= 3:
-        if cmp_["alterados"]:
-            manuales.append({**ctx, "motivo": "ley modificativa (el texto consolidado son instrucciones de reforma): revisar a mano",
-                             "preceptos": [d["precepto"] for d in cmp_["alterados"]]})
-        return acciones, manuales
     parcial = "[inclusi" in (ctx.get("norma") or "").lower()
     for d in cmp_["alterados"]:
         clave = d["precepto"]
@@ -75,6 +70,10 @@ def planificar_norma(fichas, boe, ctx):
             manuales.append({**ctx, "precepto": clave, "contencion": d["contencion"],
                              "motivo": "norma de inclusión parcial (solo una parte del precepto): revisar a mano" if parcial
                              else "el texto guardado se parece demasiado poco al vigente: revisar a mano"})
+            continue
+        if _MODIFICATIVA.search(boe[clave]["texto"]):
+            manuales.append({**ctx, "precepto": clave, "contencion": d["contencion"],
+                             "motivo": "precepto modificativo (el texto consolidado son instrucciones de reforma de otra norma): revisar a mano"})
             continue
         apariciones = []
         for idx, f in enumerate(fichas):
