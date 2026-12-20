@@ -2,6 +2,7 @@
 `especificaciones_temario/` (p. ej. actualizacion_gobierno_abierto_agenda2030). Garantías: --preview no escribe; --aplicar guarda antes el texto
 anterior de cada ficha que cambia en `backup_actualizacion_fichas_propias`; una ficha solo se reemplaza si su texto actual coincide con
 el esperado (`hash_antes`), así nunca se pisa un cambio posterior; es idempotente (repetir no duplica).
+Operaciones: `reemplazar` (ficha entera, con hash_antes), `sustituir` (cambios puntuales viejo->nuevo; omite la ficha si falta el texto esperado), `crear`, `fuentes`.
 USO:  python actualizar_fichas_propias.py ESPEC --preview | --aplicar
 """
 import argparse
@@ -33,6 +34,25 @@ def planificar(op_spec, leer_ficha, construir_fichas=None):
             acciones.append({"tipo": "omitida", "ficha": fid, "motivo": "el texto actual no es el esperado (cambió después de la auditoría)"})
         else:
             acciones.append({"tipo": "reemplazar", "ficha": fid, "titulo": r["titulo"], "texto": r["texto"], "antes": actual})
+    for fid, c in (op_spec.get("sustituir") or {}).items():
+        # cambios puntuales «viejo -> nuevo» dentro del texto actual (sin tocar el resto de la ficha ni su título)
+        actual = leer_ficha(fid)
+        if actual is None:
+            acciones.append({"tipo": "omitida", "ficha": fid, "motivo": "la ficha no existe"})
+            continue
+        texto, faltan = actual, []
+        for viejo, nuevo in c["cambios"]:
+            if viejo in texto:
+                texto = texto.replace(viejo, nuevo)
+            elif nuevo not in texto:
+                faltan.append(viejo[:60])
+        if faltan:
+            acciones.append({"tipo": "omitida", "ficha": fid, "motivo": "no se encuentra el texto esperado: " + " | ".join(faltan)})
+        elif texto == actual:
+            acciones.append({"tipo": "sin_cambio", "ficha": fid})
+        else:
+            acciones.append({"tipo": "reemplazar", "ficha": fid, "titulo": None, "texto": texto, "antes": actual,
+                             "n_cambios": sum(1 for v, _ in c["cambios"] if v in actual)})
     for fid, c in (op_spec.get("crear") or {}).items():
         actual = leer_ficha(fid)
         acciones.append({"tipo": "sin_cambio", "ficha": fid} if actual is not None and hash_texto(actual) == hash_texto(c["texto"])
@@ -59,7 +79,10 @@ def aplicar_acciones(db, coleccion, bloque, tema, acciones):
             db.collection(COL_BACKUP).document(f"{coleccion}__{bloque}__{tema}__{a['ficha']}".replace(" ", "_")).set(
                 {"coleccion": coleccion, "bloque": bloque, "tema": tema, "sub": a["ficha"], "texto_anterior": a["antes"], "fecha": fecha})
         if a["tipo"] == "reemplazar":
-            subs.document(a["ficha"]).update({"titulo": a["titulo"], "texto": a["texto"], "fecha_actualizacion": fecha})
+            cambios = {"texto": a["texto"], "fecha_actualizacion": fecha}
+            if a["titulo"] is not None:
+                cambios["titulo"] = a["titulo"]
+            subs.document(a["ficha"]).update(cambios)
         else:
             subs.document(a["ficha"]).set({"titulo": a["titulo"], "texto": a["texto"], "fuente": a["fuente"], "fecha_ingesta": fecha})
         n += 1
@@ -96,7 +119,8 @@ def main():
             if a["tipo"] in ("omitida",):
                 print(f"   ! {a['ficha']}: {a['motivo']}", flush=True)
             elif a["tipo"] in ("reemplazar", "crear"):
-                print(f"   - {a['tipo']} {a['ficha']} «{a['titulo'][:70]}» ({len(a['texto'])} caracteres)", flush=True)
+                print(f"   - {a['tipo']} {a['ficha']} «{(a['titulo'] or '(título sin cambios)')[:70]}» ({len(a['texto'])} caracteres"
+                      + (f", {a['n_cambios']} cambios puntuales" if a.get("n_cambios") else "") + ")", flush=True)
         if args.aplicar:
             total += aplicar_acciones(db, coleccion, spec["bloque"], spec["tema"], acciones)
     print(f"✅ {total} fichas escritas" if args.aplicar else "Vista previa: no se ha escrito nada")

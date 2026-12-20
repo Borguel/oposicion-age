@@ -80,11 +80,27 @@ una reforma y el art. 23 del Reglamento del Congreso. Quedan unos 50 casos a man
   anteriores tenían frases distintas y una errata, «reresentado»): 18 fichas (`backup_actualizacion_fichas_propias`).
 - **Reglamento del Registro Civil (1958):** 380 de los 395 preceptos vigentes están y ninguno difiere del consolidado.
 
+## Cuarta ronda: segunda tanda de documentos (20-12-2026)
+- **Modificaciones de los programas:** el BOE no recoge ninguna corrección ni modificación posterior de los programas de la convocatoria AGE (BOE-A-2026-24839) ni de la de
+  Justicia (BOE-A-2025-27053; las órdenes de 2026 son de listas, tribunales y sedes). Los enunciados guardados (ya alineados) siguen siendo los vigentes.
+- **7 Instrucciones de la DGSJFP (Registro Civil):** las 24 fichas por oposición se cotejaron con el texto consolidado vigente del BOE: el BOE está contenido al 99-100 % en lo guardado
+  (incluidas las modificaciones: apartado 3 y apartado 11 del anexo de la de 16-09-2021, art. 4 de la de 3-06-2021 y directriz 7.IV de la de 25-10-2022). Ninguna está derogada.
+  Nota para el estudio: el derecho de opción de la Instrucción de 25-10-2022 tenía un plazo que venció en octubre de 2025 (queda la salvedad de las citas telemáticas).
+- **Atención al público:** los datos del contenido propio (RD 208/1996 arts. 1-9, funciones de atención, información general/particular, canales, 060, PAGe, sede/portal) coinciden con
+  el RD 208/1996 consolidado, la Carta de Servicios 2026-2029 y la Guía de acceso a la información pública (plazos de 1 mes ampliable a 2, 10 días de subsanación, 15 días a terceros,
+  reclamación ante el Consejo de Transparencia). Añadida la ficha propia «Carta de Servicios de Atención a la Ciudadanía (SGTAC) 2026-2029» en AGE y Auxiliar (tema 1 del bloque II).
+  La nota (*) del art. 6 (Comisión Interministerial suprimida por el RD 776/2011) se conserva a propósito.
+- **Ofimática (contraste con las páginas de Microsoft aportadas):** corregidos fallos en Explorador (Seleccionar todo es Ctrl+A, no Ctrl+E; la vista «Mosaicos» sí existe en Windows 11;
+  «Inicio» muestra Acceso rápido/Favoritos/Reciente y «Anclar a Inicio» no es la opción del Explorador; barra de comandos incompleta; erratas «archzip» y «seborra»), Word (atajo de
+  hipervínculo contradictorio; atajo duplicado de salto de sección), Excel (atajos en español: Ctrl+N negrita, Ctrl+K cursiva, Ctrl+G guardar; nombres de error en español #¡DIV/0!, #¿NOMBRE?…) y
+  Access (tipos «Autonumeración» y «Fecha y hora»; atajos en español; atajo del Generador). Aplicable en AGE, Auxiliar y Tramitación (`especificaciones_temario/correccion_ofimatica_2026.py`).
+  Límite: las páginas de Microsoft no recogen todos los atajos del Office en español, así que quedan sin contrastar los más raros (p. ej. sangría francesa en Word, Ctrl+Mayús+W).
+
 ## Pendiente (lo que sigue sin revisar)
 1. (Cerrado el 20-12) Textos de la UE y Carta de Derechos: cotejados y corregidos.
 2. Revisar a mano los ~50 casos y las ~200 fichas que solo contienen notas de artículos derogados.
 3. Depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
 4. Lectura completa del contenido propio restante (ofimática ≈330.000 caracteres, atención al público, Registro Civil, documentos de Justicia): hasta ahora solo se
    comprobó la cobertura de epígrafes y las versiones (Windows 11/Microsoft 365).
-5. Contrastar los datos del contenido propio de atención al público con la Carta de Servicios 2026-2029 y el RD 208/1996.
+5. (Cerrado el 20-12) Atención al público contrastada con la Carta de Servicios 2026-2029, el RD 208/1996 y la Guía de acceso.
 6. Las Rozas: 2.º ejercicio (Word/Excel) lo investiga el dueño.
