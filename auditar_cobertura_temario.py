@@ -27,7 +27,7 @@ MIN_FICHA = 150
 _SUFIJO = r"(?:bis|ter|qu[aá]ter|quinquies|sex[t]?ies|septies|octies|nonies|decies|undecies|duodecies)"
 # Cabeceras de precepto: SOLO con «Artículo»/«Disposición» en mayúscula inicial y el número seguido de punto (no «artículo 26.1 de la ley…»,
 # que es una cita en mitad de una frase que ha caído al principio de línea).
-_ART_LINEA = re.compile(rf"(?m)^[ \t]*(?:Art[íi]culo|ART[ÍI]CULO)\s+(\d+(?:\s*{_SUFIJO})?)[ \t]*(?:\.(?!\d)|$)")
+_ART_LINEA = re.compile(rf"(?m)^[ \t]*(?:Art[íi]culo|ART[ÍI]CULO|Art\.?)\s+(\d+(?:\s*{_SUFIJO})?)[ \t]*(?:\.(?!\d)|$)")
 _ART_PALABRA = re.compile(r"(?m)^[ \t]*(?:Art[íi]culo|ART[ÍI]CULO)\s+([a-záéíóúü]+(?:\s+y\s+[a-záéíóúü]+)?(?:\s+(?:bis|ter|qu[aá]ter))?)[ \t]*(?:\.(?!\d)|$)")
 _DISP_LINEA = re.compile(r"(?m)^[ \t]*((?:Disposici[oó]n|DISPOSICI[ÓO]N)\s+(?:adicional|transitoria|derogatoria|final|ADICIONAL|TRANSITORIA|DEROGATORIA|FINAL)\s+[\wáéíóúüÁÉÍÓÚ]+(?:\s+(?:bis|ter))?)[ \t]*(?:\.(?!\d)|$)")
 _NORMA_TITULO = re.compile(
@@ -231,7 +231,7 @@ def preceptos_boe(xml_texto, hoy=None):
         titulo = (b.get("titulo") or "").strip()
         if b.get("tipo") not in ("precepto", None) and not re.match(r"^(Art|Disposici)", titulo, re.I):
             continue
-        m = re.match(r"^Art[íi]culos?\s+(.*)$", titulo, re.I)
+        m = re.match(r"^Art(?:[íi]culos?|s?\.?)\s+(.*)$", titulo, re.I)  # «Artículo 5», «Art 5» (normas antiguas), «Art. 5»
         if m:
             clave = etiqueta_articulo(re.sub(r"\.$", "", m.group(1)))
             clave = f"art:{clave}" if clave else None

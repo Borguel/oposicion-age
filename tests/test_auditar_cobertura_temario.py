@@ -91,3 +91,10 @@ def test_elige_la_version_vigente_aunque_el_boe_no_las_de_ordenadas():
     </bloque></texto></data></response>"""
     assert "padres" in a.preceptos_boe(xml, hoy="20261220")["art:1"]["texto"]
     assert "futuro" in a.preceptos_boe(xml, hoy="20310101")["art:1"]["texto"]
+
+
+def test_normas_antiguas_con_titulo_art_n():
+    xml = """<response><data><texto><bloque id="a1" tipo="precepto" titulo="Art 1"><version fecha_publicacion="19890101" fecha_vigencia="19890102"><p>Art. 1. Concepto de los anticipos de caja fija en la administración.</p></version></bloque></texto></data></response>"""
+    assert set(a.preceptos_boe(xml, hoy="20261220")) == {"art:1"}
+    g = a.preceptos_guardados([{"texto": "Art. 1. Concepto de los anticipos de caja fija en la administración.\nArt. 2. Otro artículo distinto del anterior."}])
+    assert set(g) == {"art:1", "art:2"}
