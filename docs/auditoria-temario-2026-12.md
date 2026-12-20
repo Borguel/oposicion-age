@@ -111,9 +111,9 @@ Revisados uno a uno. No eran 50 fallos iguales, y el análisis destapó dos defe
   Avisos que se dejan: AGE RDLeg 8/2015 arts. 207 y 210 (tablas recolocadas) y RDLeg 8/2015 DT 7.ª/16.ª/18.ª (tablas): revisar a mano.
 - **Falsos positivos (texto correcto).** LO 1/2025 (arts. 1 y 20-24: son reformas y lo guardado incluye el texto citado entre comillas; el art. 4 guardado es de otra ley),
   RD 887/2006 (disposiciones citadas en una lista), Ley 11/2022 DF 1.ª, expropiación arts. 40/89 (palabra partida en el borde de ficha) y las notas «(*)» del propio BOE.
-  El detector se afinó (notas y textos citados ya no cuentan como cambio; una cabecera sin cuerpo no es un precepto guardado). Alterados en la auditoría en vivo: de 76 a 44, casi
-  todos esos falsos positivos.
-- **Guiones blandos invisibles** (U+00AD, ≈545 en fichas heredadas): herramienta `limpiar_guiones_blandos_temario.py` (vista previa y copia).
+  El detector se afinó (notas y textos citados ya no cuentan como cambio; una cabecera sin cuerpo no es un precepto guardado). Alterados en la auditoría en vivo: de 76 a 8 (tras corregir y afinar el detector). De esos 8, 5 son falsos positivos conocidos
+  (LO 1/2025 art. 4 ×3, Ley 11/2022 DF 1.ª, expropiación 40/89) y 2 quedan para revisar a mano: RDLeg 2/2015 art. 11 (contrato formativo: redacción distinta y cortada) y RDLeg 8/2015 art. 144.
+- **Guiones blandos invisibles** (U+00AD): 76 en 76 fichas, quitados con `limpiar_guiones_blandos_temario.py` (`backup_limpieza_guiones_blandos_temario`).
 
 ## Pendiente (lo que sigue sin revisar)
 1. (Cerrado el 20-12) Textos de la UE y Carta de Derechos: cotejados y corregidos.
