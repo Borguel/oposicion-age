@@ -19,6 +19,10 @@ on:
       precepto:
         description: "p. ej. art:11 o disp:disposicion adicional novena"
         required: true
+      ancla_web:
+        description: "Opcional: ancla del bloque en la web del BOE (a207, dtseptima…) para comparar con las tablas"
+        required: false
+        default: ""
 
 jobs:
   diagnosticar:
@@ -40,4 +44,5 @@ jobs:
           TEMA: ${{ github.event.inputs.tema }}
           NORMA: ${{ github.event.inputs.norma }}
           PRECEPTO: ${{ github.event.inputs.precepto }}
-        run: python diagnosticar_precepto.py "$OP" "$BLOQUE" "$TEMA" "$NORMA" "$PRECEPTO"
+          ANCLA: ${{ github.event.inputs.ancla_web }}
+        run: python diagnosticar_precepto.py "$OP" "$BLOQUE" "$TEMA" "$NORMA" "$PRECEPTO" ${ANCLA:+"$ANCLA"}

@@ -93,7 +93,18 @@ def flask_app():
 
 @pytest.fixture
 def client(flask_app):
-    return flask_app.test_client()
+    # Respuestas SIEMPRE buffered: las rutas SSE (p. ej. /resumir-pdf) arrancan un hilo de fondo al consumir la respuesta; si el test la leyera
+    # DESPUÉS de parar sus parches (patrón `finally: parche.stop()` + `resp.get_data()`), en un runner lento el hilo llamaría a la función real
+    # (CI del 20-12-2026: test_resumir_pdf_override_manual_* falló de forma intermitente). Con buffered=True la respuesta entera se consume dentro de la llamada.
+    cliente = flask_app.test_client()
+    abrir = cliente.open
+
+    def abrir_buffered(*args, **kwargs):
+        kwargs.setdefault("buffered", True)
+        return abrir(*args, **kwargs)
+
+    cliente.open = abrir_buffered
+    return cliente
 
 
 @pytest.fixture
