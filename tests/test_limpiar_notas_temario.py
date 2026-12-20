@@ -53,3 +53,14 @@ def test_procesar_preview_no_escribe_y_aplicar_hace_copia(monkeypatch):
     ln.procesar(DB(), "Temario X", aplicar=True)
     assert "Ref. BOE" not in store["f1"]["texto"] and len(copias) == 1
     assert store["f3"]["texto"] == NOTA  # la ficha que quedaría vacía no se toca
+
+
+def test_conserva_notas_con_efecto_pendiente():
+    pendiente = "Se modifica el apartado 1 por el art. 2 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936 Téngase en cuenta que esta modificación no será de aplicación hasta que se apruebe el desarrollo."
+    texto = "Artículo 7. Los plazos se cuentan por días hábiles salvo disposición en contrario.\n" + pendiente + "\n" + NOTA
+    limpio, quitadas = ln.analizar_texto(texto)
+    assert pendiente in limpio and NOTA not in limpio and len(quitadas) == 1
+    assert ln.notas_conservadas(texto) == [pendiente]
+    # el comportamiento por defecto (generador, Las Rozas) no cambia: quita ambas
+    import boe_texto
+    assert "no será de aplicación" not in boe_texto.quitar_notas_consolidadas(texto)

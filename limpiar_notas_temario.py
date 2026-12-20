@@ -26,9 +26,15 @@ MAX_REDUCCION = 0.5  # una ficha que perdería más de esta fracción de su text
 def analizar_texto(texto):
     """(texto_limpio, lineas_quitadas) de una ficha."""
     texto = texto or ""
-    limpio = boe_texto.quitar_notas_consolidadas(texto)
-    quitadas = [ln.strip() for ln in texto.split("\n") if ln.strip() and boe_texto._NOTA_CONSOLIDADA.match(ln.strip())]
+    limpio = boe_texto.quitar_notas_consolidadas(texto, conservar_efecto_pendiente=True)
+    quitadas = [ln.strip() for ln in texto.split("\n") if ln.strip() and boe_texto.es_nota_consolidada(ln, conservar_efecto_pendiente=True)]
     return limpio, quitadas
+
+
+def notas_conservadas(texto):
+    """Líneas que parecen nota pero avisan de un efecto pendiente: se conservan y se listan en la vista previa."""
+    return [ln.strip() for ln in (texto or "").split("\n")
+            if boe_texto.es_nota_consolidada(ln) and not boe_texto.es_nota_consolidada(ln, conservar_efecto_pendiente=True)]
 
 
 def es_seguro(original, limpio):
@@ -45,12 +51,16 @@ def recorrer(db, coleccion):
 
 
 def procesar(db, coleccion, aplicar=False):
-    informe = {"fichas": 0, "afectadas": 0, "lineas": 0, "caracteres": 0, "omitidas_por_seguridad": [], "ejemplos": [], "por_tema": {}}
+    informe = {"fichas": 0, "afectadas": 0, "lineas": 0, "caracteres": 0, "omitidas_por_seguridad": [], "ejemplos": [], "conservadas": 0, "ejemplos_conservadas": [], "por_tema": {}}
     fecha = datetime.utcnow().isoformat()
     for bloque, tema, ref, fid, datos in recorrer(db, coleccion):
         informe["fichas"] += 1
         original = datos.get("texto") or ""
         limpio, quitadas = analizar_texto(original)
+        for ln_cons in notas_conservadas(original):
+            informe["conservadas"] += 1
+            if len(informe["ejemplos_conservadas"]) < 8:
+                informe["ejemplos_conservadas"].append({"ficha": f"{bloque}/{tema}/{fid}", "linea": ln_cons[:260]})
         if not quitadas or limpio == original.strip():
             continue
         ruta = f"{bloque}/{tema}/{fid}"
@@ -91,10 +101,10 @@ def main():
         informe[clave] = {"coleccion": coleccion, **procesar(db, coleccion, aplicar=args.aplicar)}
         r = informe[clave]
         print(f"{clave}: {r['fichas']} fichas, {r['afectadas']} con notas ({r['lineas']} líneas, {r['caracteres']} caracteres), "
-              f"{len(r['omitidas_por_seguridad'])} omitidas por seguridad" + (" -> LIMPIADAS" if args.aplicar else " (vista previa)"))
+              f"{len(r['omitidas_por_seguridad'])} omitidas por seguridad, {r['conservadas']} notas conservadas por efecto pendiente" + (" -> LIMPIADAS" if args.aplicar else " (vista previa)"))
     with open("preview_limpiar_notas_temario.json", "w", encoding="utf-8") as f:
         json.dump(informe, f, ensure_ascii=False, indent=2)
-    print(json.dumps({k: {"ejemplos": v["ejemplos"], "omitidas": v["omitidas_por_seguridad"][:10]} for k, v in informe.items()}, ensure_ascii=False, indent=2))
+    print(json.dumps({k: {"conservadas": v["ejemplos_conservadas"], "omitidas": v["omitidas_por_seguridad"][:10]} for k, v in informe.items()}, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

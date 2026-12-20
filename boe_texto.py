@@ -202,9 +202,22 @@ _NOTA_CONSOLIDADA = re.compile(
     re.I)
 
 
-def quitar_notas_consolidadas(texto):
-    """Quita las líneas de historia legislativa que el BOE añade a cada artículo del texto consolidado. Solo toca líneas
-    que EMPIEZAN como una de esas notas, así que el articulado no se ve afectado."""
-    lineas = [ln for ln in (texto or "").split("\n") if not _NOTA_CONSOLIDADA.match(ln.strip())]
-    return "\n".join(lineas).strip()
+# Notas que avisan de un efecto FUTURO o pendiente («esta modificación no será de aplicación hasta…»): pueden interesar al opositor.
+_EFECTO_PENDIENTE = re.compile(r"no\s+ser[áa]\s+de\s+aplicaci|entrar[áa]\s+en\s+vigor|surtir[áa]\s+efectos|producir[áa]\s+efectos|hasta\s+que\b", re.I)
 
+
+def es_nota_consolidada(linea, conservar_efecto_pendiente=False):
+    """¿La línea es una nota de historia legislativa del BOE? Con `conservar_efecto_pendiente`, las que avisan de un efecto
+    futuro o pendiente NO cuentan como nota (se conservan)."""
+    linea = linea.strip()
+    if not _NOTA_CONSOLIDADA.match(linea):
+        return False
+    return not (conservar_efecto_pendiente and _EFECTO_PENDIENTE.search(linea))
+
+
+def quitar_notas_consolidadas(texto, conservar_efecto_pendiente=False):
+    """Quita las líneas de historia legislativa que el BOE añade a cada artículo del texto consolidado. Solo toca líneas
+    que EMPIEZAN como una de esas notas, así que el articulado no se ve afectado. Con `conservar_efecto_pendiente=True`
+    se respetan las notas que avisan de una reforma aún no aplicable."""
+    lineas = [ln for ln in (texto or "").split("\n") if not es_nota_consolidada(ln, conservar_efecto_pendiente)]
+    return "\n".join(lineas).strip()
