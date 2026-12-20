@@ -53,3 +53,12 @@ def test_las_operaciones_apuntan_a_temas_existentes_y_con_hash():
         assert o["op"] in oposiciones.OPOSICIONES
         for r in (o.get("reemplazar") or {}).values():
             assert len(r["hash_antes"]) == 12
+
+
+def test_carta_de_derechos_oficial_estructura_y_derechos_completos():
+    import re
+    from especificaciones_temario import actualizacion_carta_derechos as c
+    assert len(c.OPERACIONES) == 3 and all(len(o["reemplazar"]) == 6 for o in c.OPERACIONES)
+    todos = "\n".join(c.TEXTOS.values())
+    assert [int(n) for n in re.findall(r"(?m)^(\d+)\.-", todos)][:41] == list(range(1, 42))  # los 41 derechos, en orden
+    assert "representado" in todos and "reresentado" not in todos
