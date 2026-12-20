@@ -1,0 +1,43 @@
+name: Diagnosticar un precepto del temario frente al BOE (solo lectura)
+
+# Muestra cómo está guardado un artículo (dónde empieza y acaba, qué hay en la ficha siguiente) y en qué palabras difiere del texto vigente del BOE. No escribe nada.
+on:
+  workflow_dispatch:
+    inputs:
+      op:
+        description: "Clave de la oposición (p. ej. GACE)"
+        required: true
+      bloque:
+        description: "p. ej. bloque_05"
+        required: true
+      tema:
+        description: "p. ej. tema_07"
+        required: true
+      norma:
+        description: "Inicio del título de la norma tal como está guardado"
+        required: true
+      precepto:
+        description: "p. ej. art:11 o disp:disposicion adicional novena"
+        required: true
+
+jobs:
+  diagnosticar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Diagnosticar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          OP: ${{ github.event.inputs.op }}
+          BLOQUE: ${{ github.event.inputs.bloque }}
+          TEMA: ${{ github.event.inputs.tema }}
+          NORMA: ${{ github.event.inputs.norma }}
+          PRECEPTO: ${{ github.event.inputs.precepto }}
+        run: python diagnosticar_precepto.py "$OP" "$BLOQUE" "$TEMA" "$NORMA" "$PRECEPTO"
