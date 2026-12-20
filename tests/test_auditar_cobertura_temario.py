@@ -89,8 +89,17 @@ def test_elige_la_version_vigente_aunque_el_boe_no_las_de_ordenadas():
     <version fecha_publicacion="20150722" fecha_vigencia="20151001"><p>Artículo 1. Los padres que pretendan algo concreto aquí mismo.</p></version>
     <version fecha_publicacion="20300101" fecha_vigencia="20300102"><p>Artículo 1. Texto futuro que aún no rige para nadie.</p></version>
     </bloque></texto></data></response>"""
-    assert "padres" in a.preceptos_boe(xml, hoy="20261220")["art:1"]["texto"]
+    assert "progenitores" in a.preceptos_boe(xml, hoy="20261220")["art:1"]["texto"]  # la última publicada que ya rige
     assert "futuro" in a.preceptos_boe(xml, hoy="20310101")["art:1"]["texto"]
+
+
+def test_una_version_con_vigencia_posterior_pero_publicada_antes_no_gana():
+    # caso real (RDLeg 8/2015 art. 279): la versión de 2023 con vigencia 1-6-2024 quedó sin efecto por normas publicadas después
+    xml = """<response><data><texto><bloque id="a1" tipo="precepto" titulo="Artículo 279">
+    <version fecha_publicacion="20231220" fecha_vigencia="20240601"><p>Artículo 279. Versión breve de 2023 que no llegó a regir.</p></version>
+    <version fecha_publicacion="20240522" fecha_vigencia="20240523"><p>Artículo 279. Versión vigente de mayo de 2024 con el texto completo.</p></version>
+    </bloque></texto></data></response>"""
+    assert "vigente de mayo" in a.preceptos_boe(xml, hoy="20261220")["art:279"]["texto"]
 
 
 def test_normas_antiguas_con_titulo_art_n():
@@ -105,3 +114,10 @@ def test_alias_de_normas_sin_numero_en_el_titulo():
     assert a.resolver_boe_id("Resolución de 24 de febrero de 1982 por la que se ordena la publicación del Reglamento del Congreso") == "BOE-A-1982-5196"
     assert a.resolver_boe_id("Texto refundido del Reglamento del Senado aprobado por la Mesa") == "BOE-A-1994-10830"
     assert a.resolver_boe_id("Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo") == "BOE-A-2019-7414"
+
+
+def test_el_guion_blando_no_parte_las_palabras():
+    assert a.palabras("artícu\u00adlo 13 de la Ley") == a.palabras("artículo 13 de la Ley")
+    xml = ('<texto><bloque id="a1" tipo="precepto" titulo="Artículo 1"><version fecha_vigencia="20200101">'
+           '<p class="articulo">Artículo 1. Objeto</p><p>El presente artícu\u00adlo regula los plazos aplicables a todos los procedimientos.</p></version></bloque></texto>')
+    assert "\u00ad" not in a.preceptos_boe(xml)["art:1"]["texto"]

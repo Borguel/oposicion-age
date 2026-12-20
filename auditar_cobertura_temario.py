@@ -51,7 +51,7 @@ def _sin_acentos(s):
 
 def palabras(texto):
     """Palabras normalizadas (minúsculas, sin acentos ni signos): lo único que se compara con el BOE."""
-    return re.findall(r"[a-z0-9ñ]+", _sin_acentos((texto or "")).lower())
+    return re.findall(r"[a-z0-9ñ]+", _sin_acentos((texto or "").replace("\u00ad", "")).lower())  # el guion blando (invisible) parte palabras
 
 
 def _shingles(pal, n=4):
@@ -71,7 +71,7 @@ def similitud(a, b):
 
 
 def _tokens_con_posicion(texto):
-    return [(m.group(0), m.start()) for m in re.finditer(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9]+", texto or "")]
+    return [(m.group(0).replace("\u00ad", ""), m.start()) for m in re.finditer(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9\u00ad]+", texto or "")]
 
 
 def fragmento_distinto(a, b, ancho=170):
@@ -235,9 +235,11 @@ def _parrafos_vigentes(nodo):
 
 
 def _version_vigente(versiones, hoy):
-    """De las versiones de un bloque (el BOE NO las da ordenadas), la de mayor fecha de vigencia que ya haya entrado en vigor."""
+    """De las versiones de un bloque (el BOE NO las da ordenadas), la última PUBLICADA que ya esté en vigor. Contrastado el 20-12-2026 con el texto
+    consolidado de la web del BOE en 121 bloques donde las reglas «mayor fecha de vigencia» y «última de la lista» discrepaban: acierta «última publicada»
+    en 120 (la de mayor vigencia fallaba en 50: p. ej. una versión con vigencia 1-6-2024 que una norma posterior dejó sin efecto)."""
     ya = [v for v in versiones if (v.get("fecha_vigencia") or "00000000") <= hoy]
-    return max(ya or versiones, key=lambda v: (v.get("fecha_vigencia") or "", v.get("fecha_publicacion") or ""))
+    return max(ya or versiones, key=lambda v: (v.get("fecha_publicacion") or "", v.get("fecha_vigencia") or ""))
 
 
 def preceptos_boe(xml_texto, hoy=None):
@@ -262,7 +264,7 @@ def preceptos_boe(xml_texto, hoy=None):
             continue
         v = _version_vigente(versiones, hoy)
         # las notas «nota_pie» son historia legislativa del BOE, no texto de la norma (en lo guardado ya se quitan)
-        texto = "\n".join(_parrafos_vigentes(v))
+        texto = "\n".join(_parrafos_vigentes(v)).replace("\u00ad", "")  # guiones blandos del BOE: invisibles pero parten las palabras
         texto = boe_texto.quitar_notas_consolidadas(texto, conservar_efecto_pendiente=True)
         salida[clave] = {"titulo": titulo, "texto": texto, "derogado": boe_texto.esta_derogado(texto) or len(palabras(texto)) < 3}
     return salida
