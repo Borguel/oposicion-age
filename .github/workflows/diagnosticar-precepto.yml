@@ -45,4 +45,5 @@ jobs:
           NORMA: ${{ github.event.inputs.norma }}
           PRECEPTO: ${{ github.event.inputs.precepto }}
           ANCLA: ${{ github.event.inputs.ancla_web }}
+          DIAG_COLA_COMPLETA: "1"
         run: python diagnosticar_precepto.py "$OP" "$BLOQUE" "$TEMA" "$NORMA" "$PRECEPTO" ${ANCLA:+"$ANCLA"}

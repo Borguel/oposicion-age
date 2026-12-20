@@ -63,3 +63,20 @@ def test_forzar_no_toca_un_texto_que_es_otro_articulo():
     fichas = _fichas("Artículo 1. Otra cosa.\nTexto completamente distinto que no tiene nada que ver con el artículo vigente de la norma.")
     acc, man = c.planificar_norma(fichas, BOE, CTX, forzar={"AGE/b/t/art:1"})
     assert acc == [] and man
+
+
+def test_forzar_con_ancla_web_trae_la_tabla_y_retira_la_cabeza_desplazada():
+    web = ("Artículo 1. Objeto.\nEsta ley regula las edades según el siguiente cuadro:\nAño | Edad\n2013 | 65 años.\n2014 | 65 años y 1 mes.\n2015 | 65 años y 2 meses.\n"
+           "2016 | 65 años y 4 meses.\n2017 | 65 años y 5 meses.\n2018 | 65 años y 6 meses.\n2019 | 65 años y 8 meses.\n2020 | 65 años y 10 meses.\n"
+           "La edad final se aplicará gradualmente teniendo en cuenta la más elevada de las establecidas para cada año en el cuadro anterior.")
+    corto = "Artículo 1. Objeto.\nEsta ley regula las edades según el siguiente cuadro:\nAño Edad 2013 65 años.\n2014 65 años y 1 mes."
+    # la tabla restante quedó desplazada al principio de la ficha siguiente, antes de la cabecera del artículo 2
+    desplazado = ("2015 65 años y 2 meses.\n2016 65 años y 4 meses.\n2017 65 años y 5 meses.\n2018 65 años y 6 meses.\n2019 65 años y 8 meses.\n2020 65 años y 10 meses.\n"
+                  "La edad final se aplicará gradualmente teniendo en cuenta la más elevada de las establecidas para cada año en el cuadro anterior.\n")
+    fichas = _fichas(corto, desplazado + "Artículo 2. Ámbito.\nSe aplica a todas las oficinas del territorio nacional.")
+    acc, _ = c.planificar_norma(fichas, BOE, CTX, forzar={"AGE/b/t/art:1": "a1"}, web_de=lambda bid, ancla: web)
+    assert len(acc) == 1 and acc[0]["retirar"] and acc[0]["retirar"]["ficha"] == "f1"
+    ed = c._ediciones(acc)
+    nuevo0, _, _ = c.aplicar_texto(fichas[0]["texto"], ed[("AGE", "b", "t", "f0")])
+    nuevo1, _, _ = c.aplicar_texto(fichas[1]["texto"], ed[("AGE", "b", "t", "f1")])
+    assert "2020 | 65 años y 10 meses." in nuevo0 and nuevo1.strip().startswith("Artículo 2")

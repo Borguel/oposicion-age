@@ -14,9 +14,9 @@ on:
           - preview
           - aplicar
       forzar:
-        description: "Opcional: OP/bloque/tema/art:N (separados por comas) a sustituir por el texto vigente aunque no estén cortados"
+        description: "Opcional: OP/bloque/tema/precepto[=ancla_web] (separados por comas) a sustituir por el texto vigente (con ancla: de la web del BOE, con sus tablas)"
         required: false
-        default: "GACE/bloque_06/tema_08/art:144"
+        default: "GACE/bloque_06/tema_08/disp:disposicion transitoria septima=dtseptima,GACE/bloque_06/tema_08/disp:disposicion transitoria decimosexta=dtdecimosexta"
       oposiciones:
         description: "Opcional: claves separadas por comas (p. ej. AGE,GACE). Vacío = todas menos Metro"
         required: false

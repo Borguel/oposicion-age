@@ -16,6 +16,7 @@ from datetime import datetime
 
 import auditar_cobertura_temario as aud
 import boe_texto
+import boe_web
 import cargar_temario_gace_iii1 as base
 import refrescar_articulos_temario as ref
 from oposiciones import OPOSICIONES
@@ -64,6 +65,26 @@ def buscar_continuacion(fichas, idx_origen, resto):
     return None
 
 
+def _cabeza_desplazada(fichas, idx_origen, texto_nuevo, minimo=0.9, min_palabras=40):
+    """Cabeza de OTRA ficha de la norma (hasta su primera cabecera de precepto) que ya está entera dentro de `texto_nuevo`: es un trozo del mismo precepto que
+    quedó desplazado (p. ej. la tabla de una disposición pegada a la ficha de otra). Devuelve el dato de retirada o None."""
+    ref_sh = aud._shingles_por_parrafo(texto_nuevo)
+    for j, f in enumerate(fichas):
+        if j == idx_origen:
+            continue
+        cortes = ref.segmentos(f["texto"])
+        if not cortes or cortes[0][0] <= 0:
+            continue
+        cabeza = f["texto"][:cortes[0][0]]
+        pal = aud.palabras(cabeza)
+        if len(pal) < min_palabras:
+            continue
+        sh = aud._shingles_por_parrafo(cabeza)
+        if len(sh & ref_sh) / max(len(sh), 1) >= minimo:
+            return {"ficha": f["id"], "palabras": len(pal), "hash_antes": ref._h(cabeza), "texto": cabeza.strip()[:200], "_ini": 0, "_fin": len(cabeza)}
+    return None
+
+
 def _en_medio_de_otra_ficha(fichas, idx_origen, resto, n=8):
     """¿Aparecen las primeras `n` palabras de lo que falta dentro de otra ficha de la norma (no al principio)?"""
     clave = " ".join(resto[:n])
@@ -73,7 +94,7 @@ def _en_medio_de_otra_ficha(fichas, idx_origen, resto, n=8):
     return False
 
 
-def planificar_norma(fichas, boe, ctx, forzar=()):
+def planificar_norma(fichas, boe, ctx, forzar=(), web_de=None):
     """Acciones de UNA norma de un tema. Devuelve (acciones, manuales). `forzar`: claves «OP/bloque/tema/precepto» que se sustituyen por el texto
     vigente aunque no sean un prefijo del BOE (artículo reformado que queda dentro de una sola ficha y que el refresco no pudo tocar)."""
     acciones, manuales = [], []
@@ -82,12 +103,27 @@ def planificar_norma(fichas, boe, ctx, forzar=()):
         for ini, fin, clave in ref.segmentos(texto):
             if clave not in boe or boe[clave]["derogado"]:
                 continue
-            if f"{ctx['op']}/{ctx['bloque']}/{ctx['tema']}/{clave}" in forzar:
+            clave_completa = f"{ctx['op']}/{ctx['bloque']}/{ctx['tema']}/{clave}"
+            if clave_completa in forzar:
                 antes = texto[ini:fin]
-                if aud.similitud(boe[clave]["texto"], antes)[0] >= 0.8:  # es el mismo artículo (reformado), no otro
-                    acciones.append({**ctx, "ficha": f["id"], "precepto": clave, "hash_antes": ref._h(antes), "antes": antes.strip()[-200:],
-                                     "palabras_guardadas": len(aud.palabras(antes)), "palabras_boe": len(aud.palabras(boe[clave]["texto"])),
-                                     "_ini": ini, "_fin": fin, "_nuevo": boe[clave]["texto"].strip() + "\n\n", "retirar": None})
+                ancla = forzar[clave_completa] if isinstance(forzar, dict) else ""
+                if ancla:  # texto de la WEB del BOE (trae las tablas con sus cifras; el XML las aplana y pierde los valores)
+                    nuevo_texto = (web_de or boe_web.texto_web)(ctx["boe_id"], ancla)
+                    sim = max(aud.similitud(nuevo_texto or "", antes)) if nuevo_texto else 0
+                    minimo = 0.5
+                else:
+                    nuevo_texto = boe[clave]["texto"]
+                    sim = aud.similitud(nuevo_texto, antes)[0]
+                    minimo = 0.8
+                if nuevo_texto and aud.palabras(nuevo_texto) == aud.palabras(antes):
+                    continue  # ya está igual que el vigente
+                if nuevo_texto and sim >= minimo:  # es el mismo precepto (reformado), no otro
+                    accion = {**ctx, "ficha": f["id"], "precepto": clave, "hash_antes": ref._h(antes), "antes": antes.strip()[-200:],
+                              "palabras_guardadas": len(aud.palabras(antes)), "palabras_boe": len(aud.palabras(nuevo_texto)),
+                              "_ini": ini, "_fin": fin, "_nuevo": nuevo_texto.strip() + "\n\n", "retirar": None}
+                    if ancla:
+                        accion["retirar"] = _cabeza_desplazada(fichas, i, nuevo_texto)
+                    acciones.append(accion)
                 else:
                     manuales.append({**ctx, "precepto": clave, "motivo": "forzado, pero el texto guardado se parece demasiado poco al vigente: revisar a mano"})
                 continue
@@ -130,7 +166,7 @@ def planificar_norma(fichas, boe, ctx, forzar=()):
     return acciones, manuales
 
 
-def planificar(temas, descargar_xml=None, buscar=None, forzar=()):
+def planificar(temas, descargar_xml=None, buscar=None, forzar=(), web_de=None):
     descargar_xml = descargar_xml or aud._descargar_xml
     ids, xmls = {}, {}
     acciones, manuales = [], []
@@ -152,7 +188,7 @@ def planificar(temas, descargar_xml=None, buscar=None, forzar=()):
             if not xmls[boe_id]:
                 continue
             ctx = {"op": t["op"], "bloque": t["bloque"], "tema": t["tema"], "norma": titulo[:150], "boe_id": boe_id}
-            a, m = planificar_norma(fichas, xmls[boe_id], ctx, forzar)
+            a, m = planificar_norma(fichas, xmls[boe_id], ctx, forzar, web_de)
             acciones += a
             manuales += m
     return acciones, manuales
@@ -209,7 +245,7 @@ def main():
     ap.add_argument("--aplicar", action="store_true")
     ap.add_argument("--oposiciones", default="")
     ap.add_argument("--export", default="")
-    ap.add_argument("--forzar", default="", help="«OP/bloque/tema/art:N» separados por comas: sustituir por el texto vigente aunque no esté cortado")
+    ap.add_argument("--forzar", default="", help="«OP/bloque/tema/art:N» o «OP/bloque/tema/art:N=ancla_web» separados por comas: sustituir por el texto vigente (del XML, o de la web del BOE si hay ancla, con sus tablas) aunque no esté cortado")
     args = ap.parse_args()
     if not (args.preview or args.aplicar):
         sys.exit("Indica --preview o --aplicar.")
@@ -224,7 +260,11 @@ def main():
         if db is None:
             sys.exit("Sin credenciales de Firebase.")
         temas = aud.cargar_desde_firestore(db, ops)
-    acciones, manuales = planificar(temas, forzar={e.strip() for e in args.forzar.split(",") if e.strip()})
+    forzar = {}
+    for e in (x.strip() for x in args.forzar.split(",") if x.strip()):
+        clave, _, ancla = e.partition("=")
+        forzar[clave.strip()] = ancla.strip()
+    acciones, manuales = planificar(temas, forzar=forzar)
     print(f"{len(acciones)} artículos a completar, {sum(1 for a in acciones if a.get('retirar'))} con continuación desplazada que se retira, {len(manuales)} avisos")
     with open("preview_completar_articulos_truncados.json", "w", encoding="utf-8") as f:
         json.dump({"acciones": [_publico(a) for a in acciones], "manuales": manuales}, f, ensure_ascii=False, indent=1)
