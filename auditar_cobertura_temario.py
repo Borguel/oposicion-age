@@ -145,6 +145,7 @@ ALIAS_NORMAS = (
     (re.compile(r"^Resoluci[oó]n de 24 de febrero de 1982", re.I), "BOE-A-1982-5196"),   # Reglamento del Congreso de los Diputados
     (re.compile(r"^Texto refundido del Reglamento del Senado", re.I), "BOE-A-1994-10830"),
     (re.compile(r"^Resoluci[oó]n de 13 de mayo de 2019", re.I), "BOE-A-2019-7414"),       # IV Convenio único del personal laboral de la AGE
+    (re.compile(r"^Decreto de 14 de noviembre de 1958", re.I), "BOE-A-1958-18486"),        # Reglamento del Registro Civil (vigente en parte)
 )
 
 

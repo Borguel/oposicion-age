@@ -69,9 +69,19 @@ GACE (temas 24 y 27) no tenía contenido propio sobre planes de acción de Gobie
 **Refresco de artículos (2.ª pasada).** Además de los 185 anteriores, 36 artículos más puestos al día, incluidos 8 del RDLeg 1/2013 (discapacidad) reescritos por
 una reforma y el art. 23 del Reglamento del Congreso. Quedan unos 50 casos a mano (leyes que solo reforman otras, inclusión parcial, artículos partidos).
 
+## Tercera ronda: textos de la UE y Carta de Derechos (PDF oficiales aportados)
+- **TUE y TFUE.** Las fichas heredadas venían de un PDF con palabras partidas («pod rán», «Comisió n», «qu e», «may oría») y cabeceras del DOUE colgadas
+  en mitad de las frases (35 de 47 fichas del TUE y las 67 del TFUE). Reconstruidas con el texto consolidado oficial de EUR-Lex (TUE 15-03-2025, TFUE
+  01-09-2024), conservando exactamente los artículos que tenía cada tema: 129 operaciones en AGE, GACE, Auxiliar, Auxilio, Tramitación y Gestión
+  (`backup_reconstruccion_tratados_ue`). Texto de los artículos en `especificaciones_temario/tratados_ue_consolidados_articulos.json`.
+- **RGPD y Reglamentos (CE) 1896/2006, 805/2004 y (UE) 1215/2012:** coinciden con la versión consolidada (97-99 %). GACE guarda además los considerandos del RGPD
+  (texto oficial del DOUE que el PDF consolidado no incluye).
+- **Carta de Derechos de los Ciudadanos ante la Justicia:** sustituida por el texto íntegro oficial del CGPJ en las 3 oposiciones de Justicia (las fichas
+  anteriores tenían frases distintas y una errata, «reresentado»): 18 fichas (`backup_actualizacion_fichas_propias`).
+- **Reglamento del Registro Civil (1958):** 380 de los 395 preceptos vigentes están y ninguno difiere del consolidado.
+
 ## Pendiente (lo que sigue sin revisar)
-1. Textos de la UE (TUE, TFUE, RGPD, Reglamentos 1896/2006, 805/2004 y 1215/2012) y la Carta de Derechos de los Ciudadanos ante la Justicia: se tienen los enlaces
-   oficiales pero no los textos; hacen falta los PDF (o permitir el acceso a eur-lex.europa.eu) para cotejarlos.
+1. (Cerrado el 20-12) Textos de la UE y Carta de Derechos: cotejados y corregidos.
 2. Revisar a mano los ~50 casos y las ~200 fichas que solo contienen notas de artículos derogados.
 3. Depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
 4. Lectura completa del contenido propio restante (ofimática ≈330.000 caracteres, atención al público, Registro Civil, documentos de Justicia): hasta ahora solo se
