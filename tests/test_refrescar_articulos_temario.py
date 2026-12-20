@@ -75,3 +75,18 @@ def test_segmentos_no_confunde_citas_con_cabeceras():
     texto = "Artículo 5. Título.\nTexto del artículo.\nartículo 26.1 de la Ley Orgánica 2/2012, de 27 de abril.\nMás texto.\n\nArtículo 6. Otro.\nTexto."
     claves = [k for _, _, k in r.segmentos(texto)]
     assert claves == ["art:5", "art:6"]
+
+
+def test_articulo_reescrito_por_una_reforma_se_sustituye_si_conserva_numero_y_titulo():
+    xml = XML.replace("Esta ley regula el procedimiento administrativo común de las administraciones públicas del Estado español.",
+                      "Los poderes públicos impulsarán medidas efectivas y pertinentes para lograr la máxima autonomía personal e inclusión plena.")
+    t = _tema()
+    t["fichas"][0]["texto"] = t["fichas"][0]["texto"].replace(
+        "Esta ley regula el procedimiento administrativo común de las administraciones públicas del Estado español.",
+        "Este proceso se inicia con la detección de deficiencias y continuará hasta la consecución del máximo desarrollo.")
+    acciones, manuales = r.planificar([t], descargar_xml=lambda i: xml, buscar=BUSCAR)
+    assert "art:1" in [a["precepto"] for a in acciones]
+    # mismo cuerpo distinto Y título distinto: sigue a mano
+    t["fichas"][0]["texto"] = t["fichas"][0]["texto"].replace("Artículo 1. Objeto de la ley.", "Artículo 1. Cosa totalmente diferente xyz.")
+    acciones, manuales = r.planificar([t], descargar_xml=lambda i: xml, buscar=BUSCAR)
+    assert "art:1" not in [a["precepto"] for a in acciones]

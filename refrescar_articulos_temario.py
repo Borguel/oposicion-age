@@ -58,6 +58,20 @@ def _empieza_con_cabecera(texto):
     return bool(re.match(r"(?i)^(art[íi]culo\s|disposici[oó]n\s|t[íi]tulo\b|cap[íi]tulo\b|secci[oó]n\b|libro\b|preámbulo|anexo)", t))
 
 
+def _mismo_encabezado(fichas, clave, boe):
+    """¿El artículo guardado lleva el mismo número Y un título parecido al vigente? Entonces es el mismo precepto reescrito por una reforma
+    (aunque el cuerpo cambie mucho) y se puede sustituir con seguridad."""
+    import difflib
+    for f in fichas:
+        for ini, fin, k in segmentos(f["texto"]):
+            if k == clave:
+                guardado = f["texto"][ini:fin].strip().split("\n")[0]
+                vigente = boe[clave]["texto"].strip().split("\n")[0]
+                a, b = aud.palabras(guardado), aud.palabras(vigente)
+                return bool(a and b) and difflib.SequenceMatcher(None, a, b).ratio() >= 0.6
+    return False
+
+
 def planificar_norma(fichas, boe, ctx):
     """Acciones de refresco de UNA norma de un tema. fichas: lista ordenada; boe: preceptos_boe. Devuelve (acciones, manuales)."""
     texto = aud.texto_para_comparar(fichas)
@@ -66,7 +80,7 @@ def planificar_norma(fichas, boe, ctx):
     parcial = "[inclusi" in (ctx.get("norma") or "").lower()
     for d in cmp_["alterados"]:
         clave = d["precepto"]
-        if parcial or d["contencion"] < MIN_CONTENCION:
+        if parcial or (d["contencion"] < MIN_CONTENCION and not _mismo_encabezado(fichas, clave, boe)):
             manuales.append({**ctx, "precepto": clave, "contencion": d["contencion"],
                              "motivo": "norma de inclusión parcial (solo una parte del precepto): revisar a mano" if parcial
                              else "el texto guardado se parece demasiado poco al vigente: revisar a mano"})
