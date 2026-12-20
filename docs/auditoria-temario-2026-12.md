@@ -38,8 +38,21 @@ atención al público, documentos de Justicia) se revisa aparte (ver «Pendiente
 - Orden DSA/819/2020 y órdenes sin artículos numerados (el BOE las publica por apartados).
 - Ver también `docs/documentos-que-faltan-justicia.md` y `docs/cobertura-temario-justicia.md`.
 
-## Pendiente
-- Aplicar (con OK del dueño) el refresco de artículos y la limpieza de cabeceras; repetir la auditoría para comprobar que bajan a cero.
-- Revisar a mano los 64 casos y depurar versiones duplicadas.
-- Leer el contenido propio (no BOE) y contrastar los datos dudosos.
-- Las Rozas: 2.º ejercicio (Word/Excel) lo investiga el dueño.
+## Aplicado el 20-12-2026 (con OK del dueño, con copia de seguridad)
+- Cabeceras de PDF: 1.797 fichas de GACE, 19 de AGE y 2 de Auxiliar limpiadas (`backup_limpieza_cabeceras_temario`). 14 fichas de GACE con
+  muchas cabeceras no se tocaron solas (habrían perdido >20 % del texto): revisar a mano.
+- Artículos desactualizados: 185 artículos refrescados con el texto vigente del BOE, 0 omitidos (`backup_refresco_articulos_temario`).
+- Nueva auditoría posterior: 0 cabeceras de PDF; quedan 76 preceptos «alterados» (los 64 casos a mano más algunos de inclusión parcial).
+  Los avisos «podría estar truncada» (≈250 fichas) son el corte por tamaño de las fichas (una frase puede seguir en la ficha siguiente) y los
+  «formato manual» son viñetas legítimas del contenido propio (Carta de Derechos, Registro Civil): no son fallos.
+
+## Pendiente (lo que sigue sin revisar)
+1. Revisar a mano los 64 casos y las 14 fichas de GACE con muchas cabeceras (Claude lo hace cuando haya documentos de referencia).
+2. Depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
+3. Leer el contenido propio (ofimática, Agenda 2030, atención al público, Registro Civil, documentos de Justicia) y contrastar datos.
+4. Cotejar cada tema con el programa oficial (enunciado) para asegurar que no falta ninguna norma o epígrafe.
+5. Las Rozas: 2.º ejercicio (Word/Excel) lo investiga el dueño.
+
+## Documentos que necesito (solo fuentes oficiales: BOE, EUR-Lex, CGPJ, ministerios, INAP; nunca academias)
+Ver el listado enviado al dueño en el chat: tratados y reglamentos UE consolidados, documentos del CGPJ, Orden DSA/819/2020, IV Convenio Único,
+Reglamentos del Congreso y del Senado, programas oficiales de cada oposición y fuentes oficiales para el contenido propio.
