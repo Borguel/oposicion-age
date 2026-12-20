@@ -140,8 +140,23 @@ def cargar_desde_firestore(db, oposiciones=None):
 
 
 # ---------------------------------------------------------------- normas
+# Normas que se guardan con un título sin «número/año» y que el BOE identifica por su id (título de la ficha -> id del BOE).
+ALIAS_NORMAS = (
+    (re.compile(r"^Resoluci[oó]n de 24 de febrero de 1982", re.I), "BOE-A-1982-5196"),   # Reglamento del Congreso de los Diputados
+    (re.compile(r"^Texto refundido del Reglamento del Senado", re.I), "BOE-A-1994-10830"),
+    (re.compile(r"^Resoluci[oó]n de 13 de mayo de 2019", re.I), "BOE-A-2019-7414"),       # IV Convenio único del personal laboral de la AGE
+)
+
+
+def _alias(titulo):
+    for rx, boe_id in ALIAS_NORMAS:
+        if rx.match((titulo or "").strip()):
+            return boe_id
+    return None
+
+
 def es_titulo_de_norma(titulo):
-    return bool(_NORMA_TITULO.match((titulo or "").strip()))
+    return bool(_NORMA_TITULO.match((titulo or "").strip())) or _alias(titulo) is not None
 
 
 def agrupar_normas(tema):
@@ -169,6 +184,8 @@ def resolver_boe_id(titulo, buscar=None):
     «Real Decreto de 14 de septiembre de 1882»). None si no hay coincidencia clara o si no es del BOE (UE, CGPJ…)."""
     if re.match(r"^Constituci[oó]n Espa[ñn]ola", titulo, re.I):
         return "BOE-A-1978-31229"
+    if _alias(titulo):
+        return _alias(titulo)
     if re.match(r"^(Reglamento \((?:UE|CE)\)|Directiva|Tratado|Carta)", titulo, re.I):
         return None  # EUR-Lex/DOUE u otra fuente: no comprobable contra el BOE consolidado
     m = _DESIGNACION.match(titulo.strip())

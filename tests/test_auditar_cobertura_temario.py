@@ -98,3 +98,10 @@ def test_normas_antiguas_con_titulo_art_n():
     assert set(a.preceptos_boe(xml, hoy="20261220")) == {"art:1"}
     g = a.preceptos_guardados([{"texto": "Art. 1. Concepto de los anticipos de caja fija en la administración.\nArt. 2. Otro artículo distinto del anterior."}])
     assert set(g) == {"art:1", "art:2"}
+
+
+def test_alias_de_normas_sin_numero_en_el_titulo():
+    assert a.es_titulo_de_norma("Resolución de 24 de febrero de 1982 por la que se ordena la publicación del Reglamento del Congreso")
+    assert a.resolver_boe_id("Resolución de 24 de febrero de 1982 por la que se ordena la publicación del Reglamento del Congreso") == "BOE-A-1982-5196"
+    assert a.resolver_boe_id("Texto refundido del Reglamento del Senado aprobado por la Mesa") == "BOE-A-1994-10830"
+    assert a.resolver_boe_id("Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo") == "BOE-A-2019-7414"
